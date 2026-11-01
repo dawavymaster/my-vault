@@ -19,22 +19,22 @@ A queue of agent work: requested, in progress, blocked, and done.
 
 ## In Progress
 <!-- At most 1 item. It must match "Active task" in Active-Working-Memory -->
-- [ ] `T-038` 2026-11-02: `git init` + `.gitignore` per [[Git-Automation#3. Safety]] · priority: high
+- —
 
 ## Queued
 <!-- Highest priority first -->
-- [ ] `T-039` 2026-11-02: Install Rokit + rojo, luau-lsp, selene; get `globalTypes.d.luau` ([[Validation-Loop#3. Missing Tooling]]) · priority: high
-- [ ] `T-040` 2026-11-02: Add `src/shared/ErrorCodes.luau` + `src/shared/Logger.luau` per [[Error-Handling-Protocols]] · priority: high
-- [ ] `T-041` 2026-11-02: Add `src/shared/Remotes.luau` registry; replace CrewController placeholders · priority: high
-- [ ] `T-042` 2026-11-02: Add `tests/` + `tests/mocks/` and specs for existing `src/` modules ([[TDD-Standards]]) · priority: high
 - [ ] `T-017` 2026-11-02: Migrate `ProgressionService.server.luau` and `CrewController.client.luau` to ModuleScripts under `Services/` / `Controllers/` and add both Runtime scripts · priority: med · files: [[Luau-Architecture]] · suggested
 - [ ] `T-021` 2026-11-02: Bring ProgressionService persistence up to [[DataStore-Protocol]] (session lock, backoff) (Maid.luau done in T-035) · priority: high · suggested
 
 ## Blocked
-- —
+- [ ] `T-039` 2026-11-02: Install Rokit + rojo, luau-lsp, selene; get `globalTypes.d.luau` ([[Validation-Loop#3. Missing Tooling]]) · priority: high · blocked-by: auto-mode denied running downloaded installer; user runs it or adds allow rule
 
 ## Done
 <!-- Newest first. Keep only the last 20 here; move older items to the Archive -->
+- [x] `T-042` 2026-11-02: `tests/shared/*.spec.luau` (EconomyManager, Maid, ErrorCodes, Logger, Remotes) + `tests/mocks/FakePlayer.luau`; `tests` → `ServerStorage.Tests` in `default.project.json`; not run (Jest-Lua not approved, no Studio)
+- [x] `T-041` 2026-11-02: `src/shared/Remotes.luau` registry; CrewController + ProgressionService use it and [[Error-Handling-Protocols|Logger]] (no bare warn left)
+- [x] `T-040` 2026-11-02: `src/shared/ErrorCodes.luau` + `src/shared/Logger.luau`; codes GEN_000/001, PROG_401/402, AUTH_601 added to [[Error-Handling-Protocols#2. Custom Error Codes]]
+- [x] `T-038` 2026-11-02: git repo (`main`), `.gitignore`, `.gitattributes` (LF); 4 commits, all `(unverified)`
 - [x] `T-037` 2026-11-02: Stack + schemas → [[Tech-Stack]]; rule [[CLAUDE#16. Tech Stack Compatibility]]; fixed §14/§15 text split from T-031 edit
 - [x] `T-036` 2026-11-02: Commit-after-validation rule → [[Git-Automation]]; vault is not a git repo yet
 - [x] `T-035` 2026-11-02: OOP boilerplates `Templates/Luau-Service-Boilerplate.luau`, `Templates/Luau-Controller-Boilerplate.luau` + `src/shared/Maid.luau`; Runtime passes `self`; rule in [[CLAUDE#10. Engineering Pre-Flight Check]]; validation skipped (no tooling)

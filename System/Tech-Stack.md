@@ -43,7 +43,7 @@ No TypeScript (roblox-ts), no plain Lua 5.x and no other languages in `src/`.
 | selene | Lint | 🟡 not installed |
 | Jest-Lua | Unit tests ([[Testing/TDD-Standards]], [[Decisions/ADR-001-Unit-Test-Framework]]) | 🟡 pending approval |
 | Rokit | Toolchain manager for the above | 🟡 not installed |
-| Git | Local snapshots ([[Git-Automation]]) | 🟡 vault not a repo yet |
+| Git | Local snapshots ([[Git-Automation]]) | ✅ repo on `main` |
 | Obsidian | Design docs, State, Bases dashboard (`Vault-Dashboard.base`) | ✅ |
 | MCP: Roblox_Studio | Live Studio inspection, Luau execution, playtesting | ✅ connected |
 | MCP: ForgeGUI | Generated 3D, UI, audio assets ([[Naming-Conventions]]) | ✅ connected |

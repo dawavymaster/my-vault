@@ -26,11 +26,11 @@ A short snapshot of **what the agent is doing right now**: current task, files i
 |---|---|
 | **Updated** | 2026-11-02 |
 | **Active task** | — (idle) |
-| **Backlog item** | Last closed: `T-036` |
+| **Backlog item** | Last closed: `T-042` |
 | **Files in play** | — |
-| **Last command** | Write Luau boilerplates, `src/shared/Maid.luau`, `Workflows/Git-Automation.md` |
-| **Last result** | validation: skipped (rojo/luau-lsp not installed); git commit skipped (not a repo) |
-| **Next step** | — |
+| **Last command** | git init; add ErrorCodes, Logger, Remotes, tests/ |
+| **Last result** | validation: skipped (rojo/luau-lsp not installed, Studio closed); commits `(unverified)` |
+| **Next step** | T-039 tooling (user), ADR-001 decision, then T-017 → T-021 |
 
 ### Decisions This Task
 - `type` values: config · system · state · mechanic · design · reference · template
@@ -38,6 +38,7 @@ A short snapshot of **what the agent is doing right now**: current task, files i
 
 ### Open Questions for the User
 - Should the Done backlog items or resolved error entries move to `/Archive`? Nothing is marked deprecated/finished yet
+- Accept ADR-001 (Jest-Lua)? Specs are written but cannot run until approved + installed
 
 ---
 
