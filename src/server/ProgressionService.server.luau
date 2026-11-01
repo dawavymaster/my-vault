@@ -16,6 +16,10 @@ local Players = game:GetService("Players")
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 
 local EconomyManager = require(ReplicatedStorage:WaitForChild("EconomyManager"))
+local Logger = require(ReplicatedStorage:WaitForChild("Logger"))
+local Remotes = require(ReplicatedStorage:WaitForChild("Remotes"))
+
+local log = Logger.new("ProgressionService")
 
 --------------------------------------------------------------------------------
 -- Types
@@ -145,7 +149,7 @@ local function loadProfile(player: Player): Profile?
 		if ok then
 			return sanitize(result)
 		end
-		warn(`[ProgressionService] Load attempt {attempt} failed for {player.UserId}: {result}`)
+		log:Error("loadProfile", `Load failed: {tostring(result)}`, "DATA_201", { userId = player.UserId, attempt = attempt })
 		task.wait(attempt)
 	end
 	return nil
@@ -164,7 +168,7 @@ local function saveProfile(player: Player)
 	if ok then
 		dirty[player] = nil
 	else
-		warn(`[ProgressionService] Save failed for {player.UserId}: {err}`)
+		log:Error("saveProfile", `Save failed: {tostring(err)}`, "DATA_201", { userId = player.UserId })
 	end
 end
 
@@ -232,17 +236,7 @@ end
 -- Remotes
 --------------------------------------------------------------------------------
 
-local remotes = ReplicatedStorage:FindFirstChild("Remotes")
-if not remotes then
-	local folder = Instance.new("Folder")
-	folder.Name = "Remotes"
-	folder.Parent = ReplicatedStorage
-	remotes = folder
-end
-
-local unlockRemote = Instance.new("RemoteFunction")
-unlockRemote.Name = "RequestIslandTierUnlock"
-unlockRemote.Parent = remotes
+local unlockRemote = Remotes.createFunction("RequestIslandTierUnlock")
 
 unlockRemote.OnServerInvoke = function(player: Player): UnlockResult
 	local now = os.clock()

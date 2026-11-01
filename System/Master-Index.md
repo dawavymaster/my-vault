@@ -80,6 +80,7 @@ Read this first to find exact paths ([[CLAUDE#13. Index-First Lookup]]). Update 
 | `src/shared/Maid.luau` | Cleanup task container |
 | `src/shared/ErrorCodes.luau` | Error codes, Result type |
 | `src/shared/Logger.luau` | Structured JSON logging |
+| `src/shared/Remotes.luau` | Remote name registry |
 | `.gitignore` | Git exclusion rules |
 | `.gitattributes` | LF line endings |
 | `Workflows/Git-Automation.md` | Auto-commit after validation |

@@ -5,7 +5,7 @@
 
 	Sources: GDD/Core-Loop/Crew-Roles, Crew-Formation-and-Matchmaking.
 
-	RemoteEvent placeholders (expected in ReplicatedStorage.Remotes; no server handler exists yet):
+	RemoteEvents (registered in src/shared/Remotes.luau; no server handler / CrewService exists yet):
 	  CrewSendInvite     client → server  (target: Player)
 	  CrewInviteResponse client → server  (inviterUserId: number, accepted: boolean)
 	  CrewLeave          client → server  ()
@@ -54,21 +54,19 @@ local TOGGLE_KEY = Enum.KeyCode.C
 local REMOTE_TIMEOUT = 10
 
 --------------------------------------------------------------------------------
--- Remotes (placeholders)
+-- Remotes
 --------------------------------------------------------------------------------
 
-local remotesFolder = ReplicatedStorage:WaitForChild("Remotes", REMOTE_TIMEOUT)
+local RemoteRegistry = require(ReplicatedStorage:WaitForChild("Remotes"))
+local Logger = require(ReplicatedStorage:WaitForChild("Logger"))
+local log = Logger.new("CrewController")
 
-local function getRemote(name: string): RemoteEvent?
-	if not remotesFolder then
-		return nil
+local function getRemote(name: RemoteRegistry.RemoteName): RemoteEvent?
+	local remote = RemoteRegistry.waitForEvent(name, REMOTE_TIMEOUT)
+	if not remote then
+		log:Warn("getRemote", `RemoteEvent '{name}' missing (no server handler yet)`, "NET_101")
 	end
-	local remote = remotesFolder:WaitForChild(name, REMOTE_TIMEOUT)
-	if remote and remote:IsA("RemoteEvent") then
-		return remote
-	end
-	warn(`[CrewController] RemoteEvent '{name}' missing (placeholder not created on server yet)`)
-	return nil
+	return remote
 end
 
 local Remotes = {
