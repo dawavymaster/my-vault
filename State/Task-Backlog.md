@@ -23,7 +23,6 @@ A queue of agent work: requested, in progress, blocked, and done.
 
 ## Queued
 <!-- Highest priority first -->
-- [ ] `T-017` 2026-11-02: Migrate `ProgressionService.server.luau` and `CrewController.client.luau` to ModuleScripts under `Services/` / `Controllers/` and add both Runtime scripts · priority: med · files: [[Luau-Architecture]] · suggested
 - [ ] `T-021` 2026-11-02: Bring ProgressionService persistence up to [[DataStore-Protocol]] (session lock, backoff) (Maid.luau done in T-035) · priority: high · suggested
 
 ## Blocked
@@ -31,6 +30,7 @@ A queue of agent work: requested, in progress, blocked, and done.
 
 ## Done
 <!-- Newest first. Keep only the last 20 here; move older items to the Archive -->
+- [x] `T-017` 2026-11-02: `src/server/Services/ProgressionService.luau`, `src/client/Controllers/CrewController.luau` + `Runtime.server.luau` / `Runtime.client.luau`; old Scripts removed; DI deps for tests; specs + `tests/mocks/FakeDataStore.luau`; gamepad toggle added; not run (no tooling/Studio)
 - [x] `T-043` 2026-11-02: [[Decisions/ADR-001-Unit-Test-Framework]] accepted; `wally.toml`, `tests/JestRunner.luau`, `tests/jest.config.luau`; DevPackages → `ServerStorage.DevPackages`; [[Tech-Stack]] + [[TDD-Standards]] updated
 - [x] `T-042` 2026-11-02: `tests/shared/*.spec.luau` (EconomyManager, Maid, ErrorCodes, Logger, Remotes) + `tests/mocks/FakePlayer.luau`; `tests` → `ServerStorage.Tests` in `default.project.json`; not run (Jest-Lua not approved, no Studio)
 - [x] `T-041` 2026-11-02: `src/shared/Remotes.luau` registry; CrewController + ProgressionService use it and [[Error-Handling-Protocols|Logger]] (no bare warn left)

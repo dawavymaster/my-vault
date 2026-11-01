@@ -26,11 +26,11 @@ A short snapshot of **what the agent is doing right now**: current task, files i
 |---|---|
 | **Updated** | 2026-11-02 |
 | **Active task** | — (idle) |
-| **Backlog item** | Last closed: `T-043` |
+| **Backlog item** | Last closed: `T-017` |
 | **Files in play** | — |
-| **Last command** | git init; add ErrorCodes, Logger, Remotes, tests/ |
+| **Last command** | T-017 refactor to Services/Controllers + Runtime scripts |
 | **Last result** | validation: skipped (rojo/luau-lsp not installed, Studio closed); commits `(unverified)` |
-| **Next step** | T-039 tooling + `wally install` (user), run suite, then T-017 → T-021 |
+| **Next step** | T-039 tooling + `wally install` (user), run suite, then T-021 (needs ADR-002 approval) |
 
 ### Decisions This Task
 - `type` values: config · system · state · mechanic · design · reference · template
