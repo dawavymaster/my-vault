@@ -1,0 +1,29 @@
+---
+title: "Core Loop — 5. Economy"
+created: 2026-11-02
+type: design
+status: draft
+tags:
+  - gdd
+  - game-design
+  - economy
+---
+
+# 5. Economy
+
+
+## Sections
+- [[Currencies-and-Resources]]
+- [[Faucets-and-Sinks]]
+- [[Reward-Formulas]]
+- [[Durability-and-Loss]]
+- [[Player-Market]]
+- [[NPC-Vendors]]
+- [[Monetization-Guardrails]]
+- [[Economy-Telemetry-and-Levers]]
+
+---
+
+## Related
+- Bridges: [[Luau-Architecture]] · [[Security-Standards]]
+- Hub: [[GDD/Core-Loop]]

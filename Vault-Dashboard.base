@@ -1,0 +1,88 @@
+filters:
+  and:
+    - file.ext == "md"
+    - '!file.inFolder("Archive")'
+    - '!file.inFolder("Templates")'
+properties:
+  file.name:
+    displayName: Note
+  file.folder:
+    displayName: Folder
+  file.mtime:
+    displayName: Modified
+  type:
+    displayName: Type
+  status:
+    displayName: Status
+  tags:
+    displayName: Tags
+views:
+  - type: table
+    name: All Notes
+    groupBy:
+      property: type
+      direction: ASC
+    order:
+      - file.name
+      - status
+      - file.folder
+      - tags
+      - file.mtime
+  - type: table
+    name: Drafts
+    filters:
+      and:
+        - status == "draft"
+    order:
+      - file.name
+      - type
+      - file.folder
+      - file.mtime
+    sort:
+      - property: file.mtime
+        direction: DESC
+  - type: table
+    name: Game Design
+    filters:
+      or:
+        - type == "design"
+        - type == "mechanic"
+    order:
+      - file.name
+      - status
+      - tags
+  - type: table
+    name: Agent System
+    filters:
+      or:
+        - type == "system"
+        - type == "state"
+    groupBy:
+      property: file.folder
+      direction: ASC
+    order:
+      - file.name
+      - type
+      - status
+      - file.mtime
+  - type: table
+    name: Lore & QA
+    filters:
+      or:
+        - type == "lore"
+        - file.inFolder("QA")
+    order:
+      - file.name
+      - type
+      - status
+  - type: table
+    name: Recently Edited
+    order:
+      - file.name
+      - file.folder
+      - type
+      - file.mtime
+    sort:
+      - property: file.mtime
+        direction: DESC
+    limit: 20

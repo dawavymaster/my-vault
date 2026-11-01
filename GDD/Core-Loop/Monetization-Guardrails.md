@@ -1,0 +1,29 @@
+---
+title: "Core Loop — 5.7 Monetization Guardrails"
+created: 2026-11-02
+type: design
+status: draft
+tags:
+  - gdd
+  - game-design
+  - economy
+---
+
+# 5.7 Monetization Guardrails
+
+| ✅ Allowed | ❌ Not allowed |
+|---|---|
+| Cosmetics: character, skiff, island decor, emotes | Gear, Item Power, stat boosts |
+| Season premium track | Selling materials for premium currency |
+| Extra loadout presets, extra storage (with generous free amounts) | Loot boxes with randomized paid outcomes |
+| Crew-wide cosmetic gifts | Paid timers that block gameplay |
+| Convenience that saves clicks, never effort | XP boosts on sale (prestige boosts are earned only) |
+
+- All paid items show their **exact contents and price** up front; nothing is randomized.
+- Spending limits and parental controls follow platform and regional rules (especially important for an audience aged 10+).
+
+---
+
+## Related
+- Parent: [[Economy]]
+- Hub: [[GDD/Core-Loop]]

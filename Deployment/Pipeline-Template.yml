@@ -1,0 +1,85 @@
+# Pipeline template (GitHub Actions). Copy to .github/workflows/ci.yml.
+# Rules: [[Deployment/CI-CD-Pipelines]]. Replace <PLACEHOLDERS>; never inline secrets.
+name: CI
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install toolchain (Rokit)
+        uses: CompeyDev/setup-rokit@v0.1.2   # pin exact version
+
+      - name: Lint
+        run: selene src
+
+      - name: Type check
+        run: luau-lsp analyze --definitions=globalTypes.d.luau src
+
+      - name: Secret scan
+        run: |
+          if git grep -nIE '(api[_-]?key|secret|token|webhook)\s*[:=]\s*["'\''][^"'\'']{12,}' -- src; then
+            echo "Possible hardcoded secret"; exit 1; fi
+
+      - name: Build place
+        run: rojo build default.project.json -o build/game.rbxl
+
+      - name: Build test place
+        run: rojo build test.project.json -o build/test.rbxl
+
+      - name: Unit tests (Open Cloud Luau Execution)
+        env:
+          ROBLOX_API_KEY: ${{ secrets.ROBLOX_API_KEY }}
+          PLACE_ID: ${{ vars.STAGING_PLACE_ID }}
+        run: <RUN_TESTS_SCRIPT> build/test.rbxl
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: game
+          path: build/game.rbxl
+
+  deploy-staging:
+    needs: build-test
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment: staging
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { name: game, path: build }
+      - name: Publish to staging
+        env:
+          ROBLOX_API_KEY: ${{ secrets.ROBLOX_API_KEY }}
+        run: |
+          curl --fail -sS -X POST \
+            -H "x-api-key: $ROBLOX_API_KEY" \
+            -H "Content-Type: application/octet-stream" \
+            --data-binary @build/game.rbxl \
+            "https://apis.roblox.com/universes/v1/${{ vars.UNIVERSE_ID }}/places/${{ vars.STAGING_PLACE_ID }}/versions?versionType=Published"
+
+  deploy-prod:
+    needs: build-test
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    environment: production   # requires manual approval in repo settings
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { name: game, path: build }
+      - name: Publish to production
+        env:
+          ROBLOX_API_KEY: ${{ secrets.ROBLOX_API_KEY }}
+        run: |
+          curl --fail -sS -X POST \
+            -H "x-api-key: $ROBLOX_API_KEY" \
+            -H "Content-Type: application/octet-stream" \
+            --data-binary @build/game.rbxl \
+            "https://apis.roblox.com/universes/v1/${{ vars.UNIVERSE_ID }}/places/${{ vars.PROD_PLACE_ID }}/versions?versionType=Published"

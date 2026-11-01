@@ -1,0 +1,122 @@
+---
+title: Master Index
+created: 2026-11-02
+tags:
+  - system
+  - index
+type: system
+status: active
+---
+
+# Master Index
+Read this first to find exact paths ([[CLAUDE#13. Index-First Lookup]]). Update it in the same task whenever a file is added, moved or deleted. `/Archive` and other tools' folders are not listed.
+
+| Path | Purpose |
+|---|---|
+| `CLAUDE.md` | Project rules master |
+| `.claudeignore` | Agent ignore list |
+| `.claude/settings.json` | Agent permission rules |
+| `Vault-Dashboard.base` | Frontmatter notes dashboard |
+| `SQL vs NoSQL - Architectural Differences.md` | Database comparison research |
+| **System** | |
+| `System/Master-Index.md` | Vault path index |
+| `System/Agent-Core-Directives.md` | Agent rules entrypoint |
+| `System/Context-Management-Rules.md` | Context loading rules |
+| `System/Token-Optimization.md` | Token efficiency rules |
+| `System/Luau-Architecture.md` | Services/Controllers code structure |
+| `System/Security-Standards.md` | Remote networking security |
+| `System/Memory-Management.md` | Maid cleanup rules |
+| `System/DataStore-Protocol.md` | Persistence session locking |
+| `System/Tech-Stack.md` | Languages, platforms, schemas |
+| `System/Error-Handling-Protocols.md` | Errors, codes, logging |
+| `System/Performance-Budgets.md` | Performance target limits |
+| `System/Security-Policy.md` | Secrets, input, OWASP |
+| `System/Firewall-Security.md` | Rate limits, network filtering |
+| `System/tools/checklinks.js` | Wikilink checker script |
+| **State** | |
+| `State/Active-Working-Memory.md` | Current task snapshot |
+| `State/Task-Backlog.md` | Agent task queue |
+| `State/Error-Resolution-Log.md` | Agent failure log |
+| `State/Long-Term-Memory.md` | Compacted task history |
+| **Decisions** | |
+| `Decisions/ADR-Template.md` | Architecture decision template |
+| `Decisions/ADR-001-Unit-Test-Framework.md` | Jest-Lua proposal |
+| **Integrations** | |
+| `Integrations/API-Standards.md` | External API rules |
+| **Testing** | |
+| `Testing/TDD-Standards.md` | Unit testing rules |
+| **Deployment** | |
+| `Deployment/CI-CD-Pipelines.md` | Build, test, release |
+| `Deployment/Pipeline-Template.yml` | CI config template |
+| **Workflows** | |
+| `Workflows/Memory-Compaction.md` | Working-memory compaction rule |
+| `Workflows/Validation-Loop.md` | Luau compile checks |
+| `Workflows/Milestone-Retro.md` | Phase close protocol |
+| `Diagrams/Mermaid-Guidelines.md` | Diagram-before-code rule |
+| `default.project.json` | Rojo project tree |
+| **src** | |
+| `src/shared/EconomyManager.luau` | Currency transaction rules |
+| `src/server/ProgressionService.server.luau` | Island tier progression |
+| `src/client/CrewController.client.luau` | Crew invite UI |
+| **Assets** | |
+| `Assets/Naming-Conventions.md` | Asset naming rules |
+| `Assets/Instance-Hierarchy.md` | Model grouping/rigging |
+| **References** | |
+| `References/Media/Video-Breakdown-Template.md` | Video mechanic breakdown |
+| `References/UI/UI-Hierarchy-Template.md` | UI screen layout |
+| `References/Libraries/` | Third-party library docs (empty) |
+| **Lore** | |
+| `Lore/World-Bible.md` | Setting core reference |
+| `Lore/Faction-Politics.md` | Faction relationships, contracts |
+| `Lore/NPC-Profiles.md` | NPC dialogue templates |
+| **QA** | |
+| `QA/Bug-Tracker.md` | Luau bug log |
+| `QA/Playtest-Checklist.md` | Pre-playtest verification steps |
+| **Macros / Templates** | |
+| `Macros/Prompt-Library.md` | Reusable agent prompts |
+| `Templates/Project Template.md` | Obsidian project template |
+| `Templates/Luau-Service-Boilerplate.luau` | Server Service template |
+| `Templates/Luau-Controller-Boilerplate.luau` | Client Controller template |
+| `src/shared/Maid.luau` | Cleanup task container |
+| `Workflows/Git-Automation.md` | Auto-commit after validation |
+| **GDD** | |
+| `GDD/Core-Loop.md` | GDD hub note |
+| `GDD/Core-Loop/Game-Overview.md` | Premise, genre, audience |
+| `GDD/Core-Loop/Design-Pillars.md` | Core design pillars |
+| `GDD/Core-Loop/Core-Gameplay-Loops.md` | Nested loops overview |
+| `GDD/Core-Loop/Moment-to-Moment-Loop.md` | Second-to-second gameplay |
+| `GDD/Core-Loop/Expedition-Session-Loop.md` | Expedition run loop |
+| `GDD/Core-Loop/Meta-Loop.md` | Long-term goals loop |
+| `GDD/Core-Loop/Loop-Health-Checklist.md` | Loop design checks |
+| `GDD/Core-Loop/Multi-Tier-Progression.md` | Progression layers hub |
+| `GDD/Core-Loop/Run-Progression-Relic-Cores.md` | In-run relic upgrades |
+| `GDD/Core-Loop/Player-Level.md` | Player XP leveling |
+| `GDD/Core-Loop/Gear-Tiers.md` | Equipment power tiers |
+| `GDD/Core-Loop/Island-Tiers.md` | Base upgrade tiers |
+| `GDD/Core-Loop/Reputation-and-Zones.md` | Faction rep, biomes |
+| `GDD/Core-Loop/Mastery-and-Prestige.md` | Long-term mastery prestige |
+| `GDD/Core-Loop/Season-Track.md` | Seasonal reward track |
+| `GDD/Core-Loop/Progression-Pacing-Targets.md` | Unlock timing targets |
+| `GDD/Core-Loop/Economy.md` | Economy section hub |
+| `GDD/Core-Loop/Currencies-and-Resources.md` | Currency definitions table |
+| `GDD/Core-Loop/Faucets-and-Sinks.md` | Currency flow balance |
+| `GDD/Core-Loop/Reward-Formulas.md` | Loot reward math |
+| `GDD/Core-Loop/Durability-and-Loss.md` | Gear wear, loss |
+| `GDD/Core-Loop/Player-Market.md` | Player trading rules |
+| `GDD/Core-Loop/NPC-Vendors.md` | NPC price limits |
+| `GDD/Core-Loop/Monetization-Guardrails.md` | Ethical monetization rules |
+| `GDD/Core-Loop/Economy-Telemetry-and-Levers.md` | Economy tuning levers |
+| `GDD/Core-Loop/Multiplayer-Mechanics.md` | Multiplayer section hub |
+| `GDD/Core-Loop/Crew-Formation-and-Matchmaking.md` | Crew matchmaking rules |
+| `GDD/Core-Loop/Crew-Roles.md` | Soft crew roles |
+| `GDD/Core-Loop/Crew-Size-Difficulty-Scaling.md` | Difficulty by crew |
+| `GDD/Core-Loop/Cooperative-Mechanics.md` | Co-op interaction mechanics |
+| `GDD/Core-Loop/Competitive-Layer.md` | Competitive modes, leaderboards |
+| `GDD/Core-Loop/Social-and-Persistent-Multiplayer.md` | Hubs, social persistence |
+| `GDD/Core-Loop/Anti-Griefing-and-Fair-Play.md` | Griefing prevention rules |
+| `GDD/Core-Loop/Network-and-Technical-Requirements.md` | Netcode technical requirements |
+| `GDD/Core-Loop/Session-Structure.md` | Play session pacing |
+| `GDD/Core-Loop/Retention-and-Live-Ops.md` | Retention, live ops |
+| `GDD/Core-Loop/Key-Metrics-and-Telemetry.md` | Game KPIs telemetry |
+| `GDD/Core-Loop/Risks-and-Open-Questions.md` | Design risks, questions |
+| `GDD/Core-Loop/Tuning-Reference.md` | Numbers tuning reference |

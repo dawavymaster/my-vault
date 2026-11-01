@@ -1,0 +1,29 @@
+---
+title: "Core Loop — 5.5 Player Market (Trading)"
+created: 2026-11-02
+type: design
+status: draft
+tags:
+  - gdd
+  - game-design
+  - economy
+---
+
+# 5.5 Player Market (Trading)
+
+| Rule | Value | Reason |
+|---|---|---|
+| What can be traded | Raw/refined **materials** and **cosmetic items marked tradeable** | Gear is bound on craft, which keeps power earned |
+| Venue | Market Stall (Island T3+) and hub Bazaar | Market access is a progression reward |
+| Listing fee | 1% (non-refundable) | Stops listing spam |
+| Sale tax | 8% | Main transaction sink |
+| Price bands | ±60% around a 7-day rolling average | Limits manipulation and real-money-trading laundering |
+| Daily listing limit | 20 listings | Anti-bot |
+| Account age requirement | 3 days + Player Level 10 | Anti-alt / anti-bot |
+| Direct trade (player-to-player) | Same crew or friends for 7+ days; both confirm; limited to 10 trades/day | Social trading with abuse protection |
+
+---
+
+## Related
+- Parent: [[Economy]]
+- Hub: [[GDD/Core-Loop]]
