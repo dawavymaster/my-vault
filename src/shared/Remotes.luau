@@ -99,10 +99,10 @@ function Remotes.create(name: RemoteName, parent: Instance?): RemoteEvent | Remo
 		assert(existing.ClassName == className, `Remotes: '{name}' exists as {existing.ClassName}, expected {className}`)
 		return existing :: any
 	end
-	local remote = Instance.new(className :: any) :: RemoteEvent | RemoteFunction
+	local remote: Instance = Instance.new(className :: any)
 	remote.Name = name
 	remote.Parent = folder
-	return remote
+	return remote :: any
 end
 
 function Remotes.createEvent(name: RemoteName, parent: Instance?): RemoteEvent

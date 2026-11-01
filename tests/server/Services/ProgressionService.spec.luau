@@ -84,7 +84,7 @@ describe("ProgressionService", function()
 		it("keeps valid tiers and resets invalid ones to 1", function()
 			expect(Module.validateIslandTier(3)).toBe(3)
 			expect(Module.validateIslandTier(3.9)).toBe(3)
-			for _, bad in { 0, -1, Module.MaxTier + 1, 0 / 0, math.huge, "2", nil :: any } do
+			for _, bad in { 0, -1, Module.MaxTier + 1, 0 / 0, math.huge, "2", nil } :: { any } do
 				expect(Module.validateIslandTier(bad)).toBe(1)
 			end
 		end)

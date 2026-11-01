@@ -442,7 +442,7 @@ function CrewController._sendInvite(self: CrewController)
 		return
 	end
 	local found = CrewController.findPlayer(ui.inviteBox.Text, Players:GetPlayers() :: any, self._player :: any)
-	local target = found :: any :: Player? -- candidates were real Players
+	local target: Player? = found :: any -- candidates were real Players
 	if not target then
 		ui.status.Text = "Player not found in this server"
 		return

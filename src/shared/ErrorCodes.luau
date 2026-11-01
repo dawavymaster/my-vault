@@ -33,8 +33,10 @@ export type Definition = {
 
 export type Result<T> = { ok: true, value: T } | { ok: false, code: ErrorCode, message: string }
 
+local FALLBACK: Definition = { severity = "ERROR", retryable = false, message = "Unknown error" }
+
 local DEFINITIONS: { [ErrorCode]: Definition } = {
-	GEN_000 = { severity = "ERROR", retryable = false, message = "Unknown error" },
+	GEN_000 = FALLBACK,
 	GEN_001 = { severity = "ERROR", retryable = false, message = "Invalid internal argument" },
 	NET_101 = { severity = "WARN", retryable = false, message = "Invalid remote arguments" },
 	NET_102 = { severity = "WARN", retryable = false, message = "Rate limit exceeded" },
@@ -51,7 +53,7 @@ local ErrorCodes = {}
 
 -- Returns the definition for a code; unknown strings map to GEN_000 so callers never get nil.
 function ErrorCodes.get(code: string): Definition
-	return DEFINITIONS[code :: ErrorCode] or DEFINITIONS.GEN_000
+	return DEFINITIONS[code :: ErrorCode] or FALLBACK
 end
 
 function ErrorCodes.isValid(code: string): boolean

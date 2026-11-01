@@ -24,7 +24,9 @@ end
 for name, module in modules do
 	local init = module.Init
 	if init then
-		local ok, err = xpcall(init, debug.traceback, module)
+		local ok, err = xpcall(function()
+			init(module)
+		end, debug.traceback)
 		if not ok then
 			log:Critical("Init", `{name}.Init failed: {tostring(err)}`, "GEN_000")
 			error(`[Runtime] {name}.Init failed`)
@@ -36,7 +38,9 @@ for name, module in modules do
 	local start = module.Start
 	if start then
 		task.spawn(function()
-			local ok, err = xpcall(start, debug.traceback, module)
+			local ok, err = xpcall(function()
+				start(module)
+			end, debug.traceback)
 			if not ok then
 				log:Critical("Start", `{name}.Start failed: {tostring(err)}`, "GEN_000")
 			end

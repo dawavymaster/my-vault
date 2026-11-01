@@ -16,7 +16,7 @@ describe("EconomyManager", function()
 	describe("newWallet", function()
 		it("has every currency at 0", function()
 			local wallet = EconomyManager.newWallet()
-			for id in EconomyManager.Currencies do
+			for id: EconomyManager.CurrencyId in EconomyManager.Currencies do
 				expect(wallet[id]).toBe(0)
 			end
 		end)
@@ -30,7 +30,8 @@ describe("EconomyManager", function()
 
 	describe("canSpend", function()
 		local wallet = EconomyManager.newWallet()
-		wallet.Scrap = 100
+		local scrapId: EconomyManager.CurrencyId = "Scrap"
+		wallet[scrapId] = 100
 
 		it("allows spending within balance", function()
 			expect(EconomyManager.canSpend(wallet, "Scrap", 100).ok).toBe(true)
@@ -67,7 +68,7 @@ describe("EconomyManager", function()
 
 	describe("isTradeable", function()
 		it("is false for all currencies", function()
-			for id in EconomyManager.Currencies do
+			for id: EconomyManager.CurrencyId in EconomyManager.Currencies do
 				expect(EconomyManager.isTradeable(id)).toBe(false)
 			end
 		end)

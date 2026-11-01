@@ -71,7 +71,7 @@ describe("Logger", function()
 
 		it("drops non-primitive context values", function()
 			Logger.new("SpecModule"):Info("f", "m", nil, { ok = 1, bad = ({} :: any) })
-			expect(captured[1].entry.context and captured[1].entry.context.bad).toBeNil()
+			expect((captured[1].entry.context :: any).bad).toBeNil()
 		end)
 
 		it("defaults a missing WARN+ code to GEN_000", function()

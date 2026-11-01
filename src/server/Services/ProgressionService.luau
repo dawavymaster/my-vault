@@ -141,7 +141,7 @@ function ProgressionService.sanitize(raw: unknown): Profile
 	local wallet = EconomyManager.newWallet()
 	local rawWallet = data.wallet
 	if typeof(rawWallet) == "table" then
-		for id in wallet do
+		for id: EconomyManager.CurrencyId in wallet do
 			wallet[id] = toNonNegativeInt((rawWallet :: any)[id], 0)
 		end
 	end
@@ -399,7 +399,8 @@ function ProgressionService.UnlockNextTier(self: ProgressionService, player: Pla
 	end
 
 	-- Requirements are checked and costs deducted in the same synchronous block, so no yield can interleave.
-	profile.wallet.Scrap -= req.scrap
+	local scrap: EconomyManager.CurrencyId = "Scrap"
+	profile.wallet[scrap] -= req.scrap
 	local material = req.material
 	if material then
 		profile.materials[material] -= req.materialAmount

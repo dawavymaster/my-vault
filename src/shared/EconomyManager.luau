@@ -106,7 +106,7 @@ local OK: CheckResult = table.freeze({ ok = true })
 
 function EconomyManager.newWallet(): Wallet
 	local wallet: Wallet = {}
-	for id in CURRENCIES do
+	for id: CurrencyId in CURRENCIES do
 		wallet[id] = 0
 	end
 	return wallet

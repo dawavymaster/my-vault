@@ -20,7 +20,8 @@ local ErrorCodes = require(script.Parent:WaitForChild("ErrorCodes"))
 type Severity = ErrorCodes.Severity
 type ErrorCode = ErrorCodes.ErrorCode
 
-export type Context = { [string]: string | number | boolean }
+-- Values must be string | number | boolean; anything else is dropped at runtime by sanitize().
+export type Context = { [string]: any }
 
 export type Entry = {
 	ts: string,
@@ -47,9 +48,11 @@ local THROTTLE_SECONDS = 10
 local THROTTLE_PRUNE_AT = 500 -- entries before old keys are swept
 
 local LEVEL_RANK: { [Severity]: number } = { DEBUG = 1, INFO = 2, WARN = 3, ERROR = 4, CRITICAL = 5 }
+local RANK_WARN = 3
+local RANK_ERROR = 4
 
 local function defaultSink(entry: Entry, line: string)
-	if LEVEL_RANK[entry.level] >= LEVEL_RANK.WARN then
+	if LEVEL_RANK[entry.level] >= RANK_WARN then
 		warn(line)
 	else
 		print(line)
@@ -152,7 +155,7 @@ function Logger._emit(self: Logger, level: Severity, fn: string, msg: string, co
 	if level == "DEBUG" and not settings.isStudio then
 		return
 	end
-	if LEVEL_RANK[level] >= LEVEL_RANK.WARN and code == nil then
+	if LEVEL_RANK[level] >= RANK_WARN and code == nil then
 		code = "GEN_000" -- §3: code required for WARN and above
 	end
 	if isThrottled(code, context) then
@@ -167,7 +170,7 @@ function Logger._emit(self: Logger, level: Severity, fn: string, msg: string, co
 		module = self._module,
 		fn = fn,
 		context = sanitize(context),
-		trace = if LEVEL_RANK[level] >= LEVEL_RANK.ERROR then debug.traceback(nil, 3) else nil,
+		trace = if LEVEL_RANK[level] >= RANK_ERROR then debug.traceback(nil, 3) else nil,
 	}
 
 	local okEncode, line = pcall(HttpService.JSONEncode, HttpService, entry)
@@ -177,7 +180,7 @@ function Logger._emit(self: Logger, level: Severity, fn: string, msg: string, co
 
 	settings.sink(entry, line)
 	local analytics = settings.analytics
-	if analytics and LEVEL_RANK[level] >= LEVEL_RANK.ERROR then
+	if analytics and LEVEL_RANK[level] >= RANK_ERROR then
 		local okHook = pcall(analytics, entry, line)
 		if not okHook then
 			defaultSink(entry, `[Logger] analytics hook failed for {self._module}.{fn}`)

@@ -17,7 +17,7 @@ describe("CrewController", function()
 			expect(CrewController.parseRole("Rigger")).toBe("Rigger")
 		end)
 		it("maps anything else to None", function()
-			for _, bad in { "Admin", 5, nil :: any, {} } do
+			for _, bad in { "Admin", 5, nil, {} } :: { any } do
 				expect(CrewController.parseRole(bad)).toBe("None")
 			end
 		end)
@@ -45,7 +45,7 @@ describe("CrewController", function()
 				crewId = 5,
 				leaderUserId = "10",
 				openSlot = "yes",
-				members = { { userId = "x", displayName = "Bad" }, "junk", { userId = 2, displayName = "Bo", role = "Hacker" } },
+				members = { { userId = "x", displayName = "Bad" }, "junk", { userId = 2, displayName = "Bo", role = "Hacker" } } :: { any },
 			})
 			expect(s.crewId).toBeNil()
 			expect(s.leaderUserId).toBeNil()
