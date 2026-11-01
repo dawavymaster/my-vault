@@ -26,11 +26,11 @@ A short snapshot of **what the agent is doing right now**: current task, files i
 |---|---|
 | **Updated** | 2026-11-02 |
 | **Active task** | — (idle) |
-| **Backlog item** | Last closed: `T-017` |
+| **Backlog item** | Last closed: `T-039` |
 | **Files in play** | — |
-| **Last command** | T-017 refactor to Services/Controllers + Runtime scripts |
-| **Last result** | validation: skipped (rojo/luau-lsp not installed, Studio closed); commits `(unverified)` |
-| **Next step** | T-039 tooling + `wally install` (user), run suite, then T-021 (needs ADR-002 approval) |
+| **Last command** | rokit add tools; wally install; luau-lsp analyze; selene |
+| **Last result** | validation: pass (sourcemap, luau-lsp strict, selene); Jest not run (Studio closed) |
+| **Next step** | Open Studio + Rojo serve + EnableLoadModule → run Jest suite; then ADR-002 for T-021 |
 
 ### Decisions This Task
 - `type` values: config · system · state · mechanic · design · reference · template
