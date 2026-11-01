@@ -55,6 +55,8 @@ Read this first to find exact paths ([[CLAUDE#13. Index-First Lookup]]). Update 
 | `Diagrams/Mermaid-Guidelines.md` | Diagram-before-code rule |
 | `default.project.json` | Rojo project tree |
 | `wally.toml` | Jest-Lua dev dependencies |
+| `rokit.toml` | Pinned CLI toolchain |
+| `selene.toml` | Lint config |
 | **src** | |
 | `src/shared/EconomyManager.luau` | Currency transaction rules |
 | `src/server/Runtime.server.luau` | Server Service bootstrap |

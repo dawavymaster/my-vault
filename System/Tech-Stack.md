@@ -38,12 +38,12 @@ No TypeScript (roblox-ts), no plain Lua 5.x and no other languages in `src/`.
 | Tool | Purpose | Status |
 |---|---|---|
 | Roblox Studio | Build, test, publish | ✅ |
-| Rojo | Sync `src/` ↔ Studio via `default.project.json` | 🟡 not installed |
-| luau-lsp / luau-analyze | Type and syntax checks ([[Validation-Loop]]) | 🟡 not installed |
-| selene | Lint | 🟡 not installed |
-| Jest-Lua | Unit tests ([[Testing/TDD-Standards]], [[Decisions/ADR-001-Unit-Test-Framework]]) | ✅ approved (install via Wally pending) |
-| Wally | Package manager for Jest-Lua dev-deps (`wally.toml`) | 🟡 not installed |
-| Rokit | Toolchain manager for the above | 🟡 not installed |
+| Rojo | Sync `src/` ↔ Studio via `default.project.json` | ✅ 7.7.1 (`rokit.toml`) |
+| luau-lsp / luau-analyze | Type and syntax checks ([[Validation-Loop]]) | ✅ luau-lsp 1.70.1 |
+| selene | Lint (`selene.toml`, `std = "roblox"`) | ✅ 0.32.0 |
+| Jest-Lua | Unit tests ([[Testing/TDD-Standards]], [[Decisions/ADR-001-Unit-Test-Framework]]) | ✅ 3.10.0 installed (`DevPackages/`) |
+| Wally | Package manager for Jest-Lua dev-deps (`wally.toml`) | ✅ 0.3.2 |
+| Rokit | Toolchain manager for the above | ✅ 1.2.0 (`rokit.toml`) |
 | Git | Local snapshots ([[Git-Automation]]) | ✅ repo on `main` |
 | Obsidian | Design docs, State, Bases dashboard (`Vault-Dashboard.base`) | ✅ |
 | MCP: Roblox_Studio | Live Studio inspection, Luau execution, playtesting | ✅ connected |
