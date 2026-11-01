@@ -26,6 +26,7 @@ A queue of agent work: requested, in progress, blocked, and done.
 - [ ] `T-021` 2026-11-02: Bring ProgressionService persistence up to [[DataStore-Protocol]] (session lock, backoff) (Maid.luau done in T-035) · priority: high · suggested
 
 ## Blocked
+- —
 
 ## Done
 <!-- Newest first. Keep only the last 20 here; move older items to the Archive -->
