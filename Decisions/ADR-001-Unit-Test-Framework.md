@@ -2,8 +2,8 @@
 title: "ADR-001: Unit Test Framework"
 created: 2026-11-02
 type: reference
-status: draft
-adr_status: proposed
+status: active
+adr_status: accepted
 supersedes:
 tags:
   - decision
@@ -30,12 +30,12 @@ New features must ship with tests ([[CLAUDE#19. Testing Requirement]]), but [[Sy
 | Custom runner | No dependency | Maintenance cost, no tooling |
 
 ## Chosen Option
-**Jest-Lua** (pending user approval).
+**Jest-Lua**. Accepted by the user 2026-11-02.
 
 ## Consequences
 - **Positive:** standard Jest API, built-in mocking.
 - **Negative / trade-offs:** needs install tooling (Rojo/Wally, currently 🟡).
-- **Follow-up:** on approval, set `adr_status: accepted`, mark ✅ in [[System/Tech-Stack]], add `tests/` mapping to `default.project.json`.
+- **Follow-up:** done 2026-11-02: `adr_status: accepted`, ✅ in [[System/Tech-Stack]], `tests/` → `ServerStorage.Tests`, `wally.toml` dev-deps → `ServerStorage.DevPackages`. Install pending tooling (`T-039`).
 
 ## Related
 - [[Testing/TDD-Standards]]

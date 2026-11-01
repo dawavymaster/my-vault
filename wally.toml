@@ -1,0 +1,13 @@
+# Wally manifest (System/Tech-Stack §3; Decisions/ADR-001-Unit-Test-Framework)
+# Install: `wally install`  → DevPackages/ (gitignored) → ServerStorage.DevPackages via default.project.json
+[package]
+name = "driftwrights/game"
+version = "0.1.0"
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+
+[dependencies]
+
+[dev-dependencies]
+Jest = "jsdotlua/jest@3.10.0"
+JestGlobals = "jsdotlua/jest-globals@3.10.0"

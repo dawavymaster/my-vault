@@ -2,7 +2,7 @@
 -- Spec: src/shared/ErrorCodes.luau (Testing/TDD-Standards §4; System/Error-Handling-Protocols §2)
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 
-local JestGlobals = require(ReplicatedStorage:WaitForChild("DevPackages"):WaitForChild("JestGlobals")) :: any
+local JestGlobals = require(game:GetService("ServerStorage"):WaitForChild("DevPackages"):WaitForChild("JestGlobals")) :: any
 local describe, it, expect = JestGlobals.describe, JestGlobals.it, JestGlobals.expect
 
 local ErrorCodes = require(ReplicatedStorage:WaitForChild("ErrorCodes"))

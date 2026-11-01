@@ -41,7 +41,8 @@ No TypeScript (roblox-ts), no plain Lua 5.x and no other languages in `src/`.
 | Rojo | Sync `src/` ↔ Studio via `default.project.json` | 🟡 not installed |
 | luau-lsp / luau-analyze | Type and syntax checks ([[Validation-Loop]]) | 🟡 not installed |
 | selene | Lint | 🟡 not installed |
-| Jest-Lua | Unit tests ([[Testing/TDD-Standards]], [[Decisions/ADR-001-Unit-Test-Framework]]) | 🟡 pending approval |
+| Jest-Lua | Unit tests ([[Testing/TDD-Standards]], [[Decisions/ADR-001-Unit-Test-Framework]]) | ✅ approved (install via Wally pending) |
+| Wally | Package manager for Jest-Lua dev-deps (`wally.toml`) | 🟡 not installed |
 | Rokit | Toolchain manager for the above | 🟡 not installed |
 | Git | Local snapshots ([[Git-Automation]]) | ✅ repo on `main` |
 | Obsidian | Design docs, State, Bases dashboard (`Vault-Dashboard.base`) | ✅ |

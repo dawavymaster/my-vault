@@ -2,7 +2,7 @@
 -- Spec: src/shared/Maid.luau (Testing/TDD-Standards §4: 80% public methods; System/Memory-Management)
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 
-local JestGlobals = require(ReplicatedStorage:WaitForChild("DevPackages"):WaitForChild("JestGlobals")) :: any
+local JestGlobals = require(game:GetService("ServerStorage"):WaitForChild("DevPackages"):WaitForChild("JestGlobals")) :: any
 local describe, it, expect = JestGlobals.describe, JestGlobals.it, JestGlobals.expect
 
 local Maid = require(ReplicatedStorage:WaitForChild("Maid"))

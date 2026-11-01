@@ -27,10 +27,11 @@ A queue of agent work: requested, in progress, blocked, and done.
 - [ ] `T-021` 2026-11-02: Bring ProgressionService persistence up to [[DataStore-Protocol]] (session lock, backoff) (Maid.luau done in T-035) · priority: high · suggested
 
 ## Blocked
-- [ ] `T-039` 2026-11-02: Install Rokit + rojo, luau-lsp, selene; get `globalTypes.d.luau` ([[Validation-Loop#3. Missing Tooling]]) · priority: high · blocked-by: auto-mode denied running downloaded installer; user runs it or adds allow rule
+- [ ] `T-039` 2026-11-02: Install Rokit + rojo, luau-lsp, selene, wally; `wally install`; get `globalTypes.d.luau` ([[Validation-Loop#3. Missing Tooling]]) · priority: high · blocked-by: auto-mode denied running downloaded installer; user runs it or adds allow rule
 
 ## Done
 <!-- Newest first. Keep only the last 20 here; move older items to the Archive -->
+- [x] `T-043` 2026-11-02: [[Decisions/ADR-001-Unit-Test-Framework]] accepted; `wally.toml`, `tests/JestRunner.luau`, `tests/jest.config.luau`; DevPackages → `ServerStorage.DevPackages`; [[Tech-Stack]] + [[TDD-Standards]] updated
 - [x] `T-042` 2026-11-02: `tests/shared/*.spec.luau` (EconomyManager, Maid, ErrorCodes, Logger, Remotes) + `tests/mocks/FakePlayer.luau`; `tests` → `ServerStorage.Tests` in `default.project.json`; not run (Jest-Lua not approved, no Studio)
 - [x] `T-041` 2026-11-02: `src/shared/Remotes.luau` registry; CrewController + ProgressionService use it and [[Error-Handling-Protocols|Logger]] (no bare warn left)
 - [x] `T-040` 2026-11-02: `src/shared/ErrorCodes.luau` + `src/shared/Logger.luau`; codes GEN_000/001, PROG_401/402, AUTH_601 added to [[Error-Handling-Protocols#2. Custom Error Codes]]

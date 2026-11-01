@@ -2,7 +2,7 @@
 -- Spec: src/shared/EconomyManager.luau (Testing/TDD-Standards §4: 100% public methods, every error branch)
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 
-local JestGlobals = require(ReplicatedStorage:WaitForChild("DevPackages"):WaitForChild("JestGlobals")) :: any
+local JestGlobals = require(game:GetService("ServerStorage"):WaitForChild("DevPackages"):WaitForChild("JestGlobals")) :: any
 local describe, it, expect = JestGlobals.describe, JestGlobals.it, JestGlobals.expect
 
 local EconomyManager = require(ReplicatedStorage:WaitForChild("EconomyManager"))

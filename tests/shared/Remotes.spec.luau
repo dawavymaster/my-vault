@@ -2,7 +2,7 @@
 -- Spec: src/shared/Remotes.luau (Testing/TDD-Standards §4; uses a throwaway parent, never ReplicatedStorage.Remotes)
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 
-local JestGlobals = require(ReplicatedStorage:WaitForChild("DevPackages"):WaitForChild("JestGlobals")) :: any
+local JestGlobals = require(game:GetService("ServerStorage"):WaitForChild("DevPackages"):WaitForChild("JestGlobals")) :: any
 local describe, it, expect, beforeEach, afterEach =
 	JestGlobals.describe, JestGlobals.it, JestGlobals.expect, JestGlobals.beforeEach, JestGlobals.afterEach
 

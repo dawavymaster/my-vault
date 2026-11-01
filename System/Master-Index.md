@@ -40,7 +40,7 @@ Read this first to find exact paths ([[CLAUDE#13. Index-First Lookup]]). Update 
 | `State/Long-Term-Memory.md` | Compacted task history |
 | **Decisions** | |
 | `Decisions/ADR-Template.md` | Architecture decision template |
-| `Decisions/ADR-001-Unit-Test-Framework.md` | Jest-Lua proposal |
+| `Decisions/ADR-001-Unit-Test-Framework.md` | Jest-Lua accepted |
 | **Integrations** | |
 | `Integrations/API-Standards.md` | External API rules |
 | **Testing** | |
@@ -54,6 +54,7 @@ Read this first to find exact paths ([[CLAUDE#13. Index-First Lookup]]). Update 
 | `Workflows/Milestone-Retro.md` | Phase close protocol |
 | `Diagrams/Mermaid-Guidelines.md` | Diagram-before-code rule |
 | `default.project.json` | Rojo project tree |
+| `wally.toml` | Jest-Lua dev dependencies |
 | **src** | |
 | `src/shared/EconomyManager.luau` | Currency transaction rules |
 | `src/server/ProgressionService.server.luau` | Island tier progression |
@@ -88,6 +89,8 @@ Read this first to find exact paths ([[CLAUDE#13. Index-First Lookup]]). Update 
 | `tests/shared/Logger.spec.luau` | Logger unit tests |
 | `tests/shared/Remotes.spec.luau` | Remotes unit tests |
 | `tests/mocks/FakePlayer.luau` | Player test double |
+| `tests/JestRunner.luau` | Runs Jest suite |
+| `tests/jest.config.luau` | Jest project config |
 | `.gitignore` | Git exclusion rules |
 | `.gitattributes` | LF line endings |
 | `Workflows/Git-Automation.md` | Auto-commit after validation |

@@ -15,18 +15,18 @@ Unit testing rules for all Luau in `src/`. Enforced by [[CLAUDE#19. Testing Requ
 ## 1. Framework
 | Item | Choice | Status |
 |---|---|---|
-| Test framework | **Jest-Lua** (`jsdotlua/jest-lua`, Roblox's Luau port of Jest) | 🟡 pending approval ([[Decisions/ADR-001-Unit-Test-Framework]]) |
+| Test framework | **Jest-Lua** (`jsdotlua/jest-lua`, Roblox's Luau port of Jest) | ✅ accepted ([[Decisions/ADR-001-Unit-Test-Framework]]) |
 | Runner | Studio via MCP (`execute_luau`) now; `run-in-roblox` / Open Cloud Luau Execution in CI later | 🟡 |
-| Assertions | Jest `expect` matchers only | 🟡 |
+| Assertions | Jest `expect` matchers only | ✅ |
 
-TestEZ is archived and must not be used. Until Jest-Lua is approved, tests are written in its format but not run.
+TestEZ is archived and must not be used. Jest-Lua installs via Wally into `ServerStorage.DevPackages` (never replicated). Running needs Studio FFlag `EnableLoadModule` = true.
 
 ## 2. File Layout
 - Tests live in `tests/`, mirroring `src/`: `src/shared/EconomyManager.luau` → `tests/shared/EconomyManager.spec.luau`.
 - `tests/` maps to `ServerStorage.Tests` (never replicated, never shipped to clients).
 - One `.spec.luau` per module; file starts with `--!strict`.
 - Structure: `describe("<Module>")` → `describe("<method>")` → `it("<expected behaviour>")`.
-- Specs import globals from `ReplicatedStorage.DevPackages.JestGlobals` (Wally dev-dependency path, assumed until [[Decisions/ADR-001-Unit-Test-Framework]] is accepted). Move the path if the install lands elsewhere.
+- Specs import globals from `ServerStorage.DevPackages.JestGlobals`. Run the suite with `tests/JestRunner.luau` (Studio MCP `execute_luau`: `require(game.ServerStorage.Tests.JestRunner)()`).
 - Module-global state (e.g. `EconomyManager` material registry) uses `Spec_`-prefixed ids so specs never collide with real data.
 
 ## 3. TDD Cycle
