@@ -26,6 +26,8 @@ TestEZ is archived and must not be used. Until Jest-Lua is approved, tests are w
 - `tests/` maps to `ServerStorage.Tests` (never replicated, never shipped to clients).
 - One `.spec.luau` per module; file starts with `--!strict`.
 - Structure: `describe("<Module>")` → `describe("<method>")` → `it("<expected behaviour>")`.
+- Specs import globals from `ReplicatedStorage.DevPackages.JestGlobals` (Wally dev-dependency path, assumed until [[Decisions/ADR-001-Unit-Test-Framework]] is accepted). Move the path if the install lands elsewhere.
+- Module-global state (e.g. `EconomyManager` material registry) uses `Spec_`-prefixed ids so specs never collide with real data.
 
 ## 3. TDD Cycle
 1. **Red:** write a failing test for the next behaviour.

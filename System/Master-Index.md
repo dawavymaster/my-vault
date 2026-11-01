@@ -81,6 +81,13 @@ Read this first to find exact paths ([[CLAUDE#13. Index-First Lookup]]). Update 
 | `src/shared/ErrorCodes.luau` | Error codes, Result type |
 | `src/shared/Logger.luau` | Structured JSON logging |
 | `src/shared/Remotes.luau` | Remote name registry |
+| **tests** | |
+| `tests/shared/EconomyManager.spec.luau` | EconomyManager unit tests |
+| `tests/shared/Maid.spec.luau` | Maid unit tests |
+| `tests/shared/ErrorCodes.spec.luau` | ErrorCodes unit tests |
+| `tests/shared/Logger.spec.luau` | Logger unit tests |
+| `tests/shared/Remotes.spec.luau` | Remotes unit tests |
+| `tests/mocks/FakePlayer.luau` | Player test double |
 | `.gitignore` | Git exclusion rules |
 | `.gitattributes` | LF line endings |
 | `Workflows/Git-Automation.md` | Auto-commit after validation |
