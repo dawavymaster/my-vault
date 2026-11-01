@@ -49,6 +49,11 @@ Examples:
 | `DATA_202` | CRITICAL | no | Session lock conflict |
 | `ECO_301` | WARN | no | Insufficient funds |
 | `HTTP_501` | ERROR | yes | External API 5xx / timeout |
+| `GEN_000` | ERROR | no | Unknown error (fallback; auto-applied to WARN+ logs without a code) |
+| `GEN_001` | ERROR | no | Invalid internal argument |
+| `PROG_401` | WARN | no | Tier requirements not met |
+| `PROG_402` | WARN | no | Already at maximum tier |
+| `AUTH_601` | WARN | no | Permission denied |
 
 - Codes are never reused or renumbered; deprecated codes stay listed.
 - Adding a code: add it to `ErrorCodes.luau` and this table in the same task.

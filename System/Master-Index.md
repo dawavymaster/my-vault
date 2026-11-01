@@ -78,6 +78,10 @@ Read this first to find exact paths ([[CLAUDE#13. Index-First Lookup]]). Update 
 | `Templates/Luau-Service-Boilerplate.luau` | Server Service template |
 | `Templates/Luau-Controller-Boilerplate.luau` | Client Controller template |
 | `src/shared/Maid.luau` | Cleanup task container |
+| `src/shared/ErrorCodes.luau` | Error codes, Result type |
+| `src/shared/Logger.luau` | Structured JSON logging |
+| `.gitignore` | Git exclusion rules |
+| `.gitattributes` | LF line endings |
 | `Workflows/Git-Automation.md` | Auto-commit after validation |
 | **GDD** | |
 | `GDD/Core-Loop.md` | GDD hub note |
