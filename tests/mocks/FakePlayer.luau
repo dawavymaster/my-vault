@@ -9,10 +9,12 @@ export type FakePlayer = {
 	UserId: number,
 	Name: string,
 	DisplayName: string,
-	Parent: Instance?,
+	Parent: any, -- set to the fake players container to mean "in game"
 	_attributes: { [string]: any },
+	kickedWith: string?,
 	SetAttribute: (self: FakePlayer, name: string, value: any) -> (),
 	GetAttribute: (self: FakePlayer, name: string) -> any,
+	Kick: (self: FakePlayer, message: string?) -> (),
 }
 
 local FakePlayer = {}
@@ -25,6 +27,11 @@ function FakePlayer.new(userId: number, name: string?): FakePlayer
 		DisplayName = playerName,
 		Parent = nil,
 		_attributes = {},
+		kickedWith = nil,
+		Kick = function(self: FakePlayer, message: string?)
+			self.kickedWith = message or ""
+			self.Parent = nil
+		end,
 		SetAttribute = function(self: FakePlayer, key: string, value: any)
 			self._attributes[key] = value
 		end,

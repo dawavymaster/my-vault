@@ -57,8 +57,10 @@ Read this first to find exact paths ([[CLAUDE#13. Index-First Lookup]]). Update 
 | `wally.toml` | Jest-Lua dev dependencies |
 | **src** | |
 | `src/shared/EconomyManager.luau` | Currency transaction rules |
-| `src/server/ProgressionService.server.luau` | Island tier progression |
-| `src/client/CrewController.client.luau` | Crew invite UI |
+| `src/server/Runtime.server.luau` | Server Service bootstrap |
+| `src/server/Services/ProgressionService.luau` | Island tier progression |
+| `src/client/Runtime.client.luau` | Client Controller bootstrap |
+| `src/client/Controllers/CrewController.luau` | Crew invite UI |
 | **Assets** | |
 | `Assets/Naming-Conventions.md` | Asset naming rules |
 | `Assets/Instance-Hierarchy.md` | Model grouping/rigging |
@@ -89,6 +91,9 @@ Read this first to find exact paths ([[CLAUDE#13. Index-First Lookup]]). Update 
 | `tests/shared/Logger.spec.luau` | Logger unit tests |
 | `tests/shared/Remotes.spec.luau` | Remotes unit tests |
 | `tests/mocks/FakePlayer.luau` | Player test double |
+| `tests/mocks/FakeDataStore.luau` | DataStore test double |
+| `tests/server/Services/ProgressionService.spec.luau` | ProgressionService unit tests |
+| `tests/client/Controllers/CrewController.spec.luau` | CrewController logic tests |
 | `tests/JestRunner.luau` | Runs Jest suite |
 | `tests/jest.config.luau` | Jest project config |
 | `.gitignore` | Git exclusion rules |

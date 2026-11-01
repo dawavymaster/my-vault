@@ -66,7 +66,7 @@ type Envelope = {           -- 🟡 per DataStore-Protocol (session lock); curre
 	lock: { jobId: string, time: number }?,
 	data: Profile,
 }
-type Profile = {            -- ✅ current (src/server/ProgressionService.server.luau)
+type Profile = {            -- ✅ current (src/server/Services/ProgressionService.luau)
 	version: number,        -- schema version, currently 1
 	islandTier: number,     -- 1–5, Island-Tiers
 	playerLevel: number,    -- ≥ 1, Player-Level
