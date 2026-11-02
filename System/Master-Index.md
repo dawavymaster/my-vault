@@ -64,6 +64,7 @@ Read this first to find exact paths ([[CLAUDE#13. Index-First Lookup]]). Update 
 | `wally.toml` | Jest-Lua dev dependencies |
 | `rokit.toml` | Pinned CLI toolchain |
 | `selene.toml` | Lint config |
+| `luau-strict.yml` | Selene std; bans wait/spawn/delay |
 | **src** | |
 | `src/shared/EconomyManager.luau` | Currency transaction rules |
 | `src/server/Runtime.server.luau` | Server Service bootstrap |

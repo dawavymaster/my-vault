@@ -1,0 +1,26 @@
+# Selene std: Roblox plus the bans in CLAUDE.md §2 (task library over legacy scheduler globals).
+base: roblox
+globals:
+  wait:
+    args:
+      - type: number
+        required: false
+    deprecated:
+      message: "banned by CLAUDE.md §2; use task.wait"
+      replace:
+        - "task.wait(%...)"
+  spawn:
+    args:
+      - type: function
+    deprecated:
+      message: "banned by CLAUDE.md §2; use task.spawn"
+      replace:
+        - "task.spawn(%...)"
+  delay:
+    args:
+      - type: number
+      - type: function
+    deprecated:
+      message: "banned by CLAUDE.md §2; use task.delay"
+      replace:
+        - "task.delay(%...)"

@@ -28,8 +28,8 @@ A short snapshot of **what the agent is doing right now**: current task, files i
 | **Active task** | — (idle) |
 | **Backlog item** | Last closed: `T-039` |
 | **Files in play** | — |
-| **Last command** | Added `System/tools/vault.js` (BM25 one-call search, ≤6 batched queries, `--section`); wired into CLAUDE.md §13 |
-| **Last result** | pass: 1,433 notes, ~1.3 s, ~460 tok/query; correct top hits on 5 test queries |
+| **Last command** | Selene std `luau-strict.yml` (base roblox) flags `wait`/`spawn`/`delay` per CLAUDE.md §2 |
+| **Last result** | pass: legacy calls flagged via hook; `selene src tests` 0 warnings |
 | **Next step** | Open Studio + Rojo serve + EnableLoadModule → run Jest suite; then ADR-002 for T-021 |
 
 ### Decisions This Task
