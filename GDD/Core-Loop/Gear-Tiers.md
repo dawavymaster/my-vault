@@ -13,7 +13,7 @@ tags:
 
 | Gear Tier | Name | Item Power | Material required | Station required | Zone source |
 |---|---|---|---|---|---|
-| I | Scrapforged | 100 | Rustplate | Workbench (Island T1) | Shallows |
+| I | Scrapforged | 100 | Rustplate | Workbench (Island T1) | [[Expedition-Session-Loop\|Shallows]] |
 | II | Tempered | 130 | Stormglass | Forge (Island T2) | Shallows / Midstorm |
 | III | Aether-bound | 170 | Aethersteel | Aether Lathe (Island T3) | Midstorm |
 | IV | Relic-touched | 220 | Warden Alloy | Relic Foundry (Island T4) | Eye Wall |
@@ -37,4 +37,5 @@ tags:
 ## Related
 - Bridges: [[DataStore-Protocol]]
 - Parent: [[Multi-Tier-Progression]]
+- Pacing: [[Progression-Pacing-Targets]]
 - Hub: [[GDD/Core-Loop]]

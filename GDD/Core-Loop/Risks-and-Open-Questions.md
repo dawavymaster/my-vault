@@ -13,7 +13,7 @@ tags:
 
 | # | Risk / question | Impact | Mitigation / next step |
 |---|---|---|---|
-| 1 | Losing haul on a wipe may feel too punishing for younger players | High | Playtest wipe insurance at 20% vs 40%; add "Easy Storm" setting for Shallows |
+| 1 | Losing haul on a wipe may feel too punishing for younger players | High | Playtest wipe insurance at 20% vs 40%; add "Easy Storm" setting for [[Expedition-Session-Loop\|Shallows]] |
 | 2 | Solo vs. co-op balance | High | Telemetry on solo extraction rate; tune companion drone |
 | 3 | Economy inflation after 3+ months | Medium | Endless decor sinks; seasonal material rotation |
 | 4 | Market is open to manipulation | Medium | Price bands, tax, monitoring; can launch with NPC-only trade and open the market later |

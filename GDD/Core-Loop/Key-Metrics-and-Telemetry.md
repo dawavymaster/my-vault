@@ -16,7 +16,7 @@ tags:
 | D1 / D7 / D30 retention | 40% / 18% / 8% | Benchmarks for a free-to-play co-op title; adjust per platform |
 | Avg session length | 35–50 min | ~2–3 expeditions |
 | Expeditions per session | 2–3 | |
-| Extraction success rate | 65–75% | By depth: Shallows 85%, Midstorm 65%, Eye Wall 45% |
+| Extraction success rate | 65–75% | By depth: [[Expedition-Session-Loop\|Shallows]] 85%, Midstorm 65%, Eye Wall 45% |
 | Share of expeditions played in crews of 2+ | > 55% | Health of Pillar 2 |
 | Matchmaking time | < 45 s median | |
 | Quit rate mid-expedition | < 8% | |

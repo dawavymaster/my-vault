@@ -11,7 +11,7 @@ tags:
 ---
 
 # Error Handling Protocols
-Strict rules for exceptions, error codes and logs in all Luau. Enforced by [[CLAUDE#20. Error Handling]].
+Strict rules for exceptions, error codes and logs in all Luau. Enforced by [[System/Engineering-Rules#20. Error Handling]].
 
 ## 1. Exception Handling Rules
 1. **Wrap every yielding or external call** in `pcall`/`xpcall`: DataStore, MemoryStore, HttpService ([[Integrations/API-Standards]]), MarketplaceService, `require` of optional modules, and player-supplied data parsing.

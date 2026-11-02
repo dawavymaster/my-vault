@@ -3,7 +3,10 @@ filters:
     - file.ext == "md"
     - '!file.inFolder("Archive")'
     - '!file.inFolder("Templates")'
+    - '!file.inFolder("graphify-out")'
 properties:
+  implemented_by:
+    displayName: Implemented By
   file.name:
     displayName: Note
   file.folder:
@@ -51,6 +54,32 @@ views:
       - file.name
       - status
       - tags
+  - type: table
+    name: Unbuilt Mechanics
+    filters:
+      and:
+        - file.inFolder("GDD")
+        - '!file.hasProperty("implemented_by")'
+    order:
+      - file.name
+      - status
+      - tags
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Built Mechanics
+    filters:
+      and:
+        - file.inFolder("GDD")
+        - file.hasProperty("implemented_by")
+    groupBy:
+      property: implemented_by
+      direction: ASC
+    order:
+      - file.name
+      - implemented_by
+      - status
   - type: table
     name: Agent System
     filters:

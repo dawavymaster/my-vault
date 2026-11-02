@@ -17,7 +17,7 @@ tags:
 | Teammate quitting mid-run | Quitter keeps only banked haul + 50% XP; remaining crew gets a scaling adjustment and a reconnect window of 120 s |
 | Repeated quitting | Rising matchmaking cooldown (5 → 15 → 30 min) |
 | AFK in expedition | 90 s inactivity → warning → auto-return; no rewards |
-| Trolling (blocking skiff, wasting consumables) | Vote-kick (3 of 4) during Prep or Shallows only; reports with replay snippets |
+| Trolling (blocking skiff, wasting consumables) | Vote-kick (3 of 4) during Prep or [[Expedition-Session-Loop\|Shallows]] only; reports with replay snippets |
 | Toxic chat | Platform-compliant text filtering; quick-chat default for under-13 accounts; mute/block always available |
 | Cheating / exploits | **Server-authoritative** movement checks, loot rolls and inventory; anomaly detection on the economy (see [[Economy-Telemetry-and-Levers]]) |
 | Real-money trading / bots | Market price bands, account age gate, trade limits, bind-on-craft gear |

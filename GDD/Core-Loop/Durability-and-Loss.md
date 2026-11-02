@@ -13,12 +13,12 @@ tags:
 
 | Event | Durability loss |
 |---|---|
-| Per expedition (Shallows / Midstorm / Eye Wall) | 3% / 6% / 10% |
+| Per expedition ([[Expedition-Session-Loop\|Shallows]] / Midstorm / Eye Wall) | 3% / 6% / 10% |
 | Downed | 5% |
 | Crew wipe | 25% |
 | 0% durability | Item works at 50% effectiveness until repaired (it never breaks permanently) |
 
-Repair cost = `ItemPower × 2 × missing_durability%` Scrap. This is a steady, predictable sink tied to how risky the player chooses to be.
+Repair cost = `ItemPower × 2 × missing_durability%` [[Currencies-and-Resources|Scrap]]. This is a steady, predictable sink tied to how risky the player chooses to be.
 
 ---
 

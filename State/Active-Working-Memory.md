@@ -28,8 +28,8 @@ A short snapshot of **what the agent is doing right now**: current task, files i
 | **Active task** | — (idle) |
 | **Backlog item** | Last closed: `T-039` |
 | **Files in play** | — |
-| **Last command** | rokit add tools; wally install; luau-lsp analyze; selene |
-| **Last result** | validation: pass (sourcemap, luau-lsp strict, selene); Jest not run (Studio closed) |
+| **Last command** | Imported LihFolk V2 notes into `References/LihFolk/` (asset pack left on D:) |
+| **Last result** | pass: 1,333 notes copied, frontmatter added, links intact; excluded from graphify |
 | **Next step** | Open Studio + Rojo serve + EnableLoadModule → run Jest suite; then ADR-002 for T-021 |
 
 ### Decisions This Task

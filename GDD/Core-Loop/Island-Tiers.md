@@ -3,6 +3,8 @@ title: "Core Loop — 4.4 T4 — Island Tiers (shared crew base)"
 created: 2026-11-02
 type: design
 status: draft
+implemented_by:
+  - src/server/Services/ProgressionService.luau
 tags:
   - gdd
   - game-design
@@ -16,7 +18,7 @@ The island is the **visible** progression (Pillar 3). Each crew can share one **
 | Island Tier | Requirements | Unlocks | Visual change |
 |---|---|---|---|
 | T1 Outpost | Tutorial | Workbench, 1 storage crate, dock | Tents, a single dock |
-| T2 Homestead | 5k Scrap + 200 Stormglass + Player Lv 8 | Forge, Refinery (passive), 2nd dock | Wooden structures, windmill |
+| T2 Homestead | 5k [[Currencies-and-Resources\|Scrap]] + 200 Stormglass + Player Lv 8 | Forge, Refinery (passive), 2nd dock | Wooden structures, windmill |
 | T3 Village | 25k Scrap + 300 Aethersteel + Rep 3 | Aether Lathe, Market Stall, crew trophy hall | Stone buildings, lanterns |
 | T4 Citadel | 90k Scrap + 150 Warden Alloy + Rep 5 | Relic Foundry, Skyport (fast-travel), garden | Towers, banners |
 | T5 Stormspire | 250k Scrap + 50 Eye Shards + Rep 7 | Storm Crucible, Squall Lightning Rod (weekly bonus) | Floating spire, storm aura |
@@ -27,4 +29,5 @@ The island is the **visible** progression (Pillar 3). Each crew can share one **
 
 ## Related
 - Parent: [[Multi-Tier-Progression]]
+- Pacing: [[Progression-Pacing-Targets]]
 - Hub: [[GDD/Core-Loop]]

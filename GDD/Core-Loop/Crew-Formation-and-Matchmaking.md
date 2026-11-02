@@ -3,6 +3,8 @@ title: "Core Loop — 6.2 Crew Formation & Matchmaking"
 created: 2026-11-02
 type: design
 status: draft
+implemented_by:
+  - src/client/Controllers/CrewController.luau
 tags:
   - gdd
   - game-design
@@ -28,7 +30,7 @@ flowchart LR
 | Region / ping | Hard limit: < 120 ms, widening to 180 ms after 60 s |
 | Gear Score | Within ±30 of the contract's recommended value; widens after 45 s |
 | Depth access | All members must have unlocked the chosen depth |
-| Backfill | Crews can enable "open slot" so players can join an expedition in progress, but only during the Shallows phase |
+| Backfill | Crews can enable "open slot" so players can join an expedition in progress, but only during the [[Expedition-Session-Loop\|Shallows]] phase |
 | Age-appropriate settings | Respect platform chat/age restrictions; voice opt-in only |
 
 ---

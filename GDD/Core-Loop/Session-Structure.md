@@ -13,7 +13,7 @@ tags:
 
 | Space | Players | Purpose | Instancing |
 |---|---|---|---|
-| **Personal / Crew Island** | 1–8 (owner + visitors) | Build, craft, plan, show off | Private instance, invite-only or friends |
+| **Personal / [[Island-Tiers\|Crew Island]]** | 1–8 (owner + visitors) | Build, craft, plan, show off | Private instance, invite-only or friends |
 | **Hub: The Anchorage** | Up to 24 | Social space, market, contracts, matchmaking | Shared public servers |
 | **Expedition** | 1–4 (one crew) | Core gameplay | Private per crew |
 | **Warden Hunt (endgame)** | 2 crews (up to 8) | Co-op raid against a giant Warden | Matchmade |

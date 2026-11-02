@@ -13,15 +13,15 @@ tags:
 
 | Milestone | Target playtime |
 |---|---|
-| Island T2 | 2–3 h |
-| First Tier II gear piece | 3 h |
-| Midstorm unlocked | 5–7 h |
-| Island T3 | 12–15 h |
-| Eye Wall unlocked | 25–35 h |
-| Full Tier IV kit | 60–80 h |
-| Island T5 | 120–150 h |
-| First Tier V item | 100+ h |
-| Level 50 | ~180 h |
+| [[Island-Tiers\|Island T2]] | 2–3 h |
+| First [[Gear-Tiers\|Tier II gear]] piece | 3 h |
+| Midstorm unlocked ([[Reputation-and-Zones\|Rep 2]] + [[Player-Level\|Level 10]]) | 5–7 h |
+| [[Island-Tiers\|Island T3]] | 12–15 h |
+| Eye Wall unlocked ([[Reputation-and-Zones\|Rep 4]] + [[Player-Level\|Level 30]]) | 25–35 h |
+| Full [[Gear-Tiers\|Tier IV]] kit | 60–80 h |
+| [[Island-Tiers\|Island T5]] | 120–150 h |
+| First [[Gear-Tiers\|Tier V]] item | 100+ h |
+| [[Player-Level\|Level 50]] | ~180 h |
 
 ---
 

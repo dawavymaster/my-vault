@@ -1,0 +1,82 @@
+/* Vault colours: file explorer folders match the graph view colour groups. */
+.nav-file-title[data-path="CLAUDE.md"] { color: #FF4D4D; font-weight: 600; }
+.nav-folder-title[data-path="GDD"] { color: #F2B134; font-weight: 600; }
+.nav-folder-title[data-path="GDD"] .nav-folder-collapse-indicator { color: #F2B134; }
+.nav-folder-title[data-path^="GDD/"], .nav-file-title[data-path^="GDD/"] { border-left: 2px solid #F2B13488; }
+.nav-folder-title[data-path^="GDD/"] { color: #F2B134; }
+.nav-folder-title[data-path="Lore"] { color: #A06CD5; font-weight: 600; }
+.nav-folder-title[data-path="Lore"] .nav-folder-collapse-indicator { color: #A06CD5; }
+.nav-folder-title[data-path^="Lore/"], .nav-file-title[data-path^="Lore/"] { border-left: 2px solid #A06CD588; }
+.nav-folder-title[data-path^="Lore/"] { color: #A06CD5; }
+.nav-folder-title[data-path="System"] { color: #3D8BFD; font-weight: 600; }
+.nav-folder-title[data-path="System"] .nav-folder-collapse-indicator { color: #3D8BFD; }
+.nav-folder-title[data-path^="System/"], .nav-file-title[data-path^="System/"] { border-left: 2px solid #3D8BFD88; }
+.nav-folder-title[data-path^="System/"] { color: #3D8BFD; }
+.nav-folder-title[data-path="State"] { color: #20C997; font-weight: 600; }
+.nav-folder-title[data-path="State"] .nav-folder-collapse-indicator { color: #20C997; }
+.nav-folder-title[data-path^="State/"], .nav-file-title[data-path^="State/"] { border-left: 2px solid #20C99788; }
+.nav-folder-title[data-path^="State/"] { color: #20C997; }
+.nav-folder-title[data-path="Workflows"] { color: #20C997; font-weight: 600; }
+.nav-folder-title[data-path="Workflows"] .nav-folder-collapse-indicator { color: #20C997; }
+.nav-folder-title[data-path^="Workflows/"], .nav-file-title[data-path^="Workflows/"] { border-left: 2px solid #20C99788; }
+.nav-folder-title[data-path^="Workflows/"] { color: #20C997; }
+.nav-folder-title[data-path="QA"] { color: #20C997; font-weight: 600; }
+.nav-folder-title[data-path="QA"] .nav-folder-collapse-indicator { color: #20C997; }
+.nav-folder-title[data-path^="QA/"], .nav-file-title[data-path^="QA/"] { border-left: 2px solid #20C99788; }
+.nav-folder-title[data-path^="QA/"] { color: #20C997; }
+.nav-folder-title[data-path="Decisions"] { color: #FD7E14; font-weight: 600; }
+.nav-folder-title[data-path="Decisions"] .nav-folder-collapse-indicator { color: #FD7E14; }
+.nav-folder-title[data-path^="Decisions/"], .nav-file-title[data-path^="Decisions/"] { border-left: 2px solid #FD7E1488; }
+.nav-folder-title[data-path^="Decisions/"] { color: #FD7E14; }
+.nav-folder-title[data-path="Testing"] { color: #FD7E14; font-weight: 600; }
+.nav-folder-title[data-path="Testing"] .nav-folder-collapse-indicator { color: #FD7E14; }
+.nav-folder-title[data-path^="Testing/"], .nav-file-title[data-path^="Testing/"] { border-left: 2px solid #FD7E1488; }
+.nav-folder-title[data-path^="Testing/"] { color: #FD7E14; }
+.nav-folder-title[data-path="Deployment"] { color: #FD7E14; font-weight: 600; }
+.nav-folder-title[data-path="Deployment"] .nav-folder-collapse-indicator { color: #FD7E14; }
+.nav-folder-title[data-path^="Deployment/"], .nav-file-title[data-path^="Deployment/"] { border-left: 2px solid #FD7E1488; }
+.nav-folder-title[data-path^="Deployment/"] { color: #FD7E14; }
+.nav-folder-title[data-path="Integrations"] { color: #FD7E14; font-weight: 600; }
+.nav-folder-title[data-path="Integrations"] .nav-folder-collapse-indicator { color: #FD7E14; }
+.nav-folder-title[data-path^="Integrations/"], .nav-file-title[data-path^="Integrations/"] { border-left: 2px solid #FD7E1488; }
+.nav-folder-title[data-path^="Integrations/"] { color: #FD7E14; }
+.nav-folder-title[data-path="Assets"] { color: #6C9A8B; font-weight: 600; }
+.nav-folder-title[data-path="Assets"] .nav-folder-collapse-indicator { color: #6C9A8B; }
+.nav-folder-title[data-path^="Assets/"], .nav-file-title[data-path^="Assets/"] { border-left: 2px solid #6C9A8B88; }
+.nav-folder-title[data-path^="Assets/"] { color: #6C9A8B; }
+.nav-folder-title[data-path="References"] { color: #6C9A8B; font-weight: 600; }
+.nav-folder-title[data-path="References"] .nav-folder-collapse-indicator { color: #6C9A8B; }
+.nav-folder-title[data-path^="References/"], .nav-file-title[data-path^="References/"] { border-left: 2px solid #6C9A8B88; }
+.nav-folder-title[data-path^="References/"] { color: #6C9A8B; }
+.nav-folder-title[data-path="Templates"] { color: #6C9A8B; font-weight: 600; }
+.nav-folder-title[data-path="Templates"] .nav-folder-collapse-indicator { color: #6C9A8B; }
+.nav-folder-title[data-path^="Templates/"], .nav-file-title[data-path^="Templates/"] { border-left: 2px solid #6C9A8B88; }
+.nav-folder-title[data-path^="Templates/"] { color: #6C9A8B; }
+.nav-folder-title[data-path="Diagrams"] { color: #6C9A8B; font-weight: 600; }
+.nav-folder-title[data-path="Diagrams"] .nav-folder-collapse-indicator { color: #6C9A8B; }
+.nav-folder-title[data-path^="Diagrams/"], .nav-file-title[data-path^="Diagrams/"] { border-left: 2px solid #6C9A8B88; }
+.nav-folder-title[data-path^="Diagrams/"] { color: #6C9A8B; }
+.nav-folder-title[data-path="Macros"] { color: #6C9A8B; font-weight: 600; }
+.nav-folder-title[data-path="Macros"] .nav-folder-collapse-indicator { color: #6C9A8B; }
+.nav-folder-title[data-path^="Macros/"], .nav-file-title[data-path^="Macros/"] { border-left: 2px solid #6C9A8B88; }
+.nav-folder-title[data-path^="Macros/"] { color: #6C9A8B; }
+.nav-folder-title[data-path="copilot"] { color: #8A8A8A; font-weight: 600; }
+.nav-folder-title[data-path="copilot"] .nav-folder-collapse-indicator { color: #8A8A8A; }
+.nav-folder-title[data-path^="copilot/"], .nav-file-title[data-path^="copilot/"] { border-left: 2px solid #8A8A8A88; }
+.nav-folder-title[data-path^="copilot/"] { color: #8A8A8A; }
+.nav-folder-title[data-path="DevPackages"] { color: #8A8A8A; font-weight: 600; }
+.nav-folder-title[data-path="DevPackages"] .nav-folder-collapse-indicator { color: #8A8A8A; }
+.nav-folder-title[data-path^="DevPackages/"], .nav-file-title[data-path^="DevPackages/"] { border-left: 2px solid #8A8A8A88; }
+.nav-folder-title[data-path^="DevPackages/"] { color: #8A8A8A; }
+.nav-folder-title[data-path="graphify-out"] { color: #9ECAE1; font-weight: 600; }
+.nav-folder-title[data-path="graphify-out"] .nav-folder-collapse-indicator { color: #9ECAE1; }
+.nav-folder-title[data-path^="graphify-out/"], .nav-file-title[data-path^="graphify-out/"] { border-left: 2px solid #9ECAE188; }
+.nav-folder-title[data-path^="graphify-out/"] { color: #9ECAE1; }
+.nav-folder-title[data-path="src"] { color: #E8590C; font-weight: 600; }
+.nav-folder-title[data-path="src"] .nav-folder-collapse-indicator { color: #E8590C; }
+.nav-folder-title[data-path^="src/"], .nav-file-title[data-path^="src/"] { border-left: 2px solid #E8590C88; }
+.nav-folder-title[data-path^="src/"] { color: #E8590C; }
+.nav-folder-title[data-path="tests"] { color: #E8590C; font-weight: 600; }
+.nav-folder-title[data-path="tests"] .nav-folder-collapse-indicator { color: #E8590C; }
+.nav-folder-title[data-path^="tests/"], .nav-file-title[data-path^="tests/"] { border-left: 2px solid #E8590C88; }
+.nav-folder-title[data-path^="tests/"] { color: #E8590C; }

@@ -3,6 +3,8 @@ title: "Core Loop — 6.4 Crew Roles"
 created: 2026-11-02
 type: design
 status: draft
+implemented_by:
+  - src/client/Controllers/CrewController.luau
 tags:
   - gdd
   - game-design

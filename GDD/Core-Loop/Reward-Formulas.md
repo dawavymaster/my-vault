@@ -11,7 +11,7 @@ tags:
 
 # 5.3 Reward Formulas
 
-**Expedition Scrap reward:**
+**Expedition [[Currencies-and-Resources|Scrap]] reward:**
 ```
 Scrap = Σ(node_value) × DepthMult × CrewBonus × ExtractBonus
 DepthMult    = {Shallows 1.0, Midstorm 1.8, Eye Wall 3.0}
@@ -19,7 +19,7 @@ CrewBonus    = 1 + 0.08 × (crew_size − 1)        # 4-player = 1.24
 ExtractBonus = 1.10 if clean extraction else 1.0
 ```
 
-**Per-player loot is instanced:** each player sees their own drops from shared nodes (no loot stealing). Materials have a **personal + crew pool** split:
+**Per-player loot is instanced:** each player sees their own drops from shared nodes (no loot stealing). [[Currencies-and-Resources|Materials]] have a **personal + crew pool** split:
 - 70% personal (goes to whoever harvested it)
 - 30% crew pool (split evenly at debrief), so support roles still earn
 

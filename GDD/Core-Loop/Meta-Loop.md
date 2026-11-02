@@ -13,9 +13,9 @@ tags:
 
 | Activity | Input | Output | Cadence |
 |---|---|---|---|
-| **Island building** | Materials + Scrap | New stations, cosmetic decor, passive production | Every session |
+| **Island building** | [[Currencies-and-Resources\|Materials]] + [[Currencies-and-Resources\|Scrap]] | New stations, cosmetic decor, passive production | Every session |
 | **Crafting & upgrading gear** | Materials + blueprints | Higher-tier tools, weapons, skiff parts | Every 1–3 sessions |
-| **Contracts board** | Expedition objectives | Currency, Reputation, blueprint fragments | Daily (3) / weekly (5) |
+| **Contracts board** | Expedition objectives | Currency, [[Reputation-and-Zones\|Reputation]], blueprint fragments | Daily (3) / weekly (5) |
 | **Zone unlocks** | Reputation thresholds | New biomes with new materials and enemies | Every 1–2 weeks of play |
 | **Season track** | Season XP | Cosmetics, titles, convenience items | 8-week seasons |
 | **Mastery** | Use of specific tools/roles | Cosmetic variants, small perks | Long-term |

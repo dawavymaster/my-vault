@@ -15,7 +15,7 @@ Reputation is earned per **faction** (each faction is tied to a biome) through c
 
 | Rep Rank | Rep needed (cumulative) | Unlock |
 |---|---|---|
-| 1 | 0 | Biome Shallows |
+| 1 | 0 | Biome [[Expedition-Session-Loop\|Shallows]] |
 | 2 | 1,000 | Biome Midstorm |
 | 3 | 3,500 | Faction blueprints (Tier II–III) |
 | 4 | 8,000 | Biome Eye Wall |
@@ -35,4 +35,5 @@ Reputation is earned per **faction** (each faction is tied to a biome) through c
 
 ## Related
 - Parent: [[Multi-Tier-Progression]]
+- Pacing: [[Progression-Pacing-Targets]]
 - Hub: [[GDD/Core-Loop]]

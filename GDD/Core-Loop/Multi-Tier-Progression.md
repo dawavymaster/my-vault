@@ -3,6 +3,8 @@ title: "Core Loop — 4. Multi-Tier Progression"
 created: 2026-11-02
 type: design
 status: draft
+implemented_by:
+  - src/server/Services/ProgressionService.luau
 tags:
   - gdd
   - game-design
@@ -19,7 +21,7 @@ Progression runs on **six layers** at different speeds. Fast layers keep players
 | T2 | **Player Level** | Hours | Overall experience | Never | Low (unlocks options, not stats) |
 | T3 | **Gear Tiers** | Days | Tools, weapons, skiff parts | Never (can be salvaged back) | **Main power axis** |
 | T4 | **Island Tiers** | Days–weeks | Base growth, shared by the crew | Never | Medium (crafting access, passives) |
-| T5 | **Reputation & Zones** | Weeks | Access to harder content | Never | Gate (not stats) |
+| T5 | **[[Reputation-and-Zones\|Reputation & Zones]]** | Weeks | Access to harder content | Never | Gate (not stats) |
 | T6 | **Mastery & Prestige** | Months | Long-term expertise | Optional prestige | Cosmetic + tiny perks |
 | ∞ | **Season Track** | 8 weeks | Seasonal engagement | Each season | Cosmetic / convenience only |
 

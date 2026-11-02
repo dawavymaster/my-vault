@@ -10,7 +10,7 @@ tags:
 ---
 
 # Milestone Retro
-Protocol to close a phase when a major feature set is completed. Triggered by the user ("run milestone retro") or proposed by the agent when every backlog item of a milestone is done; the agent asks before starting ([[CLAUDE#24. Milestone Retro]]).
+Protocol to close a phase when a major feature set is completed. Triggered by the user ("run milestone retro") or proposed by the agent when every backlog item of a milestone is done; the agent asks before starting ([[System/Engineering-Rules#24. Milestone Retro]]).
 
 ## 1. Trigger Check
 - All tasks tagged with the milestone in [[State/Task-Backlog]] are **Done** or explicitly deferred.

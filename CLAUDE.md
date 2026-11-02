@@ -12,7 +12,9 @@ tags:
 # CLAUDE.md
 
 > [!important] Startup Protocol
-> **MANDATORY STARTUP SEQUENCE:** Before addressing any user prompt, executing any command, or writing any code, you MUST autonomously read `System/Master-Index.md` and `State/Active-Working-Memory.md` to load current context. Do not proceed with the user request until these system files have been read into memory.
+> **MANDATORY STARTUP SEQUENCE:** Before addressing any user prompt, executing any command, or writing any code, you MUST read only the `## Current State` section of `State/Active-Working-Memory.md` to load current context. Do not read `System/Master-Index.md` at startup; load it only when a task first needs a file path lookup (§13).
+>
+> **Read-only exception:** One-off lookups that change nothing (e.g. "what does X say?", "where is Y?") skip this sequence, §6 and §13's index-first step. Answer them with a single targeted Grep, and Read only the matched lines if more context is needed. Run the full startup sequence before any task that changes files.
 
 Strict rules for working in this vault. Follow them on every task.
 
@@ -139,39 +141,22 @@ When modifying **existing** Luau scripts (`src/**/*.luau`):
 - Any change to a DataStore or MemoryStore shape updates [[System/Tech-Stack#5. Data Schemas]] **before** the code changes, with a `version` bump and migration.
 - Input code must work on every platform listed there (keyboard, touch and gamepad).
 
-## 17. Architecture Decision Records
-- **Log every major architectural shift** in `/Decisions` as an ADR, copied from [[Decisions/ADR-Template]] to `Decisions/ADR-NNN-Short-Title.md` (next free number).
-- Major = a new or removed framework, library or integration; a change to the Service/Controller structure, networking or remote model; a DataStore/MemoryStore schema change; a new target platform; or replacing an approved standard.
-- Write the ADR (`adr_status: proposed`) **before** the change and get the user's approval; set `accepted` once agreed. Never edit an accepted ADR's decision; write a new one that `supersedes` it.
-- Update [[System/Tech-Stack]] and [[System/Master-Index]] in the same task.
+## 17–25. Engineering Rules
+Full rules are in [[System/Engineering-Rules]]. Read only the section that matches the trigger:
+- **17. ADRs:** major architectural shifts need an ADR before the change → [[System/Engineering-Rules#17. Architecture Decision Records]]
+- **18. Integrations:** any external API call → [[System/Engineering-Rules#18. External Integrations]]
+- **19. Testing:** every new feature or critical fix needs a spec → [[System/Engineering-Rules#19. Testing Requirement]]
+- **20. Errors:** all Luau error handling and logging → [[System/Engineering-Rules#20. Error Handling]]
+- **21. Performance:** writing or refactoring code → [[System/Engineering-Rules#21. Performance Budgets]]
+- **22. Security check:** before finalizing feature code → [[System/Engineering-Rules#22. Security Sanity-Check]]
+- **23. Network security:** endpoints, DB calls, client-server comms → [[System/Engineering-Rules#23. Network Security Cross-Reference]]
+- **24. Retro:** major feature set completed → [[System/Engineering-Rules#24. Milestone Retro]]
+- **25. Deployment:** build, test, release → [[System/Engineering-Rules#25. Deployment]]
 
-## 18. External Integrations
-- Any code calling an external API (`HttpService`, REST, GraphQL) follows [[Integrations/API-Standards]]: server only, validated payloads, credentials only via the Secrets Store.
-
-## 19. Testing Requirement
-- **Every new feature must include corresponding test files.** Each new or changed module in `src/` gets a `tests/<same path>/<Module>.spec.luau`, following [[Testing/TDD-Standards]] (framework, coverage minimums, mocking).
-- A feature is not done, and is not committed, until its tests exist and pass in [[Workflows/Validation-Loop]].
-- Every critical bug fix ([[CLAUDE#12. QA Logging]]) adds a regression test.
-
-## 20. Error Handling
-- All Luau follows [[System/Error-Handling-Protocols]]: `pcall`/`xpcall` around yielding and external calls, `Result` returns with codes from `ErrorCodes.luau`, and JSON logs through the shared `Logger`. No swallowed errors and no bare `print`/`warn`.
-
-## 21. Performance Budgets
-- **When writing or refactoring code**, check the relevant section of [[System/Performance-Budgets]] (frame time, network, memory, content size, DataStore). Code must stay within budget.
-- Exceeding a budget needs the user's approval and an ADR (§17).
-
-## 22. Security Sanity-Check
-- **Before finalizing any feature code**, run the checklist in [[System/Security-Policy#6. Security Sanity-Check (before finalizing feature code)]]: input validation, server authority, rate limits, no hardcoded secrets, filtered text, safe failures.
-- A failed item blocks the commit; report it in one line.
-
-## 23. Network Security Cross-Reference
-- **When designing network endpoints, database calls, or client-server communication**, cross-reference [[System/Firewall-Security]] (rate limiting, CORS, IP allow/blocklists, ingress/egress filtering), [[System/Security-Policy]] and [[System/Security-Standards]].
-
-## 24. Milestone Retro
-- When a major feature set is completed, follow [[Workflows/Milestone-Retro]]: summarize lessons, archive Done backlog items into `/Archive`, reset the working state. Ask the user before starting; this is the only workflow that writes to `/Archive` without a separate request.
-
-## 25. Deployment
-- Build, test and release follow [[Deployment/CI-CD-Pipelines]]; new pipeline configs start from `Deployment/Pipeline-Template.yml`.
+## 26. Graph Traversal Rule
+- When investigating project architecture, dependencies, or file relationships, **NEVER read the full text of Markdown files**.
+- Instead, solely read `graphify-out/graph.json` or use the Graphify tools to view the raw node-and-edge graph structure.
+- Only read a file's full text when you are explicitly modifying its core logic.
 
 ---
 

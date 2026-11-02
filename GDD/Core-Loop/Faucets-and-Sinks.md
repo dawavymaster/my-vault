@@ -3,6 +3,8 @@ title: "Core Loop — 5.2 Faucets & Sinks"
 created: 2026-11-02
 type: design
 status: draft
+implemented_by:
+  - src/shared/EconomyManager.luau
 tags:
   - gdd
   - game-design
@@ -41,7 +43,7 @@ flowchart LR
 |---|---|---|---|
 | Island construction & decor | Progression / vanity | 35% | Main long-term sink; decor is endless |
 | Gear upgrades | Progression | 25% | Rising costs per upgrade level |
-| Crafting fees | Progression | 15% | Ties Scrap to material use |
+| Crafting fees | Progression | 15% | Ties [[Currencies-and-Resources\|Scrap]] to material use |
 | Repairs | Maintenance | 10% | Scales with depth (risk = cost) |
 | Consumables | Tactical | 10% | Bombs, flares, med-kits |
 | Market tax | Transaction | 5% | Curbs flipping, removes currency |

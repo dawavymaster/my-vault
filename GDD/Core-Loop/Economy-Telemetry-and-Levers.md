@@ -16,7 +16,7 @@ tags:
 | Sink/faucet ratio < 0.8 | 2 weeks | Add a decor drop, temporary upgrade discount event (which encourages spending), raise repair costs at depth |
 | Market price of a material ↓ 40% in 7 days | — | Add a contract that consumes it; raise its use in crafting recipes |
 | Market price ↑ 80% | — | Raise drop rate in its biome; weekend "rich vein" event |
-| Median Scrap held per player rising every week | 4 weeks | New sink content (island decor set) |
+| Median [[Currencies-and-Resources\|Scrap]] held per player rising every week | 4 weeks | New sink content (island decor set) |
 | Top 1% hold > 30% of all Scrap | — | Investigate bots or exploits; add luxury sinks |
 
 ---

@@ -14,7 +14,7 @@ tags:
 # ADR-001: Unit Test Framework
 
 ## Context
-New features must ship with tests ([[CLAUDE#19. Testing Requirement]]), but [[System/Tech-Stack]] lists no test framework.
+New features must ship with tests ([[System/Engineering-Rules#19. Testing Requirement]]), but [[System/Tech-Stack]] lists no test framework.
 
 ## Decision Drivers
 - Works with strict Luau and Roblox APIs

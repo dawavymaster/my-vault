@@ -34,4 +34,5 @@ tags:
 ## Related
 - Bridges: [[DataStore-Protocol]]
 - Parent: [[Multi-Tier-Progression]]
+- Pacing: [[Progression-Pacing-Targets]]
 - Hub: [[GDD/Core-Loop]]

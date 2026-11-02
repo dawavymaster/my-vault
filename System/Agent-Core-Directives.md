@@ -72,6 +72,7 @@ How to explore folders you haven't seen yet is in [[Context-Management-Rules#3. 
 | Element | Rule |
 |---|---|
 | Frontmatter | `title`, `created` (YYYY-MM-DD), `type`, `tags`, `status` (`draft` / `active` / `reference` / `deprecated` / `finished`); see [[CLAUDE#8. Frontmatter & Tag-First Discovery]] |
+| `implemented_by` | GDD notes only: list of `src/` paths that implement the mechanic. Keep it two-way with the module's `Sources:` header: when a module adds or drops a GDD source, update that note in the same task. Absent = not built yet |
 | Note size | Keep notes under ~100 lines; split longer ones into atomic notes by heading, with a hub note linking to them |
 | Filenames | Title Case or Kebab-Case; match the folder's existing style |
 | Headings | One `#` H1 = title; numbered `##` sections in long notes so heading links stay stable |

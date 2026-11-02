@@ -15,7 +15,7 @@ Short-lived roguelite power-ups found during an expedition. They create variety 
 
 | Rarity | Drop source | Example effect |
 |---|---|---|
-| Common | Shallows caches | +10% grapple speed |
+| Common | [[Expedition-Session-Loop\|Shallows]] caches | +10% grapple speed |
 | Rare | Midstorm vaults | Scans also reveal enemies through walls |
 | Epic | Elite enemies | Banking makes no noise |
 | Legendary | Wardens (Eye Wall) | Revived teammates get a 5 s shield |

@@ -29,7 +29,7 @@ Copy everything between the lines into a new `### <NPC Name>` section below.
 | **ID** | `snake_case_id` |
 | **Role** | Vendor / Contract giver / Hub / Tutorial |
 | **Faction** | [[Faction-Politics]] faction or *Independent* |
-| **Location** | Hub Bazaar / Crew Island / Biome + depth |
+| **Location** | Hub Bazaar / [[Island-Tiers\|Crew Island]] / Biome + depth |
 | **Gameplay function** | e.g. sells Tier I–II materials; gives Rustreach contracts |
 
 **Motivations**
@@ -38,7 +38,7 @@ Copy everything between the lines into a new `### <NPC Name>` section below.
 | Wants (surface) | |
 | Needs (deeper) | |
 | Fears | |
-| Opinion of the Squall | |
+| Opinion of the [[World-Bible\|Squall]] | |
 | Opinion of Driftwrights | |
 
 **Speaking Style**

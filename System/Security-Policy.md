@@ -9,7 +9,7 @@ tags:
 ---
 
 # Security Policy
-Project-wide security rules. Remote-specific rules are in [[System/Security-Standards]]; network/firewall rules in [[System/Firewall-Security]]. Run §6 before finalizing any feature ([[CLAUDE#22. Security Sanity-Check]]).
+Project-wide security rules. Remote-specific rules are in [[System/Security-Standards]]; network/firewall rules in [[System/Firewall-Security]]. Run §6 before finalizing any feature ([[System/Engineering-Rules#22. Security Sanity-Check]]).
 
 ## 1. Environment Variables & Config
 1. **In-game:** Roblox has no env vars. Secrets use the Secrets Store (`HttpService:GetSecret`); non-secret config lives in a server-only `Config` module in `src/server`.

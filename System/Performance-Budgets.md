@@ -10,7 +10,7 @@ tags:
 ---
 
 # Performance Budgets
-Hard limits for all code and content. Check the relevant section when writing or refactoring ([[CLAUDE#21. Performance Budgets]]). Exceeding a budget needs the user's approval and an ADR ([[Decisions/ADR-Template]]).
+Hard limits for all code and content. Check the relevant section when writing or refactoring ([[System/Engineering-Rules#21. Performance Budgets]]). Exceeding a budget needs the user's approval and an ADR ([[Decisions/ADR-Template]]).
 
 Lowest target device: **mid-range mobile (3 GB RAM)** ([[System/Tech-Stack#4. Target Platforms]]).
 

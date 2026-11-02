@@ -10,7 +10,7 @@ tags:
 ---
 
 # Firewall Security
-Network and application firewall rules for game remotes and any backend service or API we run. Cross-reference when designing network endpoints, database calls, or client-server communication ([[CLAUDE#23. Network Security Cross-Reference]]).
+Network and application firewall rules for game remotes and any backend service or API we run. Cross-reference when designing network endpoints, database calls, or client-server communication ([[System/Engineering-Rules#23. Network Security Cross-Reference]]).
 
 Scope: Roblox game servers have no configurable network firewall, so rules are applied in-game (application layer) and on any external backend (proxy, webhook receiver, analytics API).
 

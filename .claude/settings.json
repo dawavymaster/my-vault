@@ -2,6 +2,15 @@
   "permissions": {
     "deny": [
       "Read(./Archive/**)"
+    ],
+    "allow": [
+      "mcp__claude_ai_ForgeGUI__generation_status",
+      "mcp__claude_ai_ForgeGUI__publication_status",
+      "mcp__Roblox_Studio__screen_capture",
+      "Bash(luau-lsp analyze *)",
+      "Bash(selene src*)",
+      "mcp__Roblox_Studio__get_console_output",
+      "mcp__Roblox_Studio__list_roblox_studios"
     ]
   }
 }

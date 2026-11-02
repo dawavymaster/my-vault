@@ -10,7 +10,7 @@ tags:
 ---
 
 # TDD Standards
-Unit testing rules for all Luau in `src/`. Enforced by [[CLAUDE#19. Testing Requirement]].
+Unit testing rules for all Luau in `src/`. Enforced by [[System/Engineering-Rules#19. Testing Requirement]].
 
 ## 1. Framework
 | Item | Choice | Status |

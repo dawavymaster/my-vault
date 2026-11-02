@@ -16,6 +16,9 @@ Read this first to find exact paths ([[CLAUDE#13. Index-First Lookup]]). Update 
 | `CLAUDE.md` | Project rules master |
 | `.claudeignore` | Agent ignore list |
 | `.claude/settings.json` | Agent permission rules |
+| `.obsidian/snippets/vault-colors.css` | Explorer folder colours |
+| `.graphifyignore` | Graphify index exclusions |
+| `graphify-out/` | Graphify knowledge graph output |
 | `Vault-Dashboard.base` | Frontmatter notes dashboard |
 | `SQL vs NoSQL - Architectural Differences.md` | Database comparison research |
 | **System** | |
@@ -33,6 +36,9 @@ Read this first to find exact paths ([[CLAUDE#13. Index-First Lookup]]). Update 
 | `System/Security-Policy.md` | Secrets, input, OWASP |
 | `System/Firewall-Security.md` | Rate limits, network filtering |
 | `System/tools/checklinks.js` | Wikilink checker script |
+| `System/tools/link-graphify.js` | Graphify post-export prune/backlinks |
+| `System/External-Documentation.md` | Orphaned external docs hub — [[External-Documentation]] |
+| `System/Engineering-Rules.md` | ADR, testing, security rules |
 | **State** | |
 | `State/Active-Working-Memory.md` | Current task snapshot |
 | `State/Task-Backlog.md` | Agent task queue |
@@ -70,6 +76,7 @@ Read this first to find exact paths ([[CLAUDE#13. Index-First Lookup]]). Update 
 | `References/Media/Video-Breakdown-Template.md` | Video mechanic breakdown |
 | `References/UI/UI-Hierarchy-Template.md` | UI screen layout |
 | `References/Libraries/` | Third-party library docs (empty) |
+| `References/LihFolk/` | LihFolk Roblox guides (1,333 notes); start at `00 Start Here.md` |
 | **Lore** | |
 | `Lore/World-Bible.md` | Setting core reference |
 | `Lore/Faction-Politics.md` | Faction relationships, contracts |

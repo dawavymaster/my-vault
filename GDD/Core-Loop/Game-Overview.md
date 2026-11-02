@@ -24,7 +24,7 @@ tags:
 | **Comparable feel** | The tension of extraction games combined with the satisfaction of a growing home base; no single direct reference |
 
 ## Fantasy
-You are a **Driftwright**: a scavenger-engineer living on a floating island above an endless cloud sea. The **Squall**, a living storm, has broken an ancient sky civilization into thousands of drifting ruins. Every expedition is a race: dive in, salvage, and get back before the Squall swallows the area.
+You are a **Driftwright**: a scavenger-engineer living on a floating island above an endless cloud sea. The **[[World-Bible|Squall]]**, a living storm, has broken an ancient sky civilization into thousands of drifting ruins. Every expedition is a race: dive in, salvage, and get back before the Squall swallows the area.
 
 ---
 

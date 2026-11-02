@@ -17,7 +17,7 @@ Each faction is tied to one biome and gives out **contracts** and **reputation**
 |---|---|---|---|---|
 | **The Keel Union** | Rustreach | The old fleet can fly again | Hull plating, engine parts, Warden Alloy | ✅ |
 | **The Prism Circle** | Glasswind | Stormglass holds the old world's memory | Intact crystals, Eye Shards, records | ✅ |
-| **The Choir Keepers** | Hollow Choir | The Squall can be calmed by song | Silence-safe recovery of relics | Season 2 |
+| **The Choir Keepers** | Hollow Choir | The [[World-Bible\|Squall]] can be calmed by song | Silence-safe recovery of relics | Season 2 |
 | **The Undertow Compact** | Undertow | The fallen city is a warning | Mapping, sealed vaults left closed | Season 3 |
 
 ## 2. Relationships
@@ -51,7 +51,7 @@ flowchart LR
 
 ## 5. Open Questions
 - Does any faction know the truth about the Breaking ([[World-Bible#6. Open Questions]])?
-- Should crews be able to fly a faction banner on their Crew Island?
+- Should crews be able to fly a faction banner on their [[Island-Tiers|Crew Island]]?
 
 ---
 

@@ -37,16 +37,16 @@ The main reference for the setting. Any lore that conflicts with a design note g
 | **Hollow Choir** | Singing temple ruins | The Squall answers to sound here | Season 2 |
 | **Undertow** | Upside-down sunken city | A city that fell *upward* | Season 3 |
 
-Each biome has three depths: **Shallows → Midstorm → Eye Wall**. The deeper you go, the more alive the Squall feels.
+Each biome has three depths: **[[Expedition-Session-Loop|Shallows]] → Midstorm → Eye Wall**. The deeper you go, the more alive the Squall feels.
 
 ## 4. Key Concepts
 | Term | Meaning | Gameplay |
 |---|---|---|
-| **Aether** | The old world's energy; it hums in surviving tech | Premium currency (cosmetic only) |
+| **[[Currencies-and-Resources\|Aether]]** | The old world's energy; it hums in surviving tech | Premium currency (cosmetic only) |
 | **Relic Cores** | Fragments of old-world power found mid-dive | [[Run-Progression-Relic-Cores]] |
 | **Wardens** | Ancient guardians still protecting the ruins | Elite enemies, Warden hunts |
 | **Beacon Anchors** | Safe points that pin loot against the storm | Banking points |
-| **Scrap** | Everyday salvage, the common money of the islands | Soft currency |
+| **[[Currencies-and-Resources\|Scrap]]** | Everyday salvage, the common money of the islands | Soft currency |
 
 ## 5. Tone
 - Hopeful salvage, not grim survival. Age 10+ ([[Game-Overview]]).

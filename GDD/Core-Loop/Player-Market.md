@@ -3,6 +3,8 @@ title: "Core Loop — 5.5 Player Market (Trading)"
 created: 2026-11-02
 type: design
 status: draft
+implemented_by:
+  - src/shared/EconomyManager.luau
 tags:
   - gdd
   - game-design
