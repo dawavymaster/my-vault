@@ -26,11 +26,11 @@ A short snapshot of **what the agent is doing right now**: current task, files i
 |---|---|
 | **Updated** | 2026-11-03 |
 | **Active task** | — (idle) |
-| **Backlog item** | Last closed: `T-044` |
+| **Backlog item** | Last closed: `T-045` |
 | **Files in play** | — |
-| **Last command** | Token diet: CLAUDE.md slimmed, rules → `System/Workflow-Rules.md`, backlog Done archived |
-| **Last result** | pass: checklinks shows no new broken links (208 pre-existing) |
-| **Next step** | Run Jest suite in Studio (rojo serve); then ADR-002 for `T-021` |
+| **Last command** | TL;DR standard: template, vault.js `
+| **Last result** | pass: `vault.js --section "Spec-Note-Template#TL;DR"` prints bullets |
+| **Next step** | Backfill `
 
 ### Decisions This Task
 - `type` values: config · system · state · mechanic · design · reference · template

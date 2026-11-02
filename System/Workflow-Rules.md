@@ -24,6 +24,9 @@ Detailed rules moved out of [[CLAUDE]] to shrink per-session context. Section nu
   - By status: Grep `^status: (draft|active)`
   - Combined (shell): `rg -l --glob '!Archive/**' -e '^type: mechanic' -e '^\s+- combat$' .`
 - Never Read a file just to discover what it is about; its frontmatter answers that through Grep.
+- **TL;DR first.** Every `system`, `mechanic`, `design` and `reference` note has a `## TL;DR` directly under its H1: 2–5 bullets with the key rules/API limits and the core signature or state flow. New notes start from `Templates/Spec-Note-Template.md`.
+  - First read is `node System/tools/vault.js --section "Note#TL;DR"`. Read further sections only if the TL;DR doesn't answer the task.
+  - When a note's rules change, update its TL;DR in the same edit.
 
 ## 10. Engineering Pre-Flight Check
 Before writing **any new Luau module or script**, complete these steps in order:

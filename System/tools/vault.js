@@ -88,6 +88,11 @@ function parse(file) {
   const h1 = (sections.find(s => s.level === 1) || {}).head;
   const title = h1 || path.basename(file, '.md');
   const plain = kept.map(s => s.text).join('\n').replace(/```[\s\S]*?```/g, ' ');
+  if (!tldr.length) {
+    // "## TL;DR" section (Templates/Spec-Note-Template.md)
+    const s = sections.find(x => /^tl;?dr$/i.test(x.head));
+    if (s) tldr = s.text.split('\n').map(l => l.trim()).filter(l => l.startsWith('- ')).map(l => l.slice(2));
+  }
   if (!tldr.length) tldr = fallbackSummary(plain);
   return { rel, title, type, status, tags, heads, tldr,
     fields: { title: tokens(title + ' ' + path.basename(file, '.md')), tags: tokens(tags.join(' ')),

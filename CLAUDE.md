@@ -55,7 +55,7 @@ Load on need, not at startup: [[System/Agent-Core-Directives]] (priorities, link
 
 ## 8, 10–16, 26. Workflow Rules
 Full text in [[System/Workflow-Rules]]. Read only the section whose trigger fires:
-- **8. Frontmatter:** new note or file discovery → [[System/Workflow-Rules#8. Frontmatter & Tag-First Discovery]]
+- **8. Frontmatter + TL;DR:** new note or file discovery; read a note's `## TL;DR` before anything else → [[System/Workflow-Rules#8. Frontmatter & Tag-First Discovery]]
 - **10. Pre-flight:** before any new Luau module/script → [[System/Workflow-Rules#10. Engineering Pre-Flight Check]]
 - **11. References:** mimic an external mechanic/library/UI → [[System/Workflow-Rules#11. References Lookup]]
 - **12. QA logging:** fixing a critical Luau bug → [[System/Workflow-Rules#12. QA Logging]]

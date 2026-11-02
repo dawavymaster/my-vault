@@ -53,3 +53,6 @@ Older **Done** items moved from [[Task-Backlog]]. Append-only; newest batch last
 
 ## Archived 2026-11-03 (T-044 rollover)
 - [x] `T-041` 2026-11-02: `src/shared/Remotes.luau` registry; CrewController + ProgressionService use it and [[Error-Handling-Protocols|Logger]] (no bare warn left)
+
+## Archived 2026-11-03 (T-045 rollover)
+- [x] `T-042` 2026-11-02: `tests/shared/*.spec.luau` (EconomyManager, Maid, ErrorCodes, Logger, Remotes) + `tests/mocks/FakePlayer.luau`; `tests` → `ServerStorage.Tests` in `default.project.json`; not run (Jest-Lua not approved, no Studio)

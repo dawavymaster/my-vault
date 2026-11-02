@@ -41,6 +41,7 @@ Read this first to find exact paths ([[Workflow-Rules#13. Index-First Lookup]]).
 | `System/External-Documentation.md` | Orphaned external docs hub — [[External-Documentation]] |
 | `System/Engineering-Rules.md` | ADR, testing, security rules |
 | `System/Workflow-Rules.md` | Pre-flight, lookup, output rules |
+| `Templates/Spec-Note-Template.md` | TL;DR spec note |
 | **State** | |
 | `State/Active-Working-Memory.md` | Current task snapshot |
 | `State/Task-Backlog.md` | Agent task queue |
