@@ -11,6 +11,10 @@ tags:
 
 # 8. Key Metrics & Telemetry
 
+## TL;DR
+- Targets: D1/D7/D30 retention 40/18/8%, 35–50 min sessions, 65–75% extraction rate.
+- > 55% of expeditions in crews, < 45 s matchmaking, sink/faucet 0.85–0.95, 3–6% payer conversion.
+
 | Metric | Target | Notes |
 |---|---|---|
 | D1 / D7 / D30 retention | 40% / 18% / 8% | Benchmarks for a free-to-play co-op title; adjust per platform |

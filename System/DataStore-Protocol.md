@@ -12,6 +12,10 @@ status: active
 
 # DataStore Protocol
 
+## TL;DR
+- One Service owns all DataStore calls; session locking is required (`game.JobId`, stale-lock takeover).
+- Every call goes through `withRetry` in `pcall` with exponential backoff; save everyone on shutdown.
+
 Rules for saving and loading player data. Data is only ever changed by the server, as set out in [[Security-Standards]]. It is owned by a Service ([[Luau-Architecture]]).
 
 ## 1. Rules

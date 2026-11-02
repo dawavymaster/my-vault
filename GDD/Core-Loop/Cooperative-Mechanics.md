@@ -11,6 +11,10 @@ tags:
 
 # 6.5 Cooperative Mechanics
 
+## TL;DR
+- Revive (4 s, 2.5 s Medic; 45 s downed timer), tethered oversized haul (3× value), shared skiff.
+- Pings/quick chat, 30% crew pool loot and assist XP reward teamwork.
+
 | Mechanic | Description | Why |
 |---|---|---|
 | **Revive** | Downed players crawl; teammates revive in 4 s (2.5 s for Medic). Downed timer is 45 s | Shared risk |

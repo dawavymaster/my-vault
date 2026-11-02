@@ -11,6 +11,9 @@ tags:
 
 # 5. Economy
 
+## TL;DR
+- Hub for the economy section: currencies, faucets/sinks, reward formulas, durability, market, vendors, monetization, telemetry.
+
 
 ## Sections
 - [[Currencies-and-Resources]]

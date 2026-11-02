@@ -14,8 +14,8 @@ tags:
 
 # Free VFX Packs (die)
 
-> [!summary] TL;DR
-> Three free, editable asset packs posted in #vfx: a crate-opening system, ability VFX and weather VFX. The files are in `attachments/`.
+## TL;DR
+Three free, editable asset packs posted in #vfx: a crate-opening system, ability VFX and weather VFX. The files are in `attachments/`.
 
 > [!warning] Third-party files: inspect before use
 > Scanned 2026-11-02 (decompressed and grepped for `require(<id>)`, `getfenv`, `loadstring` calls, obfuscated strings and webhooks). **No suspicious code found.** Still open them in a blank place first and check every Script before copying anything into the game.

@@ -11,6 +11,11 @@ status: active
 
 # Asset Naming Conventions
 
+## TL;DR
+- Pattern `Prefix_Name_Variant[_Suffix]`: uppercase type prefix, PascalCase name, variant always present (`01` if single).
+- No spaces, dashes or dots; use world terms, never `New`/`Final`.
+- Validation regex included in §1.
+
 Strict naming rules for every asset and Instance in the project. They are enforced by [[Agent-Core-Directives]], and model structure follows [[Instance-Hierarchy]].
 
 ## 1. Core Pattern

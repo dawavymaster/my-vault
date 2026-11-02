@@ -11,6 +11,10 @@ tags:
 
 # 6.6 Social & Persistent Multiplayer
 
+## TL;DR
+- Crews (4–20) with shared island, crew level and materials bank.
+- Island visits, mentorship for level 25+ (Crew Tokens), weekly and seasonal leaderboards.
+
 | System | Description |
 |---|---|
 | **Crews (guilds)** | 4–20 members. Shared crew island, crew level, crew contracts, crew bank (materials only) |

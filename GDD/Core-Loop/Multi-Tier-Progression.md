@@ -13,6 +13,10 @@ tags:
 
 # 4. Multi-Tier Progression
 
+## TL;DR
+- Six progression layers at different speeds: Run → Player Level → Gear → Island → Reputation → Mastery, plus the Season Track.
+- Gear Tiers are the main power axis; Level and Reputation gate options, not stats.
+
 Progression runs on **six layers** at different speeds. Fast layers keep players engaged during a session; slow layers give reasons to return over months.
 
 | Tier | Layer | Speed | Represents | Resets? | Power impact |

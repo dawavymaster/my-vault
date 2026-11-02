@@ -11,6 +11,9 @@ tags:
 
 # 6.1 Session Structure
 
+## TL;DR
+- Four spaces: private island (1–8), public hub The Anchorage (24), private expedition (1–4), matchmade Warden Hunt (up to 8).
+
 | Space | Players | Purpose | Instancing |
 |---|---|---|---|
 | **Personal / [[Island-Tiers\|Crew Island]]** | 1–8 (owner + visitors) | Build, craft, plan, show off | Private instance, invite-only or friends |

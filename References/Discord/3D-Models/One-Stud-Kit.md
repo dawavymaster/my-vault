@@ -16,8 +16,8 @@ tags:
 
 # 1-Stud Kit
 
-> [!summary] TL;DR
-> A Claude project kit that builds Roblox environments (forests, snow camps, desert plateaus) in a consistent 1-stud "lego" style. It works in stages and outputs `.rbxmx` files to insert into Studio. The author says it's good for showcase scenes, not massive maps or lobbies.
+## TL;DR
+A Claude project kit that builds Roblox environments (forests, snow camps, desert plateaus) in a consistent 1-stud "lego" style. It works in stages and outputs `.rbxmx` files to insert into Studio. The author says it's good for showcase scenes, not massive maps or lobbies.
 
 ## Setup
 1. Create a new Claude project and upload **everything** from `attachments/1-stud-kit.zip`, keeping the folder structure (`src/`, `export/`, `skills/`).

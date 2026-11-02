@@ -13,6 +13,11 @@ tags:
 
 # 4.4 T4 — Island Tiers (shared crew base)
 
+## TL;DR
+- Shared crew base, T1 Outpost → T5 Stormspire; each tier costs Scrap + a material + a level/Rep gate.
+- Tiers unlock crafting stations and visibly change the island.
+- Passive production capped at 8 h of storage.
+
 The island is the **visible** progression (Pillar 3). Each crew can share one **Crew Island**; solo players have a personal island that can merge into a crew island.
 
 | Island Tier | Requirements | Unlocks | Visual change |

@@ -11,6 +11,10 @@ tags:
 
 # 3.3 Meta Loop (days–weeks)
 
+## TL;DR
+- Long-term activities: island building, crafting, contracts (3 daily / 5 weekly), zone unlocks, 8-week seasons, mastery.
+- Table lists input, output and cadence for each.
+
 | Activity | Input | Output | Cadence |
 |---|---|---|---|
 | **Island building** | [[Currencies-and-Resources\|Materials]] + [[Currencies-and-Resources\|Scrap]] | New stations, cosmetic decor, passive production | Every session |

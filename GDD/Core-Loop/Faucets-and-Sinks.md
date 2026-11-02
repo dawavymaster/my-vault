@@ -13,6 +13,10 @@ tags:
 
 # 5.2 Faucets & Sinks
 
+## TL;DR
+- Faucets: salvage, contracts, vaults/Wardens, passive production, NPC sell-back.
+- Sinks: crafting fees, upgrades, island tiers, repairs, 8% market tax, consumables, loss on wipe.
+
 ```mermaid
 flowchart LR
   subgraph Faucets

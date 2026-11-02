@@ -11,6 +11,10 @@ status: active
 
 # Tech Stack
 
+## TL;DR
+- Approved languages, frameworks, tooling and platforms; ✅ = must stay compatible, 🟡 = planned.
+- Defines DataStore schema `PlayerProgression_v1` and schema rules.
+
 The approved languages, tools, platforms and data schemas. Code must stay compatible with everything marked ✅. Anything marked 🟡 is planned, so ask before relying on it.
 
 ## 1. Languages

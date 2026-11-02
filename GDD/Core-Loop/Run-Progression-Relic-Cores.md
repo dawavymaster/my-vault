@@ -11,6 +11,10 @@ tags:
 
 # 4.1 T1 — Run Progression (Relic Cores)
 
+## TL;DR
+- Relic Cores: temporary in-run power-ups, Common → Legendary, max 3 per player.
+- Cores shared by crew proximity stack up to 2×, rewarding sticking together.
+
 Short-lived roguelite power-ups found during an expedition. They create variety between runs without affecting long-term balance.
 
 | Rarity | Drop source | Example effect |

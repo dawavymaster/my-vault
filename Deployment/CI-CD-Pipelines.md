@@ -10,6 +10,12 @@ tags:
 ---
 
 # CI/CD Pipelines
+
+## TL;DR
+- Envs: dev (local Studio, Rojo sync) → staging (merge to `main`) → prod (tag `v*` + manual approval).
+- Build with Rokit + `rojo build`; blocking checks: selene, luau-lsp, Jest-Lua.
+- Status `draft` until the toolchain is confirmed in [[System/Tech-Stack]].
+
 Build, test and release workflow for the Roblox place. Status is `draft`: Rojo, Rokit, selene, luau-lsp, Jest-Lua and Git are still 🟡 in [[System/Tech-Stack#3. Tooling]]. Pipeline config starts from `Deployment/Pipeline-Template.yml`.
 
 ## 1. Environments

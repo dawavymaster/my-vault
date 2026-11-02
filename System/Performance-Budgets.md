@@ -10,6 +10,11 @@ tags:
 ---
 
 # Performance Budgets
+
+## TL;DR
+- Hard limits on frame time/CPU, network, memory, content size and DataStore use.
+- Lowest target: mid-range mobile (3 GB RAM); 60 FPS target, never below 30.
+
 Hard limits for all code and content. Check the relevant section when writing or refactoring ([[System/Engineering-Rules#21. Performance Budgets]]). Exceeding a budget needs the user's approval and an ADR ([[Decisions/ADR-Template]]).
 
 Lowest target device: **mid-range mobile (3 GB RAM)** ([[System/Tech-Stack#4. Target Platforms]]).

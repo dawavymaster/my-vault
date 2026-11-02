@@ -11,6 +11,10 @@ status: active
 
 # Memory Management
 
+## TL;DR
+- Every connection, Instance and thread goes into a Maid; one Maid per lifetime (player, character, UI screen).
+- Clear player-keyed tables on `PlayerRemoving`; a leftover `Player` key is a leak.
+
 Rules for connections, loops and destroying objects in every Service and Controller ([[Luau-Architecture]]).
 
 ## 1. Rules

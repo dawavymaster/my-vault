@@ -12,6 +12,10 @@ status: active
 
 # Security Standards
 
+## TL;DR
+- The client is hostile: it sends only intent, never amounts, prices or results.
+- Type-check every remote argument, add sanity checks and cooldowns; includes a reference handler.
+
 Client-server networking rules. Every Service and Controller in [[Luau-Architecture]] follows them. Saved data also follows [[DataStore-Protocol]].
 
 > [!warning] Core principle

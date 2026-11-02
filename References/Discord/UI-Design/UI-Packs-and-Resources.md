@@ -13,8 +13,8 @@ tags:
 
 # UI Packs and Resources
 
-> [!summary] TL;DR
-> Two free GUI models (Brainrot main GUI, Premium Backpack UI), a free 2,044-PNG icon pack, two GitHub skills for "clean stud/checkered" Roblox UI, and an icon site. The files are in `attachments/`.
+## TL;DR
+Two free GUI models (Brainrot main GUI, Premium Backpack UI), a free 2,044-PNG icon pack, two GitHub skills for "clean stud/checkered" Roblox UI, and an icon site. The files are in `attachments/`.
 
 ## Downloaded
 | Item | Contents | File | Thread |

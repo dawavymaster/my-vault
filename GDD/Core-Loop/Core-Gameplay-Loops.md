@@ -11,6 +11,10 @@ tags:
 
 # 3. Core Gameplay Loops
 
+## TL;DR
+- Three nested loops: moment-to-moment (5–30 s) → expedition (12–20 min) → meta (days–weeks).
+- Inner loops feed loot/XP outward; outer loops feed tools, zones and verbs back in.
+
 The game is built from three nested loops. Each inner loop feeds resources into the loop outside it.
 
 ```mermaid

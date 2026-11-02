@@ -11,6 +11,11 @@ status: active
 
 # Validation Loop
 
+## TL;DR
+- Required after any `src/**/*.luau` change, before State updates.
+- Checks: `rojo sourcemap` → `luau-lsp analyze` (or `luau-analyze --mode=strict` fallback) → optional `selene`.
+- Tools live in `~/.rokit/bin`.
+
 **Required** after generating or changing any `.luau` file under `src/`. Run it **before** updating any State note ([[Active-Working-Memory]], [[Task-Backlog]]) or reporting the work as done.
 
 ## 1. Checks (run from the vault root, in order)

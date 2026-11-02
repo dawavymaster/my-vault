@@ -14,8 +14,8 @@ tags:
 
 # Claude Animation Workflow
 
-> [!summary] TL;DR
-> The best Claude animations in #animations were made **in Blender through the Blender MCP on an IK rig**, not in Studio. Give Claude reference videos and iterate; even vague prompts ("make me a fist M1 combo") work once the setup is right. A free R6 IK rig `.blend` is in `attachments/`.
+## TL;DR
+The best Claude animations in #animations were made **in Blender through the Blender MCP on an IK rig**, not in Studio. Give Claude reference videos and iterate; even vague prompts ("make me a fist M1 combo") work once the setup is right. A free R6 IK rig `.blend` is in `attachments/`.
 
 ## Setup that works
 - **Blender MCP, not Studio:** have Claude animate in Blender, create a **new workspace** for each animation and work in **Pose Mode** on an IK rig. Studio animation plugins are only for your own tweaks and for importing Blender animations ([thread](https://discord.com/channels/1553505173136081030/1556257625589678122)).

@@ -11,6 +11,10 @@ tags:
 
 # 6.8 Anti-Griefing & Fair Play
 
+## TL;DR
+- Instanced loot, quitter penalties with rising cooldowns, 90 s AFK kick, vote-kick only early in a run.
+- Server-authoritative movement/loot/inventory, economy anomaly detection, market price bands vs. RMT.
+
 | Problem | Mitigation |
 |---|---|
 | Loot stealing | Personal instanced loot; crew pool split |

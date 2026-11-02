@@ -11,6 +11,12 @@ tags:
 ---
 
 # API Standards
+
+## TL;DR
+- External HTTP is server-only, HTTPS-only, one Service per integration, every call in `pcall`.
+- Respect 500 req/min; retry only idempotent calls on 429/5xx, max 3 with backoff.
+- Use `RequestAsync` and check `StatusCode`; never block saves on external APIs.
+
 Protocol rules for every external HTTP call (`HttpService`). Applies alongside [[System/Security-Standards]] and [[System/Tech-Stack]].
 
 ## 1. General Rules

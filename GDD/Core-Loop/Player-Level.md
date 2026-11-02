@@ -11,6 +11,10 @@ tags:
 
 # 4.2 T2 — Player Level (1–50)
 
+## TL;DR
+- Levels 1–50 with `XP_to_next(L) = round(250 × L^1.45)`; cap ≈ 470 expeditions.
+- Levels unlock options (slots, depth access, mastery, prestige), never raw stats.
+
 **XP curve:**
 `XP_to_next(L) = round(250 × L^1.45)`
 

@@ -11,6 +11,10 @@ tags:
 
 # 4.5 T5 — Reputation & Zones
 
+## TL;DR
+- Per-faction Rep ranks 1–7 (0 → 40,000) gate depths, blueprints, cosmetics and Warden hunts.
+- Biomes: Rustreach and Glasswind at launch; Hollow Choir (S2) and Undertow (S3) later.
+
 Reputation is earned per **faction** (each faction is tied to a biome) through contracts.
 
 | Rep Rank | Rep needed (cumulative) | Unlock |

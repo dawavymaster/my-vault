@@ -13,6 +13,10 @@ tags:
 
 # ADR-001: Unit Test Framework
 
+## TL;DR
+- Accepted: **Jest-Lua** (Roblox-maintained, mocks, fake timers, can run headless).
+- Rejected: TestEZ (archived, no mocks) and a custom runner (maintenance cost).
+
 ## Context
 New features must ship with tests ([[System/Engineering-Rules#19. Testing Requirement]]), but [[System/Tech-Stack]] lists no test framework.
 

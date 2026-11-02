@@ -13,6 +13,10 @@ tags:
 
 # 6.4 Crew Roles
 
+## TL;DR
+- Soft roles set by loadout: Cutter, Warden-breaker, Rigger, Medic-Mechanic, Navigator.
+- Each gives a crew-wide benefit; mixed crews rewarded, never required.
+
 Roles are **soft**. They are defined by the loadout a player brings, not a locked class, and each gives a crew-wide benefit so mixed crews are rewarded without being required.
 
 | Role | Signature tool | Crew benefit | Solo viability |

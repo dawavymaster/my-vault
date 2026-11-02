@@ -11,6 +11,11 @@ tags:
 ---
 
 # Error Handling Protocols
+
+## TL;DR
+- Wrap every yielding/external call in `pcall`/`xpcall` (with `debug.traceback` when logging); never swallow errors.
+- Custom error codes with a `Result` type, plus a structured JSON log format with severity levels.
+
 Strict rules for exceptions, error codes and logs in all Luau. Enforced by [[System/Engineering-Rules#20. Error Handling]].
 
 ## 1. Exception Handling Rules

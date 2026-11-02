@@ -13,6 +13,11 @@ tags:
 
 # 5.5 Player Market (Trading)
 
+## TL;DR
+- Only materials and tradeable cosmetics trade; gear is bound on craft.
+- 1% listing fee, 8% sale tax, ±60% price bands on a 7-day average, 20 listings/day.
+- Needs account age 3 days + Level 10; direct trades limited to friends/crew 7+ days, 10/day.
+
 | Rule | Value | Reason |
 |---|---|---|
 | What can be traded | Raw/refined **materials** and **cosmetic items marked tradeable** | Gear is bound on craft, which keeps power earned |

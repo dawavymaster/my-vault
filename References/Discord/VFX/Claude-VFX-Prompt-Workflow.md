@@ -15,8 +15,8 @@ tags:
 
 # Claude VFX Prompt Workflow
 
-> [!summary] TL;DR
-> Have ChatGPT interview you about the effect, turn your answers into a detailed spec prompt, then give that prompt to Claude and tell it to ask clarifying questions while it builds. No plugins needed.
+## TL;DR
+Have ChatGPT interview you about the effect, turn your answers into a detailed spec prompt, then give that prompt to Claude and tell it to ask clarifying questions while it builds. No plugins needed.
 
 ## Steps
 1. **Interview:** ask ChatGPT to question you about the VFX you want (look, colors, timing, trigger, scale and so on).

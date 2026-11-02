@@ -11,6 +11,10 @@ status: active
 
 # Prompt Library
 
+## TL;DR
+- Copy-paste prompts for common agent tasks (UI Controller, DataStore Service, etc.).
+- Each has an interactive form and a headless `claude -p` form; headless runs must limit `--allowedTools`.
+
 Prompts to copy into Claude Code. Replace each `<placeholder>`. Each one has two forms: **interactive** (paste into the Claude Code prompt) and **headless** (run from a terminal in the vault root).
 
 > [!warning] Headless runs

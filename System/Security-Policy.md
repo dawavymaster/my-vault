@@ -9,6 +9,11 @@ tags:
 ---
 
 # Security Policy
+
+## TL;DR
+- Secrets via the Secrets Store / CI secrets, never in the repo; `.env` local only.
+- Input sanitization, OWASP Top 10 mapped to Roblox, dependency/asset vetting, pre-finalize security check.
+
 Project-wide security rules. Remote-specific rules are in [[System/Security-Standards]]; network/firewall rules in [[System/Firewall-Security]]. Run §6 before finalizing any feature ([[System/Engineering-Rules#22. Security Sanity-Check]]).
 
 ## 1. Environment Variables & Config

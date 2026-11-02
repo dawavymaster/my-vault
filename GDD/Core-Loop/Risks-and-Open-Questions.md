@@ -11,6 +11,10 @@ tags:
 
 # 9. Risks & Open Questions
 
+## TL;DR
+- Top risks: wipe punishment for young players, solo vs co-op balance, content treadmill (all High).
+- Open: personal vs crew islands (current: personal that can merge); narrative kept light through faction contracts.
+
 | # | Risk / question | Impact | Mitigation / next step |
 |---|---|---|---|
 | 1 | Losing haul on a wipe may feel too punishing for younger players | High | Playtest wipe insurance at 20% vs 40%; add "Easy Storm" setting for [[Expedition-Session-Loop\|Shallows]] |

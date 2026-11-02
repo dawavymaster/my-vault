@@ -17,6 +17,11 @@ tags:
 
 # Driftwrights — Game Design Document: Core Loop
 
+## TL;DR
+- Hub for the *Driftwrights* GDD: co-op salvage-and-build, crews of 1–4 raid storm ruins and grow a shared island base.
+- Placeholder concept; structure, formulas and tables are reusable.
+- Table of contents links every atomic section note in `GDD/Core-Loop/`.
+
 > [!warning] Working concept
 > The vault had no existing game concept, so this GDD uses an **original placeholder concept** (*Driftwrights*) to make the systems concrete. The structure, formulas and tables are meant to be reused. Swap in your own setting, names and numbers. All values are **starting points for tuning**, not final balance.
 

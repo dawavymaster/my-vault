@@ -11,6 +11,10 @@ tags:
 
 # 6.9 Network & Technical Requirements
 
+## TL;DR
+- Server-authoritative combat/loot/economy with client-predicted movement; 30 Hz expeditions, 10–20 Hz hubs.
+- Interest radius ~250 studs, 120 s reconnect window, transactional market saves, full cross-play.
+
 | Aspect | Requirement |
 |---|---|
 | Authority | Server-authoritative for combat, loot, inventory, economy; client prediction for movement and grapple |

@@ -11,6 +11,11 @@ tags:
 
 # 4.3 T3 — Gear Tiers (the main power axis)
 
+## TL;DR
+- Five tiers (Scrapforged 100 → Squall-born 280 Item Power), each needing a material and an island station.
+- `ItemPower = TierBase × (1 + 0.04 × UpgradeLevel)`, +0..+5; a +5 stays just below the next tier.
+- Gear Score = average Item Power; recommended per depth (100–280).
+
 | Gear Tier | Name | Item Power | Material required | Station required | Zone source |
 |---|---|---|---|---|---|
 | I | Scrapforged | 100 | Rustplate | Workbench (Island T1) | [[Expedition-Session-Loop\|Shallows]] |

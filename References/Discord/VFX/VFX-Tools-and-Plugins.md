@@ -13,8 +13,8 @@ tags:
 
 # VFX Tools and Plugins
 
-> [!summary] TL;DR
-> Tools mentioned in #vfx threads. Eclipse Animator was free for a limited time. ponytail.dev is recommended for leaner Claude output. The "free VFX Forge" file was not saved.
+## TL;DR
+Tools mentioned in #vfx threads. Eclipse Animator was free for a limited time. ponytail.dev is recommended for leaner Claude output. The "free VFX Forge" file was not saved.
 
 | Tool | What it is | Source |
 |---|---|---|

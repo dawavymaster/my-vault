@@ -11,6 +11,10 @@ status: active
 
 # Memory Compaction
 
+## TL;DR
+- If `## Current State` in [[Active-Working-Memory]] exceeds 50 lines, compact before any other work.
+- Summarize finished items into one bullet in [[Long-Term-Memory]] with IDs and links, then clear them.
+
 Keeps [[Active-Working-Memory]] small by moving finished work into [[Long-Term-Memory]].
 
 ## 1. Trigger

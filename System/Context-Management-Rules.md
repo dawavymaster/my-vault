@@ -10,6 +10,10 @@ status: active
 
 # Context Management Rules
 
+## TL;DR
+- Decides what enters context, when and for how long: budget, discover before reading, traversal, what to keep.
+- Covers large notes, session continuity and conflict resolution.
+
 Rules for deciding **what enters the agent's context, when, and for how long**.
 - [[Agent-Core-Directives]] has the overall rules and the [[Agent-Core-Directives#2. Vault Map|vault map]].
 - [[Token-Optimization]] has the tactics for keeping each load cheap.

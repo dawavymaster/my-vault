@@ -11,6 +11,11 @@ status: active
 
 # Luau Architecture
 
+## TL;DR
+- Server logic = `<Name>Service` modules, client logic = `<Name>Controller` modules, each with Init/Start.
+- Only the two `Runtime` scripts are Scripts; they load and start every module.
+- Includes the Runtime bootstrap and Service/Controller templates.
+
 The required code structure for this project. It extends [[CLAUDE#3. Project Structure]] and is enforced by [[Agent-Core-Directives#4. Writing Rules]].
 
 ## 1. Rules

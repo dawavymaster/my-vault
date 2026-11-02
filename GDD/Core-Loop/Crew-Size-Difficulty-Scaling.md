@@ -11,6 +11,10 @@ tags:
 
 # 6.3 Difficulty Scaling by Crew Size
 
+## TL;DR
+- Enemy HP, count, storm rate and loot scale with crew size 1–4 (e.g. solo 0.6× HP, 4-crew 1.2× HP).
+- Solo players get a companion drone that auto-banks and revives once per run.
+
 | Crew size | Enemy HP | Enemy count | Storm pressure rate | Loot per player |
 |---|---|---|---|---|
 | 1 | 0.6× | 0.5× | 0.85× | 1.0× |

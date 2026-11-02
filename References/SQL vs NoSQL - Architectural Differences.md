@@ -13,10 +13,10 @@ status: reference
 
 # SQL vs NoSQL — Architectural Differences
 
-> [!summary] TL;DR
-> **SQL (relational)** databases store data in normalized tables with a fixed schema, use a declarative query language (SQL) with joins, and are built around strong **ACID** transactions, traditionally on a single primary node that scales **vertically**.
-> **NoSQL** is an umbrella term for non-relational systems (document, key-value, wide-column, graph) that trade some of those guarantees for **flexible schemas**, **access-pattern-driven data modeling**, and **horizontal scale-out** via built-in sharding and replication, often with tunable or eventual consistency (**BASE**).
-> The line has blurred a lot: Postgres has JSONB, MongoDB has multi-document ACID transactions, and **NewSQL** systems (Spanner, CockroachDB, TiDB, YugabyteDB) offer SQL + ACID + horizontal scale.
+## TL;DR
+**SQL (relational)** databases store data in normalized tables with a fixed schema, use a declarative query language (SQL) with joins, and are built around strong **ACID** transactions, traditionally on a single primary node that scales **vertically**.
+**NoSQL** is an umbrella term for non-relational systems (document, key-value, wide-column, graph) that trade some of those guarantees for **flexible schemas**, **access-pattern-driven data modeling**, and **horizontal scale-out** via built-in sharding and replication, often with tunable or eventual consistency (**BASE**).
+The line has blurred a lot: Postgres has JSONB, MongoDB has multi-document ACID transactions, and **NewSQL** systems (Spanner, CockroachDB, TiDB, YugabyteDB) offer SQL + ACID + horizontal scale.
 
 ---
 

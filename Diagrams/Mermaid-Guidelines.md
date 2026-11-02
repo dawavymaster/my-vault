@@ -11,6 +11,10 @@ status: active
 
 # Mermaid Guidelines
 
+## TL;DR
+- Draw a Mermaid diagram **before** coding any complex system (3+ states, real-time loops, client↔server, branching on failure).
+- Every node maps to code; show failure paths and cleanup points.
+
 > [!important] Rule
 > Whenever designing a complex system (like factory automation loops or UI state machines), write a Mermaid.js flowchart in a markdown code block first to map the logic visually before writing any Luau code.
 

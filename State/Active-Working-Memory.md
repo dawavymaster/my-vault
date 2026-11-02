@@ -28,9 +28,9 @@ A short snapshot of **what the agent is doing right now**: current task, files i
 | **Active task** | — (idle) |
 | **Backlog item** | Last closed: `T-045` |
 | **Files in play** | — |
-| **Last command** | Imported SmashBrain notes → `References/SmashBrain/` (text only; images gitignored; media left in `D:\24243\SmashBrain.rar`); SB `Economy` → `SB-Economy`; 38 own links pinned to LihFolk paths |
-| **Last result** | pass: `lint.js` 46,928 notes, 0 errors / 79 warnings |
-| **Next step** | Backfill `## TL;DR` on the 79 notes `node System/tools/lint.js` flags (GDD/Core-Loop first) |
+| **Last command** | TL;DR backfill: `## TL;DR` added to 69 GDD/System/Workflow/etc. notes; 10 `[!summary] TL;DR` callouts converted to headings |
+| **Last result** | pass: `lint.js` 46,928 notes, 0 errors / 0 warnings |
+| **Next step** | — (idle; optional: graphify one SmashBrain subfolder) |
 
 ### Decisions This Task
 - `Knowledge/` MOCs link to existing LihFolk notes; new notes are written only for real gaps (no duplicates)

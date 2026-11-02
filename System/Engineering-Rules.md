@@ -11,6 +11,10 @@ tags:
 
 # Engineering Rules
 
+## TL;DR
+- Full text of CLAUDE.md §17–25: ADRs before major shifts, external integrations, testing, error handling.
+- Also performance budgets, security sanity-check, network security, milestone retro, deployment.
+
 Detailed rules moved out of [[CLAUDE]] to shrink per-turn context. Section numbers match the one-line pointers in CLAUDE.md. Load only the section a task needs.
 
 ## 17. Architecture Decision Records

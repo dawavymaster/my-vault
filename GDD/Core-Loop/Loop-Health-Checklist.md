@@ -11,6 +11,10 @@ tags:
 
 # 3.4 Loop Health Checklist
 
+## TL;DR
+- Targets: first fun < 60 s, first expedition < 8 min, first island upgrade < 15 min.
+- 65–75% of expeditions should end in extraction; > 50% of players push to Depth 2 each session.
+
 | Check | Target |
 |---|---|
 | Time to first "fun" moment (first grapple) | < 60 s from spawn |

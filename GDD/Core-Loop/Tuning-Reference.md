@@ -11,6 +11,9 @@ tags:
 
 # 10. Tuning Reference
 
+## TL;DR
+- One table of every tunable number (XP curve, upgrade costs, depth multipliers, splits, taxes, timers) linking to its source section.
+
 | Parameter | Value | Section |
 |---|---|---|
 | XP curve | `250 × L^1.45` | [[Player-Level]] |

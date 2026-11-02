@@ -10,6 +10,10 @@ status: active
 
 # Git Automation
 
+## TL;DR
+- After a new Luau script or fix passes [[Validation-Loop]], run `git add .` + `git commit -m '[Action]: [desc]'`.
+- Commit before updating State notes; one commit per script or fix; mark `(unverified)` if validation was skipped.
+
 > [!important] Rule
 > Immediately after writing a new Luau script or fixing a bug, and after verifying it compiles, you must automatically execute `git add .` and `git commit -m '[Action]: [Brief description]'` in the terminal to snapshot the progress.
 

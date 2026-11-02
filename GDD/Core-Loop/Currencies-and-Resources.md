@@ -13,6 +13,10 @@ tags:
 
 # 5.1 Currencies & Resources
 
+## TL;DR
+- Scrap (soft, account-bound), Materials (tradeable), Blueprint Fragments, per-faction Reputation, Crew Tokens (2,000/week cap), Aether (premium).
+- Only Materials trade on the player market.
+
 | Resource | Type | Earned from | Spent on | Tradeable? | Cap |
 |---|---|---|---|---|---|
 | **Scrap** | Soft currency | Every salvage, contract, selling to NPC | Crafting fees, island construction, repairs, NPC shop | No (account-bound) | None |

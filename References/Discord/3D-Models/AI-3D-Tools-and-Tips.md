@@ -14,8 +14,8 @@ tags:
 
 # AI 3D Tools and Tips
 
-> [!summary] TL;DR
-> Tools and advice from #3d-models for getting better models out of Claude. Roblox Brain is a free Claude Code plugin that **shares tips with its maintainer by default**. Most people getting good models use a generator (Meshy, ForgeGUI) rather than raw Claude part-building.
+## TL;DR
+Tools and advice from #3d-models for getting better models out of Claude. Roblox Brain is a free Claude Code plugin that **shares tips with its maintainer by default**. Most people getting good models use a generator (Meshy, ForgeGUI) rather than raw Claude part-building.
 
 ## Tools
 | Tool | What it is | Notes | Thread |

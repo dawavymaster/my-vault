@@ -11,6 +11,11 @@ tags:
 
 # 1. Overview
 
+## TL;DR
+- Driftwrights: third-person co-op extraction + base building, 1–4 per crew, 24-player hubs.
+- 12–20 min expeditions; ages 10+; F2P with cosmetic-first monetization.
+- Fantasy: scavenger-engineers salvaging ruins broken by the Squall, a living storm.
+
 | Field | Value |
 |---|---|
 | **Working title** | Driftwrights |

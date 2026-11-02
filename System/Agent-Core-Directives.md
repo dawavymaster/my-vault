@@ -9,6 +9,10 @@ status: active
 
 # Agent Core Directives
 
+## TL;DR
+- Entry point for agent rules: priority order (user → CLAUDE → this → context → tokens).
+- Vault map of every top-level folder, reading/writing rules, link integrity, note conventions, prohibited actions.
+
 The top-level operating rules for any AI agent working in this vault. This is the **entry point** of the System docs:
 - [[Context-Management-Rules]] covers *what* to load and *when*.
 - [[Token-Optimization]] covers *how cheaply* to do it.

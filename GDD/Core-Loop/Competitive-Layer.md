@@ -11,6 +11,10 @@ tags:
 
 # 6.7 Competitive Layer (optional, post-launch)
 
+## TL;DR
+- Optional, post-launch only: Salvage Race (crews compete indirectly) and Regatta (skiff racing).
+- No full-loot PvP; separate loadouts, normalized gear, cosmetic/currency rewards only.
+
 PvE co-op is the core. An optional competitive mode is planned **after launch** to avoid splitting the player base early.
 
 | Mode | Description | Status |

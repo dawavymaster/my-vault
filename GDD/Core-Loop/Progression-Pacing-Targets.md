@@ -11,6 +11,10 @@ tags:
 
 # 4.8 Progression Pacing Targets
 
+## TL;DR
+- Playtime targets per milestone: Island T2 at 2–3 h, Midstorm 5–7 h, Eye Wall 25–35 h.
+- Long tail: full Tier IV kit 60–80 h, Island T5 120–150 h, Level 50 ~180 h.
+
 | Milestone | Target playtime |
 |---|---|
 | [[Island-Tiers\|Island T2]] | 2–3 h |

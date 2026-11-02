@@ -11,6 +11,10 @@ tags:
 
 # 4.7 Season Track (8 weeks)
 
+## TL;DR
+- 8-week season, 50 free + 50 premium levels; ~6 weeks to finish at 4–5 sessions/week.
+- No power on either track; free-track materials capped to about one week of play.
+
 | Track | Levels | Contents | Cost |
 |---|---|---|---|
 | Free | 50 | Currency, materials, ~30% of cosmetics, 1 blueprint | Free |

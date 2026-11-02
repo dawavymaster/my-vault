@@ -13,6 +13,10 @@ tags:
 
 # 6.2 Crew Formation & Matchmaking
 
+## TL;DR
+- Party, go solo (scaled difficulty) or quick-crew matchmaking.
+- Match on zone, depth, Gear Score (±30), region (< 120 ms, widening to 180 ms), language and voice preference.
+
 ```mermaid
 flowchart LR
   A[Player in hub or island] --> B{Has a crew?}

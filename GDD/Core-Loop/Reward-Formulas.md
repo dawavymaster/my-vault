@@ -11,6 +11,11 @@ tags:
 
 # 5.3 Reward Formulas
 
+## TL;DR
+- `Scrap = Σ node_value × DepthMult (1.0/1.8/3.0) × CrewBonus (+8%/extra member) × ExtractBonus (1.10 clean)`.
+- Loot is instanced per player; materials split 70% personal / 30% crew pool.
+- Upgrade cost `400 × tier^1.6 × 1.5^n`, n = 1..5.
+
 **Expedition [[Currencies-and-Resources|Scrap]] reward:**
 ```
 Scrap = Σ(node_value) × DepthMult × CrewBonus × ExtractBonus

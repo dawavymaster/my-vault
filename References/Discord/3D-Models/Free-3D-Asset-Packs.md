@@ -14,8 +14,8 @@ tags:
 
 # Free 3D Asset Packs (die)
 
-> [!summary] TL;DR
-> Five free, editable model packs from #3d-models, aimed at simulator / Steal-an-Egg style games. The files are in `attachments/`.
+## TL;DR
+Five free, editable model packs from #3d-models, aimed at simulator / Steal-an-Egg style games. The files are in `attachments/`.
 
 > [!warning] Third-party files
 > Scanned 2026-11-02 for scripts and backdoor patterns. **None of the 5 files contain Script, LocalScript or ModuleScript objects.** The `.rbxl` files only include the default services. Still insert them into a blank place first.

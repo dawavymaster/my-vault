@@ -11,6 +11,11 @@ tags:
 
 # 3.2 Session Loop — the Expedition (12–20 min)
 
+## TL;DR
+- Prep → Launch → Shallows → Midstorm → Eye Wall → Extract → Debrief; extract from any depth.
+- Squall Timer: storm pressure fills over time (faster with noise); at 100% the depth collapses and players get 60 s to leave.
+- A wipe loses the unbanked haul.
+
 ```mermaid
 stateDiagram-v2
   [*] --> Prep

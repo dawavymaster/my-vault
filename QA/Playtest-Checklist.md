@@ -10,6 +10,10 @@ status: active
 
 # Playtest Checklist
 
+## TL;DR
+- Pre-playtest checks: Studio Server + 2/4 clients, clean output, test-place API services.
+- Data persistence (session lock, BindToClose, failed load kicks), remote fuzzing, and more; failures go to [[Bug-Tracker]].
+
 Run these checks before each playtest build. Failures are logged in [[Bug-Tracker]]. Design health checks for the loops are in [[Loop-Health-Checklist]].
 
 ## 1. Setup

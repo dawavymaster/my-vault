@@ -10,6 +10,11 @@ tags:
 ---
 
 # Milestone Retro
+
+## TL;DR
+- Close a milestone only when its backlog is done, tests are green and no open errors remain.
+- Write `Retros/Retro-<Milestone>-<date>.md`: shipped, worked, hurt, lessons (→ System update or ADR), carry-over.
+
 Protocol to close a phase when a major feature set is completed. Triggered by the user ("run milestone retro") or proposed by the agent when every backlog item of a milestone is done; the agent asks before starting ([[System/Engineering-Rules#24. Milestone Retro]]).
 
 ## 1. Trigger Check

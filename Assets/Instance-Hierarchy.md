@@ -11,6 +11,11 @@ status: active
 
 # Instance Hierarchy
 
+## TL;DR
+- Where assets live: `ReplicatedStorage.Assets` (client-visible), `ServerStorage.Assets` (server spawns), `Workspace.Map/<Biome>/<Zone>`, `Workspace.Runtime`.
+- Standard model: `MDL_` Model with an invisible, massless `Root` PrimaryPart and `AssetVersion` attribute.
+- Covers grouping, pivots and rigging; names follow [[Naming-Conventions]].
+
 Rules for grouping, pivoting and rigging every model. Names follow [[Naming-Conventions]]. Enforced by [[Agent-Core-Directives]].
 
 ## 1. Where Assets Live

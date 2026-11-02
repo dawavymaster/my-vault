@@ -13,6 +13,11 @@ tags:
 
 # 5.7 Monetization Guardrails
 
+## TL;DR
+- Allowed: cosmetics, season premium track, generous convenience (presets, storage).
+- Banned: power/stat sales, paid materials, randomized paid loot, blocking timers, sold XP boosts.
+- Every paid item shows exact contents and price; follows age-10+ platform rules.
+
 | ✅ Allowed | ❌ Not allowed |
 |---|---|
 | Cosmetics: character, skiff, island decor, emotes | Gear, Item Power, stat boosts |

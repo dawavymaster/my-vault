@@ -13,8 +13,8 @@ tags:
 
 # AI UI Workflow Tips
 
-> [!summary] TL;DR
-> To avoid "AI slop" UI, feed Claude real references (professional UI/UX artists' portfolios, anime-game UIs) instead of generic prompts. Use subagents on a cheaper model for background work. There's also a reusable image-model prompt for game thumbnails.
+## TL;DR
+To avoid "AI slop" UI, feed Claude real references (professional UI/UX artists' portfolios, anime-game UIs) instead of generic prompts. Use subagents on a cheaper model for background work. There's also a reusable image-model prompt for game thumbnails.
 
 ## References beat prompts
 - Find a game UI you like, look up its **UI/UX technical artist or motion designer**, and send their portfolio (ArtStation, Pinterest, Behance) to the model for inspiration. Source: [Diegetic UI](https://discord.com/channels/1553505173136081030/1556648346318536734), a complex *The Division*-style UI built by Claude.

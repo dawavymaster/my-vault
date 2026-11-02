@@ -11,6 +11,11 @@ tags:
 
 # 5.4 Durability & Loss
 
+## TL;DR
+- Durability loss: 3/6/10% per expedition by depth, 5% when downed, 25% on crew wipe.
+- At 0% an item works at 50% until repaired; it never breaks.
+- Repair = `ItemPower × 2 × missing_durability%` Scrap.
+
 | Event | Durability loss |
 |---|---|
 | Per expedition ([[Expedition-Session-Loop\|Shallows]] / Midstorm / Eye Wall) | 3% / 6% / 10% |

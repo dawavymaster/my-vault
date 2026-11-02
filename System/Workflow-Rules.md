@@ -11,6 +11,10 @@ tags:
 
 # Workflow Rules
 
+## TL;DR
+- Full text of CLAUDE.md §8, §10–16 and §26: frontmatter + TL;DR, pre-flight, references lookup, QA logging.
+- Also index-first lookup, strict code output, traversal, tech-stack compatibility and graph traversal.
+
 Detailed rules moved out of [[CLAUDE]] to shrink per-session context. Section numbers match the one-line pointers in CLAUDE.md. Load only the section a task needs (`node System/tools/vault.js --section "Workflow-Rules#<Heading>"`).
 
 ## 8. Frontmatter & Tag-First Discovery

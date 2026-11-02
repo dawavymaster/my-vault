@@ -10,6 +10,12 @@ tags:
 ---
 
 # TDD Standards
+
+## TL;DR
+- Jest-Lua only (TestEZ banned); installed via Wally into `ServerStorage.DevPackages`.
+- `tests/` mirrors `src/` with one `.spec.luau` per module, mapped to `ServerStorage.Tests`.
+- Structure: `describe(Module)` → `describe(method)` → `it(behaviour)`.
+
 Unit testing rules for all Luau in `src/`. Enforced by [[System/Engineering-Rules#19. Testing Requirement]].
 
 ## 1. Framework

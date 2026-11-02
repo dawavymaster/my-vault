@@ -10,6 +10,10 @@ status: active
 
 # Token Optimization
 
+## TL;DR
+- Do vault work with the fewest tokens without losing correctness (correctness always wins).
+- Tool selection, search patterns, read sizing, edit and output economy, anti-patterns.
+
 Tactics for doing vault work with the **fewest tokens, without losing correctness**.
 - These tactics serve [[Agent-Core-Directives]] and never override it ([[Agent-Core-Directives#1. Priority Order]]).
 - They put the loading decisions in [[Context-Management-Rules]] into practice.

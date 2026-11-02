@@ -11,6 +11,10 @@ tags:
 
 # 7. Retention & Live Ops Hooks
 
+## TL;DR
+- Hooks per timescale: session near-misses, 3 daily and 5 weekly contracts, weekly Storm Modifiers, 8-week seasons.
+- Events: Rich Vein weekends (+50% material) and server-wide community goals.
+
 | Timescale | Hook |
 |---|---|
 | Session | Contracts done, upgrade almost affordable, "one more run" after a near-miss extraction |

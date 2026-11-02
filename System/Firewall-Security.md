@@ -10,6 +10,11 @@ tags:
 ---
 
 # Firewall Security
+
+## TL;DR
+- Per-player token-bucket rate limit on every remote; backend rate limits, CORS, IP allow/blocklists.
+- Egress/ingress filtering, database access rules, and an endpoint design checklist.
+
 Network and application firewall rules for game remotes and any backend service or API we run. Cross-reference when designing network endpoints, database calls, or client-server communication ([[System/Engineering-Rules#23. Network Security Cross-Reference]]).
 
 Scope: Roblox game servers have no configurable network firewall, so rules are applied in-game (application layer) and on any external backend (proxy, webhook receiver, analytics API).

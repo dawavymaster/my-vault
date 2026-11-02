@@ -11,6 +11,10 @@ tags:
 
 # 3.1 Moment-to-Moment Loop (5–30 s)
 
+## TL;DR
+- Traverse → Spot (Salvage Lens, 8 s cooldown) → Act (1.5–4 s per node) → Pocket.
+- Haul weight is the per-moment push-your-luck lever: penalties start at 70% fill, pickup blocked at 100%.
+
 | Step | Player action | Feedback | Design notes |
 |---|---|---|---|
 | **Traverse** | Run, jump, grapple-hook between debris, glide | Wind whoosh, speed lines, camera FOV kick | Movement should feel good with no goal at all; it is the "toy" |

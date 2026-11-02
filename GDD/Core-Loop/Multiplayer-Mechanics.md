@@ -11,6 +11,9 @@ tags:
 
 # 6. Multiplayer Mechanics
 
+## TL;DR
+- Hub for multiplayer: sessions, matchmaking, crew scaling, roles, co-op, social, competitive, anti-griefing, network.
+
 
 ## Sections
 - [[Session-Structure]]

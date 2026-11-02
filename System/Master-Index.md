@@ -9,6 +9,11 @@ status: active
 ---
 
 # Master Index
+
+## TL;DR
+- Path → purpose table for every tracked file and folder; read it first to find exact paths.
+- Update it in the same task whenever a file is added, moved or deleted.
+
 Read this first to find exact paths ([[Workflow-Rules#13. Index-First Lookup]]). Update it in the same task whenever a file is added, moved or deleted. `/Archive` and other tools' folders are not listed.
 
 | Path | Purpose |
