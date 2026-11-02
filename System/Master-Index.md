@@ -79,6 +79,19 @@ Read this first to find exact paths ([[CLAUDE#13. Index-First Lookup]]). Update 
 | `References/UI/UI-Hierarchy-Template.md` | UI screen layout |
 | `References/Libraries/` | Third-party library docs (empty) |
 | `References/LihFolk/` | LihFolk Roblox guides (1,333 notes); start at `00 Start Here.md` |
+| `References/Discord/VFX/Claude-VFX-Prompt-Workflow.md` | Claude VFX prompting |
+| `References/Discord/VFX/Free-VFX-Packs.md` | Free crate/ability/weather packs |
+| `References/Discord/VFX/VFX-Tools-and-Plugins.md` | VFX plugins, tips |
+| `References/Discord/VFX/attachments/` | Downloaded post files |
+| `References/Discord/3D-Models/Free-3D-Asset-Packs.md` | Free pets/brainrot/egg packs |
+| `References/Discord/3D-Models/One-Stud-Kit.md` | Stud-style scene generator |
+| `References/Discord/3D-Models/AI-3D-Tools-and-Tips.md` | AI modeling tools, tips |
+| `References/Discord/3D-Models/attachments/` | Downloaded post files |
+| `References/Discord/UI-Design/UI-Packs-and-Resources.md` | GUI packs, icons, skills |
+| `References/Discord/UI-Design/AI-UI-Workflow-Tips.md` | Less-slop UI, thumbnails |
+| `References/Discord/UI-Design/attachments/` | Downloaded post files |
+| `References/Discord/Animations/Claude-Animation-Workflow.md` | Blender-MCP animation tips |
+| `References/Discord/Animations/attachments/` | R6 IK rig |
 | **Lore** | |
 | `Lore/World-Bible.md` | Setting core reference |
 | `Lore/Faction-Politics.md` | Faction relationships, contracts |

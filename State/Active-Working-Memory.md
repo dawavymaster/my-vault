@@ -27,10 +27,10 @@ A short snapshot of **what the agent is doing right now**: current task, files i
 | **Updated** | 2026-11-02 |
 | **Active task** | — (idle) |
 | **Backlog item** | Last closed: `T-039` |
-| **Files in play** | — |
-| **Last command** | Selene std `luau-strict.yml` (base roblox) flags `wait`/`spawn`/`delay` per CLAUDE.md §2 |
-| **Last result** | pass: legacy calls flagged via hook; `selene src tests` 0 warnings |
-| **Next step** | Open Studio + Rojo serve + EnableLoadModule → run Jest suite; then ADR-002 for T-021 |
+| **Files in play** | `References/Discord/{VFX,3D-Models,UI-Design,Animations}/*` (uncommitted) |
+| **Last command** | Imported 4 Discord forums (223 posts): 9 notes + attachments; leaked VFX Forge / Moon Animator skipped |
+| **Last result** | pass: all .rbxl/.rbxm/.blend/zip scanned; no backdoors (only benign demo scripts) |
+| **Next step** | User to review/commit; then Studio + Rojo + Jest suite, ADR-002 for T-021 |
 
 ### Decisions This Task
 - `type` values: config · system · state · mechanic · design · reference · template
