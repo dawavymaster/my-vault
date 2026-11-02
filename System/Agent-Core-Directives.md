@@ -29,7 +29,7 @@ Know the layout before searching. Update this table whenever a top-level folder 
 
 | Path | Purpose | Notes |
 |---|---|---|
-| `/` (root) | Standalone reference notes, [[CLAUDE]] | e.g. [[SQL vs NoSQL - Architectural Differences]] |
+| `/` (root) | [[CLAUDE]], `Vault-Dashboard.base` only | Standalone research notes go in `/References`, e.g. [[SQL vs NoSQL - Architectural Differences]] |
 | `/Templates` | Note templates used by the Obsidian Templates plugin; Luau boilerplates | [[Project Template]]. **Do not fill in** the `{{title}}`/`{{date}}` placeholders. `Luau-Service-Boilerplate.luau` / `Luau-Controller-Boilerplate.luau`: copy these as the base for every new script, never edit them in place |
 | `/GDD` | Game design documents | [[GDD/Core-Loop]] is the hub; its atomic section notes live in `GDD/Core-Loop/` |
 | `/References` | External mechanics, libraries and UI layouts to mimic | `Media/`, `Libraries/`, `UI/`; templates [[Video-Breakdown-Template]], [[UI-Hierarchy-Template]]. Grep first, per [[Workflow-Rules#11. References Lookup]] |

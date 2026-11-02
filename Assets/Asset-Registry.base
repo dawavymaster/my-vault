@@ -1,0 +1,63 @@
+filters:
+  and:
+    - file.ext == "md"
+    - file.hasTag("asset")
+    - '!file.inFolder("Templates")'
+    - '!file.inFolder("Archive")'
+formulas:
+  over_budget: if(tri_count > 2000, "⚠ check budget", "")
+properties:
+  file.name:
+    displayName: Asset
+  asset_status:
+    displayName: Stage
+  source:
+    displayName: Source
+  tri_count:
+    displayName: Tris
+  texture_resolution:
+    displayName: Texture
+  rigged:
+    displayName: Rigged
+  roblox_asset_id:
+    displayName: Asset ID
+  formula.over_budget:
+    displayName: Budget
+views:
+  - type: table
+    name: All Assets
+    groupBy:
+      property: asset_status
+      direction: ASC
+    order:
+      - file.name
+      - source
+      - tri_count
+      - formula.over_budget
+      - texture_resolution
+      - rigged
+      - roblox_asset_id
+  - type: table
+    name: Awaiting Import
+    filters:
+      or:
+        - asset_status == "exported"
+        - roblox_asset_id == ""
+    order:
+      - file.name
+      - asset_status
+      - source
+      - tri_count
+  - type: table
+    name: Over Prop Budget
+    filters:
+      and:
+        - tri_count > 2000
+    order:
+      - file.name
+      - tri_count
+      - texture_resolution
+      - asset_status
+    sort:
+      - property: tri_count
+        direction: DESC

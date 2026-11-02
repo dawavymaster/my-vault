@@ -27,6 +27,10 @@ tags:
 - [[MOC-Monetization-Compliance]]: Monetization, Analytics & Compliance
 - [[MOC-Community-Resources]]: Resource Hub & Community
 
+### Project Hubs (this game)
+- [[Luau-Architecture-MOC]]: Driftwrights code: standards → modules → tests
+- [[Blender-Roblox-Pipeline-MOC]]: Blender → Roblox asset pipeline and budgets
+
 ## Suggested Paths
 - **New to the stack:** [[External Tooling - Rojo Wally Selene StyLua|Rojo]] → [[Strict Type Checking|Strict Mode]] → [[Services-and-GetService]] → [[Replication Rules|Replication Model]] → [[RemoteEvents RemoteFunctions and Unreliable Remotes|RemoteEvents and RemoteFunctions]].
 - **Shipping secure gameplay:** [[Server Authority and Validation|Server Authoritative Validation]] → [[Rate Limiting and Abuse Prevention|Rate Limiting]] → [[Exploits and Anti-Cheat|Anti Cheat Patterns]] → [[Session Locking and Profile Libraries|Session Locking]].

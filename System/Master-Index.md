@@ -20,7 +20,7 @@ Read this first to find exact paths ([[Workflow-Rules#13. Index-First Lookup]]).
 | `.graphifyignore` | Graphify index exclusions |
 | `graphify-out/` | Graphify knowledge graph output |
 | `Vault-Dashboard.base` | Frontmatter notes dashboard |
-| `SQL vs NoSQL - Architectural Differences.md` | Database comparison research |
+| `References/SQL vs NoSQL - Architectural Differences.md` | Database comparison research |
 | **System** | |
 | `System/Master-Index.md` | Vault path index |
 | `System/Agent-Core-Directives.md` | Agent rules entrypoint |
@@ -38,6 +38,13 @@ Read this first to find exact paths ([[Workflow-Rules#13. Index-First Lookup]]).
 | `System/tools/checklinks.js` | Wikilink checker script |
 | `System/tools/link-graphify.js` | Graphify post-export prune/backlinks |
 | `System/tools/vault.js` | One-call ranked note search |
+| `System/tools/lint.js` | Frontmatter schema + broken-wikilink lint (§8) |
+| `System/Remote-Registry.md` | Every RemoteEvent/Function: payload, owner, server validation |
+| `Assets/Asset-Registry.base` | Bases view of `#asset` notes: stage, tris, asset ID |
+| `Knowledge/00_MOC/Luau-Architecture-MOC.md` | Hub for this game's code: standards → modules → tests |
+| `Knowledge/00_MOC/Blender-Roblox-Pipeline-MOC.md` | Model → export → import pipeline, per-asset budgets |
+| `Templates/Luau-Module-Note-Template.md` | Doc note for a new Luau module |
+| `Templates/Asset-Note-Template.md` | 3D asset tracking note (feeds Asset-Registry) |
 | `System/External-Documentation.md` | Orphaned external docs hub — [[External-Documentation]] |
 | `System/Engineering-Rules.md` | ADR, testing, security rules |
 | `System/Workflow-Rules.md` | Pre-flight, lookup, output rules |
@@ -81,6 +88,7 @@ Read this first to find exact paths ([[Workflow-Rules#13. Index-First Lookup]]).
 | `References/UI/UI-Hierarchy-Template.md` | UI screen layout |
 | `References/Libraries/` | Third-party library docs (empty) |
 | `References/LihFolk/` | LihFolk Roblox guides (1,333 notes); start at `00 Start Here.md` |
+| `Knowledge/` | PARA hub layer over LihFolk: 10 domain folders, hub at `00_MOC/Roblox-Dev-Hub.md`, 9 gap notes |
 | `References/Discord/VFX/Claude-VFX-Prompt-Workflow.md` | Claude VFX prompting |
 | `References/Discord/VFX/Free-VFX-Packs.md` | Free crate/ability/weather packs |
 | `References/Discord/VFX/VFX-Tools-and-Plugins.md` | VFX plugins, tips |

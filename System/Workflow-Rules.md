@@ -18,6 +18,8 @@ Detailed rules moved out of [[CLAUDE]] to shrink per-session context. Section nu
   - `type` values: `config` · `system` · `state` · `mechanic` · `design` · `lore` · `reference` · `template`. Use `mechanic` for notes describing a single game mechanic.
   - A new note without frontmatter gets one before any other edit.
   - `status` values: `draft` · `active` · `reference` · `deprecated` · `finished` (templates keep their own values).
+  - Optional keys: `up:` (parent MOC/hub wikilink, quoted), `related:` (list of quoted wikilinks), `aliases:`. Domain extras only where they apply: Luau module docs `side` (server/client/shared) · `implemented_by`; 3D assets `tri_count` · `rigged` · `roblox_asset_id`.
+  - **Lint:** `node System/tools/lint.js` checks these keys and every wikilink (exit 1 on errors; `--staged` for staged notes only). Run it after any rename, move or new note. LihFolk and `copilot/` imports are exempt.
 - **Strictly Grep before any Read** (after checking [[System/Master-Index]], §13). If the index doesn't settle it, find relevant files by searching frontmatter, then Read only the matches:
   - By type: Grep `^type: design` (`files_with_matches`, `glob: "**/*.md"`)
   - By tag: Grep `^\s+- economy$`

@@ -1,307 +1,399 @@
-# Graph Report - Obsidian Vault  (2026-11-02)
+# Graph Report - My Vault  (2026-11-03)
 
 ## Corpus Check
-- 6 files · ~51,787 words
+- 108 files · ~60,722 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 728 nodes · 1301 edges · 51 communities (42 shown, 9 thin omitted)
-- Extraction: 93% EXTRACTED · 7% INFERRED · 0% AMBIGUOUS · INFERRED: 92 edges (avg confidence: 0.86)
-- Token cost: 89,619 input · 0 output
+- 912 nodes · 1733 edges · 64 communities (61 shown, 3 thin omitted)
+- Extraction: 92% EXTRACTED · 7% INFERRED · 0% AMBIGUOUS · INFERRED: 129 edges (avg confidence: 0.84)
+- Token cost: 0 input · 0 output
 
 ## Community Hubs (Navigation)
-- Maid & Controller Template
-- Link Checker Script
-- Logger Module
-- Rojo Runtime Entrypoints
-- ErrorCodes Module
-- EconomyManager Module
-- fetch-x Shell Script
-- Transcript Shell Script
-- CI Pipeline Template
-- fetch-x PowerShell Script
-- Transcript PowerShell Script
-- TDD Standards
-- Luau Architecture & Templates
-- Overview & Monetization
-- Multi-Tier Progression
-- Bug & Error Logs
-- Tech Stack & Data Schemas
-- Faucets, Sinks & Risks
-- Meta Loop & Reputation
-- Firewall Security
-- Faction Politics
-- Driftwrights GDD Hub
-- Asset Pipeline Conventions
-- Obsidian Markdown Skill
-- Gear Tiers
-- Moment-to-Moment Loop
-- Embeds & Bases Methods
-- Testing & Deployment
-- NPC Vendors & Rewards
-- API Standards
-- Error Handling Protocols
 - SQL vs NoSQL Reference
+- Vault Tooling Scripts
+- Knowledge MOC Hub
+- CI Pipeline Template
+- Runtime & Master Index
+- Multiplayer Design
+- Economy & Progression Code
+- Multi-Tier Progression
+- Luau Boilerplates & Maid
+- Engineering Rules & APIs
+- Crew Roles
+- Error Codes & Handling
+- Asset Naming & Hierarchy
+- Memory Management
+- GDD Hub & Metrics
+- Islands, Rep & Contracts
+- Selene Config
+- QA & Bug Tracking
+- Logger Module
+- Validation & Git Loop
+- Expedition Session Loop
+- World Bible & Squall
+- Security Policy & Firewall
+- Obsidian Markdown Skill
+- TDD & Jest-Lua
+- Rewards & Co-op
+- DataStore Session Locking
+- Anti-Griefing & Telemetry
+- Nested Gameplay Loops
+- Workflow Rules
+- Tech Stack Versions
+- Economy Faucets & Sinks
 - JSON Canvas Skill
-- Obsidian Bases Skill
-- Bases Functions
-- Copilot Relay Skills
-- Live Ops Hooks
-- Task Backlog & Modules
-- Performance Budgets
-- Season Track & Monetization
-- Context Management Rules
-- Engineering Rules
+- Agent Core Directives
+- Luau Architecture
+- Animation & Blender Tools
+- AI Asset Workflows
+- Free Asset Packs
+- Retro & Compaction
+- Bases Reference
+- Currencies
+- Market Pricing & Risks
 - Token Optimization
-- Link Integrity & Verification
+- CI/CD Pipelines
+- Copilot Skills
+- Faction Politics
+- Market & Persistence Tuning
+- Active Working Memory
+- Bases Date Functions
+- Remote Security Standards
+- AI 3D Generators
+- UI Packs
+- CLAUDE.md Rules
+- fetch-x (sh)
+- youtube-transcript (sh)
+- Backlog & Prompt Library
+- Video Breakdown Template
+- Context Management
+- fetch-x (ps1)
+- youtube-transcript (ps1)
+- Bases Skill
 - Callouts Reference
-- Anti-Griefing & Run Progression
-- Economy Currencies & Sinks
-- Vault Rules (CLAUDE.md)
-- Memory & State Notes
+- One-Stud Kit
+- Selene Lint Hook
 
 ## God Nodes (most connected - your core abstractions)
-1. `GDD - Core Loop (Driftwrights)` - 54 edges
-2. `Task Backlog` - 50 edges
-3. `Tech Stack` - 37 edges
-4. `Master Index` - 32 edges
-5. `Luau Architecture` - 31 edges
-6. `Security Standards` - 31 edges
-7. `Agent Core Directives` - 25 edges
-8. `Memory Management` - 25 edges
-9. `DataStore Protocol` - 25 edges
-10. `Validation Loop` - 23 edges
+1. `SQL vs NoSQL - Architectural Differences` - 56 edges
+2. `GDD: Core Loop (Driftwrights)` - 53 edges
+3. `Master Index` - 50 edges
+4. `Agent Core Directives` - 42 edges
+5. `Tech Stack` - 41 edges
+6. `Task Backlog` - 40 edges
+7. `Luau Architecture` - 40 edges
+8. `Validation Loop` - 35 edges
+9. `Security Standards` - 34 edges
+10. `Workflow Rules` - 33 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `Regression Patterns` --semantically_similar_to--> `Known Patterns`  [INFERRED] [semantically similar]
-  QA/Bug-Tracker.md → State/Error-Resolution-Log.md
-- `Reading Rules` --semantically_similar_to--> `Frontmatter & Tag-First Discovery`  [INFERRED] [semantically similar]
-  System/Agent-Core-Directives.md → CLAUDE.md
-- `Missing Tooling Fallback` --references--> `Rokit`  [INFERRED]
-  Workflows/Validation-Loop.md → System/Tech-Stack.md
-- `Exponential Backoff Retry` --semantically_similar_to--> `withRetry`  [INFERRED] [semantically similar]
-  Integrations/API-Standards.md → System/DataStore-Protocol.md
+- `Jest-Lua` --semantically_similar_to--> `TestEZ (rejected)`  [INFERRED] [semantically similar]
+  Testing/TDD-Standards.md → Decisions/ADR-001-Unit-Test-Framework.md
+- `Architectural Lessons Summary` --semantically_similar_to--> `QA Logging (§12)`  [INFERRED] [semantically similar]
+  Workflows/Milestone-Retro.md → System/Workflow-Rules.md
 - `TemplateController.new()` --calls--> `Maid.new()`  [INFERRED]
   Templates/Luau-Controller-Boilerplate.luau → src/shared/Maid.luau
+- `TemplateService.new()` --calls--> `Maid.new()`  [INFERRED]
+  Templates/Luau-Service-Boilerplate.luau → src/shared/Maid.luau
+- `Roblox Secrets Store (HttpService:GetSecret)` --references--> `Error Resolution Log`  [EXTRACTED]
+  Integrations/API-Standards.md → State/Error-Resolution-Log.md
 
 ## Import Cycles
 - None detected.
 
 ## Hyperedges (group relationships)
-- **Crew Soft Roles** — gdd_core_loop_crew_roles_cutter, gdd_core_loop_crew_roles_warden_breaker, gdd_core_loop_crew_roles_rigger, gdd_core_loop_crew_roles_medic_mechanic, gdd_core_loop_crew_roles_navigator [EXTRACTED 1.00]
-- **DataStore persistence safety pattern** — system_datastore_protocol_session_locking, system_datastore_protocol_withretry, system_datastore_protocol_bindtoclose_shutdown_save, system_datastore_protocol_never_save_unloaded_data [EXTRACTED 1.00]
-- **Layered security standards (policy, remotes, firewall)** — system_security_policy, system_security_standards, system_firewall_security, system_security_policy_security_sanity_check, system_firewall_security_endpoint_design_checklist [EXTRACTED 1.00]
-- **Validate -> Commit -> Update State pipeline** — workflows_validation_loop_validation_checks, workflows_validation_loop_fix_loop, workflows_git_automation_commit_after_validation, state_active_working_memory [EXTRACTED 1.00]
-- **Runtime-driven Service/Controller lifecycle** — system_luau_architecture_runtime_bootstrap, system_luau_architecture_init_start_lifecycle, system_luau_architecture_service, system_luau_architecture_controller, system_luau_architecture_remotes_folder [EXTRACTED 1.00]
-- **Agent Rule Priority Hierarchy** — claude, system_agent_core_directives, system_context_management_rules, system_token_optimization, state_active_working_memory [EXTRACTED 1.00]
-- **Agent State Notes** — state_active_working_memory, state_task_backlog, state_error_resolution_log, state_long_term_memory [EXTRACTED 1.00]
-- **Faction-to-Biome Pairing** — lore_faction_politics_keel_union, lore_faction_politics_prism_circle, lore_faction_politics_choir_keepers, lore_faction_politics_undertow_compact, lore_world_bible_rustreach, lore_world_bible_glasswind, lore_world_bible_hollow_choir, lore_world_bible_undertow [EXTRACTED 1.00]
-- **Multi-Tier Progression Layers** — gdd_core_loop_run_progression_relic_cores, gdd_core_loop_multi_tier_progression_player_level, gdd_core_loop_gear_tiers, gdd_core_loop_island_tiers, gdd_core_loop_reputation_and_zones, gdd_core_loop_multi_tier_progression_mastery_prestige, gdd_core_loop_season_track [EXTRACTED 1.00]
 - **Obsidian Markdown skill and its focused reference files** — copilot_skills_obsidian_markdown_skill, copilot_skills_obsidian_markdown_references_callouts, copilot_skills_obsidian_markdown_references_embeds, copilot_skills_obsidian_markdown_references_properties [EXTRACTED 1.00]
-- **Economy Integrity & Anti-Exploit Controls** — gdd_core_loop_anti_griefing_and_fair_play_rmt_bot_controls, gdd_core_loop_anti_griefing_and_fair_play_server_authoritative_validation, gdd_core_loop_economy_telemetry_and_levers_scrap_concentration_alert, gdd_core_loop_risks_and_open_questions_market_manipulation_risk, gdd_core_loop_faucets_and_sinks_market_tax [INFERRED 0.75]
 - **Block ID addressing for links and list embeds** — copilot_skills_obsidian_markdown_skill_block_references, copilot_skills_obsidian_markdown_skill_wikilinks, copilot_skills_obsidian_markdown_references_embeds_list_embed [INFERRED 0.85]
-- **Economy Sink/Faucet Health Loop** — gdd_core_loop_faucets_and_sinks_health_rule, gdd_core_loop_economy_telemetry_and_levers_sink_faucet_ratio_lever, gdd_core_loop_key_metrics_and_telemetry_sink_faucet_ratio_target, gdd_core_loop_risks_and_open_questions_economy_inflation_risk, gdd_core_loop_faucets_and_sinks_sinks [INFERRED 0.85]
-- **Expedition Risk/Reward Loop** — gdd_core_loop_expedition_session_loop_squall_timer, gdd_core_loop_expedition_session_loop_banking, gdd_core_loop_expedition_session_loop_extraction_outcomes, gdd_core_loop_design_pillars_push_your_luck, gdd_core_loop_durability_and_loss_repair_cost_formula [INFERRED 0.85]
-- **Market Price Controls** — gdd_core_loop_npc_vendors_sell_back, gdd_core_loop_npc_vendors_npc_buy, gdd_core_loop_player_market_price_bands, gdd_core_loop_player_market_sale_tax [INFERRED 0.85]
-- **Test & Release Pipeline** — decisions_adr_001_unit_test_framework_jest_lua, deployment_ci_cd_pipelines_test_stage, workflows_validation_loop, testing_tdd_standards, deployment_ci_cd_pipelines_release [INFERRED 0.85]
-- **Token-Saving Lookup Rules** — claude_startup_protocol, claude_index_first_lookup, claude_frontmatter_tag_first_discovery, claude_strict_traversal_rule, claude_graph_traversal_rule [INFERRED 0.85]
-- **Progression milestone gates (Island, Gear, Rep, Level)** — gdd_core_loop_progression_pacing_targets_pacing_targets, gdd_core_loop_island_tiers_island_tier_ladder, gdd_core_loop_gear_tiers_gear_tier_table, gdd_core_loop_reputation_and_zones_rep_ranks, gdd_core_loop_player_level_level_unlocks [EXTRACTED 1.00]
-- **Zone depth ladder (Shallows, Midstorm, Eye Wall)** — gdd_core_loop_gear_tiers_shallows, gdd_core_loop_gear_tiers_midstorm, gdd_core_loop_gear_tiers_eye_wall, gdd_core_loop_gear_tiers_gear_score [EXTRACTED 1.00]
+- **Scrap faucet/sink balance and monitoring** — gdd_core_loop_faucets_and_sinks_faucets, gdd_core_loop_faucets_and_sinks_sinks, gdd_core_loop_faucets_and_sinks_health_rule, gdd_core_loop_economy_telemetry_and_levers_sink_faucet_ratio_alert, gdd_core_loop_durability_and_loss_repair_cost_formula, gdd_core_loop_currencies_and_resources_scrap [INFERRED 0.85]
+- **Expedition depths Shallows to Eye Wall under Squall pressure** — gdd_core_loop_expedition_session_loop_shallows, gdd_core_loop_expedition_session_loop_midstorm, gdd_core_loop_expedition_session_loop_eye_wall, gdd_core_loop_expedition_session_loop_squall_timer, gdd_core_loop_expedition_session_loop_beacon_anchors, gdd_core_loop_expedition_session_loop_extract [EXTRACTED 1.00]
+- **CI/CD build-test-release-rollback pipeline** — deployment_ci_cd_pipelines_build_stage, deployment_ci_cd_pipelines_test_stage, deployment_ci_cd_pipelines_release_stage, deployment_ci_cd_pipelines_rollback, testing_tdd_standards_jest_lua [EXTRACTED 1.00]
+- **Market price stability controls** — gdd_core_loop_npc_vendors_sell_back_floor, gdd_core_loop_npc_vendors_buy_ceiling, gdd_core_loop_player_market_price_bands, gdd_core_loop_player_market_sale_tax, gdd_core_loop_key_metrics_and_telemetry_sink_faucet_ratio [INFERRED 0.85]
+- **No pay-for-power / options-not-stats rules** — gdd_core_loop_monetization_guardrails_cosmetic_only_monetization, gdd_core_loop_season_track_no_power_rule, gdd_core_loop_player_level_options_not_stats, gdd_core_loop_player_market_gear_bound_on_craft [INFERRED 0.85]
+- **Six-tier progression stack** — gdd_core_loop_run_progression_relic_cores, gdd_core_loop_player_level, gdd_core_loop_island_tiers, gdd_core_loop_reputation_and_zones, gdd_core_loop_mastery_and_prestige, gdd_core_loop_season_track [EXTRACTED 1.00]
+- **Packet compression pipeline (bitmask -> quantize -> buffer -> remote)** — knowledge_03_networking_security___buffers_packet_compression_delta_encoding, knowledge_03_networking_security___buffers_packet_compression_quantization, knowledge_03_networking_security___buffers_packet_compression_remote_batching [EXTRACTED 1.00]
+- **Roblox Dev Hub domain MOC tree** — knowledge_00_moc_roblox_dev_hub, knowledge_00_moc_moc_luau_core, knowledge_00_moc_moc_engine_datamodel, knowledge_00_moc_moc_networking_security, knowledge_00_moc_moc_ui_ux, knowledge_00_moc_moc_toolchain_devops, knowledge_00_moc_moc_game_systems, knowledge_00_moc_moc_performance, knowledge_00_moc_moc_monetization_compliance, knowledge_00_moc_moc_community_resources [EXTRACTED 1.00]
+- **Driftwright contract factions** — lore_faction_politics_driftwrights, lore_faction_politics_keel_union, lore_faction_politics_prism_circle, lore_faction_politics_choir_keepers, lore_faction_politics_undertow_compact [EXTRACTED 1.00]
+- **World Bible lore concepts mapped to gameplay systems** — lore_world_bible_the_squall, lore_world_bible_relic_cores, lore_world_bible_aether, lore_world_bible_scrap, lore_world_bible_biome_depths, gdd_core_loop_expedition_session_loop, gdd_core_loop_currencies_and_resources [EXTRACTED 1.00]
+- **Reference-driven Claude asset workflows (animation, UI, VFX, 3D)** — references_discord_animations_claude_animation_workflow_references_and_detail, references_discord_ui_design_ai_ui_workflow_tips_references_beat_prompts, references_discord_vfx_claude_vfx_prompt_workflow_interview_spec_build, references_discord_vfx_vfx_tools_and_plugins_youtube_vfx_guides, references_discord_3d_models_ai_3d_tools_and_tips_score_before_returning [INFERRED 0.75]
+- **QA loop: playtest checks log bugs linked to System standards** — qa_playtest_checklist, qa_bug_tracker, system_security_standards, system_memory_management, system_datastore_protocol [EXTRACTED 1.00]
+- **Session-locked persistence flow** — system_datastore_protocol_load, system_datastore_protocol_save, system_datastore_protocol_withretry, system_datastore_protocol_session_locking, system_datastore_protocol_bindtoclose_shutdown [EXTRACTED 1.00]
+- **Server-authority security stack** — system_security_standards, system_security_policy, system_firewall_security, system_error_handling_protocols [INFERRED 0.85]
+- **Agent rule priority chain** — claude, system_agent_core_directives, system_context_management_rules, system_token_optimization [EXTRACTED 1.00]
+- **Luau change pipeline: patch -> validate -> commit -> update State** — system_workflow_rules_strict_code_output, workflows_validation_loop, workflows_git_automation_commit_rule, state_active_working_memory [EXTRACTED 1.00]
+- **Validation Loop checks** — workflows_validation_loop_rojo_sourcemap, workflows_validation_loop_luau_lsp_analyze, workflows_validation_loop_luau_analyze, workflows_validation_loop_selene [EXTRACTED 1.00]
+- **Milestone close: retro, compaction, backlog reset** — workflows_milestone_retro, workflows_memory_compaction, state_task_backlog, state_long_term_memory [EXTRACTED 1.00]
 
-## Communities (51 total, 9 thin omitted)
+## Communities (64 total, 3 thin omitted)
 
-### Community 1 - "Maid & Controller Template"
+### Community 0 - "SQL vs NoSQL Reference"
 Cohesion: 0.06
-Nodes (21): CrewController.emptyState(), CrewController.new(), CrewController.parseRole(), CrewController.parseState(), Maid.new(), TemplateController._buildUi(), TemplateController.Init(), TemplateController.new() (+13 more)
+Nodes (45): SQL vs NoSQL - Architectural Differences, Abadi - Consistency Tradeoffs (PACELC, 2012), ACID, B+tree Storage Engine, BASE, Chang et al. - Bigtable (OSDI 2006), CAP Theorem, Apache Cassandra (+37 more)
 
-### Community 10 - "Link Checker Script"
-Cohesion: 0.11
-Nodes (11): files, fs, notes, path, alive, cp, dir, fs (+3 more)
+### Community 1 - "Vault Tooling Scripts"
+Cohesion: 0.06
+Nodes (32): files, fs, notes, path, alive, cp, dir, fs (+24 more)
 
-### Community 17 - "Logger Module"
-Cohesion: 0.21
-Nodes (13): defaultSink(), isThrottled(), Logger.configure(), Logger.Critical(), Logger.Debug(), Logger._emit(), Logger.Error(), Logger.Info() (+5 more)
+### Community 2 - "Knowledge MOC Hub"
+Cohesion: 0.12
+Nodes (33): MOC: Resource Hub & Community, MOC: Engine & DataModel, MOC: Game Systems & Algorithms, MOC: Luau Core & Compiler, MOC: Monetization, Analytics & Compliance, MOC: Networking, Security & Buffers, MOC: Performance Optimization & Profiling, MOC: Frameworks, Toolchain & DevOps (+25 more)
 
-### Community 20 - "Rojo Runtime Entrypoints"
-Cohesion: 0.15
-Nodes (4): FakeDataStore.new(), maybeFail(), FakePlayer.new(), newPlayer()
-
-### Community 37 - "ErrorCodes Module"
-Cohesion: 0.43
-Nodes (4): ErrorCodes.fail(), ErrorCodes.get(), ErrorCodes.isRetryable(), ErrorCodes.publicMessage()
-
-### Community 6 - "EconomyManager Module"
-Cohesion: 0.14
-Nodes (15): ProgressionService.sanitize(), ProgressionService.validateIslandTier(), toNonNegativeInt(), EconomyManager.canDirectTrade(), EconomyManager.canSpend(), EconomyManager.canUseMarket(), EconomyManager.grantableEarn(), EconomyManager.isPriceInBand() (+7 more)
-
-### Community 34 - "fetch-x Shell Script"
-Cohesion: 0.57
-Nodes (5): no_license(), relay(), require_relay(), fetch-x.sh script, die()
-
-### Community 35 - "Transcript Shell Script"
-Cohesion: 0.57
-Nodes (5): no_license(), relay(), require_relay(), youtube-transcript.sh script, die()
-
-### Community 4 - "CI Pipeline Template"
+### Community 3 - "CI Pipeline Template"
 Cohesion: 0.08
 Nodes (33): runs-on, steps, environment, if, needs, runs-on, steps, environment (+25 more)
 
-### Community 40 - "fetch-x PowerShell Script"
-Cohesion: 0.60
-Nodes (5): Invoke-Relay(), NoLicense(), Die(), Read-Utf8Body(), RequireRelay()
-
-### Community 41 - "Transcript PowerShell Script"
-Cohesion: 0.60
-Nodes (5): Invoke-Relay(), NoLicense(), Die(), Read-Utf8Body(), RequireRelay()
-
-### Community 0 - "Luau Architecture & Templates"
-Cohesion: 0.06
-Nodes (34): BindToClose Shutdown Save, LOCK_TTL, ExampleController, ExampleService, Maid (cleanup container), Sell Remote Reference Handler, Complex System Criteria, Refinery Passive Production Loop (+26 more)
-
-### Community 11 - "Overview & Monetization"
-Cohesion: 0.18
-Nodes (10): Query: Why does GDD Core Loop connect Currencies to many communities, Driftwrights (working title), Season Premium Track, Vault Map, GDD - Core Loop (Driftwrights), 1. Overview, 5.7 Monetization Guardrails, NPC Profiles (+2 more)
-
-### Community 12 - "Multi-Tier Progression"
-Cohesion: 0.17
-Nodes (11): Island Tier Ladder (Outpost to Stormspire), Skyport (fast-travel), Squall Lightning Rod (weekly bonus), Level Unlocks, XP Curve (250 x L^1.45), Progression Pacing Targets, NPC Profile Template, 4.4 Island Tiers (+3 more)
-
-### Community 13 - "Bug & Error Logs"
-Cohesion: 0.15
-Nodes (12): Bug Entry Template, Bug Severity Levels, Regression Patterns, E-001 Python Unavailable, E-002 Wikilink to Missing Note, Error Entry Template, Known Patterns, Bug Tracker (+4 more)
-
-### Community 14 - "Tech Stack & Data Schemas"
-Cohesion: 0.18
-Nodes (12): Envelope (session lock), DataStore PlayerProgression_v1, Profile Type, Jest-Lua, luau-lsp, MCP: ForgeGUI, MCP: Roblox_Studio, Rojo (+4 more)
-
-### Community 15 - "Faucets, Sinks & Risks"
-Cohesion: 0.12
-Nodes (4): Crew Panel UI State Machine, Crew Island, 9. Risks & Open Questions, 6.1 Session Structure
-
-### Community 16 - "Meta Loop & Reputation"
-Cohesion: 0.15
-Nodes (14): Three Nested Loops, Collapse State, Expedition Phases (Prep to Debrief), Extraction Outcomes, Biomes (Rustreach, Glasswind, Hollow Choir, Undertow), Faction Contracts, Faction Reputation, Biome Depths (Shallows, Midstorm, Eye Wall) (+6 more)
-
-### Community 19 - "Faction Politics"
-Cohesion: 0.20
-Nodes (13): The Choir Keepers, The Keel Union, The Prism Circle, Faction Rank Titles, The Undertow Compact, Beacon Anchors, Driftwrights, Hollow Choir (+5 more)
-
-### Community 2 - "Driftwrights GDD Hub"
-Cohesion: 0.05
-Nodes (35): Regatta, Salvage Race, Assist XP, Crew Pool Loot, Pings & Quick Chat, Revive, Shared Skiff, Tethered Haul (+27 more)
-
-### Community 21 - "Asset Pipeline Conventions"
-Cohesion: 0.20
-Nodes (12): Asset Locations, Import Checklist, Physics Assemblies, Rigged Models, Standard Model Layout, Core Naming Pattern (Prefix_Name_Variant), Instance & Code Naming, Meshes & Textures Naming (+4 more)
-
-### Community 22 - "Obsidian Markdown Skill"
-Cohesion: 0.24
-Nodes (9): Link Property (Quoted Wikilink), Obsidian Comments (%%), Embeds, Inline Nested Tags, kepano/obsidian-skills, Properties (YAML Frontmatter), Wikilinks, Properties Reference (+1 more)
-
-### Community 23 - "Gear Tiers"
-Cohesion: 0.24
-Nodes (10): Gear Crafting Stations, Eye Wall Zone Depth, Gear Score, Gear Slots, Gear Tier Ladder (Scrapforged to Squall-born), Midstorm Zone Depth, Upgrade Levels +0 to +5, Reputation Ranks 1-7 (+2 more)
-
-### Community 24 - "Moment-to-Moment Loop"
-Cohesion: 0.18
-Nodes (10): Act, Banking to Skiff, Core Verbs, Haul Inventory, Moment-to-Moment Loop (5-30s), Pocket, Salvage Lens, Spot (+2 more)
-
-### Community 25 - "Embeds & Bases Methods"
-Cohesion: 0.20
-Nodes (10): File Methods (hasTag, hasProperty, inFolder), Bases Common Methods, Image Embed Sizing, List Embed via Block ID, Audio and Video Embed, PDF Embed (page/height), Embedded Search Query Block, Reserved Properties (tags, aliases, cssclasses) (+2 more)
-
-### Community 26 - "Testing & Deployment"
-Cohesion: 0.24
-Nodes (10): Jest-Lua, TestEZ, Rojo Build Stage, Deployment Environments (dev/staging/prod), Release via Open Cloud, ROBLOX_API_KEY Secret, Rollback Procedure, Blocking Test Stage (+2 more)
-
-### Community 27 - "NPC Vendors & Rewards"
-Cohesion: 0.20
-Nodes (8): Loot Split, Reconnect Window, Sink Faucet Target, Upgrade Cost Formula, Wipe Insurance, XP Curve, 5.6 NPC Vendors, Tuning Reference
-
-### Community 28 - "API Standards"
-Cohesion: 0.20
-Nodes (4): withRetry, HTTP Rate Limit 500 per Minute, New Integration Checklist, API Standards
-
-### Community 29 - "Error Handling Protocols"
-Cohesion: 0.20
-Nodes (8): ErrorCodes Module, Logger Module, Result Type, Custom Error Codes, Log Throttling, Severity Levels, Structured Log Format, Error Handling Protocols
-
-### Community 3 - "SQL vs NoSQL Reference"
-Cohesion: 0.06
-Nodes (30): ACID Transactional Market Store, Client Prediction (movement, grapple), Cross-Play, Interest Management (~250 studs), Persistence (save on debrief, atomic market), Reconnect within 120s, Tick Rate (30 Hz / 10-20 Hz), Direct Player-to-Player Trade (+22 more)
-
-### Community 30 - "JSON Canvas Skill"
-Cohesion: 0.28
-Nodes (5): Connected Notes Example, Grouped Board Example, JSON Canvas 1.0, JSON Canvas Examples, JSON Canvas Skill
-
-### Community 31 - "Obsidian Bases Skill"
-Cohesion: 0.28
-Nodes (7): Daily Notes Index Base, Task Tracker Base, kepano/obsidian-skills, kepano/obsidian-skills, Obsidian Bases Examples, Bases Functions Reference, Obsidian Bases Skill
-
-### Community 32 - "Bases Functions"
-Cohesion: 0.22
-Nodes (6): date(), duration(), Date Fields and Methods, Duration Fields, Bases Global Functions, Property Types
-
-### Community 33 - "Copilot Relay Skills"
-Cohesion: 0.29
-Nodes (6): fetch-x.sh / fetch-x.cmd, youtube-transcript.sh / .cmd, Copilot Plus License, Copilot Plus License, copilot-fetch-x Skill, copilot-youtube-transcript Skill
-
-### Community 36 - "Live Ops Hooks"
-Cohesion: 0.29
-Nodes (6): Community Goals, Daily Contracts, Rich Vein Weekends, Storm Modifiers, Weekly Contracts, 7. Retention & Live Ops Hooks
-
-### Community 38 - "Task Backlog & Modules"
-Cohesion: 0.29
-Nodes (7): CrewController, EconomyManager, Maid Module, ProgressionService, Remotes Registry, Backlog SOP, Task Backlog
-
-### Community 43 - "Context Management Rules"
-Cohesion: 0.33
-Nodes (4): Conflict Resolution, Discovery Before Reading, Session Continuity, Context Management Rules
-
-### Community 44 - "Engineering Rules"
-Cohesion: 0.33
-Nodes (4): Performance Budget Rule, Security Sanity-Check Rule, Testing Requirement, Engineering Rules
-
-### Community 48 - "Callouts Reference"
-Cohesion: 0.50
-Nodes (5): Built-in Callout Types and Aliases, Foldable Callout, Nested Callout, Callouts, Callouts Reference
-
-### Community 5 - "Anti-Griefing & Run Progression"
+### Community 4 - "Runtime & Master Index"
 Cohesion: 0.09
-Nodes (6): Shallows Zone Depth, Relic Cores, 6.8 Anti-Griefing & Fair Play, 5.8 Economy Telemetry & Levers, 8. Key Metrics & Telemetry, 4.1 Run Progression (Relic Cores)
+Nodes (5): Master Index, FakeDataStore.new(), maybeFail(), FakePlayer.new(), newPlayer()
 
-### Community 7 - "Economy Currencies & Sinks"
+### Community 5 - "Multiplayer Design"
+Cohesion: 0.07
+Nodes (22): 6.7 Competitive Layer (post-launch), Regatta Skiff Racing, Salvage Race Mode, 6.3 Difficulty Scaling by Crew Size, Crew Size Scaling Multipliers, 2. Design Pillars, Crew Island, Core Loop — 6. Multiplayer Mechanics (+14 more)
+
+### Community 6 - "Economy & Progression Code"
 Cohesion: 0.13
-Nodes (8): Query: What connects the 179 isolated nodes, Aether, Scrap, 5.1 Currencies & Resources, 5.4 Durability & Loss, 5. Economy, 5.2 Faucets & Sinks, 5.3 Reward Formulas
+Nodes (17): ProgressionService.sanitize(), ProgressionService.validateIslandTier(), toNonNegativeInt(), EconomyManager.canDirectTrade(), EconomyManager.canSpend(), EconomyManager.canUseMarket(), EconomyManager.grantableEarn(), EconomyManager.isPriceInBand() (+9 more)
 
-### Community 9 - "Memory & State Notes"
+### Community 7 - "Multi-Tier Progression"
+Cohesion: 0.12
+Nodes (17): 4.3 Gear Tiers, Gear Slots, Core Loop — 4.6 T6 — Mastery & Prestige, Prestige (Level 50 to 1), Role Mastery, Tool Mastery (10 ranks), Core Loop — 4. Multi-Tier Progression, Core Loop — 4.2 T2 — Player Level (1–50) (+9 more)
+
+### Community 8 - "Luau Boilerplates & Maid"
+Cohesion: 0.15
+Nodes (16): Maid.new(), TemplateController._buildUi(), TemplateController.Init(), TemplateController.new(), TemplateController._render(), TemplateController._setState(), TemplateController.Start(), getRemotesFolder() (+8 more)
+
+### Community 9 - "Engineering Rules & APIs"
+Cohesion: 0.14
+Nodes (12): ADR Template, ADR Status Lifecycle, API Standards, HTTP Limit 500 requests/min per server, New Integration Checklist, Engineering Rules, §18 External Integrations, Performance Budgets (+4 more)
+
+### Community 10 - "Crew Roles"
+Cohesion: 0.17
+Nodes (13): 6.4 Crew Roles, Cutter Role, Rigger+Navigator Deep-bank Synergy, Medic-Mechanic Role, Navigator Role, Rigger Role, Warden-breaker Role, Extract Phase (+5 more)
+
+### Community 11 - "Error Codes & Handling"
+Cohesion: 0.14
+Nodes (14): ErrorCodes.fail(), ErrorCodes.get(), ErrorCodes.isRetryable(), ErrorCodes.publicMessage(), §20 Error Handling, Error Handling Protocols, Custom Error Codes (<DOMAIN>_<NNN>), Shared Logger module (+6 more)
+
+### Community 12 - "Asset Naming & Hierarchy"
+Cohesion: 0.16
+Nodes (8): Instance Hierarchy, Asset Storage Locations (ReplicatedStorage/ServerStorage/Workspace.Runtime), Model Import Checklist, Asset Naming Conventions, Audio Naming (SFX_Source_Action_NN), Instance & Code Naming (Services, Remotes, Attachments), Asset Type Prefixes (MDL, MSH, TEX, MAT, UI, SFX, MUS, AMB, ANM, VFX), Asset Name Validation Regex
+
+### Community 13 - "Memory Management"
+Cohesion: 0.15
+Nodes (8): Mermaid Guidelines, Complex System Criteria, Crew Panel UI State Machine, Refinery Passive Production Loop, Memory Management, Maid cleanup task container, Maid.Clean, Cleanup on PlayerRemoving
+
+### Community 14 - "GDD Hub & Metrics"
+Cohesion: 0.16
+Nodes (15): GDD: Core Loop (Driftwrights), Driftwrights (working title), 1. Game Overview, Driftwright Fantasy (scavenger-engineer), Core Loop — 8. Key Metrics & Telemetry, Extraction Success Rate (65-75%), Payer Conversion (3-6%), D1/D7/D30 Retention Targets (40/18/8%) (+7 more)
+
+### Community 15 - "Islands, Rep & Contracts"
+Cohesion: 0.17
+Nodes (15): Gear Tier Ladder (Scrapforged to Squall-born), Core Loop — 4.4 T4 — Island Tiers (shared crew base), Skyport (fast-travel), Squall Lightning Rod, Contracts Board, Core Loop — 4.5 T5 — Reputation & Zones, Faction Reputation (7 ranks), Hollow Choir Biome (Season 2) (+7 more)
+
+### Community 16 - "Selene Config"
+Cohesion: 0.17
+Nodes (15): required, type, base, args, deprecated, message, replace, globals (+7 more)
+
+### Community 17 - "QA & Bug Tracking"
+Cohesion: 0.15
+Nodes (12): Other Macros (bug fix, mimic, link check, playtest prep), Bug Tracker, Bug Entry Template (B-###), Regression Patterns, Bug Severity Levels (Critical/Major/Minor), Playtest Checklist, Data & Persistence Checks, Memory Checks (+4 more)
+
+### Community 18 - "Logger Module"
+Cohesion: 0.21
+Nodes (13): defaultSink(), isThrottled(), Logger.configure(), Logger.Critical(), Logger.Debug(), Logger._emit(), Logger.Error(), Logger.Info() (+5 more)
+
+### Community 19 - "Validation & Git Loop"
+Cohesion: 0.18
+Nodes (11): T-039 Rokit toolchain + first Validation-Loop run, Git Automation, Commit Message Format [Action]: [Brief description], Validation Loop, default.project.json, globalTypes.d.luau, luau-analyze (fallback), luau-lsp analyze (+3 more)
+
+### Community 20 - "Expedition Session Loop"
+Cohesion: 0.14
+Nodes (14): 6.2 Crew Formation & Matchmaking, Open-Slot Backfill (Shallows only), Matchmaking Factors (ping, Gear Score band, depth access), 3.2 Session Loop: the Expedition, Debrief Phase, Depth 3: Eye Wall, Launch Phase, Depth 2: Midstorm (+6 more)
+
+### Community 21 - "World Bible & Squall"
+Cohesion: 0.16
+Nodes (10): The Squall (living storm), World Bible: Driftwrights, Beacon Anchors, Cloud Sea, Hollow Choir (Biome), The Breaking, The Squall, Timeline (Lofted Age, Breaking, Drift, Now) (+2 more)
+
+### Community 22 - "Security Policy & Firewall"
+Cohesion: 0.15
+Nodes (10): §23 Network Security Cross-Reference, Firewall Security, Database Access rules, Endpoint Design Checklist, Ingress Filtering, Security Policy, Dependencies & Assets rules, OWASP Top 10 to Roblox mapping (+2 more)
+
+### Community 23 - "Obsidian Markdown Skill"
+Cohesion: 0.20
+Nodes (11): Properties Reference, Link Property (Quoted Wikilink), Property Types, Reserved Properties (tags, aliases, cssclasses), Obsidian Markdown Skill, Obsidian Comments (%%), Embeds, Inline Nested Tags (+3 more)
+
+### Community 24 - "TDD & Jest-Lua"
+Cohesion: 0.21
+Nodes (11): ADR-001: Unit Test Framework, Custom Test Runner (rejected), TestEZ (rejected), Rojo/Wally Install Tooling, T-043 ADR-001 Jest unit test framework, TDD Standards, Definition of Done (new feature), Fakes (FakeDataStore, FakeHttpService, FakePlayer) (+3 more)
+
+### Community 25 - "Rewards & Co-op"
+Cohesion: 0.15
+Nodes (7): 6.5 Cooperative Mechanics, XP Curve round(250 x L^1.45), Core Loop — 5.3 Reward Formulas, Expedition Scrap Reward Formula, Upgrade Cost Curve 400 x tier^1.6 x 1.5^n, Loot Split 70/30, Upgrade Cost Formula
+
+### Community 26 - "DataStore Session Locking"
+Cohesion: 0.20
+Nodes (7): DataStore Protocol, BindToClose shutdown save, DataService (single DataStore owner), load (session-locked), save (session-locked), withRetry exponential backoff, DataStore/MemoryStore budget
+
+### Community 27 - "Anti-Griefing & Telemetry"
+Cohesion: 0.17
+Nodes (8): 6.8 Anti-Griefing & Fair Play, AFK Inactivity Auto-return (90 s), Personal Instanced Loot, RMT/Bot Countermeasures (price bands, trade limits, bind-on-craft), Vote-kick (3 of 4, Prep/Shallows only), Materials (Rustplate, Stormglass...), 5.8 Economy Telemetry & Levers, Economy Telemetry Signals & Levers
+
+### Community 28 - "Nested Gameplay Loops"
 Cohesion: 0.19
-Nodes (10): Query: Why does Master Index connect Memory Compaction to many communities, ADR Status Lifecycle, Current State, ADR Template, Active Working Memory, Long Term Memory, External Documentation, Master Index (+2 more)
+Nodes (10): 3. Core Gameplay Loops, Time to First Fun (<60 s), Core Loop — 3.3 Meta Loop (days–weeks), Crafting & Upgrading Gear, Island Building, Core Loop — 3.1 Moment-to-Moment Loop (5–30 s), Core Verbs (Move, Grapple, Scan, Cut, Fight, Carry, Repair, Signal), Haul Inventory (+2 more)
+
+### Community 29 - "Workflow Rules"
+Cohesion: 0.23
+Nodes (6): T-044 Token diet (CLAUDE.md slimming), T-045 TL;DR note standard, Workflow Rules, vault.js lookup tool, Spec Note Template, TL;DR Section
+
+### Community 30 - "Tech Stack Versions"
+Cohesion: 0.17
+Nodes (11): Tech Stack, Jest-Lua 3.10.0, Luau (--!strict), luau-lsp 1.70.1, MemoryStoreService cross-server state, Planned stores (CrewData_v1, Purchases_v1, Market, Matchmaking), Rojo 7.7.1, Rokit 1.2.0 (+3 more)
+
+### Community 31 - "Economy Faucets & Sinks"
+Cohesion: 0.20
+Nodes (8): Scrap (soft currency), 5.4 Durability & Loss, 5. Economy, Sink/Faucet Ratio < 0.8 Alert, 5.2 Faucets & Sinks, Scrap/Material Faucets, Scrap Sinks (island, upgrades, crafting, repairs, tax), Sink/Faucet Target 0.85-0.95
+
+### Community 32 - "JSON Canvas Skill"
+Cohesion: 0.22
+Nodes (7): JSON Canvas Examples, Connected Notes Example, Grouped Board Example, JSON Canvas Skill, JSON Canvas 1.0, kepano/obsidian-skills, kepano/obsidian-skills
+
+### Community 33 - "Agent Core Directives"
+Cohesion: 0.20
+Nodes (6): Query: Why does GDD Core Loop connect Currencies to many communities, Agent Core Directives, checklinks.js link checker, Note Conventions (frontmatter, implemented_by, <100 lines), Vault Map, Task Verification Checklist
+
+### Community 34 - "Luau Architecture"
+Cohesion: 0.27
+Nodes (8): DialogueController, Luau Architecture, Controllers (client logic modules), ExampleController template, ExampleService template, Remotes created by Services in Init, Runtime bootstrap (one Script per side), Services (server logic modules)
+
+### Community 35 - "Animation & Blender Tools"
+Cohesion: 0.24
+Nodes (9): Connect Blender, Claude Animation Workflow, Blender MCP, Example Animation Prompts (Mythic), R6 IK Rig (.blend), Sine In/Out Easing, VFX Tools and Plugins, Eclipse Animator (+1 more)
+
+### Community 36 - "AI Asset Workflows"
+Cohesion: 0.20
+Nodes (5): AI UI Workflow Tips, Perfect +1 Workflow, Thumbnail Prompt (image model), Claude VFX Prompt Workflow, Custom Assets Generated and Uploaded
+
+### Community 37 - "Free Asset Packs"
+Cohesion: 0.20
+Nodes (9): Free 3D Asset Packs (die), LOS Custom Pack, Pets Asset Pack, Steal An Egg: Animal Models, StudPack 1, Free VFX Packs (die), Ability VFX Pack, Crate System (+1 more)
+
+### Community 38 - "Retro & Compaction"
+Cohesion: 0.24
+Nodes (8): Long Term Memory, §24 Milestone Retro, Memory Compaction, Compaction Procedure, Milestone Retro, Archive Old Backlog Items, Reset Active Working State, Retro Trigger Check
+
+### Community 39 - "Bases Reference"
+Cohesion: 0.20
+Nodes (10): Bases Functions Reference, Bases Common Methods, File Methods (hasTag, hasProperty, inFolder), Embeds Reference, Image Embed Sizing, List Embed via Block ID, Audio and Video Embed, PDF Embed (page/height) (+2 more)
+
+### Community 40 - "Currencies"
+Cohesion: 0.24
+Nodes (9): 5.1 Currencies & Resources, Aether (premium currency), Blueprint Fragments, Crew Tokens (social currency), Cosmetic-first F2P Business Model, Query: What connects the 179 isolated nodes, Aether, Driftwrights (+1 more)
+
+### Community 41 - "Market Pricing & Risks"
+Cohesion: 0.22
+Nodes (6): Sink/Faucet Ratio (0.85-0.95), Interest Management (~250 studs), Core Loop — 5.6 NPC Vendors (price floor & ceiling), Core Loop — 9. Risks & Open Questions, Economy Inflation Risk, Market Manipulation Risk
+
+### Community 42 - "Token Optimization"
+Cohesion: 0.22
+Nodes (6): Link Checker, Token Optimization, Token Anti-Patterns, Read Sizing, Grep Search Patterns, Tool Selection table
+
+### Community 43 - "CI/CD Pipelines"
+Cohesion: 0.25
+Nodes (6): CI/CD Pipelines, Build Stage (Rokit + Rojo build), Deployment Environments (dev/staging/prod), Release Stage (Open Cloud Place Publishing), ROBLOX_API_KEY CI Secret, §25 Deployment
+
+### Community 44 - "Copilot Skills"
+Cohesion: 0.28
+Nodes (7): copilot-fetch-x Skill, Copilot Plus License, fetch-x.sh / fetch-x.cmd, copilot-youtube-transcript Skill, Copilot Plus License, youtube-transcript.sh / .cmd, External Documentation
+
+### Community 45 - "Faction Politics"
+Cohesion: 0.44
+Nodes (9): Core Loop — 5.7 Monetization Guardrails, Faction Politics, The Choir Keepers (Hollow Choir), Driftwrights (neutral contractors), Faction cosmetics (earned, never sold), The Keel Union (Rustreach), The Prism Circle (Glasswind), Faction Rank Titles (+1 more)
+
+### Community 46 - "Market & Persistence Tuning"
+Cohesion: 0.31
+Nodes (9): Core Loop — 6.9 Network & Technical Requirements, Reconnect within 120 s, Transactional Persistence (ACID market), Core Loop — 5.5 Player Market (Trading), Market Stall / Hub Bazaar, Core Loop Tuning Reference, Market Tax 8% / Listing Fee 1%, Reconnect Window 120 s (+1 more)
+
+### Community 47 - "Active Working Memory"
+Cohesion: 0.28
+Nodes (6): Query: Why does Master Index connect Memory Compaction to many communities, Autonomous Backlog Execution Prompt, Active Working Memory, Current State, Decisions This Task, Open Questions for the User
+
+### Community 48 - "Bases Date Functions"
+Cohesion: 0.25
+Nodes (5): date(), Date Fields and Methods, duration(), Duration Fields, Bases Global Functions
+
+### Community 50 - "AI 3D Generators"
+Cohesion: 0.36
+Nodes (7): AI 3D Tools and Tips, ForgeGUI, .glb Import Limitation, Meshy, RefForge (Meshy pipeline app), Roblox Brain (Claude Code plugin), skill_clothing_roblox
+
+### Community 51 - "UI Packs"
+Cohesion: 0.25
+Nodes (8): Brainrot Pack (325 models), UI Packs and Resources, Brainrot GUI (die), Check-UI-Clean-Roblox, Free Icon Pack v3.1 (Basic), Premium Backpack UI (die), Stud-UI-Clean-Roblox, ui-resources.com
+
+### Community 53 - "fetch-x (sh)"
+Cohesion: 0.57
+Nodes (5): no_license(), relay(), require_relay(), fetch-x.sh script, die()
+
+### Community 54 - "youtube-transcript (sh)"
+Cohesion: 0.57
+Nodes (5): no_license(), relay(), require_relay(), youtube-transcript.sh script, die()
+
+### Community 55 - "Backlog & Prompt Library"
+Cohesion: 0.43
+Nodes (4): Prompt Library, Build a DataStore Service Prompt, Generate a UI Controller Prompt, Task Backlog
+
+### Community 56 - "Video Breakdown Template"
+Cohesion: 0.29
+Nodes (6): Video Breakdown Template, Action Descriptions (input > feedback > result), Expected Luau Logic (Service/Controller/Shared), Timestamps Table, UI Hierarchy Template, Instance Hierarchy
+
+### Community 57 - "Context Management"
+Cohesion: 0.29
+Nodes (4): Context Management Rules, Conflict Resolution, Discovery Before Reading, Session Continuity
+
+### Community 58 - "fetch-x (ps1)"
+Cohesion: 0.60
+Nodes (5): Invoke-Relay(), NoLicense(), Die(), Read-Utf8Body(), RequireRelay()
+
+### Community 59 - "youtube-transcript (ps1)"
+Cohesion: 0.60
+Nodes (5): Invoke-Relay(), NoLicense(), Die(), Read-Utf8Body(), RequireRelay()
+
+### Community 60 - "Bases Skill"
+Cohesion: 0.47
+Nodes (4): Obsidian Bases Examples, Daily Notes Index Base, Task Tracker Base, Obsidian Bases Skill
+
+### Community 61 - "Callouts Reference"
+Cohesion: 0.50
+Nodes (5): Callouts Reference, Built-in Callout Types and Aliases, Foldable Callout, Nested Callout, Callouts
+
+### Community 62 - "One-Stud Kit"
+Cohesion: 0.50
+Nodes (5): 1-Stud Kit (Slopless Stud Scene Generator), .dc.html Stage Preview, MaterialVariants (Studs, Weld, Inlet), skills/one-stud, Staged Build Pipeline (blockout > landmarks > terrain > props > polish)
 
 ## Ambiguous Edges - Review These
 - `The Squall` → `Wardens`  [AMBIGUOUS]
   Lore/World-Bible.md · relation: conceptually_related_to
 
 ## Knowledge Gaps
-- **131 isolated node(s):** `CrewController`, `EconomyManager`, `Maid Module`, `ProgressionService`, `Remotes Registry` (+126 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 285 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **9 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **141 isolated node(s):** `Complex System Criteria`, `Refinery Passive Production Loop`, `Instance Hierarchy`, `E-001 Python Unavailable`, `E-002 Wikilink to Missing Note` (+136 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 289 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **3 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `GDD - Core Loop (Driftwrights)` connect `Overview & Monetization` to `Luau Architecture & Templates`, `Maid & Controller Template`, `Driftwrights GDD Hub`, `SQL vs NoSQL Reference`, `Anti-Griefing & Run Progression`, `Economy Currencies & Sinks`, `Memory & State Notes`, `Multi-Tier Progression`, `Bug & Error Logs`, `Faucets, Sinks & Risks`, `Meta Loop & Reputation`, `Gear Tiers`, `Moment-to-Moment Loop`, `NPC Vendors & Rewards`, `Live Ops Hooks`, `Task Backlog & Modules`, `Season Track & Monetization`, `Context Management Rules`, `Token Optimization`?**
-  _High betweenness centrality (0.286) - this node is a cross-community bridge._
-- **What connects `CrewController`, `EconomyManager`, `Maid Module` to the rest of the system?**
-  _131 weakly-connected nodes found - possible documentation gaps or missing edges._
-- **Should `Maid & Controller Template` be split into smaller, more focused modules?**
-  _Cohesion score 0.06290471785383904 - nodes in this community are weakly interconnected._
-- **Why does `Master Index` connect `Memory & State Notes` to `Luau Architecture & Templates`, `Task Backlog & Modules`, `Performance Budgets`, `Vault Rules (CLAUDE.md)`, `Link Checker Script`, `Overview & Monetization`, `Engineering Rules`, `Bug & Error Logs`, `Context Management Rules`, `Tech Stack & Data Schemas`, `Token Optimization`, `Firewall Security`, `Testing & Deployment`, `Error Handling Protocols`?**
-  _High betweenness centrality (0.180) - this node is a cross-community bridge._
-- **Should `Link Checker Script` be split into smaller, more focused modules?**
-  _Cohesion score 0.1111111111111111 - nodes in this community are weakly interconnected._
-- **Why does `External Documentation` connect `Memory & State Notes` to `Callouts Reference`, `Copilot Relay Skills`, `JSON Canvas Skill`, `Obsidian Bases Skill`?**
-  _High betweenness centrality (0.143) - this node is a cross-community bridge._
+- **Why does `Master Index` connect `Runtime & Master Index` to `Economy & Progression Code`, `Engineering Rules & APIs`, `Crew Roles`, `Error Codes & Handling`, `Memory Management`, `GDD Hub & Metrics`, `Logger Module`, `Validation & Git Loop`, `Security Policy & Firewall`, `TDD & Jest-Lua`, `DataStore Session Locking`, `Workflow Rules`, `Tech Stack Versions`, `Agent Core Directives`, `Luau Architecture`, `Retro & Compaction`, `Token Optimization`, `CI/CD Pipelines`, `Copilot Skills`, `Active Working Memory`, `Remote Security Standards`, `CLAUDE.md Rules`, `Backlog & Prompt Library`, `Context Management`?**
+  _High betweenness centrality (0.293) - this node is a cross-community bridge._
+- **Are the 21 inferred relationships involving `Master Index` (e.g. with `ADR-001: Unit Test Framework` and `CI/CD Pipelines`) actually correct?**
+  _`Master Index` has 21 INFERRED edges - model-reasoned connections that need verification._
+- **What connects `Complex System Criteria`, `Refinery Passive Production Loop`, `Instance Hierarchy` to the rest of the system?**
+  _141 weakly-connected nodes found - possible documentation gaps or missing edges._
+- **Should `SQL vs NoSQL Reference` be split into smaller, more focused modules?**
+  _Cohesion score 0.06108597285067873 - nodes in this community are weakly interconnected._
+- **Why does `GDD: Core Loop (Driftwrights)` connect `GDD Hub & Metrics` to `SQL vs NoSQL Reference`, `Runtime & Master Index`, `Multiplayer Design`, `Multi-Tier Progression`, `Crew Roles`, `Islands, Rep & Contracts`, `Expedition Session Loop`, `World Bible & Squall`, `Rewards & Co-op`, `Anti-Griefing & Telemetry`, `Nested Gameplay Loops`, `Economy Faucets & Sinks`, `Agent Core Directives`, `Luau Architecture`, `Currencies`, `Market Pricing & Risks`, `Token Optimization`, `Faction Politics`, `Market & Persistence Tuning`, `Active Working Memory`, `Remote Security Standards`, `CLAUDE.md Rules`, `Context Management`?**
+  _High betweenness centrality (0.223) - this node is a cross-community bridge._
+- **Should `Vault Tooling Scripts` be split into smaller, more focused modules?**
+  _Cohesion score 0.05897435897435897 - nodes in this community are weakly interconnected._
 
 ### Low-confidence Hints
 _AMBIGUOUS edges — the extractor was unsure. Verify before acting on these._

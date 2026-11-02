@@ -28,11 +28,12 @@ A short snapshot of **what the agent is doing right now**: current task, files i
 | **Active task** | — (idle) |
 | **Backlog item** | Last closed: `T-045` |
 | **Files in play** | — |
-| **Last command** | TL;DR standard: template, vault.js `
-| **Last result** | pass: `vault.js --section "Spec-Note-Template#TL;DR"` prints bullets |
-| **Next step** | Backfill `
+| **Last command** | Vault upgrade: `System/tools/lint.js`, §8 optional keys, Luau-Architecture + Blender-Roblox MOCs, Remote-Registry, Asset-Registry.base, 2 templates; SQL note → `References/`; graphify refreshed (912 nodes) |
+| **Last result** | pass: `lint.js` 0 errors / 79 TL;DR warnings (pre-existing) |
+| **Next step** | Backfill `## TL;DR` on the 79 notes `node System/tools/lint.js` flags (GDD/Core-Loop first) |
 
 ### Decisions This Task
+- `Knowledge/` MOCs link to existing LihFolk notes; new notes are written only for real gaps (no duplicates)
 - `type` values: config · system · state · mechanic · design · reference · template
 - Material base values/tiers not in GDD; `EconomyManager.registerMaterial` instead of hardcoding
 
