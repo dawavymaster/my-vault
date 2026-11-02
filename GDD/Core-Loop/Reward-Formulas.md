@@ -37,3 +37,8 @@ ExtractBonus = 1.10 if clean extraction else 1.0
 ## Related
 - Parent: [[Economy]]
 - Hub: [[GDD/Core-Loop]]
+
+## LihFolk References
+- [[Drop Tables Rarity and Pity Systems]]
+- [[Rarity Ladders and Drop Pacing Math]]
+- [[RNG Drops and Luck Systems]]

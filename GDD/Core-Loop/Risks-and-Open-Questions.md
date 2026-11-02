@@ -26,3 +26,7 @@ tags:
 
 ## Related
 - Hub: [[GDD/Core-Loop]]
+
+## LihFolk References
+- [[Lessons Learned Index]]
+- [[Planning and Scoping a Roblox Game]]

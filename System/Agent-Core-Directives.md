@@ -106,3 +106,7 @@ After a task, confirm:
 - Assets: [[Naming-Conventions]] · [[Instance-Hierarchy]]
 - State notes: [[Active-Working-Memory]] · [[Task-Backlog]] · [[Error-Resolution-Log]]
 - [[CLAUDE]]
+
+## LihFolk References
+- [[Safety Rules for AI Agents in Studio]]
+- [[AI-Ready Project Boilerplate - Repo Layout Agents Navigate Well]]

@@ -21,3 +21,7 @@ tags:
 ## Related
 - Parent: [[Economy]]
 - Hub: [[GDD/Core-Loop]]
+
+## LihFolk References
+- [[Pricing Curves and Upgrade Costs]]
+- [[Pricing and Store Design]]

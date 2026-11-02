@@ -24,3 +24,7 @@ tags:
 ## Related
 - Parent: [[Multi-Tier-Progression]]
 - Hub: [[GDD/Core-Loop]]
+
+## LihFolk References
+- [[Battle Pass and Season Design]]
+- [[Economy Resets and Seasonal Wipes]]

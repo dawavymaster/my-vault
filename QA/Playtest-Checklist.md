@@ -55,3 +55,8 @@ Run these checks before each playtest build. Failures are logged in [[Bug-Tracke
 
 ## Related
 - [[Bug-Tracker]] · [[Loop-Health-Checklist]] · [[Key-Metrics-and-Telemetry]]
+
+## LihFolk References
+- [[QA Checklists Before Release]]
+- [[Multi-Client and Device Playtesting Protocols]]
+- [[Genre QA Passes - Test Checklists per Game Type]]

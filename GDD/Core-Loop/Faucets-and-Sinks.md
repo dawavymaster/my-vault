@@ -55,3 +55,7 @@ flowchart LR
 ## Related
 - Parent: [[Economy]]
 - Hub: [[GDD/Core-Loop]]
+
+## LihFolk References
+- [[Economy Inflation Sinks and Faucets Math]]
+- [[Simulating an Economy Before Launch]]

@@ -48,3 +48,7 @@ flowchart LR
 
 ## Related
 - [[Validation-Loop]] · [[Bug-Tracker]] · [[Memory-Compaction]]
+
+## LihFolk References
+- [[Git and Source Control for Roblox]]
+- [[Code Pipeline - Rojo Git and CI]]

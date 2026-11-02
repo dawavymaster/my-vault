@@ -624,3 +624,7 @@ flowchart TD
 
 ## Related
 - [[Templates/Project Template]]
+
+## LihFolk References
+- [[DataStore Fundamentals]]
+- [[MemoryStore Service]]

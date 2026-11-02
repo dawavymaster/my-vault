@@ -25,3 +25,7 @@ tags:
 - Bridges: [[Error-Resolution-Log]] · [[Memory-Management]]
 - Parent: [[Core-Gameplay-Loops]]
 - Hub: [[GDD/Core-Loop]]
+
+## LihFolk References
+- [[Core Loops and Session Design]]
+- [[Balancing with Spreadsheets and Data]]

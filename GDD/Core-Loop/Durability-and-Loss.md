@@ -25,3 +25,7 @@ Repair cost = `ItemPower × 2 × missing_durability%` [[Currencies-and-Resources
 ## Related
 - Parent: [[Economy]]
 - Hub: [[GDD/Core-Loop]]
+
+## LihFolk References
+- [[Economy Inflation Sinks and Faucets Math]]
+- [[Saved Inventory End to End]]

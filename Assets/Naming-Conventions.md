@@ -81,3 +81,7 @@ These have no prefix. PascalCase names describe what the Instance is.
 
 ## Related
 - [[Instance-Hierarchy]] · [[Agent-Core-Directives]] · [[Luau-Architecture]]
+
+## LihFolk References
+- [[Naming Items Zones and Abilities]]
+- [[Asset Pipelines]]

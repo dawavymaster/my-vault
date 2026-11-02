@@ -140,3 +140,8 @@ return ExampleController
 - [[Agent-Core-Directives]] · [[CLAUDE]]
 - Standards: [[Security-Standards]] (remotes) · [[Memory-Management]] (Maid, cleanup) · [[DataStore-Protocol]] (persistence)
 - Backlog: [[Task-Backlog]]
+
+## LihFolk References
+- [[Project Structure and Bootstrapping]]
+- [[Frameworks - Knit Matter and Others]]
+- [[Module Scripts and Requiring]]

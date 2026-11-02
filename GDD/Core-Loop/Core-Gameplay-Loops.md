@@ -45,3 +45,7 @@ flowchart TB
 
 ## Related
 - Hub: [[GDD/Core-Loop]]
+
+## LihFolk References
+- [[Core Loops and Session Design]]
+- [[Retention and Return Hooks]]

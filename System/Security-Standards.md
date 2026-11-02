@@ -79,3 +79,9 @@ end)
 - Bridges: [[Multiplayer-Mechanics]] · [[GDD/Core-Loop]] · [[Economy]]
 - [[Luau-Architecture]] · [[DataStore-Protocol]] · [[Memory-Management]]
 - [[Agent-Core-Directives]] · [[CLAUDE]]
+
+## LihFolk References
+- [[Server Authority and Validation]]
+- [[RemoteEvents RemoteFunctions and Unreliable Remotes]]
+- [[Remote Abuse Patterns and Rate Limiting in Practice]]
+- [[How Exploits Work - The Client Boundary]]

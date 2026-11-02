@@ -64,3 +64,7 @@ Protocol rules for every external HTTP call (`HttpService`). Applies alongside [
 
 ## Related
 - [[System/Security-Standards]] · [[System/Tech-Stack]] · [[System/Luau-Architecture]]
+
+## LihFolk References
+- [[HttpService and External APIs]]
+- [[Open Cloud APIs]]

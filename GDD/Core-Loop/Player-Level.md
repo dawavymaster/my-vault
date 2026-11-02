@@ -36,3 +36,7 @@ tags:
 - Parent: [[Multi-Tier-Progression]]
 - Pacing: [[Progression-Pacing-Targets]]
 - Hub: [[GDD/Core-Loop]]
+
+## LihFolk References
+- [[Progression Levels and Unlocks]]
+- [[Pricing Curves and Upgrade Costs]]

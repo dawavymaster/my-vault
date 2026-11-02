@@ -27,3 +27,7 @@ tags:
 ## Related
 - Bridges: [[Luau-Architecture]] · [[Security-Standards]]
 - Hub: [[GDD/Core-Loop]]
+
+## LihFolk References
+- [[Economy Design Start Here]]
+- [[Economies and Currencies]]

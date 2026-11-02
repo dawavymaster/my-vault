@@ -24,3 +24,8 @@ tags:
 ## Related
 - Parent: [[Multiplayer-Mechanics]]
 - Hub: [[GDD/Core-Loop]]
+
+## LihFolk References
+- [[Session State Across Places]]
+- [[Teleporting and Multi-Place Games]]
+- [[Genre Playbook - Roleplay and Social Hangouts]]

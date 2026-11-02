@@ -107,3 +107,8 @@ end)
 - Bridges: [[Loop-Health-Checklist]] · [[Network-and-Technical-Requirements]]
 - [[Luau-Architecture]] · [[Security-Standards]] · [[DataStore-Protocol]]
 - [[Agent-Core-Directives]]
+
+## LihFolk References
+- [[Events Signals and Connections]]
+- [[Memory Budgets and Leaks]]
+- [[Hunting Memory Leaks Step by Step]]

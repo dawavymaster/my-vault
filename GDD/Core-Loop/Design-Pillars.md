@@ -23,3 +23,7 @@ tags:
 
 ## Related
 - Hub: [[GDD/Core-Loop]]
+
+## LihFolk References
+- [[Ethical Design and Player Trust]]
+- [[Planning and Scoping a Roblox Game]]

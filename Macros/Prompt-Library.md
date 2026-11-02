@@ -74,3 +74,7 @@ claude -p "Execute the top non-suggested Queued item in State/Task-Backlog.md pe
 
 ## Related
 - [[Task-Backlog]] · [[Luau-Architecture]] · [[DataStore-Protocol]] · [[Bug-Tracker]]
+
+## LihFolk References
+- [[Working with AI Assistants in Studio]]
+- [[Agent Review Loops and Guardrails in Practice]]

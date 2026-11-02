@@ -23,3 +23,7 @@ tags:
 ## Related
 - Parent: [[Multiplayer-Mechanics]]
 - Hub: [[GDD/Core-Loop]]
+
+## LihFolk References
+- [[Core Loops and Session Design]]
+- [[First-Time User Experience and Onboarding]]

@@ -26,3 +26,7 @@ PvE co-op is the core. An optional competitive mode is planned **after launch** 
 ## Related
 - Parent: [[Multiplayer-Mechanics]]
 - Hub: [[GDD/Core-Loop]]
+
+## LihFolk References
+- [[Global Leaderboards End to End]]
+- [[OrderedDataStores and Leaderboards]]

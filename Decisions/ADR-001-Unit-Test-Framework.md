@@ -39,3 +39,7 @@ New features must ship with tests ([[System/Engineering-Rules#19. Testing Requir
 
 ## Related
 - [[Testing/TDD-Standards]]
+
+## LihFolk References
+- [[Automated Testing with TestEZ and Jest-Lua]]
+- [[Testing Strategies and Frameworks]]

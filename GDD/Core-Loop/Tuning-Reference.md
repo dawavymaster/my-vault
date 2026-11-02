@@ -30,3 +30,7 @@ tags:
 
 ## Related
 - Hub: [[GDD/Core-Loop]]
+
+## LihFolk References
+- [[Balancing with Spreadsheets and Data]]
+- [[Data and Config Pipeline - Spreadsheets to Game]]

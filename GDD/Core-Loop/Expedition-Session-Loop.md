@@ -59,3 +59,7 @@ stateDiagram-v2
 ## Related
 - Parent: [[Core-Gameplay-Loops]]
 - Hub: [[GDD/Core-Loop]]
+
+## LihFolk References
+- [[Core Loops and Session Design]]
+- [[Spawn Director - Credit Budgets and Player-Count Scaling]]

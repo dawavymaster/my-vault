@@ -33,3 +33,7 @@ tags:
 ## Related
 - Parent: [[Core-Gameplay-Loops]]
 - Hub: [[GDD/Core-Loop]]
+
+## LihFolk References
+- [[Game Feel Start Here]]
+- [[Input Responsiveness Buffering and Coyote Time]]

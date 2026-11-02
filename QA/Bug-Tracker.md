@@ -62,3 +62,7 @@ Game-code bugs (Luau, Studio, assets) and how they were fixed, kept so they don'
 
 ## Related
 - [[Playtest-Checklist]] · [[Error-Resolution-Log]] · [[Task-Backlog]]
+
+## LihFolk References
+- [[Lessons Learned Index]]
+- [[Live Incident Response and Post-Mortems]]

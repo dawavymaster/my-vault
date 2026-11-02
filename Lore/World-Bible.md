@@ -62,3 +62,8 @@ Each biome has three depths: **[[Expedition-Session-Loop|Shallows]] → Midstorm
 ## Related
 - [[Faction-Politics]] · [[NPC-Profiles]]
 - Loops: [[Core-Gameplay-Loops]] · [[Meta-Loop]] · [[GDD/Core-Loop]]
+
+## LihFolk References
+- [[Narrative Start Here]]
+- [[Lore Delivery Without Walls of Text]]
+- [[Zone and Biome Art Direction]]

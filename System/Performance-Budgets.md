@@ -72,3 +72,9 @@ Roblox has no JS bundle; the equivalent is place and asset weight.
 
 ## Related
 - [[System/Memory-Management]] · [[System/DataStore-Protocol]] · [[Assets/Naming-Conventions]]
+
+## LihFolk References
+- [[Performance Fundamentals]]
+- [[Network Bandwidth Budgets and Measuring Them]]
+- [[Memory Budgets and Leaks]]
+- [[Mobile and Low-End Optimization]]

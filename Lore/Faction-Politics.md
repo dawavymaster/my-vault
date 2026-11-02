@@ -58,3 +58,7 @@ flowchart LR
 ## Related
 - [[World-Bible]] · [[NPC-Profiles]]
 - Loops: [[Meta-Loop]] · [[Core-Gameplay-Loops]]
+
+## LihFolk References
+- [[Quest Writing and Hooks]]
+- [[Story State Flags and Chapter Saves]]

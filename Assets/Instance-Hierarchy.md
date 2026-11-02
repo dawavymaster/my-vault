@@ -78,3 +78,8 @@ Rigging rules:
 
 ## Related
 - [[Naming-Conventions]] · [[Agent-Core-Directives]] · [[Luau-Architecture]] · [[Memory-Management]]
+
+## LihFolk References
+- [[Parts Unions and MeshParts]]
+- [[Explorer Properties and Selection]]
+- [[Character and Creature Pipeline]]

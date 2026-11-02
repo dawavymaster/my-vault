@@ -52,3 +52,7 @@ flowchart LR
 
 ## Related
 - Hub: [[GDD/Core-Loop]]
+
+## LihFolk References
+- [[Progression Levels and Unlocks]]
+- [[Progression and Pacing Design]]

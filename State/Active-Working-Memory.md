@@ -28,7 +28,7 @@ A short snapshot of **what the agent is doing right now**: current task, files i
 | **Active task** | — (idle) |
 | **Backlog item** | Last closed: `T-039` |
 | **Files in play** | — |
-| **Last command** | Imported LihFolk V2 notes into `References/LihFolk/` (asset pack left on D:) |
+| **Last command** | Linked 68 vault notes to LihFolk guides (`
 | **Last result** | pass: 1,333 notes copied, frontmatter added, links intact; excluded from graphify |
 | **Next step** | Open Studio + Rojo serve + EnableLoadModule → run Jest suite; then ADR-002 for T-021 |
 

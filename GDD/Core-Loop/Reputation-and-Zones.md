@@ -37,3 +37,7 @@ Reputation is earned per **faction** (each faction is tied to a biome) through c
 - Parent: [[Multi-Tier-Progression]]
 - Pacing: [[Progression-Pacing-Targets]]
 - Hub: [[GDD/Core-Loop]]
+
+## LihFolk References
+- [[Zone and Biome Art Direction]]
+- [[Zone Detection - Area Enter and Exit for Music, Lighting and Ambience]]

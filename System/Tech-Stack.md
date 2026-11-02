@@ -96,3 +96,8 @@ type Profile = {            -- ✅ current (src/server/Services/ProgressionServi
 ## Related
 - [[Luau-Architecture]] · [[DataStore-Protocol]] · [[Security-Standards]] · [[Validation-Loop]]
 - [[Agent-Core-Directives]] · [[Master-Index]]
+
+## LihFolk References
+- [[External Tooling - Rojo Wally Selene StyLua]]
+- [[Luau Type System and Strict Mode]]
+- [[Data Schema Design and Migrations]]

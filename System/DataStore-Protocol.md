@@ -106,3 +106,9 @@ end)
 - Bridges: [[Currencies-and-Resources]] · [[Player-Level]] · [[Gear-Tiers]]
 - [[Security-Standards]] · [[Luau-Architecture]] · [[Memory-Management]]
 - [[Agent-Core-Directives]]
+
+## LihFolk References
+- [[Session Locking and Profile Libraries]]
+- [[Saving Correctly - Autosave and BindToClose]]
+- [[Data Loss Prevention and Recovery]]
+- [[DataStore Fundamentals]]

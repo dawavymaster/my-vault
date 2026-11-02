@@ -29,3 +29,9 @@ tags:
 ## Related
 - Parent: [[Economy]]
 - Hub: [[GDD/Core-Loop]]
+
+## LihFolk References
+- [[Monetization Overview]]
+- [[Ethical Design and Player Trust]]
+- [[Paid Random Items and Odds Disclosure in Practice]]
+- [[Limited-Time Offers - Design and Ethics]]

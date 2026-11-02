@@ -79,3 +79,7 @@ tags:
 - Bridges: [[Luau-Architecture]] · [[Security-Standards]] · [[Agent-Core-Directives]] · [[CLAUDE]] · [[Token-Optimization]]
 - [[Templates/Project Template]] — use it to create the project tracking note for this game
 - [[SQL vs NoSQL - Architectural Differences]] — backend data storage choices
+
+## LihFolk References
+- [[Core Loops and Session Design]]
+- [[Genre Playbook - Naval and Open-Sea Adventure]]

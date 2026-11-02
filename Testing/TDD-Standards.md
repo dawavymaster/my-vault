@@ -64,3 +64,8 @@ TestEZ is archived and must not be used. Jest-Lua installs via Wally into `Serve
 
 ## Related
 - [[System/Tech-Stack]] · [[System/Luau-Architecture]] · [[QA/Bug-Tracker]]
+
+## LihFolk References
+- [[Automated Testing with TestEZ and Jest-Lua]]
+- [[Testing Time-Based Features with a Controllable Clock]]
+- [[Save Migration Tests - Fixture Saves and Golden Files]]

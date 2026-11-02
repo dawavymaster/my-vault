@@ -65,3 +65,8 @@ Roblox-specific: assume exploiters can fire any remote with any arguments, read 
 
 ## Related
 - [[System/Security-Standards]] · [[System/Firewall-Security]] · [[QA/Bug-Tracker]]
+
+## LihFolk References
+- [[Threat Modeling a Roblox Game]]
+- [[HttpService and External APIs]]
+- [[Creator Account Security and Takeover Recovery]]

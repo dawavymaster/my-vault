@@ -27,3 +27,8 @@ tags:
 ## Related
 - Parent: [[Multiplayer-Mechanics]]
 - Hub: [[GDD/Core-Loop]]
+
+## LihFolk References
+- [[Player Reports and In-Game Moderation]]
+- [[False Positives Lag and Fair Enforcement]]
+- [[Logging Bans and Appeals]]

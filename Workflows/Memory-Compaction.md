@@ -42,3 +42,6 @@ Keeps [[Active-Working-Memory]] small by moving finished work into [[Long-Term-M
 ## Related
 - [[Active-Working-Memory]] · [[Long-Term-Memory]] · [[Task-Backlog]]
 - [[Context-Management-Rules]] · [[Token-Optimization]]
+
+## LihFolk References
+- [[Agent Handoff Notes - Project State and Resume Templates]]

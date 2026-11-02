@@ -25,3 +25,7 @@ tags:
 ## Related
 - Parent: [[Core-Gameplay-Loops]]
 - Hub: [[GDD/Core-Loop]]
+
+## LihFolk References
+- [[Progression and Pacing Design]]
+- [[Retention and Return Hooks]]

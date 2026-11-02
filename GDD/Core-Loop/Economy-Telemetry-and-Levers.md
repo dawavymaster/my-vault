@@ -24,3 +24,8 @@ tags:
 ## Related
 - Parent: [[Economy]]
 - Hub: [[GDD/Core-Loop]]
+
+## LihFolk References
+- [[Economy Telemetry and Balancing Live]]
+- [[Feature Flags and Staged Rollouts]]
+- [[Global State and Live Config]]

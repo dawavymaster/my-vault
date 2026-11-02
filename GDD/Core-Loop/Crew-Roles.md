@@ -30,3 +30,7 @@ Roles are **soft**. They are defined by the loadout a player brings, not a locke
 ## Related
 - Parent: [[Multiplayer-Mechanics]]
 - Hub: [[GDD/Core-Loop]]
+
+## LihFolk References
+- [[Character Select and Class Systems with Different Rigs]]
+- [[Social Design and Multiplayer Play]]

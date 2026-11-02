@@ -28,3 +28,7 @@ tags:
 - Bridges: [[DataStore-Protocol]]
 - Parent: [[Economy]]
 - Hub: [[GDD/Core-Loop]]
+
+## LihFolk References
+- [[Currency Architecture - Soft Hard and Event Currencies]]
+- [[Economies and Currencies]]

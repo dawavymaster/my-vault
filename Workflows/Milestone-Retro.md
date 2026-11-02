@@ -44,3 +44,8 @@ One short summary to the user: retro file path, number of items archived, lesson
 
 ## Related
 - [[Workflows/Memory-Compaction]] · [[State/Long-Term-Memory]]
+
+## LihFolk References
+- [[Live Incident Response and Post-Mortems]]
+- [[Lessons Learned Index]]
+- [[Roadmaps Milestones and Scope Control]]

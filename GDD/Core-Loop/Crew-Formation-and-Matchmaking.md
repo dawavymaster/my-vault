@@ -38,3 +38,8 @@ flowchart LR
 ## Related
 - Parent: [[Multiplayer-Mechanics]]
 - Hub: [[GDD/Core-Loop]]
+
+## LihFolk References
+- [[Matchmaking Queues with MemoryStore]]
+- [[Parties and Group Teleports]]
+- [[Reserved and Private Servers in Practice]]

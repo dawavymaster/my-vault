@@ -25,3 +25,8 @@ tags:
 ## Related
 - Parent: [[Multiplayer-Mechanics]]
 - Hub: [[GDD/Core-Loop]]
+
+## LihFolk References
+- [[Downed, Revive and Bleed-Out States]]
+- [[Grabs, Carries and Throws - Moving Players Safely]]
+- [[Genre Playbook - Zombie and Wave Survival Co-op]]

@@ -28,3 +28,7 @@ tags:
 ## Related
 - Parent: [[Multi-Tier-Progression]]
 - Hub: [[GDD/Core-Loop]]
+
+## LihFolk References
+- [[Progression and Pacing Design]]
+- [[Balancing with Spreadsheets and Data]]

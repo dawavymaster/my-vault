@@ -28,3 +28,7 @@ Short-lived roguelite power-ups found during an expedition. They create variety 
 ## Related
 - Parent: [[Multi-Tier-Progression]]
 - Hub: [[GDD/Core-Loop]]
+
+## LihFolk References
+- [[Status Effects Buffs and Stacking Rules]]
+- [[RNG Drops and Luck Systems]]

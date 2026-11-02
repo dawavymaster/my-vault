@@ -27,3 +27,9 @@ tags:
 - Bridges: [[Error-Resolution-Log]] · [[Memory-Management]]
 - Parent: [[Multiplayer-Mechanics]]
 - Hub: [[GDD/Core-Loop]]
+
+## LihFolk References
+- [[Client-Server Model]]
+- [[Network Ownership]]
+- [[Instance Streaming]]
+- [[Network Performance]]

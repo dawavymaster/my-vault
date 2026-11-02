@@ -28,3 +28,8 @@ tags:
 
 ## Related
 - Hub: [[GDD/Core-Loop]]
+
+## LihFolk References
+- [[Analytics and Funnels]]
+- [[Unit Economics - ARPDAU, Payer Conversion, LTV and Ad Payback]]
+- [[Measuring Onboarding - Funnels, Drop-off and A-B Tests]]

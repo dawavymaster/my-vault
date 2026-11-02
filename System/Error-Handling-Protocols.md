@@ -98,3 +98,8 @@ Every entry is one JSON line (`HttpService:JSONEncode`):
 
 ## Related
 - [[System/Security-Standards]] · [[System/DataStore-Protocol]] · [[Integrations/API-Standards]] · [[Testing/TDD-Standards]]
+
+## LihFolk References
+- [[Error Handling - pcall xpcall and Promise Patterns]]
+- [[Error Handling and Retries]]
+- [[Crash and Error Telemetry]]

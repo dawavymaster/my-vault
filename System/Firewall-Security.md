@@ -65,3 +65,8 @@ Scope: Roblox game servers have no configurable network firewall, so rules are a
 
 ## Related
 - [[System/Security-Policy]] · [[System/Security-Standards]] · [[System/Performance-Budgets]]
+
+## LihFolk References
+- [[Rate Limiting and Abuse Prevention]]
+- [[Remote Abuse Patterns and Rate Limiting in Practice]]
+- [[Testing Your Own Remotes - Fuzzing and Abuse Tests]]

@@ -28,3 +28,7 @@ tags:
 ## Related
 - Bridges: [[Luau-Architecture]] · [[Security-Standards]]
 - Hub: [[GDD/Core-Loop]]
+
+## LihFolk References
+- [[Social Design and Multiplayer Play]]
+- [[Multiplayer Services Start Here]]

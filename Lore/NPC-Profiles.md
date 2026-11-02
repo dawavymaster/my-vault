@@ -81,3 +81,7 @@ npcId.bye           "<farewell>"
 ## Related
 - [[World-Bible]] · [[Faction-Politics]]
 - Gameplay: [[NPC-Vendors]] · [[Reputation-and-Zones]] · [[Expedition-Session-Loop]]
+
+## LihFolk References
+- [[Writing Dialogue for Roblox Players]]
+- [[Dialogue System End to End]]

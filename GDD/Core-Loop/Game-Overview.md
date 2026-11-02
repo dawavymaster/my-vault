@@ -31,3 +31,7 @@ You are a **Driftwright**: a scavenger-engineer living on a floating island abov
 ## Related
 - Bridges: [[Agent-Core-Directives]] · [[CLAUDE]] · [[Token-Optimization]]
 - Hub: [[GDD/Core-Loop]]
+
+## LihFolk References
+- [[Genre Playbook - Naval and Open-Sea Adventure]]
+- [[Planning and Scoping a Roblox Game]]

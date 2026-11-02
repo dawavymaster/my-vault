@@ -31,3 +31,7 @@ The island is the **visible** progression (Pillar 3). Each crew can share one **
 - Parent: [[Multi-Tier-Progression]]
 - Pacing: [[Progression-Pacing-Targets]]
 - Hub: [[GDD/Core-Loop]]
+
+## LihFolk References
+- [[Pricing Curves and Upgrade Costs]]
+- [[Grid Placement and Player Building Systems]]

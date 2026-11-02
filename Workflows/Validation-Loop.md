@@ -63,3 +63,7 @@ If a command is missing (`command not found`):
 ## Related
 - [[Memory-Compaction]] · [[Bug-Tracker]] · [[Prompt-Library]]
 - [[CLAUDE#10. Engineering Pre-Flight Check]]
+
+## LihFolk References
+- [[Automated Luau Checks - LihFolk Hook and Audit]]
+- [[Luau Type System and Strict Mode]]

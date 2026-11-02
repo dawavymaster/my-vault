@@ -46,3 +46,7 @@ Detailed rules moved out of [[CLAUDE]] to shrink per-turn context. Section numbe
 
 ## 25. Deployment
 - Build, test and release follow [[Deployment/CI-CD-Pipelines]]; new pipeline configs start from `Deployment/Pipeline-Template.yml`.
+
+## LihFolk References
+- [[Code Review for Luau Teams]]
+- [[Release Process and Rollbacks]]

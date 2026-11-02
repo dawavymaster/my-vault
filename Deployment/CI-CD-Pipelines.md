@@ -51,3 +51,8 @@ Never echo secrets in CI logs ([[System/Security-Policy]]).
 
 ## Related
 - [[Workflows/Git-Automation]] · [[Workflows/Validation-Loop]] · [[Decisions/ADR-001-Unit-Test-Framework]]
+
+## LihFolk References
+- [[Build Test and Release Pipeline]]
+- [[Code Pipeline - Rojo Git and CI]]
+- [[Release Process and Rollbacks]]

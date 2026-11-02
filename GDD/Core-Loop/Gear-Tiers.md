@@ -39,3 +39,7 @@ tags:
 - Parent: [[Multi-Tier-Progression]]
 - Pacing: [[Progression-Pacing-Targets]]
 - Hub: [[GDD/Core-Loop]]
+
+## LihFolk References
+- [[Rarity Ladders and Drop Pacing Math]]
+- [[Tools and Inventory Systems]]

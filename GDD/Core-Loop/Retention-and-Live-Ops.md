@@ -23,3 +23,8 @@ tags:
 
 ## Related
 - Hub: [[GDD/Core-Loop]]
+
+## LihFolk References
+- [[Retention and Return Hooks]]
+- [[Live Ops Events and Updates]]
+- [[Event Calendars and Content Planning]]

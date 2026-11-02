@@ -29,3 +29,8 @@ tags:
 ## Related
 - Parent: [[Economy]]
 - Hub: [[GDD/Core-Loop]]
+
+## LihFolk References
+- [[Player-Driven Trading Economies]]
+- [[Trading Systems Without Duplication]]
+- [[Economy Exploits - Dupes Races and Purchase Abuse]]

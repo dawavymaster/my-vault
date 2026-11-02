@@ -20,3 +20,7 @@ tags:
 ## Related
 - Parent: [[Multi-Tier-Progression]]
 - Hub: [[GDD/Core-Loop]]
+
+## LihFolk References
+- [[Rebirth and Prestige System End to End]]
+- [[Badges and Achievement Design]]

@@ -25,3 +25,7 @@ Solo players get a **companion drone** (auto-banks small amounts of haul and can
 ## Related
 - Parent: [[Multiplayer-Mechanics]]
 - Hub: [[GDD/Core-Loop]]
+
+## LihFolk References
+- [[Spawn Director - Credit Budgets and Player-Count Scaling]]
+- [[AI Difficulty Tuning - Reaction Time, Aim Error and Fair Misses]]
