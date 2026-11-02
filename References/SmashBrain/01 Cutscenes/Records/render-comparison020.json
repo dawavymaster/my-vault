@@ -1,0 +1,45 @@
+{
+  "utc": "2026-10-26T13:36:20.951101+00:00",
+  "source_id": "ibS98AQtJwc",
+  "source_url": "https://www.youtube.com/watch?v=ibS98AQtJwc",
+  "method": "Two separately sampled 24-frame windows at source 60 fps; all 48 images inspected. No continuous playback, audio or original scene.",
+  "chapter_context": {
+    "finished": [
+      0,
+      25
+    ],
+    "viewport": [
+      25,
+      50
+    ],
+    "outro": [
+      50,
+      69
+    ]
+  },
+  "observations": [
+    {
+      "window": [
+        14.8,
+        15.2
+      ],
+      "anchor": 14.916667,
+      "observed": "Finished sequence changes framing, arm position and on-screen typography abruptly between nearby samples, then shows gradual movement in the new composition."
+    },
+    {
+      "window": [
+        39.8,
+        40.2
+      ],
+      "anchor": 40.183333,
+      "observed": "Viewport sequence maintains a similar hat gesture with gradual changes before an apparent arm/pose transition near the end of the window."
+    }
+  ],
+  "inference": "Subtracting 25 seconds does not align the visible action transitions. Treat chapter offset as rough navigation only. Align independent pose/framing landmarks before comparing motion.",
+  "unknowns": [
+    "Original animation keyframes",
+    "Whether timing differences arise from editing, retiming, holds or separate exports",
+    "World-space joint or support coordinates"
+  ],
+  "implementation_tested": false
+}

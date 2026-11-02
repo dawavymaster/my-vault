@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/TextChatService/properties/TextChatService.ChatVersion",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextChatService.yaml",
+  "source_sha256": "303df4257784e0036ff24b2676c8f9e6e34e9084a995182c6daaa95212d50120",
+  "member_sha256": "879cd4f431281edbe97dadcd10554b3604c4adaaf6197439623fc3a81db2a4f4",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextChatService.ChatVersion",
+      "summary": "Determines whether to fully enable `Class.TextChatService` or revert to\nthe legacy chat system.\n",
+      "description": "Determines whether to fully enable `Class.TextChatService` or revert to\nthe legacy chat system. Setting this property to\n`Enum.ChatVersion.LegacyChatService` effectively disables\n`Class.TextChatService`.\n",
+      "code_samples": [],
+      "type": "ChatVersion",
+      "tags": [],
+      "deprecation_message": "This property has been deprecated in newly created Studio experiences.\n`TextChatService` is the only allowed chat system and is automatically\nenabled.\n",
+      "security": {
+        "read": "None",
+        "write": "RobloxScriptSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/StarterGui/properties/StarterGui.ScreenOrientation",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/StarterGui.yaml",
+  "source_sha256": "21082254a4f72f72e1265f076fe662177ed7b4823f7c4e2fc63878e913972a11",
+  "member_sha256": "ffe8c560c43e9d8fc31a925c598e5edefa66894751da211ce9bb30283224e1dd",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "StarterGui.ScreenOrientation",
+      "summary": "Sets the default screen orientation mode for users with mobile devices.\n",
+      "description": "This property sets the preferred screen orientation mode for users with\nmobile devices. For the different modes available, see\n`Enum.ScreenOrientation`.\n\nBy default, this property is set to\n`Enum.ScreenOrientation.Sensor|Sensor`, meaning the experience is\ndisplayed depending on the best match to the device's current orientation,\neither landscape (left/right) or portrait.\n\nWhen a `Class.Player` joins the experience on a mobile device, this\nproperty determines the device's starting orientation and sets that\nplayer's `Class.PlayerGui.ScreenOrientation` accordingly. You can also get\nthe player's current screen orientation through\n`Class.PlayerGui.CurrentScreenOrientation`, useful when using one of the\n\"sensor\" `Enum.ScreenOrientation` settings.\n\nNote that changing this property will not change the screen orientation\nfor `Class.Player|Players` already in the experience. To change the\norientation for an existing player, use their\n`Class.PlayerGui.ScreenOrientation` property.\n",
+      "code_samples": [],
+      "type": "ScreenOrientation",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "BasePlayerGui"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

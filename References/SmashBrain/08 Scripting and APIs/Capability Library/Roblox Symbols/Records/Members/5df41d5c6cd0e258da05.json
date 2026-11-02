@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/Studio/properties/Studio.Auto-Recovery Enabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Studio.yaml",
+  "source_sha256": "f46214517c57f4bf1ea4b7f9b0ad7f235c935eb5f352fa25168911fb6071b676",
+  "member_sha256": "f23933e8ea0751bfe0a9b5e6ac705c62b6ba17e9e8bcfdb81ed9225fbc3be4a8",
+  "source_ordinals": [
+    15
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Studio.Auto-Recovery Enabled",
+      "summary": "Controls whether Studio automatically saves recovery files at a set\ninterval.\n",
+      "description": "Controls whether Studio automatically saves recovery files at a set\ninterval. This must be set in Studio Settings > Studio tab.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "PluginSecurity",
+        "write": "PluginSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Auto-Recovery",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

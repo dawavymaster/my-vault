@@ -1,0 +1,67 @@
+{
+  "symbol_id": "classes/LocalizationTable/methods/LocalizationTable:SetEntryKey",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/LocalizationTable.yaml",
+  "source_sha256": "9741b04e4211ff4f0e66f33bed85a80eb000fb56075efa9312234999c6d3be78",
+  "member_sha256": "1f9b4b8e53101803ced8aa1345dd75fb8bac80583aea57420fd3318d5c600a44",
+  "source_ordinals": [
+    13
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "LocalizationTable:SetEntryKey",
+      "summary": "Sets the **Key** field of a LocalizationTable entry to `newKey`, using the\nspecified `key`, `source`, and `context` to narrow down the entry that\nwill have this change applied.\n",
+      "description": "Sets the **Key** field of a LocalizationTable entry to `newKey`, using the\nspecified `key`, `source`, and `context` to narrow down the entry that\nwill have this change applied.\n\nThe entry is identified by the (`key`, `source`, `context`) triple (see\n`Class.LocalizationTable:RemoveEntry()` for lookup rules). If no matching\nentry exists, a new entry is created with `newKey`, the provided `source`,\nand `context`. The method throws an error if `newKey` would conflict with\nan existing entry's key, because keys must be unique within the table. If\n`newKey` equals the entry's current key the call is a no-op.\n\nThe **Key** field is an optional unique identifier for fast hash lookups\nvia `Class.Translator:FormatByKey()`. When non-empty it must be unique\nacross the entire table.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "key",
+          "type": "string",
+          "default": null,
+          "summary": "The current unique key of the entry. If non-empty, identifies the\nentry by itself.\n"
+        },
+        {
+          "name": "source",
+          "type": "string",
+          "default": null,
+          "summary": "The source text of the entry. Used with context to identify the entry\nwhen key is empty.\n"
+        },
+        {
+          "name": "context",
+          "type": "string",
+          "default": null,
+          "summary": "The `Class.Instance:GetFullName()` path of the entry. Used with source\nto identify the entry when key is empty.\n"
+        },
+        {
+          "name": "newKey",
+          "type": "string",
+          "default": null,
+          "summary": "The new key string to assign to the entry. Must be unique within the\ntable if non-empty.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/VideoFrame/properties/VideoFrame.Playing",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VideoFrame.yaml",
+  "source_sha256": "0a1984d9b1148bddea21705f52789d59eeadbc381d9bb29b2f1b4486bd751c67",
+  "member_sha256": "0d0c7ca1679153efeeed01b8ff50595f085b4f0f8bbe26809e632c093b6ce25c",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "VideoFrame.Playing",
+      "summary": "Indicates whether the `Class.VideoFrame.Video` is currently playing. It\ncan be set to start or pause playback.\n",
+      "description": "This property indicates whether the `Class.VideoFrame.Video` is currently\nplaying. It can be set to start or pause playback as an alternative to the\n`Class.VideoFrame:Play()` and `Class.VideoFrame:Pause()` functions.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Video",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio",
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

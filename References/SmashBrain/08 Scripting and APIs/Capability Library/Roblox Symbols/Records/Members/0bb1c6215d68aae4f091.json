@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/ValueCurve/methods/ValueCurve:GetKeyIndicesAtTime",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ValueCurve.yaml",
+  "source_sha256": "e55d88483d95d3d9af92172c5c6fec3beb73271e57f286bce15bce1974b4253b",
+  "member_sha256": "3dcb8923fec00e62e6c04f5e899e3e6a39428554867f77e42bb5338d79c02b19",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ValueCurve:GetKeyIndicesAtTime",
+      "summary": "Returns the index of the last and first key of a period of time.\n",
+      "description": "The first item in the returned array is the index of the last key with\ntime less than or equal to `time` (or the lesser of either `1` or the\ncurve length if no key was found). The second item in the returned array\nis the index of the first key with time greater than or equal to `time`\n(or the curve length if no key was found satisfying the inequality).\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "time",
+          "type": "float",
+          "default": null,
+          "summary": "A time during the animation. Inputs will be clamped between `0` and\nthe time of the last key held by this `Class.ValueCurve`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "An array of two indices bracketing `time`: the index of the last key\nat or before `time`, and the index of the first key at or after\n`time`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

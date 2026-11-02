@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/TeleportService/methods/TeleportService:ReserveServerAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TeleportService.yaml",
+  "source_sha256": "fdacac99effcc96d2b524aa9a7773827b4bdc64caa3255dcfd380d004f44eb97",
+  "member_sha256": "e4ca8aace11ea2d7a66a27fc7f2a1c6a9ce3e9b1674804d465446d0d94dbffee",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "TeleportService:ReserveServerAsync",
+      "summary": "Returns an access code that can be used to teleport players to a reserved\nserver, along with the `Class.DataModel.PrivateServerId` for it.\n",
+      "description": "This function returns an access code that can be used to teleport players\nto a reserved server, along with the server's\n`Class.DataModel.PrivateServerId`. It can only be called on the server.\n\n#### Reserved Servers\n\nYou can access reserved servers using:\n\n- `Class.TeleportService:TeleportAsync()` with the\n  `Class.TeleportOptions.ReservedServerAccessCode` parameter.\n- `Class.TeleportService:TeleportToPrivateServer()`, with the access code\n  `ReserveServerAsync` returns.\n  - A server is started when the access code is first used.\n  - Access codes remain valid indefinitely, meaning reserved servers can\n    still be joined if no game server is running (in this case a new\n    server will be started).\n\nYou can see if the current server is a reserved server by using the\nfollowing code:\n\n```lua\nlocal isReserved = game.PrivateServerId ~= \"\" and game.PrivateServerOwnerId == 0\n```\n\nThe `Class.DataModel.PrivateServerId` is constant across all server\ninstances associated with the server access code, the\n`Class.DataModel.JobId` is not.\n\n#### Studio Limitation\n\nNote that this service does not work during playtesting in Roblox Studio;\nto test aspects of your experience using it, you must publish the\nexperience and play it in the Roblox application.\n\n#### Cross-Platform Play\n\nPlayers on Xbox and PlayStation with cross‑play disabled will arrive in a\ndifferent server than players with cross‑play enabled. This can cause\nmultiple game servers with the same\n`Class.DataModel.PrivateServerId|PrivateServerId` to exist. You can use\n`Class.DataModel.MatchmakingType` to differentiate these game servers.\n",
+      "code_samples": [
+        "TeleportService-ReserveServer1",
+        "teleportservice-teleport-to-a-reserved-server-via-chat"
+      ],
+      "parameters": [
+        {
+          "name": "placeId",
+          "type": "int64",
+          "default": null,
+          "summary": "The `Class.DataModel.PlaceId` of the place the reserved server is\nbeing created for.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "The server access code required by\n`Class.TeleportService:TeleportToPrivateServer()` and the\n`Class.DataModel.PrivateServerId` for the reserved server.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Teleport"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

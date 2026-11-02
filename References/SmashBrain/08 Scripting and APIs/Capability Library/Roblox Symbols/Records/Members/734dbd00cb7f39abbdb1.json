@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/TextLabel/properties/TextLabel.TextBounds",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextLabel.yaml",
+  "source_sha256": "2591bdc586ffd70b3792fa6705e26b5a64867446d9a155fed0c4b8e78d468991",
+  "member_sha256": "8eaf2811ba2b66a0b29cafab66648a557ce9543e08dc015b22f8858de96fe3f3",
+  "source_ordinals": [
+    11
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextLabel.TextBounds",
+      "summary": "Read-only property which reflects the absolute size of rendered text in\n",
+      "description": "This read-only property reflects the absolute size of rendered text in\noffsets, meaning that if you try to fit text into a rectangle, this\nproperty would reflect the minimum dimensions of the rectangle you'd need\nin order to fit the text.\n\nUsing `Class.TextService:GetTextSize()`, you can predict what\n`Class.TextLabel.TextBounds|TextBounds` will be given a string,\n`Class.TextLabel.Font|Font`, `Class.TextLabel.TextSize|TextSize`, and\nframe size.\n",
+      "code_samples": [
+        "Dynamic-TextBox-Size"
+      ],
+      "type": "Vector2",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Text",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiLabel"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

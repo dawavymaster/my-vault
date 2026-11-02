@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/Sound/properties/Sound.TimeLength",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Sound.yaml",
+  "source_sha256": "fe7c51430f13386bb6cdeffddfcc4f910748f5f90e22cf7a1c75f8ab96698112",
+  "member_sha256": "4ad7aa4541436e4881133e3cef65a373e0e44c5e0490cf2b86df34935babfb8b",
+  "source_ordinals": [
+    22
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Sound.TimeLength",
+      "summary": "The length of the `Class.Sound` in seconds.\n",
+      "description": "The length of the `Class.Sound` in seconds. If the `Class.Sound` is not\nloaded, this value will be `0`.\n\nThis property is often used in conjunction with\n`Class.Sound.PlaybackSpeed|PlaybackSpeed` to adjust the speed of a sound\nso that it lasts for a specific duration.\n",
+      "code_samples": [
+        "Sound-PlaybackSpeed-TimeLength"
+      ],
+      "type": "double",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Asset",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "LegacySound"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/EqualizerSoundEffect/properties/EqualizerSoundEffect.MidGain",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/EqualizerSoundEffect.yaml",
+  "source_sha256": "80defb9c8e25eb0b214b65c2fc47d00ef99697540dfaef91adfd5b47e267c83b",
+  "member_sha256": "c038cd353aa51c3577a5f71bff71e4ace651d8641021d6235912343c06f24da2",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "EqualizerSoundEffect.MidGain",
+      "summary": "The output volume of frequencies between 400 and 4000 Hz.\n",
+      "description": "Range: -80 to 10 (default 0) The output volume of frequencies between 400\nand 4000 Hz. Measured in dB.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "LegacySound"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "SoundEffect"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

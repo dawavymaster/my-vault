@@ -1,0 +1,63 @@
+{
+  "symbol_id": "classes/WorldRoot/methods/WorldRoot:FindPartsInRegion3",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/WorldRoot.yaml",
+  "source_sha256": "6f49529f617f2c423fc5d5c71028e68d8c181f3ef31ad6fb26a6a05e7c262f2b",
+  "member_sha256": "298412f31a4be4c1c59c5068a0f8bdc3da11f6233509d4af70451fd86311b3a2",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "WorldRoot:FindPartsInRegion3",
+      "summary": "Returns an array of `Class.BasePart|BaseParts` in the given\n`Datatype.Region3`.\n",
+      "description": "Returns an array of `Class.BasePart|BaseParts` in the given\n`Datatype.Region3`.\n\nThis function takes an optional maxParts parameter (default 20) which\nlimits the number of `Class.BasePart|BaseParts` that can be returned. Once\nthis number has been reached, the search for `Class.BasePart|BaseParts`\nwill stop. This means some `Class.BasePart|BaseParts` may not be returned\neven if they are within the `Datatype.Region3`\n\nThe optional `ignoreDescendantsInstance` parameter can be used to specify\na specific instance for whom itself and all of its descendants should be\nignored by this function. This can be useful when, for example, looking to\nsee if any `Class.BasePart|BaseParts` are inside a `Class.BasePart` other\nthan the `Class.BasePart` itself.\n\n```\nlocal min = part.Position - (0.5 * part.Size)\nlocal max = part.Position + (0.5 * part.Size)\nlocal region = Region3.new(min, max)\nlocal parts = worldroot:FindPartsInRegion3(region, part)  -- Ignore part\n```\n\nThe `Class.WorldRoot:FindPartsInRegion3WithIgnoreList()` and\n`Class.WorldRoot:FindPartsInRegion3WithWhiteList()` variants of this\nmethod exist to provide specific exclusion and inclusion functionality.\n\nIf no `Class.BasePart|BaseParts` are found, an empty array will be\nreturned.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "region",
+          "type": "Region3",
+          "default": null,
+          "summary": "The `Datatype.Region3` to be checked.\n"
+        },
+        {
+          "name": "ignoreDescendantsInstance",
+          "type": "Instance",
+          "default": "nil",
+          "summary": "An `Class.Instance` to be ignored.\n"
+        },
+        {
+          "name": "maxParts",
+          "type": "int",
+          "default": 20,
+          "summary": "The maximum amount of `Class.BasePart|BaseParts` to be returned.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "List<BasePart>",
+          "summary": "An array of `Class.BasePart|BaseParts` within the `Datatype.Region3`.\n"
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This function has been deprecated. Use\n`Class.WorldRoot:GetPartBoundsInBox()` along with `Datatype.OverlapParams`\nfor new work.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Model"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

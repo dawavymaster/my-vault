@@ -1,0 +1,68 @@
+{
+  "symbol_id": "classes/MemoryStoreSortedMap/methods/MemoryStoreSortedMap:UpdateAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MemoryStoreSortedMap.yaml",
+  "source_sha256": "8c112b4a32f0f1c7672d28b1bfabf7b71b3ffb083f332e887a6c1bf45df18df6",
+  "member_sha256": "bafa26b843f45de5eaf366e9f9314deb25b7ac66f7e3cd429d90b1f32f49a938",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "MemoryStoreSortedMap:UpdateAsync",
+      "summary": "Retrieves the value and sort key of a key from a sorted map and updates it\nwith a new value and sort key.\n",
+      "description": "Retrieves the value and sort key of a key from a sorted map and lets you\nupdate it to a new value and sort key via a callback function.\n\nThis method accepts a callback function that transforms the old value and\nold sort key into the updated value and updated sort key as required. The\nmethod retrieves the existing key value and sort key and passes it to the\ntransform function which returns the new value and sort key for the item,\nwith these exceptions:\n\n- If the key does not exist, the old value and old sort key passed to the\n  function will be `nil`.\n- If the function returns `nil`, the update is canceled.\n\nThe new value and new sort key is saved only if the key was not updated\n(e.g. by a different game server) since the moment it was read. If the\nvalue or sort key did change, the transform function is invoked again with\nthe most recent item value and sort key. This cycle repeats until the\nvalue and sort key are saved successfully or the transform function\nreturns `nil` to abort the operation.\n",
+      "code_samples": [
+        "updating-sorted-map-memory-store"
+      ],
+      "parameters": [
+        {
+          "name": "key",
+          "type": "string",
+          "default": null,
+          "summary": "Key whose value to update.\n"
+        },
+        {
+          "name": "transformFunction",
+          "type": "Function",
+          "default": null,
+          "summary": "A function which you need to provide. The function takes the key's old\nvalue and old sort key as input and returns the new value and new sort\nkey.\n"
+        },
+        {
+          "name": "expiration",
+          "type": "int64",
+          "default": null,
+          "summary": "Item expiration time, in seconds, after which the item will be\nautomatically removed from the sorted map. The maximum expiration time\nis 45 days (3,888,000 seconds).\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "The return value is a tuple of the last value and sort key returned by\nthe transform function.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DataStore"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

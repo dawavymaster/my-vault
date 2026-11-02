@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/AlignPosition/properties/AlignPosition.ForceLimitMode",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AlignPosition.yaml",
+  "source_sha256": "383d1b2073cb2b6d13cdc3678c33077c0c0f4335aa86e8b8c4818b7dd3242770",
+  "member_sha256": "706b2bf95831e290fbf52ebded96059b0289c486cda4231ed5b27ec8e6214fb7",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AlignPosition.ForceLimitMode",
+      "summary": "Determines how the constraint force will be limited. Only used if\n`Class.AlignPosition.RigidityEnabled|RigidityEnabled` is `false`.\n",
+      "description": "Determines how the constraint force will be limited when\n`Class.AlignPosition.RigidityEnabled|RigidityEnabled` is `false`. When set\nto `Enum.ForceLimitMode|Magnitude`, the constraint force will be limited\nsuch that the magnitude is less than\n`Class.AlignPosition.MaxForce|MaxForce`. When set to\n`Enum.ForceLimitMode|PerAxis`, the constraint force along each axis will\nbe limited by `Class.AlignPosition.MaxAxesForce|MaxAxesForce`. The axes\nalong which the force will be limited are based on the\n`Class.AlignPosition.ForceRelativeTo|ForceRelativeTo` property.\n",
+      "code_samples": [],
+      "type": "ForceLimitMode",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Compliance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

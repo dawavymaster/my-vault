@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/StudioDeviceSimulatorService/methods/StudioDeviceSimulatorService:SetPixelDensityAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/StudioDeviceSimulatorService.yaml",
+  "source_sha256": "929498b441e6b3ee3d51b1a41021f9cf7750c619b8b945e4061a3c74eb550f29",
+  "member_sha256": "fcf81db8de6036d663c7094ab969b84a3de105a70ccecc878b711849f56782ee",
+  "source_ordinals": [
+    11
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "StudioDeviceSimulatorService:SetPixelDensityAsync",
+      "summary": "Overrides the simulated pixel density in DPI for the current session.\n",
+      "description": "Overrides or returns the simulated pixel density in DPI. Session-level;\ncleared on device switch.\n\nThis method requires an active device. `SetPixelDensityAsync` also errors\nin PlayServer mode.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "density",
+          "type": "float",
+          "default": null,
+          "summary": "The pixel density override in DPI. Must be between 72 and 10000.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

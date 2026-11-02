@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/Players/methods/Players:GetFriendsAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Players.yaml",
+  "source_sha256": "c7a3719b9687885cd322b592f941378d666b7dac7e6ffa475567b60820526362",
+  "member_sha256": "b948cd64d9ccfc87f5adc35850614f66f0dddd44ec739d99dde49064d680f663",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Players:GetFriendsAsync",
+      "summary": "Returns a `Class.FriendPages` object which contains information for all of\nthe given player's friends.\n",
+      "description": "The GetFriendsAsync `Class.Players` function returns a `Class.FriendPages`\nobject which contains information for all of the given user's friends. The\nitems within the `Class.FriendPages` object are tables with the following\nfields:\n\n<table>\n\t<thead>\n\t\t<tr>\n\t\t\t<th>Name</th>\n\t\t\t<th>Type</th>\n\t\t\t<th>Description</th>\n\t\t</tr>\n\t</thead>\n\t<tr>\n\t\t<td>Id</td>\n\t\t<td>int64</td>\n\t\t<td>The friend's UserId</td>\n\t</tr>\n\t<tr>\n\t\t<td>Username</td>\n\t\t<td>string</td>\n\t\t<td>The friend's username</td>\n\t</tr>\n    <tr>\n      <td>DisplayName</td>\n      <td>string</td>\n      <td>The <code>Class.Player.DisplayName|display name</code> of the friend.</td>\n    </tr>\n</table>\n\nSee the code samples for an easy way to iterate over all a player's\nfriends.\n",
+      "code_samples": [
+        "print-roblox-friends"
+      ],
+      "parameters": [
+        {
+          "name": "userId",
+          "type": "User",
+          "default": null,
+          "summary": "The user ID of the player being specified.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "FriendPages",
+          "summary": "A `Class.FriendPages` object containing information for all of the\ngiven user's friends.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Players",
+        "Social"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

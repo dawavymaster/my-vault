@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/PhysicsSettings/properties/PhysicsSettings.AllowSleep",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PhysicsSettings.yaml",
+  "source_sha256": "3f70ca05a428f1619143494658d2a2a550ee0434c16d3650f01ba520984ac711",
+  "member_sha256": "c26abd01bacb25352b06a924ad9d26f2ca43dbbcce3bd6266d5137e1f7bcda9a",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "PhysicsSettings.AllowSleep",
+      "summary": "When set to true, physically simulated objects will stop being simulated\nif they have little to no motion for a set period of time.\n",
+      "description": "When set to true, physically simulated objects will stop being simulated\nif they have little to no motion for a set period of time.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "PluginSecurity",
+        "write": "PluginSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Performance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

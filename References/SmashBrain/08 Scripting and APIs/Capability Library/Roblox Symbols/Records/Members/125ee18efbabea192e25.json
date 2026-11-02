@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/LayerCollector/properties/LayerCollector.ResetOnSpawn",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/LayerCollector.yaml",
+  "source_sha256": "40cb871235e052431f776b8ca0b00c4ca5e2a5a7847377693a74516324d0c723",
+  "member_sha256": "586987b65f232371467eac9289f2c55bc55f286473a48731587d06a71cc89e09",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "LayerCollector.ResetOnSpawn",
+      "summary": "Determines if the `Class.LayerCollector` resets (deletes itself and\nre-clones into the player's `Class.PlayerGui`) every time the player's\ncharacter respawns.\n",
+      "description": "When set to `false` and this `Class.LayerCollector` is a direct child of\n`Class.StarterGui`, it will only be cloned into each player's\n`Class.PlayerGui` once and it will not be deleted when the player's\ncharacter respawns.\n\nWhen set to `true` (default), or if this `Class.LayerCollector` is an\n**indirect** descendant of `Class.StarterGui`, it will be cloned into each\nplayer's `Class.PlayerGui` when their character respawns, and it will\ndelete itself when the player's character respawns again.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiBase2d"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

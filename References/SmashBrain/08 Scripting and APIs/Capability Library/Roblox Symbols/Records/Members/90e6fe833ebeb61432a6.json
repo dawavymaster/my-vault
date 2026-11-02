@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/ChatWindowConfiguration/properties/ChatWindowConfiguration.BackgroundTransparency",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ChatWindowConfiguration.yaml",
+  "source_sha256": "24cc272ba7e6957b324aa8dca45986061c36b3f247b5becfb85147157548f153",
+  "member_sha256": "296a17c65cc9a02b39f9a12cb2a1813ea43ede0b108cd878bc283046a2aa474e",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ChatWindowConfiguration.BackgroundTransparency",
+      "summary": "Background transparency of the default chat window.\n",
+      "description": "Background transparency of the default chat window as a number between `0`\nand `1`. This value is multiplied with the user's\n`Class.GuiService.PreferredTransparency` to create the effective\nbackground transparency used by the chat window, which may be more opaque\nthan this value set here. Default value is `0.3`.\n",
+      "code_samples": [],
+      "type": "double",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "TextChatConfigurations"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/SwimController/properties/SwimController.RollMaxTorque",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SwimController.yaml",
+  "source_sha256": "2b5556628990abb5e71b82f45b825d97dd6c7ce9d0c75329cbcae53598c17199",
+  "member_sha256": "8fce7587a11b11feb217f33021a226e96cc2213aba397faf93d41ebf57715568",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "SwimController.RollMaxTorque",
+      "summary": "The maximum torque applied to rotate to the desired roll.\n",
+      "description": "The maximum torque applied to rotate on the local **Z** axis to the\ndesired roll orientation. Has no effect if\n`Class.ControllerBase.RigidityEnabled` is true.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Balance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "ControllerBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

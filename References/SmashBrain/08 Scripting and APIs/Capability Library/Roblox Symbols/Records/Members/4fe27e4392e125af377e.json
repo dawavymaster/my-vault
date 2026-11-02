@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/GroupService/methods/GroupService:GetGroupsAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GroupService.yaml",
+  "source_sha256": "2f281695005cad04452b33ad28af82aa0453869b6d2d0ec599326bc96b0c80cd",
+  "member_sha256": "c0e1341bd38889ac2cd7bfb96b024230668115e8ec2c5cd642305dc7ac0c7035",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "GroupService:GetGroupsAsync",
+      "summary": "Returns a list of tables containing information on all of the groups a\ngiven player is a member of.\n",
+      "description": "This function returns a list of tables containing information on all of\nthe groups a given `Class.Player` is a member of.\n\nThe list returned will include an entry for every group the player is a\nmember of. These entries are tables with the following fields.\n\n<table>\n\t<thead>\n\t\t<tr>\n\t\t\t<th>Name</th>\n\t\t\t<th>Description</th>\n\t\t</tr>\n\t</thead>\n\t<tbody>\n<tr>\n  <td><b>Name</b></td>\n  <td>The group's name</td>\n</tr> \n<tr>\n  <td><b>Id</b></td>\n  <td>The group ID</td>\n</tr>\n<tr>\n  <td><b>EmblemUrl</b></td>\n  <td>An asset url linking to the group's thumbnail (for example: http://www.roblox.com/asset/?id=276165514)</td>\n</tr>\n<tr>\n  <td><b>EmblemId</b></td>\n  <td>The assetId of the emblem, the same which is used in the EmblemUrl</td>\n</tr>\n<tr>\n  <td><b>Rank</b> <i>(deprecated)</i></td>\n  <td>The rankId the player has. Deprecated: players may now hold more than one role in a group. Use <code>Class.GroupService:GetRolesInGroupAsync()</code> instead.</td>\n</tr>\n<tr>\n  <td><b>Role</b> <i>(deprecated)</i></td>\n  <td>The name of the player's group rank. Deprecated: players may now hold more than one role in a group. Use <code>Class.GroupService:GetRolesInGroupAsync()</code> instead.</td>\n</tr>\n<tr>\n  <td><b>IsPrimary</b></td>\n  <td>A boolean indicating if this is the player's primary group</td>\n</tr>\n<tr>\n  <td><b>IsInClan</b> <i>(deprecated)</i></td>\n  <td>Always <code>false</code>. Deprecated: the Clans feature has been sunset.</td>\n</tr>\n</tbody>\n</table>\n\nNote unlike `Class.GroupService:GetAlliesAsync()` and\n`Class.GroupService:GetEnemiesAsync()`, GetGroupsAsync returns a table\nrather than a `Class.StandardPages` object.\n",
+      "code_samples": [
+        "GetGroupsAsync"
+      ],
+      "parameters": [
+        {
+          "name": "userId",
+          "type": "User",
+          "default": null,
+          "summary": "The `Class.Player.UserId` of the user.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "An array of dictionaries containing information on the group's the\n`Class.Player` is a member of.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Groups"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

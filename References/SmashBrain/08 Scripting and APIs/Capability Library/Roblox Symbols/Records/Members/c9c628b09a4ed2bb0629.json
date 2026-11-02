@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/BodyGyro/properties/BodyGyro.P",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BodyGyro.yaml",
+  "source_sha256": "0cdc577067c8393c0cc37a663099f9b36ffe902a9e35183147e58c2e9e6acae0",
+  "member_sha256": "d31075e136c26ed818a9dc2738836c8d6cf6e8fb505fc903bebbae51c2bfba6a",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BodyGyro.P",
+      "summary": "Determines how aggressive of a torque is applied in reaching the goal\norientation.\n",
+      "description": "This property determines how much power is used while applying torque in\norder to reach the goal `Class.BodyGyro.CFrame|CFrame`. The higher this\nvalue, the more power will be used and the faster it will be used.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Goals",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "Deprecated"
+    ],
+    "deprecation_message": "This object is deprecated and should not be used for new work. Use\n`Class.AlignOrientation` instead, and see the\n[legacy conversion notes](../../../physics/mover-constraints.md#legacy-mover-conversion).\n",
+    "inherits": [
+      "BodyMover"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

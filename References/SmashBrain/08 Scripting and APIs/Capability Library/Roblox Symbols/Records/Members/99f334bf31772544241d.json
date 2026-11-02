@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/Stats/properties/Stats.UI3DDrawcallCount",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Stats.yaml",
+  "source_sha256": "8a22b1eec1f9859a7ed1bca1216c63ba001e2bdf2d7f01c64c71a4f77176a156",
+  "member_sha256": "2f04edf19e48747f71faf5337115a3e08987536863d7620177ed0911cfb9c9f3",
+  "source_ordinals": [
+    22
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Stats.UI3DDrawcallCount",
+      "summary": "A measurement of the number of 3D draw calls made for UI elements in the\ngame's current scene.\n",
+      "description": "This property is a measurement of the number of 3D draw calls made for UI\nelements in the game's current scene. A high count could indicate a high\namount of 3D objects being used within UI, potentially hurting\nperformance; however, it is very unlikely you would see a significant\ncount since UI elements are typically 2D.\n",
+      "code_samples": [],
+      "type": "int",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

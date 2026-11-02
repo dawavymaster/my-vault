@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/StudioTestService/methods/StudioTestService:ExecutePlayModeAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/StudioTestService.yaml",
+  "source_sha256": "f9ab56113a4e1bb820891a5d9740ba8635f7a15e4d4cb0b2ef575e70962a911e",
+  "member_sha256": "0750cf53992829fa75482ca3b2161d84385d848e80ddffb1e9f67fc7b4403296",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "StudioTestService:ExecutePlayModeAsync",
+      "summary": "Starts a solo Test session and yields until it ends.\n",
+      "description": "Starts a solo **Test** session and yields until that session ends.\n\nThe `args` parameter can be retrieved using\n`Class.StudioTestService:GetTestArgs()`. Returns the value passed to\n`Class.StudioTestService:EndTest()`, or `nil` if the test ended by other\nmeans.\n\nThis method errors if a test session is already running.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "args",
+          "type": "Variant",
+          "default": null,
+          "summary": "Argument passed to the test session, or `nil`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Variant",
+          "summary": "Value passed from `Class.StudioTestService:EndTest()`, or `nil`.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,92 @@
+{
+  "executed_utc": "2026-10-25T12:47:19.358848+00:00",
+  "evidence_mode": "executed-local-synthetic-data-interpretation-fixture",
+  "invented_rows": [
+    {
+      "session": "A",
+      "build": "old",
+      "region": "plaza",
+      "state": "ordinary",
+      "opportunity": true,
+      "visited": true
+    },
+    {
+      "session": "B",
+      "build": "old",
+      "region": "plaza",
+      "state": "ordinary",
+      "opportunity": true,
+      "visited": true
+    },
+    {
+      "session": "C",
+      "build": "new",
+      "region": "plaza",
+      "state": "changed",
+      "opportunity": true,
+      "visited": false
+    },
+    {
+      "session": "D",
+      "build": "new",
+      "region": "balcony",
+      "state": "ordinary",
+      "opportunity": false,
+      "visited": false
+    },
+    {
+      "session": "E",
+      "build": "new",
+      "region": "balcony",
+      "state": "ordinary",
+      "opportunity": true,
+      "visited": true
+    },
+    {
+      "session": "E",
+      "build": "new",
+      "region": "balcony",
+      "state": "ordinary",
+      "opportunity": true,
+      "visited": true
+    }
+  ],
+  "cases": [
+    {
+      "case": "old visits cannot cover changed state",
+      "actual": 0,
+      "expected": 0,
+      "pass_check": true,
+      "meaning": "Two old-build plaza visits do not establish any new-state visit."
+    },
+    {
+      "case": "opportunity denominator differs from available records",
+      "actual": 1,
+      "expected": 1,
+      "pass_check": true,
+      "meaning": "The no-opportunity session is not an informed rejection of the balcony."
+    },
+    {
+      "case": "repeat visit is not independent participant evidence",
+      "actual": [
+        2,
+        1
+      ],
+      "expected": [
+        2,
+        1
+      ],
+      "pass_check": true,
+      "meaning": "Two event rows represent one visiting session; no real people or population claims."
+    },
+    {
+      "case": "unlogged region remains unknown",
+      "actual": 0,
+      "expected": 0,
+      "pass_check": true,
+      "meaning": "No tunnel rows cannot distinguish no exposure, absent instrumentation or no issue."
+    }
+  ],
+  "all_pass": true,
+  "scope": "Checks only the explicitly written counting/filtering examples. Does not exercise Roblox telemetry, runtime, storage, player behavior or Claude reasoning."
+}

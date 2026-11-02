@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/DepthOfFieldEffect/properties/DepthOfFieldEffect.NearIntensity",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DepthOfFieldEffect.yaml",
+  "source_sha256": "2b008107bdb123e7ef2b009ea784b9498b912a245c9099627194d41e22ab24e0",
+  "member_sha256": "7add1dbef4b81fe86c7da11334ad26b52a565a596d3b18859e1cd6970daee53d",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "DepthOfFieldEffect.NearIntensity",
+      "summary": "Intensity of the near field blur.\n",
+      "description": "Intensity of the near field blur, between the camera and the\n`Class.DepthOfFieldEffect.FocusDistance|FocusDistance` point minus\n`Class.DepthOfFieldEffect.InFocusRadius|InFocusRadius` value.\n\n<img src=\"../../../assets/engine-api/classes/DepthOfFieldEffect/Depth-Of-Field-Diagram.svg\" />\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Environment"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "PostEffect"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

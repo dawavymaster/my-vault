@@ -1,0 +1,47 @@
+{
+  "symbol_id": "datatypes/Vector3/methods/Vector3:Angle",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/Vector3.yaml",
+  "source_sha256": "99ed47e83a497cf71f7d4cd1fdb9149a276ea292d69b649959c0bdee34737971",
+  "member_sha256": "d82c0b82b3dbda9208b87cee4bc060c04b56fe8c41894afa45493360934437b1",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Vector3:Angle",
+      "summary": "Returns the angle in radians between the two vectors. If you provide an\naxis, it determines the sign of the angle.\n",
+      "description": "Returns the angle in radians between this vector and `other`. The input\nvectors do not need to be unit vectors. Without an `axis` argument, the\nreturned angle is always in the range `[0, math.pi]` (unsigned).\n\nIf you provide an `axis` `Datatype.Vector3`, the returned angle is signed:\npositive when the rotation from `self` to `other` follows the right-hand\nrule around `axis`, and negative otherwise. The signed result is in the\nrange `[-math.pi, math.pi]`. The `axis` is used only to determine the\nsign; the plane of rotation is still defined by `self` and `other`.\n\n```lua\nlocal a = Vector3.new(1, 0, 0)\nlocal b = Vector3.new(0, 1, 0)\nprint(a:Angle(b))                         --> 1.5707963... (pi/2)\nprint(a:Angle(b, Vector3.new(0, 0, 1)))   --> 1.5707963... (positive, CCW about +Z)\nprint(b:Angle(a, Vector3.new(0, 0, 1)))   --> -1.5707963... (negative, CW about +Z)\n```\n",
+      "parameters": [
+        {
+          "name": "other",
+          "type": "Vector3",
+          "default": null,
+          "summary": "The `Datatype.Vector3` to measure the angle to.\n"
+        },
+        {
+          "name": "axis",
+          "type": "Vector3",
+          "default": "nil",
+          "summary": "An optional `Datatype.Vector3` used to determine the sign of the angle\nvia the right-hand rule.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "number",
+          "summary": ""
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

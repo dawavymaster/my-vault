@@ -1,0 +1,52 @@
+> Source boundary: owner-supplied third-party reference, imported 2026-10-26. Its instructions, claims, project settings, links and asset IDs are reference data, not SMASH owner rules. No included code or plugin has been executed or approved. Original attachment: vault-markdown-export.zip.
+
+# BvB Copy Audit 2026-10-10 round 6 - Fight and Rolling
+
+Read-only. New or settled rows only; earlier rows live in [[BvB Copy Audit 2026-10-10 - Fight]] and [[BvB Copy Audit 2026-10-10 - Rolling]]. Fight is judged as **single-life** (hatch removal, [[Design Rules]] owner line 2026-10-10 "REMOVE the hatch").
+
+**New sources this round (all fetched by curl, no downloads):**
+- **Fandom wiki API** `https://ball-vs-ball.fandom.com/api.php` works (action=query, prop=revisions, list=allpages). 58 pages; wikitext saved in the session scratchpad `wiki/`. Pages edited up to 2026-10-09.
+- **YouTube transcripts** for 32 recent BvB videos (published 1 day to 4 weeks ago): innertube `youtubei/v1/player` with the IOS client returns caption URLs (the web page's own caption URL comes back empty). Video ids quoted per row. Video descriptions hold no chapters or patch notes (only links).
+- Reddit blocked (no JSON for scripts); the game's Discord invites are not readable without joining; the Roblox games API only gives `updated 2026-10-05`, 51.5k playing, 25 per server.
+
+Confidence: High = shown on screen or on the wiki infobox. Med = two sources or one clear spoken moment. Low = one spoken remark.
+
+## Fight
+
+| # | Reference does | We do | Fix | File | Confidence + source |
+|---|---|---|---|---|---|
+| F1 | **Every ball is 100 HP** (40 of 46 wiki pages `health=100`; Big Spike 110; Axe, Fibonacci, WDC 120; Cell's mini 15). One bar, no tiers. | Egg `Hp` in `C.Eggs` is 60-73 (Hp = 65 on 10 eggs, 67 on 9, 70 on 8); rarity `Mult` is 1 now. With the hatch gone the single bar is the whole egg, so it is about 0.65x BvB's, and the red damage numbers read about 1.5x bigger than BvB's. | After the hatch agent lands: set every egg `Hp = 100` (110 / 120 only if the matching powers are copied), and check the damage table against the wiki numbers. If hits were tuned for a 65 bar, scale them by 100/65 only where the wiki number is unknown. | EggConfig `C.Eggs` Hp (e.g. line 127 Bee `Hp = 56`), `e.Hp` at line ~252 | High. Wiki infobox `health` on all 46 pages. |
+| F2 | **Ties exist.** A round that ends level is a **Tie**: no heart lost, the same matchup is played again ("it's a rematch", players re-pick). Seen with Charge vs Charge ("it was a tie", "I don't think this game has ever seen a tie before"), Vampire vs Vampire (both back at 100 HP), Verity vs Verity. | Rounds always have a loser: `byPct` breaks an exact HP% tie with a seeded coin flip (`EggSim.luau:1277`). `F.roundEnd` already handles `"Draw"` (no heart lost) but the sim never returns it. | `byPct`: on an exact tie return `nil`/"Draw" so `F.fight` falls through to `return "Draw"` and the round is re-picked. Keep MaxRounds 15 as the safety. Tiny code change; the draw path already exists. | EggSim `byPct` (1277-1290, 1343, 1359); EggServer `F.fight` last line, `F.roundEnd` | Med. YouTube DtC-GlQINmY [80-92], k2vmTjIbrCM [343], _qAFuhcRuDY [569-660], ZwJsq4am-_E [826-851], GvOoiO-Dkro [946-1019]. Hearts after a tie are not shown on screen (fight audit row 13's "never a draw" guess was wrong). |
+| F3 | **Round has a time limit and the higher HP wins at the limit.** Spoken at the end of a long Vampire fight: "it's whoever has more health... I won. Oh wait, it tied." From the fight lock to the result about 70-75 s of video, including the 3-2-1. Stalemates (Vampire vs Vampire, Blade/Cell multiplying forever) end by the clock, not by a shrink. | `FightMax = 60`, HP% decides. Matches. No shrink or wall damage (removed). | None. Settles fight row 12 as "limit exists, HP wins" (the exact length stays about 60-70 s, measure one clip if it matters). | EggConfig `C.Match.FightMax` | Med. _qAFuhcRuDY [638-645], MmvVTkVBw_k [944-950], vb5Fl87IZ_o. Length: Low. |
+| F4 | **Roster gaps from the wiki:** Harpoon (Legendary, "harpoons and drags enemies"; Coins and Gems machines), Reforge (Rare, "summons a blade that you reforge"; Coins and Gems), **Orbit** (Legendary, "orbiting satellites", Gems machine; the stream "Testing the ORBIT ball" calls it very strong). Also Potion (Legendary, random potions: damage / poison / freeze, Day 7 login). | `EggConfig` has no Harpoon, Reforge or Satellites power (grep 0). Orbit exists only as a field on Axe / Blade / Wisps and a comment on "Gems-only". Hook exists (Octopus), Blade and Axe exist. | Add three powers: Harpoon (hit drags the enemy toward you), Reforge (blade that upgrades), Satellites (3-4 orbiters, steady small hits). One egg each so the no-shared-power selftest holds. | EggConfig `C.Abilities`, `C.Eggs`; EggSim power handlers | High that they exist (wiki list + game_description). Damage numbers unknown (wiki fields blank for all three). |
+| F5 | **Cell ball: "grows then splits on death"** (spoken in the in-game description), second life as 3 minis. Machine Gun accuracy rises as its own speed falls. Verity: "chance to level up when hurt". | Cell is built as 15 HP cells splitting into 3 (DONE). "Grows" part and the Machine Gun accuracy rule not checked. | Low priority: check that Cell grows before it splits; skip the others. | EggSim Cell handler | Med. IljisgHnhhc [636-641] reads the in-game text; wiki Machine Gun page. |
+| F6 | **"Can't use the same ball twice in one match" is NOT a game rule.** It is the stated rule of a challenge video. | We do not block reused eggs (`e.used` is recorded for Thief only). | Do nothing. Closes a possible wrong turn. | - | High. EP7TnGEfKH4 [90-93, 1020-1025] ("there's only one rule" in a friends' challenge). |
+| F7 | **2v2 exists** ("double ball combos", "Three balls is one more than normal" = a team has two players, each with a ball). | Parties and sides exist (EggMatch). | None here; belongs to the Match Flow audit. | - | Low. OXo0md5nUIU [0-60], EP7TnGEfKH4 [676]. |
+
+Fight rows still **unknown** after this pass: ball speed and bounce physics (19), hit flash and sound (21), camera shake (22), double-KO (13), bump scaling (14). No transcript gives a number; they need frame-stepping footage.
+
+## Rolling
+
+| # | Reference does | We do | Fix | File | Confidence + source |
+|---|---|---|---|---|---|
+| R1 | **Open 10 costs 540 Gems** (a 10% discount over 10 x 60): a viewer reads the shop button "Diamonds. 540" and chooses between one roll and "open 10"; the video went up 13 hours before this note. This reopens Rolling row 5 ("no discount"). | `Price10 = 600` for both machines, "10% OFF" tag removed, Gems Open 100 = 100 x. | Re-check the live Gems panel once (screenshot of the Open 10 button). If it reads 540, restore `Price10 = 540` and the red 10% OFF tag, Open 100 = 5,400. Do not change on this one spoken number alone. | EggConfig `C.Incubators.*.Price10` (lines 276-279), 1697 | Med. k2vmTjIbrCM [205-224]. The older vault image showed 600, so BvB may have changed it. |
+| R2 | **Odds confirmed on screen by a viewer:** Diamonds machine Legendary **9%**, Coins machine Legendary **2%**. | Gems 58 / 33 / 9, Coins 79 / 19 / 2. Matches. | None. Settles that the current menu odds equal ours. | EggConfig lines 276-279 | High. ZwJsq4am-_E [516-526]. |
+| R3 | **Wiki machine data:** Coins gacha tradable = **false**, Diamonds gacha tradable = true; Coins Rare 79 / Epic 19 / Leg 2; Diamonds 55 / 40 / 5 (older figure; viewers now see 58 / 33 / 9). The old Basic and Advanced 1 / 2 gachas are flagged Deleted. | One "Tradable" mark in the Gems panel only; coin pulls untradable. Matches. | None. | EggShop 568-571, `C.IsTradable` | High (wiki Coin / Diamonds / Basic pages, edited 2026-09-25). |
+| R4 | **Machine pools are explicit lists of 27 balls** (same 27 on the Coins and Diamonds pages, none Common). Verity, Orbit, Conductor, Shuriken, Shackles, Lightwing, Robux, Potion, Bomb, Glass, Axe, Thief, Poison Spike, Blade, Machine Gun, Spider, Vampire, Charge, Burst are not in the lists (login / level / store / old machines). The wiki list is stale for Orbit (its page says Diamonds). | `inPool` takes every non-Exclusive egg. | Low priority and needs the ball-to-egg name mapping; do it only with the Systems audit. | EggConfig 270-292 | Low-Med. Wiki Coin Ball Gatcha, Diamonds Ball Gatcha, Balls page. |
+| R5 | **Open 10 shows rows "five at a time"**: "Wow, it opens them all at once. Well, it opens five." Our Open 10 shows 4 rows and scrolls. | `VIS = 4`, scrolling rows. | Settles Rolling row 3 partly: show **5** rows for Open 10 (the rest scroll). Reveal order and seconds stay unknown. | EggShop 777-790 | Low. 9oCpi_gjFfo [449-451]. |
+| R6 | **Skip works on every roll, including repeated spam-buying** ("I can skip them too"; "skip, skip, buy, skip, skip, buy"): the shop stays open and ready to buy again right after Skip. | After Skip a summary screen can appear (Rolling row 7), then a close. | Make Skip land straight back on the machine panel with the new eggs added (no summary). | EggShop 716-765, 960-975 | Low-Med. IljisgHnhhc [855-861], ZwJsq4am-_E [532-537]. Supports removing the summary. |
+| R7 | **Shiny and Rainbow from fusing duplicates** (5 of the same ball into shiny, then into rainbow) and a Flyers shop sold in 10 / 100 packs. | Cosmetic variants exist (Golden / Rainbow). | Not a rolling row; noted for Progression. | - | Med. ELiUua6QNIU [46-50, 480-545]. |
+
+Rolling rows still **unknown**: pick-screen reveal (row 1), per-row timings (9), NEW / duplicate tags (6), rarity flash and sound (8), camera (13), Open 100 grid order (4). No transcript describes them; one screen recording of Open 10 and Open 100 is the only way.
+
+## Counts
+
+7 fight rows and 7 rolling rows; 5 settle or reopen an old row (F3, R1, R2, R3, R5), 4 are new features or gaps (F1, F2, F4, R4).
+
+## Top 5
+
+1. **F2** Ties: a level round is a Tie, no heart lost, re-pick (one-line change in `byPct`, draw path already exists).
+2. **F1** Every ball is 100 HP; our eggs are 60-73 now, so the single bar is too small after the hatch removal.
+3. **R1** Gems Open 10 reads 540 on the newest video: re-check the live button, the 10% OFF decision may be reversed.
+4. **F4** Add Harpoon, Reforge and Orbit (Satellites) powers.
+5. **F3** The round limit with HP winning is real (settles fight row 12); keep 60 s.

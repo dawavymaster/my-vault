@@ -1,0 +1,29 @@
+{
+  "symbol_id": "datatypes/DockWidgetPluginGuiInfo/properties/DockWidgetPluginGuiInfo.InitialEnabledShouldOverrideRestore",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/DockWidgetPluginGuiInfo.yaml",
+  "source_sha256": "d3e5ed9faa1f5f66bbf636b643b5185e6f3190189182b064fb277a3a5a1fbdd5",
+  "member_sha256": "e0e1eb30f33ad417cc0294790d7dc35ad6d4bc0872821eb62b0182c4852cd936",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "DockWidgetPluginGuiInfo.InitialEnabledShouldOverrideRestore",
+      "type": "bool",
+      "summary": "If true, will override any saved enabled state with the `InitialEnabled`\nvalue.\n",
+      "description": "If true, the value of `InitialEnabled` will override the previously saved\nenabled state of a `Class.PluginGui` being created with this\n`Datatype.DockWidgetPluginGuiInfo`. The previously saved enabled state is\nloaded based on the `pluginGuiId` argument of\n`Class.Plugin:CreateDockWidgetPluginGuiAsync()`.\n",
+      "default": null,
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

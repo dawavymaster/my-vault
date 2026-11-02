@@ -1,0 +1,61 @@
+{
+  "symbol_id": "classes/SharedTableRegistry/methods/SharedTableRegistry:SetSharedTable",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SharedTableRegistry.yaml",
+  "source_sha256": "94fda31f8a5ebc6455b18d4e8caf55f2f285fdf4ba9e831f864810ab801b1c67",
+  "member_sha256": "a69502256765b29b69bc5d4824850eef56f2359acefa6661c666d97a213c7372",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "SharedTableRegistry:SetSharedTable",
+      "summary": "Registers the provided `Datatype.SharedTable` with the specified name.\n",
+      "description": "Registers the provided `Datatype.SharedTable` with the specified name. If\nthe provided `Datatype.SharedTable` is `nil`, any existing\n`Datatype.SharedTable` with the specified name is unregistered.\n",
+      "code_samples": [
+        "SharedTableRegistry-SetSharedTable"
+      ],
+      "parameters": [
+        {
+          "name": "name",
+          "type": "string",
+          "default": null,
+          "summary": "The name of the registered `Datatype.SharedTable`.\n"
+        },
+        {
+          "name": "st",
+          "type": "SharedTable?",
+          "default": null,
+          "summary": "The `Datatype.SharedTable` object to register, or `nil` to unregister\nany previously registered `Datatype.SharedTable` object.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": [
+        "ScriptGlobals"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

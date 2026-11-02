@@ -1,0 +1,35 @@
+{
+  "symbol_id": "datatypes/Color3/constructors/Color3.fromHex",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/Color3.yaml",
+  "source_sha256": "25c8e2c640732091ae21dc7aaec46c2e15a1b8b351c0d92eeb0c8b21ed4b1291",
+  "member_sha256": "5b10b76b46eb84e7e8d4b462057656cf2b5cc089a5079d48171aa55102d931c9",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "constructors",
+  "source_members": [
+    {
+      "name": "Color3.fromHex",
+      "summary": "Returns a `Datatype.Color3` from a given hex value.\n",
+      "description": "Returns a new `Datatype.Color3` from a six- or three-character hexadecimal\nformat, case insensitive. A preceding hashtag (`#`) is ignored, if\npresent. This function interprets the given string as a typical web hex\ncolor in the format `RRGGBB` or `RGB` (shorthand for `RRGGBB`). For\nexample, `#FFAA00` produces an orange color and is the same as `#FA0`.\n\n```lua\nlocal red = Color3.fromHex(\"FF0000\")\nlocal magenta = Color3.fromHex(\"ec008c\")\nlocal black = Color3.fromHex(\"000\")\nlocal white = Color3.fromHex(\"#FFF\")\n```\n",
+      "parameters": [
+        {
+          "name": "hex",
+          "type": "string",
+          "default": null,
+          "summary": "A three- or six-character hexadecimal color string, optionally\nprefixed with `#`.\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

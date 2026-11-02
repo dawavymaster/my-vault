@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ParticleEmitter/properties/ParticleEmitter.LockedToPart",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ParticleEmitter.yaml",
+  "source_sha256": "d4c41ec398774118b8cf309ada64f4bf3b86525b03ec67edc577d205439ffefc",
+  "member_sha256": "8ab16f1d21ea11793dcfda12fb5cf027b9237fa317a4e31623ead671d37751ef",
+  "source_ordinals": [
+    18
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ParticleEmitter.LockedToPart",
+      "summary": "Determines whether the particles rigidly move with the part they're being\nemitted from.\n",
+      "description": "The **LockedToPart** property determines if particles \"stick\" to the\nemission source (the `Class.Attachment` or `Class.BasePart` to which the\n`Class.ParticleEmitter` is parented). If `true`, active particles will\nmove in lock step if the parent object moves.\n\nAlternatively, consider using the\n`Class.ParticleEmitter.VelocityInheritance|VelocityInheritance` property\nwith a value of 1 which may be more appropriate for some effects.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Particles",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

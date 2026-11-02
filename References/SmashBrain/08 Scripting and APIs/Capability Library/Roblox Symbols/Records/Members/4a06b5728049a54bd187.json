@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/SocialService/methods/SocialService:GetExperienceEventAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SocialService.yaml",
+  "source_sha256": "574cd9b785d9d91e8688c0b7828cefe24475dc74083c43147d5b81b8284554a6",
+  "member_sha256": "627cf3f7860387c87a3b3cd1737603e61f4348d728d003beebad7b3b466164e2",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "SocialService:GetExperienceEventAsync",
+      "summary": "Returns details for the specified experience event or `nil` if it is\nunavailable.\n",
+      "description": "`GetExperienceEventAsync()` yields until the request completes and then\nreturns a dictionary describing the requested event. The dictionary\ncontains the following fields:\n\n- `Id` (string)\n- `Title` (string)\n- `Subtitle` (string)\n- `Description` (string)\n- `DisplayTitle` (string)\n- `DisplaySubtitle` (string)\n- `DisplayDescription` (string)\n- `ThumbnailIds` (array of numbers): Asset IDs for the event thumbnails.\n  The first ID is the primary thumbnail.\n- `StartTime` (dictionary)\n  - `Day` (number)\n  - `Year` (number)\n  - `Month` (number)\n  - `Minute` (number)\n  - `Millisecond` (number)\n  - `Hour` (number)\n  - `Second` (number)\n- `EndTime` (dictionary)\n  - `Day` (number)\n  - `Year` (number)\n  - `Month` (number)\n  - `Minute` (number)\n  - `Millisecond` (number)\n  - `Hour` (number)\n  - `Second` (number)\n- `HasStarted` (boolean)\n- `HasEnded` (boolean)\n- `Status` (`Enum.ExperienceEventStatus`)\n- `UserRsvpStatus` (`Enum.RsvpStatus` or `nil`)\n\nIf the event cannot be found, belongs to a different experience, or the\nresponse is malformed, this method returns `nil`. Requests may also fail\nwith a `HttpError <status>` message if the service returns an unexpected\nerror code.\n",
+      "code_samples": [
+        "SocialService-GetUpcomingExperienceEventsAsync"
+      ],
+      "parameters": [
+        {
+          "name": "eventId",
+          "type": "string",
+          "default": null,
+          "summary": "The string identifier of the event to retrieve. Must correspond to an\nevent in the current experience.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "ExperienceEvent?",
+          "summary": "A dictionary describing the event, or `nil` if the event does not\nexist, belongs to another experience, or is otherwise unavailable.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Social"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

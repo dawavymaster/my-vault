@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ReflectionMetadataItem/properties/ReflectionMetadataItem.ScriptContext",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ReflectionMetadataItem.yaml",
+  "source_sha256": "1a361046f1c7c41f4c94d2efe01222a761fabec48c901c84bd048fefedcf2ebc",
+  "member_sha256": "fef7cf7307e5b9416c3debd29cada95286c0bc4a3dadadcd0847e7c2b7bded1e",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ReflectionMetadataItem.ScriptContext",
+      "summary": "Describes the context where this member can be used. If set to \"Server\",\nthis member will not be available to auto fill when editing a\n`Class.LocalScript`. If set to \"Client\", this member will not be available\nto auto fill when editing a `Class.Script`.\n",
+      "description": "Describes the context where this member can be used. If set to\n<a href=\"../../../luau/strings.md\">\"Server\"</a>, this member will not be\navailable to auto fill when editing a `Class.LocalScript`. If set to\n<a href=\"../../../luau/strings.md\">\"Client\"</a>, this member will not be\navailable to auto fill when editing a `Class.Script`.\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Reflection",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

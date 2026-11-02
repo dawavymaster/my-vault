@@ -1,0 +1,56 @@
+{
+  "symbol_id": "classes/PointsService/methods/PointsService:GetGamePointBalance",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PointsService.yaml",
+  "source_sha256": "02913d67c1d8f9a38e6c3967920ced63f1058a603369ec06343ff02951094642",
+  "member_sha256": "935c18ff4ce39ea250c0c46ebbfbe178a17d52c8e8a9a93fbc6c8dc9f5562cc8",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "PointsService:GetGamePointBalance",
+      "summary": "Returns the total number of points a player has in the current game.\n",
+      "description": "This function returns the total number of points a player has in the\ncurrent game.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "userId",
+          "type": "int64",
+          "default": null,
+          "summary": ""
+        }
+      ],
+      "returns": [
+        {
+          "type": "int",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Yields",
+        "Deprecated"
+      ],
+      "deprecation_message": "This function was once part of the `PointService` class used to control an\nancient achievement system since removed and deprecated. It should not be\nused in new work.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "Deprecated"
+    ],
+    "deprecation_message": "This class was once used to control an ancient achievement system since\nremoved and deprecated. It and its members should not be used in new work.\n",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

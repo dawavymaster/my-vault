@@ -1,0 +1,77 @@
+{
+  "schema_version": 2,
+  "session": "007",
+  "parent_session_start_utc": "2026-10-25T12:29:29Z",
+  "observed_helper_start_utc": "2026-10-25T05:30:52-07:00",
+  "finished_utc": "2026-10-25T12:50:29.2377937+00:00",
+  "elapsed_active_minutes": 19.621,
+  "idle_seconds": 0,
+  "status": "complete",
+  "scope": "Owned Engineering and Performance lane only",
+  "delta": {
+    "original_studies": 8,
+    "original_study_body_words": 6530,
+    "new_markdown_guides": 1,
+    "new_offline_test_methods": 25,
+    "order_preserving_schedule_cases_inside_two_methods": 40,
+    "primary_source_review_receipts": 14,
+    "new_media_bytes": 0
+  },
+  "paths": [
+    "EP49 Retried transforms must not perform irreversible side effects.md",
+    "EP50 An errored save is an unknown outcome not an empty profile.md",
+    "EP51 Queue visibility is not durable completion.md",
+    "EP52 Purchase acknowledgement follows durable entitlement evidence.md",
+    "EP53 Selective recovery needs lineage beyond equal field values.md",
+    "EP54 Shutdown saving needs bounded admission and honest unfinished work.md",
+    "EP55 Backfill checkpoints must share capacity with live saves.md",
+    "EP56 Validation commands may execute callback setup.md"
+  ],
+  "evidence": {
+    "diagnostic": "Records/session007-diagnostic.json",
+    "diagnostic_sha256": "b3acd804a0475df89790f9aa9781a974b45bc6ab85e87a968c2441900cbee161",
+    "new_models": [
+      "two-writer transform interleavings",
+      "ambiguous writes and verification",
+      "temporary queue visibility and acknowledgement",
+      "selective recovery with application mutation lineage"
+    ],
+    "test_groups": {
+      "concurrent_transform": 7,
+      "ambiguous_write": 5,
+      "temporary_queue": 5,
+      "selective_recovery": 8
+    },
+    "negative_controls": [
+      "External callback notice escapes a discarded proposal.",
+      "Identical error responses hide different commit outcomes.",
+      "Acknowledging temporary work before processing loses the only queue copy.",
+      "Whole-snapshot overwrite loses legitimate later fields.",
+      "Same-value ABA history is not safe automatic repair evidence."
+    ],
+    "prior_tests": "156 prior Python test methods retained with verified code/log/witness hashes; not rerun in session007 finalization.",
+    "previous_blender_evidence": "Saved session004/005 artifacts preserved and rehashed; no Blender execution in session007.",
+    "source_inspection": "Five official batch-processor files reviewed at commit 135f57923b9e82c1841d35ca24582121c3aa4ca5; no upstream CLI or validation executed."
+  },
+  "source_review_modes": [
+    "Named complete official API member descriptions and focused persistence best-practice sections read from primary source bodies.",
+    "Pinned upstream resume/file I/O modules and selected validator/worker construction functions read; no installations or cloud calls."
+  ],
+  "parallel_time_accounting": "Parent owns campaign elapsed accounting; do not add this helper interval to simultaneous root/helper time.",
+  "limits": [
+    "No live Studio, Blender, game, services, accounts or credentials were accessed.",
+    "Fake compare-and-set, queue, cache and repair models are finite synthetic contracts, not Roblox emulator behavior.",
+    "No actual receipt, backend consistency, cross-key transaction, shutdown, backfill or performance benchmark was tested.",
+    "Application per-field lineage is an explicit extra assumption; not a Roblox API guarantee.",
+    "Current approved locomotion, rigid R6, nonmesh VFX, UI and scoped combat exceptions retained."
+  ],
+  "local_audit": "Records/session007-audit.json",
+  "final_review": {
+    "metadata_errors": 0,
+    "mismatches": 0,
+    "review": "Independent PowerShell artifact hash verification and focused EP50 EP52 EP53 EP54 semantic review; no tests rerun",
+    "unreachable_markdown": 0,
+    "exact_duplicate_studies": 0,
+    "independent_artifact_sha256_checks": 196
+  }
+}

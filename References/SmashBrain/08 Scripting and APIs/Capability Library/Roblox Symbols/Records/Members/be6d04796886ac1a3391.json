@@ -1,0 +1,68 @@
+{
+  "symbol_id": "classes/GeometryService/methods/GeometryService:FragmentAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GeometryService.yaml",
+  "source_sha256": "716defe01b4825672cb75a0c0726184292832abee706f3ced39ccd342dcc96d6",
+  "member_sha256": "03c7878c038ae96f144ee3d288a8a3bc6cad3a860d0155854e9a2132882db184",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "GeometryService:FragmentAsync",
+      "summary": "Breaks a `Class.BasePart` into multiple `Class.MeshPart` instances,\naccording to the pattern of points passed in, by using voronoi\ndecomposition.\n",
+      "description": "Breaks a `Class.BasePart` into multiple `Class.MeshPart` instances,\naccording to the pattern of points passed in, by using voronoi\ndecomposition. `Class.Terrain` is not supported. Similar to\n`Class.Instance:Clone()|Clone()`, the returned parts have no set\n`Class.Instance.Parent|Parent`.\n\nFor more information and detailed examples, see\nhttps://create.roblox.com/docs/parts/solid-modeling#in-experience-solid-modeling.\n",
+      "code_samples": [
+        "GeometryService-FragmentAsync"
+      ],
+      "parameters": [
+        {
+          "name": "part",
+          "type": "BasePart",
+          "default": null,
+          "summary": "A `Class.Part`, `Class.PartOperation`, or `Class.MeshPart` to operate\non.\n"
+        },
+        {
+          "name": "sites",
+          "type": "Array",
+          "default": null,
+          "summary": "Array of `Vector3` defining the site positions. Each site will become\na separate part. You can also provide a jagged 2D array of `Vector3`\nby including inner arrays of `Vector3` as elements of the outer array.\nEach inner array will have all of its voronoi cells merged into a\nsingle part. `Class.GeometryService:GenerateFragmentSites` can be used\nto easily create this input.\n"
+        },
+        {
+          "name": "options",
+          "type": "Dictionary",
+          "default": "nil",
+          "summary": "Options table containing all the controls for the method:\n\n- `CollisionFidelity` — The value of\n  `Class.TriangleMeshPart.CollisionFidelity|CollisionFidelity` in the\n  resulting parts, with one caveat: If a 2D array of sites is\n  provided, this collision fidelity will only be applied to parts\n  which came from more than one site. The others will be given `Hull`\n  precision.\n- `RenderFidelity` — The value of\n  `Class.MeshPart.RenderFidelity|RenderFidelity` in the resulting\n  parts.\n- `FluidFidelity` — The value of\n  `Class.TriangleMeshPart.FluidFidelity|FluidFidelity` in the\n  resulting parts.\n- `SplitApart` — Boolean controlling whether a part should be split\n  into multiple parts if it contains multiple connected components.\n  Default is `true` (split).\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "Array of `Class.MeshPart` along with mapping info. Each array element\nis a Dictionary with two elements:\n`{ “Instance”: instance, “Index”: index }`. `Index` is the index in\nthe outer array of sites; in other words, it tells you which group of\nsites this instance came from. Note that it is possible for multiple\ninstances to have the same index, if SplitApart is `true`.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "CSG"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,70 @@
+---
+title: "Godot 4.7 - About the Asset Library"
+date: "2026-10-24"
+tags: ["godot", "imported-reference", "engine-architecture", "asset-library"]
+note_kind: "documentation-page"
+implementation_tested: false
+source_commit: "9adca4c1c72917bfe1b7be3108abed5ce26696a6"
+source_path: "community/asset_library/what_is_assetlib.rst"
+license: "CC-BY-3.0"
+review_status: "automated-conversion-not-manually-studied"
+source_outdated: false
+---
+
+> **Imported reference — automated conversion, not manually studied.** Native Godot APIs and examples are not drop-in Roblox code. Source statements are preserved as reference, not certified by this import. Member links target their containing whole page; find the member name within that page.
+
+Attribution: Juan Linietsky, Ariel Manzur and the Godot community. [Original pinned source](https://github.com/godotengine/godot-docs/blob/9adca4c1c72917bfe1b7be3108abed5ce26696a6/community/asset_library/what_is_assetlib.rst) · [Unmodified local source](../../../Source%20Files/community/asset_library/what_is_assetlib.rst) · [CC-BY-3.0 license](../../../Licenses/Godot-docs-CC-BY-3.0.txt). Converted from reStructuredText to Markdown; code and grid tables retained in fenced blocks, media linked to source, unsupported directives retained as raw reStructuredText.
+
+# About the Asset Library
+
+
+The Godot Asset Library, otherwise known as the AssetLib, is a repository of
+user-submitted Godot addons, scripts, tools, and other resources, collectively referred
+to as assets. They're available to all Godot users for download directly from within the
+engine, but it can also be accessed at Godot's [official website](https://godotengine.org/asset-library/asset).
+
+On the surface, the Asset Library might look and function similar to asset
+stores available for other engines, such as Unity's Asset Store, or Unreal
+Engine's Marketplace, where you can submit both freely-available assets, as well
+as paid, commercial ones. In addition, often times such assets are distributed
+under non-free, proprietary licenses, limiting what you can do with them.
+
+The Asset Library is different - all assets are distributed free of charge, and under
+a host of open source licenses (such as the MIT license, the GPL, and the Boost Software License).
+This makes the AssetLib more similar to the software repositories of a Linux distribution.
+
+This set of pages will cover how to use the AssetLib (both from inside Godot, and on the
+website), how you can submit your own assets, and what the guidelines for submission are.
+
+Please note that the AssetLib is relatively young - it may have various pain points, bugs,
+and usability issues. As with all Godot projects, the code repository is available on [GitHub](https://github.com/godotengine/godot-asset-library),
+where you can submit pull requests and issues, so please do not hesitate to visit it!
+
+
+## Types of assets
+
+
+Be aware that there are, broadly, two different types of assets you can post.
+
+* Assets labeled as "Templates", "Projects", or "Demos" appear under
+  the "Asset Library" tab in the Godot Project Manager. These assets are
+  standalone Godot projects that can run by themselves.
+
+* Other assets show up inside of the Godot editor under the "Asset Library"
+  main screen tab, next to "2D", "3D", and "Script". These assets are
+  meant to be downloaded and placed into an existing Godot project.
+
+
+## Frequently asked questions
+
+
+
+### Can paid assets be uploaded to the asset library?
+
+
+Not to the official one, though in the future, there might be other asset
+libraries which allow it.
+That said, you are allowed to monetize and sell Godot assets outside the
+Asset Library.
+
+Related: [Asset Library hub](../../../Topic%20Hubs/Asset%20Library.md) · [Library index](../../../INDEX.md)

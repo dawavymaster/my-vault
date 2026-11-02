@@ -1,0 +1,60 @@
+{
+  "symbol_id": "classes/PhysicsService/methods/PhysicsService:SetPartCollisionGroup",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PhysicsService.yaml",
+  "source_sha256": "b33b07b5136d3a764072c679a39892208ae24de27cbf9d5493aa78cde30c3a8b",
+  "member_sha256": "bd8868a0c0cd5bcf20456d7aac8e8bfb96769bddd6526edecc50086c2143eaaa",
+  "source_ordinals": [
+    13
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "PhysicsService:SetPartCollisionGroup",
+      "summary": "Sets the collision group of a part.\n",
+      "description": "This method sets the collision group of the specified part to the group\nwith the specified name. It is equivalent to setting the\n`Class.BasePart.CollisionGroupId`, although calling this method is the\nrecommended approach.\n\nThis method will throw a runtime error in the following circumstances:\n\n- The part parameter is not a `Class.BasePart` instance.\n- The specified group does not exist.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "part",
+          "type": "BasePart",
+          "default": null,
+          "summary": "The part being set.\n"
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "default": null,
+          "summary": "The name of collision group that the part's collision group is being\nset to.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This method has been deprecated. It's recommended that you set a part's\ncollision group by **name** through its\n`Class.BasePart.CollisionGroup|CollisionGroup` property.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Physics"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "This service has been deprecated in favor of per-world collision group\nconfiguration through `Class.WorldRoot` which should be used for collision\ngroup management. Existing `Class.PhysicsService` calls will forward to\n`Class.Workspace`.\n",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

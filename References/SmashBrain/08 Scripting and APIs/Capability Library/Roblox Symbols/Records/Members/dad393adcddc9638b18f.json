@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/GuiObject/properties/GuiObject.Interactable",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GuiObject.yaml",
+  "source_sha256": "bb493687dabcb35792764c2fc47b825ef0920c9bcf45717fb6e25ff2028d4075",
+  "member_sha256": "caaaf64f0153e2ec9ca4cfc19e01277a1e7ea69fa8b1f51254de06fa37909ec3",
+  "source_ordinals": [
+    14
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "GuiObject.Interactable",
+      "summary": "Determines whether the `Class.GuiButton` can be interacted with or not, or\nif the `Enum.GuiState|GuiState` of the `Class.GuiObject` is changing or\nnot.\n",
+      "description": "Determines whether the `Class.GuiButton` can be interacted with or not, or\nif the `Enum.GuiState|GuiState` of the `Class.GuiObject` is changing or\nnot.\n\nOn a `Class.GuiButton`:\n\n- When the `Class.GuiObject.Interactable|Interactable` setting on the\n  `Class.GuiButton` is set to `false`, the `Class.GuiButton` will no\n  longer be able to be pressed or clicked, and the\n  `Class.GuiObject.GuiState|GuiState` will be constantly set to\n  `Enum.GuiState.NonInteractable|NonInteractable`.\n- When the `Class.GuiObject.Interactable|Interactable` setting on the\n  `Class.GuiButton` is set to `true`, the `Class.GuiButton` will behave\n  normally again and the `Class.GuiObject.GuiState|GuiState` will behave\n  normally.\n\nOn a `Class.GuiObject`:\n\n- When the `Class.GuiObject.Interactable|Interactable` setting on the\n  `Class.GuiButton` is set to `false`, the\n  `Class.GuiObject.GuiState|GuiState` will be constantly set to\n  `Enum.GuiState.NonInteractable|NonInteractable`.\n- When the `Class.GuiObject.Interactable|Interactable` setting on the\n  `Class.GuiButton` is set to `true`, the\n  `Class.GuiObject.GuiState|GuiState` will behave normally again.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiBase2d"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

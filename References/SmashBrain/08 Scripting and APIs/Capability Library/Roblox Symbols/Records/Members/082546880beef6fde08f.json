@@ -1,0 +1,44 @@
+{
+  "symbol_id": "globals/Roblox globals/functions/spawn",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/globals/RobloxGlobals.yaml",
+  "source_sha256": "57175b669700cc86192fee6603961bcadd40b6408f06d6db9ed38e6bdde4bb82",
+  "member_sha256": "9d805f96ebd704a21cb752e3c949d0aa59505a22f61eaaa41baad8576ddfd457",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "spawn",
+      "summary": "Calls a function immediately through the engine scheduler, with\nthrottling.\n",
+      "description": "Runs the specified callback function in a separate thread, without\nyielding the current thread.\n\nThe function will be executed the next time Roblox's Task Scheduler runs\nan update cycle. This delay will take at least 29 milliseconds but can\narbitrarily take longer, depending on the target framerate and various\nthrottling conditions.\n\nThe callback function is invoked with two arguments:\n\n1. The first being the amount of time which elapsed from when spawn was\n   called to when the function was invoked.\n2. The second being equivalent to elapsedTime() or roughly how long the\n   engine has been running.\n",
+      "parameters": [
+        {
+          "name": "callback",
+          "type": "function",
+          "default": null,
+          "summary": "The function that will be executed.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "code_samples": [
+        "RobloxGlobals-spawn"
+      ],
+      "deprecation_message": "This method has been superseded by `Library.task.spawn()` and should not\nbe used for future work.\n"
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "global",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

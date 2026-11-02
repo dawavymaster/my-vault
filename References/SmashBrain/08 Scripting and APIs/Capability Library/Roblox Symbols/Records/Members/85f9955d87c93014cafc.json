@@ -1,0 +1,29 @@
+{
+  "symbol_id": "datatypes/Rect/properties/Rect.Width",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/Rect.yaml",
+  "source_sha256": "7a8e30ff88b06e8f928b9f1a772fd89f1160cd00c9ecbcc54aab7ebfd137a2d5",
+  "member_sha256": "2bb88f8a4768baabeb5c3599212bc7bf5e21c25e919366d6ae47d4cf002421e3",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Rect.Width",
+      "type": "number",
+      "summary": "The width of the **Rect**.\n",
+      "description": "The horizontal span of the rectangle, equal to `Max.X - Min.X`. This value\nis always non-negative because the constructor normalizes the input\ncoordinates so that `Datatype.Rect.Min|Min` is component-wise less than or\nequal to `Datatype.Rect.Max|Max`. Defaults to `0` for a `Datatype.Rect`\ncreated with no arguments.\n",
+      "default": null,
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,306 @@
+{
+  "title": "Artist VFX reference candidates",
+  "research_started_utc": "2026-10-15 02:39:32 UTC",
+  "timezone_note": "Workspace date: 2026-10-14 America/Los_Angeles",
+  "scope": "Read-only reference research. No live game or vault writes.",
+  "evidence_legend": {
+    "creator_statement": "Written by the creator on the linked source page.",
+    "visual_observation": "Directly inspected sampled frames or poster; not full-motion review.",
+    "translation_inference": "Original proposed adaptation; not implemented or gameplay-tested.",
+    "metadata_only": "Title, attribution, link, or component label verified; footage not watched."
+  },
+  "entries": [
+    {
+      "id": "ART01",
+      "priority": "A",
+      "title": "Neon Lightning Strike",
+      "creator": "Thomas Bernardet / Stellar",
+      "source": "https://realtimevfx.com/t/bernardet-thomas-sketch-58/23786",
+      "videos": [
+        "https://www.youtube.com/watch?v=v3wVoBdJdJI",
+        "https://www.youtube.com/watch?v=_Mj0i54j74k"
+      ],
+      "categories": [
+        "non-mesh lightning",
+        "telegraph",
+        "impact",
+        "dissipation"
+      ],
+      "evidence": "Creator text read; six frames of WIP_Neon_06 inspected; YouTube title/channel verified; final videos not watched.",
+      "creator_statement": "The author animated lightning in 2D, imported flipbooks into Unity, and varied scale and spawn timing.",
+      "visual_observation": "Sampled WIP frames show thin cyan circles, a central crystal, pink electrical accents, and a restrained aftermath.",
+      "translation_inference": "Strong Flash/Shazam exercise: design a clear landing zone, then use an original lightning atlas. Preserve the telegraph instead of burying it under bloom.",
+      "sample": "bernardet_neon_wip6_samples.jpg"
+    },
+    {
+      "id": "ART02",
+      "priority": "A",
+      "title": "Stylized Explosion",
+      "creator": "Brais / Tarzy8",
+      "source": "https://realtimevfx.com/t/brais-sketchbook/31406",
+      "videos": [
+        "https://www.youtube.com/watch?v=fQfaV01nuCk"
+      ],
+      "categories": [
+        "mesh explosion",
+        "smoke",
+        "shockwave",
+        "debris"
+      ],
+      "evidence": "Creator breakdown read; six frames of full-effect GIF inspected; YouTube metadata verified; full video not watched.",
+      "creator_statement": "Most components use meshes; the breakdown separates initial blast, debris ribbons, radial shockwave, distortion, ground mark, and smoke.",
+      "visual_observation": "Samples show a compact ignition becoming rounded orange lobes, purple streaks, then a thin residual stain.",
+      "translation_inference": "Study silhouette growth and lingering smoke independently. A Roblox prototype could mix a small number of authored smoke meshes with particle debris; UE material behavior needs re-authoring.",
+      "sample": "brais_explosion_samples.jpg"
+    },
+    {
+      "id": "ART03",
+      "priority": "A",
+      "title": "Water Shield and Energy Dissolve Breakdown",
+      "creator": "Thomas Corvee / MascoFX",
+      "source": "https://realtimevfx.com/t/thomas-corvee-sketchbook/16323/12",
+      "videos": [],
+      "categories": [
+        "water shield",
+        "authored highlights",
+        "mesh flow",
+        "dissolve"
+      ],
+      "evidence": "Creator posts 5 and 12 read; six frames of ShieldHighlight GIF inspected; no full video watched.",
+      "creator_statement": "The shield uses a twisted dome, flowing textures, layered Fresnel treatment, and a separate mesh for the bright highlight.",
+      "visual_observation": "Samples show a cyan dome with diagonal bands and small white highlight shapes; isolation reveals the highlights as a separate layer.",
+      "translation_inference": "Useful for Aquaman and Green Lantern: plan the shell, flow, contact ring, and highlight as separate responsibilities. Bake or recreate unsupported shader behavior.",
+      "sample": "corvee_shield_highlight_samples.jpg"
+    },
+    {
+      "id": "ART04",
+      "priority": "A",
+      "title": "Tesla Sphere and Lightning Strike Breakdown",
+      "creator": "Orson Favrel",
+      "source": "https://realtimevfx.com/t/orson-favrel-vfx-sketchbook/22082/22",
+      "videos": [
+        "https://vimeo.com/1019325627",
+        "https://www.youtube.com/watch?v=HFDJgBwwT3Y",
+        "https://www.youtube.com/watch?v=oBqzuaRvDJg",
+        "https://www.youtube.com/watch?v=acj-4hDPb1I",
+        "https://www.youtube.com/watch?v=yCNJ9d5FsdM"
+      ],
+      "categories": [
+        "procedural lightning",
+        "secondary branches",
+        "light interaction",
+        "smoke"
+      ],
+      "evidence": "Detailed creator text read; linked YouTube titles/channels verified; footage not watched.",
+      "creator_statement": "Unity VFX Graph separates persistent sphere effects from triggered strikes; a manager synchronizes strike positions, lights, and sound.",
+      "visual_observation": null,
+      "translation_inference": "For Flash energy accumulation, use one dominant bolt and subordinate branches. Translate the event structure, not Unity's strip simulation or six-way smoke shader."
+    },
+    {
+      "id": "ART05",
+      "priority": "A",
+      "title": "Galaxy Burst / Dark Star Study",
+      "creator": "Nicholas Quackenbush / Geckoh2o",
+      "source": "https://realtimevfx.com/t/nicholas-quackenbush-stylized-sketchbook/15639",
+      "videos": [
+        "https://www.youtube.com/watch?v=3uuENPQzNrE",
+        "https://vimeo.com/497263940"
+      ],
+      "categories": [
+        "hand-painted dissolve",
+        "cosmic projectile",
+        "ribbon",
+        "iteration"
+      ],
+      "evidence": "Creator breakdown and critique thread read; six dissolve GIF frames inspected; YouTube metadata verified; full videos not watched.",
+      "creator_statement": "The author painted a dissolve mask and revised impact timing after feedback.",
+      "visual_observation": "Samples show purple mass bordered by orange, breaking into broad curved gaps rather than uniformly fading.",
+      "translation_inference": "For cosmic magic, author the disappearance shape deliberately. Compare a readable first contact against the later large flourish so the impact is not visually swallowed.",
+      "sample": "nicholas_dissolve_samples.jpg"
+    },
+    {
+      "id": "ART06",
+      "priority": "B",
+      "title": "Storm Totem",
+      "creator": "Jose Estrada",
+      "source": "https://joseestrada.artstation.com/projects/w6yvgY",
+      "videos": [],
+      "categories": [
+        "water",
+        "electricity",
+        "residual shock",
+        "breakdown"
+      ],
+      "evidence": "Creator text and component captions read; embedded footage not watched.",
+      "creator_statement": "This UE4 Niagara piece combines water and electricity, including water breakup, foam edges, lightning textures, and residual-electricity sprites.",
+      "visual_observation": null,
+      "translation_inference": "Useful Aquaman/Shazam crossover study: water supplies mass and electricity supplies sharp emphasis. Keep the two material identities legible rather than making every layer glow equally."
+    },
+    {
+      "id": "ART07",
+      "priority": "B",
+      "title": "Water Bubble Stylized Real-time VFX",
+      "creator": "David Bellver Gonzalez",
+      "source": "https://famosines.artstation.com/projects/Ev4PEn",
+      "videos": [],
+      "categories": [
+        "water projectile",
+        "cast-travel-impact",
+        "texture design"
+      ],
+      "evidence": "Creator description and labeled breakdown inventory read; footage not watched.",
+      "creator_statement": "The page separates cast, projectile, trail, and impact materials; the author credits Paragon models/animation separately from effect work.",
+      "visual_observation": null,
+      "translation_inference": "Good Aquaman production reference for splitting a water attack into stages. Define what must read at gameplay distance before spending effort on small internal details."
+    },
+    {
+      "id": "ART08",
+      "priority": "B",
+      "title": "Stylized Lightning Impact",
+      "creator": "Antonio Cappiello",
+      "source": "https://antoniocappiello.artstation.com/projects/0xbR8",
+      "videos": [],
+      "categories": [
+        "lightning",
+        "ground cracks",
+        "authored deformation"
+      ],
+      "evidence": "Creator project text read; footage not watched.",
+      "creator_statement": "Lightning, cracks, and field meshes were created in Houdini; the cracks use geometry deformation rather than dynamic simulation.",
+      "visual_observation": null,
+      "translation_inference": "Useful Superman/Shazam landing study: a designed crack expansion can be repeatable and camera-composed. An original Blender-authored approximation needs its own Roblox import and performance test."
+    },
+    {
+      "id": "ART09",
+      "priority": "A",
+      "title": "Braum VFX — 2XKO",
+      "creator": "Jose Estrada, with credited collaborators",
+      "source": "https://joseestrada.artstation.com/projects/gRZzZm",
+      "videos": [
+        "https://vimeo.com/1201200435"
+      ],
+      "categories": [
+        "fighting-game VFX",
+        "volumetric smears",
+        "state variants",
+        "ultimate hit frame"
+      ],
+      "evidence": "Creator responsibility notes and move inventory read; linked video resolved; footage not watched.",
+      "creator_statement": "The creator describes alternate iced-shield effects, volumetric-looking smears through layering/shading, and screen-space halftones for the ultimate.",
+      "visual_observation": null,
+      "translation_inference": "High-value combat study for state-dependent visual language and cinematic impact frames. Keep the project's familiar character silhouettes readable; do not copy another game's assets."
+    },
+    {
+      "id": "ART10",
+      "priority": "A",
+      "title": "Nocturnum Finisher — VALORANT",
+      "creator": "Gage Burcham, with team",
+      "source": "https://gburcham.artstation.com/projects/RKXaQD",
+      "videos": [],
+      "categories": [
+        "ritual",
+        "finisher",
+        "staged escalation",
+        "component isolation"
+      ],
+      "evidence": "Creator description and embedded component labels read; footage not watched.",
+      "creator_statement": "The ritual evolves across six stages toward a demon reveal; the page separates complete finishes, variations, demon elements, and supporting effects.",
+      "visual_observation": null,
+      "translation_inference": "A useful structural reference for Atrocitus-scale spectacle: one culminating reveal supported by distinct buildup stages. Study each layer's narrative purpose before increasing particle density."
+    },
+    {
+      "id": "ART11",
+      "priority": "A",
+      "title": "Halo Energy Shield Recreation",
+      "creator": "Brendan 'Sully' Sullivan",
+      "source": "https://brendansullivan.artstation.com/projects/nJq6X1",
+      "videos": [],
+      "categories": [
+        "hard-light shield",
+        "localized hit",
+        "radial pulse",
+        "hexagons"
+      ],
+      "evidence": "Creator breakdown text read; footage not watched.",
+      "creator_statement": "The UE recreation combines a Fresnel-driven shell, burst particles, and a shallow inverse-depth technique for localized shield-hit visuals.",
+      "visual_observation": null,
+      "translation_inference": "Excellent Green Lantern question: can a localized impact communicate shield contact without obscuring the whole character? Roblox needs a separately designed approximation, not a pasted UE shader network."
+    },
+    {
+      "id": "ART12",
+      "priority": "A",
+      "title": "Vanquishing the Flames",
+      "creator": "Antonia (Toe) Mertes — VFX; Barry Chen — animation/staging",
+      "source": "https://toetoenia.artstation.com/projects/eRL84G",
+      "videos": [
+        "https://www.youtube.com/watch?v=WMHVHY4C-so",
+        "https://www.youtube.com/watch?v=ssgcRI07jg4"
+      ],
+      "categories": [
+        "cinematic combat",
+        "lava environment",
+        "sword flame",
+        "ground slam",
+        "previz"
+      ],
+      "evidence": "Creator responsibilities and breakdown inventory read; YouTube title/channel verified; full film not watched.",
+      "creator_statement": "Mertes created environment/ability VFX and original effect textures/meshes; Chen handled character animation, staging, lighting, editing, and sound.",
+      "visual_observation": null,
+      "translation_inference": "A useful whole-shot study for Atrocitus or fire-heavy ultimates: the environment, action, and camera need a common hierarchy. Review previz beside the final effect before copying complexity."
+    }
+  ],
+  "forge_leads": [
+    {
+      "id": "FORGE01",
+      "creator": "dan. / screamingcat111",
+      "source": "https://x.com/screamingcat111/status/1993448120227971515",
+      "discovery_source": "https://zili.dev/forge",
+      "poster": "https://cdn.zili.dev/featured/1443044470818996326/0-poster.webp",
+      "evidence": "Featured-gallery attribution and poster inspected. X post returned 403; motion and runtime setup unverified.",
+      "visual_observation": "Poster shows cyan vertical lightning around orange cross-like impact shapes on a dark floor.",
+      "translation_inference": "Study complementary hue separation and dark negative space. Gallery inclusion alone does not identify the Forge version or implementation.",
+      "local_poster": "forge_poster_2.webp"
+    },
+    {
+      "id": "FORGE02",
+      "creator": "voldric",
+      "source": "https://discord.com/channels/1401872327162986626/1403838276476866713/1404274649176604805",
+      "discovery_source": "https://zili.dev/forge",
+      "poster": "https://cdn.zili.dev/featured/1442629953505198141/0-poster.webp",
+      "evidence": "Featured-gallery attribution and poster inspected. Discord post and full motion were not accessed.",
+      "visual_observation": "Poster frames a block character and sword close to camera, with a distant airborne figure, moon, and ground energy.",
+      "translation_inference": "A lead for camera-aware foreground/midground/background staging. It is not evidence of the clip's timing, quality across angles, or runtime compatibility.",
+      "local_poster": "forge_poster_1.webp"
+    }
+  ],
+  "related_creator_reels": [
+    {
+      "title": "Jose Estrada VFX Reel — Sept 2026",
+      "source": "https://joseestrada.artstation.com/projects/6vNO5n",
+      "video": "https://vimeo.com/1225167602",
+      "evidence": "Creator portfolio text and video URL verified; not watched."
+    }
+  ],
+  "excluded_or_deprioritized": [
+    {
+      "source": "https://www.artstation.com/artwork/8vBNVw",
+      "reason": "Arc Overload looked relevant in search, but primary page inaccessible; not promoted to verified shortlist."
+    },
+    {
+      "source": "https://www.youtube.com/watch?v=bMQOT6Vyw9E",
+      "reason": "A Thomas Corvee thread link resolved to a piano/fireplace video; excluded from water-shield references after metadata verification."
+    },
+    {
+      "source": "https://www.artstation.com/artwork/mq6Vov",
+      "reason": "Jordan Hey ribbon tutorial was creator-recommended, but primary content did not load in this pass; retained only as an unreviewed lead."
+    }
+  ],
+  "access_notes": [
+    "ArtStation project text often accessible through the creator portfolio subdomain while media/HTML requests may return 403.",
+    "YouTube oEmbed verified relevant video titles and channels; normal watch-page extraction was throttled.",
+    "RTVFX public topic JSON exposed the original author-linked media URLs.",
+    "Rody Muijrers portals and Abel Sayadi water portal were researched by root and excluded here to reduce overlap."
+  ],
+  "research_completed_utc": "2026-10-15 02:51:56 UTC",
+  "subagent_active_research_elapsed_seconds": 744
+}

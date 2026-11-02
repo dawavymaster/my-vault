@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ScriptDebuggerService/methods/ScriptDebuggerService:GetThreads",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ScriptDebuggerService.yaml",
+  "source_sha256": "e5f331e7e5ff5311f43326b6220346a312bad423c96d8e0345c708fc823d73d5",
+  "member_sha256": "478ae69a0dbbf13adb9f4a09e5cbfa0dd406d8c50f407db9d274582ac60e302b",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ScriptDebuggerService:GetThreads",
+      "summary": "Returns all paused Luau threads.\n",
+      "description": "Returns all paused Luau threads. Should be called when the\n`Class.DataModel` is stopped (typically inside\n`Class.ScriptDebuggerService.OnStopped|OnStopped`). Returns empty results\nwhen the `Class.DataModel` is not stopped at a breakpoint or exception, or\nwhen stopped via `Class.ScriptDebuggerService:Pause()|Pause()`.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "List<ScriptDebugThread>",
+          "summary": "An array of script debug thread dictionaries, each containing the\nfollowing key-value pairs:\n\n- `Id` — Numerical thread identifier; use with\n  `Class.ScriptDebuggerService:GetStackTrace()|GetStackTrace()` and\n  stepping.\n- `Name` — Human-readable name of the script.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/UserInputService/properties/UserInputService.VREnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UserInputService.yaml",
+  "source_sha256": "f0485ef80d6f5b5201b64a2d38a4c9e02a012a26a219068a0569c7b42bf81895",
+  "member_sha256": "98611a3ec086769aa17ff5af8fea0f9053988ccf352fa8be15dcd850bfb4acf6",
+  "source_ordinals": [
+    18
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UserInputService.VREnabled",
+      "summary": "Indicates whether the user is using a virtual reality headset.\n",
+      "description": "This property describes whether the user is using a virtual reality (VR)\ndevice. If `true`, you can use VR‑related properties, methods, and events\nin `Class.VRService`.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "This property has been superseded by `Class.VRService.VREnabled` which\nshould be used in all new work.\n",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

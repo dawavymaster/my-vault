@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/GuiBase2d/properties/GuiBase2d.AbsoluteRotation",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GuiBase2d.yaml",
+  "source_sha256": "5da436ca6688fe84c75b8858c08252049e0bff4a96f0c23b5c0bf60add711b28",
+  "member_sha256": "edc62b868536ead4d04e2fab3ffb197d2c5666399c24129453bf704ad211d25a",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "GuiBase2d.AbsoluteRotation",
+      "summary": "Describes the actual screen rotation of a `Class.GuiBase2d` element, in\ndegrees.\n",
+      "description": "`Class.GuiBase2d.AbsoluteRotation|AbsoluteRotation` is a read-only\nproperty that describes the actual screen rotation of a `Class.GuiBase2d`\nelement, in degrees. It does **not** perform bounds checking, so its value\nmay not be in the range `0` to `360`.\n\nSee also `Class.GuiBase2d.AbsolutePosition|AbsolutePosition` and\n`Class.GuiBase2d.AbsoluteSize|AbsoluteSize`.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "Unsafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

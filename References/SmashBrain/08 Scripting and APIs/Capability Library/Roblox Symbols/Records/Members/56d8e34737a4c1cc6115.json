@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/WorldRoot/methods/WorldRoot:StepPhysics",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/WorldRoot.yaml",
+  "source_sha256": "6f49529f617f2c423fc5d5c71028e68d8c181f3ef31ad6fb26a6a05e7c262f2b",
+  "member_sha256": "19c7354f5028f4ac72cef501c4daa12b94eadf8dd1495163b0258dfcce928d94",
+  "source_ordinals": [
+    27
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "WorldRoot:StepPhysics",
+      "summary": "Advances the simulation for parts in the world forward based on a\nspecified time increment and an optional set of\n`Class.BasePart|BaseParts`.\n",
+      "description": "Advances the simulation for parts in the world forward based on a\nspecified time increment and an optional set of `Class.BasePart`. When a\nset of parts is specified, only these parts will be simulated and all\nother parts in the world will be treated as anchored. When this argument\nis left out, all parts in the world will be included in the simulation.\nThe specified time increment can be any positive number, with larger\nvalues increasing the runtime of the function. Depending on the value of\nthe time increment, the physics system may subdivide it into multiple\nindividual steps to maintain the accuracy and stability of the simulation.\nEven if the function performs multiple substeps, the results of the\nsimulation will only be seen once the function completes. To visualize the\nindividual steps of a simulation, the function can be called once per\nRenderStep via the `Class.RunService.RenderStepped` event.\n",
+      "code_samples": [
+        "worldroot---stepphysics"
+      ],
+      "parameters": [
+        {
+          "name": "dt",
+          "type": "float",
+          "default": null,
+          "summary": "The amount of time that will be simulated. This argument must be a\npositive number. Larger values will increase the runtime of this\nfunction.\n"
+        },
+        {
+          "name": "parts",
+          "type": "Instances",
+          "default": "{}",
+          "summary": "Optional array of parts that will be simulated. This set must contain\ninstances that are of type `Class.BasePart`; any other types will be\nignored.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Model"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

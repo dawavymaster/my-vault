@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/InputActionLabel/properties/InputActionLabel.ResolvedImageContent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/InputActionLabel.yaml",
+  "source_sha256": "1fddd86f36b3355759084bed02ea36803972f28b4fc82dc43928897d49b9632e",
+  "member_sha256": "5bb2687d491afd0bd20922d24a02b1655b5cfd5db8c471da2a9234f7afc37f41",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "InputActionLabel.ResolvedImageContent",
+      "summary": "Read-only. The resolved image content currently being displayed.\n",
+      "description": "Contains the `Datatype.Content` of the first resolved image when the label\nrenders in an image mode. Empty when in text or placeholder mode. This is\na read-only property set by the engine when the binding resolves.\n",
+      "code_samples": [],
+      "type": "Content",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

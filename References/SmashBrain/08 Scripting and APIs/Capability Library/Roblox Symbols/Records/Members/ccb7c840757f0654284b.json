@@ -1,0 +1,43 @@
+{
+  "symbol_id": "classes/VideoFrame/events/VideoFrame.Played",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VideoFrame.yaml",
+  "source_sha256": "0a1984d9b1148bddea21705f52789d59eeadbc381d9bb29b2f1b4486bd751c67",
+  "member_sha256": "971a8e535c63ce19500887a53f3c58734a166f1d3d7f18092a25fddf62922e4f",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "VideoFrame.Played",
+      "summary": "Fires whenever the `Class.VideoFrame.Video` is played using the\n`Class.VideoFrame:Play()` function or by setting\n`Class.VideoFrame.Playing` to true.\n",
+      "description": "This event fires whenever the `Class.VideoFrame.Video` is played using the\n`Class.VideoFrame:Play()` function or by setting\n`Class.VideoFrame.Playing` to true.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "video",
+          "type": "string",
+          "default": null,
+          "summary": "The content ID of the played video.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Audio",
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "started_utc": "2026-10-25T13:08:59.037388+00:00",
+  "finished_utc": "2026-10-25T13:08:59.139403+00:00",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "interpreter": "C:\\Users\\hayks\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+  "scope": "original offline ownership/cleanup/pending-event/interval models; not engine execution or profiling",
+  "test_count": 25,
+  "exit_code": 0,
+  "success": true,
+  "script_sha256": "e6a6b724817a3ec4149eb8f1397307216e28c8bc2f4abcd94507716ef3251fe3",
+  "test_script_sha256": "fcdb983eb52b9b08877d3bc65987b1389b8889e817248cff02f81cf963ba2031",
+  "test_output_sha256": "6bdb0bdccc6ef35e11f4d66109ca1515f488626bb90c1de652770601c4450329",
+  "witness_sha256": "dc3fc88420ac9332ca203b1fdd441bbc67eeed01af2d5dbcb1e4f0816864897d",
+  "groups": {
+    "camera_ownership": 7,
+    "cleanup_ownership": 7,
+    "deferred_lifetime": 4,
+    "span_accounting": 7
+  },
+  "bounded_schedule_coverage": {
+    "test_methods": 1,
+    "three_owner_order_preserving_schedules": 90,
+    "replacement_slots_per_schedule": 7,
+    "total_synthetic_runs": 630,
+    "oracle": "Independent history scan of unmatched begins after external replacement; not extra test-method count"
+  },
+  "negative_controls": [
+    "An older camera release cannot restore over a newer shot.",
+    "Destroying a signal source does not erase already queued model callbacks.",
+    "Closed scope with a failing disposer still has an unreleased resource.",
+    "Nested inclusive durations double count child work.",
+    "Parallel thread work is not elapsed frame time."
+  ],
+  "limits": [
+    "No actual cameras, signals, script destruction, task.cancel, MicroProfiler capture, audio playback or network clocks executed.",
+    "DeferredSignal represents only the selected documented disconnect-versus-destroy distinction, not the full scheduler.",
+    "Span inputs are synthetic complete same-clock intervals, not a MicroProfiler dump parser.",
+    "Cleanup callbacks are synchronous; asynchronous cleanup completion is not modeled."
+  ]
+}

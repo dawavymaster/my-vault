@@ -1,0 +1,54 @@
+{
+  "symbol_id": "classes/AssetService/methods/AssetService:LoadAssetAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AssetService.yaml",
+  "source_sha256": "44605093ec1bbabbb7eecf9ffe139040bf3e4a77011fd78fe989f16e2b93c2c1",
+  "member_sha256": "8b860f346c60463a1e1de33c6c8ecad92e88ec86e3cc21e136ae23fab0f79e87",
+  "source_ordinals": [
+    19
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AssetService:LoadAssetAsync",
+      "summary": "Loads a `Class.Model` instance given its asset ID. This is the modern\nreplacement for `Class.InsertService:LoadAsset()` and supports loading\nthird-party assets.\n",
+      "description": "Loads the latest version of an asset from the given `assetId` and returns\nit wrapped in a `Class.Model`. This method is the modern replacement for\n`Class.InsertService:LoadAsset()` and\n`Class.InsertService:LoadAssetVersion()` methods.\n\nCalls to this function may fail if the asset does not exist, or if the\nserver providing the model is having problems. It is recommended to wrap\ncalls to this function in `pcall()` to handle potential errors.\n\n```lua\nlocal AssetService = game:GetService(\"AssetService\")\n\nlocal assetId = 257489726\n\nlocal success, model = pcall(AssetService.LoadAssetAsync, AssetService, assetId)\nif success and model then\n\tprint(\"Model loaded successfully\")\n\tmodel.Parent = workspace\nelse\n\twarn(\"Model failed to load:\", model) -- 'model' will contain the error message\nend\n```\n\n#### Script Sandbox Security\n\nFor enhanced security, the returned `Class.Model` is sandboxed by default\n(`Class.Model.Sandboxed|Sandboxed` is `true`) and has no script\n`Enum.SecurityCapability|Capabilities`. This prevents untrusted scripts\ndescending from the returned Model from running. To enable scripts in a\nmodel you trust, you can manually grant a safe set of\n`Enum.SecurityCapability|Capabilities` on the Model after loading.\n\n#### Third-Party Asset Loading\n\nUnlike `Class.InsertService:LoadAsset()`, this method can load public\nassets created by **third parties** (assets not owned by the experience\ncreator). To enable this functionality, toggle on **Allow Loading Third\nParty Assets** in Studio's **Experience Settings**.\n\nIf this setting is disabled (which it is by default), `LoadAssetAsync`\nwill only load assets that are owned by the experience creator, behaving\nidentically to the old `Class.InsertService:LoadAsset()` security check.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "assetId",
+          "type": "int64",
+          "default": null,
+          "summary": "The asset ID number of the asset being loaded.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Instance",
+          "summary": "A `Class.Model` instance containing the loaded asset.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "LoadUnownedAsset"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Atmosphere/properties/Atmosphere.Offset",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Atmosphere.yaml",
+  "source_sha256": "09fb081c7babf97b4fc43b7bb09b8d31bc8e884a24ebd8919ee5883ee41841bf",
+  "member_sha256": "d68d0dd2a79aa83cea6de9f5743648f4ffa6ad4b167137816032855a299942ee",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Atmosphere.Offset",
+      "summary": "Controls how light transmits between the camera and the sky background.\n",
+      "description": "Controls how light transmits between the camera and the sky background.\nIncrease this value to create a horizon silhouette against the sky or\nreduce it to blend distant objects into the sky for an endless and\nseamless open world.\n\nOffset should be balanced against `Class.Atmosphere.Density` and carefully\ntested in your place. A low offset may cause \"ghosting\" where the skybox\ncan be seen through objects/terrain. This can be corrected by increasing\nthe offset, which more clearly silhouettes distant objects/terrain against\nthe sky, but too much offset may reveal level-of-detail \"popping\" for far\ndistant terrain and meshes.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Environment"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/VRService/events/VRService.UserCFrameChanged",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VRService.yaml",
+  "source_sha256": "07629e92ba587e91f84d7d6aa6852bbd6077dc7d819c42ed5fd30ea1c396e948",
+  "member_sha256": "d8d61f27348685737c218b8d72df42ecfb76892f8a7b7880214aeb0f54d3b682",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "VRService.UserCFrameChanged",
+      "summary": "Fires when a `Enum.UserCFrame` is changed.\n",
+      "description": "This event fires when a `Enum.UserCFrame` is changed, for instance when\nthe user moves a connected VR device. It can be used alongside\n`Class.VRService:GetUserCFrame()|GetUserCFrame()` to track the\n`Datatype.CFrame` coordinates of a VR device, and when it changes/moves.\nIt can also be used alongside `Class.UserInputService` service events and\nmethods.\n\nSince this event fires locally, it can only be used in a\n`Class.LocalScript`.\n",
+      "code_samples": [
+        "VRService-UserCFrameChanged"
+      ],
+      "parameters": [
+        {
+          "name": "type",
+          "type": "UserCFrame",
+          "default": null,
+          "summary": "The type of VR device that changed.\n"
+        },
+        {
+          "name": "value",
+          "type": "CFrame",
+          "default": null,
+          "summary": "The updated `Datatype.CFrame` coordinates of the VR device after the\nchange.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

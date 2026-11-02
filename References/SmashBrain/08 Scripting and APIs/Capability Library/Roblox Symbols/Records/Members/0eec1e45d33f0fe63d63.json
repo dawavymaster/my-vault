@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Decal/properties/Decal.Specular",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Decal.yaml",
+  "source_sha256": "5a931ba7e9613256f6422df3e36e6de5643f7a13ac3312fa6a70a84b32c0f3aa",
+  "member_sha256": "2fae3e9fd89e87eb5dcde7765cef3c7bafa74143cb632d96bbc9e26faa30b16e",
+  "source_ordinals": [
+    13
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Decal.Specular",
+      "summary": "Deprecated property that previously set the specularity of the decal.\n",
+      "description": "Sets the specularity, which is how the surface responds to light being\nshined on it.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [
+        "NotReplicated",
+        "Deprecated"
+      ],
+      "deprecation_message": "This property no longer functions correctly and is deprecated. It should\nnot be used in new work.\n",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": false
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "FaceInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,55 @@
+{
+  "symbol_id": "classes/GamepadService/methods/GamepadService:EnableGamepadCursor",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GamepadService.yaml",
+  "source_sha256": "07b06f17ff7c42ea5f617c4656babc12535e62ab05a1787b3df7794fa80369ba",
+  "member_sha256": "097f458b90080c5ddf0e958d0c45618ffa2cc66cedcda66e1a018e74dd6d2556",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "GamepadService:EnableGamepadCursor",
+      "summary": "Enables the gamepad cursor or updates its position.\n",
+      "description": "This function enables the gamepad cursor if it's currently disabled. If\nthe cursor is already enabled, calling the API updates the cursor's\nposition. The function accepts a `Class.GuiObject|GuiObject` parameter,\nbut there are some invalid cases. Please note that in order to set the\ncursor to the default position, `nil` must be passed in as a parameter.\nProviding no argument will result in an error.\n\n<table>\n  <thread>\n    <tr>\n      <th>Input GuiObject</th>\n      <th>Cursor Starting Position</th>\n    </tr>\n  </thread>\n  <tbody>\n    <tr>\n      <td><code>Nil</code></td>\n      <td>Default position</td>\n    </tr>\n    <tr>\n      <td>Not a GuiObject</td>\n      <td>Cursor does not appear, errors<td>\n    </tr>\n    <tr>\n      <td>Not a child of BasePlayerGui</td>\n      <td>Cursor does not appear, errors</td>\n    </tr>\n    <tr>\n      <td>GuiObject has Visible 2 set to false or any parent visible set \n          to false</td>\n      <td>Default position with warning</td>\n    </tr>\n    <tr>\n      <td>Child of ScreenGui 1 with Enabled 1 set to false</td>\n      <td>Default position with warning</td>\n    </tr>\n    <tr>\n      <td>Child of BillboardGui 4 or SurfaceGui</td>\n      <td>Default position with warning</td>\n    </tr>\n    <tr>\n      <td>GuiObject outside the viewport (Or, any part of the gui object \n        that is off screen)</td>\n      <td>Default position with warning</td>\n    </tr>\n    <tr>\n      <td>Child of ScrollingFrame with clipping set to false: GuiObject \n        outside of scrolling frame (Object child of scrolling frame and \n        not visible on screen)</td>\n      <td>Default position with warning</td>\n    </tr>\n    <tr>\n      <td>Child of ScrollingFrame with clipping set to true: GuiObject \n        outside scrolling frame window but inside viewport</td>\n      <td>GuiObject moves into the scrolling frame and starts the cursor \n        centered over the object</td>\n    </tr>\n    <tr>\n      <td>GuiObject inside the frame and visible</td>\n      <td>Cursor starts centered on the GuiObject</td>\n    </tr>\n  </tbody>\n</table>\n",
+      "code_samples": [
+        "GamepadService-EnableGamepadCursor"
+      ],
+      "parameters": [
+        {
+          "name": "guiObject",
+          "type": "Instance",
+          "default": null,
+          "summary": "A `Class.GuiObject` to center the virtual cursor on when enabled, or\n`nil` to use the default cursor position.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

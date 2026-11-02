@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/VideoDisplay/properties/VideoDisplay.VideoRectSize",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VideoDisplay.yaml",
+  "source_sha256": "235aa61ab0595c445a8f0066abdcfaab9b51c975cf64bde2f23443bdc5b74ca0",
+  "member_sha256": "7df139b01cc6817977ea7ba9e6a2131941e3201890fafaacbbbf81a05b08ed86",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "VideoDisplay.VideoRectSize",
+      "summary": "Determines the size in pixels of the sub-area of a video to be displayed.\n",
+      "description": "Allows the partial display of a video in conjunction with\n`Class.VideoDisplay.VideoRectOffset|VideoRectOffset`. This property\ndetermines the pixel size of the video area to be displayed. If either\ndimension is set to `0`, the entire video is displayed instead.\n",
+      "code_samples": [],
+      "type": "Vector2",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Video",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

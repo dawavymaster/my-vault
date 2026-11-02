@@ -1,0 +1,55 @@
+{
+  "symbol_id": "classes/UnreliableRemoteEvent/methods/UnreliableRemoteEvent:FireClient",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UnreliableRemoteEvent.yaml",
+  "source_sha256": "45d932ee9f438465c954b35efcf6861d948a6370a9afda82fb1283a98ff5001f",
+  "member_sha256": "262c475d78ec602b6a30992df22e11162830a4c76add795ff3728b78df74e7df",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "UnreliableRemoteEvent:FireClient",
+      "summary": "Fires the `Class.UnreliableRemoteEvent.OnClientEvent|OnClientEvent` event\nfor a specific client. Has a 1000 byte limit to the payload of the event.\nEvents with larger payloads are dropped.\n",
+      "description": "Fires the `Class.UnreliableRemoteEvent.OnClientEvent|OnClientEvent` event\nfor the specific client in the required `Class.Player` argument. Since\nthis method is used to communicate from the server to a client, it only\nworks when used in a `Class.Script`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "player",
+          "type": "Player",
+          "default": null,
+          "summary": "The client of the `Class.Player` to fire the event to.\n"
+        },
+        {
+          "name": "arguments",
+          "type": "Tuple",
+          "default": null,
+          "summary": "Values to pass to\n`Class.UnreliableRemoteEvent.OnClientEvent|OnClientEvent` events\nconnected to the same `Class.UnreliableRemoteEvent`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "RemoteEvent"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "BaseRemoteEvent"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,66 @@
+{
+  "symbol_id": "classes/GenerationService/methods/GenerationService:SegmentMeshAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GenerationService.yaml",
+  "source_sha256": "10f63f13a058ad247096040966afe5c3bec5db982031f8e8fc707fe0621668ee",
+  "member_sha256": "9e8229638948cd0a782f2e9a2bb00df68eb4b4093e3f1dec4278e3535516c566",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "GenerationService:SegmentMeshAsync",
+      "summary": "Segments an existing `Class.MeshPart` into multiple named parts according\nto a provided schema, returning a `Class.Model` organized by the schema\ngroups.\n",
+      "description": "Segments an existing `Class.MeshPart` into multiple named parts according\nto a provided schema and returns a `Class.Model` with the segmented parts\norganized by the schema groups.\n\nThe `schema` parameter accepts the same structure as\n`Class.GenerationService:GenerateModelAsync()|GenerateModelAsync()`:\neither a `PredefinedSchema` string (such as `\"Car5\"` for a five-part\nvehicle chassis or `\"Body1\"` for a single-mesh output) or a\n`SchemaDefinition` table with a `Groups` array of custom part names.\n\nThis method can only be called from Roblox Studio (edit mode or plugin\ncontext). For published mesh assets, the caller must have edit permission\nfor the asset. Wrap calls in `Global.LuaGlobals.pcall()` to handle errors\nsuch as permission failures or mesh export issues.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "meshPart",
+          "type": "MeshPart",
+          "default": null,
+          "summary": "The `Class.MeshPart` to segment. Must contain mesh geometry (either an\n`Class.EditableMesh` or a published mesh asset the caller has edit\npermission for).\n"
+        },
+        {
+          "name": "schema",
+          "type": "Dictionary",
+          "default": null,
+          "summary": "A table specifying how to segment the mesh. Provide exactly one of\n`PredefinedSchema` (a string such as `\"Car5\"` or `\"Body1\"`) or\n`SchemaDefinition` (a table with a `Groups` array of part-name strings\ndefining the segmentation structure).\n"
+        },
+        {
+          "name": "options",
+          "type": "Dictionary?",
+          "default": null,
+          "summary": "Has no effect.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "A tuple containing a `Class.Model` whose children are organized\naccording to the specified schema (each group as a child `Class.Model`\nwith a `Class.MeshPart` inside), and a table with a `UUID` key holding\nthe backend job identifier.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

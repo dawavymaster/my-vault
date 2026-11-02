@@ -1,0 +1,63 @@
+{
+  "schema_version": 2,
+  "session": "003",
+  "status": "research-and-artifacts-complete-final-audit-follows",
+  "observed_start_utc": "2026-10-25T10:30:12+00:00",
+  "research_end_utc": "2026-10-25T10:49:15.600320+00:00",
+  "active_minutes_conservative": 19.06,
+  "idle_minutes_counted": 0,
+  "parent_campaign_start_context_utc": "2026-10-25T10:28:29Z",
+  "time_policy": "Use own observed interval only. Parent owns campaign wall time; never add parallel helper time. Final validation includes the subsequent audit timestamp.",
+  "new_studies": [
+    "EP21",
+    "EP22",
+    "EP23",
+    "EP24",
+    "EP25",
+    "EP26",
+    "EP27",
+    "EP28"
+  ],
+  "new_study_body_words": 5902,
+  "focused_primary_source_reviews": 12,
+  "new_distinct_sources_after_merge": 8,
+  "new_original_artifact": "Tools/presentation_evidence.py",
+  "new_artifact_scope": "Offline declared frame-spacing and moving-rigid-surface contact diagnostic; no engine connection or capture collector.",
+  "new_tests_expected": 42,
+  "legacy_tests_expected": {
+    "authority_ledger": 48,
+    "camera_math": 38
+  },
+  "saved_synthetic_input_fixtures": 4,
+  "saved_cli_file_input_runs": 3,
+  "independent_verification": {
+    "manifested_file_hashes_checked_before_receipt_update": 60,
+    "hash_mismatches": 0,
+    "cli_input_hashes_checked": 4,
+    "cli_input_hash_mismatches": 0
+  },
+  "reviewed": {
+    "primary_bodies_or_named_sections": true,
+    "manually_reviewed_new_studies": 8,
+    "footage_viewed": 0,
+    "source_images_visually_reviewed": 0,
+    "new_media_downloads": 0,
+    "installed_plugin_execution": false
+  },
+  "findings": [
+    "Nearest-rank p99 can hide a rare hitch; throughput differs from mean reciprocal frame time.",
+    "Callback cadence is explicitly not presented FPS, and CPU/GPU work is not accepted as frame spacing.",
+    "Moving-surface contact avoids world-motion false positives; matching endpoints can hide an interior slip.",
+    "A fixed point cannot prove contact-patch orientation or overall animation quality.",
+    "Unavailable category memory measurements are not zero usage.",
+    "Effect tiers preserve opponent information; late shared content cannot replay obsolete impacts.",
+    "Per-joint priority and actual fade weights must be diagnosed before changing transition quality."
+  ],
+  "limits": [
+    "No live Studio or Blender changes, tests or captures.",
+    "No optimization speedup or current-animation improvement established.",
+    "No profiler tools installed or executed.",
+    "No source screenshots or videos were visually reviewed.",
+    "Input and implementation hashes identify artifacts, not authentic engine provenance."
+  ]
+}

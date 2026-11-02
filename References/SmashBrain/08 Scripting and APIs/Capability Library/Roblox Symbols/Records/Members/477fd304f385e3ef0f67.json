@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/TerrainDetail/properties/TerrainDetail.EmissiveStrength",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TerrainDetail.yaml",
+  "source_sha256": "a86be6c9bf6b2d710fb4da34858c09069d5af44731c160d585e00d8b73c675ff",
+  "member_sha256": "b81d3213579158b2d4f446f0601b12602099fb3841f403f4d7c46d4652b4b102",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TerrainDetail.EmissiveStrength",
+      "summary": "Determines the strength of emissive contribution.\n",
+      "description": "This value is a multiplier to control how strong the emissive contribution\nis across the surface. If the final contribution of emissives goes beyond\nsupported dynamic range, it will get clamped; this could result in\nemissive contribution appearing all white when using large emissive\nstrength values. Since this value is a multiplier, the maximum value to\nprevent clamping depends on all of the other contributing values,\nincluding `Class.TerrainDetail.EmissiveTint|EmissiveTint`,\n`Class.TerrainDetail.ColorMap|ColorMap` and combined lighting\ncontribution.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Environment"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

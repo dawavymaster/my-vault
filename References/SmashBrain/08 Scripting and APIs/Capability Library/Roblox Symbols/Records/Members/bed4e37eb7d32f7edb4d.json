@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Sound/properties/Sound.PlaybackRegion",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Sound.yaml",
+  "source_sha256": "fe7c51430f13386bb6cdeffddfcc4f910748f5f90e22cf7a1c75f8ab96698112",
+  "member_sha256": "4ed5fba40a0cc5324e457a73c219cc8ba1364e92546bebcf905af758d6e933e0",
+  "source_ordinals": [
+    12
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Sound.PlaybackRegion",
+      "summary": "A range denoting a desired start and stop time within the\n`Class.Sound.TimeLength|TimeLength`, in seconds.\n",
+      "description": "A range denoting a desired start and stop time within the\n`Class.Sound.TimeLength|TimeLength`, in seconds.\n\n- If `Class.Sound.PlaybackRegion|PlaybackRegion.Min` `>` `0`, the sound\n  begins to play from the `Class.Sound.PlaybackRegion|PlaybackRegion.Min`\n  time.\n\n- If `Class.Sound.PlaybackRegion|PlaybackRegion.Min` `<` `0`, the sound\n  begins to play from `0`.\n\n- If `Class.Sound.PlaybackRegion|PlaybackRegion.Max` `>`\n  `Class.Sound.TimeLength`, the sound stops at `Class.Sound.TimeLength`.\n\n- If `Class.Sound.PlaybackRegion|PlaybackRegion.Max` `<`\n  `Class.Sound.TimeLength`, the sound stops at **exactly** that time.\n\n- If `Class.Sound.PlaybackRegion|PlaybackRegion.Min` `==`\n  `Class.Sound.PlaybackRegion|PlaybackRegion.Max`, this property is\n  inactive.\n",
+      "code_samples": [],
+      "type": "NumberRange",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Regions",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "LegacySound"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Teams/methods/Teams:GetTeams",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Teams.yaml",
+  "source_sha256": "7421669eecca33484f18569e1769a40211f1acbb5a0694edd8126d3207713c08",
+  "member_sha256": "9ddd84bf577e2ff052e0bb370fbaca5ccefda1cde64bb87af7a6e135355419b6",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Teams:GetTeams",
+      "summary": "Returns a table containing the game's `Class.Team` objects. Will only\nreturn `Class.Team` objects that are parented to the `Class.Teams`\nservice.\n",
+      "description": "The GetTeam function returns a table containing the game's `Class.Team`\nobjects.\n\nNote this will only return Team objects that are directly parented to the\n`Class.Teams` service. For this reason it is recommended developers only\nparent `Class.Team` objects to the `Class.Teams` service and not to other\n`Class.Instance|Instances` (or to each other).\n",
+      "code_samples": [
+        "Teams-GetTeams"
+      ],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "List<Team>",
+          "summary": "An array of `Class.Team|Teams` in the game.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

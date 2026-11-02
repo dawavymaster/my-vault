@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/LocalizationTable/methods/LocalizationTable:GetEntries",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/LocalizationTable.yaml",
+  "source_sha256": "9741b04e4211ff4f0e66f33bed85a80eb000fb56075efa9312234999c6d3be78",
+  "member_sha256": "f24159961e3cac031a69cbe51ac90d99598c74ba59cfe522161d8d6fc3f197d0",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "LocalizationTable:GetEntries",
+      "summary": "Returns an array of dictionaries, where each dictionary represents an\nentry of localization data.\n",
+      "description": "The GetEntries function returns an array of dictionaries contained in a\ngiven `Class.LocalizationTable`, where each dictionary represents an entry\nof localization data.\n\nTo set the entries of a LocalizationTable, you can use\n`Class.LocalizationTable:SetEntries()`.\n\nEach dictionary in the array contains the following fields:\n\n<table>\n    <thead>\n        <tr>\n            <th>Index</th>\n            <th>Type</th>\n            <th>Description</th>\n        </tr>\n    </thead>\n    <tbody>\n        <tr>\n            <td>\n                <b>Key</b>\n            </td>\n            <td><code>Library.string</code></td>\n            <td>A lookup key for this specific entry in the LocalizationTable.</td>\n        </tr>\n        <tr>\n            <td>\n                <b>Source</b>\n            </td>\n            <td><code>Library.string</code></td>\n            <td>The string used to format the localized string. Used as a lookup if a key is not provided.</td>\n        </tr>\n        <tr>\n            <td>\n                <b>Context</b>\n            </td>\n            <td><code>Library.string</code></td>\n            <td>An <code>Class.Instance:GetFullName()</code> path to the object that was used to generate the LocalizationTable. Used as a lookup if a key is not provided.</td>\n        </tr>\n        <tr>\n            <td>\n                <b>Example</b>\n            </td>\n            <td><code>Library.string</code></td>\n            <td>The string used to format the localization. Optional.</td>\n        </tr>\n        <tr>\n            <td>\n                <b>Values</b>\n            </td>\n            <td><code>Dictionary</code></td>\n            <td>A dictionary of language translations for this localization entry. The keys of this dictionary are locale ids, and the values are strings that are used to apply localization for the language corresponding to the locale id.</td>\n        </tr>\n    </tbody>\n</table>\n",
+      "code_samples": [
+        "LocalizationTable-GetEntries"
+      ],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "An array of dictionaries, where each dictionary represents an entry of\nlocalization data.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

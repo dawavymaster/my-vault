@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ParticleEmitter/properties/ParticleEmitter.Drag",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ParticleEmitter.yaml",
+  "source_sha256": "d4c41ec398774118b8cf309ada64f4bf3b86525b03ec67edc577d205439ffefc",
+  "member_sha256": "11ad024a1d27c68aaaa38c8e1e7dac600e440b57d0fa97a2a71b782a2b9df687",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ParticleEmitter.Drag",
+      "summary": "Determines the rate at which particles will lose half their speed through\nexponential decay.\n",
+      "description": "The **Drag** property determines the rate in seconds at which individual\nparticles will lose half their speed via exponential decay. Drag is\napplied by scaling the expected velocity from\n`Class.ParticleEmitter.Speed|Speed` and any velocity inherited from the\nparent from\n`Class.ParticleEmitter.VelocityInheritance|VelocityInheritance`. Setting\nthis property to a negative value will cause particles' velocities to grow\nexponentially.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Particles",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

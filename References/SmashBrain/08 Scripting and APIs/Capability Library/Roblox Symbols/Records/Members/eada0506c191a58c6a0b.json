@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/BasePart/properties/BasePart.Friction",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BasePart.yaml",
+  "source_sha256": "f5d0f480c5d10d86fd1a197ce1594cc54e5f6308679975e1a28235704c4f4e1e",
+  "member_sha256": "767e37e5977311c9907dc6864f630c9ebf10a34bca1c25f7c0c22ee72f64efbb",
+  "source_ordinals": [
+    32
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BasePart.Friction",
+      "summary": "Used to control the Friction of the part, but now it no longer does\nanything.\n",
+      "description": "Used to control the Friction of the part, but now it no longer does\nanything. The Friction of a part is now determined by either its\n`Class.BasePart.Material|Material` or its\n`Class.BasePart.CustomPhysicalProperties|CustomPhysicalProperties`.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [
+        "Hidden",
+        "NotReplicated",
+        "Deprecated"
+      ],
+      "deprecation_message": "This is only one of multiple physics-related properties. It has been\ndeprecated in favor of `Class.BasePart.CustomPhysicalProperties`, which\ncombines these properties into one.\n",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Part",
+      "serialization": {
+        "can_load": true,
+        "can_save": false
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

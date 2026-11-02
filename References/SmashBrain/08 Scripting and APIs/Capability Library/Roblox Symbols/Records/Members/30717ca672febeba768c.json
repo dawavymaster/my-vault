@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/SocialService/events/SocialService.ShareSheetClosed",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SocialService.yaml",
+  "source_sha256": "574cd9b785d9d91e8688c0b7828cefe24475dc74083c43147d5b81b8284554a6",
+  "member_sha256": "1f7de714d50f1a48d88053921ef6b9d59ab9586e0f3dabbf60cb5ab4b2ee1bc4",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "SocialService.ShareSheetClosed",
+      "summary": "Fires when the player closes the share sheet opened by\n`Class.SocialService:PromptLinkSharingAsync()|PromptLinkSharingAsync()`.\n",
+      "description": "Fires on the server when the player closes or dismisses the platform share\nsheet that was opened as a result of a successful call to\n`Class.SocialService:PromptLinkSharingAsync()|PromptLinkSharingAsync()`.\nThe `player` argument is the `Class.Player` who closed the share sheet.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "player",
+          "type": "Player",
+          "default": null,
+          "summary": "The `Class.Player` who closed the share sheet.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Social"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

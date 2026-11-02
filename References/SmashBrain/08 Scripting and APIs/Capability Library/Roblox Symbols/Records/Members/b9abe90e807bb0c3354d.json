@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/TextChannel/callbacks/TextChannel.OnIncomingMessage",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextChannel.yaml",
+  "source_sha256": "e0f6a686ba1232e37dd5d6a9bef0560d0c58ebd8627b1a3ecff2132d031a0779",
+  "member_sha256": "74dd4ff20ff7eed1ec2791a24f4a92a486377138e649601513c98fc47bdf96ec",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "callbacks",
+  "source_members": [
+    {
+      "name": "TextChannel.OnIncomingMessage",
+      "summary": "Called when `Class.TextChannel` is receiving an incoming message.\n",
+      "description": "Called when `Class.TextChannel` is receiving an incoming message. Can only\nbe implemented on the client.\n\nUse this to decorate `Class.TextChatMessage|TextChatMessages`. If this\ncallback returns a `Class.TextChatMessageProperties`, those properties are\nmerged with the `Class.TextChatMessage` parameter to create a new\n`Class.TextChatMessage`.\n\nWhen bound to the client sending a message, this callback is run twice;\nfirst when the message is initially sent and received locally, and again\nwhen the client receives the result of the filtered message from the\nserver.\n\n`Class.TextChannel.OnIncomingMessage` callbacks always run **after** the\n`Class.TextChatService.OnIncomingMessage` callback.\n\nThis should be defined only once per `Class.TextChannel` in the source\ncode. Multiple bindings to the same channel will override one another in a\nnondeterministic manner.\n\nWhen `Class.TextChatService:CreateDefaultTextChannels()` is true, those\ndefault `Class.TextChannel|TextChannels` have their\n`Class.TextChannel.OnIncomingMessage` callbacks assigned internally in\norder to exhibit special default behavior.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "message",
+          "type": "TextChatMessage",
+          "default": null,
+          "summary": "The incoming `Class.TextChatMessage`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "If a `Class.TextChatMessageProperties` is returned, those properties\nare merged with the `Class.TextChatMessage` parameter to create a new\n`Class.TextChatMessage` with those properties.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Chat"
+      ],
+      "writeCapabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

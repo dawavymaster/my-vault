@@ -1,0 +1,52 @@
+{
+  "symbol_id": "classes/DataModel/events/DataModel.ItemChanged",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DataModel.yaml",
+  "source_sha256": "6ccd3a610059f42a9384fddbb5fb2daa45fc687c813f83d168b5e0343d5503a5",
+  "member_sha256": "fee4a08ee9980e8ad82490c156b03b3f8ac15d35517d2a2c740750c65af8c217",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "DataModel.ItemChanged",
+      "summary": "Fires when a property of any object in the `Class.DataModel` is changed.\n",
+      "description": "This event fires when a property of any object in the `Class.DataModel` is\nchanged.\n",
+      "code_samples": [
+        "DataModel-ItemChanged1"
+      ],
+      "parameters": [
+        {
+          "name": "object",
+          "type": "Instance",
+          "default": null,
+          "summary": ""
+        },
+        {
+          "name": "descriptor",
+          "type": "string",
+          "default": null,
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This function has been superseded by `Class.Object.Changed`, which should\nbe used in new work instead.\n",
+      "security": "None",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "ServiceProvider"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/BasePart/methods/BasePart:SetNetworkOwner",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BasePart.yaml",
+  "source_sha256": "f5d0f480c5d10d86fd1a197ce1594cc54e5f6308679975e1a28235704c4f4e1e",
+  "member_sha256": "580c947328de107bb8c3f45b0b233186c5a0b97acf5dd5fbe48de88da0f3d181",
+  "source_ordinals": [
+    27
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "BasePart:SetNetworkOwner",
+      "summary": "Sets the given player as network owner for this and all connected parts.\n",
+      "description": "Sets the given player as network owner for this and all connected parts.\nWhen playerInstance is `nil`, the server will be the owner instead of a\nplayer.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "playerInstance",
+          "type": "Player",
+          "default": "nil",
+          "summary": "The player being given network ownership of the part.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/StudioDeviceSimulatorService/methods/StudioDeviceSimulatorService:StopSimulationAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/StudioDeviceSimulatorService.yaml",
+  "source_sha256": "929498b441e6b3ee3d51b1a41021f9cf7750c619b8b945e4061a3c74eb550f29",
+  "member_sha256": "b18fce1c0f10556310519f9bf5e1cb4b441165ddc0377f108556eaac33ad622a",
+  "source_ordinals": [
+    14
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "StudioDeviceSimulatorService:StopSimulationAsync",
+      "summary": "Stops the active device simulation.\n",
+      "description": "Stops the active simulation. Prefer this over `SetDeviceAsync(\"default\")`\nfor clarity.\n\nErrors in PlayServer mode.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

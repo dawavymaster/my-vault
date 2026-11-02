@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/WrapTextureTransfer/properties/WrapTextureTransfer.ReferenceCageMeshContent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/WrapTextureTransfer.yaml",
+  "source_sha256": "5c4dc3c59155879f5aa910800097f9acb99a211db1d5720cb607cf06e6586f93",
+  "member_sha256": "7b5085868547be2a9ee8711a24406637eb8a69431f2efb952e09ef457e9c644f",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "WrapTextureTransfer.ReferenceCageMeshContent",
+      "summary": "An optional reference mesh used for pruning and validating the target\ncage.\n",
+      "description": "The reference cage mesh is the cage mesh that the texture was authored\nfor. This target cage mesh defined in `Class.WrapTarget` is pruned against\nthis `ReferenceCageMeshContent`. If the target cage mesh contains vertices\nor faces that are not present in the reference cage mesh, these vertices\nand faces are removed from the target cage mesh before performing the\ntexture transfer. If there are no shared UVs between\n`ReferenceCageMeshContent` and cage mesh defined in `Class.WrapTarget`,\nthe texture transfer fails.\n\nWhen not defined, the cage in `Class.WrapTarget` in ancestor\n`Class.MeshPart` is used for transfer without any pruning or validation.\n",
+      "code_samples": [],
+      "type": "Content",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

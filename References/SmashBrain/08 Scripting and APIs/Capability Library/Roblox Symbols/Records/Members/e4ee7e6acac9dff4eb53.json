@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/Player/properties/Player.LocaleId",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "15e7803f4f39adb745c85d9aab066c011bcfb10b57493cd18d30cb6dac046ee6",
+  "source_ordinals": [
+    26
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Player.LocaleId",
+      "summary": "This property shows the locale ID that the local player has set for their\nRoblox account.\n",
+      "description": "This property shows the locale ID that the local player has set for their\nRoblox account. It holds a string with the two letter code, for example\n`en-us`.\n\nSee also `Class.LocalizationService.RobloxLocaleId`, the locale ID used\nfor localizing internal content. This can be a different value when the\nplayer's account locale isn't supported for internal content localization.\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [
+        "Hidden",
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

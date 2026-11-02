@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/PartOperation/properties/PartOperation.UsePartColor",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PartOperation.yaml",
+  "source_sha256": "8a6932b2836cfde97d18c3e4d8229a33f04a7edef377532a72b3e7abeeee0165",
+  "member_sha256": "7e63f5e79b443561257017f6643e8f9760ce37d8909681684e86d636c3a586cf",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "PartOperation.UsePartColor",
+      "summary": "Sets whether the `Class.PartOperation` can be recolored using inherited\ncolor properties.\n",
+      "description": "Sets whether the `Class.PartOperation` can be recolored using the\n`Class.BasePart.Color` or `Class.BasePart.BrickColor` properties. When\ntrue, the entire union will be colored as per `Class.BasePart.Color|Color`\nor `Class.BasePart.BrickColor|BrickColor`. When false, the parts in the\nunion will maintain their original colors from before the onion operation\nwas performed.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic",
+        "CSG"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "TriangleMeshPart"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

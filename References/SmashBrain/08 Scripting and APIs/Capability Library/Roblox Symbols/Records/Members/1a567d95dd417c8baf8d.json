@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/AudioAnalyzer/properties/AudioAnalyzer.PeakLevel",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioAnalyzer.yaml",
+  "source_sha256": "4caeadb809a5a83dd5a54d8860378521d5fcdf8d2822f71854a3e9a774aa9915",
+  "member_sha256": "fbc0a10f964ade3f533be2b537fbf0e5c521622ee2036d868ed111d3ec5b39f8",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AudioAnalyzer.PeakLevel",
+      "summary": "The loudest volume observed during the last audio buffer.\n",
+      "description": "The loudest volume observed during the last audio buffer. This property\nchanges more often than the framerate and does not fire changed events. On\nthe server, this property is always `0`.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Metering",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

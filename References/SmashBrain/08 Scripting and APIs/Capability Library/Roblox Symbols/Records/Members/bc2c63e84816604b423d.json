@@ -1,0 +1,65 @@
+{
+  "symbol_id": "classes/EditableMesh/methods/EditableMesh:BatchGetVertexFaceAttributes",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/EditableMesh.yaml",
+  "source_sha256": "651ee351f71685090ff2cd1583c46a71bf7e7dc20bef423a7b9e349ff05b5576",
+  "member_sha256": "de61e2ac64d9d4896c7745a25caed04f50bc84939b4a570961797c26dc7d90d3",
+  "source_ordinals": [
+    11
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "EditableMesh:BatchGetVertexFaceAttributes",
+      "summary": "Returns the attribute ID at each specified corner for a batch of\nvertex–face pairs.\n",
+      "description": "Returns the attribute ID at each corner specified by a vertex–face pair.\n\n```lua\nlocal cornerColors = mesh:BatchGetVertexFaceAttributes(Enum.MeshAttribute.Color, vertexIds, faceIds)\n```\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "attr",
+          "type": "MeshAttribute",
+          "default": null,
+          "summary": "The attribute to retrieve. Must be `Enum.MeshAttribute.Normal`,\n`Enum.MeshAttribute.Color`, or `Enum.MeshAttribute.UV`;\n`Enum.MeshAttribute.Vertex` and `Enum.MeshAttribute.Face` are not\nsupported and throw an error.\n"
+        },
+        {
+          "name": "vertexIds",
+          "type": "Array",
+          "default": null,
+          "summary": "Vertices that identify each corner.\n"
+        },
+        {
+          "name": "faceIds",
+          "type": "Array",
+          "default": null,
+          "summary": "Faces that identify each corner. Must be the same length as\n`vertexIds`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "Array of attribute IDs at each corner, in the same order as the\ninputs.\n"
+        }
+      ],
+      "tags": [
+        "CustomLuaState"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": [
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/BubbleChatConfiguration/properties/BubbleChatConfiguration.BackgroundTransparency",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BubbleChatConfiguration.yaml",
+  "source_sha256": "ec43cae744101d955e409905bae6a08a2ef8b2b8fe76e8daa07bdd80cb803924",
+  "member_sha256": "aa636640d6fad8fb7b1ce2bc2230e466182cc90ceeba1127d4276e78382d149a",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BubbleChatConfiguration.BackgroundTransparency",
+      "summary": "Determines the background transparency of the default bubble chat as a\nnumber between 0 and 1.\n",
+      "description": "Determines the background transparency of the default bubble chat as a\nnumber between 0 and 1. This value is multiplied with the user's\n`Class.GuiService.PreferredTransparency` to create the effective\nbackground transparency used by the bubble chat, which may be more opaque\nthan this value set here. Default value is 0.1.\n",
+      "code_samples": [],
+      "type": "double",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "TextChatConfigurations"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

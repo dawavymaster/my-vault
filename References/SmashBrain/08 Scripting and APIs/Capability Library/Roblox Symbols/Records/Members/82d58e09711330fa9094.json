@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/UIPageLayout/properties/UIPageLayout.TweenTime",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UIPageLayout.yaml",
+  "source_sha256": "e56a0c574c6c8519c3a8527ef8de18e5aef0c1224d6ea214ab0f63421f489034",
+  "member_sha256": "f557700b7d3b4396702dbba21b3a3397ac65908a5ddcdc100d971d045ba671b2",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UIPageLayout.TweenTime",
+      "summary": "The length of the animation.\n",
+      "description": "The duration, in seconds, of the animated transition when navigating\nbetween pages. The value is clamped to a minimum of 0.01. Only takes\neffect when `Class.UIPageLayout.Animated` is true. Defaults to `1`.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "UIGridStyleLayout"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

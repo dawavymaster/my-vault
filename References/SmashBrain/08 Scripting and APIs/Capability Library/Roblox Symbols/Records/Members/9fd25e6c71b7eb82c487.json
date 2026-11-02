@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/TextBox/properties/TextBox.SelectionStart",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextBox.yaml",
+  "source_sha256": "e6397a7a79a5c19b410e14132381523c7414d30522977899c982816ad457e842",
+  "member_sha256": "68aebbd27fb279c9c772fd8193f285ef9ef00331a852cd9dd6c01579cb25608a",
+  "source_ordinals": [
+    14
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextBox.SelectionStart",
+      "summary": "Determines the starting position of a text selection.\n",
+      "description": "Determines the starting position of a text selection, or `-1` if the\n`TextBox` has no range of selected text. This property uses the same\npositioning logic as `Class.TextBox.CursorPosition|CursorPosition`.\n`SelectionStart` will be greater than\n`Class.TextBox.CursorPosition|CursorPosition` if the cursor is at the\nbeginning of a selection, and less than\n`Class.TextBox.CursorPosition|CursorPosition` if the cursor is at the end.\n",
+      "code_samples": [
+        "textbox-selections"
+      ],
+      "type": "int",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

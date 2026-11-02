@@ -1,0 +1,72 @@
+{
+  "symbol_id": "classes/DataStore/methods/DataStore:ListKeysAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DataStore.yaml",
+  "source_sha256": "78164e4b9e262e2bd3cf63fca640be7b05b8a5378865d1e33c576aae6197c32b",
+  "member_sha256": "fe4ff756fe78201653d94d0534215041e6ab2af568df4ec8fe52bf148f818899",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "DataStore:ListKeysAsync",
+      "summary": "Returns a `Class.DataStoreKeyPages` object for enumerating through keys of\na data store.\n",
+      "description": "This function returns a `Class.DataStoreKeyPages` object for enumerating\nthrough keys of a data store. It accepts an optional `prefix` parameter to\nonly locate keys whose names start with the provided prefix.\n\nIf `Class.DataStoreOptions.AllScopes` was set to true when accessing the\ndata store through `Class.DataStoreService:GetDataStore()`, keys will be\nreturned with all scopes as prefixes.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "prefix",
+          "type": "string",
+          "default": null,
+          "summary": "**(Optional)** Prefix to use for locating keys.\n"
+        },
+        {
+          "name": "pageSize",
+          "type": "int",
+          "default": 0,
+          "summary": "**(Optional)** Number of items to be returned in each page. If no\nvalue is given, the engine sends a default value of 0 to the data\nstore web service, which in turn defaults to 50 items per page.\n"
+        },
+        {
+          "name": "cursor",
+          "type": "string",
+          "default": null,
+          "summary": "**(Optional)** Cursor to continue iteration.\n"
+        },
+        {
+          "name": "excludeDeleted",
+          "type": "boolean",
+          "default": false,
+          "summary": "**(Optional)** Exclude deleted keys from being returned.\n\nWhen enabled ListKeys will check up to 512 keys. If all checked keys\nare deleted then it will return an empty list with a cursor to\ncontinue iteration.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "DataStoreKeyPages",
+          "summary": "A `Class.DataStoreKeyPages` instance that enumerates the keys as\n`Class.DataStoreKey` instances.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DataStore"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GlobalDataStore"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

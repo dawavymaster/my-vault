@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="900" height="520" fill="#161b22"/>
+<style>text{font-family:Arial,sans-serif;fill:#edf2f7} .node{fill:#283342;stroke:#ccd6e0;stroke-width:2}</style>
+<text x="32" y="42" font-size="24">Synthetic route fixture — topology only</text>
+<text x="32" y="72" font-size="15">Solid: base route. Dashed: connections added when the gate opens.</text>
+<line x1="100" y1="200" x2="300" y2="200" stroke="#67c2a5" stroke-width="5"/>
+<line x1="300" y1="200" x2="350" y2="380" stroke="#67c2a5" stroke-width="5"/>
+<line x1="350" y1="380" x2="650" y2="380" stroke="#67c2a5" stroke-width="5"/>
+<line x1="650" y1="380" x2="700" y2="200" stroke="#67c2a5" stroke-width="5"/>
+<line x1="300" y1="200" x2="500" y2="200" stroke="#e6b450" stroke-width="5" stroke-dasharray="10 8"/>
+<line x1="500" y1="200" x2="700" y2="200" stroke="#e6b450" stroke-width="5" stroke-dasharray="10 8"/>
+<circle cx="100" cy="200" r="46" class="node"/><text x="100" y="205" font-size="15" text-anchor="middle">Arrival</text>
+<circle cx="300" cy="200" r="46" class="node"/><text x="300" y="205" font-size="15" text-anchor="middle">Approach</text>
+<circle cx="500" cy="200" r="46" class="node"/><text x="500" y="205" font-size="15" text-anchor="middle">Gate</text>
+<circle cx="700" cy="200" r="46" class="node"/><text x="700" y="205" font-size="15" text-anchor="middle">Objective</text>
+<circle cx="350" cy="380" r="46" class="node"/><text x="350" y="385" font-size="15" text-anchor="middle">Flank</text>
+<circle cx="650" cy="380" r="46" class="node"/><text x="650" y="385" font-size="15" text-anchor="middle">Return</text>
+<text x="32" y="470" font-size="15">No scale, timing, visibility, collision, flight or player-quality conclusion.</text>
+</svg>

@@ -1,0 +1,64 @@
+{
+  "symbol_id": "classes/WorldRoot/methods/WorldRoot:GetPartBoundsInRadius",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/WorldRoot.yaml",
+  "source_sha256": "6f49529f617f2c423fc5d5c71028e68d8c181f3ef31ad6fb26a6a05e7c262f2b",
+  "member_sha256": "b3014908ea728902a8a5c2f3afd1a9acafde85fe58be1d1680f3cffbe0bdc61e",
+  "source_ordinals": [
+    15
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "WorldRoot:GetPartBoundsInRadius",
+      "summary": "Returns an array of parts whose **bounding boxes** overlap a given sphere.\n",
+      "description": "`Class.WorldRoot:GetPartBoundsInRadius()` returns an array of parts whose\n**bounding boxes** overlap a sphere whose volume is described using the\ngiven center (`Datatype.Vector3`) and radius (number).\n\nAs emphasized, this spatial query method efficiently considers the volume\nof parts' bounding boxes rather than their actual occupied volume. This\nmay be important when considering cylinders, spheres, unions, and\n`Class.MeshPart|MeshParts` which have non-block shapes. For cases where\naccuracy especially matters, use `Class.WorldRoot:GetPartsInPart()`\ninstead, or further filter the results of this method yourself.\n\nThis method uses a `Datatype.OverlapParams` object to describe reusable\nportions of the spatial query, such as an inclusion or exclusion list, the\nmaximum number of parts to query, what\n[collision group](../../../workspace/collisions.md#collision-filtering) to\nuse, and whether the query favors an intersected part's\n`Class.BasePart.CanCollide` value over its `Class.BasePart.CanQuery`\nvalue.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "position",
+          "type": "Vector3",
+          "default": null,
+          "summary": "The location of the center of the given sphere volume to be queried.\n"
+        },
+        {
+          "name": "radius",
+          "type": "float",
+          "default": null,
+          "summary": "The radius of the given sphere volume to be queried.\n"
+        },
+        {
+          "name": "overlapParams",
+          "type": "OverlapParams",
+          "default": "OverlapParams{MaxParts=0, Tolerance=0, BruteForceAllSlow=false, RespectCanCollide=false, CollisionGroup=Default, FilterDescendantsInstances={}}",
+          "summary": "Contains reusable portions of the spatial query parameters.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "List<BasePart>",
+          "summary": "An array of `Class.BasePart|BaseParts` which matched the spatial\nquery.\n"
+        }
+      ],
+      "tags": [
+        "CustomLuaState"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": [],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Model"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

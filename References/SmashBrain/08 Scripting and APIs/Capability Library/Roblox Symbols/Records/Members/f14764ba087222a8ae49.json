@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/TextBox/properties/TextBox.TextWrapped",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextBox.yaml",
+  "source_sha256": "e6397a7a79a5c19b410e14132381523c7414d30522977899c982816ad457e842",
+  "member_sha256": "688f6e444951120bc5cf6e766221e0efd163c05d4cb5d29cea6686d857340b4a",
+  "source_ordinals": [
+    30
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextBox.TextWrapped",
+      "summary": "Determines if text wraps to multiple lines within the `TextBox` element\nspace, truncating excess text.\n",
+      "description": "When enabled, this property will render text on multiple lines within a\n`TextBox` element's space so that `Class.TextBox.TextBounds|TextBounds`\nwill never exceed the `Class.GuiBase2d.AbsoluteSize` of the element.\n\nThis is achieved by breaking long lines of text into multiple lines. Line\nbreaks will prefer whitespace; should a long unbroken word exceed the\nwidth of the element, that word will be broken into multiple lines.\n\nIf further line breaks would cause the vertical height of the text (the\n**Y** component of `Class.TextBox.TextBounds`) to exceed the vertical\nheight of the element (the **Y** component of\n`Class.GuiBase2d.AbsoluteSize`), then that line will not be rendered at\nall.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Text",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

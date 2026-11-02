@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ParticleEmitter/properties/ParticleEmitter.Color",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ParticleEmitter.yaml",
+  "source_sha256": "d4c41ec398774118b8cf309ada64f4bf3b86525b03ec67edc577d205439ffefc",
+  "member_sha256": "85ed7e8ce764837100b0fe7e1bfa8ce1270ee5c9236f66ae849604ea3377b4e5",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ParticleEmitter.Color",
+      "summary": "Determines the color of all active particles over their individual\nlifetimes.\n",
+      "description": "The **Color** property determines the color of all active particles over\ntheir individual lifetimes. The color applies to the\n`Class.ParticleEmitter.Texture|Texture` when rendering and it uses the\ntexture alpha along with the emitter's\n`Class.ParticleEmitter.Transparency|Transparency`. If an emitter has a\n`Class.ParticleEmitter.LightEmission|LightEmission` value that's greater\nthan 0, darker colors make particles appear more transparent.\n\nChanging this property affects all particles emitted by the emitter, both\ncurrent and future.\n\nWhen this property uses a gradient `Datatype.ColorSequence`, a particle's\npresent color is determined by linearly interpolating on the sequence\nusing the particle's age and its total lifetime. For example, if a\nparticle spawned 2 seconds ago and has a 4 second lifetime, the color will\nbe whatever is 50% of the way through the `Datatype.ColorSequence`.\n",
+      "code_samples": [],
+      "type": "ColorSequence",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/TextButton/properties/TextButton.Text",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextButton.yaml",
+  "source_sha256": "78a835bd47cfc8726c7152d603bec802a1ad1621b295647917c3a221a1088328",
+  "member_sha256": "db791db9534306497c7db6a02c958efb8828d1f27a95b9df73b89a8b737fa411",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextButton.Text",
+      "summary": "Determines the string rendered by the `Class.TextButton`.\n",
+      "description": "This property determines the text content rendered by the\n`Class.TextButton`. The visual properties of the string rendered to the\nscreen is determined by `Class.TextButton.TextColor3|TextColor3`,\n`Class.TextButton.TextTransparency|TextTransparency`,\n`Class.TextButton.TextSize|TextSize`, `Class.TextButton.Font|Font`,\n`Class.TextButton.TextScaled|TextScaled`,\n`Class.TextButton.TextWrapped|TextWrapped`,\n`Class.TextButton.TextXAlignment|TextXAlignment` and\n`Class.TextButton.TextYAlignment|TextYAlignment`.\n\nIt is possible to render emoji such as 🔒 and other symbols which aren't\naffected by the `Class.TextButton.TextColor3|TextColor3` property. These\ncan be pasted into `Class.Script` and `Class.LocalScript` objects, as well\nas the field within the [Properties](../../../studio/properties.md)\nwindow.\n\nThis property may contain newline characters. Similarly, this property may\ncontain a tab character, but it will render as a space instead.\n",
+      "code_samples": [
+        "Fading-Banner",
+        "Emoji-in-Text"
+      ],
+      "type": "string",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Text",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiButton"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

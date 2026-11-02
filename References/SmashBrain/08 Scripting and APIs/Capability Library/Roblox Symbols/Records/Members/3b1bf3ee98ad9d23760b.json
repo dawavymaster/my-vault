@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/AudioGate/properties/AudioGate.Threshold",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioGate.yaml",
+  "source_sha256": "de134fe68892c6023e58bc6d856ede1db2106b39e8c435347a7b97de1c5d330d",
+  "member_sha256": "494eb1331531dfcbee2c3bcd5fd5744ae89e4d4aa6a9336ea9174657fdee1fdc",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AudioGate.Threshold",
+      "summary": "The gain value(s) around which the gate opens and closes.\n",
+      "description": "The gain value(s), in decibels, at which the gate will transition from\nbeing closed (i.e. muted) to being open (i.e. unmuted).\n\n`Class.AudioGate.Threshold` is a `Class.NumberRange` with a \"low\" and a\n\"high\" threshold. The gate starts out muted - when the input stream's\nvolume rises above the \"high\" threshold, the gate will unmute the audio\nstream over the course of `Class.AudioGate.Attack|Attack` seconds. If the\ninput stream's volume then dips below the \"low\" threshold, the gate will\nmute the audio stream over the course of `Class.AudioGate.Release|Release`\nseconds. The two \"low\" and \"high\" thresholds create a hysteresis region to\nprevent the gate from opening and closing very rapidly.\n\nRanges from -80 to 30, and defaults to -36 (low) and -24 (high).\n",
+      "code_samples": [],
+      "type": "NumberRange",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

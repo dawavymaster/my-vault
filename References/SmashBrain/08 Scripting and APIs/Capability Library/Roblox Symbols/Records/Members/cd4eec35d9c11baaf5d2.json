@@ -1,0 +1,67 @@
+{
+  "symbol_id": "classes/PointsService/events/PointsService.PointsAwarded",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PointsService.yaml",
+  "source_sha256": "02913d67c1d8f9a38e6c3967920ced63f1058a603369ec06343ff02951094642",
+  "member_sha256": "e43e2522fd75a271628f40589d8ad05f095a22242e0bcef0237e11d8f7e85396",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "PointsService.PointsAwarded",
+      "summary": "Fires when points have been successfully awarded to a player, while also\npassing along the updated balance of points the player has in the current\ngame and all games.\n",
+      "description": "This event fires when points have been successfully awarded to a player,\nwhile also passing along the updated balance of points the player has in\nthe current game and all games.\n\nWhen a player is awarded points successfully the below example would print\nthe userId and their new point balance. If, for example, the Roblox\naccount was awarded thirty points (and had none to begin with)\n\n> User: 1 has now earned 30 (+30) points in the current game, now making\n> their total balance\n\nwould be printed.\n",
+      "code_samples": [
+        "PointsService-PointsAwarded1",
+        "PointsService-PointsAwarded"
+      ],
+      "parameters": [
+        {
+          "name": "userId",
+          "type": "int64",
+          "default": null,
+          "summary": ""
+        },
+        {
+          "name": "pointsAwarded",
+          "type": "int",
+          "default": null,
+          "summary": ""
+        },
+        {
+          "name": "userBalanceInGame",
+          "type": "int",
+          "default": null,
+          "summary": ""
+        },
+        {
+          "name": "userTotalBalance",
+          "type": "int",
+          "default": null,
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "This function was once part of the `PointService` class used to control an\nancient achievement system since removed and deprecated. It should not be\nused in new work.\n",
+      "security": "None",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "Deprecated"
+    ],
+    "deprecation_message": "This class was once used to control an ancient achievement system since\nremoved and deprecated. It and its members should not be used in new work.\n",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "scope": "original offline lifecycle and synthetic interval models only",
+  "script_sha256": "e6a6b724817a3ec4149eb8f1397307216e28c8bc2f4abcd94507716ef3251fe3",
+  "camera": {
+    "after_older_release": "cinematic-B",
+    "after_both_release": "gameplay",
+    "after_external_replace": "new-character",
+    "stale_release_succeeded": false
+  },
+  "cleanup": {
+    "order_and_active_state": [
+      [
+        "last",
+        false
+      ],
+      [
+        "failing",
+        false
+      ],
+      [
+        "first",
+        false
+      ]
+    ],
+    "errors": [
+      {
+        "label": "fails",
+        "error_type": "RuntimeError",
+        "message": "declared synthetic cleanup fault"
+      }
+    ]
+  },
+  "deferred_destroy": {
+    "queued_callbacks_still_delivered": [
+      "queued"
+    ]
+  },
+  "spans": {
+    "unit": "declared synthetic milliseconds",
+    "inclusive_sum_ms": 22.0,
+    "exclusive_ms": {
+      "frame-work": 6.0,
+      "query": 3.0,
+      "sorting": 1.0,
+      "worker": 7.0
+    },
+    "thread_busy_ms": {
+      "main": 10.0,
+      "worker": 7.0
+    },
+    "aggregate_thread_busy_ms": 17.0,
+    "wall_union_ms": 10.0,
+    "meaning": "A union is observed span coverage, not end-to-end frame duration or GPU/device performance."
+  },
+  "limits": [
+    "No Roblox instances, signals, scheduler, camera or profiling capture executed.",
+    "All source intervals and resource names are invented.",
+    "No network clock alignment, media playback, frame-time improvement or visual quality claim."
+  ]
+}

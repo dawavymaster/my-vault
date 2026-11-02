@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/SceneAnalysisService/methods/SceneAnalysisService:GetInstanceCompositionAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SceneAnalysisService.yaml",
+  "source_sha256": "c2a115d111ca95f50b6541cd9f63f66ce690a8dd6c046157d14f017e97a26edb",
+  "member_sha256": "7d35d7d93f9f1d760c54bb703ce79c0a0a853ef65a5cf7428efe370d248957fa",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "SceneAnalysisService:GetInstanceCompositionAsync",
+      "summary": "",
+      "description": "Returns instance counts by category and class from the data model tree.\nScans descendants of Workspace, Players, Lighting, MaterialService,\nReplicatedFirst, ReplicatedStorage, ServerScriptService, ServerStorage,\nStarterGui, StarterPack, StarterPlayer, Teams, SoundService, and\nTextChatService. Each instance is classified into one of the categories\nbelow based on its class hierarchy.\n\n#### Root dictionary\n\n| Key        | Type   | Description                                       |\n| ---------- | ------ | ------------------------------------------------- |\n| `Name`     | string | Always `\"InstanceComposition\"`.                   |\n| `Size`     | number | Total instance count across all scanned services. |\n| `Children` | array  | Array of category entries.                        |\n\n#### Category entry\n\n| Key        | Type   | Description                       |\n| ---------- | ------ | --------------------------------- |\n| `Name`     | string | Category name (see table below).  |\n| `Size`     | number | Total instances in this category. |\n| `Children` | array  | Array of class entries.           |\n\n#### Class entry (leaf)\n\n| Key    | Type   | Description                                            |\n| ------ | ------ | ------------------------------------------------------ |\n| `Name` | string | The class name (e.g. `\"Part\"`, `\"Script\"`, `\"Frame\"`). |\n| `Size` | number | Number of instances of this class.                     |\n\n#### Categories\n\n| Category           | Representative Types                                                                 |\n| ------------------ | ------------------------------------------------------------------------------------ |\n| 3D Objects         | BasePart, Model, Camera                                                              |\n| Physics            | Attachment, Constraint, JointInstance, WeldConstraint, ControllerManager, SensorBase |\n| UI                 | GuiBase, BasePlayerGui, UIBase, ProximityPrompt, ClickDetector, TextChannel          |\n| Lights             | Light                                                                                |\n| PostProcessing     | PostEffect, Highlight, Atmosphere, Sky, Clouds                                       |\n| Scripts            | LuaSourceContainer, BindableEvent, RemoteEvent, RemoteFunction                       |\n| Audio              | Sound, SoundEffect, AudioPlayer, Wire, SoundGroup, AudioEmitter                      |\n| Animation          | Animator, AnimationController, Animation, KeyframeSequence, IKControl                |\n| Values             | ValueBase                                                                            |\n| Character          | CharacterAppearance, Humanoid, HumanoidDescription, BaseWrap, FaceControls           |\n| Textures           | FaceInstance, SurfaceAppearance, MaterialVariant                                     |\n| Meshes             | DataModelMesh                                                                        |\n| Particles          | ParticleEmitter, Fire, Trail, Beam, Explosion                                        |\n| Services & Storage | Player, Folder, Configuration                                                        |\n| Misc               | Tool, Backpack, Team, ForceField, PathfindingModifier, PackageLink, HapticEffect     |\n| Unclassified       | Anything not matching the above                                                      |\n\n#### Example\n\n```lua\n{\n  Name = \"InstanceComposition\",\n  Size = 12450,\n  Children = {\n    { Name = \"3D Objects\", Size = 5200, Children = {\n        { Name = \"Part\", Size = 3100 },\n        { Name = \"MeshPart\", Size = 1800 },\n        { Name = \"Model\", Size = 300 },\n    }},\n    { Name = \"11 UI and UX\SMASH UI\", Size = 2100, Children = {\n        { Name = \"Frame\", Size = 900 },\n        { Name = \"TextLabel\", Size = 700 },\n        { Name = \"UIListLayout\", Size = 500 },\n    }},\n  }\n}\n```\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "InstanceCompositionResult",
+          "summary": "A dictionary tree of instance counts grouped by category and class\nname.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

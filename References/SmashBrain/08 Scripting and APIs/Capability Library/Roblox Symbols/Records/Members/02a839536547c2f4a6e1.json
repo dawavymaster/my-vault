@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/IKControl/properties/IKControl.EndEffector",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/IKControl.yaml",
+  "source_sha256": "8f691362d0960b58e6c1b481a13d1f419ce602e40a6695236794a3d23e06a9ab",
+  "member_sha256": "076cb65cfe639160c1b58a8fc03cb46c3577af984637caebe4c980aca81486e8",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "IKControl.EndEffector",
+      "summary": "The part that you are interested in moving to reach the\n`Class.IKControl.Target|Target`. For example, the hand of your character.\nMust be a descendant of `Class.IKControl.ChainRoot|ChainRoot` and be a\n`Class.BasePart` or a `Class.Bone` in your character.\n",
+      "description": "The `Class.IKControl.EndEffector|EndEffector` describes the last part in\nthe chain of your character that you want to affect. For example, it could\nbe the hand when you want to move the whole arm to reach a point. It can\nbe a `Class.BasePart` on a character, that has a `Class.Motor6D` as its\nchild, a `Class.Motor6D` directly, a `Class.Bone`, or a\n`Class.Attachment`. The pivot of the selected\n`Class.IKControl.EndEffector|EndEffector` moves to the\n`Class.IKControl.Target|Target`, so you can use\n`Class.Attachment|Attachments` to modify which point of a `Class.BasePart`\nshould reach the `Class.IKControl.Target|Target`.\n",
+      "code_samples": [],
+      "type": "Instance",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Animation"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

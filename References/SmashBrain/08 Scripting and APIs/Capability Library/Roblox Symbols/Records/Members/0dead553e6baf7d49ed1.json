@@ -1,0 +1,52 @@
+{
+  "symbol_id": "classes/ScriptDocument/methods/ScriptDocument:GetLine",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ScriptDocument.yaml",
+  "source_sha256": "e2348a62542209186365286c08383c14d724063432e78f6bd9b78922e2a8940b",
+  "member_sha256": "8e5c4eb627708ebbccfe529b7ccc2993eb75962a33c1e0177847caa18cf5142a",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ScriptDocument:GetLine",
+      "summary": "Returns the text of the specified line. When no argument is provided,\nreturns the line of the current cursor position.\n",
+      "description": "Returns the text of the specified line. When no argument is provided,\nreturns the line of the current cursor position.\n",
+      "code_samples": [
+        "ScriptDocument-SelectionChanged-GetLine"
+      ],
+      "parameters": [
+        {
+          "name": "lineIndex",
+          "type": "int?",
+          "default": "nil",
+          "summary": "The 1-indexed line number to retrieve. Defaults to the current cursor\nline if not provided.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "string",
+          "summary": "The text content of the specified line as a string.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

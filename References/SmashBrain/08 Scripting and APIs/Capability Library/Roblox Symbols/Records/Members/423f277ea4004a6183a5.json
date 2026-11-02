@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/ClimbController/properties/ClimbController.AccelerationTime",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ClimbController.yaml",
+  "source_sha256": "967e6920ab25ddab6debd8b13f67dd831f00bfb88749ce706b8012317e432176",
+  "member_sha256": "d608e8f277a7ac1cf420d3ea184b5b80fd840419eadaf61372317ebb05444971",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ClimbController.AccelerationTime",
+      "summary": "Currently unused; reserved for future climb acceleration ramp timing.\n",
+      "description": "This property currently has **no runtime effect**. `ClimbController`\nderives target speed from the requested move velocity and\n`Class.ControllerBase.MoveSpeedFactor` and does not read\n`AccelerationTime`.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Movement",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "ControllerBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

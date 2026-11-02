@@ -1,0 +1,52 @@
+{
+  "symbol_id": "classes/BasePart/methods/BasePart:BindToCollisionSummaries",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BasePart.yaml",
+  "source_sha256": "f5d0f480c5d10d86fd1a197ce1594cc54e5f6308679975e1a28235704c4f4e1e",
+  "member_sha256": "e7fc8d870fe2381d3ac86bc46d3d9bc5368a77611b7c99ec17669355e08d2041",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "BasePart:BindToCollisionSummaries",
+      "summary": "Subscribes to detailed per-frame contact data for the collisions this part\nis involved in.\n",
+      "description": "Subscribes `callback` to the contact data that the physics engine\ngenerates for this part while detecting collisions. Once per frame, after\nthe simulation has stepped, `callback` receives an array of summaries\ndescribing every contact patch this part was involved in during that\nframe. Each summary reports where the contact occurred, which direction it\nfaced, and how fast the two parts were moving relative to each other at\nthat point.\n\nThis method is a separate mechanism from `Class.BasePart.Touched`.\n\nThrows an error if `callback` is `nil`, or if the part is not a descendant\nof `Class.Workspace`.\n\n#### Summary Fields\n\nEach entry in the array passed to `callback` is a table with the following\nkeys:\n\n<table size=\"small\">\n<thead>\n  <tr>\n    <th>Key</th>\n    <th>Type</th>\n    <th>Summary</th>\n  </tr>\n</thead>\n<tbody>\n  <tr>\n    <td><code>Time</code></td>\n    <td><code>number</code></td>\n    <td>Simulation time, in seconds, of the physics substep that produced this summary.</td>\n  </tr>\n  <tr>\n    <td><code>Part0</code></td>\n    <td><code>Class.BasePart</code></td>\n    <td>The subscribed part.</td>\n  </tr>\n  <tr>\n    <td><code>Part1</code></td>\n    <td><code>Class.BasePart</code></td>\n    <td>The other part in the pair, which may be <code>Class.Terrain</code>.</td>\n  </tr>\n  <tr>\n    <td><code>Point</code></td>\n    <td><code>Datatype.Vector3</code></td>\n    <td>Contact point in world space, averaged across the points in the patch.</td>\n  </tr>\n  <tr>\n    <td><code>Normal</code></td>\n    <td><code>Datatype.Vector3</code></td>\n    <td>Unit contact normal for the patch, oriented relative to the subscribed part.</td>\n  </tr>\n  <tr>\n    <td><code>RelativeVelocity</code></td>\n    <td><code>Datatype.Vector3</code></td>\n    <td>Velocity of <code>Part1</code> relative to <code>Part0</code> at the contact point.</td>\n  </tr>\n  <tr>\n    <td><code>Area</code></td>\n    <td><code>number</code></td>\n    <td>Estimated area of the contact patch, in square studs. <code>0</code> for a patch of fewer than three points, such as an edge or corner contact.</td>\n  </tr>\n</tbody>\n</table>\n\n`Normal` is oriented relative to the subscribed part rather than to\nwhichever part the engine happened to list first, so if both parts of a\npair are subscribed, each subscription receives its own summary with\nitself as `Part0` and the normal flipped to match.\n\n`RelativeVelocity` is the velocity of `Part1` relative to `Part0`, so the\nmagnitude of its projection onto `Normal` is the speed at which the two\nparts are approaching or separating head-on, and the component tangential\nto `Normal` describes sliding and glancing contact.\n\n#### Reporting Behavior\n\n- Contact recording is enabled only while at least one subscription exists\n  anywhere in the `Class.Workspace`, and the cost of it scales with the\n  number of subscribed parts rather than with the total number of\n  collisions in the scene.\n- Contacts between multiple sleeping parts do not produce summaries.\n- Contacts from Parts with `Class.BasePart.CanCollide` set to `false` do\n  not produce summaries.\n- Physics may run several substeps per frame, so a pair that stays in\n  contact across several of them produces up to one summary per patch per\n  substep, all delivered in the same invocation of `callback`. Use `Time`\n  to order them.\n- Non-convex collision geometry produces one summary per pair of touching\n  convex hulls, and contact with `Class.Terrain` is split further by\n  contact normal, so either can yield several summaries for the same pair\n  within one substep.\n- Nothing is replicated. Each client generates summaries for the\n  collisions it owns. See\n  [network ownership](../../../physics/network-ownership.md).\n- Destroying the part disconnects its subscriptions.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "callback",
+          "type": "Function",
+          "default": null,
+          "summary": "Invoked with an array of summary tables, at most once per frame, if\nthe part was involved in a collision.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "RBXScriptConnection",
+          "summary": "A `Datatype.RBXScriptConnection` that ends the subscription when\ndisconnected.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

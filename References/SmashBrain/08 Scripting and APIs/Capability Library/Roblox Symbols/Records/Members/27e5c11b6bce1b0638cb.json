@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/Animator/properties/Animator.EvaluationThrottled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Animator.yaml",
+  "source_sha256": "50007c07a12924dde194fcb57afdf95db1fab19d414b32b1e4c14338dfe6e46b",
+  "member_sha256": "db5e45dbf184bf3c002a167ce87683d8a212415f25cce5f91597781207bbf67f",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Animator.EvaluationThrottled",
+      "summary": "Indicates whether animation evaluation was throttled (skipped) this frame\nfor this `Class.Animator`.\n",
+      "description": "A read-only property that indicates whether animation evaluation was\nthrottled (skipped) on this frame. When `true`, the `Class.Animator`\nreused the pose from the previous frame instead of evaluating fresh\nanimation data.\n\nThis property is useful when layering procedural animation on top of\n`Class.AnimationConstraint.Transform|Transform` — if evaluation was\nthrottled, applying procedural offsets would fight the stale pose and\nshould be skipped:\n",
+      "code_samples": [
+        "Animator-EvaluationThrottled"
+      ],
+      "type": "boolean",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "Safe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Animation"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

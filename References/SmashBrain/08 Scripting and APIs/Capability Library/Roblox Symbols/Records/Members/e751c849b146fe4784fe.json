@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/Humanoid/properties/Humanoid.WalkSpeed",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "68ac4660254074fd11cdd75692105e33a937de45795616916baf3b596665cf00",
+  "source_ordinals": [
+    34
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Humanoid.WalkSpeed",
+      "summary": "Describes the humanoid's maximum movement speed in studs per second.\n",
+      "description": "This property describes how quickly the `Class.Humanoid` is able to walk,\nin studs per second. It defaults to the value of\n`Class.StarterPlayer.CharacterWalkSpeed` (`16`), meaning a player\ncharacter can move 16 studs in any direction each second.\n\n#### Notes\n\n- When controlled on a mobile device or a gamepad, a humanoid can walk\n  slower than its `Class.Humanoid.WalkSpeed|WalkSpeed` if the controlling\n  thumbstick is moved just a gradual degree from center.\n- You can freeze a humanoid in place by setting\n  `Class.Humanoid.WalkSpeed|WalkSpeed` to `0`, effectively preventing the\n  controlling player from moving it through the default movement\n  mechanisms. Note, however, that `Class.Humanoid.WalkSpeed|WalkSpeed` is\n  a client‑replicated property which can be modified locally, so it should\n  **not** be used as a security mechanism or as the sole method for\n  preventing humanoid movement.\n- The default animation script scales a humanoid's movement animations\n  based on how fast it is moving relative to the default speed of 16\n  studs/second.\n- The speed at which the `Class.Humanoid` is currently walking can be\n  obtained using the `Class.Humanoid.Running|Running` event.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Game",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarBehavior"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

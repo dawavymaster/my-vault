@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/CylindricalConstraint/properties/CylindricalConstraint.AngularActuatorType",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/CylindricalConstraint.yaml",
+  "source_sha256": "3ec78c8c985476f1e87848f058574cf5a7b58f9eeec6ccf4713834ad15096f10",
+  "member_sha256": "a5f0aa81eb30d7e8c8f9cf0350be09330a59b2ecad2d90e51fe4d8a17ae3559f",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "CylindricalConstraint.AngularActuatorType",
+      "summary": "Type of angular actuator.\n",
+      "description": "If a cylindrical's\n`Class.CylindricalConstraint.AngularActuatorType|AngularActuatorType` is\nset to `Enum.ActuatorType|Motor`, it attempts to rotate the attachments\nwith the goal of reaching its\n`Class.CylindricalConstraint.AngularVelocity|AngularVelocity`. You can\nfurther control this rotation through both\n`Class.CylindricalConstraint.MotorMaxAngularAcceleration|MotorMaxAngularAcceleration`\nand `Class.CylindricalConstraint.MotorMaxTorque|MotorMaxTorque`.\n\nIf a cylindrical's\n`Class.CylindricalConstraint.AngularActuatorType|AngularActuatorType` is\nset to `Enum.ActuatorType|Servo`, it attempts to rotate to an angle\nspecified by `Class.CylindricalConstraint.TargetAngle|TargetAngle`. This\nrotation is controlled by\n`Class.CylindricalConstraint.AngularSpeed|AngularSpeed`,\n`Class.CylindricalConstraint.AngularResponsiveness|AngularResponsiveness`,\nand `Class.CylindricalConstraint.ServoMaxTorque|ServoMaxTorque`.\n",
+      "code_samples": [],
+      "type": "ActuatorType",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Cylinder",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "SlidingBallConstraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

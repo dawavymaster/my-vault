@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/BasePart/properties/BasePart.CFrame",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BasePart.yaml",
+  "source_sha256": "f5d0f480c5d10d86fd1a197ce1594cc54e5f6308679975e1a28235704c4f4e1e",
+  "member_sha256": "780b7763432c5916ea2525047a3fd3c15aa704ce2c8f43485d35691e67110d31",
+  "source_ordinals": [
+    22
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BasePart.CFrame",
+      "summary": "Determines the position and orientation of the `Class.BasePart` in the\nworld.\n",
+      "description": "The `CFrame` property determines both the position and orientation of the\n`Class.BasePart` in the world. It acts as an arbitrary reference location\non the geometry, but `Class.BasePart.ExtentsCFrame|ExtentsCFrame`\nrepresents the actual `Datatype.CFrame` of its physical center.\n\nWhen setting `CFrame` on a part, other joined parts are also moved\nrelative to the part, but it is recommended that you use\n`Class.PVInstance:PivotTo()` to move an entire model, such as when\nteleporting a player's character.\n\nUnlike setting `Class.BasePart.Position`, setting `CFrame` will always\nmove the part to the exact given `Datatype.CFrame`; in other words: **no\noverlap checking is done** and the physics solver will attempt to resolve\nany overlap unless both parts are `Class.BasePart.Anchored|Anchored`.\n\nFor keeping track of positions relative to a part's `Datatype.CFrame`, an\n`Class.Attachment` may be useful.\n",
+      "code_samples": [
+        "Setting-Part-CFrame"
+      ],
+      "type": "CFrame",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Transform",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

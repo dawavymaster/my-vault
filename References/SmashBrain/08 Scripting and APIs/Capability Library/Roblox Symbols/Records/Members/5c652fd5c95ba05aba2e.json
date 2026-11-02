@@ -1,0 +1,60 @@
+{
+  "symbol_id": "classes/Player/methods/Player:LoadCharacterWithHumanoidDescription",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "3556f2bd1d778a826d17a9e377f56f7963e3c6fdef84fa26118dfa2368d627eb",
+  "source_ordinals": [
+    29
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Player:LoadCharacterWithHumanoidDescription",
+      "summary": "Spawns a player character with everything equipped in the passed in\n`Class.HumanoidDescription`.\n",
+      "description": "This method spawns a player character with everything equipped in the\npassed-in `Class.HumanoidDescription`, such as body parts, colors, body\nscaling, accessories, clothing, and animations. A `nil` description raises\nan error, and a description that contains duplicate costume assets or\nduplicate body parts logs a warning before the character loads.\n\nThis method has been superseded by\n`Class.Player:LoadCharacterWithHumanoidDescriptionAsync()|LoadCharacterWithHumanoidDescriptionAsync()`,\nwhich shares the same behavior and should be used for new work.\n",
+      "code_samples": [
+        "spawn-characters-with-humanoiddescription"
+      ],
+      "parameters": [
+        {
+          "name": "humanoidDescription",
+          "type": "HumanoidDescription",
+          "default": null,
+          "summary": "A `Class.HumanoidDescription` containing traits like body\nparts/colors, body scaling, accessories, clothing, and animations that\nwill be equipped to the loaded character.\n"
+        },
+        {
+          "name": "assetTypeVerification",
+          "type": "AssetTypeVerification",
+          "default": "Default",
+          "summary": "The asset type verification mode.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Yields",
+        "Deprecated"
+      ],
+      "deprecation_message": "This method has been superseded by\n`Class.Player:LoadCharacterWithHumanoidDescriptionAsync()|LoadCharacterWithHumanoidDescriptionAsync()`.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

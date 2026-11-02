@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Trail/properties/Trail.WidthScale",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Trail.yaml",
+  "source_sha256": "ab793ac5eec5ddb20b1a08e4cdbd599e1a7d30146794c3064d2a37542ef161d9",
+  "member_sha256": "aac4b7dc02454c9c53c8b5df045c5e1001f4a772d862fac25eebb1b35ee54303",
+  "source_ordinals": [
+    17
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Trail.WidthScale",
+      "summary": "Scales the width of the trail over the course of its lifetime.\n",
+      "description": "This property is a `Datatype.NumberSequence` that scales the width of the\ntrail over the course of its lifetime. Values can range between 0 and 1,\nacting as a multiplier on the distance between the trail's attachments.\nFor example, if the trail's attachments are 2 stud's apart and the value\nof this property is 0.5, the trail's width will be 1 stud and the trail\nwill be centered between the two attachments.\n",
+      "code_samples": [],
+      "type": "NumberSequence",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Emission",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/GuiObject/properties/GuiObject.Position",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GuiObject.yaml",
+  "source_sha256": "bb493687dabcb35792764c2fc47b825ef0920c9bcf45717fb6e25ff2028d4075",
+  "member_sha256": "2677d33b95e35972fa3af9d65ee2970a6a5d5ad1ba86dc83213c0c107f597735",
+  "source_ordinals": [
+    20
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "GuiObject.Position",
+      "summary": "Determines the pixel and scalar position of the `Class.GuiObject`.\n",
+      "description": "This property determines the `Class.GuiObject` pixel and scalar position\nusing a `Datatype.UDim2`. Position is centered around the object's\n`Class.GuiObject.AnchorPoint`.\n\nThe scalar position is relative to the size of the parent GUI element, if\nany.\n\nThe pixel portions of the `Datatype.UDim2` value are the same regardless\nof the parent GUI's size. The values represent the position of the object\nin pixels. An object's actual pixel position can be read from the\n`Class.GuiBase2d.AbsolutePosition` property.\n",
+      "code_samples": [],
+      "type": "UDim2",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiBase2d"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

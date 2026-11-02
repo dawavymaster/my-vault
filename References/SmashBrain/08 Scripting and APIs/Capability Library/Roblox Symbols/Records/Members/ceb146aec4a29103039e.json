@@ -1,0 +1,60 @@
+{
+  "symbol_id": "classes/MarketplaceService/methods/MarketplaceService:GetUserSubscriptionDetailsAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MarketplaceService.yaml",
+  "source_sha256": "c90a421df354f891085850ea4e96c8d489b34276bf221578179efe0bb074b86f",
+  "member_sha256": "1bc125e816a827746030a490932e71543318d08532f26dad37901d02aee8fcbb",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "MarketplaceService:GetUserSubscriptionDetailsAsync",
+      "summary": "Returns a table that contains the details of the user's subscription for a\ngiven `subscriptionId`.\n",
+      "description": "Returns a dictionary table containing the details of the user's\nsubscription for the given `subscriptionId`. The table contains the\nfollowing keys:\n\n<table size=\"small\">\n\t<thead>\n\t  <tr>\n\t    <th>Key</th>\n\t    <th>Type</th>\n\t    <th>Description</th>\n\t  </tr>\n\t</thead>\n  <tbody>\n\t<tr>\n\t  <td><code>SubscriptionState</code></td>\n\t  <td><code>Enum.SubscriptionState</code></td>\n\t  <td>Current state of this particular subscription.</td>\n  </tr>\n\t<tr>\n\t  <td><code>NextRenewTime</code></td>\n\t  <td><code>Datatype.DateTime</code></td>\n\t  <td>\n      Renewal time for this current subscription. May be in the past if the subscription is in\n      <code>Enum.SubscriptionState.SubscribedRenewalPaymentPending|SubscribedRenewalPaymentPending</code> state. This\n      field is will be <code>nil</code> if the subscription will not renew, is <code>Enum.SubscriptionState.Expired|Expired</code>, or the user never subscribed.\n    </td>\n  </tr>\n  <tr>\n\t  <td><code>ExpireTime</code></td>\n\t  <td><code>Datatype.DateTime</code></td>\n\t  <td>\n      When this subscription expires. This field will be <code>nil</code>\n      if the subscription is not cancelled or the user never subscribed.\n    </td>\n  </tr>\n  <tr>\n\t  <td><code>ExpirationDetails</code></td>\n\t  <td><code>Library.table</code></td>\n\t  <td>\n      Table containing the details of the subscription expiration. This\n      field will be <code>nil</code> if the subscription is not in the\n      <code>Enum.SubscriptionState.Expired|Expired</code> state. If populated, the table contains a <code>ExpirationReason</code> key of type <code>Enum.SubscriptionExpirationReason</code> describing why the subscription is expired.\n    </td>\n  </tr>\n  </tbody>\n</table>\n\nNote that this method can only be called from a `Class.Script` with\n`Class.BaseScript.RunContext|RunContext` of\n`Enum.RunContext.Server|Server`. If you only need to determine the\n`IsSubscribed` status of a user, it's recommended to use\n`Class.MarketplaceService:GetUserSubscriptionStatusAsync()|GetUserSubscriptionStatusAsync`\nas it is faster and more efficient for that particular purpose.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "user",
+          "type": "Player",
+          "default": null,
+          "summary": "The `Class.Player` object whose subscription details you want to\ncheck.\n"
+        },
+        {
+          "name": "subscriptionId",
+          "type": "string",
+          "default": null,
+          "summary": "The ID of the subscription to check.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Dictionary",
+          "summary": "A dictionary containing the user's subscription details described in\nthe following table.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Monetization"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

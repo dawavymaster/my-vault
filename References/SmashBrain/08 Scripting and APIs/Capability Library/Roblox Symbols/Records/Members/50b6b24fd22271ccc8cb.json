@@ -1,0 +1,81 @@
+{
+  "symbol_id": "classes/AnalyticsService/methods/AnalyticsService:FireLogEvent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AnalyticsService.yaml",
+  "source_sha256": "6318b536d06d2e7c21550660d5c381680fdf72bf6ac76158c0eee2ef63f49123",
+  "member_sha256": "bcf4b18d1ef5398a3ed45fad13638ec6981da43644582ddbb8bcda66794d7400",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AnalyticsService:FireLogEvent",
+      "summary": "Fire a log event used to track errors and warnings experienced by players.\n",
+      "description": "This function triggers an event used to track errors and warnings\nexperienced by players. For example, it could be called to indicate when a\nfunction call fails, such as a datastore save or\n`Class.TeleportService:Teleport()`. See the example below.\n",
+      "code_samples": [
+        "analytics-event---log"
+      ],
+      "parameters": [
+        {
+          "name": "player",
+          "type": "Instance",
+          "default": null,
+          "summary": "The player who triggered the error event, `nil` if not player related.\n"
+        },
+        {
+          "name": "logLevel",
+          "type": "AnalyticsLogLevel",
+          "default": null,
+          "summary": "The specified log level (e.g. Debug, Error).\n"
+        },
+        {
+          "name": "message",
+          "type": "string",
+          "default": null,
+          "summary": "User defined message.\n"
+        },
+        {
+          "name": "debugInfo",
+          "type": "Variant",
+          "default": null,
+          "summary": "Optional. A dictionary which contains predefined keys including\n\"errorCode\" and \"stackTrace\". Both keys values are strings. stackTrace\nis a traceback of the current function call stack.\n"
+        },
+        {
+          "name": "customData",
+          "type": "Variant",
+          "default": null,
+          "summary": "Optional. User defined data, could be a string, a number or a table.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": "No return.\n"
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This method is deprecated. Do not use it for new work.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

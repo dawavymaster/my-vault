@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/StyleRule/methods/StyleRule:SetProperties",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/StyleRule.yaml",
+  "source_sha256": "d344792bdc508bb370ac1cc1aea63c47ed0886ae3871c01ccb434eb7d22b29cc",
+  "member_sha256": "f0bf0d2b9d473c907a181b10c02919a0576b415a24da2cc5ec336c03670d6c4d",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "StyleRule:SetProperties",
+      "summary": "Lets you declare and set multiple properties of the `StyleRule` at once.\n",
+      "description": "Similar to `Class.StyleRule:SetProperty()|SetProperty()` but lets you\ndeclare and set multiple properties of the `StyleRule` at once. Each\nassignment should be a valid property of the affected `Class.GuiObject` or\n`Class.UIComponent` (`Class.UICorner`, `Class.UIGradient`, etc.), and each\nassigned value should match its property's value type, for example\n`Datatype.Vector2` for `Class.GuiObject.AnchorPoint|AnchorPoint` or\n`Datatype.Color3` for `Class.GuiObject.BackgroundColor3|BackgroundColor3`.\n\nAttempts to assign invalid property names such as `\"AnchorPt\"` or\n`\"BkColor\"` will silently fail. Type mismatches such as `Datatype.CFrame`\nfor `Class.GuiObject.AnchorPoint|AnchorPoint` or `Datatype.UDim2` for\n`Class.GuiObject.BackgroundColor3|BackgroundColor3` will also fail and an\nerror will appear in the [Output](../../../studio/output.md) window.\n\nTo set/update just one property of a `StyleRule`, see\n`Class.StyleRule:SetProperty()|SetProperty()`.\n\n```lua\nlocal ReplicatedStorage = game:GetService(\"ReplicatedStorage\")\n\nlocal coreSheet = ReplicatedStorage:FindFirstChild(\"CoreSheet\")\n\n-- Get reference to style rule\nlocal frameRule = coreSheet.Frame\n\n-- Set rule properties\nframeRule:SetProperties({\n\t[\"AnchorPoint\"] = Vector2.new(0.5, 0),\n\t[\"BackgroundColor3\"] = Color3.new(1, 0, 0.25)\n})\n```\n\nNote that you can assign **tokens** as property values through the `$`\nprefix:\n\n```lua\nlocal ReplicatedStorage = game:GetService(\"ReplicatedStorage\")\n\nlocal coreSheet = ReplicatedStorage:FindFirstChild(\"CoreSheet\")\nlocal tokensSheet = ReplicatedStorage:FindFirstChild(\"Tokens\")\n\n-- Set tokens (attributes) on tokens sheet\ntokensSheet:SetAttribute(\"TopCenterAnchor\", Vector2.new(0.5, 0))\ntokensSheet:SetAttribute(\"MainBackgroundColor\", Color3.new(0.2, 0.2, 0.3))\n\n-- Get reference to style rule\nlocal frameRule = coreSheet.Frame\n\n-- Set rule properties\nframeRule:SetProperties({\n\t[\"AnchorPoint\"] = \"$TopCenterAnchor\",\n\t[\"BackgroundColor3\"] = \"$MainBackgroundColor\"\n})\n```\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "styleProperties",
+          "type": "Dictionary",
+          "default": null,
+          "summary": "Dictionary of key-value pairs defining the properties to set.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "StyleBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

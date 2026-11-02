@@ -1,0 +1,62 @@
+{
+  "symbol_id": "classes/AvatarEditorService/methods/AvatarEditorService:GetRecommendedAssetsAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AvatarEditorService.yaml",
+  "source_sha256": "16c9a7d3db295aee1822953bee2d5d516a2cb42e7c6e65e697c0fdbd72913064",
+  "member_sha256": "096ace6ffd963be5099257563dbf49c947bb888c608889ebdceeba9be0361db7",
+  "source_ordinals": [
+    22
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AvatarEditorService:GetRecommendedAssetsAsync",
+      "summary": "Returns a list of recommended assets based on a given `Enum.AssetType` and\nasset ID.\n",
+      "description": "Returns a list of recommended assets based on a given `Enum.AssetType` and\nasset ID. Use this to gather a list of similar assets to the asset\nprovided. Take a look at the code sample below for more information on\npossible usages for this function.\n\nData is in the format:\n\n```lua\n[\n    {\n      \"Item\": {\n        \"AssetId\": 0,\n        \"Name\": \"string\",\n        \"Price\": 0,\n        \"PremiumPrice\": 0\n      },\n      \"Creator\": {\n        \"CreatorId\": 0,\n        \"CreatorType\": \"string\",\n        \"Name\": \"string\"\n      },\n      \"Product\": {\n        \"Id\": 0,\n        \"PriceInRobux\": 0,\n        \"IsForSale\": true,\n        \"IsResellable\": true,\n        \"IsLimited\": true,\n        \"IsLimitedUnique\": true,\n        \"TotalPrivateSales\": 0,\n        \"OffsaleDeadline\": \"string\",\n        \"IsFree\": true\n      }\n    }\n]\n```\n",
+      "code_samples": [
+        "getting-a-hat-recommendation"
+      ],
+      "parameters": [
+        {
+          "name": "assetType",
+          "type": "AvatarAssetType",
+          "default": null,
+          "summary": "The type of asset recommendations to retrieve recommendations for.\nOnly affects the response when item based recommendations don't exist\nfor the given `contextAssetId`.\n"
+        },
+        {
+          "name": "contextAssetId",
+          "type": "int64",
+          "default": 0,
+          "summary": "The ID of an asset with a type matching the provided assetType used\nfor context when retrieving recommendations.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "A list of recommendations based on the given `Enum.AssetType`.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AssetRead"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

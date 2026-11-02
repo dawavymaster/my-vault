@@ -1,0 +1,56 @@
+{
+  "symbol_id": "classes/StudioTheme/methods/StudioTheme:GetColor",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/StudioTheme.yaml",
+  "source_sha256": "8caffe4c84129f3855cd3a484d18601b6faab8fc83bf18746c01df84ffda1fe7",
+  "member_sha256": "618a9fd67c52b020342696c2e2e507a22632571a3c2b69929c6bdfa06044c931",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "StudioTheme:GetColor",
+      "summary": "Returns the color corresponding to the arguments provided.\n",
+      "description": "The **GetColor()** function returns the `Datatype.Color3` corresponding to\nthe arguments provided. For instance, if you would like to get the\n`Datatype.Color3` of the Studio \"MainButton\" when it's **disabled**, you\ncan use the following code:\n\n```lua\nsettings().Studio.Theme:GetColor(Enum.StudioStyleGuideColor.MainButton, Enum.StudioStyleGuideModifier.Disabled)\n```\n\nSee the `Enum.StudioStyleGuideColor` reference for a list of Studio\nelements and `Enum.StudioStyleGuideModifier` for a list of modifiers.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "styleguideitem",
+          "type": "StudioStyleGuideColor",
+          "default": null,
+          "summary": "The element you want to get the theme color for.\n"
+        },
+        {
+          "name": "modifier",
+          "type": "StudioStyleGuideModifier",
+          "default": "Default",
+          "summary": "The modifier you want to place on the `StyleGuideColor` element.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Color3",
+          "summary": "The corresponding Color3 theme value.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

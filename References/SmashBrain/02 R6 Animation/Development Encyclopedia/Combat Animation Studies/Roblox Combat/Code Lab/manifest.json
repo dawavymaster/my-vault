@@ -1,0 +1,42 @@
+{
+  "createdUTC": "2026-10-17T23:20:28.535753+00:00",
+  "status": "offline-synthetic-numeric-tests-passed",
+  "helperCount": 2,
+  "helpers": [
+    {
+      "path": "phase_ledger.py",
+      "sha256": "701e67e1e8345dd39e8bc087d78626e8e4c4d2c5fe532f9d5d77ee884e42bd71"
+    },
+    {
+      "path": "support_witness.py",
+      "sha256": "35d928accea80c436ea2952d8a8076a56e6abc0f0ed48ef63edfe8f7c81d16b2"
+    }
+  ],
+  "unitTests": {
+    "count": 30,
+    "failures": 0,
+    "errors": 0,
+    "receipt": "test-results.json"
+  },
+  "cliTests": {
+    "count": 5,
+    "allPassed": true,
+    "receipt": "cli-results.json"
+  },
+  "examples": "Examples",
+  "documentation": "INDEX.md",
+  "localLinksChecked": 17,
+  "brokenLinks": [],
+  "testedInPython": true,
+  "nativeBlenderTested": false,
+  "nativeRobloxTested": false,
+  "visualAcceptance": false,
+  "measurementSource": "Synthetic fixture values only; no measured performer or game trace",
+  "originalityCheck": "Existing support-and-contact Blender fixed-chain experiment and phase-preserving VFX sampling code inspected; neither is a supplied-data phase ledger validator or a rigid support-local trace evaluator.",
+  "limits": [
+    "No interpolation or unseen-frame inference.",
+    "Contact states and support identity supplied by animator.",
+    "No joint hierarchy, foot orientation, penetration, ground distance, IK reach, rhythm or visual judgment.",
+    "No live-game edits, installations, or network actions."
+  ]
+}

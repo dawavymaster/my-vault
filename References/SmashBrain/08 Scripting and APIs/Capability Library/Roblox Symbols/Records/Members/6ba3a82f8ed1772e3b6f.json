@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/AudioPlayer/methods/AudioPlayer:Stop",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioPlayer.yaml",
+  "source_sha256": "7bc31f6fb728b48e6e12b02b7fb1937f497f37fb6ecb408cea723dc6d79c56dc",
+  "member_sha256": "0b28cf33ba6323f2de81b3f6bab82e7e69b2953548049ffb2f732a9878a00f6f",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AudioPlayer:Stop",
+      "summary": "Stops the `Class.AudioPlayer` wherever its\n`Class.AudioPlayer.TimePosition|TimePosition` is.\n",
+      "description": "Stops the `Class.AudioPlayer` wherever its\n`Class.AudioPlayer.TimePosition|TimePosition` is. Replicates from server\nto client. When `atTime` is provided, the action is scheduled against\n`Class.SoundService:GetMixerTime()|GetMixerTime()` for sample-accurate,\nframerate-independent timing, enabling precise beat-synchronized stops or\ntrack transitions.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "atTime",
+          "type": "double?",
+          "default": null,
+          "summary": "A specific time, based on\n`Class.SoundService.GetMixerTime|GetMixerTime`, that this\n`AudioPlayer` should stop playing at.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "int64?",
+          "summary": "If `atTime` was provided, a unique ID, which can be passed to\n`Class.AudioPlayer.Cancel|Cancel()`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

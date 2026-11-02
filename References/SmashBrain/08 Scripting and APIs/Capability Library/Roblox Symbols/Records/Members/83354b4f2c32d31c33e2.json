@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/AlignOrientation/properties/AlignOrientation.AlignType",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AlignOrientation.yaml",
+  "source_sha256": "747e15c75eaebece0f6807b983e50fac48d58e02867590bb6c17f9870d755981",
+  "member_sha256": "10d8df0a7f9a4af97fd1d35ec0a649d4ce94abf207609fdca331dc8961a1228a",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AlignOrientation.AlignType",
+      "summary": "The constraint's axis alignment type.\n",
+      "description": "Specifies the desired relationship between the primary axes of\n`Class.Constraint.Attachment0|Attachment0` and the goal. Available options\nare `Enum.AlignType|AllAxes`, `Enum.AlignType|PrimaryAxisParallel`,\n`Enum.AlignType|PrimaryAxisPerpendicular`, and\n`Enum.AlignType|PrimaryAxisLookAt`. The constraint will attempt to\nmaintain the specified relationship, as given by the `Enum.AlignType`, by\napplying torques onto the relevant axes.\n",
+      "code_samples": [],
+      "type": "AlignType",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "AlignOrientation",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

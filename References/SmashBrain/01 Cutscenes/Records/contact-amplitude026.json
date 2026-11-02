@@ -1,0 +1,92 @@
+{
+  "utc": "2026-10-26T16:36:48.871298+00:00",
+  "model": "Original planar rigid segment with a fixed hip and a selected support endpoint; two arbitrary length units. Not a Roblox rig, solver, bridge or third-party enhancer test.",
+  "question": "Does scaling a whole-leg angle automatically preserve its support endpoint?",
+  "angle_multiplier": 1.15,
+  "cases": [
+    {
+      "angle_deg": 20,
+      "exaggerated_angle_deg": 23.0,
+      "endpoint_before": [
+        0.6840402866513374,
+        -1.8793852415718169
+      ],
+      "endpoint_after_fixed_hip": [
+        0.7814622569785475,
+        -1.8410097069048807
+      ],
+      "drift_units": 0.10470779323149268,
+      "required_hip_translation": [
+        -0.09742197032721012,
+        -0.038375534666936106
+      ]
+    },
+    {
+      "angle_deg": 45,
+      "exaggerated_angle_deg": 51.74999999999999,
+      "endpoint_before": [
+        1.4142135623730951,
+        -1.4142135623730951
+      ],
+      "endpoint_after_fixed_hip": [
+        1.5706338617614897,
+        -1.2381878986196682
+      ],
+      "drift_units": 0.23548321460475588,
+      "required_hip_translation": [
+        -0.15642029938839452,
+        -0.176025663753427
+      ]
+    },
+    {
+      "angle_deg": 80,
+      "exaggerated_angle_deg": 92.0,
+      "endpoint_before": [
+        1.969615506024416,
+        -0.34729635533386083
+      ],
+      "endpoint_after_fixed_hip": [
+        1.9987816540381915,
+        0.06979899340500191
+      ],
+      "drift_units": 0.418113853070614,
+      "required_hip_translation": [
+        -0.029166148013775484,
+        -0.4170953487388627
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "name": "20-unconstrained-endpoint-moves",
+      "passed": true
+    },
+    {
+      "name": "20-compensating-translation-preserves-point",
+      "passed": true
+    },
+    {
+      "name": "45-unconstrained-endpoint-moves",
+      "passed": true
+    },
+    {
+      "name": "45-compensating-translation-preserves-point",
+      "passed": true
+    },
+    {
+      "name": "80-unconstrained-endpoint-moves",
+      "passed": true
+    },
+    {
+      "name": "80-compensating-translation-preserves-point",
+      "passed": true
+    },
+    {
+      "name": "identity-amplitude-does-not-move-endpoint",
+      "passed": true
+    }
+  ],
+  "passed": 7,
+  "total": 7,
+  "conclusion": "No. Contact preservation requires coordinated compensation or deliberate release. One compensated point does not prove balance or other constraints."
+}

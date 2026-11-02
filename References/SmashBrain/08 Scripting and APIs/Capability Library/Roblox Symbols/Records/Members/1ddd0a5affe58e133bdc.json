@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/FlagStand/properties/FlagStand.TeamColor",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/FlagStand.yaml",
+  "source_sha256": "75fd91c352f032963246d55c5ce58708ce6960291f867c5b2d37e4afa2189380",
+  "member_sha256": "5b2d0e2c7590920bc5fac298a4ad44ace2dea839b73768f0609f982d4b18f531",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "FlagStand.TeamColor",
+      "summary": "The Team that owns the `Class.FlagStand`. Corresponds with the TeamColors\nin the `Class.Teams` service.\n",
+      "description": "The Team that owns the `Class.FlagStand`. Corresponds with the TeamColors\nin the `Class.Teams` service.\n\nThe `Class.Flag` and `Class.FlagStand` objects were created to allow\ndevelopers to make 'capture the flag' style games quickly.\n",
+      "code_samples": [],
+      "type": "BrickColor",
+      "tags": [],
+      "deprecation_message": "This property was a part of the now deprecated `Class.Flag` service. It\nshould not be used in new work.\n",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "Deprecated"
+    ],
+    "deprecation_message": "The FlagStand and Flag are deprecated objects that were used to make 'capture\nthe flag' style games. Developers are advised to design their own systems\nwhich will be more flexible and reliable.\n",
+    "inherits": [
+      "Part"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

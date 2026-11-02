@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/TextChannel/methods/TextChannel:SetDirectChatRequester",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextChannel.yaml",
+  "source_sha256": "e0f6a686ba1232e37dd5d6a9bef0560d0c58ebd8627b1a3ecff2132d031a0779",
+  "member_sha256": "745a1737bb5da99b26bdda642c9cdeda1369a8942b3c9ceba29802fef40a8132",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "TextChannel:SetDirectChatRequester",
+      "summary": "Sets the `Class.TextChannel.DirectChatRequester|DirectChatRequester` for\nthe `TextChannel`. The `TextChannel` will only deliver messages to users\nthat can send direct messages to the `DirectChatRequester`.\n",
+      "description": "Sets the `Class.TextChannel.DirectChatRequester|DirectChatRequester` for\nthe `TextChannel`. This method is only available for use in server\nscripts.\n\nUse this API if you are working with `Class.TextChatService` and have a\ncustom implementation of direct chat outside of the default text channels.\n\nWhen called on a `TextChannel` that is parented to `TextChatService` and\nhas no existing `TextSources`, `SetDirectChatRequester` adds the requested\nusers as a `TextSource` and set the `DirectChatRequester` property for the\nchannel.\n\nWhen `DirectChatRequester` is set, only messages between users that can\ndirect chat with the `DirectChatRequester` are delivered.\n",
+      "code_samples": [
+        "TextChannel-SetDirectChatRequester"
+      ],
+      "parameters": [
+        {
+          "name": "requester",
+          "type": "Player",
+          "default": null,
+          "summary": "The `Class.Player` whose direct-message permissions gate the channel;\nonly users who can send direct messages to this player are delivered\nmessages on the channel.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

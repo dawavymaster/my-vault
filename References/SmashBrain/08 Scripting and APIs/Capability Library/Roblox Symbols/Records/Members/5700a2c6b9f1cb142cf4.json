@@ -1,0 +1,37 @@
+{
+  "symbol_id": "classes/Tool/events/Tool.Deactivated",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Tool.yaml",
+  "source_sha256": "bc4b46bc647727b287b890a88a59937dded4091f574ab82b3337c6f2392bd3e0",
+  "member_sha256": "9fdfdbc25987e08333c082780a07c62baf51df01e668bfce245233e0b79b0874",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Tool.Deactivated",
+      "summary": "Fires when the player releases their click while the tool is equipped and\nactivated.\n",
+      "description": "This event fires when the player releases their click while the\n`Class.Tool` is equipped and activated. It is typically used to perform an\naction when the player stops using a tool.\n\nThe below code, when placed in a `Class.LocalScript`, creates a tool in\nthe local player's `Class.Backpack` and prints \"Tool deactivated\" when the\nplayer releases their click while the tool is equipped and activated.\n",
+      "code_samples": [
+        "Tool-Deactivated"
+      ],
+      "parameters": [],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "BackpackItem"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

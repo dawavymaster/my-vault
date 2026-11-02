@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Player/properties/Player.ReplicationFocus",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "dad50b4427cff6220df582360b5f80d18ca05f92a4d16ebaebea4bf6b7d29638",
+  "source_ordinals": [
+    31
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Player.ReplicationFocus",
+      "summary": "Sets the part to focus replication around.\n",
+      "description": "This property sets the part to focus replication around a player.\nDifferent Roblox systems that communicate over the network (such as\nphysics, streaming, etc.) replicate at different rates depending on how\nclose objects are to the replication focus.\n\nWhen this property is `nil`, it reverts to its default behavior which is\nto treat the local player's character's\n`Class.Model.PrimaryPart|PrimaryPart` as the replication focus.\n\nThis property should only be set on the server with a `Class.Script`, not\na `Class.LocalScript`. Note that this property does not change or update\nnetwork ownership of parts.\n",
+      "code_samples": [],
+      "type": "Instance",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/DragDetector/properties/DragDetector.RunLocally",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DragDetector.yaml",
+  "source_sha256": "92e6c2d5dbaadfdfd750fa1a420fee657804cccc39d4c2a7c1543f0126eb133a",
+  "member_sha256": "da4cef027e45d0038e89afb49573bbed6b7085a31d78645c7b1e7db4c73e07e8",
+  "source_ordinals": [
+    20
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "DragDetector.RunLocally",
+      "summary": "Whether user input on a `Class.DragDetector` replicates to the server or\nremains local to the specific client.\n",
+      "description": "If false (default), the client sends replicated signals\n(`Class.DragDetector.DragStart|DragStart`,\n`Class.DragDetector.DragContinue|DragContinue`,\n`Class.DragDetector.DragEnd|DragEnd`) to the server which processes cursor\nrays, makes changes to the data model, and replicates them onwards to\nclients.\n\nIf true, the client processes those signals itself and does not replicate\nthem to the server. Client `Class.LocalScript|LocalScripts` may be used to\nrespond to these events and `Class.RemoteEvent|RemoteEvents` may be used\nto send any resulting changes that should be replicated to the server.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics",
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "ClickDetector"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

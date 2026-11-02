@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Decal/properties/Decal.MetalnessMapContent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Decal.yaml",
+  "source_sha256": "5a931ba7e9613256f6422df3e36e6de5643f7a13ac3312fa6a70a84b32c0f3aa",
+  "member_sha256": "f4dd30c60dc27a9c7a8c4a6dabc13e482a85f860a7ae8abb9ada3fc1eb36bddc",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Decal.MetalnessMapContent",
+      "summary": "`Datatype.Content` object that determines the metalness map of the\nsurface.\n",
+      "description": "This property takes a `Datatype.Content` object that determines the\nmetalness map applied to the surface. A metalness map controls how\nmetallic the surface appears at each point, blending between a dielectric\n(non-metal) and a metallic response to light. It defaults to an empty\ncontent, in which case no metalness map is applied.\n\nAssigning a normal, roughness, or metalness map makes the `Class.Decal` a\nphysically based rendering (PBR) surface.\n",
+      "code_samples": [],
+      "type": "Content",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "PluginSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "FaceInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

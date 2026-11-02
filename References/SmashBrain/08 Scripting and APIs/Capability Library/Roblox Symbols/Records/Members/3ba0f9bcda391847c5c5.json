@@ -1,0 +1,55 @@
+{
+  "symbol_id": "classes/PlayerViewService/methods/PlayerViewService:GetDeviceCameraCFrame",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PlayerViewService.yaml",
+  "source_sha256": "5c0c45481437f85f1e633faaf339911a3614d12170b4fb5fc2fbcfaede18352f",
+  "member_sha256": "f534839e55822c1fb7481a20b3ad6d19dc0f08243f675ce1f0607304b45b3ad3",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "PlayerViewService:GetDeviceCameraCFrame",
+      "summary": "Returns a world space `Datatype.CFrame` looking at the player's character.\n",
+      "description": "Returns a world space `Datatype.CFrame` looking at the player's character,\nsuch that setting the current camera's `Datatype.CFrame` will view that\ncharacter from the perspective of their device.\n\nThis method leverages the device's camera and it only functions on mobile\ndevices. If no information is available, for example the user is not on a\nmobile device or they don't have their camera turned on, this method\nreturns a `Datatype.CFrame.identity`.\n",
+      "code_samples": [
+        "PlayerViewService-GetDeviceCameraCFrame"
+      ],
+      "parameters": [
+        {
+          "name": "player",
+          "type": "Player",
+          "default": "nil",
+          "summary": "The player for which to get the device camera `Datatype.CFrame`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "CFrame",
+          "summary": "The world space `Datatype.CFrame` looking at the player's character,\nor a `Datatype.CFrame.identity` (see description).\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "SensitiveInput"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

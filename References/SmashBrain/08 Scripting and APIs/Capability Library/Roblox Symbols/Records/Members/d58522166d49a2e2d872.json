@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/ScriptEditorService/events/ScriptEditorService.TextDocumentDidClose",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ScriptEditorService.yaml",
+  "source_sha256": "4e75d7381c94ecd73d41a2ae65055f13daaecf982b30b0c926b193248363f55e",
+  "member_sha256": "35b08efb11dc6af9dc00695fb41e3ad3f0f813ed7f32ee9f4cff150ab885df7a",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "ScriptEditorService.TextDocumentDidClose",
+      "summary": "Fires just before a `Class.ScriptDocument` object is destroyed, which\nhappens right after the script editor closes.\n",
+      "description": "Fires just before a `Class.ScriptDocument` object is destroyed, which\nhappens right after the script editor closes. After this event fires, the\n`Class.ScriptDocument` enters a \"Closed\" state, and trying to call its\nmethods throws an error. `Class.ScriptDocument` objects aren't reusable,\neven if the script editor reopens the same script.\n",
+      "code_samples": [
+        "ScriptEditorService-TextDocumentDidClose"
+      ],
+      "parameters": [
+        {
+          "name": "oldDocument",
+          "type": "ScriptDocument",
+          "default": null,
+          "summary": "The `Class.ScriptDocument` that is about to be destroyed.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

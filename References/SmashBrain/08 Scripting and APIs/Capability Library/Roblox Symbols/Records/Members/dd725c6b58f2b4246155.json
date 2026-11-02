@@ -1,0 +1,52 @@
+{
+  "symbol_id": "classes/HeapProfilerService/methods/HeapProfilerService:ClientRequestDataAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/HeapProfilerService.yaml",
+  "source_sha256": "f0a20ac2ecc4402408fd4efc51b4dc16ef0639ce4a5a666650d965b91247c254",
+  "member_sha256": "03f71b59b4f73723a4b38a3187afbe147219a7fe5c07f7650b5ca3e2cf11eece",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "HeapProfilerService:ClientRequestDataAsync",
+      "summary": "Yields until the Luau heap profile of the specified player's client is\navailable, then returns it as a JSON string.\n",
+      "description": "Requests a Luau heap profile from the client belonging to `player`. When\ncalled on that client itself, the profile is generated locally and\nreturned immediately. When called from the server, a request is sent to\nthe client and this function yields until the compressed profile is\nreplicated back through `Class.HeapProfilerService.OnNewData`,\ndecompressed, and returned. If the client does not respond within 10\nseconds, the request fails.\n\nThe returned string is JSON containing a `Report` section (heap memory\nbroken down by value type, memory category, and userdata class, plus an\naggregated size graph) and a `Refs` section (unique and unparented\ninstance references).\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "player",
+          "type": "Player",
+          "default": null,
+          "summary": "The `Class.Player` whose client Luau heap should be profiled.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "string",
+          "summary": "A JSON-encoded string containing the client's Luau heap profile.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

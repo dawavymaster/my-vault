@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/UserInputService/properties/UserInputService.MouseDeltaSensitivity",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UserInputService.yaml",
+  "source_sha256": "f0485ef80d6f5b5201b64a2d38a4c9e02a012a26a219068a0569c7b42bf81895",
+  "member_sha256": "1ec339f32131b0453c4a64ace9b93f6844fb8c400a674c8e02de05e298846499",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UserInputService.MouseDeltaSensitivity",
+      "summary": "Scales the delta (change) output of the user's `Class.Mouse`.\n",
+      "description": "This property determines the sensitivity of the user's `Class.Mouse`. It\ncan be used to adjust the sensitivity of events tracking mouse movement,\nsuch as `Class.UserInputService:GetMouseDelta()|GetMouseDelta()`.\n\nThis property does not affect the movement of the mouse icon, nor the\ncamera sensitivity that the user has selected for their client.\n\nThis property has a maximum value of `10` and a minimum value of `0`. When\nsensitivity is `0`, events that track the mouse's movement will still fire\nbut all parameters and properties indicating the change in mouse position\nwill return `0`.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": false
+      },
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

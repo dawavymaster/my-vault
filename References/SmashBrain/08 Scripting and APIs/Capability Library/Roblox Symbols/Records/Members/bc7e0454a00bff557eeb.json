@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Trail/properties/Trail.LightEmission",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Trail.yaml",
+  "source_sha256": "ab793ac5eec5ddb20b1a08e4cdbd599e1a7d30146794c3064d2a37542ef161d9",
+  "member_sha256": "e234a2ac89bbfe034855f5d31ab9341cfcd305bed550d3d04588bffae85a8dde",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Trail.LightEmission",
+      "summary": "Determines to what degree the colors of the trail are blended with the\ncolors behind it.\n",
+      "description": "Determines to what degree the colors of the trail are blended with the\ncolors behind it. It should be set in the range of 0 to 1. A value of 0\nuses normal blending modes and a value of 1 uses additive blending.\n\nThis property should not be confused with\n`Class.Trail.LightInfluence|LightInfluence` which determines how the trail\nis affected by environmental light.\n\nChanging this property immediately affects all existing and future\nsegments of the trail.\n\nThis property does **not** cause the trail to light the environment.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

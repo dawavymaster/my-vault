@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/AssetPatchSettings/properties/AssetPatchSettings.OutputPath",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AssetPatchSettings.yaml",
+  "source_sha256": "a5c2a90531154342bcf5e2113e33cc968d7f4f3ce62a0947917f04a5c61db357",
+  "member_sha256": "fe7cd42806489858975de072f4ab7cd5afa33ce7aa5c8f710bd2f5f66a75cebd",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AssetPatchSettings.OutputPath",
+      "summary": "The filesystem path where the built patch asset is cached; when empty, an\nin-memory cache is used instead.\n",
+      "description": "The output path for the local cache of the patch asset, for example\n`/path/to/content/models/DataModelPatch/DataModelPatch.rbxm`. When set,\n`Class.IncrementalPatchBuilder` writes each completed patch to this path,\ncreating any missing parent directories. Defaults to an empty string; when\nempty, no file is written and an in-memory cache is used instead.\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

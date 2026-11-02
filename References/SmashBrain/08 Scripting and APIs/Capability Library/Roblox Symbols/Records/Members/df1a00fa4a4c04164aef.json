@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/UIGridLayout/properties/UIGridLayout.FillDirectionMaxCells",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UIGridLayout.yaml",
+  "source_sha256": "d9a9cd4816984fd82bac3c05f1daff9a5034e927b9b72f6a1abda52e2a36af0e",
+  "member_sha256": "2b005fd5433e55af7066ea3f547737af3189933fc900424a37af6b1309e37cc3",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UIGridLayout.FillDirectionMaxCells",
+      "summary": "Determines the maximum number of cells that may be used in a row or column\nbefore the next one is started.\n",
+      "description": "FillDirectionMaxCells determines the number of cells in the grid that can\nbe used before continuing on the next row/column (whether this is a row or\ncolumn is dependent on `Class.UIGridStyleLayout.FillDirection`). This\nvalue must be non-negative.\n\n- If set to zero, there is no maximum number of cells that may appear in\n  one row/column except for how many can fit within the parent UI element.\n- If set to one, this creates a list similar to those created by\n  `Class.UIListLayout`.\n",
+      "code_samples": [],
+      "type": "int",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "UIGridStyleLayout"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

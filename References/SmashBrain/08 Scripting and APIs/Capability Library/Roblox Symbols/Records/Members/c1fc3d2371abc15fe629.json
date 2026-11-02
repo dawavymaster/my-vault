@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/StyleRule/properties/StyleRule.Priority",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/StyleRule.yaml",
+  "source_sha256": "d344792bdc508bb370ac1cc1aea63c47ed0886ae3871c01ccb434eb7d22b29cc",
+  "member_sha256": "6a9b4dad8af0ad2b80795cd3ebeacf33acf95897a6a9fbc8d028bae1f5ae7e72",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "StyleRule.Priority",
+      "summary": "A number that determines how properties of the `StyleRule` apply relative\nto the same properties in other `StyleRules`. Higher priority values take\nprecedence over lower.\n",
+      "description": "A number that determines how properties of the `StyleRule` apply relative\nto the same properties in other `Class.StyleRule|StyleRules`. Higher\npriority values take precedence over lower. For example, if a `StyleRule`\nwith a priority of `10` has an `AnchorPoint` property of <Typography\nnoWrap>`1, 0`</Typography>, it will take precedence over lower-priority\n`Class.StyleRule|StyleRules` with `AnchorPoint` properties.\n",
+      "code_samples": [],
+      "type": "int",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "StyleBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

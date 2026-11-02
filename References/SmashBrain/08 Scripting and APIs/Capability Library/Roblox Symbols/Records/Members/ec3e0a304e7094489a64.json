@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/TextBox/methods/TextBox:ReleaseFocus",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextBox.yaml",
+  "source_sha256": "e6397a7a79a5c19b410e14132381523c7414d30522977899c982816ad457e842",
+  "member_sha256": "7a5e87ac2f011dc90142db745a06e5267e4a4545ceedc910d336302849a2fe1d",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "TextBox:ReleaseFocus",
+      "summary": "Forces the client to unfocus the TextBox.\n",
+      "description": "Forces the client to unfocus the `TextBox`. The `submitted` parameter lets\nyou override the `enterPressed` parameter in the `Class.TextBox.FocusLost`\nevent.\n",
+      "code_samples": [
+        "TextBox-ReleaseFocus1"
+      ],
+      "parameters": [
+        {
+          "name": "submitted",
+          "type": "boolean",
+          "default": false,
+          "summary": "Whether the `Class.TextBox.FocusLost` event's `enterPressed` parameter\nreports `true`, as if the player pressed Enter to submit text.\nDefaults to `false`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

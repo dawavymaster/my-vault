@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/TextChatMessage/properties/TextChatMessage.PrefixText",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextChatMessage.yaml",
+  "source_sha256": "faf376f16a815667609e3c8d8e299185555fe62866232d6656c8a396e65ed081",
+  "member_sha256": "3e5fff9f26c117485bf467944e179331a7984042be8c6a89d289754bcb4d3772",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextChatMessage.PrefixText",
+      "summary": "A prefix to add to a user's message.\n",
+      "description": "A prefix to add to a user's message. This supports Rich Text, so\ndevelopers can set custom properties for this text to support chat tags.\n\nBy default, `Class.TextChatMessage.PrefixText` is the name of the\n`Class.TextSource`, which is the `Class.Player.DisplayName` of the user\nassociated with the `Class.TextSource` via `Class.TextSource.UserId`.\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

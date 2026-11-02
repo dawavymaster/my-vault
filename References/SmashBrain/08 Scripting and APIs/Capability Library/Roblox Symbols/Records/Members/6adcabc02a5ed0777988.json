@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/Humanoid/properties/Humanoid.WalkToPoint",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "e38d7b4e81b4e42a609bfb2f213a9aada1ce0c9d1647349d22e851dcd04c8f8f",
+  "source_ordinals": [
+    36
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Humanoid.WalkToPoint",
+      "summary": "The position that a humanoid is trying to reach, after a call to\n`Class.Humanoid:MoveTo()` is made.\n",
+      "description": "`WalkToPoint` describes the 3D position in space that a humanoid is trying\nto reach, after having been prompted to do so via the\n`Class.Humanoid:MoveTo()|MoveTo()` method.\n\nIf a humanoid's `Class.Humanoid.WalkToPart|WalkToPart` is set, the goal is\nset by transforming `WalkToPoint` relative to the part's position and\nrotation. Otherwise, the humanoid will try to reach the 3D position\nspecified by `WalkToPoint` directly.\n\nNote that simply setting the value of `WalkToPoint` is not sufficient to\nmake a humanoid start moving toward a point. Call\n`Class.Humanoid:MoveTo()|MoveTo()` to initiate movement.\n",
+      "code_samples": [],
+      "type": "Vector3",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Control",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "AvatarBehavior"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

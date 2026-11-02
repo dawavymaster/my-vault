@@ -1,0 +1,31 @@
+{
+  "symbol_id": "datatypes/UDim2/math_operations/+",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/UDim2.yaml",
+  "source_sha256": "9ff6b95106a281360b35b1ac2092eabb6a19498c6ae2c759df175c726eac3273",
+  "member_sha256": "7780632a904f9214bc878d5c4581de468590603afd2baecfd5891818e8188101",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "math_operations",
+  "source_members": [
+    {
+      "name": "+",
+      "operation": "+",
+      "summary": "Produces a `Datatype.UDim2` with components that are the sum of the\nrespective components of the two `Datatype.UDim2` objects.\n",
+      "description": "Adds both the scale and offset of each axis independently: the result's X\nscale is the sum of both X scales, the result's X offset is the sum of\nboth X offsets, and likewise for Y.\n\n```lua\nlocal a = UDim2.new(0.5, 10, 0, 20)\nlocal b = UDim2.new(0.25, 5, 1, 0)\nlocal c = a + b  -- UDim2.new(0.75, 15, 1, 20)\n```\n",
+      "type_a": "UDim2",
+      "type_b": "UDim2",
+      "return_type": "UDim2",
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

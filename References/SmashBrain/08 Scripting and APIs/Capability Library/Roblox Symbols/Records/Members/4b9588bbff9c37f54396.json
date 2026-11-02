@@ -1,0 +1,31 @@
+{
+  "symbol_id": "datatypes/UDim/math_operations/-",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/UDim.yaml",
+  "source_sha256": "fd549a1e59da10cfc9759ea61bdb34a10166ff29e68f82ee5803e4ca633e08bf",
+  "member_sha256": "f22b6a94a35c5efefb1dd5814b788bd3802b0924a9dcbb023766e5115709fcce",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "math_operations",
+  "source_members": [
+    {
+      "name": "-",
+      "operation": "-",
+      "summary": "Produces a `Datatype.UDim` representing the difference between the two\n`Datatype.UDim` values.\n",
+      "description": "Produces a `Datatype.UDim` whose `Scale` is the difference of the two\noperands' scales and whose `Offset` is the difference of their offsets.\nEach component is subtracted independently:\n`UDim.new(a.Scale - b.Scale, a.Offset - b.Offset)`.\n",
+      "type_a": "UDim",
+      "type_b": "UDim",
+      "return_type": "UDim",
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

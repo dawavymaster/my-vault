@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/AvatarCreationService/events/AvatarCreationService.AvatarModerationCompleted",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AvatarCreationService.yaml",
+  "source_sha256": "8be8fc6c7812191145926b99f1b1db6f7a87ba558ee23fdfd3079287156ce863",
+  "member_sha256": "15004933a1a2ffea35b11237d337dffd33d2fbdac253046bc3388d4fe375076e",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "AvatarCreationService.AvatarModerationCompleted",
+      "summary": "Fires when an in-experience-created avatar's moderation status has been\nupdated from pending.\n",
+      "description": "Fires when an in-experience-created avatar's moderation status has been\nupdated from pending. This event provides a streamlined way to know when\nan avatar created through\n`Class.AvatarCreationService:PromptCreateAvatarAsync()|PromptCreateAvatarAsync()`\nhas completed the moderation process and is ready for use in-experience.\n\nNote that this event only fires for avatars created within the current\nexperience and will trigger when the `Enum.ModerationStatus` changes from\n`Enum.ModerationStatus.NotReviewed|NotReviewed` to any other status. The\nevent fires on the client only.\n`Class.AvatarEditorService:GetOutfitDetailsAsync|GetOutfitDetailsAsync`\ncan be used on the server to verify the current moderation status if\nneeded.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "outfitId",
+          "type": "int64",
+          "default": null,
+          "summary": "The outfit ID of the avatar that has completed moderation.\n"
+        },
+        {
+          "name": "moderationStatus",
+          "type": "ModerationStatus",
+          "default": null,
+          "summary": "The final `Enum.ModerationStatus` result after moderation completion.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "This event is deprecated. Use\n`Class.AvatarCreationService.AvatarOutfitModerationCompleted` instead; the\nreplacement event supports avatar outfits and other in-experience-created\noutfit types.\n",
+      "security": "None",
+      "capabilities": [
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

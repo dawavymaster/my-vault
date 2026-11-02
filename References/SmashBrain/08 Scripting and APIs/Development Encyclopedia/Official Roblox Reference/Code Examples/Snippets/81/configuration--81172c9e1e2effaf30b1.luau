@@ -1,0 +1,1 @@
+local damage = 10

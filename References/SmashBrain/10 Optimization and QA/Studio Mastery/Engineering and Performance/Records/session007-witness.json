@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "scope": "original offline bounded fault/interleaving models; no Roblox service calls",
+  "script_sha256": "a382bf19c7304e4fbeb2062bfc0cdb1d5faff46bd4f93c94d5084dea9b0c151d",
+  "interleavings": {
+    "schedule_count": 20,
+    "distinct_scenarios": 2,
+    "duplicate_operation_balances": [
+      10
+    ],
+    "distinct_operation_balances": [
+      30
+    ],
+    "callback_count_range": [
+      2,
+      3
+    ],
+    "max_unsafe_notice_count_for_one_award": 2,
+    "one_counterexample": {
+      "value": {
+        "balance": 10,
+        "applied": {
+          "match-1": 10
+        },
+        "unknown_future_field": {
+          "keep": true
+        },
+        "metadata": {
+          "schema": 2
+        }
+      },
+      "callbacks": 3,
+      "unsafe_external_notices": 2,
+      "schedule": [
+        "A:read",
+        "A:transform",
+        "B:read",
+        "A:commit",
+        "B:transform",
+        "B:commit"
+      ]
+    }
+  },
+  "ambiguous_write": {
+    "actual_outcome": {
+      "response": "error",
+      "actual_commit": true
+    },
+    "cached_classification": "unknown-cached-read",
+    "fresh_classification": "committed",
+    "balance_after_retry": 25
+  },
+  "queue_redelivery": {
+    "first_token": 1,
+    "second_token": 2,
+    "expired_token_remove_succeeded": false,
+    "final_balance": 5,
+    "removed": true
+  },
+  "selective_recovery": {
+    "before": {
+      "coins": 50,
+      "wins": 3,
+      "settings": {
+        "volume": 0.5
+      }
+    },
+    "bad": {
+      "coins": 0,
+      "wins": 3,
+      "settings": {
+        "volume": 0.5
+      }
+    },
+    "current": {
+      "coins": 0,
+      "wins": 4,
+      "settings": {
+        "volume": 0.7
+      },
+      "new_unlock": "hero-a"
+    },
+    "plan": {
+      "expected_current_sha256": "c6d287b64ffd29d89b2c14a7af3b425f13a3314026318e90251f79dfb62e02f1",
+      "changes": {
+        "coins": [
+          true,
+          50
+        ]
+      },
+      "conflicts": [],
+      "scope": "selected top-level local fixture fields"
+    },
+    "recovered": {
+      "coins": 50,
+      "wins": 4,
+      "settings": {
+        "volume": 0.7
+      },
+      "new_unlock": "hero-a"
+    }
+  },
+  "limits": [
+    "Finite two-writer compare-and-set model, not Roblox backend execution.",
+    "No real receipt, queue, caching, cross-key transaction, shutdown, network or performance test.",
+    "Queue timing and recovery fields are declared synthetic contracts."
+  ]
+}

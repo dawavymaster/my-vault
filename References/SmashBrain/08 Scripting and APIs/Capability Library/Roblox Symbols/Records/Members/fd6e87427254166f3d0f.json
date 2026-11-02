@@ -1,0 +1,54 @@
+{
+  "symbol_id": "classes/MarketplaceService/methods/MarketplaceService:PromptRobloxSubscriptionPurchase",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MarketplaceService.yaml",
+  "source_sha256": "c90a421df354f891085850ea4e96c8d489b34276bf221578179efe0bb074b86f",
+  "member_sha256": "159d01809b0642c3dbb35edf4fab8f6387898ad3aa9743c5bd56d1da6df5236a",
+  "source_ordinals": [
+    22
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "MarketplaceService:PromptRobloxSubscriptionPurchase",
+      "summary": "Prompts a user to purchase a Roblox Plus subscription.\n",
+      "description": "Prompts a user to purchase a Roblox Plus subscription. When the user\nsuccessfully subscribes, any experience-defined rewards for the upsell are\ngranted automatically through the engine API.\n\n#### See Also\n\n- `Class.MarketplaceService.PromptRobloxSubscriptionPurchaseFinished`\n  which fires when the Roblox Plus purchase UI closes.\n- `Class.Player.HasRobloxSubscription` which can be observed via\n  `Class.Instance:GetPropertyChangedSignal()` to detect when a user's\n  subscription status changes.\n",
+      "code_samples": [
+        "MarketplaceService-PromptRobloxSubscriptionPurchase"
+      ],
+      "parameters": [
+        {
+          "name": "user",
+          "type": "Player",
+          "default": null,
+          "summary": "The `Class.Player` to be prompted to purchase Roblox Plus.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "PromptExternalPurchase"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

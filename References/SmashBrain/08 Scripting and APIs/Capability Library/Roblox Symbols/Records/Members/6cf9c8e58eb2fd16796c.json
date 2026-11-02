@@ -1,0 +1,54 @@
+{
+  "symbol_id": "classes/ContextActionService/methods/ContextActionService:UnbindAction",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ContextActionService.yaml",
+  "source_sha256": "38278733faeb7c90400e8832a3c9533fc150b7c6d886de1ae35d80b8efe1f215",
+  "member_sha256": "4bb82f6a5e03e292a41ebffd0646a11d54fede7d03d51245ffad632151c022e8",
+  "source_ordinals": [
+    12
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ContextActionService:UnbindAction",
+      "summary": "Unbind an action from input given its name.\n",
+      "description": "UnbindAction will unbind an action by name from user inputs so that the\naction handler function will no longer be called. Call this function when\nthe context for some action is no longer applicable, such as closing a\nuser interface, exiting a car or `Class.Tool.Unequipped|unequipping` a\n`Class.Tool`. See `Class.ContextActionService:BindAction()|BindAction` for\nmore information on how bound actions operate.\n\nThis function **will not** throw an error if there is no such action bound\nwith the given string. Using\n`Class.ContextActionService:GetAllBoundActionInfo()|GetAllBoundActionInfo`\nor the Developer Console's \"Action Bindings\" tab, you can find out what\nactions are presently bound.\n",
+      "code_samples": [
+        "ContextActionService-Tool-Reload"
+      ],
+      "parameters": [
+        {
+          "name": "actionName",
+          "type": "string",
+          "default": null,
+          "summary": "The name of the action to unbind, as originally passed to BindAction.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/AudioDeviceInput/methods/AudioDeviceInput:GetConnectedWires",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioDeviceInput.yaml",
+  "source_sha256": "0e407e646a2d3111abe19e63e99f784744cfe62d81c004e9299d66bbbc9fad6e",
+  "member_sha256": "14d8b6f64d69966e7ca6d7e4876e6ff5a887e5d1bc88241e3432e7d659a41732",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AudioDeviceInput:GetConnectedWires",
+      "summary": "Returns an array of `Class.Wire|Wires` that are connected to the specified\npin.\n",
+      "description": "Returns an array of `Class.Wire|Wires` that are connected to the specified\npin. `Class.AudioDeviceInput` has one \"Output\" pin.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "pin",
+          "type": "string",
+          "default": null,
+          "summary": "An input or output pin on this instance\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "List<Wire>",
+          "summary": "An array of `Class.Wire|Wires`\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Audio",
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

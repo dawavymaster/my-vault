@@ -1,0 +1,29 @@
+{
+  "symbol_id": "datatypes/PhysicalProperties/properties/PhysicalProperties.AcousticAbsorption",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/PhysicalProperties.yaml",
+  "source_sha256": "dc07e98bc18e6d7e1e279ca32242304d30f62b4bcf4b2d09e484fa5836e51a18",
+  "member_sha256": "6ee820b1d58822bfb4064ab76e10d917ac3e8a03feac6fe71f3ad80e68f65d8d",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "PhysicalProperties.AcousticAbsorption",
+      "type": "number",
+      "summary": "A value between `0` and `1` denoting how absorbent the material is to\n`Class.AudioEmitter|AudioEmitters`.\n",
+      "description": "A value between `0` and `1` denoting how absorbent the material is to\n`Class.AudioEmitter|AudioEmitters`. When using acoustic simulation,\nsurfaces with higher absorption will result in less reverb than surfaces\nwith lower absorption.\n\nNote that this does not affect the degree to which audio transmits\n**through** surfaces; for that, see\n`Datatype.PhysicalProperties.Density|Density`.\n",
+      "default": null,
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/RunService/methods/RunService:UnbindFromRenderStep",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/RunService.yaml",
+  "source_sha256": "b522390159a1a4f16b748fd5db7c7d0d14973256d08ab3e26a4134f3d6d54adb",
+  "member_sha256": "6dfa5b0caa59db83bc921d85a87b7953334081a8a24def728a1ae21977b7cd84",
+  "source_ordinals": [
+    16
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "RunService:UnbindFromRenderStep",
+      "summary": "Unbinds a function that was bound to the render loop using\n`Class.RunService:BindToRenderStep()`.\n",
+      "description": "Given a name of a function sent to\n`Class.RunService:BindToRenderStep()|BindToRenderStep()`, this method will\nunbind the function from being called during\n`Class.RunService.PreRender|PreRender`. This is used to unbind bound\nfunctions once they are no longer needed, or when they no longer need to\nfire every step.\n\nIf there is no bound function by the given name, this method takes no\naction and continues without raising an error.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "name",
+          "type": "string",
+          "default": null,
+          "summary": "The name of the function being unbound.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

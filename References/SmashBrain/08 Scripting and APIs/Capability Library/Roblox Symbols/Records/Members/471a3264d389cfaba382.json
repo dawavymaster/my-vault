@@ -1,0 +1,71 @@
+{
+  "symbol_id": "classes/Terrain/methods/Terrain:ReplaceMaterial",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Terrain.yaml",
+  "source_sha256": "0ba0204989857705ff6955de82b2754f028903173ed42df3f1f5089db7459f77",
+  "member_sha256": "ede669865a2cc3807e0d186bf6c8c3dd2e3d7509c3d15a7a2eb8b0110f529b59",
+  "source_ordinals": [
+    19
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Terrain:ReplaceMaterial",
+      "summary": "Replaces the terrain of a material within a region with another material.\n",
+      "description": "ReplaceMaterial replaces terrain of a certain `Enum.Material` within a\n`Datatype.Region3` with another material. Essentially, it is a\nfind-and-replace operation on `Class.Terrain` materials.\n\nWhen calling this method, the `resolution` parameter must be exactly `4`.\nAdditionally, `region` must be aligned to the terrain materials grid, such\nthat the components of the region's minimum and maximum points must be\ndivisible by `4`. Use `Datatype.Region3:ExpandToGrid()` to make a region\ncompatible with this function.\n",
+      "code_samples": [
+        "terrain-replacematerial"
+      ],
+      "parameters": [
+        {
+          "name": "region",
+          "type": "Region3",
+          "default": null,
+          "summary": "The region in which the replacement operation will occur.\n"
+        },
+        {
+          "name": "resolution",
+          "type": "float",
+          "default": null,
+          "summary": "The resolution at which the replacement operation will take place; at\nthe moment this must be exactly `4`.\n"
+        },
+        {
+          "name": "sourceMaterial",
+          "type": "Material",
+          "default": null,
+          "summary": "The old material that shall be replaced.\n"
+        },
+        {
+          "name": "targetMaterial",
+          "type": "Material",
+          "default": null,
+          "summary": "The new material.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Environment"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "BasePart"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,68 @@
+{
+  "symbol_id": "classes/MemoryStoreQueue/methods/MemoryStoreQueue:ReadAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MemoryStoreQueue.yaml",
+  "source_sha256": "9eb46e630dcf207595c413ff351792d6e429426a2a49069ea68805de23b0f580",
+  "member_sha256": "ddac19275241d36783539f15e03e087ab93095cd80cac449f9cbb19b7bcba0f2",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "MemoryStoreQueue:ReadAsync",
+      "summary": "Reads one or more items from the queue.\n",
+      "description": "Reads one or more items from the queue as a single atomic operation.\n\nThis method does not automatically delete the returned items from the\nqueue but makes them invisible to other ReadAsync calls for the period of\nthe invisibility timeout. The items must be explicitly removed from the\nqueue with `Class.MemoryStoreQueue:RemoveAsync()` before the invisibility\ntimeout expires. The invisibility timeout defaults to 30 seconds unless a\ndifferent value was provided in `Class.MemoryStoreService:GetQueue()`.\n",
+      "code_samples": [
+        "using-a-memorystorequeue"
+      ],
+      "parameters": [
+        {
+          "name": "count",
+          "type": "int",
+          "default": null,
+          "summary": "Number of items to read. The maximum allowed value of this parameter\nis 100.\n"
+        },
+        {
+          "name": "allOrNothing",
+          "type": "boolean",
+          "default": false,
+          "summary": "Controls the behavior of the method in the case the queue has fewer\nthan `count` items: if set to false the method returns all available\nitems; if set to true, it returns no items. The default value is\nfalse.\n"
+        },
+        {
+          "name": "waitTimeout",
+          "type": "double",
+          "default": -1,
+          "summary": "The duration, in seconds, for which the method will wait if the\nrequired number of items is not immediately available in the queue.\nReads are attempted every two seconds during this period. This\nparameter can be set to zero to indicate no wait. If this parameter is\nnot provided or set to -1, the method will wait indefinitely.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "A tuple of two elements. The first element is an array of item values\nread from the queue. The second element is a string identifier that\nshould be passed to `Class.MemoryStoreQueue:RemoveAsync()` to\npermanently remove these items from the queue.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DataStore"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Tool/properties/Tool.CanBeDropped",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Tool.yaml",
+  "source_sha256": "bc4b46bc647727b287b890a88a59937dded4091f574ab82b3337c6f2392bd3e0",
+  "member_sha256": "c79c861c8c4bd8b0a5c15fd625f0342456d92ee3e12858a7634d7b249db3c7ec",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Tool.CanBeDropped",
+      "summary": "Controls whether the player can drop the tool.\n",
+      "description": "The CanBeDropped property controls whether the player can drop the\n`Class.Tool`.\n\nIf true, when the backspace button is pressed, the tool will be parented\nto `Class.Workspace` and removed from the player's `Class.Backpack`. If\nfalse, nothing will happen when backspace is pressed, and the tool will\nremain equipped.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "BackpackItem"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

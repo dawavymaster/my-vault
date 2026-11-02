@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/SurfaceAppearance/properties/SurfaceAppearance.AlphaMode",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SurfaceAppearance.yaml",
+  "source_sha256": "053467db3143e34239a1d8bca8c6dd2755eefc875d58685ffefa4bce9a796837",
+  "member_sha256": "252e47f3e769b6cd3182f263c26c02a253657f75c0c474e8197f5ab1d5d599c5",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "SurfaceAppearance.AlphaMode",
+      "summary": "Determines how the alpha channel of the `Class.SurfaceAppearance.ColorMap`\nis used.\n",
+      "description": "This property determines how the alpha channel of the\n`Class.SurfaceAppearance.ColorMap` is used.\n\nWhen set to `Enum.AlphaMode|Transparency` and the\n`Class.MeshPart.Transparency` is set to `0`, opaque pixels in the\n`Class.SurfaceAppearance.ColorMap|ColorMap` will render as completely\nopaque in the 3D scene. This combination works better with depth-based\neffects and occlusion.\n\nWhen set to `Enum.AlphaMode|Transparency` and the\n`Class.MeshPart.Transparency` is set to at least `0.02`, a different\nblending method is used that can better represent smooth transparency\ngradients and soft edges. This combination does not support all effects\nand occlusion may not be perfect.\n\nSee [here](../../../art/modeling/surface-appearance.md#alpha-modes) for\nmore information.\n",
+      "code_samples": [],
+      "type": "AlphaMode",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

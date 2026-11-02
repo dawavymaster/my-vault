@@ -1,0 +1,194 @@
+{
+  "reviewed_utc": "2026-10-18T00:33:26.813191+00:00",
+  "reviewer": "independent sibling r6_anime_vfx_research",
+  "scope": "Read-only conversion review: FCurve, PoseBone, Camera, and smallest own-member page AssetHandle. Pinned source declarations and selected source semantics inspected locally; no independent webpage-read claim.",
+  "status": "no-actionable-defects-found",
+  "findings": [],
+  "selected_type_checks": [
+    {
+      "identifier": "FCurve",
+      "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\05 Models and Materials\\Motion Atlas\\Blender Python API Reference\\Types\\FCurve.md",
+      "sha256": "ab4534a1d600df2ed5bf4682d2e4be28e83798f7a2b4b6c66dd6ead4de7542e7",
+      "own_properties": 17,
+      "own_functions": 7,
+      "parameters": 12,
+      "property_order_equal": true,
+      "function_order_equal": true,
+      "parameter_order_equal": true,
+      "broken_local_targets": [],
+      "missing_type_links": [],
+      "description_mismatches": [],
+      "metadata_mismatches": [],
+      "source_declarations": [
+        {
+          "path": "source/blender/makesrna/intern/rna_fcurve.cc",
+          "line": 2539,
+          "sha256": "023101a2eb1290f1dae43623c7a9a65ee42e2ed9329c3ab324c6a63c21894c31",
+          "spdx": [
+            "GPL-2.0-or-later "
+          ]
+        }
+      ],
+      "output_hash_matches_manifest": true
+    },
+    {
+      "identifier": "PoseBone",
+      "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\05 Models and Materials\\Motion Atlas\\Blender Python API Reference\\Types\\PoseBone.md",
+      "sha256": "1fa4475f8f72e001386479f47c4d13350b9b5085c140301fb650eeb33653d061",
+      "own_properties": 64,
+      "own_functions": 4,
+      "parameters": 15,
+      "property_order_equal": true,
+      "function_order_equal": true,
+      "parameter_order_equal": true,
+      "broken_local_targets": [],
+      "missing_type_links": [],
+      "description_mismatches": [],
+      "metadata_mismatches": [],
+      "source_declarations": [
+        {
+          "path": "source/blender/makesrna/intern/rna_pose.cc",
+          "line": 760,
+          "sha256": "d108367d6ae1ce22afb619d71bdec60cd09e106219e70d98b399ba5bdee6a9c2",
+          "spdx": [
+            "GPL-2.0-or-later "
+          ]
+        }
+      ],
+      "output_hash_matches_manifest": true
+    },
+    {
+      "identifier": "Camera",
+      "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\05 Models and Materials\\Motion Atlas\\Blender Python API Reference\\Types\\Camera.md",
+      "sha256": "50bb74916fe48dd731b7cee00b57e30743a04a4ada56fd38832ec171927fe584",
+      "own_properties": 53,
+      "own_functions": 1,
+      "parameters": 5,
+      "property_order_equal": true,
+      "function_order_equal": true,
+      "parameter_order_equal": true,
+      "broken_local_targets": [],
+      "missing_type_links": [],
+      "description_mismatches": [],
+      "metadata_mismatches": [],
+      "source_declarations": [
+        {
+          "path": "source/blender/makesrna/intern/rna_camera.cc",
+          "line": 644,
+          "sha256": "a6436fa8f9cd789de741fd807b376f6cffe3ea7630130a9f83d68f97915a3c2a",
+          "spdx": [
+            "GPL-2.0-or-later "
+          ]
+        }
+      ],
+      "output_hash_matches_manifest": true
+    },
+    {
+      "identifier": "AssetHandle",
+      "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\05 Models and Materials\\Motion Atlas\\Blender Python API Reference\\Types\\AssetHandle.md",
+      "sha256": "06907f5a9bed475ee78ff9199ce4edeafb05b8fc9f1006cdf498c845861d2da7",
+      "own_properties": 1,
+      "own_functions": 0,
+      "parameters": 0,
+      "property_order_equal": true,
+      "function_order_equal": true,
+      "parameter_order_equal": true,
+      "broken_local_targets": [],
+      "missing_type_links": [],
+      "description_mismatches": [],
+      "metadata_mismatches": [],
+      "source_declarations": [
+        {
+          "path": "source/blender/makesrna/intern/rna_asset.cc",
+          "line": 626,
+          "sha256": "bed072daf4519104bc599a2f4119379c6dab924eed54fe4b2467815faa3404f3",
+          "spdx": [
+            "GPL-2.0-or-later "
+          ]
+        }
+      ],
+      "output_hash_matches_manifest": true
+    }
+  ],
+  "source_checks": [
+    {
+      "type": "FCurve",
+      "path": "source/blender/makesrna/intern/rna_fcurve.cc",
+      "spdx": [
+        "GPL-2.0-or-later "
+      ],
+      "sha256_matches_acquisition": true,
+      "git_blob_matches_acquisition": true,
+      "pinned_url": "https://raw.githubusercontent.com/blender/blender/802179c51ccc68b776e7a2fad23503b961577013/source/blender/makesrna/intern/rna_fcurve.cc",
+      "literal_declaration_line": 2539
+    },
+    {
+      "type": "PoseBone",
+      "path": "source/blender/makesrna/intern/rna_pose.cc",
+      "spdx": [
+        "GPL-2.0-or-later "
+      ],
+      "sha256_matches_acquisition": true,
+      "git_blob_matches_acquisition": true,
+      "pinned_url": "https://raw.githubusercontent.com/blender/blender/802179c51ccc68b776e7a2fad23503b961577013/source/blender/makesrna/intern/rna_pose.cc",
+      "literal_declaration_line": 760
+    },
+    {
+      "type": "Camera",
+      "path": "source/blender/makesrna/intern/rna_camera.cc",
+      "spdx": [
+        "GPL-2.0-or-later "
+      ],
+      "sha256_matches_acquisition": true,
+      "git_blob_matches_acquisition": true,
+      "pinned_url": "https://raw.githubusercontent.com/blender/blender/802179c51ccc68b776e7a2fad23503b961577013/source/blender/makesrna/intern/rna_camera.cc",
+      "literal_declaration_line": 644
+    },
+    {
+      "type": "AssetHandle",
+      "path": "source/blender/makesrna/intern/rna_asset.cc",
+      "spdx": [
+        "GPL-2.0-or-later "
+      ],
+      "sha256_matches_acquisition": true,
+      "git_blob_matches_acquisition": true,
+      "pinned_url": "https://raw.githubusercontent.com/blender/blender/802179c51ccc68b776e7a2fad23503b961577013/source/blender/makesrna/intern/rna_asset.cc",
+      "literal_declaration_line": 626
+    }
+  ],
+  "snapshot_sha256": "944a576567582c8d9c3d61d8b06ee9057a8aa795f70604a65d1989c9f6c68158",
+  "builder_audit_utc": "2026-10-18T00:30:08.057180+00:00",
+  "builder_audit_passed": true,
+  "version_scope": {
+    "installed_version": "4.4.3",
+    "build_hash": "802179c51ccc",
+    "source_commit": "802179c51ccc68b776e7a2fad23503b961577013",
+    "manual_main_commit": "e5c0c74ac812dbc0b3975a00b461c0ef6d953d74",
+    "difference_disclosed_in_api_index": true
+  },
+  "license_scope": {
+    "api_conversion": "GPL-3.0-or-later",
+    "four_selected_definition_sources": "GPL-2.0-or-later headers preserved",
+    "manual_license_not_applied_to_api": true,
+    "review_limit": "Verified recorded scope, source headers and preserved provenance; not an independent legal opinion."
+  },
+  "qualitative_checks": [
+    "FCurve links Keyframe items separately from FCurveKeyframePoints collection interface; evaluate output and update wording preserved.",
+    "PoseBone matrix armature-object-space qualification and relative parent/rest-bone matrix_basis wording retained; constraint item and collection interface links distinct.",
+    "Camera lens/sensor units remain millimeters; view_frame before-object-transformation wording and four output records preserved.",
+    "AssetHandle has one genuine own pointer member, a preserved TEMPORARY, DO NOT USE warning and inherited PropertyGroup route. Small size is source-shaped, not invented filler.",
+    "Type pages explicitly state extracted metadata, not copied/read HTML. Source-version fields distinguish installed 4.4.3 from the manual development snapshot."
+  ],
+  "integration_note": "CONVERSION-REVIEW.md currently says no independent reviewer. That was true before this review; link this receipt/update that sentence when integrating review completion. This is completion metadata, not an archive-content defect.",
+  "behavior_tests": false,
+  "scene_tests": false,
+  "live_changes": false,
+  "published_html_pages_read": false,
+  "external_urls_live_verified_in_this_review": false,
+  "limits": [
+    "Only four type pages were independently compared.",
+    "Property/function/parameter order checked comprehensively for selected pages; representative API semantic wording inspected, not executed.",
+    "All emitted scalar/list metadata compared where present; builder audit separately verifies field presence for every type.",
+    "Preserved source blob hashes were checked against acquisition records; remote Git tree was not fetched again."
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/ScriptDebuggerService/methods/ScriptDebuggerService:SetExceptionBreakMode",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ScriptDebuggerService.yaml",
+  "source_sha256": "e5f331e7e5ff5311f43326b6220346a312bad423c96d8e0345c708fc823d73d5",
+  "member_sha256": "d54d55e90d75a95cfa047084377d5c161d514647b77fdd92085ca3c668b39723",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ScriptDebuggerService:SetExceptionBreakMode",
+      "summary": "Controls when the debugger pauses on exceptions.\n",
+      "description": "Sets the exception break mode on **all** `Class.DataModel|DataModels`. Use\n`Enum.DebugBreakModeType` to specify when the debugger should pause on\nexceptions.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "breakMode",
+          "type": "DebugBreakModeType",
+          "default": null,
+          "summary": "The `Enum.DebugBreakModeType` to set.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

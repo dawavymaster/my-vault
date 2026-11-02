@@ -1,0 +1,54 @@
+{
+  "symbol_id": "classes/Logger/methods/Logger:GetLogger",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Logger.yaml",
+  "source_sha256": "5d56135ad1324decf146e35b649168687fa893eba79b8339169486fd4d1beffb",
+  "member_sha256": "9dbde7e6383510ba96d29981553927c0734ab3e18b0a25529686d12e2190a850",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Logger:GetLogger",
+      "summary": "Returns a child logger with the given name, creating it if it does not\nalready exist.\n",
+      "description": "Returns the child logger with the given `name`, creating it if it does not\nalready exist. Calling this with the same name repeatedly returns the same\nlogger instance for as long as a reference to it is held. The returned\nlogger's `Class.Logger.FullPath` is this logger's full path followed by\n`.` and `name`.\n\nThis method raises an error if the name is empty, contains a `.`, or\ncontains control characters, if the resulting full path is too long, or if\nthe maximum number of live loggers has been exceeded.\n\n```lua\nlocal LogService = game:GetService(\"LogService\")\n\nlocal network = LogService:GetLogger(\"Network\")\nlocal http = network:GetLogger(\"Http\")\n\nprint(http.FullPath)  --> Network.Http\n```\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "name",
+          "type": "string",
+          "default": null,
+          "summary": "The name of the child logger. Must be non-empty, must not contain a\n`.` character, and must not contain control characters.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Logger",
+          "summary": "The child `Class.Logger` whose full path is this logger's full path\nfollowed by `.name`.\n"
+        }
+      ],
+      "tags": [
+        "CustomLuaState"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Logging"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

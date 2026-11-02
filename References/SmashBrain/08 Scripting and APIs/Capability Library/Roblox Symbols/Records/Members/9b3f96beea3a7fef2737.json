@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/Humanoid/properties/Humanoid.NameOcclusion",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "b67a2b040fdbe817328ea6eaa4d2cdba37e17498955c95e79ea9b1fff23b8a78",
+  "source_ordinals": [
+    23
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Humanoid.NameOcclusion",
+      "summary": "Controls whether a humanoid's name and health bar can be seen behind walls\nor other objects.\n",
+      "description": "Controls whether a humanoid's name and health bar can be seen behind walls\nor other objects. This property is a `Enum.NameOcclusion` value and can be\nconfigured to occlude all names, enemy names, or disable occlusion\nentirely.\n\nIn cases where the `Class.Players.LocalPlayer|LocalPlayer` has no\n`Class.Humanoid` associated with it, this property instead applies to the\nsubject `Class.Humanoid`.\n\nSee\n[Character Name/Health Display](../../../characters/name-health-display.md)\nfor an in-depth guide on controlling the appearance of character names and\nhealth bars.\n",
+      "code_samples": [
+        "occlude-player-names"
+      ],
+      "type": "NameOcclusion",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

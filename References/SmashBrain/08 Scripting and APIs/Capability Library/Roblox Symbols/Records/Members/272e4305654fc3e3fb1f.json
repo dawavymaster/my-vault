@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/PhysicsService/methods/PhysicsService:UnregisterCollisionGroup",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PhysicsService.yaml",
+  "source_sha256": "b33b07b5136d3a764072c679a39892208ae24de27cbf9d5493aa78cde30c3a8b",
+  "member_sha256": "7d925e15c43002bf52a5e97bd0d9e3009c519cb88a33e49142dc2f372e4a8456",
+  "source_ordinals": [
+    14
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "PhysicsService:UnregisterCollisionGroup",
+      "summary": "Unregisters the collision group for the given name.\n",
+      "description": "Unregisters the collision group for the given name, with the following\nbehaviors:\n\n- If an invalid name is provided, the method will not do anything.\n- If the reserved name `\"Default\"` is provided **or** if the method is\n  called from a client, it will throw an error.\n- If there are any parts in the collision group when it is removed, those\n  parts will still maintain the same collision group name. The physical\n  behavior of parts in a removed group is undefined, so it's recommended\n  to move any parts in a removed group to another group, such as the\n  `\"Default\"` group.\n\nNote that this method has a slight performance overhead based on the\nnumber of `Class.BasePart|BaseParts` in the workspace, so it's recommended\nthat you register all collision groups at edit time through the Studio\n[editor](../../../workspace/collisions.md#collision-groups) and call this\nmethod as infrequently as possible.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "name",
+          "type": "string",
+          "default": null,
+          "summary": "The name of the collision group to unregister.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "This method has been superseded by\n`Class.WorldRoot:UnregisterCollisionGroup()` which should be used for all\nnew work.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "This service has been deprecated in favor of per-world collision group\nconfiguration through `Class.WorldRoot` which should be used for collision\ngroup management. Existing `Class.PhysicsService` calls will forward to\n`Class.Workspace`.\n",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

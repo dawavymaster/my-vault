@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/RenderSettings/properties/RenderSettings.FrameRateManager",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/RenderSettings.yaml",
+  "source_sha256": "8de06beddb9c448dba03d2edeea1d2bcc86f4517e53437b190382c0c87f434ae",
+  "member_sha256": "c35d69ebbdc45300f0822ff8ad1346b129243c3f864a1c95dc3f9c326e776b23",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "RenderSettings.FrameRateManager",
+      "summary": "Specifies the behavior of the framerate manager.\n",
+      "description": "Determines how the framerate manager (FRM) manages rendering quality using\na `Enum.FramerateManagerMode` value. When set to\n`Enum.FramerateManagerMode.Automatic`, the engine decides whether to\nenable FRM quality adjustment based on context (typically enabled during\ngameplay). When set to `Enum.FramerateManagerMode.On`, the FRM is always\nactive. When set to `Enum.FramerateManagerMode.Off`, the FRM does not\nadjust quality and block culling is forced to the lowest-quality distance\nsetting. Defaults to `Enum.FramerateManagerMode.Automatic`.\n",
+      "code_samples": [],
+      "type": "FramerateManagerMode",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "PluginSecurity",
+        "write": "PluginSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "General",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

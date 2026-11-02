@@ -1,0 +1,70 @@
+{
+  "symbol_id": "classes/GenerationService/methods/GenerationService:GenerateModelAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GenerationService.yaml",
+  "source_sha256": "10f63f13a058ad247096040966afe5c3bec5db982031f8e8fc707fe0621668ee",
+  "member_sha256": "3a3afe8d5e999dde8d6d1af22dcaedaa474b2e78850785a5094793fab1638ce6",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "GenerationService:GenerateModelAsync",
+      "summary": "Enables generation of multi-mesh geometries according to provided `inputs`\nand a `schema`.\n",
+      "description": "Enables generation of multi-mesh geometries according to provided `inputs`\nand a `schema`.\n\nProvide creative direction through `inputs`: a `TextPrompt`, an `Image` to\ncondition on visually, or both. Control the output structure through\n`schema`, supplying either a built-in `PredefinedSchema` or a custom\n`SchemaDefinition` that names the parts to produce.\n\nThis method throws an error during the generation process for issues like\nprompt rejection, generation timeouts, `schema` mismatches, or backend\nservice errors. It's recommended to wrap it in a\n`Global.LuaGlobals.pcall()` to catch such errors.\n\nSee [this guide](../../../parts/model-generation.md) for more detailed\nexamples including usage of a `Behaviors` module to connect functional\nbehaviors to generated models.\n",
+      "code_samples": [
+        "GenerationService-Basic-Car5",
+        "GenerationService-Custom-Schema",
+        "GenerationService-Image-Conditioning"
+      ],
+      "parameters": [
+        {
+          "name": "inputs",
+          "type": "Dictionary",
+          "default": null,
+          "summary": "A table representing conditioning inputs with the following keys:\n\n- `TextPrompt` — String description of the object to generate.\n  Required unless an `Image` is provided; you must supply at least one\n  of `TextPrompt` or `Image`.\n- `Image` — Optional `Datatype.Content` referencing an image asset\n  (for example, the result of `Datatype.Content.fromAssetId()`) used\n  to visually condition the generation. Supply it together with or\n  instead of `TextPrompt`.\n- `Size` — Optional `Datatype.Vector3` describing the object size to\n  generate. This is only approximate; scale the model extents\n  post‑generation if you need a specific size.\n- `MaxTriangles` — Optional integer describing the maximum number of\n  triangles that the returned model will contain. Lower values result\n  in more faceted and low-poly generations.\n- `GenerateTextures` — `true` (default) textures the resulting\n  generation, while `false` will not generate textures.\n"
+        },
+        {
+          "name": "schema",
+          "type": "Dictionary",
+          "default": null,
+          "summary": "Table representing the generation schema. Provide exactly one of the\nfollowing keys:\n\n- `PredefinedSchema` — String selecting a built-in schema. Current\n  valid options are `Car5` for a basic vehicle chassis consisting of\n  five `Class.Model|Models`, or `Body1` which results in a single mesh\n  output.\n- `SchemaDefinition` — Table describing a custom multi-part structure.\n  It contains a `Groups` array of part-name strings (one entry per\n  desired part); the returned `Class.Model` is organized to match the\n  named groups. Use this instead of `PredefinedSchema` when you need a\n  structure the predefined schemas don't cover.\n"
+        },
+        {
+          "name": "options",
+          "type": "Dictionary?",
+          "default": null,
+          "summary": "Currently not used; reserved for future customization options.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "Tuple with the following elements:\n\n- A standard `Class.Model` container instance that is compliant with\n  the specified `schema`.\n- A table containing a UUID and other metadata about the generation.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/Camera/properties/Camera.NearPlaneZ",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Camera.yaml",
+  "source_sha256": "2a0c038e5cb21dbc34610adc5be64bbe604e8222a83edf2cc2b2b08c779c0ee6",
+  "member_sha256": "735fe25a714ca1d1d380c861cf722d4b4bffc6c347eb1d2e1f23ac13f98783fe",
+  "source_ordinals": [
+    12
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Camera.NearPlaneZ",
+      "summary": "Describes the negative **Z** offset, in studs, of the camera's near\nclipping plane.\n",
+      "description": "The `NearPlaneZ` property describes how far away the camera's near\nclipping plane is, in studs. The near clipping plane is a geometric plane\nthat sits in front of the camera's `Class.Camera.CFrame|CFrame`. Anything\nbetween this plane and the camera will not render, creating a cutaway view\nwhen viewing objects at very short distances. The value of `NearPlaneZ`\nvaries across different platforms and is currently always between `-0.1`\nand `-0.5`.\n\n<img src=\"/assets/engine-api/classes/Camera/NearPlaneZ.jpg\" width=\"720\" alt=\"Diagram showing how the NearPlaneZ clips (does not render) 3D content between the plane and the camera.\" />\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

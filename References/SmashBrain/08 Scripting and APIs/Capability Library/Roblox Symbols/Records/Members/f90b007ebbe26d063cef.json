@@ -1,0 +1,52 @@
+{
+  "symbol_id": "classes/SoundService/methods/SoundService:OpenDirectionalCurveEditor",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SoundService.yaml",
+  "source_sha256": "74139a1816b5901b0b2482b67e809a08c60563e474d579a6a4c6116f1d586355",
+  "member_sha256": "c2bf5e7f259cf640247ad45e77339b4cf46bf94b85415b3ab6ef243447d15fa7",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "SoundService:OpenDirectionalCurveEditor",
+      "summary": "Opens the directional curve editor in Studio for the provided\n`Class.AudioEmitter` or `Class.AudioListener` instances.\n",
+      "description": "Opens the directional curve editor in Studio for the provided\n`Class.AudioEmitter` or `Class.AudioListener` instances. This method is\nintended for use by Studio plugins that need to programmatically surface\nthe editor, in the same way a user would open it from the Properties\nwindow.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "selectedCurveObjects",
+          "type": "Instances",
+          "default": null,
+          "summary": "A list of `Class.AudioEmitter|AudioEmitters` or\n`Class.AudioListener|AudioListeners`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

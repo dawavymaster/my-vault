@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/AdGui/properties/AdGui.Status",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AdGui.yaml",
+  "source_sha256": "5596a996faf81c8268aaf4e18bbfadd1e805e147ef7aee2b2819ced59598a514",
+  "member_sha256": "a563eb8338062d2a18523f257baa6bb82e1b624c98a75c7840d5d1961e75fa56",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AdGui.Status",
+      "summary": "Indicates whether the `Class.AdGui` is currently displaying a served ad.\n",
+      "description": "A read-only property that reports whether the `Class.AdGui` is actively\ndisplaying a served ad. It's `Enum.AdUnitStatus|Active` when the\n`Class.AdGui` is rendering ad content, and `Enum.AdUnitStatus|Inactive`\notherwise.\n",
+      "code_samples": [],
+      "type": "AdUnitStatus",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "UI",
+        "Monetization"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "SurfaceGuiBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

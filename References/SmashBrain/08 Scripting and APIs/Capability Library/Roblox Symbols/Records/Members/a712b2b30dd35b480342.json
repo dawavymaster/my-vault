@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/DragDetector/properties/DragDetector.Axis",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DragDetector.yaml",
+  "source_sha256": "92e6c2d5dbaadfdfd750fa1a420fee657804cccc39d4c2a7c1543f0126eb133a",
+  "member_sha256": "12a26e25b92c71fbe003d66b9efeacce3ee82609b8cd6735e3d3f9fd4d7502ff",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "DragDetector.Axis",
+      "summary": "The primary axis of motion, expressed relative to the reference frame.\n",
+      "description": "The primary axis of motion, expressed relative to the reference frame. For\na `Class.DragDetector.DragStyle|DragStyle` of\n`Enum.DragDetectorDragStyle.TranslateLine`, the direction of translation;\nfor `Enum.DragDetectorDragStyle.TranslatePlane`, the normal to the plane\nof motion; for `Enum.DragDetectorDragStyle.RotateAxis`, the axis of 1D\nrotation. Changing this value automatically updates\n`Class.DragDetector.Orientation|Orientation` and vice versa.\n",
+      "code_samples": [],
+      "type": "Vector3",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Drag Directions",
+      "serialization": {
+        "can_load": true,
+        "can_save": false
+      },
+      "capabilities": [
+        "Physics",
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "ClickDetector"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

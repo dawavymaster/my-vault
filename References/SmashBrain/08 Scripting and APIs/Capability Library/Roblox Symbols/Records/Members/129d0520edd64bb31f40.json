@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/AudioTremolo/methods/AudioTremolo:GetConnectedWires",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioTremolo.yaml",
+  "source_sha256": "9f1969e031205b29930fc82661cd43b15f55e62f439b4624ee15ffc60f202517",
+  "member_sha256": "7bc802a22a4b922e01f5d2f7943c6f8e722c012ca3d552dc61fbcdde3000b2db",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AudioTremolo:GetConnectedWires",
+      "summary": "Returns an array of `Class.Wire|Wires` that are connected to the specified\npin.\n",
+      "description": "Returns an array of `Class.Wire|Wires` that are connected to the specified\npin. `Class.AudioTremolo` has one \"Input\" pin and one \"Output\" pin.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "pin",
+          "type": "string",
+          "default": null,
+          "summary": "An input or output pin on this instance\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "List<Wire>",
+          "summary": "An array of `Class.Wire|Wires`\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

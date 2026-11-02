@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Player/properties/Player.TeamColor",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "f7cba347be055375a19de02cb7a21c443822edca1e3477911c2633df11e53db4",
+  "source_ordinals": [
+    35
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Player.TeamColor",
+      "summary": "Determines the `Class.Team` with which the player is associated with\naccording to that team's `Class.Team.TeamColor`.\n",
+      "description": "This property determines which `Class.Team` a player is associated with\naccording to that team's `Class.Team.TeamColor`. If no `Class.Team` object\nhas the associated `Datatype.BrickColor`, the player will not be\nassociated with a team.\n\nIt's often a better idea to set `Class.Player.Team` to the respective\n`Class.Team` instead of using this property. Setting this property often\nleads to repetition of the same `Datatype.BrickColor` value for a certain\nteam across many scripts.\n",
+      "code_samples": [],
+      "type": "BrickColor",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Team",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

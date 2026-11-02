@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Decal/properties/Decal.TextureContent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Decal.yaml",
+  "source_sha256": "5a931ba7e9613256f6422df3e36e6de5643f7a13ac3312fa6a70a84b32c0f3aa",
+  "member_sha256": "4a72644aa906271675f0ab58d0f96031c93fcb3013b26d2235e8682920a584ff",
+  "source_ordinals": [
+    15
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Decal.TextureContent",
+      "summary": "The texture content displayed by the `Class.Decal`.\n",
+      "description": "The texture content displayed by the `Class.Decal`. Supports\n[asset URIs](../../../projects/assets/index.md#asset-uris) and\n`Class.EditableImage` objects.\n",
+      "code_samples": [],
+      "type": "Content",
+      "tags": [],
+      "deprecation_message": "This property has been deprecated. Use\n`Class.Decal.ColorMapContent|ColorMapContent` for future work.\n",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "FaceInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

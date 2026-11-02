@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/Studio/properties/Studio.DefaultInstancesDir",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Studio.yaml",
+  "source_sha256": "f46214517c57f4bf1ea4b7f9b0ad7f235c935eb5f352fa25168911fb6071b676",
+  "member_sha256": "92d4a7ee99a32caf90a79e752cb3162b4d9700b484ca7dc713ae9166d04bdace",
+  "source_ordinals": [
+    43
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Studio.DefaultInstancesDir",
+      "summary": "Sets the default directory where Studio saves instance files.\n",
+      "description": "Sets the default directory where Studio saves instance files. This must be\nset in Studio Settings > Studio tab.\n",
+      "code_samples": [],
+      "type": "QDir",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "RobloxEngineSecurity",
+        "write": "RobloxEngineSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Directories",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

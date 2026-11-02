@@ -1,0 +1,58 @@
+{
+  "symbol_id": "libraries/buffer/functions/buffer.writestring",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/libraries/buffer.yaml",
+  "source_sha256": "bb6ec48b6068c30d5876d2efacbe6318ac676521ae186c602f6658045084db8a",
+  "member_sha256": "b8d2f22b8138bc8a89d554c98bc74db5c465d881279da861fcba5b9bf8f83733",
+  "source_ordinals": [
+    23
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "buffer.writestring",
+      "summary": "Writes a string to the buffer.\n",
+      "description": "Writes data from a string into the buffer at the specified `offset`. If an\noptional `count` is specified, only `count` bytes are taken from the\nstring.\n",
+      "parameters": [
+        {
+          "name": "b",
+          "type": "buffer",
+          "default": null,
+          "summary": "The buffer to write to.\n"
+        },
+        {
+          "name": "offset",
+          "type": "number",
+          "default": null,
+          "summary": "Offset from the beginning of the buffer memory, starting from `0`.\n"
+        },
+        {
+          "name": "value",
+          "type": "string",
+          "default": null,
+          "summary": "Data to write.\n"
+        },
+        {
+          "name": "count",
+          "type": "number?",
+          "default": null,
+          "summary": "Number of bytes to take from the string. This value cannot be larger\nthan the string length.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "code_samples": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "library",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

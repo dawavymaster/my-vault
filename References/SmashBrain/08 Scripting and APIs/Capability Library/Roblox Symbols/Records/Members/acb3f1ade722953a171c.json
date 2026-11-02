@@ -1,0 +1,62 @@
+{
+  "symbol_id": "classes/DataStore/methods/DataStore:GetVersionAtTimeAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DataStore.yaml",
+  "source_sha256": "78164e4b9e262e2bd3cf63fca640be7b05b8a5378865d1e33c576aae6197c32b",
+  "member_sha256": "94ce92957dbdf2cd6012adbf9a02fcc76186a625c392f1035f29d55abf9fa900",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "DataStore:GetVersionAtTimeAsync",
+      "summary": "Retrieves the key version that was current at a given time.\n",
+      "description": "This function retrieves the key version that was current at a given time\nas well as a `Class.DataStoreKeyInfo` instance.\n",
+      "code_samples": [
+        "retrieving-datastore-versions-by-time"
+      ],
+      "parameters": [
+        {
+          "name": "key",
+          "type": "string",
+          "default": null,
+          "summary": "Key name for which the version info is requested. If\n`Class.DataStoreOptions.AllScopes` was set to true when accessing the\ndata store through `Class.DataStoreService:GetDataStore()`, this key\nname must be prepended with the original scope as in \"scope/key\".\n"
+        },
+        {
+          "name": "timestamp",
+          "type": "int64",
+          "default": null,
+          "summary": "Unix timestamp in milliseconds for which the requested version was\ncurrent. Must be greater than zero. Must not be more than ten minutes\nin the future.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "The value of the key that was current at the specified time and a\n`Class.DataStoreKeyInfo` instance that includes the version number,\ndate and time the version was created, and functions to retrieve\n`Class.Player.UserId|UserIds` and metadata. `nil` if no available\nversion was current at the requested time.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DataStore"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GlobalDataStore"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

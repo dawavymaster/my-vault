@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/InputActionLabel/properties/InputActionLabel.TextWrapped",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/InputActionLabel.yaml",
+  "source_sha256": "1fddd86f36b3355759084bed02ea36803972f28b4fc82dc43928897d49b9632e",
+  "member_sha256": "3b6aa9b7bde643cadf0fa8904e89dfe2affc114c3d490f694e235e3e365d27ad",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "InputActionLabel.TextWrapped",
+      "summary": "Determines if text wraps to multiple lines within the label's space.\n",
+      "description": "When `true`, text renders on multiple lines within the label's space so\nthat `Class.InputActionLabel.TextSize|TextSize` lines never exceed the\n`Class.GuiBase2d.AbsoluteSize` of the object. This is achieved by breaking\nlong lines of text into multiple lines.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Text",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

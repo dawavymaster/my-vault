@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/AudioPlayer/properties/AudioPlayer.AssetId",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioPlayer.yaml",
+  "source_sha256": "7bc31f6fb728b48e6e12b02b7fb1937f497f37fb6ecb408cea723dc6d79c56dc",
+  "member_sha256": "bce71e45da3d96a459ffadae4f817ef795bd47fd29bbda26da9fcaf55b995eda",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AudioPlayer.AssetId",
+      "summary": "The asset to be loaded into the `Class.AudioPlayer`.\n",
+      "description": "The asset to be loaded into the `Class.AudioPlayer`. If\n`Class.AudioPlayer.AutoLoad|AutoLoad` is `true`, the asset loads\nimmediately once this property is assigned. When loading is complete,\n`Class.AudioPlayer.IsReady|IsReady` becomes `true`.\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [
+        "Hidden",
+        "NotReplicated",
+        "Deprecated"
+      ],
+      "deprecation_message": "This property is deprecated; use `Class.AudioPlayer.Asset|Asset` instead.\n",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Asset",
+      "serialization": {
+        "can_load": true,
+        "can_save": false
+      },
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,1 @@
+highlightItemsFunc:Invoke({"GetType", curInst})

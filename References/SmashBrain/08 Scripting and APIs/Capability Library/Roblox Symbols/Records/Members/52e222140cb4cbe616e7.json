@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/DragDetector/properties/DragDetector.TrackballRollFactor",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DragDetector.yaml",
+  "source_sha256": "92e6c2d5dbaadfdfd750fa1a420fee657804cccc39d4c2a7c1543f0126eb133a",
+  "member_sha256": "372d4fed5458619d82a7f73634c3f6a3de08d98e9aaa26a6fd200978a69d0fb6",
+  "source_ordinals": [
+    23
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "DragDetector.TrackballRollFactor",
+      "summary": "If `Class.DragDetector.DragStyle|DragStyle` is\n`Enum.DragDetectorDragStyle.RotateTrackball`, multiplier for adding roll\nrotation to the total.\n",
+      "description": "When the cursor is outside the trackball, the `Class.DragDetector` can\napply a roll rotation that turns the ball as if it were mounted on a vinyl\nrecord facing the viewer. This property is a 0 to 1 multiplier for adding\nthat roll rotation to the total. Only relevant if\n`Class.DragDetector.DragStyle|DragStyle` is\n`Enum.DragDetectorDragStyle.RotateTrackball`.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics",
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "ClickDetector"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

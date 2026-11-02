@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/GuiObject/properties/GuiObject.BackgroundColor3",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GuiObject.yaml",
+  "source_sha256": "bb493687dabcb35792764c2fc47b825ef0920c9bcf45717fb6e25ff2028d4075",
+  "member_sha256": "23969df1d151c6d940177c4d3a0dac7f95d9a343400b20e0e80691d3489cbb18",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "GuiObject.BackgroundColor3",
+      "summary": "Determines the `Class.GuiObject` background color.\n",
+      "description": "This property determines the color of a `Class.GuiObject` background (the\nfill color). If your element contains text, such as a `Class.TextBox`,\n`Class.TextButton`, or `Class.TextLabel`, make sure the color of your\nbackground contrasts the text's color.\n\nAnother property that determines the visual properties of the background\nis `Class.GuiObject.BackgroundTransparency`; if this is set to `1`,\nneither the background nor the border will render.\n\nSee also `Class.GuiObject.BorderColor3|BorderColor3`.\n",
+      "code_samples": [
+        "Rainbow-Frame"
+      ],
+      "type": "Color3",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiBase2d"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

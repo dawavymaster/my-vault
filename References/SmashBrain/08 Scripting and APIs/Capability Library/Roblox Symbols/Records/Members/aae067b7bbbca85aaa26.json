@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/ControllerManager/properties/ControllerManager.UpDirection",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ControllerManager.yaml",
+  "source_sha256": "a06745f9a5852442463bbeaefa44e84694c332b7c2b7b3d108553b62e184d199",
+  "member_sha256": "4bc67c1b992f6f86e37a2ef17b3a9e24d405810c35311eff7b16397cbcb36132",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ControllerManager.UpDirection",
+      "summary": "The unit vector describing the up direction for the character.\n",
+      "description": "The unit vector describing the up direction for the character, which\ndefaults to `(0, 1, 0)` (world up). Controllers under this\n`Class.ControllerManager` use it to keep the\n`Class.ControllerManager.RootPart|RootPart` upright and to orient\ndirection-dependent forces. For example, a `Class.GroundController`\napplies levitation and balancing forces along this direction, while an\n`Class.AirController` and `Class.SwimController` align the character to\nit. Any `Datatype.Vector3` assigned is automatically unitized; a zero,\n`NaN`, or infinite value is ignored.\n",
+      "code_samples": [],
+      "type": "Vector3",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Input",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarBehavior"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

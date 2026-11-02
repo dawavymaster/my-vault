@@ -1,0 +1,61 @@
+{
+  "symbol_id": "classes/AvatarEditorService/methods/AvatarEditorService:GetItemDetails",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AvatarEditorService.yaml",
+  "source_sha256": "16c9a7d3db295aee1822953bee2d5d516a2cb42e7c6e65e697c0fdbd72913064",
+  "member_sha256": "d91243864aa0a6556a818140a9d1368c8257b9b5bc97e10ebc52712947ebda29",
+  "source_ordinals": [
+    15
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AvatarEditorService:GetItemDetails",
+      "summary": "Returns the item details for the given item.\n",
+      "description": "Deprecated in favor of `Class.AvatarEditorService:GetItemDetailsAsync()`.\nThis method has the same behavior: it returns a table containing the item\ndetails for the given item. See\n`Class.AvatarEditorService:GetItemDetailsAsync()` for the response format.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "itemId",
+          "type": "int64",
+          "default": null,
+          "summary": "The ID of the item whose details are being retrieved.\n"
+        },
+        {
+          "name": "itemType",
+          "type": "AvatarItemType",
+          "default": null,
+          "summary": "An enum value indicating the type of item whose details are being\nretrieved.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Dictionary",
+          "summary": "A table containing the item info for the retrieved item. See above for\na sample table.\n"
+        }
+      ],
+      "tags": [
+        "Yields",
+        "Deprecated"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AssetRead"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

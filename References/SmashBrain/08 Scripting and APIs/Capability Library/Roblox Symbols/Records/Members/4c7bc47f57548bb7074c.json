@@ -1,0 +1,63 @@
+{
+  "symbol_id": "classes/Terrain/methods/Terrain:FillBlock",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Terrain.yaml",
+  "source_sha256": "0ba0204989857705ff6955de82b2754f028903173ed42df3f1f5089db7459f77",
+  "member_sha256": "3ed8a4ee766c8a3c507e38c5cbdb96d6662eae2dddf36eb953422059206db8ba",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Terrain:FillBlock",
+      "summary": "Fills a block of smooth terrain with a given location, rotation, size, and\nmaterial.\n",
+      "description": "Fills an oriented rectangular volume of smooth terrain at the position and\nrotation specified by `cframe`, with the dimensions given by `size` (in\nstuds), using the specified `Enum.Material`. Because the block is oriented\nby a `Datatype.CFrame`, it can be rotated to any angle. Existing terrain\ninside the volume is overwritten.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "cframe",
+          "type": "CFrame",
+          "default": null,
+          "summary": "The position and orientation of the terrain block.\n"
+        },
+        {
+          "name": "size",
+          "type": "Vector3",
+          "default": null,
+          "summary": "The size in studs of the square block (both the height and width).\n"
+        },
+        {
+          "name": "material",
+          "type": "Material",
+          "default": null,
+          "summary": "The `Enum.Material` of the terrain block.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Environment"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "BasePart"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

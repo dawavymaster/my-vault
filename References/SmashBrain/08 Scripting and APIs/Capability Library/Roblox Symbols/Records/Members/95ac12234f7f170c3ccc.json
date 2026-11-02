@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/Humanoid/methods/Humanoid:TakeDamage",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "16cad8aaf9628bfa72e1864ed4571ad26dac08ae71ae88a7731002505484169a",
+  "source_ordinals": [
+    33
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Humanoid:TakeDamage",
+      "summary": "Lowers the `Class.Humanoid.Health` of the `Class.Humanoid` by the given\n_amount_ if it is not protected by a `Class.ForceField`.\n",
+      "description": "This method lowers the `Class.Humanoid.Health` of the `Class.Humanoid` by\nthe given _amount_ if it is not protected by a `Class.ForceField`\n\nThis method accepts negative values for the _amount_ parameter. This will\nincrease the humanoid's `Class.Humanoid.Health`. However this will only\nhave an effect if no `Class.ForceField` is present.\n\n#### How do ForceFields protect against TakeDamage\n\nA `Class.Humanoid` is considered protected by a `Class.ForceField` if a\n`Class.ForceField` meets one of the following criteria:\n\n- The `Class.ForceField` shares the same `Class.Instance.Parent` as the\n  `Class.Humanoid`\n- The `Class.ForceField` is parented to the `Class.Humanoid.RootPart` of\n  the `Class.Humanoid`\n- The `Class.ForceField` is parented to an ancestor of the\n  `Class.Humanoid` other than the `Class.Workspace`\n\nTo do damage to a `Class.Humanoid` irrespective of any\n`Class.ForceField|ForceFields` present, set `Class.Humanoid.Health`\ndirectly.\n\nFor more information on how `Class.ForceField|ForceFields` protect\n`Class.Humanoid|Humanoids` see the `Class.ForceField` page.\n",
+      "code_samples": [
+        "Humanoid-TakeDamage1"
+      ],
+      "parameters": [
+        {
+          "name": "amount",
+          "type": "float",
+          "default": null,
+          "summary": "The damage, or amount to be deduced from the `Class.Humanoid.Health`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AvatarBehavior"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

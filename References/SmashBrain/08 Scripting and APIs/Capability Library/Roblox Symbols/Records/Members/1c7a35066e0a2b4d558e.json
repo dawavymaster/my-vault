@@ -1,0 +1,70 @@
+{
+  "symbol_id": "classes/WorldRoot/methods/WorldRoot:Blockcast",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/WorldRoot.yaml",
+  "source_sha256": "6f49529f617f2c423fc5d5c71028e68d8c181f3ef31ad6fb26a6a05e7c262f2b",
+  "member_sha256": "e04c30e0a617441efd6bbf2dbb18b128cc66eede6858ee8a6e5433d09c60c7aa",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "WorldRoot:Blockcast",
+      "summary": "Casts a block shape in a given direction and returns a\n`Datatype.RaycastResult` if the shape hits a `Class.BasePart` or\n`Class.Terrain` cell.\n",
+      "description": "Casts a block shape in a given direction and returns the first collision\nwith a `Class.BasePart` or `Class.Terrain` cell. This is analogous to how\n`Class.WorldRoot:Raycast()` casts a linear ray in a direction to find a\ncollision, but it uses a 3D shape instead of a ray.\n\nUnlike `Class.WorldRoot:GetPartsInPart()`, this method does not detect\n`Class.BasePart|BaseParts` that **initially** intersect the shape.\n\nIf a hit is detected, a `Datatype.RaycastResult` is returned containing\nthe hit information. The `Datatype.RaycastResult.Distance|Distance`\nproperty represents the distance the shape has to travel to find a hit,\nand the `Datatype.RaycastResult.Position|Position` property represents the\nintersection point that causes the hit.\n\nThis method throws an error if it is passed invalid `Datatype.CFrame`,\nsize, or direction inputs.\n",
+      "code_samples": [
+        "worldroot---blockcast"
+      ],
+      "parameters": [
+        {
+          "name": "cframe",
+          "type": "CFrame",
+          "default": null,
+          "summary": "The initial position and rotation of the cast block shape.\n"
+        },
+        {
+          "name": "size",
+          "type": "Vector3",
+          "default": null,
+          "summary": "The size of the cast block shape in studs. The maximum size is 512\nstuds.\n"
+        },
+        {
+          "name": "direction",
+          "type": "Vector3",
+          "default": null,
+          "summary": "Direction of the shapecast, with the magnitude representing the\nmaximum distance the shape can travel. The maximum distance is 1024\nstuds.\n"
+        },
+        {
+          "name": "params",
+          "type": "RaycastParams",
+          "default": "RaycastParams{IgnoreWater=false, BruteForceAllSlow=false, RespectCanCollide=false, CollisionGroup=Default, FilterDescendantsInstances={}}",
+          "summary": "An object used to specify hit eligibility in the shapecast operation.\nIf not provided, default values are used where all parts are\nconsidered and `Class.Terrain` water is not ignored.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "RaycastResult?",
+          "summary": "Contains the result of the shapecast operation, or `nil` if no\neligible `Class.BasePart` or `Class.Terrain` cell was hit.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": [],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Model"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

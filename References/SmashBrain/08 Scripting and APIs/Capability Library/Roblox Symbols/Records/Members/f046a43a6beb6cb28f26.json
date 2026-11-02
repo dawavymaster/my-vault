@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/BasePart/properties/BasePart.BottomSurfaceInput",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BasePart.yaml",
+  "source_sha256": "f5d0f480c5d10d86fd1a197ce1594cc54e5f6308679975e1a28235704c4f4e1e",
+  "member_sha256": "b5cd4e20f8e74441f2071145d0599797891279506b94858f7f510d168c8f8f68",
+  "source_ordinals": [
+    14
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BasePart.BottomSurfaceInput",
+      "summary": "Determines the kind of input for the Bottom face of a part.\n",
+      "description": "The `BottomSurfaceInput` property determines the kind of input provided to\na part's `Class.BasePart.BottomSurface`. This is only relevant for Motor\nor SteppingMotor SurfaceTypes. This property determines how\n`Class.BasePart.BottomParamA` and `Class.BasePart.BottomParamB` are used.\nFor brevity, these properties will be referred to as ParamA and ParamB,\nrespectively.\n\n- By default, this is set to NoInput. This stops the motor altogether.\n- For Constant, the motor rotates at a constant velocity equal to\n  `ParamB`.\n- For Sin, the motor rotates at a velocity equal to\n  `ParamA * math.sin(workspace.DistributedGameTime * ParamB)`. See\n  `Class.Workspace.DistributedGameTime`.\n",
+      "code_samples": [
+        "Motor-Control"
+      ],
+      "type": "InputType",
+      "tags": [
+        "Hidden",
+        "Deprecated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Surface Inputs",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,67 @@
+{
+  "executed_utc": "2026-10-26T08:10:34.147845+00:00",
+  "test_methods_run": 12,
+  "failed": 0,
+  "errors": 0,
+  "passed": true,
+  "scope": "Original scalar smoothstep carrier and abstract state ledgers. No engine renderer, Forge execution, collision, networking, production dash or timing measurement.",
+  "assumptions": {
+    "distance": 16,
+    "duration_seconds": 0.4,
+    "birth_seconds": 0.1,
+    "curve": "3u^2-2u^3, original illustrative choice; not verified current game curve",
+    "particle_speed_relative_to_carrier": 0,
+    "drag": 0,
+    "acceleration": 0,
+    "rotation": "excluded",
+    "clock": "single absolute analytic time",
+    "units": "illustrative distance units matching the owner distance only"
+  },
+  "samples": [
+    {
+      "time_seconds": 0.1,
+      "carrier": 2.5,
+      "follow": 2.5,
+      "world": 2.5,
+      "inherited": 2.5
+    },
+    {
+      "time_seconds": 0.2,
+      "carrier": 8.0,
+      "follow": 8.0,
+      "world": 2.5,
+      "inherited": 7.0
+    },
+    {
+      "time_seconds": 0.3,
+      "carrier": 13.499999999999995,
+      "follow": 13.499999999999995,
+      "world": 2.5,
+      "inherited": 11.5
+    },
+    {
+      "time_seconds": 0.4,
+      "carrier": 16.0,
+      "follow": 16.0,
+      "world": 2.5,
+      "inherited": 16.0
+    },
+    {
+      "time_seconds": 0.5,
+      "carrier": 16.0,
+      "follow": 16.0,
+      "world": 2.5,
+      "inherited": 20.5
+    }
+  ],
+  "known_bad_policies_detected": [
+    "Treat inherited velocity as permanent attachment",
+    "Use Clear without disabling future emission",
+    "Let a callback from cancelled generation mutate a later activation"
+  ],
+  "limits": [
+    "Tests implement explicit contracts, not private engine internals.",
+    "CFrame-driven parent velocity used by Roblox VelocityInheritance remains unverified here.",
+    "No performance or animation-quality result."
+  ]
+}

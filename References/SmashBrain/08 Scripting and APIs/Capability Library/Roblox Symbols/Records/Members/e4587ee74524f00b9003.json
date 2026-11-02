@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/TextBox/properties/TextBox.TextScaled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextBox.yaml",
+  "source_sha256": "e6397a7a79a5c19b410e14132381523c7414d30522977899c982816ad457e842",
+  "member_sha256": "c8d3a299e2b3bdc950bfb96367ab884220de9c9c14ad223db692fa0e3bc773e0",
+  "source_ordinals": [
+    23
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextBox.TextScaled",
+      "summary": "Changes whether text is resized to fit within the `TextBox`.\n",
+      "description": "This property determines whether text is scaled so that it fills the box's\nentire space. When enabled, `Class.TextBox.TextSize|TextSize` is ignored\nand `Class.TextBox.TextWrapped|TextWrapped` is automatically enabled. When\nthis property is used for on-screen UI, it may be helpful to use a\n`Class.UITextSizeConstraint` to restrict the range of possible text sizes.\n\nSee `Class.TextLabel.TextScaled` for additional recommendations when using\nthis property.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Text",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

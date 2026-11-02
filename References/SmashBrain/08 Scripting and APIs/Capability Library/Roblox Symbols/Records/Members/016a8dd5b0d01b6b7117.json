@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/InstanceFileSyncService/methods/InstanceFileSyncService:GetAllInstances",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/InstanceFileSyncService.yaml",
+  "source_sha256": "28aa921bf50f8954da95ce10e1359ef0a1cba14eafd3d026657fafba5b0ed6c0",
+  "member_sha256": "82297a92912ba78b64a572fcf5352ba5bb84408064dd55da6ea7a1eccc4b7fed",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "InstanceFileSyncService:GetAllInstances",
+      "summary": "Returns an array of all instances currently involved in file\nsynchronization.\n",
+      "description": "Returns an array containing every `Class.Instance` that is currently being\ntracked or synchronized by file sync.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Instances",
+          "summary": "Returns an array of `Class.Instance|Instances`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

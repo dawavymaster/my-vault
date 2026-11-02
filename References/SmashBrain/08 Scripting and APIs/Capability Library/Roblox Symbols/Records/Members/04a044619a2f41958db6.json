@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/ClickDetector/events/ClickDetector.RightMouseClick",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ClickDetector.yaml",
+  "source_sha256": "5772aadd5c821e728ad174765591e5e18d01425d303ea11c42c9e2467aafb9b7",
+  "member_sha256": "c01b2299086e2fd1f80924e2233ab64446c1158b3a4f7a6a868d44cc071870b2",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "ClickDetector.RightMouseClick",
+      "summary": "Fires when a player right clicks their mouse cursor on a\n`Class.ClickDetector` or `Class.DragDetector`.\n",
+      "description": "This event fires from either a `Class.Script` or `Class.LocalScript` when\na player right clicks their mouse cursor on a `Class.ClickDetector` or\n`Class.DragDetector`. Note that the player's\n`Class.Player.Character|Character` must be within the\n`Class.ClickDetector.MaxActivationDistance|MaxActivationDistance` of the\ndetector.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "playerWhoClicked",
+          "type": "Player",
+          "default": null,
+          "summary": "The `Class.Player` who right clicked their mouse cursor on the parent\nof a `Class.ClickDetector` or `Class.DragDetector`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

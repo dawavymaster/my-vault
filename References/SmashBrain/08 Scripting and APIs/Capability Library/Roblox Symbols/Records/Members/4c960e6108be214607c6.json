@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/CustomEvent/methods/CustomEvent:GetAttachedReceivers",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/CustomEvent.yaml",
+  "source_sha256": "0f0722fce784e595cf28c012b991ebb6f22e977d6b587402af1d64a7a748be4a",
+  "member_sha256": "7e52403e7737aa0edb4d2d1f35990d5de71e4af10b6805b3543cb40fe1db5d9d",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "CustomEvent:GetAttachedReceivers",
+      "summary": "Returns the `Class.CustomEventReceiver|CustomEventReceivers` that are\nconnected to the `Class.CustomEvent`.\n",
+      "description": "This function returns the `Class.CustomEventReceiver|CustomEventReceivers`\nthat are connected to the `Class.CustomEvent`.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Instances",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "CustomEvents have been superseded by `Class.BindableEvent|BindableEvents`\nand should not be used in new work.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "Deprecated"
+    ],
+    "deprecation_message": "`Class.CustomEvent|CustomEvents` have been superseded by\n`Class.BindableEvent|BindableEvents` and should not be used in new work.\n",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

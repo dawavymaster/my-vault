@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/StarterPlayer/properties/StarterPlayer.DevCameraOcclusionMode",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/StarterPlayer.yaml",
+  "source_sha256": "cf10175de35b815f3db69b18618dadc40e24d5ee8c4c7880dc7d6d06c043273a",
+  "member_sha256": "aa5643178d26d23b27a62001fc59fafa231ced270a60c1dd0bd7fcd72a7d4267",
+  "source_ordinals": [
+    14
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "StarterPlayer.DevCameraOcclusionMode",
+      "summary": "Sets how the default camera handles objects between the camera and the\nplayer.\n",
+      "description": "Defines how the default camera scripts handle objects between the camera\nand the camera subject. Applies to all players as they join the experience\nand can't be changed for individual players.\n\nThe default value is `Enum.DevCameraOcclusionMode|Zoom` (0). See\n`Enum.DevCameraOcclusionMode` for a list of available modes.\n",
+      "code_samples": [],
+      "type": "DevCameraOcclusionMode",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Camera",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

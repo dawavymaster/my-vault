@@ -1,0 +1,40 @@
+{
+  "symbol_id": "globals/Luau globals/functions/newproxy",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/globals/LuaGlobals.yaml",
+  "source_sha256": "8466a6059c989d8ebdbcfdfc15ee7737b53372af338866b7546f656f86e426ea",
+  "member_sha256": "a390c2ba2bccef684dece4d74d993745a1808d7d5980f776be11f8fd76e25741",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "newproxy",
+      "summary": "Creates a blank `userdata`, with the option for it to have a metatable.\n",
+      "description": "Creates a blank zero-size `userdata` with the option for it to have a\nmetatable. If `addMetatable` is `true`, an empty metatable is created and\nassigned to the userdata; you can then retrieve it with\n`Global.LuaGlobals.getmetatable()` and populate it with metamethods. If\n`addMetatable` is `false` or omitted, the userdata has no metatable and\nonly serves as a unique identity token.\n\nUnlike host-created userdata (Roblox instances), a `newproxy`-created\nuserdata always reports `\"userdata\"` from both `Global.LuaGlobals.type()`\nand `typeof()`; setting a `__type` metamethod on it does not change the\n`typeof()` result.\n\n```lua\n-- Create a proxy with a metatable to implement custom tostring\nlocal proxy = newproxy(true)\nlocal mt = getmetatable(proxy)\n\nmt.__tostring = function()\n\treturn \"MyProxy\"\nend\n\nprint(tostring(proxy)) --> MyProxy\nprint(type(proxy)) --> userdata\n```\n",
+      "parameters": [
+        {
+          "name": "addMetatable",
+          "type": "bool",
+          "default": false,
+          "summary": "Whether to attach an empty metatable to the new userdata.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "userdata",
+          "summary": "A new blank userdata, with an empty metatable attached if\n`addMetatable` is `true`.\n"
+        }
+      ],
+      "tags": [],
+      "code_samples": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "global",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

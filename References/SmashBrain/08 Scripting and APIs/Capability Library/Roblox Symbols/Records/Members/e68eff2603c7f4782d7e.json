@@ -1,0 +1,67 @@
+{
+  "symbol_id": "classes/Chat/methods/Chat:Chat",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Chat.yaml",
+  "source_sha256": "70b615fb1893329c848d77a859dd7c597e713ec9df67fc335f9fd28c81ef72b9",
+  "member_sha256": "aa90c4b48af856779701930f25cd6a0a30ef3278bf9ad84aeace1379a541b205",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Chat:Chat",
+      "summary": "Fires the `Class.Chat.Chatted` event with the parameters specified in this\nmethod.\n",
+      "description": "The Chat function fires the `Class.Chat.Chatted` event with the parameters\nspecified in this method.\n\nBy default, there is a `Class.LocalScript` inside of each player's\n`Class.PlayerScripts` object named _BubbleChat_, which causes a\ndialog-like billboard to appear above the _partOrCharacter_ when the\nchatted event is fired.\n\n_Note:_ Since dialogs are controlled by a LocalScript, you will not be\nable to see any dialogs created from this method unless you are running in\n_Play Solo_ mode.\n",
+      "code_samples": [
+        "Chat-Chat1"
+      ],
+      "parameters": [
+        {
+          "name": "partOrCharacter",
+          "type": "Instance",
+          "default": null,
+          "summary": "An instance that is the part or character which the _BubbleChat_\ndialog should appear above.\n"
+        },
+        {
+          "name": "message",
+          "type": "string",
+          "default": null,
+          "summary": "The message string being chatted.\n"
+        },
+        {
+          "name": "color",
+          "type": "ChatColor",
+          "default": "Blue",
+          "summary": "An `Enum.ChatColor` specifying the color of the chatted message.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "This class is deprecated. Use `Class.TextChatService` instead.\n",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

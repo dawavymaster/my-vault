@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/UIDragDetector/properties/UIDragDetector.DragUDim2",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UIDragDetector.yaml",
+  "source_sha256": "63e9ff0dff42c110460a744693e3a765a2956315b8516c0a27a701b90ea8ffa1",
+  "member_sha256": "14d0bec1ead7db29e8bd5ada0e4035bb43fd24afb98a90c4f6a6ae0228aed108",
+  "source_ordinals": [
+    11
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UIDragDetector.DragUDim2",
+      "summary": "The translation performed by the current drag expressed in a\n`Datatype.UDim2` value.\n",
+      "description": "The translation performed by the current drag expressed in a\n`Datatype.UDim2` value. Translation is done through\n`Datatype.UDim.Offset|Offset` or `Datatype.UDim.Scale|Scale` value changes\ndepending on the `Class.UIDragDetector.DragRelativity|DragRelativity`\nvalue, and it is relative to the detector's local space unless a\n`Class.UIDragDetector.ReferenceUIInstance|ReferenceUIInstance` is defined.\n\nThis property can be changed while there is no active drag to move the\ndragged object.\n",
+      "code_samples": [],
+      "type": "UDim2",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Dragged Amount",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "UIComponent"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,36 @@
+{
+  "dateUTC": "2026-10-17T05:03:30.064620+00:00",
+  "reviewers": [
+    "r6_mechanics_research",
+    "r6_anime_vfx_research"
+  ],
+  "findings": [
+    {
+      "issue": "World-fixed support would be wrong on moving ground",
+      "status": "corrected",
+      "paths": [
+        "Direction and VFX/Pose-to-pose support and silhouette.md",
+        "Prompts/Claude R6 animation production directive.md"
+      ],
+      "correction": "Use support-local contact on moving surfaces; world coordinates for static ground."
+    },
+    {
+      "issue": "Normal-speed requirement was overbroad for static UI/models/maps",
+      "status": "corrected",
+      "paths": [
+        "../../Workflows/Reference-first creation and visual acceptance.md",
+        "RobloxGames/CLAUDE.md"
+      ],
+      "correction": "Scope continuous-motion evidence to motion claims; static work uses appropriate stills/views."
+    },
+    {
+      "issue": "Blanket orientation interpolation omitted deliberate full-spin preservation",
+      "status": "corrected",
+      "paths": [
+        "RobloxGames/Blender/CUTSCENE_BRIEF.md"
+      ],
+      "correction": "Preserve intended signed travel with intermediate samples or explicit spin track; verify between samples."
+    }
+  ],
+  "scope": "Read-only cross-review of new research and instruction integration; no runtime animation certification."
+}

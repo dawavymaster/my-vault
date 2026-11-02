@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/Stats/properties/Stats.HeartbeatTime",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Stats.yaml",
+  "source_sha256": "8a22b1eec1f9859a7ed1bca1216c63ba001e2bdf2d7f01c64c71a4f77176a156",
+  "member_sha256": "18bf84f52e85909190939d471745f00de0d0476f6d901be618012b7b527a7498",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Stats.HeartbeatTime",
+      "summary": "A measurement of the total amount of time it takes for the server to\nupdate its task scheduler jobs in seconds.\n",
+      "description": "This property is a measurement of the total amount of time it takes for\nthe server to update its task scheduler jobs in seconds. If this value is\nhigh, examine\n[server compute](/performance-optimization/identifying#server-compute).\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

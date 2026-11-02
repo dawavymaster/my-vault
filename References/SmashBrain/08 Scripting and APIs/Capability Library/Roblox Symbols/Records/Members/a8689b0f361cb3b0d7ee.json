@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Pose/methods/Pose:GetSubPoses",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Pose.yaml",
+  "source_sha256": "663ea1eac1c1ebefee93d926170391320e23d484527d9b90073f6562bbf7837e",
+  "member_sha256": "0d2757b200b4488a29b73b0bd93e6c03097d8cd4668978b071a8d1ecde0d8cd0",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Pose:GetSubPoses",
+      "summary": "Returns an array containing all sub `Class.Pose|Poses` that have been\nadded to a `Class.Pose`.\n",
+      "description": "Returns an array containing all sub `Class.Pose|Poses` that have been\nadded to a `Class.Pose`. This is functionally the same as using the\n`Class.Instance:GetChildren()` function on the `Class.Pose`.\n\nNote: this function returns all children of the `Class.Pose`, including\nnon `Class.Pose` `Class.Instance|Instances` if any are present.\n",
+      "code_samples": [
+        "Keyframe-Reset-Poses"
+      ],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Instances",
+          "summary": "An array of sub `Class.Pose|Poses`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Animation"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "PoseBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

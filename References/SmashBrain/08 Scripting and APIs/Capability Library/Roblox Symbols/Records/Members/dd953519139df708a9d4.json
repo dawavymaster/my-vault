@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/DragDetector/properties/DragDetector.DragFrame",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DragDetector.yaml",
+  "source_sha256": "92e6c2d5dbaadfdfd750fa1a420fee657804cccc39d4c2a7c1543f0126eb133a",
+  "member_sha256": "13f680cce5003855fc58ed8b19c0044e6f38b9030ef6ef334e00e4fe8eb1819a",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "DragDetector.DragFrame",
+      "summary": "The `Datatype.CFrame` of the pivot, dependent on the drag detector's\n`Class.DragDetector.ReferenceInstance|ReferenceInstance`.\n",
+      "description": "If `Class.DragDetector.ReferenceInstance|ReferenceInstance` is set, the\n`Datatype.CFrame` of the pivot relative to the reference frame; otherwise,\nthe `Datatype.CFrame` of the pivot relative to its frame at the beginning\nof the drag.\n",
+      "code_samples": [],
+      "type": "CFrame",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Dragged Amount",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics",
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "ClickDetector"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

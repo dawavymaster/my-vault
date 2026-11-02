@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Script/properties/Script.Source",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Script.yaml",
+  "source_sha256": "fae5454788f60e5b1f4cd1dd4df2a5ee2ce2b3ec2f88e8f1e32355de2de06eda",
+  "member_sha256": "127ded67c7899e4ae07de5115ca138717af20ef70ffef5f61dc433c885d59725",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Script.Source",
+      "summary": "The code to be executed.\n",
+      "description": "Represents the code to be executed. It's protected and discouraged for\nediting directly. Attempting to access this property in a `Class.Script`\nor `Class.LocalScript` causes errors.\n\nIf you want to read or modify the source of a script that a user has open,\nuse `Class.ScriptEditorService` to interact with the\n[Script Editor](../../../studio/script-editor.md) rather than directly\nmodifying this property. Both\n`Class.ScriptEditorService:UpdateSourceAsync()` and\n`Class.ScriptEditorService:GetEditorSource()` can read or modify script\ncontent from the script editor if the script is opened. You can also read\nthe source from the\n[command line](../../../studio/ui-overview.md#command-bar).\n",
+      "code_samples": [],
+      "type": "ProtectedString",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "PluginOrOpenCloud"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "BaseScript"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

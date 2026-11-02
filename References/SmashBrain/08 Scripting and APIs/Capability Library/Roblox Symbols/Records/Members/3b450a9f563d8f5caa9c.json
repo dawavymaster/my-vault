@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/VideoFrame/properties/VideoFrame.MaximumResolution",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VideoFrame.yaml",
+  "source_sha256": "0a1984d9b1148bddea21705f52789d59eeadbc381d9bb29b2f1b4486bd751c67",
+  "member_sha256": "4aa54a15129890e5f1c421a6246c44b169eb0f175c4fcdaf6d4d546b8b52ea6e",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "VideoFrame.MaximumResolution",
+      "summary": "Internal-only. Caps the resolution the video is allowed to stream at,\nexpressed as an `Enum.VideoSampleSize`.\n",
+      "description": "Internal-only. Caps the resolution the video is allowed to stream at, as\nan `Enum.VideoSampleSize` rather than exact pixel dimensions.\n\nThe video may still stream below the cap on a slow connection. Defaults to\n`Enum.VideoSampleSize.Full`.\n",
+      "code_samples": [],
+      "type": "VideoSampleSize",
+      "tags": [
+        "Hidden"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Video",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio",
+        "UI",
+        "InternalTest"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

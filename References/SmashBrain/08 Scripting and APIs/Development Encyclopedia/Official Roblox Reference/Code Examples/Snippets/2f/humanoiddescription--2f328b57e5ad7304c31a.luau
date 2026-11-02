@@ -1,0 +1,1 @@
+{ "Disagree", "Agree", "Salute" }

@@ -1,0 +1,29 @@
+{
+  "symbol_id": "datatypes/FloatCurveKey/properties/FloatCurveKey.Time",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/FloatCurveKey.yaml",
+  "source_sha256": "1a599859f632c49a9c5e1d42eb922e06435ccea2e23bc104496ac952588d4981",
+  "member_sha256": "d11e98478a5bfcb16cd7314543e8606585c341496858ccc7e350493cc33b7f87",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "FloatCurveKey.Time",
+      "type": "number",
+      "summary": "The time position of this `Datatype.FloatCurveKey`.\n",
+      "description": "The time position of this `Datatype.FloatCurveKey` along the curve's\ntimeline. The default value is `0`. Keys within a `Class.FloatCurve` are\nkept sorted in ascending time order; if you insert a key at a time that\nalready exists on the curve, the existing key at that time is replaced.\n",
+      "default": null,
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

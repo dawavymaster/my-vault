@@ -1,0 +1,56 @@
+{
+  "symbol_id": "classes/AnimationClipProvider/methods/AnimationClipProvider:GetAnimations",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AnimationClipProvider.yaml",
+  "source_sha256": "18ba037269e714a7518f393b54b4d539361951076ace77987f3277d9ee391430",
+  "member_sha256": "220f052d9fc032e95785cd86e4e8ea34727db060faf8088ab2964e63481f8f80",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AnimationClipProvider:GetAnimations",
+      "summary": "This function returns an `Class.InventoryPages` object which can be used\nto iterate over animations owned by a specific user.\n",
+      "description": "This function returns an `Class.InventoryPages` object which can be used\nto iterate over animations owned by a specific user. It yields until the\nfirst page of results is loaded from the website. The `userId` must be a\npositive number; otherwise the call errors.\n\nThis function is deprecated. Use\n`Class.AnimationClipProvider:GetAnimationsAsync()|GetAnimationsAsync`\ninstead, which behaves identically.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "userId",
+          "type": "User",
+          "default": null,
+          "summary": "The user ID of the user.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Instance",
+          "summary": "An `Class.InventoryPages` of animations.\n"
+        }
+      ],
+      "tags": [
+        "Yields",
+        "Deprecated"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Animation"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

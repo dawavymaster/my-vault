@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/CompositeValueCurve/methods/CompositeValueCurve:GetValueAtTime",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/CompositeValueCurve.yaml",
+  "source_sha256": "85f3b4d70ed19c3415b5c034ef0b802c63880ac834a636a004a014e55a929af2",
+  "member_sha256": "b7bea87ec1d5dc6c36bb9f883136c4e10b3192b30810c9e0b3a9938905a9ea6b",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "CompositeValueCurve:GetValueAtTime",
+      "summary": "Returns the sampled animated value at the passed `time` argument.\n",
+      "description": "This method returns the sampled animated value at the passed `time`\nargument. The type of the returned value will match that specified by the\n`Class.CompositeValueCurve.CurveType|CurveType` property.\n\nIf any child curve is missing from the children of the curve, the\ncorresponding value in the returned property will be `0`. For example, if\na curve has a `Class.CompositeValueCurve.CurveType|CurveType` of\n`Enum.CompositeValueCurveType.ColorRGB` but only one `Class.FloatCurve`\nchild named `\"G\"`, then the returned `Class.FloatCurve` will have values\nof `0` for `\"R\"` and `\"B\"`, but the `\"G\"` value will be sampled from the\nchild curve.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "time",
+          "type": "float",
+          "default": null,
+          "summary": "Time at which to get the value.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Variant",
+          "summary": "The value of the curve at the passed time.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

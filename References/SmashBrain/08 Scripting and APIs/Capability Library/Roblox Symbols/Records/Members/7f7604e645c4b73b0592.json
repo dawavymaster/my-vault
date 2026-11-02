@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/TextLabel/properties/TextLabel.LocalizedText",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextLabel.yaml",
+  "source_sha256": "2591bdc586ffd70b3792fa6705e26b5a64867446d9a155fed0c4b8e78d468991",
+  "member_sha256": "e8b14571d0971ada0d36f10028551d80a7b499ae2f70ea6286900b6a888d9c1a",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextLabel.LocalizedText",
+      "summary": "Read-only string containing the automatically-localized text that the\n`Class.TextLabel` renders.\n",
+      "description": "This read-only property holds the automatically-localized text that the\n`Class.TextLabel` renders. When automatic localization is enabled through\n`Class.GuiBase2d.AutoLocalize|AutoLocalize` and the label's\n`Class.TextLabel.Text|Text` matches an entry in an applicable localization\ntable for the player's locale, this property contains the translated\nstring that is actually displayed; when no translation applies, it falls\nback to the label's own text. It defaults to an empty string and can't be\nset from a script.\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [
+        "Hidden",
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiLabel"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

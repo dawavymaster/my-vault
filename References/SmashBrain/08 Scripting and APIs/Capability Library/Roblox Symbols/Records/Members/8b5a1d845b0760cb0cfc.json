@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/BallSocketConstraint/properties/BallSocketConstraint.MaxFrictionTorque",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BallSocketConstraint.yaml",
+  "source_sha256": "eae2d5f44a4bdd19eed2b1d8e12ebce3e43581e19d8457dca7a6cc1e9154209e",
+  "member_sha256": "b745d2a554c0831e8cb670d0c80d89350fcca70cf9dde0f519758766eaab65eb",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BallSocketConstraint.MaxFrictionTorque",
+      "summary": "Sets the maximum frictional torque applied to keep its\n`Class.Attachment|Attachments` aligned.\n",
+      "description": "Sets the maximum frictional torque applied to keep its\n`Class.Attachment|Attachments` aligned.\n\n`MaxFrictionTorque` specifies the stiffness of the `BallSocketConstraint`\n(how much it resists rotation around its `Class.Attachment|Attachments`).\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Friction",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

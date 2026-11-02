@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/WrapLayer/properties/WrapLayer.ShrinkFactor",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/WrapLayer.yaml",
+  "source_sha256": "e66fcfd6fbac17ffe2d0af4569f230cc2552e991ea1c2443b38785e60f9504e2",
+  "member_sha256": "835387aaae459d139ac4f205a67766c4de91872db5210d84de201efa99e04265",
+  "source_ordinals": [
+    11
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "WrapLayer.ShrinkFactor",
+      "summary": "Allows slight shrinking/expanding of the resulting render mesh, without\naffecting any other layers.\n",
+      "description": "This property is intended for fine-tuning purposes and is highly optional.\n\nAllows slight shrinking/expanding of the resulting render mesh, without\naffecting any other layers. This is useful in rare cases when the clothing\nmesh does not precisely fit the underlying clothing layers (the cage is\nusually slightly overestimated atop the real shape to avoid layer\ninterpenetration). Even slight overestimation has the tendency to\naccumulate, especially when there are a lot of layers. While this is\nusually not critical, some items like backpacks may be problematic.\n\nValid range is -1 to 1. A value of -1 will maximally expand while a value\nof 1 will maximally shrink. A value of 0 (default) has no effect.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "PluginSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Tuning",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "BaseWrap"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

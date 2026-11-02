@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/MaterialService/properties/MaterialService.SnowName",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MaterialService.yaml",
+  "source_sha256": "d289690641bfa5b4bd06985f2dd3a8b9ef533bd45973b09c8b332698a43db9fe",
+  "member_sha256": "23d26531562032a801ec64d21e243cbc17947acc9f405125b85c94fdb51710d2",
+  "source_ordinals": [
+    37
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "MaterialService.SnowName",
+      "summary": "Specify `Class.MaterialVariant` name to override built-in Snow.\n",
+      "description": "Specify `Class.MaterialVariant` name to override built-in Snow. The\nSpecified MaterialVariant must have `Class.MaterialVariant.BaseMaterial`\nset to Snow. This property is not scriptable; use\n`Class.MaterialService:GetBaseMaterialOverride()` and\n`Class.MaterialService:SetBaseMaterialOverride()` to access it from\nscripts.\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [
+        "NotScriptable"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "RobloxEngineSecurity",
+        "write": "RobloxEngineSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Material Overrides",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Material"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

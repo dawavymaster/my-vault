@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/BillboardGui/properties/BillboardGui.DistanceLowerLimit",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BillboardGui.yaml",
+  "source_sha256": "290164a76e3434042cf921e23f1f54b7b0a82de4a085dee7734408e363e33d16",
+  "member_sha256": "8b4764bff1a23a01dcd2346a498372841fd91776596bcf535572d31b543d9645",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BillboardGui.DistanceLowerLimit",
+      "summary": "Determines the distance in studs at which the `Class.BillboardGui` will\nstop scaling larger in size.\n",
+      "description": "Determines the distance in studs at which the `Class.BillboardGui` will\nstop scaling larger in size relative to the player's current camera, with\na default of `0`. If the\n`Class.BillboardGui.CurrentDistance|CurrentDistance` of the\n`Class.BillboardGui` is below this value, it will not scale any larger\nthan it would at this distance.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "LayerCollector"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,58 @@
+{
+  "symbol_id": "classes/WireframeHandleAdornment/methods/WireframeHandleAdornment:AddPath",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/WireframeHandleAdornment.yaml",
+  "source_sha256": "e2310908bf1bb1b0eae9a3c2961890b73e4baee2cc28d12c21d8748847546e44",
+  "member_sha256": "032832a72cb9d39b43d4b11338c9c4896e0e0ee3b061f896f2f123d121ab1b2e",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "WireframeHandleAdornment:AddPath",
+      "summary": "Adds multiple line segments to the wireframe adornment in a sequence from\npoint to point.\n",
+      "description": "This method adds multiple line segments of the current\n`Class.WireframeHandleAdornment.Color3|Color3` color to the wireframe\nadornment in a sequence from point to point. The path can be closed\n(ending point connected to starting point) by setting the `loop` parameter\nto `true`.\n",
+      "code_samples": [
+        "WireframeHandleAdornment-Basic-Path"
+      ],
+      "parameters": [
+        {
+          "name": "points",
+          "type": "Array",
+          "default": null,
+          "summary": "Array of `Datatype.Vector3` points to connect in sequence with line\nsegments.\n"
+        },
+        {
+          "name": "loop",
+          "type": "boolean",
+          "default": null,
+          "summary": "Whether the path is closed by connecting its ending point to its\nstarting point with an additional line.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic",
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "HandleAdornment"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/HumanoidDescription/properties/HumanoidDescription.AccessoryBlob",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/HumanoidDescription.yaml",
+  "source_sha256": "931298b3b1c184fdb779a64e5e7ffd98f9dd0b972033f6a35265867d30df0a4e",
+  "member_sha256": "8b5221e15c22ea33b356c9c63ab4d529c7246721c4fdb5b84276db4b834861c4",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "HumanoidDescription.AccessoryBlob",
+      "summary": "A JSON formatted array of Layered clothing where each table in the entry\nin the array describes an accessory's AssetId, AccessoryType, Order, and\n(optionally) Puffiness as key-value pairs.\n",
+      "description": "A JSON formatted array of Layered clothing where each table in the entry\nin the array describes an accessory's AssetId, AccessoryType, Order, and\n(optionally) Puffiness as key-value pairs. This can be edited in the\nproperties windows for the `Class.HumanoidDescription`.\n\nTo make changes from Luau (which is recommended over editing the JSON\ndirectly), use `Class.HumanoidDescription:SetAccessories()` and\n`Class.HumanoidDescription:GetAccessories()`. These methods can also be\nenabled to work with rigid accessories by setting IncludeRigidAccessories\nparameters to true.\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [
+        "NotReplicated",
+        "NotScriptable"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Accessories",
+      "serialization": {
+        "can_load": true,
+        "can_save": false
+      },
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

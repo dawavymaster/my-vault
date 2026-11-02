@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/Humanoid/events/Humanoid.GettingUp",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "1af4bfe057e9081582fce999a667e4a2a9353ee758b36cb3990cd832dbbfe132",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Humanoid.GettingUp",
+      "summary": "Fires when the `Class.Humanoid` enters or leaves the `GettingUp`\n`Enum.HumanoidStateType`.\n",
+      "description": "This event fires when the `Class.Humanoid` enters or leaves the\n`Enum.HumanoidStateType.GettingUp` state, a transition state that is\nactivated shortly after the `Class.Humanoid` enters the\n`Enum.HumanoidStateType.FallingDown|FallingDown` (3 seconds) or\n`Enum.HumanoidStateType.Ragdoll|Ragdoll` (1 second) states.\n\nWhen a `Class.Humanoid` attempts to get back up, this event will first\nfire with an `active` parameter of `true` before shortly after firing\nagain with an `active` parameter of `false`.\n\nTo force a `Class.Humanoid` to fall over, use the\n`Class.Humanoid:ChangeState()` function with\n`Enum.HumanoidStateType.FallingDown`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "active",
+          "type": "boolean",
+          "default": null,
+          "summary": "Whether the `Class.Humanoid` is entering or leaving the `GettingUp`\n`Enum.HumanoidStateType`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "AvatarBehavior"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,63 @@
+{
+  "symbol_id": "classes/Plugin/methods/Plugin:CreatePluginMenu",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Plugin.yaml",
+  "source_sha256": "89a91bfee8b616b48648789c5cf32f4902d227d674ae37d1a1a1b1c20cc8d876",
+  "member_sha256": "7f222b0d07360d0f663a1d6ca4052ac1dc43e7ca7a00668178aceff4d9a280c6",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Plugin:CreatePluginMenu",
+      "summary": "Creates a new plugin menu.\n",
+      "description": "This function creates a new `Class.PluginMenu` which is a context menu\nthat can be shown in Studio that displays a list of\n`Class.PluginAction|PluginActions` and also supports submenus.\n",
+      "code_samples": [
+        "creating-a-pluginaction-and-pluginmenu"
+      ],
+      "parameters": [
+        {
+          "name": "id",
+          "type": "string",
+          "default": null,
+          "summary": "Unique ID for the menu.\n"
+        },
+        {
+          "name": "title",
+          "type": "string",
+          "default": null,
+          "summary": "The text to be displayed when used as a submenu.\n"
+        },
+        {
+          "name": "icon",
+          "type": "string",
+          "default": null,
+          "summary": "The icon to be displayed when used as a submenu.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "PluginMenu",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

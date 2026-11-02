@@ -1,0 +1,52 @@
+{
+  "symbol_id": "classes/DataModel/methods/DataModel:SavePlace",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DataModel.yaml",
+  "source_sha256": "6ccd3a610059f42a9384fddbb5fb2daa45fc687c813f83d168b5e0343d5503a5",
+  "member_sha256": "57f2f0bc35ecb5b242fa388725bb34448a46654e816b8b2f81c0ba1d43d9ff96",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "DataModel:SavePlace",
+      "summary": "Saves the current place.\n",
+      "description": "This function was used by an ancient data persistence method to save the\ncurrent place.\n\nNote:\n\n- In order for this method to work the save place API has to be enabled\n  for the current place.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "saveFilter",
+          "type": "SaveFilter",
+          "default": "SaveAll",
+          "summary": ""
+        }
+      ],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Yields",
+        "Deprecated"
+      ],
+      "deprecation_message": "This item is deprecated. Do not use it for new work.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "ServiceProvider"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

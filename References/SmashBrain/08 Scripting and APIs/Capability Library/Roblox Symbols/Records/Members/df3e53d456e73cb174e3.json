@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/TextChatService/callbacks/TextChatService.OnIncomingMessage",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextChatService.yaml",
+  "source_sha256": "303df4257784e0036ff24b2676c8f9e6e34e9084a995182c6daaa95212d50120",
+  "member_sha256": "1fdf035ddeb04f3ef7c01a98bebe26c0989321693dc31b6587c3587789e287b9",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "callbacks",
+  "source_members": [
+    {
+      "name": "TextChatService.OnIncomingMessage",
+      "summary": "Called when `Class.TextChatService` is receiving an incoming message.\n",
+      "description": "Called when `Class.TextChatService` is receiving an incoming message. Can\nonly be implemented on the client.\n\nUse this to decorate `Class.TextChatMessage|TextChatMessages`. If this\ncallback returns a `Class.TextChatMessageProperties`, those properties are\nmerged with the `Class.TextChatMessage` parameter to create a new\n`Class.TextChatMessage`.\n\nWhen bound to the client sending a message, this callback is run twice;\nfirst when the message is initially sent and received locally, and again\nwhen the client receives the result of the filtered message from the\nserver.\n\nNote that this `Class.TextChatService.OnIncomingMessage` callback runs\n**before** any `Class.TextChannel.OnIncomingMessage` callbacks.\n\nThis should be defined only once in the source code. Multiple bindings\nwill override one another in a non‑deterministic manner. This callback is\nnot invoked when `Class.TextChatService.PlatformIntegratedChat` is set to\n`Enum.RolloutState.Enabled`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "message",
+          "type": "TextChatMessage",
+          "default": null,
+          "summary": "The incoming `Class.TextChatMessage`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "If a `Class.TextChatMessageProperties` is returned, those properties\nare merged with the `Class.TextChatMessage` parameter to create a new\n`Class.TextChatMessage` with those properties, otherwise, if `nil` is\nreturned, then `Class.TextChatMessage` is not changed.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Chat"
+      ],
+      "writeCapabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

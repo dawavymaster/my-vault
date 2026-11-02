@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/ContentProvider/methods/ContentProvider:UnregisterDefaultEncryptionKey",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ContentProvider.yaml",
+  "source_sha256": "e01c5c828f597c51ab6053589abf6668ea3e43f455770793297e3ea44740bf25",
+  "member_sha256": "301f637e60bc3656d1e0021f21eefbc7893bed275717ee19c92955c11a27e2f1",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ContentProvider:UnregisterDefaultEncryptionKey",
+      "summary": "Clears the default encryption key previously set on the\n`Class.ContentProvider`.\n",
+      "description": "Removes the default encryption key registered through\n`Class.ContentProvider:RegisterDefaultEncryptionKey()|RegisterDefaultEncryptionKey()`,\nso that assets without a specifically registered key are no longer\ndecrypted with a fallback key. Keys registered for individual assets\nthrough\n`Class.ContentProvider:RegisterEncryptedAsset()|RegisterEncryptedAsset()`\nare unaffected.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AssetManagement"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,62 @@
+{
+  "symbol_id": "libraries/string/functions/string.gsub",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/libraries/string.yaml",
+  "source_sha256": "38fa6717571966c688736e54bbb9fd5a60a95348cc7d361ce3f34cb313a41554",
+  "member_sha256": "7f1f50dc556ea0728fcd7e090a5dc4b100d8370be49a029c810845e05d45d375",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "string.gsub",
+      "summary": "Returns a copy of `s` in which all or the first `n` occurrences of the\npattern are replaced with the given replacement. The second value returned\nis the total number of substitutions made.\n",
+      "description": "Short for global substitution. Returns a copy of `s` in which all (or the\nfirst `n`, if given) occurrences of the pattern are substituted (replaced)\nwith the given `replacement`. The second value returned is the total\nnumber of substitutions made.\n\nThe `replacement` can be one of several types, each used differently to\ndetermine the actual string:\n\n- string: The pattern is replaced with the string directly\n- table: The string that matched the pattern is looked up in the table as\n  a key, and the value (string) is what replaces it, if it exists.\n- function: Called with the string that matched the pattern, should return\n  the string to replace the matched pattern.\n\nAn optional final argument can be provided which specifies the maximum\nnumber of substitutions to make (for example, stop after 2 replacements)\n\n#### Various Examples\n\n```lua\n-- Basic replacement\nstring.gsub(\"I love tacos!\", \"tacos\", \"Roblox\") --> I love Roblox! 1\n-- Replacement with a pattern\nstring.gsub(\"I like red!\", \"%w+\", \"word\") --> word word word! 3\n-- Replacement table\nstring.gsub(\"I play Roblox.\", \"%w+\", {I=\"Je\", play=\"joue à\"}) --> \"Je joue à Roblox.\" 3\n-- Replacement function\nstring.gsub(\"I have 2 cats.\", \"%d+\", function(n) return tonumber(n) * 12 end) --> \"I have 24 cats.\" 1\n-- Replace only twice\nstring.gsub(\"aaa\", \"a\", \"b\", 2) --> \"bba\" 2\n-- Replacement with capture groups (maximum of nine)\nstring.gsub(\"love2play Roblox\", \"(%w+)(%d+)(%w+)%s+(%w+)\", \"I %1 %2 %3 %4!\") --> \"I love 2 play Roblox!\" 1\n```\n",
+      "parameters": [
+        {
+          "name": "s",
+          "type": "string",
+          "default": null,
+          "summary": "The string whose occurrences of the given pattern shall be replaced.\n"
+        },
+        {
+          "name": "pattern",
+          "type": "string",
+          "default": null,
+          "summary": "The pattern to be matched and replaced.\n"
+        },
+        {
+          "name": "replacement",
+          "type": "Variant",
+          "default": null,
+          "summary": "Determines what should replace the occurrence(s) of the given pattern.\n"
+        },
+        {
+          "name": "replacements",
+          "type": "number",
+          "default": null,
+          "summary": "The maximum number of substitutions to make.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "string",
+          "summary": ""
+        },
+        {
+          "type": "number",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "code_samples": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "library",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

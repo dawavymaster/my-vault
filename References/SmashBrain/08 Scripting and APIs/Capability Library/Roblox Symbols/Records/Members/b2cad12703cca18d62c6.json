@@ -1,0 +1,58 @@
+{
+  "symbol_id": "classes/VoiceChatService/methods/VoiceChatService:GetChatGroupsAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VoiceChatService.yaml",
+  "source_sha256": "2663db4c7b90876b637ea0f740a9987084c7e8f17b8e8048d48c18bf0941dae8",
+  "member_sha256": "14ed0b3674b35ee6156a1e6a5c150c1e804cb675cbd9cbb721a22f3849ef55a0",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "VoiceChatService:GetChatGroupsAsync",
+      "summary": "Returns chat group IDs that indicate which players can voice chat\ntogether.\n",
+      "description": "Returns a sorted array of arrays of chat group IDs for the given players.\nEach chat group ID is a string that represents a communication-compatible\ngroup within the current universe.\n\nIf two or more players share the same chat group ID, those players are\neligible to voice chat with each other based on their age-check status,\nvoice chat eligibility, and communication settings.\n\nThis method is server-side only and intended for real-time use cases such\nas matchmaking and teleporting. Chat group IDs are unique to the current\nuniverse, may change over time, and should not be stored once the user has\nleft the experience. While you can hold onto the data returned for the\npurposes of gameplay while the user is in the experience, this data should\nnot be stored after they've left.\n\nTo use this method, you must enable **Chat & Voice Groups APIs** in\n**Experience Settings** ⟩ **Communication** in Roblox Studio and agree to\nthe Roblox Terms of Use.\n\nIn Roblox Studio this API is only available when the experience is running\nin **Team Test**.\n",
+      "code_samples": [
+        "VoiceChatService-Chat-Groups-Teleport",
+        "VoiceChatService-GetChatGroupsAsync"
+      ],
+      "parameters": [
+        {
+          "name": "players",
+          "type": "Instances",
+          "default": null,
+          "summary": "A list of `Class.Player|Players` currently in the experience to\nevaluate for voice chat compatibility.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "A sorted array of arrays of chat group ID strings. Players who share a\nmatching chat group ID are eligible to voice chat with each other.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Audio",
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

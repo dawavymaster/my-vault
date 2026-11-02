@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/DragDetector/properties/DragDetector.ApplyAtCenterOfMass",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DragDetector.yaml",
+  "source_sha256": "92e6c2d5dbaadfdfd750fa1a420fee657804cccc39d4c2a7c1543f0126eb133a",
+  "member_sha256": "f6ec1c38ef6a221429d67ed43276e4458db355109e2750eac92fcebd0da0c35f",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "DragDetector.ApplyAtCenterOfMass",
+      "summary": "Whether constraint force is applied to the object's center of mass.\n",
+      "description": "When false (default), constraint force is applied at the point the user\nclicks on. When true, force is applied at the object's center of mass.\nOnly relevant if `Class.DragDetector.ResponseStyle|ResponseStyle` is\n`Enum.DragDetectorResponseStyle.Physical` and the parent object is\nunanchored.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Physics Response",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics",
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "ClickDetector"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/ChatInputBarConfiguration/properties/ChatInputBarConfiguration.BackgroundTransparency",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ChatInputBarConfiguration.yaml",
+  "source_sha256": "4f2b71f80be5509add972889c2e454da810fa526d131bc5d9c4da1a6f616ede2",
+  "member_sha256": "777eb88bebd857f31ec2c9540e365687c360031f902d1a3d469ada99996909ef",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ChatInputBarConfiguration.BackgroundTransparency",
+      "summary": "Background transparency of the default chat input bar.\n",
+      "description": "Background transparency of the default chat input bar as a number between\n`0` and `1`. This value is multiplied with the user's\n`Class.GuiService.PreferredTransparency` to create the effective\nbackground transparency used by the chat input bar, which may be more\nopaque than this value set here. Default value is `0.2`.\n",
+      "code_samples": [],
+      "type": "double",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "TextChatConfigurations"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

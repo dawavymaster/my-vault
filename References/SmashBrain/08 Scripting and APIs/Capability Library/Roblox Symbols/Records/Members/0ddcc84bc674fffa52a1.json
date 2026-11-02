@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/UITableLayout/properties/UITableLayout.FillEmptySpaceColumns",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UITableLayout.yaml",
+  "source_sha256": "52a023ee16ca818ca55bdc01bceb3bd91a6d56f29be7a46091e2aa206beb6681",
+  "member_sha256": "6ff338b7dc573e36bfd563d484667087b6ba9243e2827482072c57f7821037e1",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UITableLayout.FillEmptySpaceColumns",
+      "summary": "Determines whether cells are sized such that they occupy the horizontal\nspace of the parent UI element.\n",
+      "description": "FillEmptySpaceColumns determines whether cells' X size are set such that\nthe entire horizontal space of the parent UI element is used. Enabling\nthis is useful for making sure your table takes up a more easily\npredictable amount of horizontal space (the X-axis size of the parent UI\nelement). It is still possible that a `Class.UISizeConstraint` applied to\ncells will cause underflow/overflow.\n\nWhen enabling this property, the column widths will be approximately equal\nto the parent's `Class.GuiBase2d.AbsoluteSize`.X component divided by the\nnumber of columns (not accounting for padding or other factors).\n",
+      "code_samples": [
+        "Build-UI-Table"
+      ],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "UIGridStyleLayout"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/MemoryStoreService/methods/MemoryStoreService:GetQueue",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MemoryStoreService.yaml",
+  "source_sha256": "d3ace358fb6db77970a714df9a4569ef9ee02ca90b9fd529dc465efcbb5ecc28",
+  "member_sha256": "e44ee8eaf781e857c5b69fa93a9bafef6bb56c77f9002b9d9de56bc97f29422b",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "MemoryStoreService:GetQueue",
+      "summary": "Returns a `Class.MemoryStoreQueue` instance for the provided name.\n",
+      "description": "Returns a `Class.MemoryStoreQueue` instance for the provided name. The\nname is global within the game, thus any place that uses the same name\naccesses the same queue.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "name",
+          "type": "string",
+          "default": null,
+          "summary": "Name of the queue.\n"
+        },
+        {
+          "name": "invisibilityTimeout",
+          "type": "int",
+          "default": 30,
+          "summary": "**(Optional)** Invisibility timeout, in seconds, for read operations\nthrough this queue instance. If not provided, defaults to 30 seconds.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "MemoryStoreQueue",
+          "summary": "A `Class.MemoryStoreQueue` instance for the provided name.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DataStore"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

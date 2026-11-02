@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/BasePart/properties/BasePart.RootPriority",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BasePart.yaml",
+  "source_sha256": "f5d0f480c5d10d86fd1a197ce1594cc54e5f6308679975e1a28235704c4f4e1e",
+  "member_sha256": "511c2292e3b05fa52f130e1ce45ed2a1a5aff942267ed4d5a7366ff38b43249b",
+  "source_ordinals": [
+    58
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BasePart.RootPriority",
+      "summary": "The main rule in determining the root part of an assembly.\n",
+      "description": "This property is an integer between `-127` and `127` that takes precedence\nover all other rules for root part sort. When considering multiple parts\nthat are not `Class.BasePart.Anchored|Anchored` and which share the same\n`Class.BasePart.Massless|Massless` value, a part with a higher\n`RootPriority` will take priority over those with lower `RootPriority`.\n\nYou can use this property to control which part of an assembly is the root\npart and keep the root part stable if size changes.\n\nSee also [Assemblies](../../../physics/assemblies.md), an article\ndocumenting what root parts are and how to use them.\n",
+      "code_samples": [],
+      "type": "int",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Part",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

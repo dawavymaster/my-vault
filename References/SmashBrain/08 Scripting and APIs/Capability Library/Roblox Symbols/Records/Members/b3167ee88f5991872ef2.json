@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Lighting/properties/Lighting.LightingStyle",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Lighting.yaml",
+  "source_sha256": "cfb69e7518308d9da487d301f44decff24024501a16e5517006248df6a6a3378",
+  "member_sha256": "fdbdd0fd273ede5adbb9eda037f756db60dd41d15597c12c8e0cdbe0280be591",
+  "source_ordinals": [
+    14
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Lighting.LightingStyle",
+      "summary": "The artistic intent behind lighting in the experience.\n",
+      "description": "`LightingStyle` indicates the artistic intent behind lighting in the\nexperience, as an `Enum.LightingStyle` option. `Enum.LightingStyle.Soft`\nis the stylized look; `Enum.LightingStyle.Realistic` is the naturalistic\nlook. The actual shadowing path also depends on\n`Class.Lighting.PrioritizeLightingQuality|PrioritizeLightingQuality` (for\nexample, Soft with that property enabled uses shadow maps rather than\nvoxel lighting).\n",
+      "code_samples": [],
+      "type": "LightingStyle",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Environment"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

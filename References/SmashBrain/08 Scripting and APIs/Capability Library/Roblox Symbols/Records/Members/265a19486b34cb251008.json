@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/InputAction/events/InputAction.StateChanged",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/InputAction.yaml",
+  "source_sha256": "e1a702e50dc89a197e2ac3758ee9907362bbf6f771422c1fa7abb7ffd9590e09",
+  "member_sha256": "7c11f8f43ad053c3c043b0d1b24ca20b87d83a7ffb7e2f27fa0b647bbddc0f6d",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "InputAction.StateChanged",
+      "summary": "Fires for all `Enum.InputActionType` types whenever the state changes,\nexcept if the state attempts to transition to the same state.\n",
+      "description": "This event fires for all `Enum.InputActionType` types whenever the state\nchanges, except if the state attempts to transition to the same state.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "value",
+          "type": "Variant",
+          "default": null,
+          "summary": "The new state of the `Class.InputAction`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/GuiService/methods/GuiService:GetInspectMenuEnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GuiService.yaml",
+  "source_sha256": "581011d8695bc9b8bc85908f82313432abd58504462bbe128b41b7efac77269e",
+  "member_sha256": "185a8d1fbaf17d89a2c452b7a24b0b8ddf8484f783e794e84fbb8ba3dd41addd",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "GuiService:GetInspectMenuEnabled",
+      "summary": "Returns whether the avatar inspection menu is enabled.\n",
+      "description": "This method returns whether the\n[Avatar Inspect Menu](../../../players/avatar-inspect-menu.md) is\ncurrently enabled. The feature is enabled by default and can be disabled\nusing the\n`Class.GuiService:SetInspectMenuEnabled()|SetInspectMenuEnabled()` method.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": "Whether the avatar inspection menu is enabled.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,52 @@
+{
+  "symbol_id": "classes/UserInputService/events/UserInputService.TouchEnded",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UserInputService.yaml",
+  "source_sha256": "f0485ef80d6f5b5201b64a2d38a4c9e02a012a26a219068a0569c7b42bf81895",
+  "member_sha256": "69b9f526880e4f1caf1c410f8ed100b55edf786f983699469e62704ef00d07e9",
+  "source_ordinals": [
+    14
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "UserInputService.TouchEnded",
+      "summary": "Fires when a user releases their finger from the screen of a\n`Class.UserInputService.TouchEnabled|TouchEnabled` device.\n",
+      "description": "This event fires when a user releases their finger from the screen of a\n`Class.UserInputService.TouchEnabled|TouchEnabled` device. Can be paired\nwith `Class.UserInputService.TouchStarted|TouchStarted` to determine when\na user starts and stops touching the screen.\n\nNote that this event only fires when the Roblox client window is in focus.\nIt will not fire when the window is minimized.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "touch",
+          "type": "InputObject",
+          "default": null,
+          "summary": "An `Class.InputObject` instance containing information about the\nuser's input. This is the same object throughout the lifetime of the\ntouch, so comparing `Class.InputObject|InputObjects` when they are\ntouch objects is valid to determine if it's the same finger.\n"
+        },
+        {
+          "name": "gameProcessedEvent",
+          "type": "boolean",
+          "default": null,
+          "summary": "Indicates whether the engine internally observed this input and acted\non it. Generally this refers to UI processing, so if a button was\ntouched or clicked from this input, `gameProcessedEvent` will be\n`true`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

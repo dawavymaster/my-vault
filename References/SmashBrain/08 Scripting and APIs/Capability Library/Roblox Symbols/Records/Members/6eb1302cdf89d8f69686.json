@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/AngularVelocity/properties/AngularVelocity.RelativeTo",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AngularVelocity.yaml",
+  "source_sha256": "54c241169111680c0d87dd5df2c401061eb669b926ef58ec9ae3275a81ff6f60",
+  "member_sha256": "60b443dcd5a0bb61153fc3cdd1daf8d3bdcc13734cc8090a5bb7529a905bfe4a",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AngularVelocity.RelativeTo",
+      "summary": "The `Enum.ActuatorRelativeTo` value specifying the coordinate frame in\nwhich the `Class.AngularVelocity.AngularVelocity|AngularVelocity` vector\nis expressed; defaults to `Enum.ActuatorRelativeTo|World`.\n",
+      "description": "The coordinate frame in which the\n`Class.AngularVelocity.AngularVelocity|AngularVelocity` vector is\nexpressed, selected by an `Enum.ActuatorRelativeTo` value. If set to\n`Enum.ActuatorRelativeTo|World`, the angular velocity vector is used as\nis. If set to `Enum.ActuatorRelativeTo|Attachment1`, the angular velocity\nis transformed by the `Datatype.CFrame` of the assigned attachment.\n\n`Class.AngularVelocity.RelativeTo|RelativeTo` can also be set to\n`Enum.ActuatorRelativeTo|Attachment0`, but it makes no physical sense and\nwill lead to unpredictable behaviors.\n",
+      "code_samples": [],
+      "type": "ActuatorRelativeTo",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Torque",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

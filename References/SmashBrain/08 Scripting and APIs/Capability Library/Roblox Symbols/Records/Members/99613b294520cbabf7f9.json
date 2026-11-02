@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/InputBinding/methods/InputBinding:Fire",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/InputBinding.yaml",
+  "source_sha256": "d236f5bc710ba4009ca15c4f2bc23ceb01da59ec491deb0b0df064fa9461fdee",
+  "member_sha256": "027150ac0805e2a6c58cea89a9f19a007feef0b0b1c659984e18612bbb6ed794",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "InputBinding:Fire",
+      "summary": "Programmatically updates the parent `Class.InputAction` state through this\nbinding.\n",
+      "description": "Programmatically updates the parent `Class.InputAction` to the given state\nand fires the appropriate signals (`Class.InputAction.Pressed|Pressed`,\n`Class.InputAction.Released|Released`,\n`Class.InputAction.StateChanged|StateChanged`).\n\nThis method can only be called on bindings with\n`Class.InputBinding.Type|Type` set to `Enum.InputBindingType|Scriptable`.\nCalling it on an `Enum.InputBindingType|Automatic` binding will throw an\nerror.\n\nThe `state` parameter must match the `Class.InputAction.Type|Type` of the\nparent `Class.InputAction`:\n\n- `Enum.InputActionType|Bool` expects a `boolean`\n- `Enum.InputActionType|Direction1D` expects a `number`\n- `Enum.InputActionType|Direction2D` expects a `Datatype.Vector2`\n- `Enum.InputActionType|Direction3D` expects a `Datatype.Vector3`\n- `Enum.InputActionType|ViewportPosition` expects a `Datatype.Vector2`\n\nPassing a mismatched type will cause an error. This method respects the\nsame deduplication rules as hardware input, as in consecutive calls with\nthe same state value will not re‑fire events.\n\nThe parent `Class.InputAction` must be `Class.InputAction.Enabled|Enabled`\nand its ancestor `Class.InputContext` must also be\n`Class.InputContext.Enabled|Enabled`, otherwise the call is silently\nignored.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "state",
+          "type": "Variant",
+          "default": null,
+          "summary": "The state value to apply; must match the parent action's\n`Class.InputAction.Type|Type`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Input"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

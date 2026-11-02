@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/Clothing/properties/Clothing.Color3",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Clothing.yaml",
+  "source_sha256": "bce3b3d0057496a5e5744dea8730a25da8ba6c131bb29c98a8571046c86b0b8c",
+  "member_sha256": "19ec8c50cea1254c475a7ff9c86db9f498a302cd7adea06eb4814860ff09f766",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Clothing.Color3",
+      "summary": "Determines the colorization to be applied to the `Class.Clothing` texture.\n",
+      "description": "This property determines the colorization to be applied to the\n`Class.Clothing` texture. The default colorization value is\n`Datatype.Color3|Color3.new(1, 1, 1)` (white), at which no colorization\noccurs.\n\nThis property is useful for creating outfits that have many different\ncolor variations but share the same basic look, possibly for a character\ncreator in a roleplaying game or generating a lot of different varied\nNPCs.\n\nSee also `Class.ShirtGraphic.Color3` which determines the colorization to\nbe applied to the `Class.ShirtGraphic` texture.\n",
+      "code_samples": [],
+      "type": "Color3",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "CharacterAppearance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,54 @@
+{
+  "symbol_id": "classes/RunService/methods/RunService:GetPredictionStatus",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/RunService.yaml",
+  "source_sha256": "b522390159a1a4f16b748fd5db7c7d0d14973256d08ab3e26a4134f3d6d54adb",
+  "member_sha256": "84f37d4e225ec24b9903689683ef248617e5e074ffaf9ea6627c8acaf2efadf1",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "RunService:GetPredictionStatus",
+      "summary": "Checks the `Enum.PredictionStatus` of a specific context instance, useful\nfor debugging scripts affecting multiple instances where some might be\npredicted and others might not.\n",
+      "description": "Clients can use this method to check the `Enum.PredictionStatus` of a\nspecific context instance, useful for debugging scripts affecting multiple\ninstances (vehicle controllers, custom physics, etc.) where some might be\npredicted and others might not. This method is also useful for debugging\nand observing the effects of `Enum.PredictionMode.Automatic` prediction\nmode.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "context",
+          "type": "Instance",
+          "default": null,
+          "summary": "The `Class.Instance` for which to check prediction status.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "PredictionStatus",
+          "summary": "The `Enum.PredictionStatus` of the given instance, indicating whether\nit is predicted, authoritative, or not participating in prediction.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

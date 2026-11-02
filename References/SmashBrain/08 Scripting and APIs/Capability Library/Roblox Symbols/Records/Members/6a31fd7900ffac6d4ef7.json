@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ParticleEmitter/properties/ParticleEmitter.ShapePartial",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ParticleEmitter.yaml",
+  "source_sha256": "d4c41ec398774118b8cf309ada64f4bf3b86525b03ec67edc577d205439ffefc",
+  "member_sha256": "3592ab2ea0a1fa76d810df841a8ac4fd29920c2e6fd56888190d0e85c12ccc17",
+  "source_ordinals": [
+    25
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ParticleEmitter.ShapePartial",
+      "summary": "Influences particle emission from cylinder, disc, sphere, and box shapes.\n",
+      "description": "Depending on the `Class.ParticleEmitter.Shape|Shape` value, this property\nperforms a different action:\n\n- For cylinders, it specifies the top radius proportion. A value of 0\n  means the top of the cylinder has zero radius, making it a cone. A value\n  of 1 means the cylinder has no deformation.\n\n- For discs, it specifies the inner radius proportion. A value of 0 means\n  the disc is fully closed (circle/ellipse), while a value of 1 means\n  emission only occurs on the outermost rim of the disc. Values between 0\n  and 1 emit from an annulus with a certain thickness.\n\n- For spheres, it specifies the hemispherical angle over which particles\n  emit. A value of 1 means particles emit from the entire sphere; a value\n  of 0.5 means particles emit from a half-dome; a value of 0 means\n  particles only emit from a single point at the north pole.\n\nFor visual examples, see\n[here](../../../effects/particle-emitters.md#shape).\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "EmitterShape",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

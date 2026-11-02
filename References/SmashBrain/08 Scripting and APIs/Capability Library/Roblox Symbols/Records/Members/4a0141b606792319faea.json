@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/BillboardGui/properties/BillboardGui.ExtentsOffsetWorldSpace",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BillboardGui.yaml",
+  "source_sha256": "290164a76e3434042cf921e23f1f54b7b0a82de4a085dee7734408e363e33d16",
+  "member_sha256": "c804ecf90624cd018181067c97564ebad337c69635b81dc28796f79b44780c10",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BillboardGui.ExtentsOffsetWorldSpace",
+      "summary": "Determines how the `Class.BillboardGui` is offset from its\n`Class.BillboardGui.Adornee|Adornee`, relative to the global axes, in\nunits half the dimensions of the model's axis-aligned bounding box.\n",
+      "description": "This property determines how the `Class.BillboardGui` is offset from its\n`Class.BillboardGui.Adornee|Adornee`, relative to the global axes, in\nunits half the dimensions of the model's axis-aligned bounding box.\n\nSee also `Class.BillboardGui.StudsOffset|StudsOffset` which works\nsimilarly but uses stud units, or\n`Class.BillboardGui.ExtentsOffset|ExtentsOffset` which works similarly\nexcept the offset orientation is relative to the `Class.Camera`.\n",
+      "code_samples": [],
+      "type": "Vector3",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "LayerCollector"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

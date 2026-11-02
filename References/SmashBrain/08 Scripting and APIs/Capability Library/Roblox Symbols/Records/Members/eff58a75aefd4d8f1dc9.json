@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/StarterPlayer/properties/StarterPlayer.EnableMouseLockOption",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/StarterPlayer.yaml",
+  "source_sha256": "cf10175de35b815f3db69b18618dadc40e24d5ee8c4c7880dc7d6d06c043273a",
+  "member_sha256": "8eb041773c74e92b0829153ffcda5d22d76e8e814a90b79c60b73a77e41a5fb8",
+  "source_ordinals": [
+    20
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "StarterPlayer.EnableMouseLockOption",
+      "summary": "Determines if a player can toggle mouse lock by default.\n",
+      "description": "This property determines if a player can toggle mouse lock by default.\n\nMouselock will lock the player's cursor to the center of the screen.\nMoving the mouse will rotate the `Class.Camera` and `Class.Player` will\nmove relative to the current rotation of the camera.\n\nThis property sets the value of `Class.Player.DevEnableMouseLock`.\n\nNote that shift-lock related APIs are in the process of being deprecated,\nso it's recommended to use `Class.UserInputService.MouseBehavior` instead\nto lock the mouse.\n",
+      "code_samples": [
+        "enabling-a-player-s-mouse-lock"
+      ],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Controls",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

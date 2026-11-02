@@ -1,0 +1,72 @@
+{
+  "symbol_id": "classes/ScriptDocument/methods/ScriptDocument:ForceSetSelectionAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ScriptDocument.yaml",
+  "source_sha256": "e2348a62542209186365286c08383c14d724063432e78f6bd9b78922e2a8940b",
+  "member_sha256": "7b495e334e6dafcc189d423dd431c1177c452db7030180abf528c34ab84c3f08",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ScriptDocument:ForceSetSelectionAsync",
+      "summary": "Asks the editor to set its cursor selection to the argument values.\n",
+      "description": "Asks the editor to set its cursor selection to the argument values. Both\nanchor arguments must be passed, or neither. If neither is passed, then\nthey each default to being the same as the corresponding cursor argument.\nThe editor might decline to update its cursor if the text content of the\ndocument has changed. Unlike\n`Class.ScriptDocument:RequestSetSelectionAsync()`, the editor will not\ndecline to move its cursor if the cursor has moved since the request was\nmade. Returns (true, nil) if the cursor was updated, and (false, string)\nwith an explanation string if it was not. Yields the current thread until\nthe editor replies.\n",
+      "code_samples": [
+        "ScriptDocument-ForceSetSelectionAsync"
+      ],
+      "parameters": [
+        {
+          "name": "cursorLine",
+          "type": "int",
+          "default": null,
+          "summary": "The 1-indexed line number for the cursor position.\n"
+        },
+        {
+          "name": "cursorCharacter",
+          "type": "int",
+          "default": null,
+          "summary": "The 1-indexed UTF-8 byte offset within the line for the cursor\nposition.\n"
+        },
+        {
+          "name": "anchorLine",
+          "type": "int?",
+          "default": "nil",
+          "summary": "The 1-indexed line number for the anchor position. Defaults to\n`cursorLine` if not provided.\n"
+        },
+        {
+          "name": "anchorCharacter",
+          "type": "int?",
+          "default": "nil",
+          "summary": "The 1-indexed UTF-8 byte offset within the line for the anchor\nposition. Defaults to `cursorCharacter` if not provided.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "A tuple where the first element is `true` if the cursor was updated,\nor `false` followed by a string explaining why the update was\ndeclined.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

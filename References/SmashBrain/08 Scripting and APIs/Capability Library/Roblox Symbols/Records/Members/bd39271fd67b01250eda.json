@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/TextChatMessage/properties/TextChatMessage.ChatWindowMessageProperties",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextChatMessage.yaml",
+  "source_sha256": "faf376f16a815667609e3c8d8e299185555fe62866232d6656c8a396e65ed081",
+  "member_sha256": "1ee0b612ed080bef3ea4707694f4c0977fa744095a82f73268133210d0cf4cee",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextChatMessage.ChatWindowMessageProperties",
+      "summary": "A reference to the `Class.ChatWindowMessageProperties` that overrides the\nappearance of this message in the chat window.\n",
+      "description": "A reference to the `Class.ChatWindowMessageProperties` instance that\noverrides `Class.ChatWindowConfiguration` properties for this individual\nmessage as displayed in the chat window.\n\nThis property is `nil` by default. It is populated when your\n`Class.TextChatService.OnChatWindowAdded` callback returns a\n`Class.ChatWindowMessageProperties` instance, typically created with\n`Class.ChatWindowConfiguration:DeriveNewMessageProperties()`: the returned\ninstance is stored here on the resulting `Class.TextChatMessage`. Any\nproperties set on it take precedence over the shared\n`Class.ChatWindowConfiguration` when the message is rendered.\n",
+      "code_samples": [],
+      "type": "ChatWindowMessageProperties",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

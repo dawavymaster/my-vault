@@ -1,0 +1,56 @@
+{
+  "symbol_id": "classes/RecommendationService/methods/RecommendationService:UpdateItemAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/RecommendationService.yaml",
+  "source_sha256": "f6481bd332aba4450fa8796cd4c5363b4433ca2bdd8fc8eae5734a5537cc56a5",
+  "member_sha256": "e6d0aea37a8989baac4856126f45f781b1363c5d84357e9f8fa66ccf6b3992e5",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "RecommendationService:UpdateItemAsync",
+      "summary": "Updates the mutable attributes of an existing recommendation item.\n",
+      "description": "This function updates the attributes of an existing recommendation item.\nIt takes an `updateRecommendationItemRequest` dictionary containing the\n`itemId` and the fields to be updated. Any fields not included in the\nrequest will remain unchanged.\n\nItems with their\n`Enum.RecommendationItemVisibility|RecommendationItemVisibility` set to\n`Private` are not recommended to other users, but they can still be\nreturned when a user requests their own creations by using the\n`ConfigName` of `PlayerOwnedItems`.\n\nIn Roblox Moments, moderated items are set to `Private`. While this\nprevents other users from seeing them, the item creator can still see\nthese moderated items and check their moderation status in their **My\nMoments** tab.\n\nThis function can only be called from the **server**.\n",
+      "code_samples": [
+        "UpdateItemAsync-example"
+      ],
+      "parameters": [
+        {
+          "name": "updateRecommendationItemRequest",
+          "type": "Dictionary",
+          "default": null,
+          "summary": "A dictionary containing the following fields:\n\n- `ItemId` &mdash; The ID of the item to update.\n- `ReferenceId` &mdash; The new developer-defined string to identify\n  the item.\n- `Creator` &mdash; The new creator for the item. Creator is a table\n  containing two fields: `CreatorId: number` and\n  `CreatorType: Enum.CreatorType`.\n- `Duration` &mdash; The new duration for the content in seconds.\n- `Visibility` &mdash; The new visibility setting for the item.\n- `Attributes` &mdash; The new table of attributes for the item.\n- `CustomTags` &mdash; The new list of string tags. Individual custom\n  tags can't contain commas.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": "No return value.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

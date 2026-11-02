@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/AvatarEditorService/methods/AvatarEditorService:PromptAllowInventoryReadAccess",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AvatarEditorService.yaml",
+  "source_sha256": "16c9a7d3db295aee1822953bee2d5d516a2cb42e7c6e65e697c0fdbd72913064",
+  "member_sha256": "9f60ee3891cd05c702abbc914c7e640a0764c2f13702dad1e222c31e5d82127a",
+  "source_ordinals": [
+    25
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AvatarEditorService:PromptAllowInventoryReadAccess",
+      "summary": "Prompts the `Class.Players.LocalPlayer` to allow the developer to read\nwhat items the user has in their inventory and other avatar editor related\ninformation.\n",
+      "description": "Prompts the `Class.Players.LocalPlayer` to allow the developer to read\nwhat items the user has in their inventory and other avatar editor related\ninformation. The prompt needs to be confirmed by the user for the\ndeveloper to use `Class.AvatarEditorService:GetInventoryAsync()`,\n`Class.AvatarEditorService:GetOutfitsAsync()` and\n`Class.AvatarEditorService:GetFavoriteAsync()`. Permission does not\npersist between sessions.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Players",
+        "AssetRead"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

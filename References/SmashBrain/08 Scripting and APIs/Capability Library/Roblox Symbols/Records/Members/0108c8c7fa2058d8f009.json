@@ -1,0 +1,81 @@
+{
+  "symbol_id": "classes/TeleportService/methods/TeleportService:TeleportToSpawnByName",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TeleportService.yaml",
+  "source_sha256": "fdacac99effcc96d2b524aa9a7773827b4bdc64caa3255dcfd380d004f44eb97",
+  "member_sha256": "cb5972d9595b906d110f4b6d37a2cb1a6f112645778413791ad9248618197140",
+  "source_ordinals": [
+    14
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "TeleportService:TeleportToSpawnByName",
+      "summary": "A variant of `Class.TeleportService:Teleport()` that causes the\n`Class.Player` to spawn at a `Class.SpawnLocation` of the given name at\nthe destination place.\n",
+      "description": "This method should not be used for new work; the numerous teleport\nfunctions have been combined into a single method,\n`Class.TeleportService:TeleportAsync()|TeleportAsync()`, which should be\nused instead.\n",
+      "code_samples": [
+        "TeleportService-TeleportToSpawnByName1"
+      ],
+      "parameters": [
+        {
+          "name": "placeId",
+          "type": "int64",
+          "default": null,
+          "summary": "The ID of the place to teleport to.\n"
+        },
+        {
+          "name": "spawnName",
+          "type": "string",
+          "default": null,
+          "summary": "The name of the `Class.SpawnLocation` to spawn at.\n"
+        },
+        {
+          "name": "player",
+          "type": "Instance",
+          "default": "nil",
+          "summary": "The `Class.Player` to teleport, if this function is being called from\nthe client this defaults to the `Class.Players.LocalPlayer`.\n"
+        },
+        {
+          "name": "teleportData",
+          "type": "Variant",
+          "default": null,
+          "summary": "Optional data to be passed to the destination place. Can be retrieved\nusing `Class.TeleportService:GetLocalPlayerTeleportData()`.\n"
+        },
+        {
+          "name": "customLoadingScreen",
+          "type": "Instance",
+          "default": "nil",
+          "summary": "Optional custom loading screen to be placed in the `Class.CoreGui` at\nthe destination place. Can be retrieved using\n`Class.TeleportService:GetArrivingTeleportGui()`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "Use `Class.TeleportService:TeleportAsync()|TeleportAsync()` instead. For a\nmigration guide, see\n[Teleport between places](../../../projects/teleport.md#migrate-to-secure-teleports).\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "UI",
+        "Teleport"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

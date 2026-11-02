@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/SensorBase/properties/SensorBase.UpdateType",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SensorBase.yaml",
+  "source_sha256": "9d48bd8aaed40013f0e8343ad67ef2945efddafe23fd16df089e5a87da83460d",
+  "member_sha256": "a09554b470540f47c714224a271ddbb27f5c54a6a8492781508500acccdb9234",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "SensorBase.UpdateType",
+      "summary": "Determines how the sensor will update its output data.\n",
+      "description": "Determines how the sensor will update its output data.\n\nWith `Enum.SensorUpdateType.OnRead`, internal sensor logic is run so that\nthe output properties are always up to date. In this mode, the sensor will\nonly run if you read the properties and they are currently outdated.\n\nWith `Enum.SensorUpdateType.Manual`, the output properties will never\nchange. Instead, you can write your own scripts to set the output\nproperties as you like.\n",
+      "code_samples": [],
+      "type": "SensorUpdateType",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Settings",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,77 @@
+{
+  "symbol_id": "classes/AnalyticsService/methods/AnalyticsService:LogProgressionCompleteEvent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AnalyticsService.yaml",
+  "source_sha256": "6318b536d06d2e7c21550660d5c381680fdf72bf6ac76158c0eee2ef63f49123",
+  "member_sha256": "423a517882cd43bbf54f2265a5543d239f9890fdfdcad39b2c6bc6a936ace634",
+  "source_ordinals": [
+    11
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AnalyticsService:LogProgressionCompleteEvent",
+      "summary": "Logs an event for when a user has completed a level attempt.\n",
+      "description": "Logs an event for when a user has completed a level attempt. This event\ndoes not currently display in any Roblox-provided charts.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "player",
+          "type": "Player",
+          "default": null,
+          "summary": "The player who triggered the event.\n"
+        },
+        {
+          "name": "progressionPathName",
+          "type": "string",
+          "default": null,
+          "summary": "The name of the progression path this event belongs to, such as a\nworld, chapter, or level group. This groups related progression events\ntogether. Cannot be empty and cannot contain a comma `,`, double quote\n`\"`, single quote `'`, or newline character.\n"
+        },
+        {
+          "name": "level",
+          "type": "int",
+          "default": null,
+          "summary": "The numeric level the player is progressing through within the\nprogression path.\n"
+        },
+        {
+          "name": "levelName",
+          "type": "string",
+          "default": null,
+          "summary": "The name of the level associated with this event. This field is used\nfor display purposes in Roblox-provided charts.\n"
+        },
+        {
+          "name": "customFields",
+          "type": "Dictionary",
+          "default": "nil",
+          "summary": "Optional dictionary of custom fields that will provide breakdowns in\nRoblox-provided charts. Only specific keys, provided by\n`Enum.AnalyticsCustomFieldKeys`, will be used for these breakdowns.\nLimited to 8,000 unique combinations of values across the three custom\nfields per experience.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

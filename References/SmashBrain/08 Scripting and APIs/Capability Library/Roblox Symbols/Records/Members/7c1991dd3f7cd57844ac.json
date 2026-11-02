@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/UIDragDetector/properties/UIDragDetector.MaxDragAngle",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UIDragDetector.yaml",
+  "source_sha256": "63e9ff0dff42c110460a744693e3a765a2956315b8516c0a27a701b90ea8ffa1",
+  "member_sha256": "b543930be64b81dbac00d51fcb0835fa4c488757fc097d4cc882141ed077bdc7",
+  "source_ordinals": [
+    13
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UIDragDetector.MaxDragAngle",
+      "summary": "Along with `Class.UIDragDetector.MinDragAngle|MinDragAngle`, impedes the\ndetector's attempts to generate rotational motion.\n",
+      "description": "If this property is greater than\n`Class.UIDragDetector.MinDragAngle|MinDragAngle`, rotation will be clamped\nwithin the range of `Class.UIDragDetector.MinDragAngle|MinDragAngle` and\n`Class.UIDragDetector.MaxDragAngle|MaxDragAngle`. Positive values impede\nclockwise rotation while negative values impede counterclockwise rotation.\n\nThis is not a constraint; it merely impedes the detector's attempts to\ngenerate motion in order to remain within limits. See\n`Class.UIDragDetector:AddConstraintFunction()|AddConstraintFunction()` to\nadd custom constraint to a drag.\n\nOnly relevant if `Class.UIDragDetector.DragStyle|DragStyle` is\n`Enum.UIDragDetectorDragStyle.Rotate`.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Drag Limits",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "UIComponent"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

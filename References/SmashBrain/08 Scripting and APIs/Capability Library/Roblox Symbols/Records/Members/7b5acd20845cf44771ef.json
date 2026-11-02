@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/TextChannelWindow/properties/TextChannelWindow.Target",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextChannelWindow.yaml",
+  "source_sha256": "9495c9d23d4436b849a44cbcfb2d113662c49a0b44e932a4d2e4655481f2c1b5",
+  "member_sha256": "d384f07ba76d3a3b8cf6330d2634bb73e0c0a74f52cb7efebb303b37f9799277",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextChannelWindow.Target",
+      "summary": "",
+      "description": "A reference to the `Class.TextChannel` whose messages this window renders.\nWhen set, the window shows messages from the specified channel. Setting\nthis property to `nil` disconnects the window from any channel so it\ndisplays no messages.\n\nThe default value is `nil` (no channel linked).\n",
+      "code_samples": [],
+      "type": "TextChannel",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI",
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/UnreliableRemoteEvent/methods/UnreliableRemoteEvent:FireAllClients",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UnreliableRemoteEvent.yaml",
+  "source_sha256": "45d932ee9f438465c954b35efcf6861d948a6370a9afda82fb1283a98ff5001f",
+  "member_sha256": "d0d428c5a7729e4642c53e87a5ba4e8a11d22121b19e19000d1302f70552d72f",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "UnreliableRemoteEvent:FireAllClients",
+      "summary": "Fires the `Class.UnreliableRemoteEvent.OnClientEvent|OnClientEvent` event\nfor all connected clients. Has a 1000 byte limit to the payload of the\nevent. Events with larger payloads are dropped.\n",
+      "description": "Fires the `Class.UnreliableRemoteEvent.OnClientEvent|OnClientEvent` event\nfor all connected clients. Unlike\n`Class.UnreliableRemoteEvent:FireClient()|FireClient()`, this event does\nnot take a target `Class.Player` as the first argument, since it fires to\nmultiple clients. Since this method is used to communicate from the server\nto clients, it only works when used in a `Class.Script`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "arguments",
+          "type": "Tuple",
+          "default": null,
+          "summary": "Values to pass to all\n`Class.UnreliableRemoteEvent.OnClientEvent|OnClientEvent` events\nconnected to the same `Class.UnreliableRemoteEvent`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "RemoteEvent"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "BaseRemoteEvent"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

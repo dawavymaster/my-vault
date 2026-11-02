@@ -1,0 +1,195 @@
+{
+  "timelineFrameCount": 72,
+  "nativePixels": [
+    640,
+    360
+  ],
+  "fps": 24,
+  "previewSeconds": 3,
+  "decodedPreviewFrames": 72,
+  "sourceReferenceVideos": 0,
+  "renderOperations": 91,
+  "renderBreakdown": {
+    "initialSameSide": 13,
+    "mislabeledControls": 3,
+    "correctedControls": 3,
+    "timeline": 72
+  },
+  "rootReviewSelectedFrames": [
+    1,
+    8,
+    12,
+    18,
+    23,
+    24,
+    28,
+    29,
+    30,
+    31,
+    36,
+    42,
+    47,
+    48,
+    54,
+    60,
+    66,
+    72
+  ],
+  "reviewState": "Root visually inspected 18 selected timeline positions in three contact sheets and three corrected controls in a comparison sheet; no continuous viewing or audio.",
+  "visibilityContactProbes": [
+    {
+      "frame": 30,
+      "camera": "01 Shared opening",
+      "actor": "A",
+      "firstHit": "A upper arm",
+      "cornerRayFirstHits": [
+        "A torso",
+        "A torso",
+        "A torso",
+        "A torso",
+        null,
+        "A torso",
+        null,
+        "A upper arm"
+      ],
+      "expectedTorso": "A torso",
+      "centerRayHitsOwnActor": true,
+      "allBoundsWithinFrame": true,
+      "bounds": [
+        0.41485312581062317,
+        0.279128760099411,
+        0.6118044853210449,
+        0.7782975435256958
+      ]
+    },
+    {
+      "frame": 30,
+      "camera": "01 Shared opening",
+      "actor": "B",
+      "firstHit": "B torso",
+      "cornerRayFirstHits": [
+        "B torso",
+        null,
+        null,
+        "B torso",
+        null,
+        "B torso",
+        null,
+        null
+      ],
+      "expectedTorso": "B torso",
+      "centerRayHitsOwnActor": true,
+      "allBoundsWithinFrame": true,
+      "bounds": [
+        0.5699487924575806,
+        0.2269653081893921,
+        0.6784502863883972,
+        0.758601725101471
+      ]
+    },
+    {
+      "frame": 30,
+      "camera": "02 Same-side contact",
+      "actor": "A",
+      "firstHit": "A torso",
+      "cornerRayFirstHits": [
+        "A torso",
+        "A torso",
+        null,
+        "A torso",
+        "A torso",
+        "A torso",
+        null,
+        "A torso"
+      ],
+      "expectedTorso": "A torso",
+      "centerRayHitsOwnActor": true,
+      "allBoundsWithinFrame": true,
+      "bounds": [
+        0.3068944215774536,
+        0.000547327334061265,
+        0.683215856552124,
+        0.8681764602661133
+      ]
+    },
+    {
+      "frame": 30,
+      "camera": "02 Same-side contact",
+      "actor": "B",
+      "firstHit": "B upper arm",
+      "cornerRayFirstHits": [
+        "B torso",
+        "B torso",
+        null,
+        null,
+        null,
+        null,
+        null,
+        "B torso"
+      ],
+      "expectedTorso": "B torso",
+      "centerRayHitsOwnActor": true,
+      "allBoundsWithinFrame": true,
+      "bounds": [
+        0.6192105412483215,
+        0.000547327334061265,
+        0.7683353424072266,
+        0.8681764602661133
+      ]
+    },
+    {
+      "frame": 30,
+      "camera": "Control opposite-side contact",
+      "actor": "A",
+      "firstHit": "A torso",
+      "cornerRayFirstHits": [
+        "A torso",
+        null,
+        "A torso",
+        "A torso",
+        "Vertical landmark 0",
+        "Vertical landmark 0",
+        "Vertical landmark 0",
+        "Vertical landmark 0"
+      ],
+      "expectedTorso": "A torso",
+      "centerRayHitsOwnActor": true,
+      "allBoundsWithinFrame": true,
+      "bounds": [
+        0.33373337984085083,
+        0.0005468566669151187,
+        0.6931056380271912,
+        0.8681759834289551
+      ]
+    },
+    {
+      "frame": 30,
+      "camera": "Control opposite-side contact",
+      "actor": "B",
+      "firstHit": "B torso",
+      "cornerRayFirstHits": [
+        null,
+        null,
+        "B torso",
+        "B torso",
+        "B torso",
+        null,
+        null,
+        null
+      ],
+      "expectedTorso": "B torso",
+      "centerRayHitsOwnActor": true,
+      "allBoundsWithinFrame": true,
+      "bounds": [
+        0.23166485130786896,
+        0.0005468566669151187,
+        0.39132460951805115,
+        0.8681759238243103
+      ]
+    }
+  ],
+  "previewBytes": 293211,
+  "previewSha256": "15da38e3bf48fb435c78ce09261ed652004708fd33a5be32a01af5de3084ab6c",
+  "initialExperimentStatus": "experiment.json is a superseded initial-stage record: its three crossed controls were actually rendered through the safe timeline-bound camera, and its 16-still review limit predates the timeline package. Use camera-repair.json, visibility-probes.json and this package for current evidence.",
+  "independentReview": "session04-camera-review.json verifies 19 image hashes and 72 decoded preview frames; no blocking correctness issue. Reporting corrections applied."
+}

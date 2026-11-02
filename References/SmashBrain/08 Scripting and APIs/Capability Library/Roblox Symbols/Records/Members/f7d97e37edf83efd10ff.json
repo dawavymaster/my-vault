@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/VideoPlayer/properties/VideoPlayer.TimeLength",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VideoPlayer.yaml",
+  "source_sha256": "1a55c7438f7faf773f9f2727cea9a7643435e77100bd5e731be195b9a1de67a7",
+  "member_sha256": "42e7425f20240a57d7986aa661e8a8b59f6fd63e6983d7999db1fcad03892212",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "VideoPlayer.TimeLength",
+      "summary": "Indicates the length of the `Class.VideoPlayer.VideoContent|VideoContent`\nin seconds.\n",
+      "description": "This property indicates the length of the\n`Class.VideoPlayer.VideoContent|VideoContent` in seconds. If the video is\nnot loaded, this value is 0.\n",
+      "code_samples": [],
+      "type": "double",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Asset",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Audio",
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

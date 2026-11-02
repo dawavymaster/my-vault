@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/ChatWindowConfiguration/properties/ChatWindowConfiguration.HorizontalAlignment",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ChatWindowConfiguration.yaml",
+  "source_sha256": "24cc272ba7e6957b324aa8dca45986061c36b3f247b5becfb85147157548f153",
+  "member_sha256": "102c2b809259d6a422dbc6dd7f845f78f8b13e44e27295359cd8d999e4d38488",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ChatWindowConfiguration.HorizontalAlignment",
+      "summary": "Horizontal alignment of the chat window.\n",
+      "description": "Horizontal alignment of the chat window. Behaves similarly to\n`Class.UIGridStyleLayout.HorizontalAlignment`. Setting to\n`Enum.HorizontalAlignment|Left` or `Enum.HorizontalAlignment|Right` adding\na small padding away from touching the corresponding horizontal edge of\nthe screen. Setting to `Enum.HorizontalAlignment|Center` aligns the window\nin the horizontal middle of the screen. Default value is\n`Enum.HorizontalAlignment|Left`.\n",
+      "code_samples": [],
+      "type": "HorizontalAlignment",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "Unsafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "TextChatConfigurations"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/BasePart/properties/BasePart.Position",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BasePart.yaml",
+  "source_sha256": "f5d0f480c5d10d86fd1a197ce1594cc54e5f6308679975e1a28235704c4f4e1e",
+  "member_sha256": "86db449d608f2aa624310ef94ec42fc1382a6051d082e14f23f05680c024d7fc",
+  "source_ordinals": [
+    49
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BasePart.Position",
+      "summary": "Describes the position of the part in the world.\n",
+      "description": "The `Position` property describes the coordinates of a part using a\n`Datatype.Vector3`. It reflects the position of the part's\n`Class.BasePart.CFrame|CFrame`, however it can also be set.\n\nWhen setting this property, any `Class.Weld|Welds` or\n`Class.Motor6D|Motor6Ds` connected to this part will have the matching\n`Class.JointInstance.C0|C0` or `Class.JointInstance.C1|C1` property\nupdated to allow the part to move relative to any other parts it is joined\nto. `Class.WeldConstraint|WeldConstraints` will also be temporarily\ndisabled and re-enabled during the move.\n",
+      "code_samples": [],
+      "type": "Vector3",
+      "tags": [
+        "Hidden",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Transform",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

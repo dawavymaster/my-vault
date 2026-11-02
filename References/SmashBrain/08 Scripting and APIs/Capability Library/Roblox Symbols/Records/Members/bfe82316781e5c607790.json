@@ -1,0 +1,56 @@
+{
+  "symbol_id": "classes/CaptureService/methods/CaptureService:PromptCaptureGalleryPermissionAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/CaptureService.yaml",
+  "source_sha256": "2de3ede844dee58542f0bb79049f4a3d815f21f9c771f8d9bffd70424de02461",
+  "member_sha256": "17067e70c09c06bdce5d9a0afcc1e25c4e1bd48dc1a4f566a552b59867548f45",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "CaptureService:PromptCaptureGalleryPermissionAsync",
+      "summary": "Prompts the user for permission to access their local capture gallery.\n",
+      "description": "This client-side function prompts a user for permission to access their\nlocal captures. Once they have accepted or rejected the prompt, it returns\na boolean representing their choice. This function is a necessary\nprerequisite to `ReadCapturesFromGalleryAsync` and `UploadCaptureAsync`,\nas both of these require gallery permissions to work.\n",
+      "code_samples": [
+        "PromptCaptureGalleryPermissionAsync-example"
+      ],
+      "parameters": [
+        {
+          "name": "captureGalleryPermission",
+          "type": "CaptureGalleryPermission",
+          "default": null,
+          "summary": "An `Enum.CaptureGalleryPermission` representing the type of access for\nwhich the user will be prompted.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": "A boolean representing whether or not the user has allowed access to\ntheir captures.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Capture"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

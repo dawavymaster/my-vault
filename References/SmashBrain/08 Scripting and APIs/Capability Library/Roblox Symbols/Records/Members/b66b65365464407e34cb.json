@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ReflectionMetadataItem/properties/ReflectionMetadataItem.Constraint",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ReflectionMetadataItem.yaml",
+  "source_sha256": "1a361046f1c7c41f4c94d2efe01222a761fabec48c901c84bd048fefedcf2ebc",
+  "member_sha256": "373306810933a0e6e6606886e1ba81bd0b58704cc2ee7cca79fbec11a834948c",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ReflectionMetadataItem.Constraint",
+      "summary": "Describes a constraint for a single-argument function whose argument type\nis a `Class.Object.ClassName`.\n",
+      "description": "Describes a constraint for a single-argument function whose argument type\nis a `Class.Object.ClassName`. Currently there are two constraints\navailable:\n\n<table>\n<tbody><tr>\n<th>Constraint</th>\n<th>Description</th>\n</tr>\n<tr>\n<td>isScriptCreatable</td>\n<td>The specified class must be creatable with Instance.new</td>\n</tr>\n<tr>\n<td>isService</td>\n<td>The specified class must be a service.</td>\n</tr>\n</tbody></table>\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Reflection",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,80 @@
+{
+  "utc": "2026-10-16T08:00:29.853680+00:00",
+  "checks": [
+    {
+      "name": "linear frame inventory",
+      "passed": true,
+      "details": {
+        "frames": 16
+      }
+    },
+    {
+      "name": "linear ending equals empty initial render",
+      "passed": true,
+      "details": {
+        "comparison": "decoded RGB pixels, not file hash"
+      }
+    },
+    {
+      "name": "linear contains visible effect at0.5seconds",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "ease-in-out frame inventory",
+      "passed": true,
+      "details": {
+        "frames": 16
+      }
+    },
+    {
+      "name": "ease-in-out ending equals empty initial render",
+      "passed": true,
+      "details": {
+        "comparison": "decoded RGB pixels, not file hash"
+      }
+    },
+    {
+      "name": "ease-in-out contains visible effect at0.5seconds",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "snap-release frame inventory",
+      "passed": true,
+      "details": {
+        "frames": 16
+      }
+    },
+    {
+      "name": "snap-release ending equals empty initial render",
+      "passed": true,
+      "details": {
+        "comparison": "decoded RGB pixels, not file hash"
+      }
+    },
+    {
+      "name": "snap-release contains visible effect at0.5seconds",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "fresh process numeric state matches",
+      "passed": true,
+      "details": {
+        "hash": "e0d4e0a0c6cc7796373b209fe3e200bfad4e278b9949732061beb9508f34193e"
+      }
+    },
+    {
+      "name": "fresh process same-version same-device representative image matches",
+      "passed": true,
+      "details": {
+        "maxChannelDifference": 0,
+        "notClaimed": "cross-device or arbitrary version pixel identity"
+      }
+    }
+  ],
+  "passed": 11,
+  "total": 11,
+  "gifScope": "80ms frame preview; exact sample times are in PNG labels and manifest, not GIF playback"
+}

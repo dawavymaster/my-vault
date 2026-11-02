@@ -1,0 +1,41 @@
+{
+  "symbol_id": "datatypes/OverlapParams/methods/OverlapParams:AddToFilter",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/OverlapParams.yaml",
+  "source_sha256": "6a0597ea526724fd65c285bcecaa38446b35c51f80670a33fbbd4182a8b0cfa3",
+  "member_sha256": "78c3f7b3a6d83b724866cdc4f35cb962c9fe22328f7b32b3e65e7c99141fba29",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "OverlapParams:AddToFilter",
+      "summary": "Adds the instances provided to\n`Datatype.OverlapParams.FilterDescendantsInstances|FilterDescendantsInstances`.\n",
+      "description": "Adds the instances provided to\n`Datatype.OverlapParams.FilterDescendantsInstances|FilterDescendantsInstances`.\nNote that this property has been superseded by\n`Datatype.OverlapParams.ExcludeInstances|ExcludeInstances` and\n`Datatype.OverlapParams.IncludeInstances|IncludeInstances` which should be\nused for new work.\n",
+      "parameters": [
+        {
+          "name": "instances",
+          "type": "Instance | Array",
+          "default": null,
+          "summary": "An instance or an array containing instances to add.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

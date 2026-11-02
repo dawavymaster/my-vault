@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/WebStreamClient/events/WebStreamClient.MessageReceived",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/WebStreamClient.yaml",
+  "source_sha256": "dedc100777b17772703e068b3661890886b2565c22c3c2923388fd93ebfae2e4",
+  "member_sha256": "1ae3dd1ae31c570e2a72d5d9d3fa7265e54e509bc948a4d7567eb2668877cd7b",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "WebStreamClient.MessageReceived",
+      "summary": "Fires each time a message is received from the server.\n",
+      "description": "Fires each time a message is received from the server. The format differs\nbased on the `Enum.WebStreamClientType`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "message",
+          "type": "string",
+          "default": null,
+          "summary": "The message data payload received from the server stream.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Network"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

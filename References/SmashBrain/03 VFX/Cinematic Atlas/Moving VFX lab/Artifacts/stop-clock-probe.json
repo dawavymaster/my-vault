@@ -1,0 +1,122 @@
+{
+  "checkedUtc": "2026-10-16T10:07:58.925662+00:00",
+  "rows": [
+    {
+      "mode": "analytic",
+      "displaySeconds": 0.675,
+      "sourceSeconds": 0.675,
+      "headAlpha": 1.0,
+      "tip": [
+        201.25347222222226,
+        130.45312500000003
+      ]
+    },
+    {
+      "mode": "analytic",
+      "displaySeconds": 0.7,
+      "sourceSeconds": 0.7,
+      "headAlpha": 1.0,
+      "tip": [
+        211.0,
+        139.0
+      ]
+    },
+    {
+      "mode": "analytic",
+      "displaySeconds": 0.72,
+      "sourceSeconds": 0.72,
+      "headAlpha": 0.49999999999999933,
+      "tip": [
+        211.0,
+        139.0
+      ]
+    },
+    {
+      "mode": "analytic",
+      "displaySeconds": 0.74,
+      "sourceSeconds": 0.74,
+      "headAlpha": 0.0,
+      "tip": [
+        211.0,
+        139.0
+      ]
+    },
+    {
+      "mode": "analytic",
+      "displaySeconds": 0.75,
+      "sourceSeconds": 0.75,
+      "headAlpha": 0.0,
+      "tip": [
+        211.0,
+        139.0
+      ]
+    },
+    {
+      "mode": "held export",
+      "displaySeconds": 0.675,
+      "sourceSeconds": 0.6749999999999999,
+      "headAlpha": 1.0,
+      "tip": [
+        201.2534722222222,
+        130.453125
+      ]
+    },
+    {
+      "mode": "held export",
+      "displaySeconds": 0.7,
+      "sourceSeconds": 0.6749999999999999,
+      "headAlpha": 1.0,
+      "tip": [
+        201.2534722222222,
+        130.453125
+      ]
+    },
+    {
+      "mode": "held export",
+      "displaySeconds": 0.72,
+      "sourceSeconds": 0.6749999999999999,
+      "headAlpha": 1.0,
+      "tip": [
+        201.2534722222222,
+        130.453125
+      ]
+    },
+    {
+      "mode": "held export",
+      "displaySeconds": 0.74,
+      "sourceSeconds": 0.6749999999999999,
+      "headAlpha": 1.0,
+      "tip": [
+        201.2534722222222,
+        130.453125
+      ]
+    },
+    {
+      "mode": "held export",
+      "displaySeconds": 0.75,
+      "sourceSeconds": 0.75,
+      "headAlpha": 0.0,
+      "tip": [
+        211.0,
+        139.0
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "name": "source head is off by0.74",
+      "passed": true
+    },
+    {
+      "name": "0.74 held export still has its0.675 head",
+      "passed": true
+    },
+    {
+      "name": "next0.75 stored cell has no head",
+      "passed": true
+    }
+  ],
+  "passed": 3,
+  "total": 3,
+  "scope": "Offline equal-dwell hard-hold diagnostic, not Roblox playback. Targeted snapshots are original render evaluations, not extra source videos."
+}

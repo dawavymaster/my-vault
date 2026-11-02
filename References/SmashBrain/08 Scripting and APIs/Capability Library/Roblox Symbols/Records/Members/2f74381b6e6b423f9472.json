@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/Model/properties/Model.Scale",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Model.yaml",
+  "source_sha256": "6ea8ce0636606aae5a5e8f11f0f746d5d2f9e5fce3c932fce63469f8ce601dee",
+  "member_sha256": "f86e1ffc5d7c4d0de68353c9a341ed326cd77e8970d91f14cfa0a1765fc5ac44",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Model.Scale",
+      "summary": "Editor-only property used to scale the model around its pivot. Setting\nthis property will move the scale as though `Class.Model:ScaleTo()` was\ncalled on it.\n",
+      "description": "Setting this property in the Properties window will scale the model as\nthough `Class.Model:ScaleTo()` was called on it, scaling all descendant\nInstances in the model, such as materials, images, and the 3D geometry of\nparts, so that the model has the specified scale factor relative to its\noriginal size.\n\nThis property is only available in Studio and will throw an error if used\nin a `Class.Script` or `Class.LocalScript`. `Class.Model:ScaleTo()` and\n`Class.Model:GetScale()` should be used from scripts.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [
+        "NotReplicated",
+        "NotScriptable"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Pivot",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,41 @@
+{
+  "symbol_id": "datatypes/Ray/methods/Ray:Distance",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/Ray.yaml",
+  "source_sha256": "f38e59f5e11d6486636737449289e5b4801c3770f7d11509c6d9d30282404e44",
+  "member_sha256": "4f26b388fc740dee04142ffe779f446b8a30a0aa400a6ec02d630f605cd95d02",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Ray:Distance",
+      "summary": "Returns the distance between the given point and the closest point on the\n`Datatype.Ray`.\n",
+      "description": "Returns the distance between the given point and the point on the ray\nnearest to the given point (`Datatype.Ray.ClosestPoint(point)`).\n",
+      "parameters": [
+        {
+          "name": "point",
+          "type": "Vector3",
+          "default": null,
+          "summary": "The point in 3D space to measure distance from.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "number",
+          "summary": "The shortest distance between the given point and the closest point on\nthe ray.\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

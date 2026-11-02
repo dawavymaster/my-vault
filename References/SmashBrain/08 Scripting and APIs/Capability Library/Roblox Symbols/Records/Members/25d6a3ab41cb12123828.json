@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/InstanceFileSyncService/events/InstanceFileSyncService.StatusChanged",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/InstanceFileSyncService.yaml",
+  "source_sha256": "28aa921bf50f8954da95ce10e1359ef0a1cba14eafd3d026657fafba5b0ed6c0",
+  "member_sha256": "021ac7fc82c22721d54f73b5f79c400513f3ef4869dd14d5381f5ccf46a22e2a",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "InstanceFileSyncService.StatusChanged",
+      "summary": "Fires when the synchronization status of an instance changes.\n",
+      "description": "This event fires when the `Enum.InstanceFileSyncStatus` of an\n`Class.Instance` changes. It passes the affected instance and the new file\nsync status enum value.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "instance",
+          "type": "Instance",
+          "default": null,
+          "summary": "The instance whose status changed.\n"
+        },
+        {
+          "name": "status",
+          "type": "InstanceFileSyncStatus",
+          "default": null,
+          "summary": "The new synchronization status.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

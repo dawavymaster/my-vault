@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Humanoid/methods/Humanoid:RemoveAccessories",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "801ac046fe9ece83e6e2901540de0716c06953ffaa3adb6ae5242bf273787fab",
+  "source_ordinals": [
+    28
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Humanoid:RemoveAccessories",
+      "summary": "Removes all `Class.Accessory` objects worn by the humanoid's parent.\n",
+      "description": "This method removes all `Class.Accessory` objects worn by the humanoid's\nparent. For player `Class.Player.Character|Characters`, this will remove\nall hats and other accessories.\n\nThis method removes `Class.Accessory` object by calling\n`Class.Instance:Destroy()` on them, meaning the\n`Class.Instance.Parent|Parent` of the accessories are set to `nil` and\nlocked.\n\nSee also `Class.Humanoid:AddAccessory()` to attach an `Class.Accessory`,\nand `Class.Humanoid:GetAccessories()` to get all `Class.Accessory` objects\nbelonging to a `Class.Humanoid`.\n",
+      "code_samples": [
+        "remove-accessories-after-loading"
+      ],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

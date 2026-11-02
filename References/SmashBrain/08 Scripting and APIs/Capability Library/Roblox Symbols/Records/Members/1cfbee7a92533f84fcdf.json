@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/InputObject/methods/InputObject:IsModifierKeyDown",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/InputObject.yaml",
+  "source_sha256": "334dbc862edd91457f1105f329808ffb0c0b30e5b1648ef2f19c62f0f2e85ccd",
+  "member_sha256": "c094b486f441dfe1d8cf3a8c58557a0b652e9895bfd492230061cf2d31e345c3",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "InputObject:IsModifierKeyDown",
+      "summary": "Returns whether the passed in modifier key is down.\n",
+      "description": "Returns `true` if the passed in `modifierKey` such as\n`Enum.ModifierKey|Shift` is being held down.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "modifierKey",
+          "type": "ModifierKey",
+          "default": null,
+          "summary": "The `Enum.ModifierKey` to check.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": "`true` if the passed in `modifierKey` is being held down; `false`\notherwise.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

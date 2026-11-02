@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/PluginConnection/properties/PluginConnection.Connected",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PluginConnection.yaml",
+  "source_sha256": "ce3295256d6e94dab8f35945ab8b935da7175794eb53db60d5634da3f3fe422b",
+  "member_sha256": "99a528cd3df278feccf355cc30a31aff87645c7be4ecd426581ce032bd0ea96b",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "PluginConnection.Connected",
+      "summary": "Whether this `PluginConnection` object is still connected.\n",
+      "description": "If true, then this `PluginConnection` remains connected to the target data\nmodel, and it is still possible to send messages to that data model and\nreceive them from it. If false, then the connection has been lost. Once\ndisconnected, `PluginConnection` objects cannot reconnect, so a value of\nfalse here indicates it is now safe to discard the `PluginConnection`\nobject.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "PluginSecurity",
+        "write": "PluginSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

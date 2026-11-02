@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Player/properties/Player.UserId",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "152d2c1f69679966c37e94140e6efafbf70f4d09eb4d83fed659c5c764c60342",
+  "source_ordinals": [
+    38
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Player.UserId",
+      "summary": "A unique identifying integer assigned to all user accounts.\n",
+      "description": "This property contains a read-only integer that **uniquely and\nconsistently** identifies the user's account on Roblox. Unlike the\nplayer's `Class.Player.DisplayName|DisplayName` which may change, this\nvalue will never change for the same account.\n\nThis property is essential when saving/loading player data using\n`Class.GlobalDataStore|GlobalDataStores`.\n",
+      "code_samples": [
+        "Player-UserId1",
+        "GlobalDataStore-GetAsync1"
+      ],
+      "type": "int64",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

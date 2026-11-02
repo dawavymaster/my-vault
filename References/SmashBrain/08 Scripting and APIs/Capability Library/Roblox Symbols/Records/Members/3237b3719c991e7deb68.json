@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/Humanoid/properties/Humanoid.UseJumpPower",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "5922f972f6add5241919270babbe49d8f13416f00004a4b045e6a80d1b85e2b5",
+  "source_ordinals": [
+    33
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Humanoid.UseJumpPower",
+      "summary": "Determines whether the `Class.Humanoid.JumpHeight|JumpHeight` (false) or\n`Class.Humanoid.JumpPower` (true) property is used.\n",
+      "description": "When a character spawns, this property is set according to the value of\n`Class.StarterPlayer.CharacterUseJumpPower`, which defaults to true.\n\nWhen jumping, with this set to false, the `Class.Humanoid.JumpHeight`\nvalue is used to ensure the humanoid jumps to that height. With this set\nto true, the `Class.Humanoid.JumpPower` value is used to apply an upward\nforce.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Jump Settings",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarBehavior"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

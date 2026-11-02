@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/TextBox/properties/TextBox.CursorPosition",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextBox.yaml",
+  "source_sha256": "e6397a7a79a5c19b410e14132381523c7414d30522977899c982816ad457e842",
+  "member_sha256": "7853917b224293b555ec56d97d3364fcfe052184e32ed509ed57a1acb5c82185",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextBox.CursorPosition",
+      "summary": "Determines the offset of the text cursor in bytes, or `-1` if there is no\ncursor.\n",
+      "description": "This property determines the offset of the text cursor in bytes, or `-1`\nif the `TextBox` is not currently being edited. A value of `1` represents\nthe position before the first byte in the `Class.TextBox.Text|Text`\nproperty. When used in conjunction with the\n`Class.TextBox.SelectionStart|SelectionStart` property, it is possible to\nboth get and set selected text within a `TextBox`.\n\nNote that the units of this property are **bytes** and that many unicode\ncharacters such as emoji are longer than 1 byte. For instance, if a player\ntypes in \"Hello👋\" (\"Hello\" immediately followed by the waving hand sign),\nthe cursor position would be `10`, not `7`, since the emoji uses 4 bytes.\n",
+      "code_samples": [
+        "textbox-selections"
+      ],
+      "type": "int",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/AudioLimiter/methods/AudioLimiter:GetConnectedWires",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioLimiter.yaml",
+  "source_sha256": "26727b9794afcd38994732ad09503b427fce78c96d7e133f2e21dbfbb943f3b1",
+  "member_sha256": "db1d42f37d09e26cb82a7f23c3b1a97a795453a99236a959be4379604f150c33",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AudioLimiter:GetConnectedWires",
+      "summary": "Returns an array of `Class.Wire|Wires` that are connected to the specified\npin.\n",
+      "description": "Returns an array of `Class.Wire|Wires` that are connected to the specified\npin. `Class.AudioLimiter` has one **Input** pin and one **Output** pin.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "pin",
+          "type": "string",
+          "default": null,
+          "summary": "An input or output pin on this instance\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "List<Wire>",
+          "summary": "An array of `Class.Wire|Wires`\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

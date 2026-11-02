@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/EditableMesh/methods/EditableMesh:BatchRemove",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/EditableMesh.yaml",
+  "source_sha256": "651ee351f71685090ff2cd1583c46a71bf7e7dc20bef423a7b9e349ff05b5576",
+  "member_sha256": "a8e285f6ccdac9fef514dc31c79b101fb71d7f641bcbe27d3fa141d6173b6637",
+  "source_ordinals": [
+    12
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "EditableMesh:BatchRemove",
+      "summary": "Removes a batch of faces.\n",
+      "description": "Removes a batch of faces. As with\n`Class.EditableMesh:RemoveFace()|RemoveFace()`, the vertices and\nattributes used by the removed faces are not automatically deleted; call\n`Class.EditableMesh:RemoveUnused()|RemoveUnused()` afterward to clean up\nunused elements.\n\n```lua\nmesh:BatchRemove(faceIds)\n```\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "faceIds",
+          "type": "Array",
+          "default": null,
+          "summary": "Face IDs to remove. An invalid or already-removed ID throws an error\nand removes nothing; duplicate IDs are collapsed to a single removal.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "CustomLuaState"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

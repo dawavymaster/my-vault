@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/Explosion/properties/Explosion.BlastRadius",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Explosion.yaml",
+  "source_sha256": "7dbfbf638c1d190e0fbc8de99092b9ab43a01ee379166d357df8c7110fa67b05",
+  "member_sha256": "7db20a4a62100fbe153e1195fd39511a12dacda501c79a98d02632a022d504dc",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Explosion.BlastRadius",
+      "summary": "This property determines the radius of the `Class.Explosion`, in studs.\nThis radius determines the area of effect of the explosion, not the size\nof the explosion's visuals.\n",
+      "description": "This property determines the radius of the `Class.Explosion`, in studs.\nThis property accepts any value between 0 and 100.\n\nThis radius determines the area of effect of the Explosion, not the size\nof the Explosion's visuals. The size of the Explosion's visual effect is\nthe same regardless of BlastRadius (even if BlastRadius is 0).\n\n`Class.BasePart|BaseParts` within the BlastRadius will be affected by the\nexplosion. Meaning, if `Class.Explosion.BlastPressure` is greater than 0,\nforce will be applied to parts. The degree to which joints are broken\nwithin the BlastRadius depends on\n`Class.Explosion.DestroyJointRadiusPercent`. `Class.Explosion.Hit` will\nfire for any every `Class.BasePart` within the radius.\n\n`Class.BasePart|BaseParts` are considered within\n`Class.Explosion.BlastRadius` even if they are only partially in range.\n",
+      "code_samples": [
+        "Explosion-Instantiation"
+      ],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarBehavior"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

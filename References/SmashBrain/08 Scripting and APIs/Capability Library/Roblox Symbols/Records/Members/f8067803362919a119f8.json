@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/Pose/methods/Pose:RemoveSubPose",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Pose.yaml",
+  "source_sha256": "663ea1eac1c1ebefee93d926170391320e23d484527d9b90073f6562bbf7837e",
+  "member_sha256": "0c48467599d9ea2f68b8023442bf6d749057e0da24c804ab0ef632d996d9dade",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Pose:RemoveSubPose",
+      "summary": "Removes a sub `Class.Pose` from the `Class.Pose` by parenting it to `nil`.\n",
+      "description": "Removes a sub `Class.Pose` from the `Class.Pose` by parenting it to `nil`.\nThis is functionally identical to setting the new pose's\n`Class.Instance.Parent` to `nil`.\n\nNote: If an `Class.Instance` other than `Class.Pose` is used as a\n`Class.Pose` parameter, this function removes that `Class.Instance` and\ndoes not provide an error.\n",
+      "code_samples": [
+        "Keyframe-Add-Remove-Pose"
+      ],
+      "parameters": [
+        {
+          "name": "pose",
+          "type": "Instance",
+          "default": null,
+          "summary": "The `Class.Pose` to be removed.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Animation"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "PoseBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

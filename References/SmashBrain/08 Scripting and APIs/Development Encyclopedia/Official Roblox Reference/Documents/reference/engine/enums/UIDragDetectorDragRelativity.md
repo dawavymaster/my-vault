@@ -1,0 +1,54 @@
+---
+title: UIDragDetectorDragRelativity — Roblox reference
+tags:
+- roblox-reference
+- imported-source
+- engine-enum
+date: '2026-10-17'
+status: imported-official-documentation
+reviewed: false
+implementation: false
+upstream_commit: 70a0110fee0c0900103e545fcaee69a8bd2a942f
+upstream_path: reference/engine/enums/UIDragDetectorDragRelativity.yaml
+source: https://github.com/Roblox/creator-docs/blob/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/reference/engine/enums/UIDragDetectorDragRelativity.yaml
+license: CC-BY-4.0 prose; MIT code samples
+---
+
+# UIDragDetectorDragRelativity
+
+> Official Roblox source snapshot — imported, not individually reviewed or runtime tested.
+> Attribution: Roblox and creator-docs contributors. Prose CC BY 4.0; sample code MIT. Adapted to Obsidian: YAML rendered, links rewritten, presentation components simplified; media stays upstream. Consult the pinned original for full formatting and update the snapshot before relying on changed platform behavior.
+
+[Pinned original](https://github.com/Roblox/creator-docs/blob/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/reference/engine/enums/UIDragDetectorDragRelativity.yaml) · [Attribution and licenses](../../../../Attribution%20and%20licenses.md)
+
+Used with [DragDetector](../classes/DragDetector.md) to set the paradigm which defines the
+relativity of inputs/outputs from a custom drag function.
+
+
+Used with [DragDetector](../classes/DragDetector.md) to set the paradigm which defines the
+relativity of inputs/outputs from a custom drag function registered through
+[SetDragStyleFunction()](../classes/UIDragDetector.md) or
+[AddConstraintFunction()](../classes/UIDragDetector.md).
+
+
+## Items
+
+### Absolute
+
+Designates the input and return values as the absolute target
+position/rotation in the space defined by
+[DragSpace](../classes/UIDragDetector.md).
+
+
+**Value:** 0
+
+### Relative
+
+Designates the input and return values as the change from the current
+position/rotation in the space defined by
+[DragSpace](../classes/UIDragDetector.md).
+
+
+**Value:** 1
+
+Related: [Subject index](../../../../Indexes/reference%20-%20engine%20-%20enums.md) · [Reference home](../../../../INDEX.md)

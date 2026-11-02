@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/StarterPlayer/properties/StarterPlayer.HealthDisplayDistance",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/StarterPlayer.yaml",
+  "source_sha256": "cf10175de35b815f3db69b18618dadc40e24d5ee8c4c7880dc7d6d06c043273a",
+  "member_sha256": "fc62d164e61d99fa81c8575f8611fe47c46d5ab22731896ad2e286580121cbf4",
+  "source_ordinals": [
+    21
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "StarterPlayer.HealthDisplayDistance",
+      "summary": "Sets the distance at which this player will see other `Class.Humanoid`\nhealth bars. If set to 0, the health bars will not be displayed.\n",
+      "description": "This property sets the distance in studs at which this player will see\nother `Class.Humanoid` health bars. If set to 0, the health bars will not\nbe displayed. This property is set to 100 studs by default.\n\nTo change the display distance for a player once they join the game, you\ncan set the `Class.Player.HealthDisplayDistance` property.\n\nIf a `Class.Humanoid` health bar is visible, you can set the display type\nusing `Class.Humanoid.DisplayDistanceType`.\n",
+      "code_samples": [
+        "hiding-player-health-and-names"
+      ],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

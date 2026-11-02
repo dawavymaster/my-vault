@@ -1,0 +1,39 @@
+{
+  "observed_date_utc": "2026-10-25",
+  "studio": {
+    "status": "reachable",
+    "studio_id": "1a7c8e00-9325-4472-aa71-8633337560f1",
+    "place_id": 123183928199368,
+    "mode": "Edit",
+    "probe": "list_roblox_studios and get_studio_state",
+    "production_verification": false
+  },
+  "blender": {
+    "status": "unreachable",
+    "probe": "get_addon_status",
+    "message": "Could not connect to Blender. Make sure the Blender addon is running.",
+    "tool_isError": false,
+    "interpretation": "Text error overrides top-level isError=false; not connected."
+  },
+  "versions": {
+    "claude": "2.1.283",
+    "node": "24.19.0",
+    "rojo": "7.7.1",
+    "selene": "0.32.0",
+    "stylua": "2.5.2",
+    "obsidian_executable": "1.13.7"
+  },
+  "tool_namespaces": {
+    "builtin": 10,
+    "clock": 1,
+    "image_gen": 1,
+    "mcp__Roblox_Studio": 28,
+    "mcp__artifact_session": 3,
+    "mcp__blender": 9,
+    "mcp__codex_app": 48,
+    "mcp__codex_apps": 220,
+    "mcp__node_repl": 3,
+    "mcp__obsidian": 18,
+    "web": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/ScrollingFrame/properties/ScrollingFrame.AbsoluteCanvasSize",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ScrollingFrame.yaml",
+  "source_sha256": "e08dcfb8d9de984ff41e7dca14e4972958cc9a3d48c04b3c3c8b75774b674e1a",
+  "member_sha256": "b7ebd5d8fdb59bc905ab242ce1ff66db64cc5a535ef44b628fdc0e85fde5c6b9",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ScrollingFrame.AbsoluteCanvasSize",
+      "summary": "The size of the area that is scrollable, in offsets.\n",
+      "description": "The size of the area that is scrollable, in offsets. This property is set\nto the maximum of the `Class.ScrollingFrame.CanvasSize|CanvasSize`\nproperty and the size of the children if\n`Class.ScrollingFrame.AutomaticCanvasSize|AutomaticCanvasSize` is set to\nsomething other than `Enum.AutomaticSize.None`.\n",
+      "code_samples": [],
+      "type": "Vector2",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "Unsafe",
+      "category": "Scrolling",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

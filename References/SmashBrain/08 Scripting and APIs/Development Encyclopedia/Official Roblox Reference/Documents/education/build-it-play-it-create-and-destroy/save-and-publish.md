@@ -1,0 +1,32 @@
+---
+title: Save and publish — Roblox reference
+tags:
+- roblox-reference
+- imported-source
+- creator-guide
+date: '2026-10-17'
+status: imported-official-documentation
+reviewed: false
+implementation: false
+upstream_commit: 70a0110fee0c0900103e545fcaee69a8bd2a942f
+upstream_path: education/build-it-play-it-create-and-destroy/save-and-publish.md
+source: https://github.com/Roblox/creator-docs/blob/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/education/build-it-play-it-create-and-destroy/save-and-publish.md
+license: CC-BY-4.0 prose; MIT code samples
+---
+
+# Save and publish
+
+> Official Roblox source snapshot — imported, not individually reviewed or runtime tested.
+> Attribution: Roblox and creator-docs contributors. Prose CC BY 4.0; sample code MIT. Adapted to Obsidian: YAML rendered, links rewritten, presentation components simplified; media stays upstream. Consult the pinned original for full formatting and update the snapshot before relying on changed platform behavior.
+
+[Pinned original](https://github.com/Roblox/creator-docs/blob/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/education/build-it-play-it-create-and-destroy/save-and-publish.md) · [Attribution and licenses](../../../Attribution%20and%20licenses.md)
+
+It's important to save the whole project by **publishing** it to Roblox. It's a good idea to publish every ten minutes while you're working or after making a big change.
+
+1. Select **File** → **Publish** to Roblox to open the publishing window.
+
+2. Enter a place name and an optional description.
+
+3. When ready, click the **Create** button.
+
+Related: [Subject index](../../../Indexes/education.md) · [Reference home](../../../INDEX.md)

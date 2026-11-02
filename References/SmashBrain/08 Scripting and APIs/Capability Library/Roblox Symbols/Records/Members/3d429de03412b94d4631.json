@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/ScriptDocument/methods/ScriptDocument:GetSelectionStart",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ScriptDocument.yaml",
+  "source_sha256": "e2348a62542209186365286c08383c14d724063432e78f6bd9b78922e2a8940b",
+  "member_sha256": "2cc8a94d2509e2659a239517d2f9a61d0d3f3f913406ec8cd3e1d6cf5ec3c46e",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ScriptDocument:GetSelectionStart",
+      "summary": "Gets the smaller of the cursor position and anchor. If the editor has no\nselection, they are the same value.\n",
+      "description": "Gets the smaller of the cursor position and anchor. If the editor has no\nselection, they are the same value.\n",
+      "code_samples": [
+        "ScriptDocument-GetSelectionStart-GetSelectionEnd"
+      ],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "A tuple of (line, character) representing the smaller of the cursor\nand anchor positions, both 1-indexed.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

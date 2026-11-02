@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/DataStoreService/methods/DataStoreService:GetGlobalDataStore",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DataStoreService.yaml",
+  "source_sha256": "0768b85f9ed8a2f627eab6a0415207795b47b263784730aefb311f2e312ecadb",
+  "member_sha256": "f271431156f60847b41ba4c10d5d9759a807c8c05e9af1712138563f2378402c",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "DataStoreService:GetGlobalDataStore",
+      "summary": "Returns the default data store.\n",
+      "description": "This function returns the default `Class.GlobalDataStore`. If you want to\naccess a specific **named** data store instead, you should use the\n`Class.DataStoreService:GetDataStore()|GetDataStore()` function.\n\nNote that the `Class.DataStore` returned by this function always uses the\nscope `u`. See [Data stores](../../../cloud-services/data-stores/index.md)\nfor details on scope.\n",
+      "code_samples": [
+        "get-a-globaldatastore-instance"
+      ],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "DataStore",
+          "summary": "The default `Class.GlobalDataStore` instance.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DataStore"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

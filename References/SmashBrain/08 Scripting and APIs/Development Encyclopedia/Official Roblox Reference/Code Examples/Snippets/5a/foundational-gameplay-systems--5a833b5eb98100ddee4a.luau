@@ -1,0 +1,1 @@
+emModule.RegisterFunction("EnablePlayerControls", EnablePlayerControls)

@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ImageButton/properties/ImageButton.TileSize",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ImageButton.yaml",
+  "source_sha256": "a759144ea458d57ceacd82724571b2370e299c670c8123af1031b8e82e5f40c9",
+  "member_sha256": "69a2ef0207515a4f351b95a4e99d045a220a98f92e0e03c66417dd43dbb00c82",
+  "source_ordinals": [
+    15
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ImageButton.TileSize",
+      "summary": "Sets the tiling scale of the ImageButton.\n",
+      "description": "Sets the tiling size of the `Class.ImageButton` starting at the upper-left\ncorner of the image. The default `Datatype.UDim2` values are <Typography\nnoWrap>`1, 0, 1, 0`</Typography>; the scale components of the\n`Datatype.UDim2` will scale the tile based on the size of the\n`Class.ImageButton` while the offset components are in raw pixels. For\nexample, a scale of `0.5` means the tile will be half the size of the\n`Class.ImageButton` in the corresponding axis.\n\nThis property is only active if the\n`Class.ImageButton.ScaleType|ScaleType` property is set to\n`Enum.ScaleType.Tile`.\n",
+      "code_samples": [],
+      "type": "UDim2",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Image",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiButton"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

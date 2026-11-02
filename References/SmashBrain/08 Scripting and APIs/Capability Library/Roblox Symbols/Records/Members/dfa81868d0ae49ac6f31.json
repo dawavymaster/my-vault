@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/StarterPlayer/properties/StarterPlayer.CharacterBreakJointsOnDeath",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/StarterPlayer.yaml",
+  "source_sha256": "cf10175de35b815f3db69b18618dadc40e24d5ee8c4c7880dc7d6d06c043273a",
+  "member_sha256": "771cc9ee00862ccbe4577b663702adaa78927212d5f25b0295458d97edc8aafa",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "StarterPlayer.CharacterBreakJointsOnDeath",
+      "summary": "Determines the starting value of `Class.Humanoid.BreakJointsOnDeath` for\n`Class.Player.Character`.\n",
+      "description": "This property determines the starting value of\n`Class.Humanoid.BreakJointsOnDeath` for a player's\n`Class.Player.Character`.\n\nNote that `Class.StarterPlayer.AvatarJointUpgrade|AvatarJointUpgrade` must\nbe enabled for this property to take effect.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Character",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

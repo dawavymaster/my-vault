@@ -1,0 +1,81 @@
+{
+  "symbol_id": "classes/EditableImage/methods/EditableImage:DrawLine",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/EditableImage.yaml",
+  "source_sha256": "3b0b5c47634272300b9c4cf9e547706057b1189de8871af167ed381569c99067",
+  "member_sha256": "e88292a8f03b7f9f545b516064dfdf1b6676cdd3e098658128dc0827185207c7",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "EditableImage:DrawLine",
+      "summary": "Draws a line between two provided points.\n",
+      "description": "Draws a line on the `EditableImage` one pixel thick between the two\nprovided points.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "p1",
+          "type": "Vector2",
+          "default": null,
+          "summary": "Start point of the line.\n"
+        },
+        {
+          "name": "p2",
+          "type": "Vector2",
+          "default": null,
+          "summary": "End point of the line.\n"
+        },
+        {
+          "name": "color",
+          "type": "Color3",
+          "default": null,
+          "summary": "Color of the line.\n"
+        },
+        {
+          "name": "transparency",
+          "type": "float",
+          "default": null,
+          "summary": "Transparency of the line.\n"
+        },
+        {
+          "name": "combineType",
+          "type": "ImageCombineType",
+          "default": null,
+          "summary": "How the drawn pixels (source) are combined with the existing pixels of\nthis image (destination).\n"
+        },
+        {
+          "name": "antiAliasing",
+          "type": "AntiAliasing",
+          "default": "Enabled",
+          "summary": "Determines whether anti-aliasing is applied to the line. When set to\n`Enum.AntiAliasing.Enabled`, line edges are soft. When set to\n`Enum.AntiAliasing.Disabled`, line edges are hard.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

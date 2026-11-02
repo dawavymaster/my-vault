@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/SpringConstraint/properties/SpringConstraint.MinLength",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SpringConstraint.yaml",
+  "source_sha256": "11d205fc39228d79ddf0bbec64313309c0b7fbd97883b8b8b91b5863ba57e320",
+  "member_sha256": "b431484ffdb3afbcfe134950eeabb4bae45f1ca0308726e89418d81f85c0763c",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "SpringConstraint.MinLength",
+      "summary": "The minimum separation the SpringConstraint will allow if\n`Class.SpringConstraint.LimitsEnabled|LimitsEnabled` is true.\n",
+      "description": "The minimum separation the `Class.SpringConstraint` will allow if\n`Class.SpringConstraint.LimitsEnabled|LimitsEnabled` is true.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Limits",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

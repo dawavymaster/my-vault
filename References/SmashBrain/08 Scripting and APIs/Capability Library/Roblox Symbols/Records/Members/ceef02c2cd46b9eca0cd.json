@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/MeshPart/properties/MeshPart.HasSkinnedMesh",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MeshPart.yaml",
+  "source_sha256": "b8d4dabea775a6de8916eed16d88304fdf4c3bb3225f7548b45eab18d7c71052",
+  "member_sha256": "fd2b77959a6664ac005609bdc760181559e4e37576c2a87f3e4fae5ac0e0d7a8",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "MeshPart.HasSkinnedMesh",
+      "summary": "Indicates whether the mesh currently applied to the `Class.MeshPart`\ncontains skinning (bone and joint) data.\n",
+      "description": "Indicates whether the mesh currently applied to the `Class.MeshPart`\ncontains skinning (bone and joint) data, such as a mesh authored with an\narmature for skeletal deformation.\n\nDefaults to `false`. The engine sets this automatically when a mesh is\nloaded (`true` when the mesh data includes joints), so scripts cannot set\nit.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [
+        "Hidden"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "NotAccessibleSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "TriangleMeshPart"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

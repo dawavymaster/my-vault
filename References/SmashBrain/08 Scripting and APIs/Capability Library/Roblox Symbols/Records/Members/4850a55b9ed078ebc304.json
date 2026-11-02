@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/MaterialService/properties/MaterialService.ClayRoofTilesName",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MaterialService.yaml",
+  "source_sha256": "d289690641bfa5b4bd06985f2dd3a8b9ef533bd45973b09c8b332698a43db9fe",
+  "member_sha256": "d7a3ab5185145249675209e2c2df268edb522bc199c7957ec66b2fa00f223109",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "MaterialService.ClayRoofTilesName",
+      "summary": "Specify `Class.MaterialVariant` name to override built-in ClayRoofTiles.\n",
+      "description": "Specify `Class.MaterialVariant` name to override built-in ClayRoofTiles.\nThe Specified MaterialVariant must have\n`Class.MaterialVariant.BaseMaterial` set to ClayRoofTiles. This property\nis not scriptable; use `Class.MaterialService:GetBaseMaterialOverride()`\nand `Class.MaterialService:SetBaseMaterialOverride()` to access it from\nscripts.\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [
+        "NotScriptable"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "RobloxEngineSecurity",
+        "write": "RobloxEngineSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Material Overrides",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Material"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

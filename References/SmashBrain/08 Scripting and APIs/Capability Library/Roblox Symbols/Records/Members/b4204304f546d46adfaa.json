@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Humanoid/properties/Humanoid.AutoRotate",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "21851e18cdcb7476543dbca24a5405d6b4af7bfe9462275ae721b93cc2d0549a",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Humanoid.AutoRotate",
+      "summary": "AutoRotate sets whether or not the Humanoid will automatically rotate to\nface in the direction they are moving in.\n",
+      "description": "The AutoRotate property describes whether or not the Humanoid will\nautomatically rotate to face in the direction they are moving. When set to\ntrue, the character model will gradually turn to face their movement\ndirection as the Humanoid walks around. When set to false, the character\nmodel will remain fixated in its current rotation, unless a rotating force\nis applied to the _HumanoidRootPart_.\n\nIf the character model happens to be the character of a player, then the\nbehavior of the Humanoid's rotation is influenced by the UserGameSetting's\nRotateType property.\n\nWhen the AutoRotate property is set to true, the RotateType property has\nthe following effects on the Humanoid's rotation:\n\n<table>\n\t<thead>\n\t\t<tr>\n\t\t\t<th>RotationType</th>\n\t\t\t<th>Behavior</th>\n\t\t\t<th>Context</th>\n\t\t</tr>\n\t</thead>\n\t<tbody>\n\t\t<tr>\n\t\t\t<td>MovementRelative</td>\n\t\t\t<td></td>\n\t\t\t<td></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>CameraRelative</td>\n\t\t\t<td>Character will rotate to face in the direction of the camera.</td>\n\t\t\t<td>Player has their camera zoomed into first-person, or they are in shift-lock mode.</td>\n\t\t</tr>\n\t</tbody>\n</table>\n",
+      "code_samples": [
+        "AutoRotate"
+      ],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Control",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarBehavior"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

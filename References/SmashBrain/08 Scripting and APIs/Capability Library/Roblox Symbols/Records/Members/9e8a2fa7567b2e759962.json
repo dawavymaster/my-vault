@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/ExperienceNotificationService/events/ExperienceNotificationService.OptInPromptClosed",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ExperienceNotificationService.yaml",
+  "source_sha256": "a11540673940dd519f5f1b19b3568aabcaabc85b2a8e82d1e96b2b710a8c97f9",
+  "member_sha256": "41e9d1387c4313eb937856d9cebd4e1ebaacf4d4c948e3631a858f3eea64d18b",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "ExperienceNotificationService.OptInPromptClosed",
+      "summary": "Fires when the local player closes the prompt.\n",
+      "description": "This event fires when the local player closes a prompt that was displayed\nthrough `Class.ExperienceNotificationService:PromptOptIn()|PromptOptIn()`.\nIt can only be connected in a `Class.LocalScript` or in a `Class.Script`\nwith `Class.BaseScript.RunContext|RunContext` set to\n`Enum.RunContext.Client|Client`.\n\nSee\n[Experience notifications](../../../production/promotion/experience-notifications.md)\nfor more details on implementing and customizing notifications, using\nlaunch data, and more.\n",
+      "code_samples": [
+        "ExperienceNotificationService1"
+      ],
+      "parameters": [],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Players",
+        "Social"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

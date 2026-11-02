@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/Sparkles/properties/Sparkles.SparkleColor",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Sparkles.yaml",
+  "source_sha256": "d3e3160a778513bded323aaf3a83c2691caddc99659f587533e39cbf6b9a0ba1",
+  "member_sha256": "207ff91cc1ad568e96b4374db1c16ae7b1b2a0b4b081aea25aaf7c2845af93b4",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Sparkles.SparkleColor",
+      "summary": "Determines the color of the sparkle particles.\n",
+      "description": "This property functions identically to `Class.Sparkles.Color`.\n\nThe SparkleColor property determines the color of all the particles emit\nby a `Class.Sparkles` object (both existing and future particles). It\nbehaves similarly to `Class.ParticleEmitter.Color`, except that it is only\none color and not a `Datatype.ColorSequence`. Sparkles have a natural\ncolor sequence applied which is most apparent when this property is set to\nwhite; sparkles very faintly animate between a subtle green and red.\n\nIt should be noted that sparkles have a partial\n`Class.ParticleEmitter.LightEmission` effect, so dark colors tend to\nrender more transparent and white colors look very bright.\n",
+      "code_samples": [
+        "Give-Sparkles"
+      ],
+      "type": "Color3",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

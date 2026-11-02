@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/WrapLayer/properties/WrapLayer.ReferenceMeshId",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/WrapLayer.yaml",
+  "source_sha256": "e66fcfd6fbac17ffe2d0af4569f230cc2552e991ea1c2443b38785e60f9504e2",
+  "member_sha256": "91a2ef7a6cac62b721669b46e0e9c0816ff0a8385c8f5f07feffb4866984b6eb",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "WrapLayer.ReferenceMeshId",
+      "summary": "AssetID for reference mesh used to define Inner Cage of a 3D object.\n",
+      "description": "AssetID for reference mesh used to define Inner Cage of a 3D object\n\nReference mesh is used to define standard topology and UV coordinates for\nindex matching. It is expected that for all catalog avatars, this will\npoint to one of 15 standard reference meshes provided by Roblox. But for\nsome NPCs or a custom avatar system, this might point to other meshes.\n\nNote: this property is set up automatically by the FBX importer\n",
+      "code_samples": [],
+      "type": "ContentId",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "PluginSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "BaseWrap"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

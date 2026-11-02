@@ -1,0 +1,60 @@
+{
+  "symbol_id": "classes/Logger/methods/Logger:Warn",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Logger.yaml",
+  "source_sha256": "5d56135ad1324decf146e35b649168687fa893eba79b8339169486fd4d1beffb",
+  "member_sha256": "7c90a7b42fc6f50937bdfd40a3d3e1876ec4e7b95ee1f573981eba360250489a",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Logger:Warn",
+      "summary": "Logs a message at the `Enum.MessageType.MessageWarning` level with\noptional structured context.\n",
+      "description": "Logs a message at the `Enum.MessageType.MessageWarning` level, tagged with\nthis logger's `Class.Logger.FullPath`. When a `context` table is provided,\ntemplate placeholders like `{key}` in the message are replaced with the\ncorresponding context values.\n\n```lua\nlocal LogService = game:GetService(\"LogService\")\nlocal logger = LogService:GetLogger(\"Combat\")\n\nlogger:Warn(\"Health low: {hp}\", {hp = 5})\n-- Output: \"Health low: 5\"\n```\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "message",
+          "type": "string",
+          "default": null,
+          "summary": "The message string. Supports `{key}` template placeholders when a\ncontext table is provided.\n"
+        },
+        {
+          "name": "context",
+          "type": "Dictionary",
+          "default": "nil",
+          "summary": "An optional dictionary of key-value pairs. When provided, `{key}`\nplaceholders in the message are replaced with the corresponding\nvalues.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "CustomLuaState"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Logging"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

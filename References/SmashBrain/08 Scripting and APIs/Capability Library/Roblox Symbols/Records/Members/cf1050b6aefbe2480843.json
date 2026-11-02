@@ -1,0 +1,71 @@
+{
+  "symbol_id": "classes/Terrain/methods/Terrain:SetCells",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Terrain.yaml",
+  "source_sha256": "0ba0204989857705ff6955de82b2754f028903173ed42df3f1f5089db7459f77",
+  "member_sha256": "5281d1c091c06901a77dc62a364ed3ae07fc9ebf6135ede74772c72854584a3e",
+  "source_ordinals": [
+    21
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Terrain:SetCells",
+      "summary": "Sets the occupancy and material of all terrain voxels in a specific\nregion.\n",
+      "description": "Sets the occupancy of all terrain voxels in the specified region to `1`\nand sets their materials to the closest smooth terrain material that\nmatches the cell material.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "region",
+          "type": "Region3int16",
+          "default": null,
+          "summary": "The `Datatype.Region3int16` specifying the area of terrain cells to\nset.\n"
+        },
+        {
+          "name": "material",
+          "type": "CellMaterial",
+          "default": null,
+          "summary": "The `Enum.CellMaterial` to apply to all cells in the region.\n"
+        },
+        {
+          "name": "block",
+          "type": "CellBlock",
+          "default": null,
+          "summary": "The `Enum.CellBlock` shape type to apply to all cells in the region.\n"
+        },
+        {
+          "name": "orientation",
+          "type": "CellOrientation",
+          "default": null,
+          "summary": "The `Enum.CellOrientation` rotation to apply to all cells in the\nregion.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This item is a deprecated function of a legacy `Class.Terrain` engine that\nhas been removed. Do not use it for new work.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Environment"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "BasePart"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

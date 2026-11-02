@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Player/properties/Player.DevTouchCameraMode",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "8ddc772b1a4af41c02fb4b10895c74ec226ba4c438fdcdd2c16fff0630963697",
+  "source_ordinals": [
+    16
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Player.DevTouchCameraMode",
+      "summary": "Determines player's camera movement mode when using a touch-enabled\ndevice.\n",
+      "description": "This property determines the manner in which a player moves their camera\nwhen using a `Class.UserInputService.TouchEnabled|TouchEnabled` device.\nThis property cannot be set using a `Class.LocalScript` (it must be set on\nthe server using a `Class.Script`).\n\nThe default value of this property is determined by\n`Class.StarterPlayer.DevTouchCameraMovementMode`.\n\nThis property doesn't affect players who aren't using a\n`Class.UserInputService.TouchEnabled|TouchEnabled` device. See\n`Class.Player.DevComputerCameraMode|DevComputerCameraMode` instead.\n",
+      "code_samples": [],
+      "type": "DevTouchCameraMovementMode",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Camera",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

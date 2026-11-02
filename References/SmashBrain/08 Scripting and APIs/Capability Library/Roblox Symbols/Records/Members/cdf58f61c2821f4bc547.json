@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/Stats/methods/Stats:GetMemoryUsageMbForTag",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Stats.yaml",
+  "source_sha256": "8a22b1eec1f9859a7ed1bca1216c63ba001e2bdf2d7f01c64c71a4f77176a156",
+  "member_sha256": "a55387847a1035f838dae83190d386468731083dc7426c9dc23e68df87c6255f",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Stats:GetMemoryUsageMbForTag",
+      "summary": "Returns the number of megabytes that are being consumed in the specified\n`Enum.DeveloperMemoryTag` category, or `0` if\n`Class.Stats.MemoryTrackingEnabled|MemoryTrackingEnabled` is `false`.\n",
+      "description": "Returns the number of megabytes that are being consumed in the specified\n`Enum.DeveloperMemoryTag` category. If\n`Class.Stats.MemoryTrackingEnabled|MemoryTrackingEnabled` is `false`,\ncalling `GetMemoryUsageMbForTag()` will return `0` and emit a warning to\nthe console.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "tag",
+          "type": "DeveloperMemoryTag",
+          "default": null,
+          "summary": "The `Enum.DeveloperMemoryTag` memory category to measure.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "float",
+          "summary": "The memory, in megabytes, consumed by the given\n`Enum.DeveloperMemoryTag` category, or `0` if\n`Class.Stats.MemoryTrackingEnabled|MemoryTrackingEnabled` is `false`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

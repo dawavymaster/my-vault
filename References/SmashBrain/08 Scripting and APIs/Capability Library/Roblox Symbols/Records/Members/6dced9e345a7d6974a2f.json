@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/IKControl/properties/IKControl.SmoothTime",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/IKControl.yaml",
+  "source_sha256": "8f691362d0960b58e6c1b481a13d1f419ce602e40a6695236794a3d23e06a9ab",
+  "member_sha256": "e92212ad44055d2be9083981bb973bdbb0e67b31da88d93dedbdbe13ea0f04ee",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "IKControl.SmoothTime",
+      "summary": "Specifies the average number of seconds that it takes for the\n`Class.IKControl.EndEffector|EndEffector` to smoothly reach the\n`Class.IKControl.Target|Target`.\n",
+      "description": "This value specifies the average number of seconds that it takes for the\n`Class.IKControl.EndEffector|EndEffector` to reach the\n`Class.IKControl.Target|Target`. The behavior is that of a\ncritically-damped spring, where the rate of change is proportional to the\ndistance to the target and no oscillations are present when approaching\nthe target. Smaller values create a quicker convergence, and larger values\ncreate a slower convergence. A value of 0 disables smoothing. The default\nvalue is 0.05 to provide a very slight smoothing that makes the motion\nfeel realistic.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Animation"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

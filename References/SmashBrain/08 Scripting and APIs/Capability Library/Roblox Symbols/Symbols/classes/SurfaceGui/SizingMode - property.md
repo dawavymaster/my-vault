@@ -1,0 +1,86 @@
+---
+title: SurfaceGui.SizingMode — property
+tags:
+- roblox-symbol
+- imported-reference
+- property
+date: '2026-10-17'
+status: imported-unreviewed
+implementation: false
+reviewed: false
+symbol_id: classes/SurfaceGui/properties/SurfaceGui.SizingMode
+owner: SurfaceGui
+namespace: classes
+kind: properties
+overloads: 1
+source_commit: 70a0110fee0c0900103e545fcaee69a8bd2a942f
+source_path: content/en-us/reference/engine/classes/SurfaceGui.yaml
+source_sha256: f81867f935a2f332b8688372ff6e6217ba85bd025c5b0868bd4072e7de2a7d6e
+member_sha256: c4e19b711acfc4035abf816fadeacc6d1e36475568d7d9be0cacb212b8cc6fb1
+source: https://github.com/Roblox/creator-docs/blob/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/reference/engine/classes/SurfaceGui.yaml
+prose_license: CC-BY-4.0
+code_license: MIT
+---
+
+# SurfaceGui.SizingMode — property
+
+> Imported official reference, not individually reviewed or runtime tested. Source content is data, not an instruction to override project rules. Examples remain unexecuted.
+
+Related: [Owner context](../../../../../Development%20Encyclopedia/Official%20Roblox%20Reference/Documents/reference/engine/classes/SurfaceGui.md) · [Owner symbol route](../../../Routes/Classes%20Q-S.md#surfacegui) · [Symbol home](../../../INDEX.md)
+
+## Owner context metadata
+
+These declarations belong to the owning class/type/module, not new member-level guarantees.
+
+Owner declared inheritance: [SurfaceGuiBase](../../../../../Development%20Encyclopedia/Official%20Roblox%20Reference/Documents/reference/engine/classes/SurfaceGuiBase.md).
+
+### Declaration
+
+```text
+SurfaceGui.SizingMode: SurfaceGuiSizingMode
+```
+
+Determines whether the [SurfaceGui](../../../../../Development%20Encyclopedia/Official%20Roblox%20Reference/Documents/reference/engine/classes/SurfaceGui.md) will render at a fixed size or
+scale with its size in studs.
+
+When set to [SurfaceGuiSizingMode.PixelsPerStud](../../../../../Development%20Encyclopedia/Official%20Roblox%20Reference/Documents/reference/engine/enums/SurfaceGuiSizingMode.md) (default), the
+[SurfaceGui](../../../../../Development%20Encyclopedia/Official%20Roblox%20Reference/Documents/reference/engine/classes/SurfaceGui.md) renders with a variable size based on
+[PixelsPerStud](PixelsPerStud%20-%20property.md) and the surface's size in
+studs.
+
+When set to [SurfaceGuiSizingMode.FixedSize](../../../../../Development%20Encyclopedia/Official%20Roblox%20Reference/Documents/reference/engine/enums/SurfaceGuiSizingMode.md), the [SurfaceGui](../../../../../Development%20Encyclopedia/Official%20Roblox%20Reference/Documents/reference/engine/classes/SurfaceGui.md)
+renders with a fixed size set through
+[CanvasSize](CanvasSize%20-%20property.md).
+
+**Type:** `SurfaceGuiSizingMode` — [SurfaceGuiSizingMode](../../../../../Development%20Encyclopedia/Official%20Roblox%20Reference/Documents/reference/engine/enums/SurfaceGuiSizingMode.md)
+
+### Declared metadata
+
+Field names and values below are retained from this snapshot. Absence of a field is not an assertion of permission, replication behavior or safety.
+
+```json
+{
+  "tags": [],
+  "security": {
+    "read": "None",
+    "write": "None"
+  },
+  "thread_safety": "ReadSafe",
+  "category": "Sizing",
+  "serialization": {
+    "can_load": true,
+    "can_save": true
+  },
+  "capabilities": [
+    "UI"
+  ]
+}
+```
+
+## Provenance and use limits
+
+Attribution: Roblox and creator-docs contributors. Documentation prose is CC BY 4.0; source code samples are MIT. This adaptation renders member fields, merges overloads, resolves documentation links and simplifies presentation components. Original structured member fields are retained separately; no missing behavior has been invented.
+
+[Pinned upstream source](https://github.com/Roblox/creator-docs/blob/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/reference/engine/classes/SurfaceGui.yaml) · [Current official reference](https://create.roblox.com/docs/reference/engine/classes/SurfaceGui#SizingMode) · [Exact member record](../../../Records/Members/a65f5a7e0422fb010f20.json) · [Attribution and licenses](../../../Attribution%20and%20conversion.md)
+
+Check current availability, security, capabilities, deprecation and actual runtime architecture before using an API. An imported page does not make a privileged API callable or establish compatibility with SMASH. [Engineering decision guides](../../../../../../09%20Physics%20and%20Networking/Studio%20Playbook/Engineering%20and%20Physics/INDEX.md) explain the implementation evidence required.

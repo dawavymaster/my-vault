@@ -1,0 +1,523 @@
+{
+  "campaign": "Cinematic VFX Atlas 2026-10-15",
+  "lane": "Procedural motion lab",
+  "date": "2026-10-16",
+  "software": {
+    "path": "C:/Program Files/Blender Foundation/Blender 4.4/blender.exe",
+    "version": "4.4.3",
+    "buildHash": "802179c51ccc",
+    "launch": "separate background factory-startup process; automatic script execution disabled; explicitly authored script executed"
+  },
+  "execution": {
+    "v1StartedUtc": "2026-10-16T07:57:51.989721+00:00",
+    "v1EndedUtc": "2026-10-16T07:57:55.533065+00:00",
+    "v1ElapsedSeconds": 3.54700000000048,
+    "reopenUtc": "2026-10-16T08:00:28.482459+00:00",
+    "v2Utc": "2026-10-16T08:06:02.678310+00:00",
+    "sourceRetrievalDateUtc": "2026-10-16",
+    "activeResearchTime": "not inferred from process duration; coordinator tracks active sessions"
+  },
+  "outputs": {
+    "substantiveNotes": 6,
+    "originalBodyWords": 2758,
+    "v1Frames": 48,
+    "v1TimingVariants": 3,
+    "v1FramesEach": 16,
+    "v2ComparisonFrames": 2,
+    "freshProcessRepeatFrames": 1,
+    "originalRenderOperations": 51,
+    "downloadedAssets": 0,
+    "externalReferenceVideos": 0,
+    "resolution": [
+      480,
+      300
+    ],
+    "renderer": "CPU Cycles8 samples, no denoise",
+    "blend": "energy_arc_study.blend"
+  },
+  "tests": {
+    "numericPassed": 13,
+    "numericTotal": 13,
+    "imagePassed": 11,
+    "imageTotal": 11,
+    "v2NumericChecksPassed": true,
+    "v1FrameHashesPreserved": true
+  },
+  "v2ParameterChange": {
+    "name": "secondaryCenterlineZOffset",
+    "before": {
+      "arc-primary": 0,
+      "arc-satellite-a": 0,
+      "arc-satellite-b": 0
+    },
+    "afterAmplitudes": {
+      "arc-primary": 0.0,
+      "arc-satellite-a": 0.3,
+      "arc-satellite-b": -0.3
+    },
+    "function": "amplitude * sin(pi * global path parameter); exact zero at full-path endpoints",
+    "units": "Blender study units"
+  },
+  "v2VisualOutcome": {
+    "inspectedArtifact": "v1-v2-separation-comparison.png",
+    "scope": "direct static contact-sheet inspection at two fixed times; no continuous v2 playback",
+    "observations": [
+      "At0.50s the strands form a separated three-pronged fan above the source.",
+      "At0.75s dark background gaps are clearly visible between all three strips.",
+      "The result reads more like three parallel claws or leaves; no turbulence or target-contact behavior was added."
+    ],
+    "judgment": "Specific overlap defect improved in these two views; overall art direction and production suitability remain unapproved."
+  },
+  "sources": [
+    {
+      "title": "Blender 4.4 Curve API",
+      "url": "https://docs.blender.org/api/4.4/bpy.types.Curve.html",
+      "scope": "Consulted indexed official 4.4 API text for curve data, bevel depth and spline factors; direct open returned402."
+    },
+    {
+      "title": "Blender 4.4 mesh data collection API",
+      "url": "https://docs.blender.org/api/4.4/bpy.types.BlendDataMeshes.html",
+      "scope": "Consulted indexed official 4.4 mesh creation/evaluated-object API text. Actual mesh construction was separately executed under4.4.3."
+    },
+    {
+      "title": "Blender 4.4 command-line arguments",
+      "url": "https://docs.blender.org/manual/es/4.4/advanced/command_line/arguments.html",
+      "scope": "Consulted indexed localized official4.4 manual; background mode, explicit Python scripts, autoexec and exception exit options."
+    },
+    {
+      "title": "Blender 4.4 factory-startup option",
+      "url": "https://docs.blender.org/manual/sk/4.4/advanced/command_line/arguments.html",
+      "scope": "Consulted indexed official4.4 description that factory-startup skips the user startup.blend."
+    },
+    {
+      "title": "Blender 4.4 output settings",
+      "url": "https://docs.blender.org/manual/id/4.4/render/output/properties/output.html",
+      "scope": "Consulted indexed official4.4 output-path and image-saving guidance."
+    },
+    {
+      "title": "Blender current Mesh API",
+      "url": "https://docs.blender.org/api/current/bpy.types.Mesh.html?highlight=transform",
+      "scope": "Consulted indexed current API for from_pydata and mesh validation. This page is not claimed to match4.4 exactly; construction and validation were executed in installed4.4.3."
+    },
+    {
+      "title": "Blender current render operators",
+      "url": "https://docs.blender.org/api/main/bpy.ops.render.html",
+      "scope": "Consulted indexed main API for render and write_still. Actual invocation was verified in4.4.3; no claim that every current argument exists in4.4."
+    }
+  ],
+  "limits": [
+    "Offline original experiment, not Roblox or VFXForge effect",
+    "No live Blender session or game modified",
+    "No installs, purchases, external texture or model assets",
+    "Saved blend is a representative still with embedded source; not baked timeline animation",
+    "Common-time numeric24/60 agreement is not runtime frame-rate validation",
+    "Same-machine same-version pixel match tested at one representative frame only",
+    "One fixed orthographic camera, no off-axis or defender review",
+    "No target-contact cue, character attachment, damage, stun or knockdown behavior",
+    "v2 changes strand separation at two times only; no continuous v2 playback or production approval",
+    "GIFs use80ms quantized preview timing; PNG timestamps are authoritative"
+  ],
+  "notes": [
+    {
+      "title": "An isolated Blender experiment that produces inspectable evidence",
+      "originalBodyWords": 457
+    },
+    {
+      "title": "Timing variants reveal the difference between parameter speed and spatial speed",
+      "originalBodyWords": 456
+    },
+    {
+      "title": "Stable ribbon identities survive insertion and fresh-process reconstruction",
+      "originalBodyWords": 444
+    },
+    {
+      "title": "Clean endings can pass while contact storytelling remains incomplete",
+      "originalBodyWords": 465
+    },
+    {
+      "title": "A rendered ribbon is evidence of construction rather than production readiness",
+      "originalBodyWords": 469
+    },
+    {
+      "title": "A geometry-only correction opens dark gaps between energy strands",
+      "originalBodyWords": 467
+    }
+  ],
+  "artifactInventory": [
+    {
+      "path": "blender-run.log",
+      "bytes": 396863,
+      "sha256": "ca282911fad284349d8c4945c803a27a42cf7c00d9fc27be2513e4bfc070ae77"
+    },
+    {
+      "path": "build_and_render.py",
+      "bytes": 7823,
+      "sha256": "30c435159b34e67bcdc50d5259e95541d380629f1944cb1cf1e9127d4f395465"
+    },
+    {
+      "path": "contact_sheets.py",
+      "bytes": 3267,
+      "sha256": "26987ba96be0ac4921fac7f769f0ba1c48fae9ea2c246e5ae0db22be6d67039c"
+    },
+    {
+      "path": "ease-in-out-contact.png",
+      "bytes": 1252591,
+      "sha256": "23f7837e9b9abb6826e864e6bcaddc6324822f5bff0164eec0eab2efb88dee21"
+    },
+    {
+      "path": "ease-in-out-preview.gif",
+      "bytes": 1109879,
+      "sha256": "8828fd7381b790ffc40c4530d2debffccb48ae7af55105c07e70088ec9f8f56b"
+    },
+    {
+      "path": "energy_arc_study.blend",
+      "bytes": 638182,
+      "sha256": "4a4fb8e2d242b4e7546f0c1c9137fa69bb3bd4bc5933ca937a051f1de8fb6a58"
+    },
+    {
+      "path": "frames/ease-in-out/000.png",
+      "bytes": 155825,
+      "sha256": "8025aac398e29f626e580980c4ce139930e304c96ec507d847ddd21ddb591918"
+    },
+    {
+      "path": "frames/ease-in-out/001.png",
+      "bytes": 155940,
+      "sha256": "b45c2171610847d20e5ac67feb2493698fc9d865c2e5f00610f5a53ec9c049e7"
+    },
+    {
+      "path": "frames/ease-in-out/002.png",
+      "bytes": 158686,
+      "sha256": "28563713328e39119a295f4e3649af3c16c506e56282bce15aa06775b74fa7ad"
+    },
+    {
+      "path": "frames/ease-in-out/003.png",
+      "bytes": 163153,
+      "sha256": "90121134dcb0304a5d8e6fcd5ebd27878178527ef9e69290ca03a3e2a08ef7a1"
+    },
+    {
+      "path": "frames/ease-in-out/004.png",
+      "bytes": 168817,
+      "sha256": "d49234ec7bc01e7df416fe284c1bc2814aa5d288278b5d3354a00f7a6367fc94"
+    },
+    {
+      "path": "frames/ease-in-out/005.png",
+      "bytes": 174689,
+      "sha256": "cd267e8fdb114bdc8058a595a189de55578d5f6ac03ee0f3ff11261346d3af00"
+    },
+    {
+      "path": "frames/ease-in-out/006.png",
+      "bytes": 178469,
+      "sha256": "df9bfb731e90850aeee02c342227b2525793e8c0c6e4b61ce4317e9e97e9ba68"
+    },
+    {
+      "path": "frames/ease-in-out/007.png",
+      "bytes": 175481,
+      "sha256": "b3abca9b41ed4a5a3b875d4b522d3f6366a1c8ac8ba36e0a07e084e75f6900c9"
+    },
+    {
+      "path": "frames/ease-in-out/008.png",
+      "bytes": 172911,
+      "sha256": "e4b4c7400796cb3485a78ace1ccd12038fa60571574ffd839c4c685f07d22864"
+    },
+    {
+      "path": "frames/ease-in-out/009.png",
+      "bytes": 171590,
+      "sha256": "eda420cf9e7912bf08fbdb8e768b2da369d45969eb687acd532dbc8ac6430bed"
+    },
+    {
+      "path": "frames/ease-in-out/010.png",
+      "bytes": 171721,
+      "sha256": "3741fd9e45abe77621b3199014e5df5216228fae27fd305c2e1e28b94d0d19d3"
+    },
+    {
+      "path": "frames/ease-in-out/011.png",
+      "bytes": 172477,
+      "sha256": "013be910c949dd206fd5d6e6d4da3085814f9b39b23dbe8e15a8d7808a146f8a"
+    },
+    {
+      "path": "frames/ease-in-out/012.png",
+      "bytes": 172377,
+      "sha256": "1adc40736fed41616ca4f03697acd0c6cc26aa7433cd96ef61ea97ee76ac7e3b"
+    },
+    {
+      "path": "frames/ease-in-out/013.png",
+      "bytes": 171386,
+      "sha256": "d9dfa72550aae7ade2edd12ccb7774038a10bb66c2d8fa37d767d41d987bd4a6"
+    },
+    {
+      "path": "frames/ease-in-out/014.png",
+      "bytes": 168251,
+      "sha256": "bd2b8fc24d59dd021d2921e8ef458db4491043548be888416876056633707ba5"
+    },
+    {
+      "path": "frames/ease-in-out/015.png",
+      "bytes": 155825,
+      "sha256": "3e9096ec28486880ce3f63c7a8db162b4e19e61c4ba25d428b78e69b5fe1bb0f"
+    },
+    {
+      "path": "frames/linear/000.png",
+      "bytes": 155825,
+      "sha256": "6c1458148c3239c2ce197122dcebc902a70ed2b957b16b5e41f9b0af3591787f"
+    },
+    {
+      "path": "frames/linear/001.png",
+      "bytes": 158986,
+      "sha256": "4429dca4d5da8103877b96be5aeda9d21e4c3403f871aaef49f96bb733c95823"
+    },
+    {
+      "path": "frames/linear/002.png",
+      "bytes": 163458,
+      "sha256": "ea383f07f87e1a96951de8edace123210a42721b985dc12be7621343f4b7ed5e"
+    },
+    {
+      "path": "frames/linear/003.png",
+      "bytes": 169187,
+      "sha256": "6d69801e1d0d5ceba7c985603ce3fd61ed34ef3d77d4ccdb76f5da80a52444ee"
+    },
+    {
+      "path": "frames/linear/004.png",
+      "bytes": 173778,
+      "sha256": "4e1aa0162ffd5ce02d1e36dcd7cdfd3f5b7d1fe14c2b38409de0969f26402e0a"
+    },
+    {
+      "path": "frames/linear/005.png",
+      "bytes": 177111,
+      "sha256": "6f934e9e781ff609d06f2354aec23110c23c3f95f714d5be2c441a64a826ef5a"
+    },
+    {
+      "path": "frames/linear/006.png",
+      "bytes": 177135,
+      "sha256": "7489e14aa11cc5c93df6978261383b1247ce9d371e437cdf56a536543bfff2dd"
+    },
+    {
+      "path": "frames/linear/007.png",
+      "bytes": 175431,
+      "sha256": "1f7d5d165af6ed9b89f69d8d81c40545870b27bdad26982a3206073a7660597b"
+    },
+    {
+      "path": "frames/linear/008.png",
+      "bytes": 173358,
+      "sha256": "3e496221cca6eecdf9f77ab3e20c23188224f6825264d9ccc5daae5ebd963a86"
+    },
+    {
+      "path": "frames/linear/009.png",
+      "bytes": 171103,
+      "sha256": "af0ee9726b43b2230defb3d3256aeddb276e34f1e02cadcbf889b0c01c121cb6"
+    },
+    {
+      "path": "frames/linear/010.png",
+      "bytes": 170692,
+      "sha256": "a45c2d1a9756d919e24cb0ba8cf3aa19c5f2ca6380452a96db571efe9bde19df"
+    },
+    {
+      "path": "frames/linear/011.png",
+      "bytes": 170735,
+      "sha256": "ea636e36d9dae79b4c77d990b1a81dc8a185c37699b0960e4c3a9828651cb852"
+    },
+    {
+      "path": "frames/linear/012.png",
+      "bytes": 170741,
+      "sha256": "bcf5d2e0780b9e36b4908269439a2694b36042a980375dcf3f455c1bca234625"
+    },
+    {
+      "path": "frames/linear/013.png",
+      "bytes": 170236,
+      "sha256": "0a75a4bc5f5ea7136448a0110fed31517a580e6d975769d0e6d7aee76ba89402"
+    },
+    {
+      "path": "frames/linear/014.png",
+      "bytes": 168039,
+      "sha256": "9fca4fd0d5b571ab481eff63f894a52571d77e6126a10e853b4e3d3130246526"
+    },
+    {
+      "path": "frames/linear/015.png",
+      "bytes": 155825,
+      "sha256": "12ecaca7ee13d5446725da42f163ff4b05395a84cb7bd6d5d3094f680eb1178d"
+    },
+    {
+      "path": "frames/snap-release/000.png",
+      "bytes": 155825,
+      "sha256": "7ab851c7bb2535dfff4a56b6e4e3af2ecd0cbf4a48fb5dd5f5ce525bf40948ed"
+    },
+    {
+      "path": "frames/snap-release/001.png",
+      "bytes": 155903,
+      "sha256": "4a616e3d9a4d3e682a48320f18b418d9ff5cea773d8698b18afb4c6c1513e9a4"
+    },
+    {
+      "path": "frames/snap-release/002.png",
+      "bytes": 158148,
+      "sha256": "3b3976390194ef54a6ba2fa460cb169dec0f726f9e133905ba1f3ce4fc82a516"
+    },
+    {
+      "path": "frames/snap-release/003.png",
+      "bytes": 161175,
+      "sha256": "c4574309823d04a34a96d5413391965ff364de0ad905ac609e891005c67939c9"
+    },
+    {
+      "path": "frames/snap-release/004.png",
+      "bytes": 163403,
+      "sha256": "2b5d262fd299493044ad76016b2d826ede900494f57d3b1494816c9c65da1f07"
+    },
+    {
+      "path": "frames/snap-release/005.png",
+      "bytes": 165368,
+      "sha256": "e23652f1e120f93acaeaef9506d472e88f706235a485288027deca1d00ef20d7"
+    },
+    {
+      "path": "frames/snap-release/006.png",
+      "bytes": 175695,
+      "sha256": "a5ee1e09926b96c54e48a3881a27f8144f93be1955d411c27ed41d0573000871"
+    },
+    {
+      "path": "frames/snap-release/007.png",
+      "bytes": 174342,
+      "sha256": "512503f3e18ba8ef3ac9417cac462cb08610d635d0c17e5398b6e5607d4004ea"
+    },
+    {
+      "path": "frames/snap-release/008.png",
+      "bytes": 172580,
+      "sha256": "19aabe1a35d738d5bbe27fda63bed4b04b93d841ae5476338ad247d07b987fd0"
+    },
+    {
+      "path": "frames/snap-release/009.png",
+      "bytes": 175368,
+      "sha256": "0fcaf0417a99b006dcb041c55f7dc50507c8ed394ced91dc5229dd05baab47ac"
+    },
+    {
+      "path": "frames/snap-release/010.png",
+      "bytes": 175019,
+      "sha256": "df3a5599aee9b08f880eb8b1ac1a87ee2209c17259f6c824dcbc83440d8ca9a0"
+    },
+    {
+      "path": "frames/snap-release/011.png",
+      "bytes": 174065,
+      "sha256": "2b7501dce9970ad9fa195e607e1afbaf68c0b61a16c006d4834228787317b04d"
+    },
+    {
+      "path": "frames/snap-release/012.png",
+      "bytes": 172676,
+      "sha256": "074ad03a32c1770a97de0daa46c3a5b5395d8f72ab3ebf1d01f9ed07ed2ed74b"
+    },
+    {
+      "path": "frames/snap-release/013.png",
+      "bytes": 171163,
+      "sha256": "3e540556bd8d64adf277c036dbbbebc95cb61f8c03d9e9a496e12ed094520649"
+    },
+    {
+      "path": "frames/snap-release/014.png",
+      "bytes": 168278,
+      "sha256": "291e6b7e0b3d992629211f61c8d295c95f7b67f0f9d3f76108f9cb663c29c00b"
+    },
+    {
+      "path": "frames/snap-release/015.png",
+      "bytes": 155825,
+      "sha256": "79a81d6604b419d447e9b79a2233f86199c4cc17b111bd2959f1787400def956"
+    },
+    {
+      "path": "image-validation.json",
+      "bytes": 2020,
+      "sha256": "d7e6ad6fa3c6f3d63881be0a8214cf39d1d78e2688995fd75bcd13cfacac9bfb"
+    },
+    {
+      "path": "linear-contact.png",
+      "bytes": 1274071,
+      "sha256": "33b8f081b2893de57c246d73f00c766834ea7f7d1c702682c69aa4ddfc52c7d0"
+    },
+    {
+      "path": "linear-preview.gif",
+      "bytes": 1126659,
+      "sha256": "cbdbb943b29b51a4a2af887d544a5b790429bd9c9b4592ef093c35df44a820ed"
+    },
+    {
+      "path": "motion-manifest.json",
+      "bytes": 1036,
+      "sha256": "29037df819f47113c7c9c752bbaed73f9a8b3fe490361d1da66f01ac7f4b5674"
+    },
+    {
+      "path": "motion_spec.py",
+      "bytes": 6351,
+      "sha256": "0b09792022278d8c74df29c1fde45746529e7eefba5ead7270670f864a648f7c"
+    },
+    {
+      "path": "numeric-tests.json",
+      "bytes": 2645,
+      "sha256": "5eac2beaf47c988b0872f93463b2fbcf47b0e0f8612854da04375880e1f316b6"
+    },
+    {
+      "path": "render-results.json",
+      "bytes": 20507,
+      "sha256": "1f194b93f02f7e6961c31eb707f8e3a7b8a790aa82ccf2e20e75fe20ac9e09e3"
+    },
+    {
+      "path": "reopen-probe.json",
+      "bytes": 628,
+      "sha256": "71a0080c4ba7c2ddf6376e12ef6a5fd8b192cb4bba025c90b43850a6deba73b2"
+    },
+    {
+      "path": "reopen-run.log",
+      "bytes": 8955,
+      "sha256": "5e2e542861499a1152e3f8549ce6764c142e4e1802f35cd38731b3c47e694827"
+    },
+    {
+      "path": "reopen_probe.py",
+      "bytes": 1521,
+      "sha256": "7d342872fc7c8d4f2dc0b5a03eba33bdb5814e21e8e5679b38b71c24cd54b783"
+    },
+    {
+      "path": "reopened-ease-in-out-006.png",
+      "bytes": 178469,
+      "sha256": "b05eb0bce1d9b5595e23cd7a0ab0edcf31d894bdb9aa8dbaa7f030b74847dc53"
+    },
+    {
+      "path": "separation_v2.py",
+      "bytes": 3119,
+      "sha256": "dbed450c7140f5d07783bc7d59e95ec9968006d1ff10857814443ca95860cee3"
+    },
+    {
+      "path": "snap-release-contact.png",
+      "bytes": 1205121,
+      "sha256": "2aafc8ff9b9020379ced7ec765ed838ded63ba265cc2fd012be027431be2ab34"
+    },
+    {
+      "path": "snap-release-preview.gif",
+      "bytes": 1090390,
+      "sha256": "c1e8f2f3c79a4ef7fcaa2b091dab65271dcbdcba9819de1f0229195e65142ffe"
+    },
+    {
+      "path": "timing-comparison.png",
+      "bytes": 1331965,
+      "sha256": "27758bf35d1795b38ee41fc9d9a3229951ab28ed34c38dd7983576f52d2cbdb1"
+    },
+    {
+      "path": "timing-measurements.json",
+      "bytes": 1240,
+      "sha256": "5698f5730c171154c819a7187f736cb2fab2eb6c0396c02e6ed28de0f756bead"
+    },
+    {
+      "path": "v1-v2-separation-comparison.png",
+      "bytes": 458651,
+      "sha256": "592f7ca720eccbe9fc798aa980c9cc0f3ab5e2923c942196ba6012aa3ca74f77"
+    },
+    {
+      "path": "v2-comparison-results.json",
+      "bytes": 3533,
+      "sha256": "a8a54c3f4c98a1108b418fa617549fe81cb6f6ad2a97118e18eeaba906de214c"
+    },
+    {
+      "path": "v2-ease-in-out-006.png",
+      "bytes": 183041,
+      "sha256": "5d20f5087599b68fcc15212a1aee74f379d0897ce5015c8512cb5b77a139055e"
+    },
+    {
+      "path": "v2-ease-in-out-009.png",
+      "bytes": 174800,
+      "sha256": "213bd7afd186c78a99ed0208d257b3ef948254b908e4f00e78ae7808f047f9b0"
+    },
+    {
+      "path": "v2-run.log",
+      "bytes": 17061,
+      "sha256": "a0fa04bc9824d39f877b520ec3c321e4c211721677b3d472f04a10115685c69a"
+    }
+  ]
+}

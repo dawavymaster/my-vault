@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ParticleEmitter/properties/ParticleEmitter.Rate",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ParticleEmitter.yaml",
+  "source_sha256": "d4c41ec398774118b8cf309ada64f4bf3b86525b03ec67edc577d205439ffefc",
+  "member_sha256": "1a1daa2503fbbd1c12f0002d1055b8b553a5552ab208bdfb547cfad4a3892351",
+  "source_ordinals": [
+    20
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ParticleEmitter.Rate",
+      "summary": "Determines the number of particles emitted per second.\n",
+      "description": "The **Rate** property determines how many particles are emitted per second\nwhile the emitter is `Class.ParticleEmitter.Enabled|Enabled`. It is the\ninverse of frequency, meaning that a rate of 5 emits a particle every 0.2\nseconds. When changed, this property has no affect on any active\nparticles.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Emission",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

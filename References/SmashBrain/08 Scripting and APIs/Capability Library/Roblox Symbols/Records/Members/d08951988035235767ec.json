@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/Fire/properties/Fire.Heat",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Fire.yaml",
+  "source_sha256": "2ffcbaf0a161a1c6d6910bca290eb76c5876830a7edd850223d19472be0bb4c3",
+  "member_sha256": "d45510c40f018bb7f3de2a3211bf8e211a78e17c1259da3472fdcd2cf9fc9e64",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Fire.Heat",
+      "summary": "Determines the velocity at which particles are emit.\n",
+      "description": "This property determines how fast particles are emitted from the\n`Class.Fire` object. It is limited to the range of `-25` to `25`\ninclusive. Positive values are in the top (**+Y**) direction of the parent\n`Class.BasePart` or `Class.Attachment`, while negative values are in the\ndownward (**-Y**) direction. It also affects the\n`Class.ParticleEmitter.Acceleration` of the inner particles.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": false
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/VideoCapture/properties/VideoCapture.FilePath",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VideoCapture.yaml",
+  "source_sha256": "822633479b3d472d1344b74e9880074b4b8d199eeaa8be9c93059c7cda5475a9",
+  "member_sha256": "d366bfca5b6e9044d19dcfae645d6143baa907b06ae7708adcc7006f180508ca",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "VideoCapture.FilePath",
+      "summary": "Requires `RobloxScript` security. The local file system path to the\nrecorded video file.\n",
+      "description": "Requires `RobloxScript` security; experience scripts cannot read it even\nwhen they hold the `Class.VideoCapture` object. Absolute path on the\nuser's device to the video file this capture represents: the temporary\nfile while recording is in progress, or, after\n`Class.CaptureService:PromptSaveCapturesToGallery()|PromptSaveCapturesToGallery()`,\nthe permanent gallery location. Defaults to an empty string until a\nrecording has produced a video file.\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "RobloxScriptSecurity",
+        "write": "RobloxScriptSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": [
+        "Capture"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Capture"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

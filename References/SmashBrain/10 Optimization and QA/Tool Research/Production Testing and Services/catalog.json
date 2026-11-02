@@ -1,0 +1,645 @@
+{
+  "date": "2026-10-24",
+  "checked_utc": "2026-10-25T06:24:25.084792+00:00",
+  "scope": "documentation research and proposed pilots only",
+  "candidates": [
+    {
+      "id": "C01",
+      "title": "Playwright for browser acceptance and trace evidence",
+      "file": "C01 Playwright for browser acceptance and trace evidence.md",
+      "integration_form": "test-library",
+      "scope": "websites and web companion tools; not native Roblox",
+      "source_ids": [
+        "S01"
+      ],
+      "peer_ids": [
+        "C02",
+        "C03",
+        "W02"
+      ],
+      "installed": "not_verified_by_this_helper",
+      "connected": "not_verified_by_this_helper",
+      "directory_status": "parent_inventory_authoritative",
+      "version": "not_verified",
+      "pricing": "not_audited_no_purchase_proposed",
+      "implementation_tested": false,
+      "recommendation": "conditional bounded pilot; no installation or account changes performed",
+      "visible_word_count": 404,
+      "sha256": "9047915bb49dc8dc106dca21117aaa4303fb7300d9d5cf6947e3a94de8d7abe4"
+    },
+    {
+      "id": "C02",
+      "title": "axe for automated web accessibility checks",
+      "file": "C02 axe for automated web accessibility checks.md",
+      "integration_form": "accessibility-library",
+      "scope": "HTML interfaces; not Roblox GuiObjects",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "peer_ids": [
+        "C01",
+        "C12",
+        "W02"
+      ],
+      "installed": "not_verified_by_this_helper",
+      "connected": "not_verified_by_this_helper",
+      "directory_status": "parent_inventory_authoritative",
+      "version": "not_verified",
+      "pricing": "not_audited_no_purchase_proposed",
+      "implementation_tested": false,
+      "recommendation": "conditional bounded pilot; no installation or account changes performed",
+      "visible_word_count": 392,
+      "sha256": "82d1c6b1fe915daa7e5128c68966c63bb73db18087a2413a8a8890e9b3e334dd"
+    },
+    {
+      "id": "C03",
+      "title": "Chrome DevTools MCP for targeted browser diagnosis",
+      "file": "C03 Chrome DevTools MCP for targeted browser diagnosis.md",
+      "integration_form": "standard-MCP-and-CLI",
+      "scope": "Chrome browser only",
+      "source_ids": [
+        "S04"
+      ],
+      "peer_ids": [
+        "C01",
+        "C10",
+        "W02"
+      ],
+      "installed": "not_verified_by_this_helper",
+      "connected": "not_verified_by_this_helper",
+      "directory_status": "parent_inventory_authoritative",
+      "version": "not_verified",
+      "pricing": "not_audited_no_purchase_proposed",
+      "implementation_tested": false,
+      "recommendation": "conditional bounded pilot; no installation or account changes performed",
+      "visible_word_count": 372,
+      "sha256": "3eab00af06c568e086e22d1b9493651750a2624fd4d099bf8618ab4c3b7d5d1f"
+    },
+    {
+      "id": "C04",
+      "title": "Sentry MCP for existing error investigation",
+      "file": "C04 Sentry MCP for existing error investigation.md",
+      "integration_form": "hosted-standard-MCP",
+      "scope": "instrumented services and web apps; native Roblox ingestion unverified",
+      "source_ids": [
+        "S05"
+      ],
+      "peer_ids": [
+        "C07",
+        "C10",
+        "W01"
+      ],
+      "installed": "not_verified_by_this_helper",
+      "connected": "not_verified_by_this_helper",
+      "directory_status": "parent_exact_query_returned_empty_non_exhaustive; official_external_MCP_verified",
+      "version": "not_verified",
+      "pricing": "not_audited_no_purchase_proposed",
+      "implementation_tested": false,
+      "recommendation": "conditional bounded pilot; no installation or account changes performed",
+      "visible_word_count": 379,
+      "sha256": "fb2922ca9bd36442781742f32740ef10ffdfad04a9542c5ba3a53782c9e19d28"
+    },
+    {
+      "id": "C05",
+      "title": "PostHog MCP for existing product evidence",
+      "file": "C05 PostHog MCP for existing product evidence.md",
+      "integration_form": "hosted-standard-MCP",
+      "scope": "instrumented web or service products; Roblox replay unverified",
+      "source_ids": [
+        "S06"
+      ],
+      "peer_ids": [
+        "C06",
+        "C11",
+        "W03"
+      ],
+      "installed": "not_verified_by_this_helper",
+      "connected": "not_verified_by_this_helper",
+      "directory_status": "parent_reports_discoverable_uninstalled",
+      "version": "not_verified",
+      "pricing": "not_audited_no_purchase_proposed",
+      "implementation_tested": false,
+      "recommendation": "conditional bounded pilot; no installation or account changes performed",
+      "visible_word_count": 367,
+      "sha256": "43d82c57b3bcb9f2c3677c9d83eab3c1b11075274a5fe985be306498a84215fa"
+    },
+    {
+      "id": "C06",
+      "title": "GameAnalytics Roblox SDK as a native integration candidate",
+      "file": "C06 GameAnalytics Roblox SDK as a native integration candidate.md",
+      "integration_form": "Roblox-SDK-and-hosted-service",
+      "scope": "Roblox event collection after deliberate integration",
+      "source_ids": [
+        "S07"
+      ],
+      "peer_ids": [
+        "C05",
+        "C11",
+        "W03"
+      ],
+      "installed": "not_verified_by_this_helper",
+      "connected": "not_verified_by_this_helper",
+      "directory_status": "parent_inventory_authoritative",
+      "version": "not_verified",
+      "pricing": "not_audited_no_purchase_proposed",
+      "implementation_tested": false,
+      "recommendation": "conditional bounded pilot; no installation or account changes performed",
+      "visible_word_count": 373,
+      "sha256": "1c05cdeee1dad9f558e5385ab17d9ef055178d5260deac9940118c29706e085e"
+    },
+    {
+      "id": "C07",
+      "title": "Linear MCP for evidence-based issue triage",
+      "file": "C07 Linear MCP for evidence-based issue triage.md",
+      "integration_form": "hosted-standard-MCP",
+      "scope": "production planning; no automatic gameplay access",
+      "source_ids": [
+        "S08"
+      ],
+      "peer_ids": [
+        "C04",
+        "C08",
+        "W01"
+      ],
+      "installed": "not_verified_by_this_helper",
+      "connected": "not_verified_by_this_helper",
+      "directory_status": "parent_reports_discoverable_uninstalled",
+      "version": "not_verified",
+      "pricing": "not_audited_no_purchase_proposed",
+      "implementation_tested": false,
+      "recommendation": "conditional bounded pilot; no installation or account changes performed",
+      "visible_word_count": 369,
+      "sha256": "a1fdbc0ce95ce56973da0257bebf737b903071bf7d26344e6dab778c7648ccdb"
+    },
+    {
+      "id": "C08",
+      "title": "GitHub Actions for scoped repeatable checks",
+      "file": "C08 GitHub Actions for scoped repeatable checks.md",
+      "integration_form": "CI-service",
+      "scope": "repository files and configured test environments",
+      "source_ids": [
+        "S09"
+      ],
+      "peer_ids": [
+        "C09",
+        "C15",
+        "C16",
+        "W04"
+      ],
+      "installed": "not_verified_by_this_helper",
+      "connected": "not_verified_by_this_helper",
+      "directory_status": "parent_inventory_authoritative",
+      "version": "not_verified",
+      "pricing": "not_audited_no_purchase_proposed",
+      "implementation_tested": false,
+      "available_tool_evidence": "Parent reports Figma/GitHub tools exposed; account access and target permissions not tested",
+      "recommendation": "conditional bounded pilot; no installation or account changes performed",
+      "visible_word_count": 366,
+      "sha256": "d79ff55ee79ff6d3339384857ca76c1ec7a12df3e8f631cc24c600039d2af3fa"
+    },
+    {
+      "id": "C09",
+      "title": "Roblox Open Cloud publishing as a gated delivery boundary",
+      "file": "C09 Roblox Open Cloud publishing as a gated delivery boundary.md",
+      "integration_form": "platform-API",
+      "scope": "publishing existing places; not automatic client testing",
+      "source_ids": [
+        "S10"
+      ],
+      "peer_ids": [
+        "C08",
+        "C12",
+        "W04"
+      ],
+      "installed": "not_verified_by_this_helper",
+      "connected": "not_verified_by_this_helper",
+      "directory_status": "parent_inventory_authoritative",
+      "version": "not_verified",
+      "pricing": "not_audited_no_purchase_proposed",
+      "implementation_tested": false,
+      "recommendation": "conditional bounded pilot; no installation or account changes performed",
+      "visible_word_count": 363,
+      "sha256": "61d1d4b285c208aeea42a3c79086e8fb03f92189ac28e9218f4113d836499209"
+    },
+    {
+      "id": "C10",
+      "title": "Roblox MicroProfiler for native performance evidence",
+      "file": "C10 Roblox MicroProfiler for native performance evidence.md",
+      "integration_form": "built-in-Roblox-tool",
+      "scope": "actual Studio and Roblox client timing",
+      "source_ids": [
+        "S11"
+      ],
+      "peer_ids": [
+        "C11",
+        "C18",
+        "W01",
+        "W05"
+      ],
+      "installed": "not_verified_by_this_helper",
+      "connected": "not_verified_by_this_helper",
+      "directory_status": "parent_inventory_authoritative",
+      "version": "not_verified",
+      "pricing": "not_audited_no_purchase_proposed",
+      "implementation_tested": false,
+      "recommendation": "conditional bounded pilot; no installation or account changes performed",
+      "visible_word_count": 362,
+      "sha256": "70520d37632781866e87d42001eb2e3efa7e6a0b083b9bd9c5567550bc0ee5aa"
+    },
+    {
+      "id": "C11",
+      "title": "Roblox AnalyticsService for native gameplay questions",
+      "file": "C11 Roblox AnalyticsService for native gameplay questions.md",
+      "integration_form": "built-in-platform-service",
+      "scope": "published server-side gameplay analytics",
+      "source_ids": [
+        "S12",
+        "S13"
+      ],
+      "peer_ids": [
+        "C05",
+        "C06",
+        "W03"
+      ],
+      "installed": "not_verified_by_this_helper",
+      "connected": "not_verified_by_this_helper",
+      "directory_status": "parent_inventory_authoritative",
+      "version": "not_verified",
+      "pricing": "not_audited_no_purchase_proposed",
+      "implementation_tested": false,
+      "recommendation": "conditional bounded pilot; no installation or account changes performed",
+      "visible_word_count": 365,
+      "sha256": "0bdd036a5cc15aeae01c94dba5b90a0fe2d091e3d770f9d58d80eb49987f9d64"
+    },
+    {
+      "id": "C12",
+      "title": "Figma MCP for bounded design handoff",
+      "file": "C12 Figma MCP for bounded design handoff.md",
+      "integration_form": "standard-MCP-and-exposed-connector",
+      "scope": "design context and canvas work; no automatic Roblox fidelity",
+      "source_ids": [
+        "S14"
+      ],
+      "peer_ids": [
+        "C02",
+        "C13",
+        "W02"
+      ],
+      "installed": "not_verified_by_this_helper",
+      "connected": "not_verified_by_this_helper",
+      "directory_status": "parent_inventory_authoritative",
+      "version": "not_verified",
+      "pricing": "not_audited_no_purchase_proposed",
+      "implementation_tested": false,
+      "available_tool_evidence": "Parent reports Figma/GitHub tools exposed; account access and target permissions not tested",
+      "recommendation": "conditional bounded pilot; no installation or account changes performed",
+      "visible_word_count": 363,
+      "sha256": "9d10b367bbc840f5834d067fcf3a73ab3ef74ab41bb4e4c7abc42481e8f1dabd"
+    },
+    {
+      "id": "C13",
+      "title": "Storybook for a web component state laboratory",
+      "file": "C13 Storybook for a web component state laboratory.md",
+      "integration_form": "web-component-workbench",
+      "scope": "web interfaces; not native Roblox UI",
+      "source_ids": [
+        "S15"
+      ],
+      "peer_ids": [
+        "C12",
+        "C14",
+        "W02"
+      ],
+      "installed": "not_verified_by_this_helper",
+      "connected": "not_verified_by_this_helper",
+      "directory_status": "parent_inventory_authoritative",
+      "version": "not_verified",
+      "pricing": "not_audited_no_purchase_proposed",
+      "implementation_tested": false,
+      "recommendation": "conditional bounded pilot; no installation or account changes performed",
+      "visible_word_count": 368,
+      "sha256": "e955749f737938f260f0c8b1fbe102d4c9f8c836b804a3721b9dbff3c200a7de"
+    },
+    {
+      "id": "C14",
+      "title": "Vitest for JavaScript support-tool logic",
+      "file": "C14 Vitest for JavaScript support-tool logic.md",
+      "integration_form": "test-framework",
+      "scope": "JavaScript and TypeScript tools; not Luau execution",
+      "source_ids": [
+        "S16"
+      ],
+      "peer_ids": [
+        "C08",
+        "C13",
+        "W04"
+      ],
+      "installed": "not_verified_by_this_helper",
+      "connected": "not_verified_by_this_helper",
+      "directory_status": "parent_inventory_authoritative",
+      "version": "not_verified",
+      "pricing": "not_audited_no_purchase_proposed",
+      "implementation_tested": false,
+      "recommendation": "conditional bounded pilot; no installation or account changes performed",
+      "visible_word_count": 344,
+      "sha256": "4181332002a5cf37dee060c298dd44705aa54ebab63954c560680b0819ca48cc"
+    },
+    {
+      "id": "C15",
+      "title": "TestEZ for focused Roblox logic contracts",
+      "file": "C15 TestEZ for focused Roblox logic contracts.md",
+      "integration_form": "Roblox-test-library",
+      "scope": "Luau module behavior in a chosen environment",
+      "source_ids": [
+        "S17",
+        "S18"
+      ],
+      "peer_ids": [
+        "C16",
+        "C08",
+        "W01"
+      ],
+      "installed": "not_verified_by_this_helper",
+      "connected": "not_verified_by_this_helper",
+      "directory_status": "parent_inventory_authoritative",
+      "version": "not_verified",
+      "pricing": "not_audited_no_purchase_proposed",
+      "implementation_tested": false,
+      "recommendation": "defer new adoption; retain existing pinned tests only with owned compatibility and migration evidence",
+      "maintenance": "archived upstream; legacy compatibility only; defer new adoption",
+      "maintenance_evidence": "../Roblox Engineering and Optimization/Records/sources.json#Roblox/testez",
+      "visible_word_count": 369,
+      "sha256": "3e779edfe1e4bd6346bb323179714ba4778c3c3faafe3e3de012cb356ac654d3"
+    },
+    {
+      "id": "C16",
+      "title": "Selene for Roblox-aware static diagnostics",
+      "file": "C16 Selene for Roblox-aware static diagnostics.md",
+      "integration_form": "local-linter",
+      "scope": "source diagnostics; no runtime execution",
+      "source_ids": [
+        "S19"
+      ],
+      "peer_ids": [
+        "C15",
+        "C17",
+        "W04"
+      ],
+      "installed": "not_verified_by_this_helper",
+      "connected": "not_verified_by_this_helper",
+      "directory_status": "parent_inventory_authoritative",
+      "version": "not_verified",
+      "pricing": "not_audited_no_purchase_proposed",
+      "implementation_tested": false,
+      "recommendation": "conditional bounded pilot; no installation or account changes performed",
+      "visible_word_count": 352,
+      "sha256": "8a8575975c3c0bf39ef83620e46903dad1c2370fe6150b562cb2c5202c501ad9"
+    },
+    {
+      "id": "C17",
+      "title": "StyLua for controlled formatting and review clarity",
+      "file": "C17 StyLua for controlled formatting and review clarity.md",
+      "integration_form": "local-formatter",
+      "scope": "Lua and Luau source presentation",
+      "source_ids": [
+        "S20"
+      ],
+      "peer_ids": [
+        "C16",
+        "C08",
+        "W04"
+      ],
+      "installed": "not_verified_by_this_helper",
+      "connected": "not_verified_by_this_helper",
+      "directory_status": "parent_inventory_authoritative",
+      "version": "not_verified",
+      "pricing": "not_audited_no_purchase_proposed",
+      "implementation_tested": false,
+      "recommendation": "conditional bounded pilot; no installation or account changes performed",
+      "visible_word_count": 351,
+      "sha256": "544680a625dab3c8e737d5712c0ef1debdc53c1fd4c4cad65335a485688df870"
+    },
+    {
+      "id": "C18",
+      "title": "ffprobe and FFmpeg for local media evidence",
+      "file": "C18 ffprobe and FFmpeg for local media evidence.md",
+      "integration_form": "local-media-CLI",
+      "scope": "metadata and authorized media processing; not animation judgment",
+      "source_ids": [
+        "S21"
+      ],
+      "peer_ids": [
+        "C10",
+        "C14",
+        "W05"
+      ],
+      "installed": "not_verified_by_this_helper",
+      "connected": "not_verified_by_this_helper",
+      "directory_status": "parent_inventory_authoritative",
+      "version": "not_verified",
+      "pricing": "not_audited_no_purchase_proposed",
+      "implementation_tested": false,
+      "recommendation": "conditional bounded pilot; no installation or account changes performed",
+      "visible_word_count": 364,
+      "sha256": "eba25f03989b2704e97e787c35155795c260c4996188d1bdb5a0b3cf119d9746"
+    },
+    {
+      "id": "C19",
+      "title": "Roblox native test modes and scripted test services",
+      "file": "C19 Roblox native test modes and scripted test services.md",
+      "integration_form": "built-in-Studio-testing",
+      "scope": "native client-server and device scenarios; availability requires local verification",
+      "source_ids": [
+        "S22",
+        "S24",
+        "S25"
+      ],
+      "peer_ids": [
+        "C10",
+        "C15",
+        "C20",
+        "W01"
+      ],
+      "installed": "not_verified_by_this_helper",
+      "connected": "not_verified_by_this_helper",
+      "directory_status": "parent_inventory_authoritative",
+      "version": "not_verified",
+      "pricing": "not_audited_no_purchase_proposed",
+      "implementation_tested": false,
+      "recommendation": "conditional bounded pilot; no installation or account changes performed",
+      "local_discovery": "Edit-mode member-only probe found StudioTestService and three launch methods readable as functions",
+      "local_evidence": "../Records/studio-member-probe.json",
+      "invocation_permission": "not_tested",
+      "runtime_test_execution": "not_attempted",
+      "visible_word_count": 418,
+      "sha256": "8c6c93b2ed5030b399feca9ab54d38fa2dcdbc17372171e91988f8efc6656337"
+    },
+    {
+      "id": "C20",
+      "title": "Roblox Developer Console for native diagnostic evidence",
+      "file": "C20 Roblox Developer Console for native diagnostic evidence.md",
+      "integration_form": "built-in-client-tool",
+      "scope": "native logs memory and supported request diagnostics",
+      "source_ids": [
+        "S23"
+      ],
+      "peer_ids": [
+        "C04",
+        "C10",
+        "C19",
+        "W01"
+      ],
+      "installed": "not_verified_by_this_helper",
+      "connected": "not_verified_by_this_helper",
+      "directory_status": "parent_inventory_authoritative",
+      "version": "not_verified",
+      "pricing": "not_audited_no_purchase_proposed",
+      "implementation_tested": false,
+      "recommendation": "conditional bounded pilot; no installation or account changes performed",
+      "visible_word_count": 405,
+      "sha256": "6522808738bd4f54eb8f435194a15480e78189303e42bde12655d63865abcf2d"
+    }
+  ],
+  "workflows": [
+    {
+      "id": "W01",
+      "title": "Native combat QA from contract to player evidence",
+      "file": "W01 Native combat QA from contract to player evidence.md",
+      "integration_form": "proposed-workflow",
+      "scope": "Roblox combat and native presentation",
+      "source_ids": [
+        "S11",
+        "S17",
+        "S18"
+      ],
+      "peer_ids": [
+        "C07",
+        "C10",
+        "C15",
+        "C16"
+      ],
+      "installed": "not_verified_by_this_helper",
+      "connected": "not_verified_by_this_helper",
+      "directory_status": "parent_inventory_authoritative",
+      "version": "not_verified",
+      "pricing": "not_audited_no_purchase_proposed",
+      "implementation_tested": false,
+      "recommendation": "conditional bounded pilot; no installation or account changes performed",
+      "visible_word_count": 596,
+      "sha256": "44ae8b73808a40f0fd4e86a8dcb5fd903f4f61fb4247f0d4f83cd318a11fe318"
+    },
+    {
+      "id": "W02",
+      "title": "Web design handoff with behavior and accessibility gates",
+      "file": "W02 Web design handoff with behavior and accessibility gates.md",
+      "integration_form": "proposed-workflow",
+      "scope": "actual web companion interfaces only",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S14",
+        "S15"
+      ],
+      "peer_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C12",
+        "C13"
+      ],
+      "installed": "not_verified_by_this_helper",
+      "connected": "not_verified_by_this_helper",
+      "directory_status": "parent_inventory_authoritative",
+      "version": "not_verified",
+      "pricing": "not_audited_no_purchase_proposed",
+      "implementation_tested": false,
+      "recommendation": "conditional bounded pilot; no installation or account changes performed",
+      "visible_word_count": 568,
+      "sha256": "5d1c4a6a512300578caa956102706568462a1488d7c12892ae4e1cd7dfe31456"
+    },
+    {
+      "id": "W03",
+      "title": "Genre analytics that lead to better questions",
+      "file": "W03 Genre analytics that lead to better questions.md",
+      "integration_form": "proposed-workflow",
+      "scope": "gameplay research and product analytics",
+      "source_ids": [
+        "S06",
+        "S07",
+        "S12",
+        "S13"
+      ],
+      "peer_ids": [
+        "C05",
+        "C06",
+        "C11"
+      ],
+      "installed": "not_verified_by_this_helper",
+      "connected": "not_verified_by_this_helper",
+      "directory_status": "parent_inventory_authoritative",
+      "version": "not_verified",
+      "pricing": "not_audited_no_purchase_proposed",
+      "implementation_tested": false,
+      "recommendation": "conditional bounded pilot; no installation or account changes performed",
+      "visible_word_count": 550,
+      "sha256": "4231b0228b38a1a28c8c58d4efd32edcf5fe26c766596fc257f9730e24b21729"
+    },
+    {
+      "id": "W04",
+      "title": "Continuous checks without accidental publishing",
+      "file": "W04 Continuous checks without accidental publishing.md",
+      "integration_form": "proposed-workflow",
+      "scope": "source review and deliberate delivery",
+      "source_ids": [
+        "S09",
+        "S10",
+        "S19",
+        "S20"
+      ],
+      "peer_ids": [
+        "C08",
+        "C09",
+        "C14",
+        "C15",
+        "C16",
+        "C17"
+      ],
+      "installed": "not_verified_by_this_helper",
+      "connected": "not_verified_by_this_helper",
+      "directory_status": "parent_inventory_authoritative",
+      "version": "not_verified",
+      "pricing": "not_audited_no_purchase_proposed",
+      "implementation_tested": false,
+      "recommendation": "conditional bounded pilot; no installation or account changes performed",
+      "visible_word_count": 564,
+      "sha256": "713e8d89f6350604fb1e2a093ab244ce8187eba9750eb82b55d03870efc582d4"
+    },
+    {
+      "id": "W05",
+      "title": "Animation and VFX evidence that survives handoff",
+      "file": "W05 Animation and VFX evidence that survives handoff.md",
+      "integration_form": "proposed-workflow",
+      "scope": "local media review and native visual acceptance",
+      "source_ids": [
+        "S21",
+        "S11"
+      ],
+      "peer_ids": [
+        "C10",
+        "C18",
+        "C12"
+      ],
+      "installed": "not_verified_by_this_helper",
+      "connected": "not_verified_by_this_helper",
+      "directory_status": "parent_inventory_authoritative",
+      "version": "not_verified",
+      "pricing": "not_audited_no_purchase_proposed",
+      "implementation_tested": false,
+      "recommendation": "conditional bounded pilot; no installation or account changes performed",
+      "visible_word_count": 549,
+      "sha256": "9ad3912a2c245989fcf88da15ffe99df4d6b8295431524d539a4c316441ed9fd"
+    }
+  ]
+}

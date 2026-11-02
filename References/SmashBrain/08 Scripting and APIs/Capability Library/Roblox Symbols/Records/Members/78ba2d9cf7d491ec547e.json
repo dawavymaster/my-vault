@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/DataModel/properties/DataModel.PlaceVersion",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DataModel.yaml",
+  "source_sha256": "6ccd3a610059f42a9384fddbb5fb2daa45fc687c813f83d168b5e0343d5503a5",
+  "member_sha256": "78d4a098ee7b926c1e3a1dfb11fb87193053bc057da7fb03c9dfba7c9c596781",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "DataModel.PlaceVersion",
+      "summary": "Describes the version of the place the server is running on.\n",
+      "description": "This property describes the version of the place the server is running on.\n\nThis version number corresponds with the version number shown under the\n**Version History** section of the place's settings. It is not the current\nversion of the Roblox client. This property is 0 for all unpublished\nexperiences.\n\nWhen a server instance is created for a place, it uses the place's current\nversion. If the place is later updated while this server is running, the\nserver will remain at its current version.\n\nThis property can be used to display a `Class.ScreenGui` showing the\ncurrent version of the game to `Class.Player|Players` to assist with\ndebugging.\n",
+      "code_samples": [
+        "server-version-number-gui"
+      ],
+      "type": "int",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "ServiceProvider"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,99 @@
+{
+  "symbol_id": "classes/AnalyticsService/methods/AnalyticsService:FireInGameEconomyEvent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AnalyticsService.yaml",
+  "source_sha256": "6318b536d06d2e7c21550660d5c381680fdf72bf6ac76158c0eee2ef63f49123",
+  "member_sha256": "90524e5f114d00cb4aa9b414b33a7af5c68a5d823031398c84cf688a60552d6d",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AnalyticsService:FireInGameEconomyEvent",
+      "summary": "Fire an event used to track player actions pertaining to the in-game\n",
+      "description": "This function triggers an event used to track player actions pertaining to\nthe in-game economy. For example, it should be called to track when\nplayers acquire or spend virtual items within the economy like currency.\n",
+      "code_samples": [
+        "analytics-event---economy"
+      ],
+      "parameters": [
+        {
+          "name": "player",
+          "type": "Instance",
+          "default": null,
+          "summary": "The player who triggered the economy event.\n"
+        },
+        {
+          "name": "itemName",
+          "type": "string",
+          "default": null,
+          "summary": "The name of the item.\n"
+        },
+        {
+          "name": "economyAction",
+          "type": "AnalyticsEconomyAction",
+          "default": null,
+          "summary": "Indicates the acquisition or spending of an in game resource.\n"
+        },
+        {
+          "name": "itemCategory",
+          "type": "string",
+          "default": null,
+          "summary": "A user defined category for items such as \"Vehicle,\" \"Weapon.\".\n"
+        },
+        {
+          "name": "amount",
+          "type": "int",
+          "default": null,
+          "summary": "The amount of the currency.\n"
+        },
+        {
+          "name": "currency",
+          "type": "string",
+          "default": null,
+          "summary": "The currency used. Examples: 'gold', 'gems', 'life.'.\n"
+        },
+        {
+          "name": "location",
+          "type": "Variant",
+          "default": null,
+          "summary": "The event location. A dictionary that each key-value represents an\nentry of location data. The key-value is a string-string pair. With\nthis you can query which are the most popular \"stores\" then maybe you\nwant to increase/lower the price for the stores.\n\nSee the example below:\n\n```lua\nlocal location = {\n    [\"placeDesc\"] = \"Dungeon1\",\n    [\"levelDesc\"] = \"level2\",\n    [\"mapDesc\"] = \"LeftChamberMap\",\n    [\"storeName\"] = \"DarkSmith\",\n    [\"userDefinedKey\"] = \"0005\"\n}\n```\n"
+        },
+        {
+          "name": "customData",
+          "type": "Variant",
+          "default": null,
+          "summary": "Optional. User defined data, could be a string, a number or a table.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": "No return.\n"
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This deprecated function is a variant of\n`Class.AnalyticsService:LogEconomyEvent()` which should be used instead.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

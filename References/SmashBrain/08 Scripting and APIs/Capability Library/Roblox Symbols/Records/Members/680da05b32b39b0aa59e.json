@@ -1,0 +1,60 @@
+{
+  "symbol_id": "classes/ContextActionService/methods/ContextActionService:SetImage",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ContextActionService.yaml",
+  "source_sha256": "38278733faeb7c90400e8832a3c9533fc150b7c6d886de1ae35d80b8efe1f215",
+  "member_sha256": "112c2121db0fc4cda7584c1b5c69224247ec940da3f2e145dc0f582aeeef4a11",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ContextActionService:SetImage",
+      "summary": "If `actionName` key contains a bound action, then `image` is set as the\nimage of the touch button.\n",
+      "description": "This method sets the image shown on a touch button created by\n`Class.ContextActionService:BindAction()|BindAction()`. Specifically, it\nsets the `Class.ImageLabel.Image` property of the `Class.ImageLabel`\nwithin the `Class.ImageButton` that would be returned by\n`Class.ContextActionService:GetButton()|GetButton`. If no such bound\naction exists (e.g. nothing is returned by GetButton), this function does\nnothing and throws no error.\n\nThis function is part of a family of methods that customize the touch\nbutton of an action. Others in this family include\n`Class.ContextActionService:SetPosition()|SetPosition` and\n`Class.ContextActionService:SetTitle()|SetTitle`.\n",
+      "code_samples": [
+        "contextactionservice-touch-button"
+      ],
+      "parameters": [
+        {
+          "name": "actionName",
+          "type": "string",
+          "default": null,
+          "summary": "The name of the action originally passed to BindAction.\n"
+        },
+        {
+          "name": "image",
+          "type": "string",
+          "default": null,
+          "summary": "The value to which the Image property should be set.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

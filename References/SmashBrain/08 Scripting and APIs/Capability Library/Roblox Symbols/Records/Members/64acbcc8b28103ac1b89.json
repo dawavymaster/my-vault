@@ -1,0 +1,54 @@
+{
+  "symbol_id": "classes/MarketplaceService/methods/MarketplaceService:GetSubscriptionProductInfoAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MarketplaceService.yaml",
+  "source_sha256": "c90a421df354f891085850ea4e96c8d489b34276bf221578179efe0bb074b86f",
+  "member_sha256": "e041b7197e83c2a60e32b82fca4b3d99ca763a326654bc506d8f7abebc10c6f5",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "MarketplaceService:GetSubscriptionProductInfoAsync",
+      "summary": "Returns the product information of a subscription for the given\n`subscriptionId`.\n",
+      "description": "Returns the product information of a subscription for the given\n`subscriptionId`. Because it returns a localized price, you can only call\nthis method from a `Class.Script` with `Enum.RunContext.Client`.\n\n<table size=\"small\">\n\t<thead>\n\t  <tr>\n\t    <th>Key</th>\n\t    <th>Type</th>\n\t    <th>Description</th>\n\t  </tr>\n\t</thead>\n  <tbody>\n\t<tr>\n\t  <td><code>Name</code></td>\n\t  <td>string</td>\n\t  <td>The name of the subscription product.</td>\n  </tr>\n\t<tr>\n\t  <td><code>Description</code></td>\n\t  <td>string</td>\n\t  <td>The description of the subscription product.</td>\n  </tr>\n\t<tr>\n\t  <td><code>IconImageAssetId</code></td>\n\t  <td>number</td>\n    <td>The asset ID of the subscription product icon.</td>\n  </tr>\n\t<tr>\n\t  <td><code>SubscriptionPeriod</code></td>\n\t  <td><code>Enum.SubscriptionPeriod</code></td>\n    <td>The duration of the subscription (for example, <code>Month</code>, <code>Year</code>, etc.).</td>\n  </tr>\n\t<tr>\n\t  <td><code>DisplayPrice</code></td>\n\t  <td>string</td>\n    <td>Localized price with the appropriate currency symbol for display (for example, <code>$4.99</code>). For users in unsupported countries, <code>DisplayPrice</code> returns a string without specific price information.</td>\n  </tr>\n\t<tr>\n\t  <td><code>DisplaySubscriptionPeriod</code></td>\n\t  <td>string</td>\n    <td>Localized subscription period text for display (for example, <code>/month</code>). Can be used together with <code>DisplayPrice</code>.</td>\n  </tr>\n\t<tr>\n\t  <td><code>SubscriptionProviderName</code></td>\n\t  <td>string</td>\n    <td>Name of the subscription benefit provider (for example, the name of the associated experience).</td>\n  </tr>\n\t<tr>\n\t  <td><code>IsForSale</code></td>\n\t  <td>boolean</td>\n\t  <td>True if the subscription product is available for sale.</td>\n  </tr>\n  <tr>\n\t  <td><code>PriceTier</code></td>\n\t  <td>number</td>\n\t  <td>A number that can be used to compare the price of different subscription products. This is not the actual price of the subscription (for example, 499).</td>\n  </tr>\n  <tr>\n      \t  <td><code>PriceInRobux</code></td>\n      \t  <td>number</td>\n      \t  <td>The equivalent cost of the subscription in Robux. Returns 0 if the subscription product is not available to be purchased in Robux.</td>\n  </tr>\n  </tbody>\n</table>\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "subscriptionId",
+          "type": "string",
+          "default": null,
+          "summary": "The ID of the subscription to check.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Dictionary",
+          "summary": "A dictionary containing the subscription product information described\nin the following table.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AssetRead"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

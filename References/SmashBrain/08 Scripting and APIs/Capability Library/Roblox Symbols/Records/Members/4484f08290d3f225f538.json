@@ -1,0 +1,46 @@
+{
+  "symbol_id": "libraries/vector/functions/vector.cross",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/libraries/vector.yaml",
+  "source_sha256": "283c2df8c017abb82dd77bac84261a9cebef9672f85314f97348c3660e221601",
+  "member_sha256": "8fe7cbd26d581fc353b5e596d4877623cdb8a5225694e453fdd24c9ff764c633",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "vector.cross",
+      "summary": "Computes the cross product of two vectors.\n",
+      "description": "Returns the cross product of two vectors, which is a vector perpendicular\nto both inputs whose magnitude equals the area of the parallelogram they\nspan. The result is computed as\n`vector.create(vec1.y*vec2.z - vec1.z*vec2.y, vec1.z*vec2.x - vec1.x*vec2.z, vec1.x*vec2.y - vec1.y*vec2.x)`.\n",
+      "parameters": [
+        {
+          "name": "vec1",
+          "type": "vector",
+          "default": null,
+          "summary": "The first operand vector.\n"
+        },
+        {
+          "name": "vec2",
+          "type": "vector",
+          "default": null,
+          "summary": "The second operand vector.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "vector",
+          "summary": "A vector perpendicular to both inputs whose magnitude equals the area\nof the parallelogram they span.\n"
+        }
+      ],
+      "tags": [],
+      "code_samples": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "library",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

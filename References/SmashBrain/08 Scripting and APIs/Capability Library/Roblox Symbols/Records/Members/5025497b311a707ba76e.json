@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/ScriptDebuggerService/methods/ScriptDebuggerService:AddBreakpoint",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ScriptDebuggerService.yaml",
+  "source_sha256": "e5f331e7e5ff5311f43326b6220346a312bad423c96d8e0345c708fc823d73d5",
+  "member_sha256": "2e033d29c620d8f0ae2c48e26ccaa69ec528ae4098b488f408cb87074bc8657e",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ScriptDebuggerService:AddBreakpoint",
+      "summary": "Adds a breakpoint to a script. If a breakpoint already exists on the same\nscript and line, its data is replaced.\n",
+      "description": "Adds a breakpoint to the specified script. If a breakpoint already exists\non the same script and line, its data is replaced with the new\nconfiguration.\n\nErrors if the script instance or breakpoint argument is invalid.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "scriptInstance",
+          "type": "LuaSourceContainer",
+          "default": null,
+          "summary": "The `Class.LuaSourceContainer` to place the breakpoint on.\n"
+        },
+        {
+          "name": "breakpoint",
+          "type": "Dictionary",
+          "default": null,
+          "summary": "Dictionary describing the breakpoint configuration through the\nfollowing key-value pairs:\n\n- `Line` — Required 1-based line number.\n- `Enabled` — Optional boolean whether the breakpoint is active.\n  Default is `true`.\n- `Condition` — Optional string indicating the Luau expression which\n  must be truthy to pause, for example `\"health < 10\"`.\n- `LogMessage` — Optional string message logged when the breakpoint is\n  hit. This string is parsed as a comma-separated list of Luau\n  expressions, evaluated in the breakpoint's scope, and concatenated\n  `Global.LuaGlobals.print()`‑style with spaces between segments.\n  String literals are quoted; bare identifiers reference live values.\n  For example, `\"'count is', count\"` produces output like\n  `count is 7`.\n- `ContinueExecution` — If `true`, the `Class.DataModel` does not\n  pause when the breakpoint is hit. Default is `false`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "ScriptBreakpointResult",
+          "summary": "Dictionary indicating whether the breakpoint was placed successfully\nand on which line. Includes the following key-value pairs:\n\n- `Verified` — Boolean value indicating whether the breakpoint was\n  placed successfully.\n- `Line` — The line number the breakpoint was placed on.\n- `Message` — Optional explanation if `Verified` is `false`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

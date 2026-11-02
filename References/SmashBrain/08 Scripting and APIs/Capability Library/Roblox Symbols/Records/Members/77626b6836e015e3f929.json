@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/BodyVelocity/properties/BodyVelocity.MaxForce",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BodyVelocity.yaml",
+  "source_sha256": "6e85ae0bff626a8f17fd33bb1339ce301c3f14c50a68cbb6a299e99c38708b42",
+  "member_sha256": "2f7ebd77548fd3b1272c26fec475cfadf1a4927707455b61907ef906e172622f",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BodyVelocity.MaxForce",
+      "summary": "Determines the limit on how much force that may be applied to each axis.\n",
+      "description": "This property determines the limit on the amount of force that may be\napplied on each axis in reaching the goal\n`Class.BodyVelocity.Velocity|Velocity`. If an assembly isn't moving,\nconsider increasing this value and also check that it is not\n`Class.BasePart.Anchored|Anchored` or attached to any anchored assemblies.\n",
+      "code_samples": [],
+      "type": "Vector3",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Goals",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "Deprecated"
+    ],
+    "deprecation_message": "This object is deprecated and should not be used for new work. Use\n`Class.LinearVelocity` instead, and see the\n[legacy conversion notes](../../../physics/mover-constraints.md#legacy-mover-conversion).\n",
+    "inherits": [
+      "BodyMover"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/TextService/methods/TextService:GetTextBoundsAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextService.yaml",
+  "source_sha256": "776a7428b0fce361ca7cd9a1a9c575e4a2428e76dbccf7262c47354340802023",
+  "member_sha256": "923d9f01dffac6720dc36fdbc2df1d0b81fde1db78a9c41fa98b4a8008767156",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "TextService:GetTextBoundsAsync",
+      "summary": "Computes the `Datatype.Vector2` dimensions (in pixels) that will be taken\nup with text when using a `Class.GetTextBoundsParams` object.\n",
+      "description": "Computes the `Datatype.Vector2` dimensions (in pixels) that will be taken\nup with text when using parameters defined in a\n`Class.GetTextBoundsParams` object. This method is similar to\n`Class.TextService:GetTextSize()|GetTextSize()` but uses the\n`Datatype.Font` object which has access to more fonts than `Enum.Font`.\n\nThis method is a useful alternative to the `TextBounds` property of the\n`Class.TextLabel`/`Class.TextButton` objects, since `GetTextBoundsAsync()`\ncan calculate the dimensions required by a particular text string in a\n`Class.TextLabel` or `Class.TextButton` before such an object is created\nor text property set.\n\nThis is a yielding method because some fonts may need to be loaded in\norder to measure them. As a result, it should be wrapped in\n`Global.LuaGlobals.pcall()` to catch and handle errors. If the font is\nalready loaded, it will not yield; `Class.ContentProvider:PreloadAsync()`\ncan be used to make sure a font is loaded.\n",
+      "code_samples": [
+        "TextService-GetTextBoundsAsync-1"
+      ],
+      "parameters": [
+        {
+          "name": "params",
+          "type": "GetTextBoundsParams",
+          "default": null,
+          "summary": "A reference to a `Class.GetTextBoundsParams` object.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Vector2",
+          "summary": "The size of the text as a `Datatype.Vector2`.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

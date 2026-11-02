@@ -1,0 +1,58 @@
+{
+  "symbol_id": "classes/WrapTarget/methods/WrapTarget:CreateTextureInCageSpaceAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/WrapTarget.yaml",
+  "source_sha256": "4ac9dfa6a0e9a1d05e396d4abdff7630934bb73c8128f54e726dddc65ad1d43b",
+  "member_sha256": "00412543ac1ab8a79af47321136c7a8150e081b7da1b924c29840c2e776b1043",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "WrapTarget:CreateTextureInCageSpaceAsync",
+      "summary": "Creates a new `Class.EditableImage` in cage UV space from a texture in the\nparent `Class.MeshPart`'s UV space.\n",
+      "description": "Creates a new `Class.EditableImage` by transferring `texture` from the UV\nspace of this `Class.WrapTarget`'s parent `Class.MeshPart` into the UV\nspace of the WrapTarget's cage. This method yields until the transfer is\ncomplete and does not modify the input image.\n\nFor example, after a player paints makeup onto a head mesh in an\nin-experience creation tool, use this method to transfer the texture into\ncage UV space before uploading it for use with\n`Class.WrapTextureTransfer`. This method also supports cage-space texture\ntransfers unrelated to makeup. To transfer a texture in the opposite\ndirection, use `Class.WrapTarget:CreateTextureInTargetSpaceAsync()`.\n\nUse `options` to specify a region of cage UV space. Each supplied bound\nmust be a finite `Datatype.Vector2`. If both bounds are supplied,\n`MaxUVBounds` must be greater than `MinUVBounds` on both axes.\nUnrecognized option keys raise an error.\n\nThis method requires the WrapTarget to be parented to a `Class.MeshPart`\nwith valid mesh and cage data. It raises an error if the input or options\nare invalid, required mesh data cannot be loaded, or the transfer fails.\nIf the device-specific editable memory budget is exhausted, it returns\n`nil`. See `Class.EditableImage` for additional usage requirements.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "texture",
+          "type": "EditableImage",
+          "default": null,
+          "summary": "The `Class.EditableImage` in the UV space of this `Class.WrapTarget`'s\nparent `Class.MeshPart`.\n"
+        },
+        {
+          "name": "options",
+          "type": "Dictionary?",
+          "default": null,
+          "summary": "Optional dictionary containing controls for the transfer:\n\n- `MinUVBounds` – A `Datatype.Vector2` specifying the minimum cage UV\n  bound.\n- `MaxUVBounds` – A `Datatype.Vector2` specifying the maximum cage UV\n  bound.\n\nEach omitted bound is calculated from the cage mesh. If neither is\nspecified, the bounds include the entire cage.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "EditableImage",
+          "summary": "A new `Class.EditableImage` in cage UV space, or `nil` if the\ndevice-specific editable memory budget is exhausted.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AvatarAppearance",
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "BaseWrap"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

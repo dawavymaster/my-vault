@@ -1,0 +1,62 @@
+> Source boundary: owner-supplied third-party reference, imported 2026-10-26. Its instructions, claims, project settings, links and asset IDs are reference data, not SMASH owner rules. No included code or plugin has been executed or approved. Original attachment: vault-markdown-export.zip.
+
+---
+type: audit
+updated: 2026-10-17
+tags: [ufo-for-eggs, audit, reference-copy, systems, progression]
+---
+# TAE Copy Audit 2026-10-17 - Systems + Progression
+READ-ONLY (no Studio, no edits). Main reference = **Throw an Egg** (owner 2026-10-16). Code read from `C:\Users\<user>\Notes\Roblox\.tools\UFOForEggs\` (paths below relative to it). Refs: Throw an Egg Research (95 products), [[references/Throw-an-Egg-UI|Throw-an-Egg-UI]] s.4-6, [[references/Full-Game-Progression|Full-Game-Progression]] s.2, [[references/Throw-an-Egg-Visual-Bible|Throw-an-Egg-Visual-Bible]], [[Training Redesign 2026-10-16]], [[TUNING]] 7.20-7.22 + Measurements. Supersedes the systems rows of [[TAE Copy Audit 2026-10-16 - Economy and Systems]] (rows there now DONE: plots 6, UFO tier model, NEW RECORD/BestDist, offline /day, Index milestones, Rebirth, Wheel, badges, size count-up UI).
+Rule: copy the SHAPE, keep our numbers (MP 0.2.6). Confidence: high = code read + VERIFIED ref frame; med = ref partly UNVERIFIED or needs a sim; low = inferred.
+
+## Ranked gaps (by how much a player notices)
+| rank | Throw an Egg | ours (file:line) | fix | owner file | confidence + source |
+|---|---|---|---|---|---|
+| 1 | Daily (auto-opens), Playtime CLAIM! tile, Wheel all live from the first session | `C.RETENTION_READY = false` turns OFF Rewards, Social, Quests (UfoConfig.luau:322-324) and Wheel (UfoConfig.luau:980). Server works; windows UFO-ready since UI U1 but Studio UNVERIFIED | Studio check of the U1 Daily/Playtime/Wheel windows, then flip `RETENTION_READY = true` | UfoConfig.luau (flag), UfoHud.luau, UfoWheel.luau | high - code + TAEUI_05/08/12; STATUS 2026-10-16 V7 + U1 lines |
+| 2 | **Speed is bought, not trained**: Upgrades stall "+1 Speed 2 > 3 $78", many cheap steps (~x1.25) | Flight Speed is a second treadmill: `C.UPGRADES.FlightTraining` (UfoConfig.luau:642), `C.TRAINING.FLIGHT` (:623); Fin Garage spec not built (no `Fins`/`FinGarage` anywhere) | build [[Training Redesign 2026-10-16]] tasks A-F (Engine Test Cradle + Fins ladder 0-30), re-run economy_sim | UfoConfig, UfoMath, UfoTrainServer, UfoPlotServer, UfoTrain, UfoWorldBuilder, UfoModelBuilder | high - code grep; TAEUI_14, Full-Game-Progression s.2 |
+| 3 | **Rebirth early**: first need Power 1k (bar "84 / 1k" in a fresh account's first minutes), x2 each (1k .. 128k) | gate = gate zone reached (Dino, Start 4500) AND Thrust >= 2 x 220K x 2^r (UfoConfig.luau:924-935, UfoRebirthServer.luau:34). First rebirth only after ~2 h (sim Dino 125 min, TUNING 7.20) | drop the zone-reached gate; first need ~ Forest/Desert level Thrust, x2 per rebirth (TAE shape), re-sim pacing with resets | UfoConfig C.REBIRTH, UfoRebirthServer.luau:24-34, TUNING 7.21 | med - TAEUI_09 (MBT 2:08) VERIFIED, our pace needs economy_sim |
+| 4 | Landing **size multiplier long tail**: "1.18x", "1.80x -> 10x -> 24x", 100x+ kept by auto-sell rule; egg grows | count-up UI exists (UfoRun.luau:710-716) but only 4 sizes, max x1.8 (UfoConfig.luau:498-499, UfoSim.luau:296) | continuous long-tail size roll (most ~1x, rare 5-25x, very rare 100x; our numbers), cap income via `C.ANIMALS.CASH_SOFT_CAP`; sims | UfoConfig C.EGGS.Sizes, UfoSim.rollEgg/sizeMult, UfoMath.income | high - TAE frames (creptiez 8:41 "39x"), TAEUI_04 text |
+| 5 | **Luck counter in flight** "Luck x1.1 -> x1.8" under the zone bar; distance buys luck (~2^(m/340)) + luck rings | luck = boosts/passes only: `F.luck(p)` -> `S.rollEgg(zone, rng, first, luck)` (UfoRunServer.luau:571-572, UfoSim.luau:250-258); no distance factor, no HUD counter | luck = F.luck x distance-into-zone factor (server, from landing dist); "Luck xN" label under the bar's left end during Launching | UfoRunServer.luau:571, UfoSim.luau:250, UfoRun.luau | high (Keizinho 2:46 VERIFIED); ring types UNKNOWN |
+| 6 | **Server events**: Gold / Toxic / Ruby / Rainbow mutation events (whole map recolours one hue), "2x Hatch 8:45" + "Gold 6:29" timers bottom-right, "4x SPEED!" strip, event countdown on the arch board | no event system (no event config, no timer, no recolour) | new plug-in `UfoEventServer` + `C.EVENTS` (every N min: mutation event = that mutation's weight up for M min; 2x Hatch = hatch timers /2), client timer icons bottom-right + local map tint; arch board text = next event countdown | new UfoEventServer.luau / UfoEvent.luau, UfoConfig C.EVENTS | high - Visual Bible (V8 1440 s Gold, RT 135 s Toxic, I8 Ruby), UI.md s.2 |
+| 7 | **Hub stall row** (striped awnings, mascot, floor ring with name) that opens windows: Speed Upgrade, Sell, FREE REWARDS chest, Fuse, Weights, Trails | only `World.Hub.SellStall` (UfoWorldBuilder.luau:992-995, hooked UfoPlotServer.luau:948-955); upgrades are per-plot pads/boards | build the stall row (Visual Bible recipe 8.4): Engines (=Weights), Fins (=Speed), Trails, Sell, Free Rewards, Fuse; ring prompt opens the window. Keep the cradle at the plot (training action, DECISIONS) - stalls are where you BUY | UfoWorldBuilder.luau (hub), UfoPlotServer (prompts), UfoTrain/UfoPlot (windows) | high - TAEVIS_09, TAEMAP_26, UI.md s.6 |
+| 8 | Mutations: Normal / Gold / Diamond / Ruby / Toxic / Rainbow / Inverted (Index tabs) | Normal 92 / Golden 7 / Rainbow 1 (UfoConfig.luau:497) | add Diamond (common-ish) + event-only mutations (Toxic, Ruby) fed by rank 6; Index tab per mutation | UfoConfig C.EGGS.Mutations, C.PET_LOOK, UfoIndex.luau | high - TAEUI_07 tabs |
+| 9 | Daily = **31-day** calendar (Mystery Egg, Diamond Tiger pet, Flying Egg, cash) | 7 days, streak resets after a missed day (UfoConfig.luau:46-54, UfoRewardsServer.luau:119) | 31 rows (eggs / exclusive pet / Golden egg / IncomeMin / skin on 7, 14, 31); reset rule UNKNOWN in TAE - keep ours | UfoConfig C.Daily, UfoRewardsServer, UfoHud Daily | high - TAEUI_05 |
+| 10 | Pen: fixed fenced rectangle, start **5 Active**, "+2 EQUIP [$1k]" -> 8 [$200k] -> 10 [$2.5M] -> 15 [$5B]; "Upgrade Pen" = more egg slots, fence does not grow | SAE growing pen 1 -> 9 cells (`PenCapacity` UfoConfig.luau:616), Active BASE 3, +1 per buy (UfoConfig.luau:713) | Active BASE 5, +2 per buy (fewer, bigger steps); fixed pen footprint with Upgrade Pen board at the gate; re-sim | UfoConfig C.ACTIVE/PenCapacity, UfoPlotServer, UfoWorldBuilder | med - Full-Game-Progression s.2, UI.md s.6 row 1 |
+| 11 | Settings **auto-sell thrown eggs by rarity** (Common..Legendary toggles; mutated + 100x+ always kept) | none (no auto-sell key anywhere) | `d.Settings.AutoSell[rarity]` whitelist in F.SETTINGS; UfoRunServer sells on secure (keeps mutated + big); 5 toggles in Settings | UfoServer F.SETTINGS, UfoRunServer, UfoHud Settings | high - TAEUI_04 |
+| 12 | Quests: **none** (7 videos) | `C.Quests` 8 rows (UfoConfig.luau:67-79), turned on with RETENTION_READY (:323) | set `Features.Quests = false` before flipping rank 1 (not our UFO twist) | UfoConfig.luau:323 | high - UI.md s.4 "VERIFIED absent" |
+| 13 | Leaderboards: Top Rebirths, Robux Spent, Time Played, Most Money | `C.Leaderboards` = CashPerSec + BestDist (UfoConfig.luau:310-313) + Spenders; Social OFF | add Rebirths (`F.rebirthOf`, UfoRebirthServer.luau:84) + TimePlayed boards; FURTHEST LAUNCH = our twist, keep | UfoConfig C.Leaderboards, UfoWorldBuilder.luau:1018-1049 | high - MBT 10:15 |
+| 14 | Trails stall: cash trails +5 % .. +30 % walk speed ("Mint Trail +8 %") | only cosmetic VipTrail (UfoConfig.luau:253) | after rank 2: `C.SPEED_TRAILS` cash-only +% Flight Speed (never Robux - no_pay_to_escape) | UfoConfig, UfoPlotServer, UfoRun | med - TAEUI_13; Training Redesign s.10 |
+| 15 | Index: "Collect 25 Normal Animals For +25 % Money Boost!", cash chip per species, CLAIM ALL | per-zone milestones 4 found +5 %, all +10 % (UfoConfig.luau:747); cash + Thrust per species (:682-686) | bigger, clearer goal: "Collect N <zone/mutation> animals -> +N % Cash" per tab | UfoConfig C.PLOT_FIX.INDEX_MILESTONES, UfoIndex | med - TAEUI_07 |
+| 16 | Wheel: 1 free spin per **24 h** ("23h 59m 59s"), +3 R$19 / +9 R$89 | 1 free per 15 min of play, bank 5 (UfoConfig.luau:945); products match (:965-966) | real-time 24 h free spin + "Spin (1)" timer; keep 15-min play spins only if retention data says so | UfoConfig C.WHEEL, UfoWheelServer.luau:17 | med - TAEUI_12 |
+| 17 | Fuse Machine 0/3 (3 same pets -> better) | none (only a UfoUI icon name) | stall + window: 3 same species -> next size/mutation; IDEAS_BACKLOG until build slot | new UfoFuseServer / UfoPlot | med - RTP_0154 frame; window layout UNKNOWN |
+| 18 | Server Luck 2x / 4x / 8x 15 min (R$99/399/799) | 2x only, R$36 (UfoConfig.luau:164) | add ServerLuck4 / ServerLuck8 (Random = true) | UfoConfig C.Products, UfoServer | high - product list |
+| 19 | Skip Rebirth 1-7 (R$129 .. 6399) | none | SkipRebirth products (Random false; owner prices) | UfoConfig C.Products, UfoRebirthServer | high - product list |
+| 20 | Limited stock: Qilin "711 Remaining!" plinth, Underwater/Flying LIMITED egg x1/x3/x10, King Shark NPC | none in C.Products (UfoConfig.luau:149-213) | Phase 8 with owner: limited egg pack product + stock-counter plinth in hub | UfoConfig, UfoShop, UfoWorldBuilder | med - TAEUI_24/31 |
+| 21 | Weights have R$ price beside $ ("KEEP FOREVER", 31 tiers) | engines (ThrustTraining) cash only; dual price exists only for Active / Pen (SkipActive*, SkipPen*) | SkipEngine1..12 dual-price products (gain ladder, not flat Thrust) | UfoConfig C.Products, UfoPlotServer productKinds | med - TAEUI_11 |
+| 22 | Bundles x10, Pro Pack R$99, VIP as product, 2x Strength R$149, Claim All Playtime R$219 | Starter only; VIP/2x Cash/2x Luck passes; ThrustMult 1-8 tiers; ClaimGifts R$49 | list for the owner (Phase 8): Pro Pack + 2-3 bundles; prices = owner | UfoConfig C.Passes/Products | high - product list |
+| 23 | Sell stall numbered dialog: 1 Sell equipped / 2 inventory / 3 all eggs / 4 Never mind | Sell window from the stall | add the 4-option dialog in front of the window | UfoPlot.luau, UfoPlotServer.luau:948 | med - UJI_0489 |
+| 24 | 13 zones (~250 m each), new biome on the first good throws | 8 zones in data (UfoConfig.luau:350-371), only 5 built (`C.SLICE.Zones`, :342); Forest at 5.2 min sim | build zones 6-8 map, add to SLICE (rebirth gate then moves to Lagoon, :924); plan 9-13 | UfoWorldBuilder, UfoConfig C.SLICE | med - sim only, TAE metres/zone UNKNOWN |
+| OK | Rebirth reward + reset: cash x1.5 +0.5/step, power x1.25 steps; resets money, strength, weights | CASH_STEP 0.5, THRUST_STEP 0.25, resets Cash/Thrust/Flight/trainers (UfoConfig.luau:924-925) | - | - | high |
+| OK | Playtime ~10 gifts to ~2 h, Offline "$X A Day" + 3x Offline, hatch timers seconds -> hours, Grow All, tutorial-complete egg, 3 badges | Gifts 9 to 120 min (:55-65), OFFLINE 24 h x 0.1 (:744) + OfflineX3, HATCH 15 s .. 1 h (:675), GrowAll, TUTORIAL_EGG (:714), 3 badges (:255) | - | - | high |
+
+## We do, they don't
+| ours | keep? |
+|---|---|
+| Guardian chase + aerial escape (vs tsunami), underground extraction, timing bands | KEEP - the UFO twist (locked loop) |
+| Engine Test Cradle at the plot (vs hold weight anywhere) | KEEP - owner ruling (Training Redesign) |
+| UFO tiers (x Thrust) + UFO skins | KEEP - UFO-themed stand-in for weights/trails |
+| FURTHEST LAUNCH board | KEEP (TAE shows distance records) |
+| Never sold: Flight Speed, escape help (no_pay_to_escape) while TAE sells "Speed Upgrade +1" / X2 Speed | KEEP - master prompt rule |
+| Daily Quests (`C.Quests`), Daily Deal product, Codes | DROP Quests (rank 12); Deal/Codes low priority, owner call at Phase 8 |
+| Auto ASSIST timing profile (vs TAE "Slow Mode" toggle) | run-area audit; keep for now |
+
+## Build order (missing systems)
+1. Flip retention on (rank 1) with Quests off (12).
+2. Fins / Engine redesign (2) -> then Trails (14).
+3. Rebirth early gate (3) + Skip Rebirth products (19).
+4. Size long tail (4) + distance luck + Luck counter (5).
+5. Hub stall row (7) - homes for Engines, Fins, Trails, Sell dialog (23), Free Rewards, Fuse.
+6. Events loop (6) + new mutations (8) + Index mutation tabs (15).
+7. 31-day Daily (9), 24 h wheel (16), pen 5 / +2 Active (10), auto-sell (11), boards (13).
+8. Fuse (17); zones 6-8 map (24).
+9. Owner-only: product list rows 18-22.

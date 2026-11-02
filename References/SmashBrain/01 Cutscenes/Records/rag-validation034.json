@@ -1,0 +1,159 @@
+{
+  "utc": "2026-10-26T20:56:39.371848+00:00",
+  "packets": [
+    {
+      "path": "Packets\\session034-contact-natural.json",
+      "provenance": {
+        "checked_utc": "2026-10-26T20:56:38.082227+00:00",
+        "passed": true,
+        "checks": [
+          {
+            "id": "P1",
+            "exists_within_vault": true,
+            "file_hash_matches": true,
+            "exact_lines_match": true
+          },
+          {
+            "id": "P2",
+            "exists_within_vault": true,
+            "file_hash_matches": true,
+            "exact_lines_match": true
+          },
+          {
+            "id": "P3",
+            "exists_within_vault": true,
+            "file_hash_matches": true,
+            "exact_lines_match": true
+          },
+          {
+            "id": "S1",
+            "exists_within_vault": true,
+            "file_hash_matches": true,
+            "exact_lines_match": true
+          },
+          {
+            "id": "S2",
+            "exists_within_vault": true,
+            "file_hash_matches": true,
+            "exact_lines_match": true
+          },
+          {
+            "id": "S3",
+            "exists_within_vault": true,
+            "file_hash_matches": true,
+            "exact_lines_match": true
+          },
+          {
+            "id": "S4",
+            "exists_within_vault": true,
+            "file_hash_matches": true,
+            "exact_lines_match": true
+          },
+          {
+            "id": "S5",
+            "exists_within_vault": true,
+            "file_hash_matches": true,
+            "exact_lines_match": true
+          },
+          {
+            "id": "S6",
+            "exists_within_vault": true,
+            "file_hash_matches": true,
+            "exact_lines_match": true
+          }
+        ],
+        "limit": "Provenance verification, not factual verification or artistic acceptance."
+      },
+      "expected_note_present": true,
+      "actual_chars": 19339,
+      "query": "My R6 grab loses contact and the feet slide during the lift. How should I repair it?"
+    },
+    {
+      "path": "Packets\\session034-recovery-natural.json",
+      "provenance": {
+        "checked_utc": "2026-10-26T20:56:39.366865+00:00",
+        "passed": true,
+        "checks": [
+          {
+            "id": "P1",
+            "exists_within_vault": true,
+            "file_hash_matches": true,
+            "exact_lines_match": true
+          },
+          {
+            "id": "P2",
+            "exists_within_vault": true,
+            "file_hash_matches": true,
+            "exact_lines_match": true
+          },
+          {
+            "id": "P3",
+            "exists_within_vault": true,
+            "file_hash_matches": true,
+            "exact_lines_match": true
+          },
+          {
+            "id": "S1",
+            "exists_within_vault": true,
+            "file_hash_matches": true,
+            "exact_lines_match": true
+          },
+          {
+            "id": "S2",
+            "exists_within_vault": true,
+            "file_hash_matches": true,
+            "exact_lines_match": true
+          },
+          {
+            "id": "S3",
+            "exists_within_vault": true,
+            "file_hash_matches": true,
+            "exact_lines_match": true
+          },
+          {
+            "id": "S4",
+            "exists_within_vault": true,
+            "file_hash_matches": true,
+            "exact_lines_match": true
+          },
+          {
+            "id": "S5",
+            "exists_within_vault": true,
+            "file_hash_matches": true,
+            "exact_lines_match": true
+          },
+          {
+            "id": "S6",
+            "exists_within_vault": true,
+            "file_hash_matches": true,
+            "exact_lines_match": true
+          },
+          {
+            "id": "S7",
+            "exists_within_vault": true,
+            "file_hash_matches": true,
+            "exact_lines_match": true
+          }
+        ],
+        "limit": "Provenance verification, not factual verification or artistic acceptance."
+      },
+      "expected_note_present": true,
+      "actual_chars": 19129,
+      "query": "A cinematic starts before the room loads and the camera stays stuck after skipping. What must I test?"
+    }
+  ],
+  "scope": "Two natural-language retrieval/provenance checks, not a global relevance benchmark or model training.",
+  "index": {
+    "info": {
+      "schema": "smash-rag-1",
+      "vault": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain",
+      "indexed_utc": "2026-10-26T20:56:11.772740+00:00",
+      "last_build": "{\"schema\": \"smash-rag-1\", \"vault\": \"C:\\\\Users\\\\hayks\\\\OneDrive\\\\Documents\\\\RobloxGames\\\\SmashBrain\", \"indexed_utc\": \"2026-10-26T20:56:11.772740+00:00\", \"changed\": 15, \"unchanged\": 42018, \"removed\": 0, \"errors\": [], \"verify_all_content\": false}"
+    },
+    "documents": 42033,
+    "passages": 353156,
+    "links": 360728,
+    "index_bytes": 1319464960
+  },
+  "manual_result_review": "Expected study144 is retrieved as S4 for contact, study147 as S2 and S7 for runtime recovery, rather than only a peer link. Relevant older support/camera notes also present. One peripheral safe-room passage remains in second packet; no global precision claim."
+}

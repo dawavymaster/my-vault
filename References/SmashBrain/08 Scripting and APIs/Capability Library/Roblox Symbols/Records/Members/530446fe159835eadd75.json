@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/InputBinding/properties/InputBinding.ResponseCurve",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/InputBinding.yaml",
+  "source_sha256": "d236f5bc710ba4009ca15c4f2bc23ceb01da59ec491deb0b0df064fa9461fdee",
+  "member_sha256": "30cb354b1ff1c607b6c802782e0654969f2e5cc75dc58d72393cbbdc494e9176",
+  "source_ordinals": [
+    12
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "InputBinding.ResponseCurve",
+      "summary": "Numerical value to configure scaling for more precise thumbstick aiming.\n",
+      "description": "A numerical value to control the sensitivity of gamepad thumbstick input\nby applying a quadratic response curve. Commonly used for camera control\nto make small thumbstick inputs more precise, while ramping up quickly to\nallow for large movements with higher magnitude input.\n\nRanges between `1` to `10`, with higher values providing a more intense\ncurve. Default is `1`, at which input is returned exactly as received.\n\nOnly applicable when the parent action's `Class.InputAction.Type|Type` is\n`Enum.InputActionType|Direction2D` and the\n`Class.InputBinding.KeyCode|KeyCode` is\n`Enum.KeyCode.Thumbstick1|Thumbstick1` or\n`Enum.KeyCode.Thumbstick2|Thumbstick2`.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

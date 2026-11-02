@@ -1,0 +1,54 @@
+{
+  "symbol_id": "classes/PhysicsService/methods/PhysicsService:RemoveCollisionGroup",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PhysicsService.yaml",
+  "source_sha256": "b33b07b5136d3a764072c679a39892208ae24de27cbf9d5493aa78cde30c3a8b",
+  "member_sha256": "072a698edb6ef0434af27384d1151198696812583656563fc4a37ec10e8a5c4c",
+  "source_ordinals": [
+    11
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "PhysicsService:RemoveCollisionGroup",
+      "summary": "Removes the collision group with the given name.\n",
+      "description": "Removes the collision group with the given name. If an invalid name is\nprovided, this method will not do anything, although if the reserved name\n`\"Default\"` is provided, it will throw an error. If there are any parts in\nthe collision group when it is removed, these parts will still maintain\nthe same collision group ID. The physical behavior of parts in a removed\ngroup is undefined, so it is recommended to move any parts in a removed\ngroup to another group. This method will throw a runtime error in the\nfollowing circumstances:\n\n- The name `\"Default\"` is provided.\n- The method is called from a client.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "name",
+          "type": "string",
+          "default": null,
+          "summary": "The name of the collision group to remove.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This method has been superseded by\n`Class.WorldRoot:UnregisterCollisionGroup()|UnregisterCollisionGroup()`\nwhich should be used for all new work.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Physics"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "This service has been deprecated in favor of per-world collision group\nconfiguration through `Class.WorldRoot` which should be used for collision\ngroup management. Existing `Class.PhysicsService` calls will forward to\n`Class.Workspace`.\n",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

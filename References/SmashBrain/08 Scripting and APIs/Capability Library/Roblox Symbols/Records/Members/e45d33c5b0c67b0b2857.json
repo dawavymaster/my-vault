@@ -1,0 +1,52 @@
+{
+  "symbol_id": "classes/GuiService/properties/GuiService.ReducedMotionEnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GuiService.yaml",
+  "source_sha256": "581011d8695bc9b8bc85908f82313432abd58504462bbe128b41b7efac77269e",
+  "member_sha256": "70c3471518484df8a1d2d9e77959c313d9454d01ebc18ba33651b37b4f28035a",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "GuiService.ReducedMotionEnabled",
+      "summary": "Returns `true` if the player has enabled reduced motion.\n",
+      "description": "Returns `true` if the player has enabled reduced motion, indicating that\nthey want motion effects and animations to be reduced or completely\nremoved. This property maps to the **Reduce&nbsp;Motion** toggle available\nfrom the Roblox and in‑experience **Settings** menus. See\n[accessibility guidelines](../../../production/publishing/accessibility.md#reduced-motion)\nfor usage recommendations.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [
+        "Hidden",
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

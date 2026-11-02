@@ -1,0 +1,62 @@
+{
+  "symbol_id": "classes/GlobalDataStore/methods/GlobalDataStore:BatchGetAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GlobalDataStore.yaml",
+  "source_sha256": "4f28b79752c064460478df8c3a8256b8da22dee605b78e8a0b697f95225cecf7",
+  "member_sha256": "3b2286caee6bf1009c8b2d588a9c2446b0655e445538ccbfb89298107ba22f9d",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "GlobalDataStore:BatchGetAsync",
+      "summary": "Returns the values of multiple keys from the data store in a single\nrequest.\n",
+      "description": "This function retrieves the values of multiple keys in a single request.\n\nThis method is currently only supported on `Class.OrderedDataStore`.\nCalling it on a standard `Class.GlobalDataStore` or `Class.DataStore` will\nthrow an error.\n\nUnlike `Class.GlobalDataStore:GetAsync()`, this method does not return\n`Class.DataStoreKeyInfo` since ordered data stores do not support\nversioning or metadata.\n\nThe returned dictionary maps each key to a table with a `value` field. For\nexample, if you request keys `{\"coins\", \"gems\"}`, the result might look\nlike:\n\n```lua\n{\n    coins = { value = 100 },\n    gems = { value = 50 }\n}\n```\n\nKeys that do not exist in the data store or have empty values are omitted\nfrom the result rather than returning nil values.\n\n#### Limits\n\nThe `keys` array must contain at least one key and no more than the\nserver-configured maximum (default 100). Exceeding the limit will throw an\nerror. Each call counts against the ordered data store read budget based\non the number of keys requested.\n",
+      "code_samples": [
+        "GlobalDataStore-BatchGetAsync1"
+      ],
+      "parameters": [
+        {
+          "name": "keys",
+          "type": "Array",
+          "default": null,
+          "summary": "An array of key name strings to retrieve. The maximum number of keys\nper request is determined by a server-side limit (default 100).\n"
+        },
+        {
+          "name": "options",
+          "type": "Dictionary",
+          "default": "nil",
+          "summary": "**(Optional)** Unused; has no effect.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Dictionary",
+          "summary": "A dictionary mapping each requested key (string) to a table containing\na `value` field with the key's current value. Keys that don't exist or\nhave no value are omitted from the result.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DataStore"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

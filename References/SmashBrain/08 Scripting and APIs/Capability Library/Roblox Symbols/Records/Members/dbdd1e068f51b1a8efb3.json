@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Dialog/properties/Dialog.TriggerDistance",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Dialog.yaml",
+  "source_sha256": "c1cd6f1cfc12613c802d3b6948a0bb4ccb57be061408efb1423ba9a69b201173",
+  "member_sha256": "5cc41ff7037a0dca38d2456887c18d4213f3b71469eac2ad96023619f269310c",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Dialog.TriggerDistance",
+      "summary": "Sets the maximum distance that a dialog can be triggered from.\n",
+      "description": "The maximum distance in studs from the Dialog's parent `Class.BasePart` at\nwhich the dialog's trigger indicator becomes visible to a player. When a\nplayer's character is within this distance, the speech bubble icon appears\nover the parent part, inviting interaction. The value is clamped between 0\nand 400.\n\nDefault is 0, which effectively disables the distance-based trigger\nindicator; the player must be within `Class.Dialog.ConversationDistance`\nto see and interact with the dialog.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/TextChatMessage/properties/TextChatMessage.Metadata",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextChatMessage.yaml",
+  "source_sha256": "faf376f16a815667609e3c8d8e299185555fe62866232d6656c8a396e65ed081",
+  "member_sha256": "f67d0cab0c38b9d30c739721ea24a375d97245313bee3cae256cae6a62010021",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextChatMessage.Metadata",
+      "summary": "A general purpose field for storing miscellaneous data about the\n`Class.TextChatMessage`.\n",
+      "description": "A general purpose field for storing miscellaneous data about the\n`TextChatMessage`. The second argument of `Class.TextChannel:SendAsync()`\nand `Class.TextChannel:DisplaySystemMessage()` is used to populate this\nfield.\n\nUse this field to apply additional formatting for special messages within\n`Class.TextChatService.OnIncomingMessage` and\n`Class.TextChannel.OnIncomingMessage` callbacks.\n\n```lua\nlocal Players = game:GetService(\"Players\")\nlocal TextChatService = game:GetService(\"TextChatService\")\n\nlocal customChannel: TextChannel = Instance.new(\"TextChannel\")\ncustomChannel.Parent = TextChatService:WaitForChild(\"TextChannels\")\n\ncustomChannel.OnIncomingMessage = function(message: TextChatMessage)\n  if string.find(message.Metadata, \"Error\") then\n    local overrideProperties = Instance.new(\"TextChatMessageProperties\")\n    overrideProperties.Text = string.format(\"<font color='rgb(255,0,0)'>%s</font>\", message.Text)\n    return overrideProperties\n  elseif string.find(message.Metadata, \"Info\") then\n    local overrideProperties = Instance.new(\"TextChatMessageProperties\")\n    overrideProperties.Text = string.format(\"<font color='rgb(0, 255, 150)'>%s</font>\", message.Text)\n    return overrideProperties\n  end\n\n  return nil\nend\n\nPlayers.LocalPlayer.CharacterAdded:Connect(function()\n  customChannel:DisplaySystemMessage(\"This is an error!\", \"Game.Error.Generic\")\n  customChannel:DisplaySystemMessage(\"Could not find save data!\", \"Game.Error.SaveDataNotFound\")\n\n  customChannel:DisplaySystemMessage(\"You won the game!\", \"Game.Info.Win\")\n  customChannel:DisplaySystemMessage(\"You lost the game!\", \"Game.Info.Lose\")\nend)\n```\n\nAs follows is a reference of the default system messages emitted by the\nchat system:\n\n<table size=\"small\">\n<thead>\n  <tr>\n    <th>Metadata</th>\n    <th>Description</th>\n  </tr>\n</thead>\n<tbody>\n  <tr>\n    <td><code>Roblox.ChatTranslation.ChatWindow.SystemMessage</code></td>\n    <td>Indicates that the system may translate chat messages for the player.</td>\n  </tr>\n  <tr>\n    <td><code>Roblox.Notification.Friend.Joined</code></td>\n    <td>Displayed when one of the player's friends join the experience.</td>\n  </tr>\n  <tr>\n    <td><code>Roblox.MessageStatus.Warning.Floodchecked</code></td>\n    <td>Displayed when the player's sent message was rate limited by the server.</td>\n  </tr>\n  <tr>\n    <td><code>Roblox.MessageStatus.Warning.TextFilterFailed</code></td>\n    <td>Displayed when the player's sent message could not be displayed due to a text filtering issue.</td>\n  </tr>\n  <tr>\n    <td><code>Roblox.MessageStatus.Warning.InvalidPrivacySettings</code></td>\n    <td>Displayed when the player's privacy settings prevent them from sending a message.</td>\n  </tr>\n  <tr>\n    <td><code>Roblox.MessageStatus.Warning.MessageTooLong</code></td>\n    <td>Displayed when the player sends a message with content that is too long.</td>\n  </tr>\n  <tr>\n    <td><code>Roblox.MessageStatus.Warning.Unknown</code></td>\n    <td>Displays when the system fails to send the player's message for an unknown reason.</td>\n  </tr>\n  <tr>\n    <td><code>Roblox.Help.Info</code></td>\n    <td>Displays the response from the <code>RBXHelpCommand</code> <code>Class.TextChatCommand</code>.</td>\n  </tr>\n  <tr>\n    <td><code>Roblox.Version.Info</code></td>\n    <td>Displays the response from the <code>RBXVersionCommand</code> <code>Class.TextChatCommand</code>.</td>\n  </tr>\n  <tr>\n    <td><code>Roblox.Team.Success.NowInTeam</code></td>\n    <td>Displayed when the player's team changes.</td>\n  </tr>\n  <tr>\n    <td><code>Roblox.Team.Error.CannotTeamChatIfNotInTeam</code></td>\n    <td>Displayed when the player triggers the <code>RBXTeamCommand</code> <code>Class.TextChatCommand</code> without being on a <code>Class.Team</code>.</td>\n  </tr>\n      <tr>\n    <td><code>Roblox.Whisper.Info.Success</code></td>\n    <td>Displayed when the player successfully starts a whisper conversation.</td>\n  </tr>\n  <tr>\n    <td><code>Roblox.Whisper.Welcome.Sent</code></td>\n    <td>Displayed when entering a whisper <code>Class.TextChannel</code>.</td>\n  </tr>\n  <tr>\n    <td><code>Roblox.Whisper.Error.CannotWhisperToSelf</code></td>\n    <td>An error response from the <code>RBXWhisperCommand</code> <code>Class.TextChatCommand</code>.</td>\n  </tr>\n  <tr>\n    <td><code>Roblox.Whisper.Error.TargetDoesNotExist</code></td>\n    <td>An error response from the <code>RBXWhisperCommand</code> <code>Class.TextChatCommand</code>.</td>\n  </tr>\n  <tr>\n    <td><code>Roblox.Whisper.Error.TooManyMatches</code></td>\n    <td>An error response from the <code>RBXWhisperCommand</code> <code>Class.TextChatCommand</code>.</td>\n  </tr>\n  <tr>\n    <td><code>Roblox.Whisper.Error.Unknown</code></td>\n    <td>An error response from the <code>RBXWhisperCommand</code> <code>Class.TextChatCommand</code>.</td>\n  </tr>\n  <tr>\n    <td><code>Roblox.Emote.Error.DoesNotExist</code></td>\n    <td>An error response from the <code>RBXEmoteCommand</code> <code>Class.TextChatCommand</code>.</td>\n  </tr>\n  <tr>\n    <td><code>Roblox.Emote.Error.UserEmotesNotEnabled</code></td>\n    <td>An error response from the <code>RBXEmoteCommand</code> <code>Class.TextChatCommand</code>.</td>\n  </tr>\n  <tr>\n    <td><code>Roblox.Emote.Error.TemporarilyUnavailable</code></td>\n    <td>An error response from the <code>RBXEmoteCommand</code> <code>Class.TextChatCommand</code>.</td>\n  </tr>\n  <tr>\n    <td><code>Roblox.Emote.Error.NotSupported</code></td>\n    <td>An error response from the <code>RBXEmoteCommand</code> <code>Class.TextChatCommand</code>.</td>\n  </tr>\n  <tr>\n    <td><code>Roblox.Emote.Error.SwitchToR15</code></td>\n    <td>An error response from the <code>RBXEmoteCommand</code> <code>Class.TextChatCommand</code>.</td>\n  </tr>\n  <tr>\n    <td><code>Roblox.Emote.Error.AnimationPlaying</code></td>\n    <td>An error response from the <code>RBXEmoteCommand</code> <code>Class.TextChatCommand</code>.</td>\n  </tr>\n  <tr>\n    <td><code>Roblox.Mute.Error.PlayerNotFound</code></td>\n    <td>An error response from the <code>RBXMuteCommand</code> <code>Class.TextChatCommand</code>.</td>\n  </tr>\n  <tr>\n    <td><code>Roblox.Mute.Error.MultipleMatches</code></td>\n    <td>An error response from the <code>RBXMuteCommand</code> <code>Class.TextChatCommand</code>.</td>\n  </tr>\n  <tr>\n    <td><code>Roblox.Mute.Error.CannotMuteSelf</code></td>\n    <td>An error response from the <code>RBXMuteCommand</code> <code>Class.TextChatCommand</code>.</td>\n  </tr>\n  <tr>\n    <td><code>Roblox.Mute.Info.Success</code></td>\n    <td>An success response from the <code>RBXMuteCommand</code> <code>Class.TextChatCommand</code>.</td>\n  </tr>\n  <tr>\n    <td><code>Roblox.Unmute.Error.PlayerNotFound</code></td>\n    <td>An error response from the <code>RBXUnmuteCommand</code> <code>Class.TextChatCommand</code>.</td>\n  </tr>\n  <tr>\n    <td><code>Roblox.Unmute.Error.MultipleMatches</code></td>\n    <td>An error response from the <code>RBXUnmuteCommand</code> <code>Class.TextChatCommand</code>.</td>\n  </tr>\n  <tr>\n    <td><code>Roblox.Unmute.Error.CannotMuteSelf</code></td>\n    <td>An error response from the <code>RBXUnmuteCommand</code> <code>Class.TextChatCommand</code>.</td>\n  </tr>\n  <tr>\n    <td><code>Roblox.Unmute.Info.Success</code></td>\n    <td>An success response from the <code>RBXUnmuteCommand</code> <code>Class.TextChatCommand</code>.</td>\n  </tr>\n</tbody>\n</table>\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

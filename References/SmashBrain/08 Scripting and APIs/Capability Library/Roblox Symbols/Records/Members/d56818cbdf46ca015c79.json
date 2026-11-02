@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/RocketPropulsion/properties/RocketPropulsion.MaxSpeed",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/RocketPropulsion.yaml",
+  "source_sha256": "b7fd741d8c22cda5ac712b8b2a2c8cd87bc26a7935f7a34b3e29142319e7aa36",
+  "member_sha256": "995565473199d32ec705d8ac32577d9e9462ce9800509d161b830f307b9c341b",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "RocketPropulsion.MaxSpeed",
+      "summary": "Determines the maximum speed at which the assembly will move toward the\n`Class.RocketPropulsion.Target|Target`.\n",
+      "description": "This property determines the upper limit of the velocity at which the\nassembly will move toward the `Class.RocketPropulsion.Target|Target`.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Thrust",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "Deprecated"
+    ],
+    "deprecation_message": "This object is deprecated and should not be used for new work. Use\n`Class.LineForce` instead, and see the\n[legacy conversion notes](../../../physics/mover-constraints.md#legacy-mover-conversion).\n",
+    "inherits": [
+      "BodyMover"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

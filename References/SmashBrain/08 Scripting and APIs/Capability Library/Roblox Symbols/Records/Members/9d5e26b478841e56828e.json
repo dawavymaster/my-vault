@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/EditableMesh/methods/EditableMesh:GetVertexFaceNormal",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/EditableMesh.yaml",
+  "source_sha256": "651ee351f71685090ff2cd1583c46a71bf7e7dc20bef423a7b9e349ff05b5576",
+  "member_sha256": "3d7ad2235c14f0572fd74d8bbc349f3c0b819b8bff98d1cd7c4616bacbc409a2",
+  "source_ordinals": [
+    56
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "EditableMesh:GetVertexFaceNormal",
+      "summary": "Returns the normal ID of a vertex/face pair.\n",
+      "description": "Returns the normal ID assigned to a specific corner of a face, identified\nby the vertex/face pair. This is useful when a vertex has split normals (a\nsharp edge) and you need the normal for one particular face corner rather\nthan all of them.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "vertexId",
+          "type": "int64",
+          "default": null,
+          "summary": "Vertex ID.\n"
+        },
+        {
+          "name": "faceId",
+          "type": "int64",
+          "default": null,
+          "summary": "Face ID.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "int64",
+          "summary": "Normal ID of the vertex/face pair.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": [
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

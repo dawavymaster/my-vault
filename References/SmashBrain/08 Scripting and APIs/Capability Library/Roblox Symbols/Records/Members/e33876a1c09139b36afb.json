@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/Player/events/Player.OnTeleport",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "8f34b54c9749d7e7e00c560ec194378a6b04e374735551b87d775a50bbe32a50",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Player.OnTeleport",
+      "summary": "Fires when the teleport state of a player changes.\n",
+      "description": "This event fires when the `Enum.TeleportState` of a player changes. This\nevent is useful for detecting whether a teleportation was successful.\n",
+      "code_samples": [
+        "Player-OnTeleport1"
+      ],
+      "parameters": [
+        {
+          "name": "teleportState",
+          "type": "TeleportState",
+          "default": null,
+          "summary": "The new `Enum.TeleportState` of the `Class.Player`.\n"
+        },
+        {
+          "name": "placeId",
+          "type": "int64",
+          "default": null,
+          "summary": "The ID of the place the `Class.Player` is being teleported to.\n"
+        },
+        {
+          "name": "spawnName",
+          "type": "string",
+          "default": null,
+          "summary": "The name of the spawn to teleport to, if\n`Class.TeleportService:TeleportToSpawnByName()` has been used.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Players",
+        "Teleport"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

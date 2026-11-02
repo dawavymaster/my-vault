@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/BindableFunction/callbacks/BindableFunction.OnInvoke",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BindableFunction.yaml",
+  "source_sha256": "b67d11d8c293b019835d596a48299f0d8f7fc9e429474b61fb9f50cca75a0cfe",
+  "member_sha256": "eed310ff768c9cdaacbc87da4ea709de04f1e869ccba3fec62ca15b1d195d7f2",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "callbacks",
+  "source_members": [
+    {
+      "name": "BindableFunction.OnInvoke",
+      "summary": "Callback for when the `Class.BindableFunction` is invoked with\n`Class.BindableFunction:Invoke()|Invoke()`.\n",
+      "description": "This callback is called when the `Class.BindableFunction` is invoked with\n`Class.BindableFunction:Invoke()|Invoke()`. It can be set multiple times\nbut cannot be called directly. Invocations will yield until this callback\nis found and, if it is never set, the script that invoked it will not\nresume execution.\n\nSee [Bindable events and callbacks](../../../scripting/events/bindable.md)\nfor code samples and further details on\n`Class.BindableFunction.OnInvoke|OnInvoke`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "arguments",
+          "type": "Tuple",
+          "default": null,
+          "summary": "The parameters sent through\n`Class.BindableFunction:Invoke()|Invoke()`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "Values returned by the callback function.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [],
+      "writeCapabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

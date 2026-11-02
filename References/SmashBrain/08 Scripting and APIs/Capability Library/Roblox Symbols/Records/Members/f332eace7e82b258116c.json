@@ -1,0 +1,65 @@
+{
+  "symbol_id": "classes/GuiObject/events/GuiObject.TouchPinch",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GuiObject.yaml",
+  "source_sha256": "bb493687dabcb35792764c2fc47b825ef0920c9bcf45717fb6e25ff2028d4075",
+  "member_sha256": "6b5a91006c3291359f3d35870367eedc867713ad04e6802ab3725758787ab35b",
+  "source_ordinals": [
+    14
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "GuiObject.TouchPinch",
+      "summary": "Fires when the player performs a pinch or pull gesture using two fingers\non the UI element.\n",
+      "description": "This event fires when the player uses two fingers to make a pinch or pull\ngesture on the UI element using a touch-enabled device. A **pinch**\nhappens when two or more fingers move closer together, and a **pull**\nhappens when they move apart. This event fires in conjunction with\n`Class.GuiObject.TouchPan`. This event is useful for allowing the player\nto manipulate the scale (size) of UI elements on the screen, and is most\noften used for zooming features.\n\nThis event fires with a table of `Datatype.Vector2` that describe the\nrelative screen positions of the fingers involved in the gesture. In\naddition, it fires multiple times: `Enum.UserInputState.Begin` after a\nbrief delay, `Enum.UserInputState.Change` when the player moves a finger\nduring the gesture, and finally with `Enum.UserInputState.End`. It should\nbe noted that the scale should be used **multiplicatively**.\n",
+      "code_samples": [
+        "Pinch-Pull-Scaling"
+      ],
+      "parameters": [
+        {
+          "name": "touchPositions",
+          "type": "Array",
+          "default": null,
+          "summary": "A Luau array of `Datatype.Vector2` objects, each indicating the\nposition of all the fingers involved in the pinch gesture.\n"
+        },
+        {
+          "name": "scale",
+          "type": "float",
+          "default": null,
+          "summary": "A float that indicates the difference from the beginning of the pinch\ngesture.\n"
+        },
+        {
+          "name": "velocity",
+          "type": "float",
+          "default": null,
+          "summary": "A float indicating how quickly the pinch gesture is happening.\n"
+        },
+        {
+          "name": "state",
+          "type": "UserInputState",
+          "default": null,
+          "summary": "Indicates the `Enum.UserInputState` of the gesture.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiBase2d"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

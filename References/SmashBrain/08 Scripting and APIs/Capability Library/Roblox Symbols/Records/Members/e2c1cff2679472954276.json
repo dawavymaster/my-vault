@@ -1,0 +1,65 @@
+{
+  "symbol_id": "classes/Terrain/methods/Terrain:PasteRegion",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Terrain.yaml",
+  "source_sha256": "0ba0204989857705ff6955de82b2754f028903173ed42df3f1f5089db7459f77",
+  "member_sha256": "5a65ee6d9c839c961705826f73b7267fcbcc79474e901a8e8e011d1fe7956bb8",
+  "source_ordinals": [
+    16
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Terrain:PasteRegion",
+      "summary": "Applies a chunk of terrain to the `Terrain` object.\n",
+      "description": "Applies a chunk of terrain to the `Terrain` object. Note that\n`Class.TerrainRegion` data does not replicate between server and client.\n",
+      "code_samples": [
+        "Terrain-PasteRegion1"
+      ],
+      "parameters": [
+        {
+          "name": "region",
+          "type": "TerrainRegion",
+          "default": null,
+          "summary": "The `Class.TerrainRegion` to paste, previously obtained from\n`Class.Terrain:CopyRegion()`.\n"
+        },
+        {
+          "name": "corner",
+          "type": "Vector3int16",
+          "default": null,
+          "summary": "The `Datatype.Vector3int16` cell coordinate at which to place the\nlower-left-forward corner of the region.\n"
+        },
+        {
+          "name": "pasteEmptyCells",
+          "type": "boolean",
+          "default": null,
+          "summary": "Whether to overwrite existing terrain with empty (air) cells from the\nregion.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Environment"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "BasePart"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

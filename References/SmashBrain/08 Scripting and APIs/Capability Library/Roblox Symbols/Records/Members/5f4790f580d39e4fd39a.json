@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Shirt/properties/Shirt.ShirtTemplateContent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Shirt.yaml",
+  "source_sha256": "889ecef92234303f588e288f82ab8617131fc719d3e53aa40a05a4273981da96",
+  "member_sha256": "2c9f54b8605caa94cd3caaf611ff0a0533aea87335cf0cb620c17c3d90c778c1",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Shirt.ShirtTemplateContent",
+      "summary": "Specifies the asset URI of the shirt texture.\n",
+      "description": "Specifies the shirt texture using an\n[asset URI](../../../projects/assets/index.md#asset-uris). Although this\nproperty uses Datatype.Content, it does not support `Class.EditableImage`\nobjects.\n\nSetting `ShirtTemplateContent` updates `Class.Shirt.ShirtTemplate`;\nlikewise, setting `ShirtTemplate` updates this property. Both share the\nsame clothing texture data.\n",
+      "code_samples": [],
+      "type": "Content",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Clothing"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

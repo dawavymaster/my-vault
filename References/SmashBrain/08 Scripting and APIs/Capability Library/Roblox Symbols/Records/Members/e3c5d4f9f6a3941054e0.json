@@ -1,0 +1,58 @@
+{
+  "symbol_id": "classes/WorldRoot/methods/WorldRoot:RenameCollisionGroup",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/WorldRoot.yaml",
+  "source_sha256": "6f49529f617f2c423fc5d5c71028e68d8c181f3ef31ad6fb26a6a05e7c262f2b",
+  "member_sha256": "b9b36688a2e589ac4130981282160e7f53237626751ed20f090f47f5c3db4150",
+  "source_ordinals": [
+    24
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "WorldRoot:RenameCollisionGroup",
+      "summary": "Renames specified collision group in this world.\n",
+      "description": "Renames the specified registered collision group in this world, but does\n**not** rename the `Class.BasePart.CollisionGroup|CollisionGroup` property\nof parts that utilize the group. The first argument of this method is the\nname of the group to rename, the second argument is the new name for the\ngroup. If the specified group does not exist, this method will not do\nanything. The naming conventions for the new name follow the same rules as\nif the group was being created with\n`Class.WorldRoot:RegisterCollisionGroup()|RegisterCollisionGroup()`.\n\nThis method will throw a runtime error in the following circumstances:\n\n- Invalid or empty name provided for either argument.\n- The method is called from a client.\n\nNote that this method has a slight performance overhead based on the\nnumber of `Class.BasePart|BaseParts` in the world, so it's recommended\nthat you register all collision groups at edit time through the Studio\n[editor](../../../workspace/collisions.md#collision-groups) and rename\nthem as infrequently as possible.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "from",
+          "type": "string",
+          "default": null,
+          "summary": ""
+        },
+        {
+          "name": "to",
+          "type": "string",
+          "default": null,
+          "summary": ""
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Model"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

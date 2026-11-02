@@ -1,0 +1,64 @@
+{
+  "symbol_id": "classes/LocalizationService/methods/LocalizationService:GetTranslatorForPlayerAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/LocalizationService.yaml",
+  "source_sha256": "0a6345bbac7dce888699c811feb34741540be53b826de61a8ea23ed10b18bc49",
+  "member_sha256": "24cef6ffa23a99a6ce61e3316a9fd4b64255f75a6ce292218adc4365266ad293",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "LocalizationService:GetTranslatorForPlayerAsync",
+      "summary": "Yields until the cloud `Class.LocalizationTable` for the player's locale\nhas been loaded - if available. Returns a `Class.Translator` instance to\nbe used for translations for the provided locale.\n",
+      "description": "This function takes a player as an argument and yields until the cloud\n`Class.LocalizationTable` for that player's locale has been loaded, if\navailable. It then returns a `Class.Translator` object which can be used\nto perform translations for that locale if any are available. The entries\nused for localization are the entries provided by the\n`Class.LocalizationTable` hierarchy under `Class.LocalizationService` as\nwell as the cloud table (if available). This will be the same set of\nentries returned by `Class.LocalizationService:GetTableEntries(nil)`.\n\nThis function can error and thus should be wrapped in a `pcall()`.\n\nSee also:\n\n- `Class.LocalizationService:GetTranslatorForPlayer()`, same functionality\n  as this function except that it does not yield and does not wait until\n  the cloud `Class.LocalizationTable` for the player's locale has been\n  loaded. This function is deprecated and should not be used in new work.\n- `Class.LocalizationService:GetTranslatorForLocaleAsync()`, returns a\n  Translator to be used for translations using the provided locale.\n",
+      "code_samples": [
+        "getting-and-using-a-translator-for-a-player"
+      ],
+      "parameters": [
+        {
+          "name": "player",
+          "type": "Instance",
+          "default": null,
+          "summary": "The `Class.Player` that you are getting the `Class.Translator` for.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Instance",
+          "summary": "The `Class.Translator` instance for the specified locale.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ],
+      "open_cloud_equivalents": [
+        {
+          "path": "GET /v1/localization-table/tables/{tableId}/entries",
+          "relationship": "related",
+          "note": "LocalizationService:GetTranslatorForPlayerAsync loads localization data for a player's locale and returns a runtime Translator that also uses in-experience localization tables, whereas GET /v1/localization-table/tables/{tableId}/entries returns raw entries for a specified cloud table without selecting a player locale or creating a Translator."
+        }
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

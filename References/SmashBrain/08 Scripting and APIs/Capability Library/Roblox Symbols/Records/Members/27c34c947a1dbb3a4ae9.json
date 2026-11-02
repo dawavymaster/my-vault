@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/Workspace/properties/Workspace.InterpolationThrottling",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Workspace.yaml",
+  "source_sha256": "2b92adb3943e0ed523ad8df7289e83753da8421e71f469279cb8d0162197fc80",
+  "member_sha256": "11c8f161d0762ae9f4b1a3d13bdea5eddbe814080705b128a74bd2bf02382ead",
+  "source_ordinals": [
+    19
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Workspace.InterpolationThrottling",
+      "summary": "Deprecated setting that configured the interpolation throttling mode; it\nno longer takes effect.\n",
+      "description": "This property has `Physics` read security and `Plugin` write security. It\nis hidden in the Studio Properties window. Do not use it for new work.\n",
+      "code_samples": [],
+      "type": "InterpolationThrottlingMode",
+      "tags": [
+        "Hidden",
+        "NotReplicated",
+        "Deprecated"
+      ],
+      "deprecation_message": "This property should not be used for new work.\n",
+      "security": {
+        "read": "None",
+        "write": "PluginSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Physics"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "WorldRoot"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

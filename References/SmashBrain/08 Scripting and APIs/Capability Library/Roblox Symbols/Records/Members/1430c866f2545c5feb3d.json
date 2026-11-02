@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/FileMesh/properties/FileMesh.TextureId",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/FileMesh.yaml",
+  "source_sha256": "2d13af74cdcae150851a2e543ba0ea1bcd7fa632d6bbd0d2ebbb8ce12c0a4cd9",
+  "member_sha256": "5eee3f7ae4a46ccef92dddc3fe45ec37b4467ff089d64cc20b716ece6a5093b0",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "FileMesh.TextureId",
+      "summary": "The TextureId is the content ID of the texture that is to be applied to\nthe mesh.\n",
+      "description": "The TextureId is the content ID of the image that is to be applied to used\nfor the meshes texture. When the TextureId property is set to an empty\nstring, no texture will be applied to the mesh.\n\n#### How can I change the texture of a mesh?\n\nUsing the TextureId property, the texture of a mesh can be changed without\nhaving to reupload the mesh. To do this, a new image will need to be\nuploaded to Roblox with the desired texture. The original texture image\nfile can be obtained by exporting the mesh using the 'Export Selection'\noption in Roblox Studio. The image file will be saved alongside the\nexported .obj file.\n\nThe new texture can then be re-uploaded to Roblox as a Decal and its\ncontent ID can be applied to the mesh using the TextureId property.\n\n#### How can I make a textured mesh?\n\nA mesh can only be textured if the mesh has been UV mapped. UV mapping\nrefers to the practice of projecting a texture map onto a mesh. This\ncannot be done using Roblox Studio and has to be done using an external 3D\nmodelling application such as [Blender][1].\n\n[1]: https://www.blender.org/\n",
+      "code_samples": [
+        "Mesh-VertexColor"
+      ],
+      "type": "ContentId",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "DataModelMesh"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/AssetService/properties/AssetService.AllowInsertFreeAssets",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AssetService.yaml",
+  "source_sha256": "44605093ec1bbabbb7eecf9ffe139040bf3e4a77011fd78fe989f16e2b93c2c1",
+  "member_sha256": "5b74fcd13feb01d81aebe214aa4561e3497d0cea03135a089240b5dadc9adb2b",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AssetService.AllowInsertFreeAssets",
+      "summary": "Controls whether `Class.AssetService:LoadAssetAsync()` can load assets\nthat are not owned by the experience creator.\n",
+      "description": "This property can only be modified in Studio's **Experience Settings** by\nchanging **Allow Loading Third Party Assets**.\n\nWhen `false` (default), `Class.AssetService:LoadAssetAsync()` can only\nload assets that meet one of the following:\n\n- The asset must be **created or owned** by the game creator.\n- The asset must be **shared** by the asset owner.\n- The asset must be owned by Roblox.\n\nWhen `true`, `Class.AssetService:LoadAssetAsync()` can additionally load\nany public free asset on the Creator Store.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "RobloxScriptSecurity",
+        "write": "RobloxScriptSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

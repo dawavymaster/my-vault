@@ -1,0 +1,56 @@
+{
+  "symbol_id": "classes/SerializationService/methods/SerializationService:SerializeInstancesAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SerializationService.yaml",
+  "source_sha256": "a24d6d0a0c820535c7249d69d8b9742cf052d6ee621788857dd6138ab5869e03",
+  "member_sha256": "82218398615130b8ac9f2a6f9ed1c2d1c58960bbc23c3e55793988db87a218a8",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "SerializationService:SerializeInstancesAsync",
+      "summary": "Serializes a list of `Class.Instance|instances` to the `.rbxm` format,\nreturning a `Library.buffer` or `.rbxm` content.\n",
+      "description": "Serializes a list of `Class.Instance|instances` to the `.rbxm` format,\nreturning a `Library.buffer` or `.rbxm` content.\n\nThis API can only be called from Studio plugins or Open Cloud Luau\nExecution Sessions. If non-creatable instances or services are included in\nthe list of instances, an error is thrown.\n\nNo stability contract is offered for the `.rbxm` format and the\ncomposition of this data may change at any time. This API will serialize\ncontent according to the serialization behavior of the current engine\nversion.\n\nAlthough it is possible for other tools to parse `.rbxm` content, this is\ndone at the user's own risk. The engine may still generate `.rbxm` content\nthat 3rd-party tools fail to parse faithfully.\n",
+      "code_samples": [
+        "SerializationService-Roundtrip-Sample"
+      ],
+      "parameters": [
+        {
+          "name": "inputInstances",
+          "type": "List<Instance>",
+          "default": null,
+          "summary": "The list of `Class.Instance|instances` to serialize.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "buffer",
+          "summary": "A `Library.buffer` containing the `.rbxm` content of the serialized\ninstances.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "PluginOrOpenCloud"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

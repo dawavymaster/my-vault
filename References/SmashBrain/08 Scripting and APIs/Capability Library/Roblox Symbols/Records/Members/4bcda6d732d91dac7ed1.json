@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/UIShadow/properties/UIShadow.BlurRadius",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UIShadow.yaml",
+  "source_sha256": "a4cd4bf4785f3c2a78f9420a644ecb4f3d66f83aa84b6fba78386b8f100df581",
+  "member_sha256": "6b5c8232ddd362c7222d4a6cd079bf3298cdbfd653c1c44c5da85a9d21a644b2",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UIShadow.BlurRadius",
+      "summary": "Determines the shadow's blurriness.\n",
+      "description": "This property determines the shadow's blurriness. A larger value makes the\nshadow's edges appear softer.\n\nNote that the scale factor of this `Datatype.UDim` property is relative to\nthe parent's width or height, whichever is shorter. This property must\nalso be non-negative; a negative value will be treated as `0`.\n",
+      "code_samples": [],
+      "type": "UDim",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "UIComponent"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

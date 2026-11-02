@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/EchoSoundEffect/properties/EchoSoundEffect.Feedback",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/EchoSoundEffect.yaml",
+  "source_sha256": "6a3862a5b53cfd7d59bf42e588d5771fb160072f4bd9249f30cf176647df1856",
+  "member_sha256": "b6f767fc8c3245b1fc23c614f9e0a2b9d8565c6668cceb9ded2aa0c848f2ea74",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "EchoSoundEffect.Feedback",
+      "summary": "The echo decay every time the echo plays.\n",
+      "description": "Range: 0 to 1 (default 0.5) The echo decay every time the echo plays.\nSetting this at it's minimum (0) will cause no feedback, meaning the echo\nwon't be audible at all. Setting this at the maximum (1) will have no\ndecay, meaning the echoed sound will play at the level of the original and\nwill not diminish over time.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "LegacySound"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "SoundEffect"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

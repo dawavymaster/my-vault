@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/InputBinding/properties/InputBinding.Scale",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/InputBinding.yaml",
+  "source_sha256": "d236f5bc710ba4009ca15c4f2bc23ceb01da59ec491deb0b0df064fa9461fdee",
+  "member_sha256": "77efd35834f0fe167150cb9afbc77e2fde596992f97f257578d807ac85e08baf",
+  "source_ordinals": [
+    14
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "InputBinding.Scale",
+      "summary": "Scalar multiplier applied uniformly to all components of a directional\n`Class.InputAction`'s output.\n",
+      "description": "A scalar multiplier applied uniformly to every component of the output\nvalue. Applies to `Class.InputAction` types\n`Enum.InputActionType|Direction1D`, `Enum.InputActionType|Direction2D`,\nand `Enum.InputActionType|Direction3D`.\n\nTo scale individual components independently, use\n`Class.InputBinding.Vector2Scale|Vector2Scale` (for\n`Enum.InputActionType|Direction2D`) or\n`Class.InputBinding.Vector3Scale|Vector3Scale` (for\n`Enum.InputActionType|Direction3D`). When both `Scale` and a vector scale\nare set, both are applied.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

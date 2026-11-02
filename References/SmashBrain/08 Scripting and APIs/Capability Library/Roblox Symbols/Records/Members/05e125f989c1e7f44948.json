@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/DataStoreKey/properties/DataStoreKey.KeyName",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DataStoreKey.yaml",
+  "source_sha256": "4f5922e388644a4f0b3115c186a00e48c92696064f17c7c035963a7c918fed41",
+  "member_sha256": "5c723eeeb1263071c968850725668b57fdcdcb09035de95ef7a57ca9950a49e8",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "DataStoreKey.KeyName",
+      "summary": "The name of the key.\n",
+      "description": "This property indicates the name of the key. This name can then be used in\nother operations such as `Class.GlobalDataStore:GetAsync()` and\n`Class.GlobalDataStore:SetAsync()`.\n\nIf `Class.DataStoreOptions.AllScopes` was set to true when accessing the\ndata store through `Class.DataStoreService:GetDataStore()`, the name will\ninclude its scope as a prefix.\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": [
+        "DataStore"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

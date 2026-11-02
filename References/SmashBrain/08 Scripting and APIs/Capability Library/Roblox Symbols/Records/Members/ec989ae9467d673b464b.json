@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/DataModel/methods/DataModel:GetMessage",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DataModel.yaml",
+  "source_sha256": "6ccd3a610059f42a9384fddbb5fb2daa45fc687c813f83d168b5e0343d5503a5",
+  "member_sha256": "5fda28bfe7c95b90885a195004b7686d52a11ab3f0d289b507b71ea2caaaf2d3",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "DataModel:GetMessage",
+      "summary": "**_[OBSOLETE]:_** This function will always return a blank string.\n",
+      "description": "This function will always return a blank string. It was originally used to\nset the message displayed on screen while the game was loading.\n\nThis system was phased out a very long time ago, and recently the APIs for\nsetting this message were removed.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "string",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This item is deprecated since the system was phased out a very long time\nago, and recently the APIs for setting this message were removed.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "ServiceProvider"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/TorsionSpringConstraint/properties/TorsionSpringConstraint.Restitution",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TorsionSpringConstraint.yaml",
+  "source_sha256": "b6c5f64d531e64e7452942b99afbb2be72a689cb0cb2b2434d08d9401ede55d7",
+  "member_sha256": "7401f3b28215422767f52211fa8107c8d0857710b971505626c84c330b87196a",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TorsionSpringConstraint.Restitution",
+      "summary": "The restitution coefficient of the cone constraint.\n",
+      "description": "This property defines how elastic `Class.Attachment|Attachments` connected\nby a `Class.TorsionSpringConstraint` are when they reach the end of the\nrange specified by `Class.TorsionSpringConstraint.MaxAngle|MaxAngle`, when\n`Class.TorsionSpringConstraint.LimitEnabled|LimitEnabled` is true. The\nvalue defaults to 0 and can be any floating number within the range of 0\nand 1.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Limits",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

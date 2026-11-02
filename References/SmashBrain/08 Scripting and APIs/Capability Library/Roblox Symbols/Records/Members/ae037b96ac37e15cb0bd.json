@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Humanoid/properties/Humanoid.MaxHealth",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "641c5084a79eb9b8f921f48e1c69473c102d24e1a140e175822f26b683523146",
+  "source_ordinals": [
+    18
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Humanoid.MaxHealth",
+      "summary": "The maximum value of a humanoid's `Class.Humanoid.Health|Health`.\n",
+      "description": "The maximum value of a humanoid's `Class.Humanoid.Health|Health`.\n\nThe value of this property is used alongside the\n`Class.Humanoid.Health|Health` property to size the default health bar\ndisplay. When a humanoid's `Class.Humanoid.Health|Health` reaches\n`Class.Humanoid.MaxHealth|MaxHealth`, its health bar may not be displayed,\ndepending on its `Class.Humanoid.HealthDisplayType|HealthDisplayType`\nproperty.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Game",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarBehavior"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

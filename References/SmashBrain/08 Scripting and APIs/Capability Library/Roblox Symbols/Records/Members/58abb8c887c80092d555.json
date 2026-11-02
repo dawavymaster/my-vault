@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/Humanoid/properties/Humanoid.DisplayDistanceType",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "42603e05dec3f7c22989973197d05976584f80eaa85b572bd442e8a21617b9b4",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Humanoid.DisplayDistanceType",
+      "summary": "Controls the distance behavior of the humanoid's name and health display.\n",
+      "description": "The **DisplayDistanceType** property controls the distance behavior of the\nhumanoid's name and health display. This property is set using the\n`Enum.HumanoidDisplayDistanceType` enum with three available values, each\nwith their own set of rules:\n\n- When set to `Enum.HumanoidDisplayDistanceType|Viewer`, the humanoid sees\n  the name/health of other humanoids within range of its own\n  `NameDisplayDistance` and `HealthDisplayDistance`.\n- When set to `Enum.HumanoidDisplayDistanceType|Subject`, the humanoid\n  takes **full control** over its own name and health display through its\n  `NameDisplayDistance` and `HealthDisplayDistance` values.\n- When set to `Enum.HumanoidDisplayDistanceType|None`, the humanoid's name\n  and health bar do not appear under any circumstances.\n\nSee\n[Character Name/Health Display](../../../characters/name-health-display.md)\nfor an in-depth guide on controlling the appearance of character names and\nhealth bars.\n",
+      "code_samples": [
+        "displaying-a-humanoid-s-health-and-name"
+      ],
+      "type": "HumanoidDisplayDistanceType",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

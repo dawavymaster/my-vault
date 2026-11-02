@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/ImageButton/properties/ImageButton.ImageRectOffset",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ImageButton.yaml",
+  "source_sha256": "a759144ea458d57ceacd82724571b2370e299c670c8123af1031b8e82e5f40c9",
+  "member_sha256": "daac4c34eaae35a296131824178fcbd305c12ad3af6430dd5a8c6f6a98218c08",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ImageButton.ImageRectOffset",
+      "summary": "The offset in pixels of the sub-area of an image to be displayed.\n",
+      "description": "This property determines the pixel offset (from the top-left) of the image\narea to be displayed, allowing for the partial display of an image in\nconjunction with `Class.ImageButton.ImageRectSize|ImageRectSize`.\n",
+      "code_samples": [
+        "Image-Animation-using-Spritesheet"
+      ],
+      "type": "Vector2",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Image",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiButton"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

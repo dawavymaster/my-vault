@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/DataModel/properties/DataModel.Workspace",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DataModel.yaml",
+  "source_sha256": "6ccd3a610059f42a9384fddbb5fb2daa45fc687c813f83d168b5e0343d5503a5",
+  "member_sha256": "e0d67819dbd5712e0d2919adb94ad718d45a4b214c19432b720775800cd8de43",
+  "source_ordinals": [
+    15
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "DataModel.Workspace",
+      "summary": "A reference to the `Class.Workspace` service.\n",
+      "description": "This property is a reference to the `Class.Workspace` service. It always\npoints to `Class.Workspace` and will never be `nil`.\n",
+      "code_samples": [],
+      "type": "Workspace",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "ServiceProvider"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

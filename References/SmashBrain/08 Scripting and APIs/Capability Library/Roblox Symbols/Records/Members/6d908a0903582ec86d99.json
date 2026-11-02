@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/PyramidHandleAdornment/properties/PyramidHandleAdornment.Shading",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PyramidHandleAdornment.yaml",
+  "source_sha256": "5ba1fafa36ed1bd52bd14fc355a2c9c0323c496708ad7d452425634e1e8588aa",
+  "member_sha256": "fb188d1bee32458ecb790cd714e5617a55dff7d33e99c879c8e998c675026dd0",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "PyramidHandleAdornment.Shading",
+      "summary": "The `Enum.AdornShading` mode that controls shading and whether the pyramid\ndraws through occluding geometry.\n",
+      "description": "An `Enum.AdornShading` value that selects the material and render pass\nused to draw the pyramid. Defaults to `Enum.AdornShading|Default`, which\ndraws the pyramid unlit and occluded by scene geometry like an ordinary\nworld object.\n\n`Enum.AdornShading|Shaded` and `Enum.AdornShading|XRayShaded` light the\npyramid with the scene's lighting instead of drawing it unlit, while\n`Enum.AdornShading|XRay` and `Enum.AdornShading|XRayShaded` draw the\npyramid through geometry that would otherwise occlude it.\n`Enum.AdornShading|AlwaysOnTop` draws the pyramid on top of everything\nelse with no depth testing.\n\nThe legacy `Class.HandleAdornment.AlwaysOnTop` property only takes effect\nwhile `Shading` is `Enum.AdornShading|Default`; any other `Shading` value\ndetermines the render pass on its own.\n",
+      "code_samples": [],
+      "type": "AdornShading",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic",
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "HandleAdornment"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

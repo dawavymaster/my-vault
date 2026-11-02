@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/Player/methods/Player:RequestStreamAroundAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "cb2da1eb5e57fbddf72552fb1fcc0786f1b5280347c91c1752788cdb611be943",
+  "source_ordinals": [
+    40
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Player:RequestStreamAroundAsync",
+      "summary": "Requests that the server stream to the player around the specified\nlocation.\n",
+      "description": "For experiences where\n[instance streaming](../../../workspace/streaming/index.md) is enabled,\nrequests that the server stream to the player regions (parts and terrain)\naround the specified **X**, **Y**, **Z** location in the 3D world. It is\nuseful if the experience knows that the player's `Datatype.CFrame` will be\nset to the specified location in the near future. Without providing the\nlocation with this call, the player may not have streamed in content for\nthe destination, resulting in a streaming pause or other undesirable\nbehavior.\n\nThe effect of this call will be temporary and there are no guarantees of\nwhat will be streamed in around the specified location. Client memory\nlimits and network conditions may impact what will be available on the\nclient.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "position",
+          "type": "Vector3",
+          "default": null,
+          "summary": "World location where streaming is requested.\n"
+        },
+        {
+          "name": "timeOut",
+          "type": "double",
+          "default": 0,
+          "summary": "Optional timeout for the request, the maximum duration that the engine\nattempts to stream regions around the `position` parameter before\nabandoning the request. If you don't specify a value, the timeout is\neffectively infinite. However, if the client is low on memory, the\nengine abandons all streaming requests, even those that are still\nwithin the timeout duration.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

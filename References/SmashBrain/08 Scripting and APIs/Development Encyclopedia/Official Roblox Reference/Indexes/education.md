@@ -1,0 +1,181 @@
+---
+title: education reference index
+tags:
+- index
+- roblox-reference
+date: '2026-10-17'
+---
+
+# education reference index
+
+Official imported documentation. These pages are a retrieval collection, not a claim of individual review.
+
+- [A player's first experience](../Documents/education/build-it-play-it-mansion-of-wonder/experienced-landing-page.md) — creator-guide
+- [Add animations](../Documents/education/build-it-play-it-island-of-move/adding-animations.md) — creator-guide
+- [Add new models](../Documents/education/build-it-play-it-galactic-speedway/add-new-models.md) — creator-guide
+- [Add new models](../Documents/education/build-it-play-it-island-of-move/adding-new-models.md) — creator-guide
+- [Add particle emitters](../Documents/education/build-it-play-it-mansion-of-wonder/particle-emitters.md) — creator-guide
+- [Add scripts](../Documents/education/build-it-play-it-mansion-of-wonder/adding-scripts.md) — creator-guide
+- [Add the second pose](../Documents/education/build-it-play-it-island-of-move/adding-the-second-pose.md) — creator-guide
+- [Add to the garage](../Documents/education/build-it-play-it-galactic-speedway/add-to-the-garage.md) — creator-guide
+- [Add wings](../Documents/education/build-it-play-it-galactic-speedway/adding-wings.md) — creator-guide
+- [Adventure game part 1](../Documents/education/lesson-plans/roblox-developer/roblox-developer-3.md) — creator-guide
+- [Adventure game part 2](../Documents/education/lesson-plans/roblox-developer/roblox-developer-4.md) — creator-guide
+- [Adventure game part 3](../Documents/education/lesson-plans/roblox-developer/roblox-developer-5.md) — creator-guide
+- [Animate characters](../Documents/education/lesson-plans/digital-citizenship/animating-characters.md) — creator-guide
+- [Animate in Roblox](../Documents/education/lesson-plans/animate-in-roblox-lesson.md) — creator-guide
+- [Animate parts](../Documents/education/build-it-play-it-island-of-move/animating-parts.md) — creator-guide
+- [Animations and feedback](../Documents/education/build-it-play-it-island-of-move/animations-and-feedback.md) — creator-guide
+- [Battle Royale](../Documents/education/battle-royale-series/project-setup.md) — creator-guide
+- [Become an artist](../Documents/education/build-it-play-it-mansion-of-wonder/become-an-artist.md) — creator-guide
+- [Being a digital citizen](../Documents/education/lesson-plans/digital-citizenship/being-a-digital-citizen.md) — creator-guide
+- [Best practices for collaboration](../Documents/education/collaboration/collaboration-best-practices.md) — creator-guide
+- [Best practices for collaboration](../Documents/education/resources/collaboration-best-practices.md) — creator-guide
+- [Best practices for the classroom](../Documents/education/resources/classroom-best-practices.md) — creator-guide
+- [Beta test games](../Documents/education/developer/beta-testing-experiences.md) — creator-guide
+- [Build It, Play It challenges](../Documents/education/landing-pages/build-it-play-it.md) — creator-guide
+- [Build one half](../Documents/education/build-it-play-it-create-and-destroy/build-one-half.md) — creator-guide
+- [Build the roads](../Documents/education/build-it-play-it-create-and-destroy/build-the-roads.md) — creator-guide
+- [Buildings and props](../Documents/education/build-it-play-it-create-and-destroy/buildings-and-props.md) — creator-guide
+- [Buy upgrades](../Documents/education/adventure-game-series/buying-upgrades.md) — creator-guide
+- [Challenge checkpoint](../Documents/education/build-it-play-it-island-of-move/challenge-checkpoint-2.md) — creator-guide
+- [Challenge checkpoint](../Documents/education/build-it-play-it-island-of-move/challenge-checkpoint-3.md) — creator-guide
+- [Challenge checkpoint](../Documents/education/build-it-play-it-island-of-move/challenge-checkpoint.md) — creator-guide
+- [Challenge checkpoint](../Documents/education/build-it-play-it-mansion-of-wonder/challenge-checkpoint-2.md) — creator-guide
+- [Challenge checkpoint](../Documents/education/build-it-play-it-mansion-of-wonder/challenge-checkpoint-3.md) — creator-guide
+- [Challenge checkpoint](../Documents/education/build-it-play-it-mansion-of-wonder/challenge-checkpoint.md) — creator-guide
+- [Change the animation](../Documents/education/build-it-play-it-island-of-move/change-the-animation.md) — creator-guide
+- [Change the script](../Documents/education/build-it-play-it-create-and-destroy/change-the-script.md) — creator-guide
+- [Classroom collection](../Documents/education/edu-templates/classroom-collection.md) — creator-guide
+- [Classroom resources](../Documents/education/resources/resources-landing.md) — creator-guide
+- [Cleanup and reset](../Documents/education/battle-royale-series/cleanup-and-reset.md) — creator-guide
+- [Code a question](../Documents/education/build-it-play-it-story-games/coding-a-question.md) — creator-guide
+- [Code a story game](../Documents/education/lesson-plans/story-games-lesson.md) — creator-guide
+- [Code the game loop](../Documents/education/battle-royale-series/coding-the-game-loop.md) — creator-guide
+- [Code the leaderboard](../Documents/education/adventure-game-series/code-the-leaderboard.md) — creator-guide
+- [Code the story](../Documents/education/build-it-play-it-story-games/code-the-story.md) — creator-guide
+- [Coding concept - Abstraction](../Documents/education/resources/coding-concept-abstraction.md) — creator-guide
+- [Coding concept - Algorithms](../Documents/education/resources/coding-concept-algorithms.md) — creator-guide
+- [Coding fundamentals](../Documents/education/lesson-plans/digital-citizenship/coding-fundamentals.md) — creator-guide
+- [Coding fundamentals](../Documents/education/lesson-plans/roblox-developer/roblox-developer-2.md) — creator-guide
+- [Collaborating in Roblox](../Documents/education/collaboration/collaborating-in-roblox-landing-page.md) — creator-guide
+- [Collect items](../Documents/education/adventure-game-series/collect-items.md) — creator-guide
+- [Colors and textures](../Documents/education/build-it-play-it-galactic-speedway/colors-and-textures.md) — creator-guide
+- [Complete the challenge](../Documents/education/build-it-play-it-story-games/complete-the-challenge.md) — creator-guide
+- [Complete the city](../Documents/education/build-it-play-it-create-and-destroy/complete-the-city.md) — creator-guide
+- [Connect the beam](../Documents/education/build-it-play-it-mansion-of-wonder/connect-the-beam.md) — creator-guide
+- [Contact us](../Documents/education/support/education-contact-form.md) — creator-guide
+- [Create Your Own Game on Roblox - 1 Hour Activity Plan](../Documents/education/lesson-plans/build-an-obby-lesson.md) — creator-guide
+- [Create a Battle Royale](../Documents/education/battle-royale-series/landing.md) — creator-guide
+- [Create a GUI](../Documents/education/battle-royale-series/creating-a-gui.md) — creator-guide
+- [Create a sparkler](../Documents/education/build-it-play-it-mansion-of-wonder/creating-a-sparkler.md) — creator-guide
+- [Create an adventure game](../Documents/education/adventure-game-series/landing.md) — creator-guide
+- [Create and Destroy](../Documents/education/lesson-plans/create-and-destroy-lesson.md) — creator-guide
+- [Create and destroy](../Documents/education/build-it-play-it-create-and-destroy/designing-a-map.md) — creator-guide
+- [Create and destroy](../Documents/education/build-it-play-it-create-and-destroy/landing.md) — creator-guide
+- [Create animations](../Documents/education/build-it-play-it-island-of-move/creating-animations.md) — creator-guide
+- [Create bundled installers](../Documents/education/support/creating-bundled-installers.md) — creator-guide
+- [Create engaging experiences](../Documents/education/build-it-play-it-mansion-of-wonder/creating-engaging-experiences.md) — creator-guide
+- [Create the first pose](../Documents/education/build-it-play-it-island-of-move/create-the-first-pose.md) — creator-guide
+- [Create the map](../Documents/education/adventure-game-series/create-the-map.md) — creator-guide
+- [Create your first civil and safe game on Roblox](../Documents/education/lesson-plans/digital-citizenship/civil-and-safe-game.md) — creator-guide
+- [Customize and share](../Documents/education/build-it-play-it-galactic-speedway/customize-and-share.md) — creator-guide
+- [Design Studio templates](../Documents/education/support/designing-studio-templates.md) — creator-guide
+- [Design educational games](../Documents/education/developer/designing-educational-experiences.md) — creator-guide
+- [Design poses](../Documents/education/build-it-play-it-island-of-move/designing-poses.md) — creator-guide
+- [Design the world](../Documents/education/build-it-play-it-galactic-speedway/design-the-world.md) — creator-guide
+- [Design your speeder](../Documents/education/build-it-play-it-galactic-speedway/designing-your-speeder.md) — creator-guide
+- [Digital citizenship with Roblox](../Documents/education/lesson-plans/digital-citizenship/landing.md) — creator-guide
+- [Duplicate and design](../Documents/education/build-it-play-it-galactic-speedway/duplicate-and-design.md) — creator-guide
+- [Edu styles](../Documents/education/edu-templates/edu-styles.md) — creator-guide
+- [Education content](../Documents/education/support/education-content.md) — creator-guide
+- [Educator onboarding](../Documents/education/educator-onboarding/landing.md) — creator-guide
+- [End matches](../Documents/education/battle-royale-series/ending-matches.md) — creator-guide
+- [Export and Import Animations](../Documents/education/build-it-play-it-island-of-move/sharing-animations.md) — creator-guide
+- [Export animations](../Documents/education/build-it-play-it-island-of-move/exporting-animations.md) — creator-guide
+- [Finish and add more](../Documents/education/build-it-play-it-story-games/finish-and-add.md) — creator-guide
+- [Finish projects](../Documents/education/lesson-plans/digital-citizenship/finishing-projects.md) — creator-guide
+- [Finish the blast](../Documents/education/build-it-play-it-mansion-of-wonder/finish-the-blast.md) — creator-guide
+- [Finish the challenge](../Documents/education/build-it-play-it-create-and-destroy/finish-the-challenge.md) — creator-guide
+- [Finish the project](../Documents/education/adventure-game-series/finishing-the-project.md) — creator-guide
+- [Finish the project](../Documents/education/battle-royale-series/finishing-the-project.md) — creator-guide
+- [First challenge](../Documents/education/build-it-play-it-story-games/first-challenge.md) — creator-guide
+- [Frequently asked questions](../Documents/education/resources/frequently-asked-questions-education.md) — creator-guide
+- [Galactic Speedway](../Documents/education/build-it-play-it-galactic-speedway/main-page.md) — creator-guide
+- [Galactic Speedway](../Documents/education/lesson-plans/galactic-speedway-lesson.md) — creator-guide
+- [Get off the ground](../Documents/education/build-it-play-it-galactic-speedway/get-off-the-ground.md) — creator-guide
+- [Get started for developers](../Documents/education/resources/getting-started-for-developers-education.md) — creator-guide
+- [Get started with Roblox Education](../Documents/education/support/education-getting-started.md) — creator-guide
+- [Go beyond the challenge](../Documents/education/build-it-play-it-galactic-speedway/go-beyond-the-challenge.md) — creator-guide
+- [Go beyond the challenge](../Documents/education/build-it-play-it-island-of-move/go-beyond-the-challenge.md) — creator-guide
+- [Going for a race](../Documents/education/build-it-play-it-galactic-speedway/going-for-a-race.md) — creator-guide
+- [Group the parts](../Documents/education/build-it-play-it-galactic-speedway/grouping-the-parts.md) — creator-guide
+- [Intro to Roblox](../Documents/education/educator-onboarding/1-intro-to-roblox.md) — creator-guide
+- [Intro to Roblox](../Documents/education/lesson-plans/digital-citizenship/intro-to-roblox.md) — creator-guide
+- [Intro to coding and game design](../Documents/education/lesson-plans/intro-to-game-and-coding.md) — creator-guide
+- [Intro to digital civility](../Documents/education/resources/intro-to-digital-civility.md) — creator-guide
+- [Intro to digital safety](../Documents/education/resources/intro-to-digital-safety.md) — creator-guide
+- [Invite friends](../Documents/education/build-it-play-it-mansion-of-wonder/invite-friends.md) — creator-guide
+- [Invite friends to play](../Documents/education/build-it-play-it-island-of-move/invite-friends-to-play.md) — creator-guide
+- [Island of Move](../Documents/education/build-it-play-it-island-of-move/beginner-landing-page.md) — creator-guide
+- [Island of move](../Documents/education/build-it-play-it-island-of-move/landing.md) — creator-guide
+- [Island terrain](../Documents/education/build-it-play-it-create-and-destroy/island-terrain.md) — creator-guide
+- [Lesson title](../Documents/education/edu-templates/edu-lesson-plan-template.md) — creator-guide
+- [Lights and polish](../Documents/education/lesson-plans/digital-citizenship/lights-and-polish.md) — creator-guide
+- [Loop animations](../Documents/education/build-it-play-it-island-of-move/looping-animations.md) — creator-guide
+- [Make an explosion](../Documents/education/build-it-play-it-mansion-of-wonder/making-an-explosion.md) — creator-guide
+- [Make final touches](../Documents/education/build-it-play-it-mansion-of-wonder/make-final-touches.md) — creator-guide
+- [Manage players](../Documents/education/battle-royale-series/managing-players.md) — creator-guide
+- [Mansion of wonder](../Documents/education/build-it-play-it-mansion-of-wonder/landing-page.md) — creator-guide
+- [Marketing materials](../Documents/education/resources/marketing-materials.md) — creator-guide
+- [Move the body](../Documents/education/build-it-play-it-galactic-speedway/moving-the-body.md) — creator-guide
+- [Next steps](../Documents/education/build-it-play-it-mansion-of-wonder/next-steps-advanced.md) — creator-guide
+- [Next steps](../Documents/education/build-it-play-it-mansion-of-wonder/next-steps.md) — creator-guide
+- [Next steps](../Documents/education/educator-onboarding/5-next-steps.md) — creator-guide
+- [Open the template](../Documents/education/build-it-play-it-island-of-move/opening-the-template.md) — creator-guide
+- [Open the template](../Documents/education/build-it-play-it-story-games/opening-the-template.md) — creator-guide
+- [Personalize the game](../Documents/education/build-it-play-it-island-of-move/personalize-the-game.md) — creator-guide
+- [Plan for educational settings](../Documents/education/developer/planning-for-educational-settings.md) — creator-guide
+- [Play on Roblox](../Documents/education/educator-onboarding/2-playing-on-roblox.md) — creator-guide
+- [Playtest the map](../Documents/education/build-it-play-it-create-and-destroy/playtest-the-map.md) — creator-guide
+- [Private servers for classroom use](../Documents/education/support/private-servers-for-classroom-use.md) — creator-guide
+- [Roblox Studio basics](../Documents/education/lesson-plans/roblox-developer/roblox-developer-1.md) — creator-guide
+- [Roblox account creation](../Documents/education/support/roblox-account-creation.md) — creator-guide
+- [Roblox developer 101](../Documents/education/lesson-plans/roblox-developer/landing.md) — creator-guide
+- [Roblox developer 101](../Documents/education/lesson-plans/roblox-developer-lesson.md) — creator-guide
+- [Roblox educators](../Documents/education/resources/roblox-educators.md) — creator-guide
+- [Roblox for the AP CSP Create Performance Task](../Documents/education/resources/roblox-for-the-ap-csp-create-performance-task.md) — creator-guide
+- [Run a classroom](../Documents/education/educator-onboarding/4-running-classrooms.md) — creator-guide
+- [Save and publish](../Documents/education/build-it-play-it-create-and-destroy/save-and-publish.md) — creator-guide
+- [Save and publish](../Documents/education/build-it-play-it-galactic-speedway/save-and-publish.md) — creator-guide
+- [Save and publish](../Documents/education/build-it-play-it-island-of-move/save-and-publish.md) — creator-guide
+- [Save by publishing](../Documents/education/build-it-play-it-mansion-of-wonder/save-by-publishing.md) — creator-guide
+- [Second challenge](../Documents/education/build-it-play-it-story-games/second-challenge.md) — creator-guide
+- [Sell items](../Documents/education/adventure-game-series/selling-items.md) — creator-guide
+- [Series title](../Documents/education/edu-templates/series-template.md) — creator-guide
+- [Set up a classroom](../Documents/education/educator-onboarding/3-setting-up-a-roblox-classroom.md) — creator-guide
+- [Share your speeders](../Documents/education/build-it-play-it-galactic-speedway/sharing-your-speeders.md) — creator-guide
+- [Snap to grid](../Documents/education/build-it-play-it-create-and-destroy/snap-to-grid.md) — creator-guide
+- [Start coding](../Documents/education/build-it-play-it-story-games/start-coding.md) — creator-guide
+- [Story Games project](../Documents/education/build-it-play-it-story-games/landing.md) — creator-guide
+- [Take flight](../Documents/education/build-it-play-it-galactic-speedway/take-flight.md) — creator-guide
+- [Take the challenge](../Documents/education/build-it-play-it-galactic-speedway/take-the-challenge-2.md) — creator-guide
+- [Take the challenge](../Documents/education/build-it-play-it-galactic-speedway/take-the-challenge-3.md) — creator-guide
+- [Take the challenge](../Documents/education/build-it-play-it-galactic-speedway/take-the-challenge.md) — creator-guide
+- [Take the challenge!](../Documents/education/build-it-play-it-create-and-destroy/challenge-1.md) — creator-guide
+- [Take the challenge!](../Documents/education/build-it-play-it-create-and-destroy/challenge-2.md) — creator-guide
+- [Take the challenge!](../Documents/education/build-it-play-it-create-and-destroy/challenge-3.md) — creator-guide
+- [Teach remotely with Roblox Studio](../Documents/education/resources/teaching-remotely.md) — creator-guide
+- [Terrain tools](../Documents/education/build-it-play-it-create-and-destroy/terrain-tools.md) — creator-guide
+- [Test and play](../Documents/education/build-it-play-it-mansion-of-wonder/test-and-play.md) — creator-guide
+- [Test and save](../Documents/education/build-it-play-it-story-games/test-and-save.md) — creator-guide
+- [Test the game](../Documents/education/build-it-play-it-island-of-move/test-the-game.md) — creator-guide
+- [Test the speeder](../Documents/education/build-it-play-it-galactic-speedway/test-the-speeder.md) — creator-guide
+- [Third challenge](../Documents/education/build-it-play-it-story-games/third-challenge.md) — creator-guide
+- [Timers and events](../Documents/education/battle-royale-series/timers-and-events.md) — creator-guide
+- [Use particles for actions](../Documents/education/build-it-play-it-mansion-of-wonder/using-particles-for-actions.md) — creator-guide
+- [Use textures](../Documents/education/build-it-play-it-mansion-of-wonder/using-textures.md) — creator-guide
+- [Welcome to Build It, Play It!](../Documents/education/build-it-play-it-mansion-of-wonder/beginner-landing-page.md) — creator-guide
+- [Write the story](../Documents/education/build-it-play-it-story-games/writing-the-story.md) — creator-guide
+
+Related: [Reference home](../INDEX.md)

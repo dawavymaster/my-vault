@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/Path2D/methods/Path2D:GetMaxControlPoints",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Path2D.yaml",
+  "source_sha256": "b0394274e6fb7bae16d29896d4ce5d75e7a44bd101f62aa5263e0a74a1764e49",
+  "member_sha256": "781494f85e6c391cc325b41fe26406f88c427bd0fb5849cfa1199c8c9f92c4ee",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Path2D:GetMaxControlPoints",
+      "summary": "Returns the maximum allowed number of control points.\n",
+      "description": "Returns `100`, the hard upper limit on the number of control points a\n`Class.Path2D` can contain. Attempting to add points beyond this limit via\n`Class.Path2D:InsertControlPoint()` or `Class.Path2D:SetControlPoints()`\nthrows an error.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "int",
+          "summary": "The maximum number of control points a `Class.Path2D` supports.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

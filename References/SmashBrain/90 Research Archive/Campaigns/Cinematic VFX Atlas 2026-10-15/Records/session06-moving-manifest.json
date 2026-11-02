@@ -1,0 +1,385 @@
+{
+  "title": "Moving source and dissipating history experiment",
+  "laneStartedUtc": "2026-10-16T10:00:15Z",
+  "packagedUtc": "2026-10-16T10:13:59.569822+00:00",
+  "scope": "Original analytic2D authoring, synthetic clocks and saved-export verification; no runtime execution.",
+  "software": {
+    "Python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "NumPy": "2.5.3",
+    "Pillow": "12.3.0"
+  },
+  "change": {
+    "parameter": "trailLifetime",
+    "shortSeconds": 0.12,
+    "longSeconds": 0.3,
+    "otherSpecFieldsIdentical": true
+  },
+  "clockContracts": {
+    "travel": [
+      0.1,
+      0.7
+    ],
+    "headFadeEnd": 0.74,
+    "emissionStepSeconds": 0.025,
+    "emissionCount": 24,
+    "lastBirth": 0.675,
+    "lastDeaths": {
+      "short": 0.795,
+      "long": 0.975
+    },
+    "captureStepSeconds": 0.075,
+    "captureCells": 16
+  },
+  "visualReview": {
+    "method": "Author directly inspected persistence-comparison, layer-clock-comparison and stop-clock-comparison PNG sheets; no continuous viewing or audio. Parent review recorded separately when received.",
+    "observations": [
+      "Long lifetime retains a larger history without moving the cyan head to a different matched-time position.",
+      "Long residue survives at0.825s after cyan head is absent; short is blank.",
+      "Independent drift and aging produce a segmented/beaded silhouette rather than a smooth ribbon.",
+      "Blue residue is weaker on the light background.",
+      "Hard-held16-cell export misses head arrival at0.700s and fade ending0.740s; last visible head is held at0.675 position until0.750."
+    ],
+    "decision": "Retain lifetime comparison unchanged; no geometry/color/drift revision mixed in."
+  },
+  "testGroups": {
+    "authoring": {
+      "passed": 15,
+      "total": 15
+    },
+    "independentSavedExportAndClock": {
+      "passed": 14,
+      "total": 14
+    },
+    "targetedStopClock": {
+      "passed": 3,
+      "total": 3
+    }
+  },
+  "artifactCounts": {
+    "nativeRGBAFrames": 32,
+    "atlases": 2,
+    "diagnosticSheets": 5,
+    "sourceVideosDownloaded": 0,
+    "liveGameChanges": 0
+  },
+  "sources": [
+    {
+      "url": "https://create.roblox.com/docs/effects/trails.md",
+      "saved": "Sources/trails.txt",
+      "retrievedUtc": "2026-10-16T10:06:21.066995+00:00",
+      "bytes": 9211,
+      "sha256": "02eebf45f39b5598be501a32136743358ef06054047b25c1aa24ae2153fd813a",
+      "scope": "Relevant attachment history, lifetime, disable/clear, appearance and facing sections read; no Studio execution."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Trail.yaml",
+      "saved": "Sources/Trail.yaml.txt",
+      "retrievedUtc": "2026-10-16T10:06:21.433731+00:00",
+      "bytes": 20368,
+      "sha256": "ab793ac5eec5ddb20b1a08e4cdbd599e1a7d30146794c3064d2a37542ef161d9",
+      "scope": "Relevant attachment history, lifetime, disable/clear, appearance and facing sections read; no Studio execution."
+    }
+  ],
+  "notes": [
+    {
+      "path": "03 VFX/Cinematic Atlas/Moving VFX lab/Changing trail persistence does not change the source journey.md",
+      "bodyWords": 515,
+      "sha256": "ef87b003d47a1981aa87ed02f389a8602a4160d39ef2061c4c8a4cd494b73305"
+    },
+    {
+      "path": "03 VFX/Cinematic Atlas/Moving VFX lab/A deposited segment belongs to its birth position.md",
+      "bodyWords": 513,
+      "sha256": "604010ff931f498b0e8f1fa90d378ee52152fc0d58f16c0cdec227ed8a00e48f"
+    },
+    {
+      "path": "03 VFX/Cinematic Atlas/Moving VFX lab/Emission cadence belongs to effect time rather than update count.md",
+      "bodyWords": 513,
+      "sha256": "df48c171de0af1b970b42f8dd2529739fe3d076eb00098582b95dc0aae937fab"
+    },
+    {
+      "path": "03 VFX/Cinematic Atlas/Moving VFX lab/Stopping travel does not erase every remaining segment.md",
+      "bodyWords": 509,
+      "sha256": "f86b98d530aec4316f626f56694d94a5f9d1eda577667e7016c5bea9247dcff3"
+    },
+    {
+      "path": "03 VFX/Cinematic Atlas/Moving VFX lab/A sparse atlas can omit the moving head endpoint.md",
+      "bodyWords": 506,
+      "sha256": "aa2ef74a74a76919b348b87522e35ea9afb7f1a4d58be95c5b7439557a7c948f"
+    },
+    {
+      "path": "03 VFX/Cinematic Atlas/Moving VFX lab/An AI moving-effect brief needs four separate clocks.md",
+      "bodyWords": 530,
+      "sha256": "30ebec8062549d3c164b2a8f3195b5aa8dc596fa0f795c41b6217bd9c8f513d0"
+    }
+  ],
+  "originalBodyWords": 3086,
+  "artifactFiles": [
+    {
+      "path": "atlas-long.png",
+      "bytes": 25110,
+      "sha256": "53644107ab7fff51cbfde5f1e24622cad46cea9b1f42fcfd23a2992536b2f6fd"
+    },
+    {
+      "path": "atlas-short.png",
+      "bytes": 15354,
+      "sha256": "580f5aab397164bddd29e33747374965abe0ce9a5b808c23e2dd131e8543f5a1"
+    },
+    {
+      "path": "birth-ledger.json",
+      "bytes": 6324,
+      "sha256": "8afe82d30d3c2cefcd80506b129eaa301a97a3b9f90f37de4163f5385fc5c55f"
+    },
+    {
+      "path": "cadence_audit.py",
+      "bytes": 3985,
+      "sha256": "ecead674fc3d0885d7aec36ad858de10db079481758e13d83adc6835132def85"
+    },
+    {
+      "path": "experiment.json",
+      "bytes": 11848,
+      "sha256": "9386718f264f789535114481628d546e41b60087e38feba742847a47ba4c6f8f"
+    },
+    {
+      "path": "independent-audit.json",
+      "bytes": 4361,
+      "sha256": "f14f7fd72c658ced70c4ebe4983c572711382b223ade6743c17bbd6b65930c19"
+    },
+    {
+      "path": "layer-clock-comparison.png",
+      "bytes": 43106,
+      "sha256": "92f040b27bb3ecaed6758ae9fbd5fe5b9d574ac841420e9b0b26074296a9c45c"
+    },
+    {
+      "path": "long/000.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "long/001.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "long/002.png",
+      "bytes": 1546,
+      "sha256": "8dcaebcb207403a7e93f5dde1b18a1d0c20ae10e82f16574c13efc1c34630827"
+    },
+    {
+      "path": "long/003.png",
+      "bytes": 2366,
+      "sha256": "581a95d5a80411bf804ddaaf67cd2e2e1670476e24aa668b47972cd8a892f1b8"
+    },
+    {
+      "path": "long/004.png",
+      "bytes": 2933,
+      "sha256": "dedecab45a9449a5e865dafcd0068779f64a384ec7a43c02102dec62101880af"
+    },
+    {
+      "path": "long/005.png",
+      "bytes": 3128,
+      "sha256": "05cae39bd727481201767fb8c2e7dbdfe828a5debf1aff2347d7aad61dada7a0"
+    },
+    {
+      "path": "long/006.png",
+      "bytes": 2849,
+      "sha256": "80b9cc65b83a532f4c52003cf88f56aef99824fb8ba95257811b602a06b881ae"
+    },
+    {
+      "path": "long/007.png",
+      "bytes": 2533,
+      "sha256": "6590e81a0112b8e3b34327fc54ebeaa45571fad7e8ff837603d2e6f80e53fc92"
+    },
+    {
+      "path": "long/008.png",
+      "bytes": 2584,
+      "sha256": "f9deed556f455129228eac8598c1b70ed6dae24d0ed044b646f7ecc00fb1be9c"
+    },
+    {
+      "path": "long/009.png",
+      "bytes": 2902,
+      "sha256": "2c3a709d4e5733c9e7460c575675689f89bc2b21e1542aeaebdce0744c6befc6"
+    },
+    {
+      "path": "long/010.png",
+      "bytes": 2037,
+      "sha256": "00156cf384da97d2d6cc6d0eb4e9bb99055c9cd0a089f063543451bb98d1a443"
+    },
+    {
+      "path": "long/011.png",
+      "bytes": 1460,
+      "sha256": "e1b718e73f44e85ff1919f238f688dcfded24b9d165610a89aec3ad1f4579f6e"
+    },
+    {
+      "path": "long/012.png",
+      "bytes": 865,
+      "sha256": "94163e55075f8b67d53beffd4704b01bbe4426a8564fbf9d3ae3dc3186e79afe"
+    },
+    {
+      "path": "long/013.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "long/014.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "long/015.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "moving_lab.py",
+      "bytes": 10491,
+      "sha256": "5351a9b5db0975bca8c28d3a101c434181116298f0f7859a8b67ef7b33b990a7"
+    },
+    {
+      "path": "persistence-comparison.png",
+      "bytes": 56416,
+      "sha256": "f89375018fd2bcaa2ec9c4089843c55858d2a636bd46fd5674c944f5b67fa3b6"
+    },
+    {
+      "path": "README.txt",
+      "bytes": 1232,
+      "sha256": "b403b737f95f1c019a28ebc92ee99156c2e503eddeecc03764a71536d2f04f29"
+    },
+    {
+      "path": "sequence-long.png",
+      "bytes": 41292,
+      "sha256": "36438b5ba76305ce7c7970cd30a02abaf453a8f4b9b234273a8f7ab8bfe3f93b"
+    },
+    {
+      "path": "sequence-short.png",
+      "bytes": 27571,
+      "sha256": "3ec3f139df6b963528167ad992f1c2f8cd50ceb440ca5b14682c65bd469bfbcb"
+    },
+    {
+      "path": "short/000.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "short/001.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "short/002.png",
+      "bytes": 1501,
+      "sha256": "ead8cb270ae826df4bc03be84ea6d03f76260eeaeb32591f03a40d0b599de6f9"
+    },
+    {
+      "path": "short/003.png",
+      "bytes": 1973,
+      "sha256": "7c7ead8046c296d64e3caa5e4a2a469e1b8a0548ef6289983ddf9c0908d3b300"
+    },
+    {
+      "path": "short/004.png",
+      "bytes": 1872,
+      "sha256": "45f2749005f115431bfde4c1ca8a610087adfcc502399bb361efd96840281aba"
+    },
+    {
+      "path": "short/005.png",
+      "bytes": 1668,
+      "sha256": "1bec49d9916573cd114365b490e0af6c8fdf7acd6bf22ef7134947731098f03d"
+    },
+    {
+      "path": "short/006.png",
+      "bytes": 1419,
+      "sha256": "c8783f7f2b39771ab04023f6f1fd1e3efd3765cdab1609ca0934b8bfc430efcb"
+    },
+    {
+      "path": "short/007.png",
+      "bytes": 1440,
+      "sha256": "093eb3f0c62655ce40eb06835c80d40a25a7cd12eb7336183342c1501fdbf154"
+    },
+    {
+      "path": "short/008.png",
+      "bytes": 1685,
+      "sha256": "387f5c13b5d7eaf74c563e735df1a8c5bdcb3095759faba5be68db3dda5dfd4d"
+    },
+    {
+      "path": "short/009.png",
+      "bytes": 1957,
+      "sha256": "7ee5b55158db0b42e3d5b33a80f941c7ab2db732b5c26c9445bef2940a48a2b5"
+    },
+    {
+      "path": "short/010.png",
+      "bytes": 785,
+      "sha256": "d8a12f4f1e6d5f479827d72b4cfba35f2889cc1adbdf3beeec6c21c6a5302e6c"
+    },
+    {
+      "path": "short/011.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "short/012.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "short/013.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "short/014.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "short/015.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "Sources/Trail.yaml.txt",
+      "bytes": 20368,
+      "sha256": "ab793ac5eec5ddb20b1a08e4cdbd599e1a7d30146794c3064d2a37542ef161d9"
+    },
+    {
+      "path": "Sources/trails.txt",
+      "bytes": 9211,
+      "sha256": "02eebf45f39b5598be501a32136743358ef06054047b25c1aa24ae2153fd813a"
+    },
+    {
+      "path": "sources.json",
+      "bytes": 866,
+      "sha256": "cbe2f9a09d759aa1318065dc3e5f8a501b94f3d6ab29d2d67714f70539b05ab7"
+    },
+    {
+      "path": "spec-long.json",
+      "bytes": 861,
+      "sha256": "afbcea2a52c44271ad27068677a68ea1e681517de2a04b8070f6f46162b7402f"
+    },
+    {
+      "path": "spec-short.json",
+      "bytes": 862,
+      "sha256": "fc59c23f4ccaf5c7d1c5575ac825160f78ac5b05a0c5a6046d31edd84a83f7ba"
+    },
+    {
+      "path": "stop-clock-comparison.png",
+      "bytes": 29117,
+      "sha256": "6e8e80531fdf578d07c01adaa25e5e5194f01e795e88ba4c99f3209a483b5b49"
+    },
+    {
+      "path": "stop-clock-probe.json",
+      "bytes": 2565,
+      "sha256": "5a60a822c112f044325034b79fff5fec99a3183952024efeae8510963cf46e05"
+    },
+    {
+      "path": "stop_clock_probe.py",
+      "bytes": 1765,
+      "sha256": "d7784116c9e54cacdc802ff652885242acca24e573839d7f80dc29f8eab04542"
+    }
+  ],
+  "limits": [
+    "Segmented/beaded appearance remains; no smooth fluid or ribbon claim.",
+    "Sparse hard-hold export omits head endpoint/fade; not engine playback.",
+    "Synthetic catch-up preserves ledger while dispatch can be late.",
+    "Same-machine reproducibility does not establish cross-platform or network synchronization.",
+    "No GPU, device performance, texture upload, actual Trail, 3D facing, physical contact, cancellation or reuse test."
+  ]
+}

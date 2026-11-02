@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/GuiBase2d/properties/GuiBase2d.RootLocalizationTable",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GuiBase2d.yaml",
+  "source_sha256": "5da436ca6688fe84c75b8858c08252049e0bff4a96f0c23b5c0bf60add711b28",
+  "member_sha256": "61f5cf24dc6470f13312a027889df4aae9e83a9dc01b67e813ddb6b6a26d5e57",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "GuiBase2d.RootLocalizationTable",
+      "summary": "A reference to a `Class.LocalizationTable` to be used to apply automated\nlocalization to this `Class.GuiBase2d` and its descendants.\n",
+      "description": "A reference to a `Class.LocalizationTable` to be used to apply automated\nlocalization to this `Class.GuiBase2d` and its descendants.\n`Class.GuiBase2d.AutoLocalize|AutoLocalize` must be set to `true` on the\n`Class.GuiBase2d` and its ancestors for automated localization to be\napplied.\n\nYou can set this to reference a `Class.LocalizationTable` anywhere in the\n`Class.DataModel`. The `Class.GuiBase2d` object and all of its children\nwill try to use that specific `Class.LocalizationTable` and its ancestors\nfor automatic text replacement before using the tables under\n`Class.LocalizationService` in an undefined order and the cloud table.\n\nIf there is no translation available in the referenced table, it will look\nfor a translation in the parent of that table, if it is also a\n`Class.LocalizationTable`, and so on.\n\nSee also `Class.LocalizationService:GetTableEntries()` which explains how\nthe `Class.GuiBase2d.RootLocalizationTable|RootLocalizationTable` is used\nfor automated localization.\n",
+      "code_samples": [],
+      "type": "LocalizationTable",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Localization",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

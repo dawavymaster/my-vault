@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/AlignPosition/properties/AlignPosition.ForceRelativeTo",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AlignPosition.yaml",
+  "source_sha256": "383d1b2073cb2b6d13cdc3678c33077c0c0f4335aa86e8b8c4818b7dd3242770",
+  "member_sha256": "35e57ffbd7de1d610ffb02b3b21b169901726354411df0a6e84fde6c7a4d8632",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AlignPosition.ForceRelativeTo",
+      "summary": "Determines the axes that the constraint uses to limit the force. Only\napplies when `Class.AlignPosition.RigidityEnabled|RigidityEnabled` is\n`false` and `Class.AlignPosition.ForceLimitMode` is\n`Enum.ForceLimitMode|PerAxis`. .\n",
+      "description": "Determines the axes that the constraint uses to limit the force. Only\napplies when `Class.AlignPosition.RigidityEnabled|RigidityEnabled` is\n`false` and `Class.AlignPosition.ForceLimitMode` is\n`Enum.ForceLimitMode|PerAxis`. When set to\n`Enum.ActuatorRelativeTo|World`, the constraint force is computed in the\nworld reference frame and the force limits specified in\n`Class.AlignPosition.MaxAxesForce|MaxAxesForce` refer to the axes of the\nworld coordinate system. When set to `Enum.ActuatorRelativeTo|Attachment0`\nor `Enum.ActuatorRelativeTo|Attachment1`, the force limits specified in\n`Class.AlignPosition.MaxAxesForce|MaxAxesForce` refer to the axes of the\nspecified attachment coordinate system.\n",
+      "code_samples": [],
+      "type": "ActuatorRelativeTo",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Compliance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,29 @@
+{
+  "symbol_id": "datatypes/CatalogSearchParams/properties/CatalogSearchParams.CreatorType",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/CatalogSearchParams.yaml",
+  "source_sha256": "286d133117a96d8caba679b03658853c873fdd62200ac24dfe8e37ff28f54fed",
+  "member_sha256": "c84c79a2a0ab294558d46787ddc66c40645bad7a4e5724f230a2ab4da926ef6f",
+  "source_ordinals": [
+    11
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "CatalogSearchParams.CreatorType",
+      "type": "Enum.CreatorTypeFilter",
+      "summary": "Search for items created by the given creator type.\n",
+      "description": "Search for items created by the given creator type. When unspecified, it\ndefaults to returning creations from both `Enum.CreatorTypeFilter.User`\nand `Enum.CreatorTypeFilter.Group`. Searching by\n`Datatype.CatalogSearchParams.CreatorId` with `Enum.CreatorTypeFilter.All`\nresults in a HTTP 400 Bad Request error.\n",
+      "default": "Enum.CreatorTypeFilter.All",
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,34 @@
+{
+  "symbol_id": "datatypes/DateTime/methods/DateTime:ToUniversalTime",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/DateTime.yaml",
+  "source_sha256": "10c5543141c52c17a0b46ad001f0c9e8c73ae84281fa3e59938debde8a5e056c",
+  "member_sha256": "e735614be6b79dd8391e2881b616280d80b866b9ed7865430d87ee6738b9506c",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "DateTime:ToUniversalTime",
+      "summary": "Returns the components of the `Datatype.DateTime` in UTC.\n",
+      "description": "Converts the value of this `Datatype.DateTime` object to Universal\nCoordinated Time (UTC). The returned table contains the following keys:\n`Year`, `Month`, `Day`, `Hour`, `Minute`, `Second`, `Millisecond`. For\nmore details, see the time value table in this data type's description.\nThe values within this table could be passed to\n`Datatype.DateTime.fromUniversalTime()|fromUniversalTime()` to produce the\noriginal `Datatype.DateTime` object.\n",
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Dictionary",
+          "summary": ""
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

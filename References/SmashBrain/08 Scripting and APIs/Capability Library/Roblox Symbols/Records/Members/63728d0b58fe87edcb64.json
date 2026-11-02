@@ -1,0 +1,61 @@
+{
+  "symbol_id": "classes/TestService/methods/TestService:Fail",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TestService.yaml",
+  "source_sha256": "2c0e6dcc6c1da1262b07daa93f24a7a1fd7480feda91c472d2f2ec627a01151d",
+  "member_sha256": "419ed66f632ad97ceb92d659340b7e01b1ee02356aac43984dfea46cb848c31f",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "TestService:Fail",
+      "summary": "Indicates a fatal error in a `TestService` run.\n",
+      "description": "Indicates a fatal error in a `TestService` run. If this is called inside\nof a script running inside the service, it will initiate a breakpoint on\nthe line that invoked the error.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "description",
+          "type": "string",
+          "default": null,
+          "summary": "The failure message text to display.\n"
+        },
+        {
+          "name": "source",
+          "type": "Instance",
+          "default": "nil",
+          "summary": "The script instance where the failure occurred, used for output\nattribution. Defaults to `nil`.\n"
+        },
+        {
+          "name": "line",
+          "type": "int",
+          "default": 0,
+          "summary": "The line number in the source script where the failure was triggered.\nDefaults to `0`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

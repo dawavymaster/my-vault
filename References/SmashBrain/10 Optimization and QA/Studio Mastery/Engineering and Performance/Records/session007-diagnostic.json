@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "started_utc": "2026-10-25T12:40:10.363663+00:00",
+  "finished_utc": "2026-10-25T12:40:10.466903+00:00",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "interpreter": "C:\\Users\\hayks\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+  "scope": "original bounded offline fake storage/queue/recovery models; no platform service or performance test",
+  "test_count": 25,
+  "exit_code": 0,
+  "script_sha256": "a382bf19c7304e4fbeb2062bfc0cdb1d5faff46bd4f93c94d5084dea9b0c151d",
+  "test_script_sha256": "4528428f7bea7c694d0401486383455f9850c1f66a6c1edcfeb8f62d2530e0db",
+  "test_output_sha256": "33dfec6268d065b977b55d594014a511d6b9f3ffed558aec36393f2edbfa2f2d",
+  "witness_sha256": "49c9098ea85d5abaf78d5be90b9c68b3c90c489d03f4d9b79d6814780ed056e4",
+  "groups": {
+    "concurrent_transform": 7,
+    "ambiguous_write": 5,
+    "temporary_queue": 5,
+    "selective_recovery": 8
+  },
+  "interleaving_scope": {
+    "writers": 2,
+    "phases": [
+      "read",
+      "transform",
+      "commit"
+    ],
+    "schedules_per_scenario": 20,
+    "scenarios": 2,
+    "counting": "Two unit methods contain forty schedule cases; not forty extra tests."
+  },
+  "negative_controls": [
+    "External callback notice escapes a discarded proposal.",
+    "Identical error responses hide different commit outcomes.",
+    "Acknowledging temporary work before processing loses the only queue copy.",
+    "Whole-snapshot overwrite loses legitimate later fields.",
+    "Same-value ABA history is not safe automatic repair evidence."
+  ],
+  "limits": [
+    "No DataStore, MemoryStore, purchase callback, real cache, shutdown, Open Cloud traffic or player data accessed.",
+    "Per-field recovery lineage is externally supplied synthetic application evidence, not a built-in Roblox guarantee.",
+    "The recovery apply function expects its internally generated trusted plan, not arbitrary untrusted documents."
+  ],
+  "success": true
+}

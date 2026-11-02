@@ -1,0 +1,29 @@
+{
+  "symbol_id": "datatypes/Vector3/properties/Vector3.Magnitude",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/Vector3.yaml",
+  "source_sha256": "99ed47e83a497cf71f7d4cd1fdb9149a276ea292d69b649959c0bdee34737971",
+  "member_sha256": "92da704c53c4487e7c6c4f3a16d95ae372b4fcf7d8d9c739af4a138a535f4e17",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Vector3.Magnitude",
+      "type": "number",
+      "summary": "The length of the `Datatype.Vector3`.\n",
+      "description": "The length (magnitude) of the `Datatype.Vector3`, computed as\n`math.sqrt(X^2 + Y^2 + Z^2)`. This is useful for comparing distances or\ndetermining how far a point is from the origin.\n\n```lua\nlocal v = Vector3.new(3, 4, 0)\nprint(v.Magnitude) --> 5\n```\n",
+      "default": null,
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

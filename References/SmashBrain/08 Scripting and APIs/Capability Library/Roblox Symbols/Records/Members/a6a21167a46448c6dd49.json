@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/UIDragDetector/properties/UIDragDetector.DragSpace",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UIDragDetector.yaml",
+  "source_sha256": "63e9ff0dff42c110460a744693e3a765a2956315b8516c0a27a701b90ea8ffa1",
+  "member_sha256": "b7857b64d1b44567ad7f64a14be111880234e35895965c2065f95cd001aec6dd",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UIDragDetector.DragSpace",
+      "summary": "Sets the paradigm which defines the space of inputs/outputs from a custom\ndrag function.\n",
+      "description": "Only applies if a custom drag function is registered through\n`Class.UIDragDetector:SetDragStyleFunction()|SetDragStyleFunction()` or\n`Class.UIDragDetector:AddConstraintFunction()|AddConstraintFunction()`.\nSets the paradigm which defines the space of the registered function's\ninputs/outputs.\n\nFor example, if the detector's parent `Class.GuiObject` is a child of a\nparent `Class.GuiObject` that's rotated:\n\n- Returning a `Datatype.UDim2.fromOffset(1, 0)` from a registered function\n  with this property set to `Enum.UIDragDetectorDragSpace.Parent` will\n  move the detector's parent `Class.GuiObject` to the right by 1 pixel in\n  the local space affected by its parent's rotation.\n\n- Returning a `Datatype.UDim2.fromOffset(1, 0)` from a registered function\n  with this property set to `Enum.UIDragDetectorDragSpace.LayerCollector`\n  will move the detector's parent `Class.GuiObject` to the right by 1\n  pixel in the space of the `Class.LayerCollector`.\n",
+      "code_samples": [],
+      "type": "UIDragDetectorDragSpace",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "UIComponent"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ParticleEmitter/properties/ParticleEmitter.VelocityInheritance",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ParticleEmitter.yaml",
+  "source_sha256": "d4c41ec398774118b8cf309ada64f4bf3b86525b03ec67edc577d205439ffefc",
+  "member_sha256": "8b795bfac4c586046cbb9e2a82fa6c490928f0c2ea9eaa926e4d808f29451556",
+  "source_ordinals": [
+    35
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ParticleEmitter.VelocityInheritance",
+      "summary": "Determines how much of the parent's velocity is inherited by particles\nwhen emitted.\n",
+      "description": "The **VelocityInheritance** property determines how much of the parent\npart's `Class.BasePart.Velocity|Velocity` is inherited by particles when\nthey are emitted. A value of 0 means that no velocity is inherited, while\na value of 1 means the particle will have the exact same speed as the\nparent `Class.BasePart`.\n\nWhen used in conjunction with `Class.ParticleEmitter.Drag|Drag`, a\nparticle emitter can appear to \"shed\" particles from a moving part.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Particles",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

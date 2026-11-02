@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/GuiService/methods/GuiService:SetGameplayPausedNotificationEnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GuiService.yaml",
+  "source_sha256": "581011d8695bc9b8bc85908f82313432abd58504462bbe128b41b7efac77269e",
+  "member_sha256": "f6120033a4b3fa4aa82b0ff75d50a15640aa2be8c1a991dc8547aab552a674a0",
+  "source_ordinals": [
+    16
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "GuiService:SetGameplayPausedNotificationEnabled",
+      "summary": "Lets you disable the built-in notification when a player's gameplay is\npaused.\n",
+      "description": "This method lets you disable the built-in notification when a player's\ngameplay is paused. You can then add in your own UI and customize it.\n\nYou can query whether the notification is enabled by calling the\n`Class.GuiService:GetGameplayPausedNotificationEnabled()|GetGameplayPausedNotificationEnabled()`\nmethod.\n\nSee also `Class.Workspace.StreamingIntegrityMode` and\n`Enum.StreamingIntegrityMode` for more details on when gameplay is paused.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "enabled",
+          "type": "boolean",
+          "default": null,
+          "summary": "Whether or not the built-in notification GUI is disabled.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

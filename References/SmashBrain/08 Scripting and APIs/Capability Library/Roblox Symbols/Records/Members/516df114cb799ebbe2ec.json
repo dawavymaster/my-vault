@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/Workspace/methods/Workspace:GetServerTimeNow",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Workspace.yaml",
+  "source_sha256": "2b92adb3943e0ed523ad8df7289e83753da8421e71f469279cb8d0162197fc80",
+  "member_sha256": "3b07080c6878d343751e65b6b33181d8b503bf5d16e634b2c2ec5dc63736364b",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Workspace:GetServerTimeNow",
+      "summary": "Returns the server's Unix time in seconds.\n",
+      "description": "This method returns the client's best approximation of the current time on\nthe server. It is useful for creating synchronized experiences, as every\nclient will get roughly the same results regardless of their timezone or\nlocal clock.\n\nThis method returns a Unix timestamp, similar to `Library.os|os.time()`,\nthat you can use with `Library.os|os.date()` or\n`Datatype.DateTime.fromUnixTimestamp()`. The timestamp is smoothed so\nthat:\n\n- It is monotonic; its value will never decrease.\n- It moves at the same rate as the local clock to within 0.6%.\n\nThis method is useful for making sure an event starts at the right\nreal-world time and for periodic adjustments to keep a series of events in\nsync. For benchmarking or other use cases that require higher precision,\nconsider `Library.os|os.clock()`.\n\nThis method relies on the server, so calling it from a client that isn't\nconnected will throw an error. Also note that this method is not suitable\nfor things like timed rewards, as it is not secure compared to tracking\nsuch timers on the server.\n\n#### See also\n\n- `Class.Workspace.DistributedGameTime|DistributedGameTime`, a game-time\n  clock\n- `Library.os|os.time()`\n- `Datatype.DateTime`\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "double",
+          "summary": "The estimated Unix timestamp on the server.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "WorldRoot"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

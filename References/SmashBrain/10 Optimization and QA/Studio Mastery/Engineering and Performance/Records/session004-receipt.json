@@ -1,0 +1,66 @@
+{
+  "schema_version": 2,
+  "session": "004",
+  "status": "research-and-artifacts-complete-final-audit-follows",
+  "observed_start_utc": "2026-10-25T11:00:03+00:00",
+  "research_end_utc": "2026-10-25T11:17:21.357156+00:00",
+  "active_minutes_conservative": 17.31,
+  "idle_minutes_counted": 0,
+  "parent_campaign_start_context_utc": "2026-10-25T10:58:26Z",
+  "time_policy": "Parent owns campaign wall time; never add parallel helper time. Final validation follows this receipt.",
+  "new_studies": [
+    "EP29",
+    "EP30",
+    "EP31",
+    "EP32",
+    "EP33",
+    "EP34"
+  ],
+  "new_study_body_words": 4809,
+  "new_original_artifacts": [
+    "Tools/blender_interchange_witness.py",
+    "Tools/blender_rotation_probe.py",
+    "Tools/glb_channel_probe.py"
+  ],
+  "application": "Blender 4.4.3 build802179c51ccc, installed glTF addon4.4.56",
+  "execution_scope": "Separate disposable background processes, factory startup and disabled autoexec. No live Studio or interactive Blender state modified.",
+  "completed_comparison_cases": 3,
+  "case_executions_including_retained_v2": 6,
+  "accepted_diagnostic_assertions": 12,
+  "rotation_probe_assertions": 3,
+  "retained_failed_expectation": "v2 baseline nonpulse subframe equality failed; v3 preserves discrepancy and tests dense control reduction",
+  "incomplete_attempt": "v1 has saved source only; console exception not retained, not a completed run",
+  "reviewed": {
+    "new_original_studies": 6,
+    "render_stills_visually_reviewed": 3,
+    "continuous_animation": false,
+    "audio": false,
+    "installed_eclipse": false,
+    "roblox_runtime": false
+  },
+  "reviewed_images": [
+    "integer-rate-source-half.png",
+    "integer-rate-destination-half.png",
+    "dense-timebase-destination-half.png"
+  ],
+  "findings": [
+    "Matched Blender roundtrip hides encoded timebase mismatch at fps_base1.001.",
+    "Integer sample fidelity misses subframe pulse and quarter-frame spacing discrepancies.",
+    "Dense control preserves declared sample times, not all possible times.",
+    "Baked constraint motion transfers while editable constraints disappear.",
+    "Follow-up local rotation probe distinguishes spherical source spacing and normalized component destination spacing."
+  ],
+  "limits": [
+    "No production R6, Eclipse or Roblox importer conformance test.",
+    "No artistic motion approval, continuous playback or sound review.",
+    "No performance speedup, GPU cost or live-game improvement claimed.",
+    "Installed-source results are version and route specific."
+  ],
+  "binary_channel_probe_assertions": 4,
+  "binary_channel_scope": "Read-only Python stdlib decode of known GLB; separate from Blender application execution.",
+  "legacy_regression_checks": {
+    "authority_ledger": 48,
+    "camera_math": 38,
+    "presentation_evidence": 42
+  }
+}

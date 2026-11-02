@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/RunService/events/RunService.RenderStepped",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/RunService.yaml",
+  "source_sha256": "b522390159a1a4f16b748fd5db7c7d0d14973256d08ab3e26a4134f3d6d54adb",
+  "member_sha256": "c2254cca28df24ee302df1a2c44e18d2481e976b57166d41e5072c568b39913b",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "RunService.RenderStepped",
+      "summary": "Fires every frame, prior to the frame being rendered.\n",
+      "description": "Fires every frame, prior to the frame being rendered.\n\n##### Migration Note\n\nThis event has been superseded by `Class.RunService.PreRender|PreRender`\nwhich should be used for new work.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "deltaTime",
+          "type": "double",
+          "default": null,
+          "summary": "The time (in seconds) that has elapsed since the previous frame.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

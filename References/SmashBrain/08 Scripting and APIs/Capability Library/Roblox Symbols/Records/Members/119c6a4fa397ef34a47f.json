@@ -1,0 +1,62 @@
+{
+  "symbol_id": "classes/VirtualInput/methods/VirtualInput:SendKey",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VirtualInput.yaml",
+  "source_sha256": "c6186a47dc3a63bd1a5ad06933df5abebf51a4ca4db68986b7bf14f0d95d206e",
+  "member_sha256": "cbe2ecfa2924cf92ec9280f11b7a5be7fb436a46f6fbe2f9c6785409c960c3df",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "VirtualInput:SendKey",
+      "summary": "Injects a keyboard key press or release event.\n",
+      "description": "This method injects a keyboard key press or release event, processed\nidentically to a real hardware key event.\n\nThis method throws a runtime error if `Class.CoreGui` has keyboard focus,\nwhich includes a `Class.TextBox` inside `Class.CoreGui` being focused, a\n`Class.CoreGui` element selected for keyboard or gamepad navigation, or\nthe in-game escape menu being open. It also throws if the requested key is\npermanently bound to a Roblox core action (for example, the\n<kbd>Escape</kbd> key).\n\n#### isRepeatedKey\n\nSet `isRepeatedKey` to `true` only when simulating the OS auto-repeat\nbehavior that occurs while a player physically holds a key down which\nfires a stream of repeated events after the initial key press. This is\nmeaningful only for text-manipulation keys: `Enum.KeyCode.Backspace`,\n`Enum.KeyCode.Delete`, and the arrow keys (`Enum.KeyCode.Left`,\n`Enum.KeyCode.Right`, `Enum.KeyCode.Up`, and `Enum.KeyCode.Down`). Passing\n`true` for any other key throws a runtime error.\n\nFor example, to simulate holding <kbd>Backspace</kbd> to delete multiple\ncharacters, call:\n\n- `SendKey(true, Enum.KeyCode.Backspace, false)` for the initial press\n- `SendKey(true, Enum.KeyCode.Backspace, true)` in a loop for each\n  repeated event\n- `SendKey(false, Enum.KeyCode.Backspace, false)` for the release\n\nDo **not** pass `isRepeatedKey` as `true` for the initial press or the\nrelease. For any key that does not involve text editing (game action keys,\nmodifier keys, function keys, etc.), always pass `false`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "isPressed",
+          "type": "boolean",
+          "default": null,
+          "summary": "Whether to simulate a key press (`true`) or a key release (`false`).\n"
+        },
+        {
+          "name": "keyCode",
+          "type": "KeyCode",
+          "default": null,
+          "summary": "The `Enum.KeyCode` of the key to inject.\n"
+        },
+        {
+          "name": "isRepeatedKey",
+          "type": "boolean",
+          "default": false,
+          "summary": "Whether this is an auto-repeat event, as occurs when a key is held\ndown. Only valid for text-manipulation keys such as\n`Enum.KeyCode.Backspace`, `Enum.KeyCode.Delete`, and the arrow keys.\nDefaults to `false`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

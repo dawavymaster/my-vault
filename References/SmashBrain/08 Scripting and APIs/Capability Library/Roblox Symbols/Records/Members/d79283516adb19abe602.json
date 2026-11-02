@@ -1,0 +1,35 @@
+{
+  "symbol_id": "datatypes/Axes/constructors/Axes.new",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/Axes.yaml",
+  "source_sha256": "77ac0f4a165878db92d9f6ea97a9ded2c04a3de44b0b242f8625eeeaef4feeb2",
+  "member_sha256": "fd458e1b1f2ea47b8ca77ddbe4c3e628306e808fab4b7a5f014e8372f54275c6",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "constructors",
+  "source_members": [
+    {
+      "name": "Axes.new",
+      "summary": "Creates a new Axes using list of axes and/or faces. NormalIds (faces) are\nconverted to the corresponding axes.\n",
+      "description": "Creates a new `Datatype.Axes` from up to 6 `Enum.Axis` or `Enum.NormalId`\nvalues. Each `Enum.NormalId` is converted to its corresponding axis (for\nexample, `Enum.NormalId.Top` and `Enum.NormalId.Bottom` both enable the Y\naxis). Calling `Axes.new()` with no arguments returns an Axes with all\nproperties set to `false`.\n\n```lua\n-- Using Enum.Axis values\nlocal axes = Axes.new(Enum.Axis.X, Enum.Axis.Z)\nprint(axes.X) -- true\nprint(axes.Y) -- false\n\n-- Using Enum.NormalId values (converted to axes)\nlocal axes2 = Axes.new(Enum.NormalId.Top, Enum.NormalId.Right)\nprint(axes2.Y) -- true (Top -> Y axis)\nprint(axes2.X) -- true (Right -> X axis)\n```\n",
+      "parameters": [
+        {
+          "name": "axes",
+          "type": "Tuple",
+          "default": null,
+          "summary": "Any combination of `Enum.Axis` and/or `Enum.NormalId` values (up to 6)\nspecifying which axes to enable.\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

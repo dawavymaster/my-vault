@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/GuiObject/events/GuiObject.MouseEnter",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GuiObject.yaml",
+  "source_sha256": "bb493687dabcb35792764c2fc47b825ef0920c9bcf45717fb6e25ff2028d4075",
+  "member_sha256": "18f3f5d388bc2cd0ec0e76632974384c11341bb46255d975ac2e26a01da474f0",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "GuiObject.MouseEnter",
+      "summary": "Fires when a user moves their mouse into a GUI element.\n",
+      "description": "The MouseEnter event fires when a user moves their mouse into a\n`Class.GuiObject` element.\n\nPlease do not rely on the `x` and `y` arguments passed by this event as a\nfool-proof way to determine where the user's mouse is when it enters a\nGUI. These coordinates may vary even when the mouse enters the GUI via the\nsame edge - particularly when the mouse enters the element quickly. This\nis due to the fact the coordinates indicate the position of the mouse when\nthe event fires rather than the exact moment the mouse enters the GUI.\n\nThis event fires even when the GUI element renders beneath another\nelement.\n\nIf you would like to track when a user's mouse leaves a GUI element, you\ncan use the `Class.GuiObject.MouseLeave` event.\n\n##### See Also\n\n- `Class.GuiObject.MouseLeave`\n- `Class.GuiObject.MouseMoved`\n- `Class.GuiObject.MouseWheelForward`\n- `Class.GuiObject.MouseWheelBackward`\n",
+      "code_samples": [
+        "GuiObject-MouseEnter1"
+      ],
+      "parameters": [
+        {
+          "name": "x",
+          "type": "int",
+          "default": null,
+          "summary": "The mouse's **X** screen coordinate in pixels, relative to the top\nleft corner of the screen.\n"
+        },
+        {
+          "name": "y",
+          "type": "int",
+          "default": null,
+          "summary": "The mouse's **Y** screen coordinate in pixels, relative to the top\nleft corner of the screen.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiBase2d"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/ChannelTabsConfiguration/properties/ChannelTabsConfiguration.AbsoluteSize",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ChannelTabsConfiguration.yaml",
+  "source_sha256": "27d0435087c7edc3379e7775167c13d1e92c1372028f0c21bc7509f8b62b549d",
+  "member_sha256": "e9bbd445b72494fd7b38b410be2bd02a6ea10ffa0d511abd03262ab606036cec",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ChannelTabsConfiguration.AbsoluteSize",
+      "summary": "Actual screen size of the channel tab bar, in pixels.\n",
+      "description": "Read-only property that provides the screen size of the channel tab bar in\npixels. Behaves similarly to `Class.GuiBase2d.AbsoluteSize`.\n",
+      "code_samples": [],
+      "type": "Vector2",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "TextChatConfigurations"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

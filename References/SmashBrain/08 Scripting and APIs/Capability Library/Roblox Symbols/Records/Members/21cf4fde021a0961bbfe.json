@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/TextFilterTranslatedResult/properties/TextFilterTranslatedResult.SourceLanguage",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextFilterTranslatedResult.yaml",
+  "source_sha256": "fc429e5462baabc2b5854a046c979553531d9ebb68ff3aa33c2b8d003e0b2ffd",
+  "member_sha256": "de306bf04088829b63e6bed1b50ad4c963a4dc8900cfe6fb6a740f643a2324bf",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextFilterTranslatedResult.SourceLanguage",
+      "summary": "The language of the original text that was filtered.\n",
+      "description": "The language string of the original text that was submitted to\n`Class.TextService:FilterAndTranslateStringAsync()`. This is the source\nlanguage that the translations returned by\n`Class.TextFilterTranslatedResult:GetTranslations()` were translated from.\nThis property is read-only.\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

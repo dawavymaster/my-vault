@@ -1,0 +1,58 @@
+{
+  "symbol_id": "classes/TeleportService/methods/TeleportService:ReserveServer",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TeleportService.yaml",
+  "source_sha256": "fdacac99effcc96d2b524aa9a7773827b4bdc64caa3255dcfd380d004f44eb97",
+  "member_sha256": "acbaf723e9627b1fb5ea71b58eb83ea9d221931279035335d5c65ee35a822f8f",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "TeleportService:ReserveServer",
+      "summary": "Returns an access code that can be used to teleport players to a reserved\nserver, along with the `Class.DataModel.PrivateServerId` for it.\n",
+      "description": "",
+      "code_samples": [
+        "TeleportService-ReserveServer1",
+        "teleportservice-teleport-to-a-reserved-server-via-chat"
+      ],
+      "parameters": [
+        {
+          "name": "placeId",
+          "type": "int64",
+          "default": null,
+          "summary": "The `Class.DataModel.PlaceId` of the place the reserved server is\nbeing created for.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "The server access code required by\n`Class.TeleportService:TeleportToPrivateServer()` and the\n`Class.DataModel.PrivateServerId` for the reserved server.\n"
+        }
+      ],
+      "tags": [
+        "Yields",
+        "Deprecated"
+      ],
+      "deprecation_message": "Use `Class.TeleportService:ReserveServerAsync()|ReserveServerAsync()`\ninstead.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Teleport"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

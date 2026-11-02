@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/StudioScreenshotCapture/properties/StudioScreenshotCapture.BufferFormat",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/StudioScreenshotCapture.yaml",
+  "source_sha256": "51c9bc7e6aea671f170c0a1be58a67d788267d2d9c668d5e0f99d3e7661c47da",
+  "member_sha256": "a5ddabb1b8ce810d869c10c3589db0f9cd0c77846c50b603573f474bb1ace147",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "StudioScreenshotCapture.BufferFormat",
+      "summary": "The pixel format of the image data returned by\n`Class.StudioScreenshotCapture:GetBuffer()|GetBuffer()`.\n",
+      "description": "The `Enum.StudioCaptureScreenshotFormat` the capture's image data is\nencoded in, and therefore the format of the buffer returned by\n`Class.StudioScreenshotCapture:GetBuffer()|GetBuffer()`. Defaults to\n`Enum.StudioCaptureScreenshotFormat.RGBA8`, in which the buffer holds four\nbytes (red, green, blue, alpha) per pixel; when\n`Enum.StudioCaptureScreenshotFormat.PNG`, the buffer holds a PNG-encoded\nimage. This property is read-only and reflects the `Format` requested when\nthe capture was created.\n",
+      "code_samples": [],
+      "type": "StudioCaptureScreenshotFormat",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "PluginSecurity",
+        "write": "PluginSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,58 @@
+{
+  "symbol_id": "classes/TextChatService/methods/TextChatService:DisplayBubble",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextChatService.yaml",
+  "source_sha256": "303df4257784e0036ff24b2676c8f9e6e34e9084a995182c6daaa95212d50120",
+  "member_sha256": "0b3455c731c8e34da78be2f084a85b041f1f3bba7f17ff1b423e7978f8df5145",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "TextChatService:DisplayBubble",
+      "summary": "Displays a chat bubble above the provided part or player character.\n",
+      "description": "Displays a chat bubble above the provided part or player character, and\nfires the `Class.TextChatService.BubbleDisplayed|BubbleDisplayed` event\nwith the parameters specified in this method. Can display bubbles for\nnon-player characters (NPCs) if you specify a part within the character,\nsuch as its head.\n\nNote that this method is only available for use in `Class.LocalScript`, or\nin a `Class.Script` with `Class.Script.RunContext|RunContext` of\n`Enum.RunContext.Client`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "partOrCharacter",
+          "type": "Instance",
+          "default": null,
+          "summary": "The part or character that the bubble to be displayed above.\n"
+        },
+        {
+          "name": "message",
+          "type": "string",
+          "default": null,
+          "summary": "The text to be displayed in the chat bubble.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

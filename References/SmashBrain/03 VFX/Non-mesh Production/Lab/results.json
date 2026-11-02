@@ -1,0 +1,108 @@
+{
+  "scope": "Offline Python logical scheduling, generation ownership and geometric-history experiment",
+  "not_tested": [
+    "Roblox API calls",
+    "native emission interpolation",
+    "runtime frame cost",
+    "visual quality",
+    "network transport",
+    "live animation or game integration"
+  ],
+  "schedules": [
+    {
+      "schedule": "30fps",
+      "updates": 30,
+      "one_per_update_births": 30,
+      "scheduled_logical_births": 60,
+      "max_received_batch": 2,
+      "max_receive_delay_ms": 16.667,
+      "cancel_at_630ms_births": 37
+    },
+    {
+      "schedule": "60fps",
+      "updates": 60,
+      "one_per_update_births": 60,
+      "scheduled_logical_births": 60,
+      "max_received_batch": 1,
+      "max_receive_delay_ms": 0.0,
+      "cancel_at_630ms_births": 37
+    },
+    {
+      "schedule": "144fps",
+      "updates": 144,
+      "one_per_update_births": 144,
+      "scheduled_logical_births": 60,
+      "max_received_batch": 1,
+      "max_receive_delay_ms": 5.556,
+      "cancel_at_630ms_births": 37
+    },
+    {
+      "schedule": "jittered_seed214",
+      "updates": 53,
+      "one_per_update_births": 53,
+      "scheduled_logical_births": 60,
+      "max_received_batch": 2,
+      "max_receive_delay_ms": 25.56,
+      "cancel_at_630ms_births": 37
+    },
+    {
+      "schedule": "60fps_with_250ms_gap",
+      "updates": 46,
+      "one_per_update_births": 46,
+      "scheduled_logical_births": 60,
+      "max_received_batch": 15,
+      "max_receive_delay_ms": 233.333,
+      "cancel_at_630ms_births": 37
+    }
+  ],
+  "pool": {
+    "naiveAccepted": [
+      {
+        "owner": "A",
+        "generation": 1,
+        "when": 0.7
+      },
+      {
+        "owner": "B",
+        "generation": 2,
+        "when": 0.8
+      }
+    ],
+    "guardedAccepted": [
+      {
+        "owner": "B",
+        "generation": 2,
+        "when": 0.8
+      }
+    ]
+  },
+  "deduplicated": [
+    [
+      "B",
+      2,
+      "release"
+    ]
+  ],
+  "trailDistanceProxy": {
+    "uncleared": 53.0,
+    "reset": 3.0,
+    "threshold": 5
+  },
+  "checks": {
+    "regular_update_counts_match_independent_fps": true,
+    "all_schedules_receive_60_logical_births": true,
+    "cancel_boundary_has_37_births_before_630ms": true,
+    "hitch_control_exposes_delayed_batch_of_15": true,
+    "hitch_is_not_claimed_frame_invariant": true,
+    "stale_callback_control_fails_without_token": true,
+    "duplicate_event_and_old_owner_rejected": true,
+    "trail_control_measures_50_unit_bridge": true
+  },
+  "allChecksPass": true,
+  "caveats": [
+    "The 5-unit reset threshold is an arbitrary experimental input, not a game constant.",
+    "Cancellation uses logical due time; a production system may discard all late callbacks after cancellation.",
+    "Catch-up Emit calls can cluster births. Matching logical counts does not prove matching native appearance.",
+    "Stable pseudorandom inputs cannot guarantee deterministic cross-device rendering."
+  ]
+}

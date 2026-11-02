@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/TextBox/properties/TextBox.Font",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextBox.yaml",
+  "source_sha256": "e6397a7a79a5c19b410e14132381523c7414d30522977899c982816ad457e842",
+  "member_sha256": "266aedc3e76c621947d5805375be49932d0cbf019900b43b424aaf9cd7c9b090",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextBox.Font",
+      "summary": "Determines the font used to render text.\n",
+      "description": "This property selects one of several pre-defined `Enum.Font` fonts with\nwhich the UI element will render its text. Some fonts have bold, italic,\nand/or light variants.\n\nThis property is kept in sync with the `Class.TextBox.FontFace` property.\nWhen setting `Font`, the `Class.TextBox.FontFace|FontFace` property will\nbe set to `Datatype.Font.fromEnum(value)`.\n",
+      "code_samples": [],
+      "type": "Enum.Font",
+      "tags": [
+        "Hidden",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Text",
+      "serialization": {
+        "can_load": true,
+        "can_save": false
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

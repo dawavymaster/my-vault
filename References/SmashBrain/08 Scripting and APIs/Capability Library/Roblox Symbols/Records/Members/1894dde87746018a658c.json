@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/ImageLabel/properties/ImageLabel.IsLoaded",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ImageLabel.yaml",
+  "source_sha256": "c6d304503c990788624a92f8a2f389e2133a1b573748bbb8fa4a894aa43f33c5",
+  "member_sha256": "6cb1426913f1ba3e39b10ce7ed590ade80cead06872bc8602abfea695ceca8e0",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ImageLabel.IsLoaded",
+      "summary": "Indicates whether the image has finished loading from Roblox.\n",
+      "description": "This property indicates if the `Class.ImageLabel.Image` property has\nfinished loading from Roblox. Images declined by moderation will never\nload.\n",
+      "code_samples": [
+        "Image-Load-Time"
+      ],
+      "type": "boolean",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Image",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiLabel"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

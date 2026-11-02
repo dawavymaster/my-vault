@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/GetTextBoundsParams/properties/GetTextBoundsParams.RichText",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GetTextBoundsParams.yaml",
+  "source_sha256": "c8372e3dc0da0bee0011694415748c92b5bcc398ac238de589fbdae5eb9a2f99",
+  "member_sha256": "1eafe3da5a1a7ef2ba7f64bb1635bfa22d7b7b4e26c36d2ce60f4758f80dd73b",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "GetTextBoundsParams.RichText",
+      "summary": "Determines whether the measured text is interpreted using rich text\nmarkup.\n",
+      "description": "Determines whether the text being measured is interpreted using\n[rich text](../../../ui/rich-text.md) markup. Corresponds to the\n`Class.TextLabel.RichText` property on text objects.\n\nBy default, the value is `false`, meaning the\n`Class.GetTextBoundsParams.Text` string is measured verbatim. When set to\n`true`, rich text formatting tags in the string are parsed rather than\nmeasured as literal characters, so the returned bounds reflect the styled\ntext.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

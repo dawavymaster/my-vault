@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/RemoteFunction/methods/RemoteFunction:InvokeClient",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/RemoteFunction.yaml",
+  "source_sha256": "341386016df40475730cdb7255156ae53cc5d84663a6dcbe6a7abe43fed02573",
+  "member_sha256": "70b25840d5b9a316dc1dfd63b0069cf8e0f9d0284ea2fee1354de51b82559ff4",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "RemoteFunction:InvokeClient",
+      "summary": "Invokes the `Class.RemoteFunction` which in turn calls the\n`Class.RemoteFunction.OnClientInvoke|OnClientInvoke` callback.\n",
+      "description": "Invokes the `Class.RemoteFunction` which in turn calls the\n`Class.RemoteFunction.OnClientInvoke|OnClientInvoke` callback. Since this\nmethod is used to communicate from the server to a client, it will only\nwork when used in a `Class.Script`.\n\nAny type of Roblox object such as an `Datatype.Enum`, `Class.Instance`, or\nothers can be passed as a parameter to\n`Class.RemoteFunction:InvokeClient()|InvokeClient()`, as well as Luau\ntypes such as numbers, strings, and booleans, although you should\ncarefully explore the\n[limitations](../../../scripting/events/remote.md#argument-limitations).\n\nSee [Remote Events and Callbacks](../../../scripting/events/remote.md) for\ncode samples and further details on `Class.RemoteFunction`.\n\n#### Warning\n\nIn practice, the server does not often invoke the client, as clients\ntypically do not have information that the server doesn't have, and\nactions that only a client can take, such as displaying a GUI, typically\ndo not require a callback. As such, `Class.RemoteEvent:FireClient()` is\nrecommended as an asynchronous method that doesn't need to wait for a\nresponse to continue execution.\n\nIf you legitimately need to invoke a client from the server, note the\nfollowing risks:\n\n- If the client throws an error, the server throws the error too.\n- If the client disconnects while it's being invoked,\n  `Class.RemoteFunction:InvokeClient()|InvokeClient()` throws an error.\n- If the client doesn't return a value, the server yields forever.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "player",
+          "type": "Player",
+          "default": null,
+          "summary": "The `Class.Player` associated with the client to invoke.\n"
+        },
+        {
+          "name": "arguments",
+          "type": "Tuple",
+          "default": null,
+          "summary": "Values to pass to the\n`Class.RemoteFunction.OnClientInvoke|OnClientInvoke` callback.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "Values returned from the\n`Class.RemoteFunction.OnClientInvoke|OnClientInvoke` callback.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "RemoteEvent"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/MaterialVariant/properties/MaterialVariant.MetalnessMapContent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MaterialVariant.yaml",
+  "source_sha256": "c266db2c2517353f91e8f130a450b36eb3373fba4010dddae3be63ce4b98aae8",
+  "member_sha256": "2175b08e14c4d3c02061b34e9b58cd23ecdf76296566ec6f186dbff949eef197",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "MaterialVariant.MetalnessMapContent",
+      "summary": "Determines which parts of the surface are metal and are non-metal. Only\nsupports asset URIs as textures.\n",
+      "description": "This property determines which parts of the surface are metal and are\nnon-metal. A metalness map is a grayscale image where black pixels\ncorrespond to non-metals and white pixels correspond to metals.\n\nMetals only reflect light the same color as the metal, and they reflect\nmuch more light than non-metals. Most materials in the real world can be\ncategorized either metals or non-metals. For this reason, most pixels in a\nmetalness map will be either pure black or pure white. Values in between\nare typically used to simulate dirt or grunge on top of an underlying\nmetal area.\n\nWhen `Class.Lighting.EnvironmentSpecularScale` is 0, metalness has no\neffect. For the most realistic reflections, setting\nEnvironmentSpecularScale and `Class.Lighting.EnvironmentDiffuseScale` to\n1, and `Class.Lighting.Ambient` and `Class.Lighting.OutdoorAmbient` to\n(0,0,0) is recommended.\n",
+      "code_samples": [],
+      "type": "Content",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "PluginSecurity",
+        "write": "PluginSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Material"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

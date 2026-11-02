@@ -1,0 +1,52 @@
+{
+  "symbol_id": "classes/ScriptProfilerService/methods/ScriptProfilerService:DeserializeJSON",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ScriptProfilerService.yaml",
+  "source_sha256": "e1d3cff7c506c391969d8f38c1a38a53409c057b552acc1ab22bc6d3b19d3873",
+  "member_sha256": "a7939b186f7c5433b871454fd5d9aac7d597ed772bcafcc2d6cca0f3c80614d1",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ScriptProfilerService:DeserializeJSON",
+      "summary": "Parses a script-profiling JSON string into a structured Luau table.\n",
+      "description": "Converts the raw JSON produced by the profiler into a Luau table so the\nresults can be inspected programmatically rather than parsed by hand. The\nreturned table mirrors the profiling session, exposing entries such as its\nversion, session start and end times, categories, call nodes, and function\nmetadata.\n\nAn empty or non-object input yields no data.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "jsonString",
+          "type": "string?",
+          "default": null,
+          "summary": "The profiling data encoded as a JSON string, such as the value\ndelivered by `Class.ScriptProfilerService.OnNewData|OnNewData`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Dictionary",
+          "summary": "A dictionary representing the parsed profiling data, including the\nsession's categories, call nodes, and function metadata.\n"
+        }
+      ],
+      "tags": [
+        "CustomLuaState"
+      ],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

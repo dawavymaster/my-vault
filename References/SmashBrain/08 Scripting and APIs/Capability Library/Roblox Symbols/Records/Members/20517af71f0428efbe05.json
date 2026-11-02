@@ -1,0 +1,52 @@
+{
+  "symbol_id": "classes/UserInputService/events/UserInputService.TouchTapInWorld",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UserInputService.yaml",
+  "source_sha256": "f0485ef80d6f5b5201b64a2d38a4c9e02a012a26a219068a0569c7b42bf81895",
+  "member_sha256": "08e0d2fd2adeec7d47a70ec6733027e5486483f198b1e52f3a856422aca96600",
+  "source_ordinals": [
+    23
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "UserInputService.TouchTapInWorld",
+      "summary": "Fires when a user taps their finger on the screen of a\n`Class.UserInputService.TouchEnabled|TouchEnabled` device and the tap\nlocation is in the 3D world.\n",
+      "description": "This event fires when a user taps their finger on the screen of a\n`Class.UserInputService.TouchEnabled|TouchEnabled` device and the tap\nlocation is in the 3D world rather than on a `Class.GuiObject` element.\n\nNote that this event only fires when the Roblox client window is in focus.\nIt will not fire when the window is minimized.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "position",
+          "type": "Vector2",
+          "default": null,
+          "summary": "A `Datatype.Vector2` indicating the position of the tap.\n"
+        },
+        {
+          "name": "processedByUI",
+          "type": "boolean",
+          "default": null,
+          "summary": "Whether the user tapped a UI element.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

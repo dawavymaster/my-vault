@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/HandleAdornment/properties/HandleAdornment.ZIndex",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/HandleAdornment.yaml",
+  "source_sha256": "01e670cfb8bccd916427517dffc1c35bf23a43e15b62157d5a3a2d78ac1dc6a7",
+  "member_sha256": "58474a0f3584546612e1fc02c3cdbf455cdafa77c1357b147fc442e0d9db06ae",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "HandleAdornment.ZIndex",
+      "summary": "Determines the draw order of this `Class.HandleAdornment` when\n`Class.HandleAdornment.AlwaysOnTop|AlwaysOnTop` is `true`.\n",
+      "description": "Only applies if `Class.HandleAdornment.AlwaysOnTop|AlwaysOnTop` is `true`\nand determines the draw order of this `Class.HandleAdornment` relative to\nother adornments. It does not relate to the\n`Class.GuiObject.ZIndex|ZIndex` property for `Class.GuiObject|GuiObjects`.\n\nValid values are from `-1` to `10` with higher values drawing on top (in\nfront) of lesser values. This drawing order will be respected even if an\nadornment is in front of or behind another adornment in the 3D space.\n\nAs an exception, setting `Class.HandleAdornment.ZIndex|ZIndex` to `-1` or\n`Class.HandleAdornment.AlwaysOnTop|AlwaysOnTop` to `false` will cause the\nadornment to appear either in front of or behind other adornments and\nobjects based on their relative position in the 3D space.\n",
+      "code_samples": [],
+      "type": "int",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic",
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVAdornment"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

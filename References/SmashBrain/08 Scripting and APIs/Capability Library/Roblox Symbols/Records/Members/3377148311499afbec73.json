@@ -1,0 +1,58 @@
+{
+  "symbol_id": "classes/ContextActionService/methods/ContextActionService:UnbindActivate",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ContextActionService.yaml",
+  "source_sha256": "38278733faeb7c90400e8832a3c9533fc150b7c6d886de1ae35d80b8efe1f215",
+  "member_sha256": "9591bf5a43c61949d9b61b83aee3a4cd84683766d9f3520c1a3c057689542deb",
+  "source_ordinals": [
+    13
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ContextActionService:UnbindActivate",
+      "summary": "Unbind a `Enum.KeyCode` with a specific `Enum.UserInputType` from\ntriggering `Class.Tool.Activation` when bound with\n`Class.ContextActionService:BindActivate()`.\n",
+      "description": "UnbindActivate unbinds an `Enum.KeyCode` used with an `Enum.UserInputType`\nfor activating a `Class.Tool` (or a `Class.HopperBin`) using\n`Class.ContextActionService:BindActivate()|BindActivate`. This function\nessentially undoes the action performed by that function.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "userInputTypeForActivation",
+          "type": "UserInputType",
+          "default": null,
+          "summary": "The same UserInputType originally sent to BindActivate.\n"
+        },
+        {
+          "name": "keyCodeForActivation",
+          "type": "KeyCode",
+          "default": "None",
+          "summary": "The same KeyCode originally sent to BindActivate.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

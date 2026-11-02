@@ -1,0 +1,54 @@
+{
+  "symbol_id": "classes/AvatarCreationService/methods/AvatarCreationService:GetBatchTokenDetailsAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AvatarCreationService.yaml",
+  "source_sha256": "8be8fc6c7812191145926b99f1b1db6f7a87ba558ee23fdfd3079287156ce863",
+  "member_sha256": "d0589ffef2229da0f30e10eadc7b5deecec83a8610caa4b341ed6b7c986cf49e",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AvatarCreationService:GetBatchTokenDetailsAsync",
+      "summary": "Gets the avatar creation token details for a list of avatar creation\ntokens at once.\n",
+      "description": "Gets the avatar creation token details for a list of avatar creation\ntokens at once (tokens are generated through the\n[token creation](../../../production/monetization/avatar-creation-token.md)\nprocess). Returns an array of avatar creation token details; each token\ndetail is a dictionary with the fields indicated in the example result\nbelow:\n\n```lua\n{\n\t[\"Name\"] = \"string\",\n\t[\"Description\"] = \"string\",\n\t[\"UniverseId\"] = 0,\n\t[\"CreatorId\"] = 0,\n\t[\"CreatorType\"] = Enum.CreatorType.User,\n\t[\"OnSale\"] = true,\n\t[\"Price\"] = 0,\n\t[\"OffSaleReasons\"] = {\n\t\t\"string\",\n\t}\n}\n```\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "tokenIds",
+          "type": "Array",
+          "default": null,
+          "summary": "The list of avatar creation token IDs to get details of.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "Array of avatar creation token details as outlined above.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Monetization"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

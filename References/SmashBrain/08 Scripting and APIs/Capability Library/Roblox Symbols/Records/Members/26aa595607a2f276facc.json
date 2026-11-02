@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/TestService/methods/TestService:isFeatureEnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TestService.yaml",
+  "source_sha256": "2c0e6dcc6c1da1262b07daa93f24a7a1fd7480feda91c472d2f2ec627a01151d",
+  "member_sha256": "f61445a888c344d2c71a70df4c54d6bd1a8f7b81545a5b22be893e7b4e220b60",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "TestService:isFeatureEnabled",
+      "summary": "Returns whether the named feature identified by `name` is currently\nenabled.\n",
+      "description": "Returns `true` if the feature identified by `name` is set to `true`, and\n`false` if it is set to any other value. Raises an error if `name` doesn't\ncorrespond to a defined feature.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "name",
+          "type": "string",
+          "default": null,
+          "summary": "The name of the feature to query.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": "`true` if the named feature resolves to `true`, `false` otherwise.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

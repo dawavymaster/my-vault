@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/GuiObject/events/GuiObject.MouseMoved",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GuiObject.yaml",
+  "source_sha256": "bb493687dabcb35792764c2fc47b825ef0920c9bcf45717fb6e25ff2028d4075",
+  "member_sha256": "1e3e39838bdbe8d99f7493ac84e445cd97c27bebce6295c4a5899991c368a73e",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "GuiObject.MouseMoved",
+      "summary": "Fires whenever a user moves their mouse while it is inside a GUI element.\n",
+      "description": "Fires whenever a user moves their mouse while it is inside a\n`Class.GuiObject` element. It is similar to `Class.Mouse.Move`, which\nfires regardless whether the user's mouse is over a GUI element.\n\nNote, this event fires when the mouse's position is updated, therefore it\nwill fire repeatedly while being moved.\n\nThe `x` and `y` arguments indicate the updated screen coordinates of the\nuser's mouse in pixels. These can be useful to determine the mouse's\nlocation on the GUI, screen, and delta since the mouse's previous position\nif it is being tracked in a global variable.\n\nThe code below demonstrates how to determine the `Datatype.Vector2` offset\nof the user's mouse relative to a GUI element.\n`Class.GuiObject.AbsolutePosition|AbsolutePosition` is measured inside the\nscreen's GUI inset, while the `x` and `y` arguments of this event are\nscreen coordinates that include it, so the sample calls\n`Class.GuiService:GetGuiInset()|GetGuiInset()` to reconcile the two spaces\ninstead of assuming a fixed inset size.\n\n```lua\nlocal Players = game:GetService(\"Players\")\nlocal GuiService = game:GetService(\"GuiService\")\n\nlocal CustomScrollingFrame = script.Parent\nlocal SubFrame = CustomScrollingFrame:FindFirstChild(\"SubFrame\")\n\nlocal mouse = Players.LocalPlayer:GetMouse()\n\nlocal function getPosition(X, Y)\n\tlocal topLeftInset = GuiService:GetGuiInset()\n\n\tlocal gui_X = CustomScrollingFrame.AbsolutePosition.X\n\tlocal gui_Y = CustomScrollingFrame.AbsolutePosition.Y\n\n\tlocal pos = Vector2.new(math.abs(X - gui_X), math.abs(Y - gui_Y - topLeftInset.Y))\n\tprint(pos)\nend\n\nCustomScrollingFrame.MouseMoved:Connect(getPosition)\n```\n\nNote that this event may not fire exactly when the user's mouse enters or\nexits a GUI element. Therefore, the `x` and `y` arguments may not match up\nperfectly to the coordinates of the GUI's edges.\n\n##### See Also\n\n- `Class.GuiObject.MouseEnter`\n- `Class.GuiObject.MouseLeave`\n- `Class.GuiObject.MouseWheelForward`\n- `Class.GuiObject.MouseWheelBackward`\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "x",
+          "type": "int",
+          "default": null,
+          "summary": "The mouse's **X** screen coordinate in pixels, relative to the top\nleft corner of the screen.\n"
+        },
+        {
+          "name": "y",
+          "type": "int",
+          "default": null,
+          "summary": "The mouse's **Y** screen coordinate in pixels, relative to the top\nleft corner of the screen.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiBase2d"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

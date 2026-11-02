@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/Explosion/events/Explosion.Hit",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Explosion.yaml",
+  "source_sha256": "7dbfbf638c1d190e0fbc8de99092b9ab43a01ee379166d357df8c7110fa67b05",
+  "member_sha256": "39928744664511c13f82780ae9a71da9d064a17686404ee8efb74cd9c82695d8",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Explosion.Hit",
+      "summary": "Fires when the `Class.Explosion` hits a `Class.BasePart` within its\n`Class.Explosion.BlastRadius`. Returns the part hit along with the\ndistance of the part from `Class.Explosion.Position`.\n",
+      "description": "Fires when the `Class.Explosion` hits a `Class.BasePart` within its\n`Class.Explosion.BlastRadius`. Returns the part hit along with the\ndistance of the part from `Class.Explosion.Position`.\n\nNote that the effect of an `Class.Explosion` is not disrupted by\nobstacles, this means parts shielded behind other parts will still be hit,\neven if the `Class.BasePart` they are shielded behind is anchored.\n\nThis event will also fire when `Class.Explosion.BlastPressure` is equal to\nzero. This means developers can program their own custom behavior for\nexplosions by eliminating the explosion's influence on\n`Class.BasePart|BaseParts` and `Class.Terrain`.\n\nNote that this event will fire for every `Class.BasePart` hit. This means\nit can fire multiple times for the same player character (as the character\n`Class.Model` is made up of multiple parts). For this reason when dealing\ncustom damage using the `Class.Explosion.Hit` event it's recommended to\nimplement a check to see if the character has already been hit by the\n`Class.Explosion`.\n",
+      "code_samples": [
+        "Custom-Explosion"
+      ],
+      "parameters": [
+        {
+          "name": "part",
+          "type": "BasePart",
+          "default": null,
+          "summary": "The `Class.BasePart` hit by the `Class.Explosion`.\n"
+        },
+        {
+          "name": "distance",
+          "type": "float",
+          "default": null,
+          "summary": "The distance of the hit from `Class.Explosion.Position`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "AvatarBehavior"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

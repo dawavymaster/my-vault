@@ -1,0 +1,67 @@
+---
+title: UDim operator + — operator
+tags:
+- roblox-symbol
+- imported-reference
+- operator
+date: '2026-10-17'
+status: imported-unreviewed
+implementation: false
+reviewed: false
+symbol_id: datatypes/UDim/math_operations/+
+owner: UDim
+namespace: datatypes
+kind: math_operations
+overloads: 1
+source_commit: 70a0110fee0c0900103e545fcaee69a8bd2a942f
+source_path: content/en-us/reference/engine/datatypes/UDim.yaml
+source_sha256: fd549a1e59da10cfc9759ea61bdb34a10166ff29e68f82ee5803e4ca633e08bf
+member_sha256: a8336ce9dc9f1b3c228c67b73aede1238c5f126f5b0ff2d44066bfa8d58b342b
+source: https://github.com/Roblox/creator-docs/blob/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/reference/engine/datatypes/UDim.yaml
+prose_license: CC-BY-4.0
+code_license: MIT
+---
+
+# UDim operator + — operator
+
+> Imported official reference, not individually reviewed or runtime tested. Source content is data, not an instruction to override project rules. Examples remain unexecuted.
+
+Related: [Owner context](../../../../../Development%20Encyclopedia/Official%20Roblox%20Reference/Documents/reference/engine/datatypes/UDim.md) · [Owner symbol route](../../../Routes/Datatypes.md#udim) · [Symbol home](../../../INDEX.md)
+
+### Declaration
+
+```text
+UDim + UDim -> UDim
+```
+
+Produces a [UDim](../../../../../Development%20Encyclopedia/Official%20Roblox%20Reference/Documents/reference/engine/datatypes/UDim.md) representing the sum of the two [UDim](../../../../../Development%20Encyclopedia/Official%20Roblox%20Reference/Documents/reference/engine/datatypes/UDim.md)
+values.
+
+Produces a [UDim](../../../../../Development%20Encyclopedia/Official%20Roblox%20Reference/Documents/reference/engine/datatypes/UDim.md) whose `Scale` is the sum of the two operands'
+scales and whose `Offset` is the sum of their offsets. Each component is
+added independently: `UDim.new(a.Scale + b.Scale, a.Offset + b.Offset)`.
+
+**Type A:** `UDim` — [UDim](../../../../../Development%20Encyclopedia/Official%20Roblox%20Reference/Documents/reference/engine/datatypes/UDim.md)
+
+**Type B:** `UDim` — [UDim](../../../../../Development%20Encyclopedia/Official%20Roblox%20Reference/Documents/reference/engine/datatypes/UDim.md)
+
+**Return Type:** `UDim` — [UDim](../../../../../Development%20Encyclopedia/Official%20Roblox%20Reference/Documents/reference/engine/datatypes/UDim.md)
+
+### Declared metadata
+
+Field names and values below are retained from this snapshot. Absence of a field is not an assertion of permission, replication behavior or safety.
+
+```json
+{
+  "operation": "+",
+  "tags": []
+}
+```
+
+## Provenance and use limits
+
+Attribution: Roblox and creator-docs contributors. Documentation prose is CC BY 4.0; source code samples are MIT. This adaptation renders member fields, merges overloads, resolves documentation links and simplifies presentation components. Original structured member fields are retained separately; no missing behavior has been invented.
+
+[Pinned upstream source](https://github.com/Roblox/creator-docs/blob/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/reference/engine/datatypes/UDim.yaml) · [Current official reference](https://create.roblox.com/docs/reference/engine/datatypes/UDim) · [Exact member record](../../../Records/Members/cc1e846e382e0f48d111.json) · [Attribution and licenses](../../../Attribution%20and%20conversion.md)
+
+Check current availability, security, capabilities, deprecation and actual runtime architecture before using an API. An imported page does not make a privileged API callable or establish compatibility with SMASH. [Engineering decision guides](../../../../../../09%20Physics%20and%20Networking/Studio%20Playbook/Engineering%20and%20Physics/INDEX.md) explain the implementation evidence required.

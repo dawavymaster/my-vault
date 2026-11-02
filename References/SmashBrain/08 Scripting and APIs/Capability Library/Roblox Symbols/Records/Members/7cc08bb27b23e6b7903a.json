@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/UITextSizeConstraint/properties/UITextSizeConstraint.MaxTextSize",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UITextSizeConstraint.yaml",
+  "source_sha256": "285c13a63e9783d8230debe1828d9c2fa9b3a70d9c39d986a899c2cdeeb5354a",
+  "member_sha256": "f9dd9896076847c6b155a4624e35baf1da6186fb8d108a8418e7ede8eeda0ebf",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UITextSizeConstraint.MaxTextSize",
+      "summary": "The largest size in pixels the font is allowed to be.\n",
+      "description": "This property indicates the largest size in pixels the font is allowed to\nbe. It defaults to 1000 pixels and must be set larger than or equal to the\n`Class.UITextSizeConstraint.MinTextSize|MinTextSize` property.\n\nIf the affected `Class.GuiObject` has its\n`Class.TextLabel.TextScaled|TextScaled` property set to true the text size\nconstrained by this property will scale dynamically with the container's\nsize. It will scale upwards with the GuiObject's size until the max size\nis reached, at which point it will stay constant if the UI element\ncontinues to grow.\n",
+      "code_samples": [],
+      "type": "int",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "UIConstraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

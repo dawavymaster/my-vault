@@ -1,0 +1,52 @@
+{
+  "symbol_id": "classes/TextBox/events/TextBox.FocusLost",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextBox.yaml",
+  "source_sha256": "e6397a7a79a5c19b410e14132381523c7414d30522977899c982816ad457e842",
+  "member_sha256": "6e26fc5b4470f4a62b934f69d23e30be1b7aa3c08dfa0fd341ad0ec396b4eab4",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "TextBox.FocusLost",
+      "summary": "Fires when the `TextBox` loses its focus.\n",
+      "description": "This event fires when the `TextBox` loses its focus, typically when a\nplayer clicks/taps outside of it or presses <kbd>Enter</kbd>. Also fires\nif `TextBox` focus release is forced through\n`Class.TextBox:ReleaseFocus()|ReleaseFocus()`.\n\nThis event can be used alongside `Class.TextBox.FocusLost|FocusLost` to\ntrack when a `TextBox` both gains and loses focus.\n",
+      "code_samples": [
+        "TextBox-Focus",
+        "TextBox-FocusLost",
+        "TextBox-FocusLost1"
+      ],
+      "parameters": [
+        {
+          "name": "enterPressed",
+          "type": "boolean",
+          "default": null,
+          "summary": "A boolean indicating whether the client pressed <kbd>Enter</kbd> to\nlose focus (`true`) or not (`false`).\n"
+        },
+        {
+          "name": "inputThatCausedFocusLoss",
+          "type": "InputObject",
+          "default": null,
+          "summary": "An `Class.InputObject` instance indicating the type of input that\ncaused the `TextBox` to lose focus.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

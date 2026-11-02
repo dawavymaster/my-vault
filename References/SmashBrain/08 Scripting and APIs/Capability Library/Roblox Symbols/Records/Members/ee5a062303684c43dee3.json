@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/BasePart/properties/BasePart.CurrentPhysicalProperties",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BasePart.yaml",
+  "source_sha256": "f5d0f480c5d10d86fd1a197ce1594cc54e5f6308679975e1a28235704c4f4e1e",
+  "member_sha256": "b7cca19df1d61dae17100404998d7fdcd99195002b16da2a4a48ebe0477613f4",
+  "source_ordinals": [
+    26
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BasePart.CurrentPhysicalProperties",
+      "summary": "Indicates the current physical properties of the part.\n",
+      "description": "`CurrentPhysicalProperties` indicates the current physical properties of\nthe part. You can set custom values for the physical properties per part,\n[custom material](../../../parts/materials.md), and material override. The\nRoblox engine prioritizes more granular definitions when determining the\neffective physical properties of a part. The values in the following list\nare in order from highest to lowest priority:\n\n- Custom physical properties of the part\n- Custom physical properties of the part's custom material\n- Custom physical properties of the material override of the part's\n  material\n- Default physical properties of the part's material\n",
+      "code_samples": [],
+      "type": "PhysicalProperties",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Part",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,54 @@
+{
+  "symbol_id": "classes/AssetService/methods/AssetService:CreateDecalAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AssetService.yaml",
+  "source_sha256": "44605093ec1bbabbb7eecf9ffe139040bf3e4a77011fd78fe989f16e2b93c2c1",
+  "member_sha256": "6883230c0602bc8e1978cc73ab5f84a841b28fc3721567468ce2779d9c6c4af1",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AssetService:CreateDecalAsync",
+      "summary": "Creates a new `Class.Decal` object using the provided\n`Class.EditableImage` content maps.\n",
+      "description": "Creates a new `Class.Decal` object using the provided color and physically\nbased rendering (PBR) content maps. Each supported key sets the\ncorresponding `Class.Decal` content property. All maps are optional\nindividually, but at least one must be provided; a color texture is not\nrequired.\n\nUse `Datatype.Content.fromObject()` to wrap a `Class.EditableImage` for\neach map. Asset IDs, URI-based content, and `Datatype.Content.none` are\nnot accepted. To use an image asset, first load it with\n`Class.AssetService:CreateEditableImageAsync()`, then wrap the returned\n`Class.EditableImage` with `Datatype.Content.fromObject()`.\n\nOmitted maps remain unset. All other `Class.Decal` properties retain their\ndefault values, and the returned decal has no parent. Set its\n`Class.Decal.Face|Face` and parent it to a `Class.BasePart` to display it\non the desired face.\n\nUnrecognized keys are ignored with a warning. The method raises an error\nif no supported maps are provided, or if any supported key has a value\nthat is not `Datatype.Content` containing a `Class.EditableImage`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "content",
+          "type": "Dictionary",
+          "default": null,
+          "summary": "Dictionary containing one or more of the following key-value pairs.\nEach value must be a `Datatype.Content` object containing a\n`Class.EditableImage`:\n\n- `TextureContent` — The decal's color texture.\n- `NormalMapContent` — The decal's normal map.\n- `MetalnessMapContent` — The decal's metalness map.\n- `RoughnessMapContent` — The decal's roughness map.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Decal",
+          "summary": "A new `Class.Decal` instance with the given maps from the `content`\nparameter.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

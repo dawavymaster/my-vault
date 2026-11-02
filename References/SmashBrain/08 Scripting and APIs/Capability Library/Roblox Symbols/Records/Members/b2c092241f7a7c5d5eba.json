@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/AudioChannelMixer/properties/AudioChannelMixer.Layout",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioChannelMixer.yaml",
+  "source_sha256": "57dbf0ab561868aef36d837626e5c2a99b8c09dbdc9955ace2f3b7f1b224ae7e",
+  "member_sha256": "18d4a3e78957e95d307fb6d3577f769139bfdfbd8e45643754c066d25f585f46",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AudioChannelMixer.Layout",
+      "summary": "Controls the output channel layout to be mixed to.\n",
+      "description": "Controls the output channel layout to be mixed to. The **Input** pin of\n`Class.AudioChannelMixer` is always forwarded \"as-is\" to **Output**, but\ndepending on the value of `Layout`:\n\n- For `Enum.AudioChannelLayout.Mono|Mono`, the **Center** pin consumes\n  audio streams.\n- For `Enum.AudioChannelLayout.Stereo|Stereo`, the **Left** and **Right**\n  pins consume audio streams.\n- For `Enum.AudioChannelLayout.Quad|Quad`, the **Left**, **Right**,\n  **BackLeft**, and **BackRight** pins consume audio streams.\n- `Enum.AudioChannelLayout.Surround_5|Surround_5` is the same as `Quad`,\n  plus **Center** consumes an audio stream.\n- `Enum.AudioChannelLayout.Surround_5_1|Surround_5_1` is the same as\n  `Surround_5`, plus **Sub** consumes an audio stream.\n- `Enum.AudioChannelLayout.Surround_7_1|Surround_7_1` is the same as\n  `Surround_5_1`, plus **SurroundLeft** and **SurroundRight** consume\n  audio streams.\n- For `Enum.AudioChannelLayout.Surround_7_1_4|Surround_7_1_4`, all\n  secondary input pins consume audio streams.\n",
+      "code_samples": [],
+      "type": "AudioChannelLayout",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

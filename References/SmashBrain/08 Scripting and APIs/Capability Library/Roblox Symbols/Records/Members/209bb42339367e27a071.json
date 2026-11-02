@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Players/methods/Players:players",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Players.yaml",
+  "source_sha256": "c7a3719b9687885cd322b592f941378d666b7dac7e6ffa475567b60820526362",
+  "member_sha256": "671f9d07c50b111b0761b457423d69a852cc33ab6ffeed0913129133e440638b",
+  "source_ordinals": [
+    23
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Players:players",
+      "summary": "Returns a list of players in an experience.\n",
+      "description": "This function was once used to return a list of players in an experience,\nbut has since been deprecated in favor of `Class.Players:GetPlayers()`\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "List<Player>",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This item has been superseded by `Class.Players:GetPlayers()` which should\nbe used in all new work.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

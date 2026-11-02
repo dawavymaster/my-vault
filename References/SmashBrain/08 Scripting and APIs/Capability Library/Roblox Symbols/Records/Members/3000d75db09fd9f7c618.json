@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Humanoid/methods/Humanoid:GetAccessories",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "0a3e2eb494aa4a7e30b10dae3192977a9e2455739669bff70a58aa0bef0dbbf6",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Humanoid:GetAccessories",
+      "summary": "Returns an array of `Class.Accessory` objects that the humanoid's parent\nis currently wearing.\n",
+      "description": "This method returns an array of `Class.Accessory` objects that the\nhumanoid's parent is currently wearing. All such `Class.Accessory` objects\nwill be included, regardless of whether they're attached or not.\n\nIf the `Class.Humanoid` has no `Class.Accessory` objects, an empty array\nwill be returned.\n\nSee also `Class.Humanoid:AddAccessory()` to attach an `Class.Accessory` to\na humanoid's parent.\n",
+      "code_samples": [
+        "remove-accessories-after-loading"
+      ],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "An array of `Class.Accessory` objects that are parented to the\nhumanoid's parent.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

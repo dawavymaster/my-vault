@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/VideoFrame/properties/VideoFrame.RollOffMode",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VideoFrame.yaml",
+  "source_sha256": "0a1984d9b1148bddea21705f52789d59eeadbc381d9bb29b2f1b4486bd751c67",
+  "member_sha256": "3ebcbc76c8fde92ede8d224ecc585ad9b2e0f9ccc0a79658126cd4f30a4c9718",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "VideoFrame.RollOffMode",
+      "summary": "Controls how the video's audio volume attenuates with distance.\n",
+      "description": "Controls how the volume of the `Class.VideoFrame`'s audio attenuates\n(fades out) as the distance between the listener and the video's part\nchanges. Defaults to `Enum.RollOffMode.Inverse`.\n\nThis property only affects playback when the `Class.VideoFrame` is 3D, as\ndescribed in the class's \"2D and 3D Sound\" section; it has no effect on a\nglobal `Class.VideoFrame`. For details on the different modes, see\n`Enum.RollOffMode`.\n",
+      "code_samples": [],
+      "type": "RollOffMode",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Video",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio",
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

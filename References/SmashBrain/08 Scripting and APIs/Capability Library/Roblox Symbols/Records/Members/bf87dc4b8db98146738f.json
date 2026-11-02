@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/AudioReverb/properties/AudioReverb.ReferenceFrequency",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioReverb.yaml",
+  "source_sha256": "69038b3e1d2357c739ea085ac57c7300a1c268da30ecb70c097d5da46c76e5f9",
+  "member_sha256": "eb57c22bec3b89f557ddb305ca6d5a29ed0edcffc98c4e36b4dd29cf86d11d6b",
+  "source_ordinals": [
+    11
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AudioReverb.ReferenceFrequency",
+      "summary": "Frequency that separates low frequency decay speeds from high frequency\ndecay speeds.\n",
+      "description": "Frequency, in hertz, that separates low frequency decay speeds from high\nfrequency decay speeds. This is used by\n`Class.AudioReverb.DecayRatio|DecayRatio` to determine whether low or high\nfrequencies decay faster. Ranges from 20 to 20,000.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

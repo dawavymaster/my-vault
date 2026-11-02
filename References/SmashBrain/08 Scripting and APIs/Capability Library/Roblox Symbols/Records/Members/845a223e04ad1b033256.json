@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Animator/properties/Animator.PreferLodEnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Animator.yaml",
+  "source_sha256": "50007c07a12924dde194fcb57afdf95db1fab19d414b32b1e4c14338dfe6e46b",
+  "member_sha256": "904b6ebc4d3e4a2c33ccd75c74a02dce53f73a8d353547d4f2e29798a661cd40",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Animator.PreferLodEnabled",
+      "summary": "Controls whether animation LOD throttling is allowed for this\n`Class.Animator`. When set to `false`, animations always evaluate at full\nfidelity.\n",
+      "description": "When `true` (the default), the engine may reduce animation evaluation\nfrequency for remotely-simulated characters based on distance, screen\ncoverage, and frame budget. When set to `false`, LOD-based throttling is\ndisabled and this `Class.Animator` always evaluates at full fidelity.\n\nSetting this to `false` is useful for important NPCs or characters that\nmust always animate smoothly regardless of distance. However, disabling\nLOD for many animators simultaneously can impact performance.\n\nNote that this property only controls per-animator LOD throttling. The\nworkspace-level `Class.Workspace.ClientAnimatorThrottlingMode` setting can\nindependently disable or enable throttling for all animators.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Animation"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

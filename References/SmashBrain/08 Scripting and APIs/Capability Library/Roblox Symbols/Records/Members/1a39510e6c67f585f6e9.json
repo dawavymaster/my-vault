@@ -1,0 +1,58 @@
+{
+  "symbol_id": "classes/TeleportService/methods/TeleportService:SetTeleportSetting",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TeleportService.yaml",
+  "source_sha256": "fdacac99effcc96d2b524aa9a7773827b4bdc64caa3255dcfd380d004f44eb97",
+  "member_sha256": "0d115cd29d752fba905d0ce154eda3be7861128053691ca4e7bbabca19f2addb",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "TeleportService:SetTeleportSetting",
+      "summary": "Stores a value under a given key that persists across all teleportations\nin the same game.\n",
+      "description": "This function stores a value under a given key that persists across all\nteleportations in the same game.\n\nThis method is intended for use on the client only and should not be used\non the server.\n\nThe stored value can later be retrieved using\n`Class.TeleportService:GetTeleportSetting()`. This will work in the\ncurrent place and any subsequent places the `Class.Players.LocalPlayer`\nteleports to, provided they are in the same game.\n\nFor example, in a game that allowed crouching you could save whether the\nuser is currently crouching prior to teleporting as a teleport setting:\n\n```lua\nlocal TeleportService = game:GetService(\"TeleportService\")\n\nlocal isCrouching = false\nTeleportService:SetTeleportSetting(\"isCrouching\", isCrouching)\n```\n\nThe stored value may only contain value types. It cannot contain\n`Class.Instance|Instances` or other types that reference engine state, as\nthese cannot safely cross the boundary between servers.\n\nAllowed values:\n\n- Primitives: a `bool`, a `number`, or a `string`\n- Value types such as `Datatype.Vector3`, `Datatype.CFrame`,\n  `Datatype.Color3`, `Datatype.UDim2`, `Datatype.NumberSequence`,\n  `Datatype.ColorSequence`, `Enum` items, and similar\n- A table without mixed keys (all strings or all integers) containing only\n  the allowed types above\n\nNot allowed (these will be removed before the teleport completes):\n\n- `Class.Instance` and instance references\n- `Datatype.RBXScriptConnection|Connections`, `Datatype.RBXScriptSignal`,\n  and functions\n- `SharedTable`\n- Types that reference engine or `Class.DataModel` state, such as\n  `Class.InputObject`, `Datatype.RaycastParams`, and\n  `Datatype.RaycastResult`\n\nIf a stored setting contains a disallowed type, that value is removed and\nan error is written to the developer console. Convert instance references\nto plain values (for example, a numeric ID or a string path).\n\nIf data is already stored under the given key, the previous value will be\noverwritten by the new value.\n\n#### Differences from GlobalDataStores\n\nAlthough they share some similarities, there are some key differences\nbetween teleport settings and datastores:\n\n- `Class.GlobalDataStore:SetAsync()` stores the data on Roblox servers\n  whereas SetTeleportSetting stores the data locally\n- Data stored in a `Class.GlobalDataStore` is preserved after the user\n  leaves the game universe whereas teleport settings are not\n- `Class.GlobalDataStore|GlobalDataStores` can only be accessed on the\n  server, whereas teleport settings can only be accessed on the client\n- `Class.GlobalDataStore|GlobalDataStores` have usage limits, whereas\n  teleport settings do not\n\nIn general teleport settings should be used to preserve client side\ninformation within a single play session across different places in a\ngame. `Class.GlobalDataStore|GlobalDataStores` should be used to save\nimportant player data that needs to be accessed across player sessions.\n\n#### Teleport settings and security\n\nAs teleport settings are stored locally, it is possible they can be\nmanipulated by malicious users. This risk can be mitigated by employing\nserver side validation.\n\n#### Studio Limitation\n\nNote that this service does not work during playtesting in Roblox Studio;\nto test aspects of your experience using it, you must publish the\nexperience and play it in the Roblox application.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "setting",
+          "type": "string",
+          "default": null,
+          "summary": "The key to store the _value_ under. This key can be used to retrieve\nthe value using `Class.TeleportService:GetTeleportSetting()`.\n"
+        },
+        {
+          "name": "value",
+          "type": "Variant",
+          "default": null,
+          "summary": "The value to store.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Teleport"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

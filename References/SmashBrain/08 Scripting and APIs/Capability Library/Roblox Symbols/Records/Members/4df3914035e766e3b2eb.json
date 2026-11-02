@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/BodyPosition/properties/BodyPosition.P",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BodyPosition.yaml",
+  "source_sha256": "84747b30a65a8b77746d3b590006eb81b3643651ed84dc9576eb05c095462a87",
+  "member_sha256": "cb38064511e0d0e46343878bd7eaca17ecf257d0ce4a8f784b2aa6ea956b7328",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BodyPosition.P",
+      "summary": "Determines how aggressive of a force is applied in reaching the goal\nposition.\n",
+      "description": "This property determines how much power is used while applying force in\norder to reach the goal `Class.BodyPosition.Position|Position`. The higher\nthis value, the more power will be used and the faster it will be used.\nThe force the `Class.BodyPosition` exerts increases as the difference\nbetween the assembly's current position and the goal position increases.\nThis property is multiplied to this force to either amplify or diminish\nit.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Goals",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "Deprecated"
+    ],
+    "deprecation_message": "This object is deprecated and should not be used for new work. Use\n`Class.AlignPosition` instead, and see the\n[legacy conversion notes](../../../physics/mover-constraints.md#legacy-mover-conversion).\n",
+    "inherits": [
+      "BodyMover"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

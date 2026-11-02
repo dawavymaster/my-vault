@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/StarterPlayer/properties/StarterPlayer.NameDisplayDistance",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/StarterPlayer.yaml",
+  "source_sha256": "cf10175de35b815f3db69b18618dadc40e24d5ee8c4c7880dc7d6d06c043273a",
+  "member_sha256": "83a149ba0b966b3752a073a46f939131954aba77e67f75ec6274c0d0cdf11a3e",
+  "source_ordinals": [
+    25
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "StarterPlayer.NameDisplayDistance",
+      "summary": "Sets the distance at which this player will see other `Class.Humanoid`\nnames.\n",
+      "description": "Sets the distance at which this player will see other `Class.Humanoid`\nnames. If set to `0`, names are hidden. This property is set to `100`\nstuds by default.\n\nTo change the display distance for a player once they join the game, you\ncan set the `Class.Player.NameDisplayDistance` property.\n\nIf a `Class.Humanoid` name is visible, you can set the display type using\n`Class.Humanoid.DisplayDistanceType`.\n",
+      "code_samples": [
+        "hiding-player-health-and-names"
+      ],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

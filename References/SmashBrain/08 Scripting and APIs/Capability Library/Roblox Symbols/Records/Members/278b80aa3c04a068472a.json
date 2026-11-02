@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/CollectionService/events/CollectionService.TagAdded",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/CollectionService.yaml",
+  "source_sha256": "8525cc659c47d3365a705a7924698befbc3f52488ce84185c73b601a3c5e86a3",
+  "member_sha256": "f60fac6f223edd857cb5e3683aaacc23e6e8dfee7aeaa45299c615b77356ba12",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "CollectionService.TagAdded",
+      "summary": "Fires when a tag is added to an instance and the added tag is the only\noccurrence of that tag in the place.\n",
+      "description": "This event fires when a tag transitions from being unused to being in use\n— specifically, when a tag is applied to an instance inside the\n`Class.DataModel` and no other instance in the `Class.DataModel`\npreviously had that tag. The event passes the tag name as its parameter.\n\n`TagAdded` fires once per tag lifetime, not once per instance. To detect\nevery individual instance that receives a particular tag, use\n`Class.CollectionService:GetInstanceAddedSignal()|GetInstanceAddedSignal()`\ninstead.\n\nThe event fires asynchronously (deferred to the next resumption point),\nnot synchronously inside the `Class.CollectionService:AddTag()|AddTag()`\ncall that triggered it.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "tag",
+          "type": "string",
+          "default": null,
+          "summary": "The name of the tag that entered use.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

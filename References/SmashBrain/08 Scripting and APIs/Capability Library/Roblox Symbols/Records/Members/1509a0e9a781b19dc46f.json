@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/Mouse/properties/Mouse.TargetFilter",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Mouse.yaml",
+  "source_sha256": "2dfbc823e52dd6c65f1c81a3051eaef895627098ad45d971ddd6f081210c1da4",
+  "member_sha256": "b634b6f0508c18d4f69003a0f87416a7ed0af5ced82016039d94b7818b4b60cc",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Mouse.TargetFilter",
+      "summary": "Determines an object (and its descendants) to be ignored when determining\n`Class.Mouse.Hit` and `Class.Mouse.Target`.\n",
+      "description": "This property determines an object to be ignored by the mouse when\ncalculating `Class.Mouse.Hit` and `Class.Mouse.Target`. The descendants of\nthe object are also ignored, so it is possible to ignore multiple objects\nso long as they are a descendant of the object to which this property is\nset. This property is useful when filtering models containing special\neffects or decorations that should not affect `Class.Mouse.Hit` or\n`Class.Mouse.Target`.\n\nThis property can be set to any `Class.Instance` or `nil`, for example:\n\n```lua\nlocal Players = game:GetService(\"Players\")\nlocal Workspace = game:GetService(\"Workspace\")\n\nlocal player = Players.LocalPlayer\nlocal mouse = player:GetMouse()\nmouse.TargetFilter = Workspace.Model\n```\n\nNote that the `Class.Player.Character|Character` of the\n`Class.Players.LocalPlayer` is ignored by the mouse automatically.\n",
+      "code_samples": [],
+      "type": "Instance",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

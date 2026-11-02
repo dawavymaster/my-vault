@@ -1,0 +1,47 @@
+{
+  "results": [
+    {
+      "view": "Front",
+      "reference_pixels": 52375,
+      "candidate_pixels": 52375,
+      "intersection": 52375,
+      "union": 52375,
+      "iou": 1.0
+    },
+    {
+      "view": "Side",
+      "reference_pixels": 28914,
+      "candidate_pixels": 13839,
+      "intersection": 13839,
+      "union": 28914,
+      "iou": 0.4786262710105831
+    },
+    {
+      "view": "ThreeQuarter",
+      "reference_pixels": 71451,
+      "candidate_pixels": 49690,
+      "intersection": 49690,
+      "union": 71451,
+      "iou": 0.695441631327763
+    }
+  ],
+  "tests": [
+    {
+      "name": "front masks identical despite depth error",
+      "passed": true
+    },
+    {
+      "name": "side shows major difference",
+      "passed": true
+    },
+    {
+      "name": "three-quarter detects difference",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "visual_review": "comparison sheet visually inspected: front identical; side and oblique expose shallow head",
+  "interpretation": "Synthetic counterexample only; IoU is not an artistic acceptance score.",
+  "reviewed_utc": "2026-10-25T10:22:29.445302+00:00",
+  "reviewer": "/root"
+}

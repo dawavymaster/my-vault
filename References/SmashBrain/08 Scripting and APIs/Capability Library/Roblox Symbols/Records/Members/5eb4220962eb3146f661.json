@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Decal/properties/Decal.UVOffset",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Decal.yaml",
+  "source_sha256": "5a931ba7e9613256f6422df3e36e6de5643f7a13ac3312fa6a70a84b32c0f3aa",
+  "member_sha256": "63d065acdbf99cee3c01c85982e01c27ffaae6c4162ec798243a4070474c5e8f",
+  "source_ordinals": [
+    18
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Decal.UVOffset",
+      "summary": "Shifts the UV coordinates by adding an offset before texture mapping.\n",
+      "description": "This property controls the UV coordinate translation. The\n`Datatype.Vector2.X|X` value (**U**&nbsp;offset) and\n`Datatype.Vector2.Y|Y` value (**V**&nbsp;offset) are added to every\ncorresponding UV coordinate during texture mapping.\n",
+      "code_samples": [],
+      "type": "Vector2",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "FaceInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

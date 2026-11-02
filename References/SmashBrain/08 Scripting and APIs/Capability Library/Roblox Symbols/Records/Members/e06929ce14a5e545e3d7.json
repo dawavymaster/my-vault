@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/Message/properties/Message.Text",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Message.yaml",
+  "source_sha256": "6ac5e71536ae49594782860fc21239dd000e3e5da3d3243e0eb71e231517a1a9",
+  "member_sha256": "dc0eaf5eba87428aebcd910f16a7b314e9b9b24771c5e83f8dcc4251d97075a1",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Message.Text",
+      "summary": "Sets the text of a `Class.Message` or `Class.Hint`.\n",
+      "description": "Sets the text of a `Class.Message` or `Class.Hint`.\n\nA `Class.Message` will be invisible if its `Class.Message.Text` property\nis blank, however the black bar of a `Class.Hint` will remain visible.\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [],
+      "deprecation_message": "`Class.Message|Messages` and `Class.Hint|Hints` have been deprecated;\n`Class.TextLabel|TextLabels` should be used instead in new work.\n",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "Deprecated"
+    ],
+    "deprecation_message": "With the introduction of Roblox's GUI features hints have been deprecated and\n`Class.TextLabel|TextLabels` should be used instead for new work. The\n`Class.TextLabel` object offers a wide range of features for displaying and\ncustomizing text that messages do not.\n",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

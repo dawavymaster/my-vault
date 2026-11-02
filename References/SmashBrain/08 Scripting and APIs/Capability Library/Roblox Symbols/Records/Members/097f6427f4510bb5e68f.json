@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/TextBox/properties/TextBox.OpenTypeFeaturesError",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextBox.yaml",
+  "source_sha256": "e6397a7a79a5c19b410e14132381523c7414d30522977899c982816ad457e842",
+  "member_sha256": "d2f2a28964ee63436f7d3fb341099b696a0a8b708a8f8d73b0fa464a1b9bedd1",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextBox.OpenTypeFeaturesError",
+      "summary": "Read-only property that describes why the `Class.TextBox.OpenTypeFeatures`\nstring could not be applied.\n",
+      "description": "Read-only error, if any, from parsing and applying\n`Class.TextBox.OpenTypeFeatures|OpenTypeFeatures`. Defaults to an empty\nstring when the requested features applied successfully.\n\nAn error is produced when:\n\n- The feature string is malformed and cannot be parsed.\n- A requested feature is not in the supported set.\n- A bracketed range syntax is used (partial feature enabling is not\n  supported).\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Text",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

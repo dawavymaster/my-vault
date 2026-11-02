@@ -1,0 +1,58 @@
+{
+  "symbol_id": "classes/Chat/events/Chat.Chatted",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Chat.yaml",
+  "source_sha256": "70b615fb1893329c848d77a859dd7c597e713ec9df67fc335f9fd28c81ef72b9",
+  "member_sha256": "8ac2e439db250139dd4f0781f66d8b43e4316da491ba738f37546452d5955d6a",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Chat.Chatted",
+      "summary": "Fires when `Class.Chat:Chat()` is called.\n",
+      "description": "Fires when `Class.Chat:Chat()` is called. The event passes the part or\ncharacter the message is associated with, the message string, and the\n`Enum.ChatColor`. When fired on the server, the event replicates to all\nconnected clients. The default `BubbleChat` `Class.LocalScript` listens\nfor this event and displays a chat bubble above the specified part or\ncharacter.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "part",
+          "type": "Instance",
+          "default": null,
+          "summary": ""
+        },
+        {
+          "name": "message",
+          "type": "string",
+          "default": null,
+          "summary": ""
+        },
+        {
+          "name": "color",
+          "type": "ChatColor",
+          "default": null,
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "This class is deprecated. Use `Class.TextChatService` instead.\n",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

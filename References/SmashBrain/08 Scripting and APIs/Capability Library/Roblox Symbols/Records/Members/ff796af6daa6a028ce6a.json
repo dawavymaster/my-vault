@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/BodyVelocity/properties/BodyVelocity.P",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BodyVelocity.yaml",
+  "source_sha256": "6e85ae0bff626a8f17fd33bb1339ce301c3f14c50a68cbb6a299e99c38708b42",
+  "member_sha256": "792dd4c7a9f709c6110998290034bd893cbc06815712d81b7e8b7a3866d02f39",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BodyVelocity.P",
+      "summary": "Determines how aggressive of a force is applied in reaching the goal\nvelocity.\n",
+      "description": "This property determines how much power is used while applying force in\norder to reach the goal `Class.BodyVelocity.Velocity|Velocity`. The higher\nthis value, the more power will be used and the faster it will be used.\nThe force the `Class.BodyVelocity` exerts increases as the difference\nbetween the assembly's current velocity and the goal velocity increases.\nThis property is multiplied to this force to either amplify or diminish\nit.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Goals",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "Deprecated"
+    ],
+    "deprecation_message": "This object is deprecated and should not be used for new work. Use\n`Class.LinearVelocity` instead, and see the\n[legacy conversion notes](../../../physics/mover-constraints.md#legacy-mover-conversion).\n",
+    "inherits": [
+      "BodyMover"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

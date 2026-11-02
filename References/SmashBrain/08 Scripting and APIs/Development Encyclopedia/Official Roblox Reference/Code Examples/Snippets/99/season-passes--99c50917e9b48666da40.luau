@@ -1,0 +1,5 @@
+startUtc = DateTime.fromUniversalTime(2024, 10, 01, 17, 0, 0),
+endUtc = DateTime.fromUniversalTime(2025, 2, 28, 17, 0, 0),
+title = "Season 1",
+description = "Into Space City",
+seasonId = "season1",

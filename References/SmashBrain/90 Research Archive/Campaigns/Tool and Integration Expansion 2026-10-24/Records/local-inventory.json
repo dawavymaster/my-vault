@@ -1,0 +1,134 @@
+{
+  "observed_utc": "2026-10-25T06:10:53.546927+00:00",
+  "scope": "Selected local metadata only. No secrets, arguments, environment values, credentials or account data exported. Configuration is not reachability proof.",
+  "configurations": [
+    {
+      "path": "C:\\Users\\hayks\\.codex\\config.toml",
+      "servers": [
+        {
+          "name": "node_repl",
+          "transport": "stdio",
+          "command_basename": "node_repl.exe",
+          "hostname": null,
+          "enabled": "not-explicit"
+        },
+        {
+          "name": "roblox_studio",
+          "transport": "stdio",
+          "command_basename": "cmd.exe",
+          "hostname": null,
+          "enabled": true
+        },
+        {
+          "name": "Roblox_Studio",
+          "transport": "stdio",
+          "command_basename": "cmd.exe",
+          "hostname": null,
+          "enabled": "not-explicit"
+        },
+        {
+          "name": "blender",
+          "transport": "stdio",
+          "command_basename": "uvx",
+          "hostname": null,
+          "enabled": "not-explicit"
+        },
+        {
+          "name": "obsidian",
+          "transport": "stdio",
+          "command_basename": "node.exe",
+          "hostname": null,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "path": "C:\\Users\\hayks\\.claude.json",
+      "servers": [
+        {
+          "name": "robloxstudio",
+          "transport": "stdio",
+          "command_basename": "npx.cmd",
+          "hostname": null,
+          "enabled": "not-explicit"
+        },
+        {
+          "name": "blender",
+          "transport": "stdio",
+          "command_basename": "uvx.exe",
+          "hostname": null,
+          "enabled": "not-explicit"
+        }
+      ],
+      "matching_project_servers": [
+        {
+          "project": "C:/Users/hayks/OneDrive/Documents/RobloxGames",
+          "servers": []
+        }
+      ]
+    }
+  ],
+  "executables": {
+    "rojo": "C:\\Users\\hayks\\.rokit\\bin\\rojo.EXE",
+    "rokit": "C:\\Users\\hayks\\.rokit\\bin\\rokit.EXE",
+    "stylua": "C:\\Users\\hayks\\.rokit\\bin\\stylua.EXE",
+    "selene": "C:\\Users\\hayks\\.rokit\\bin\\selene.EXE",
+    "lune": null,
+    "wally": null,
+    "pesde": null,
+    "luau": null,
+    "luau-analyze": null,
+    "git": "C:\\Program Files\\Git\\cmd\\git.EXE",
+    "node": "C:\\Program Files\\nodejs\\node.EXE",
+    "uv": "C:\\Users\\hayks\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\uv.EXE",
+    "python": "C:\\Users\\hayks\\AppData\\Local\\Programs\\Python\\Python312\\python.EXE",
+    "claude": "C:\\Users\\hayks\\.local\\bin\\claude.EXE",
+    "codex": "C:\\Users\\hayks\\AppData\\Local\\OpenAI\\Codex\\bin\\8925276705115dea\\codex.EXE",
+    "ffmpeg": null,
+    "obs64": null,
+    "krita": null,
+    "audacity": null
+  },
+  "rokit_pins": {
+    "rojo": "rojo-rbx/rojo@7.7.1",
+    "selene": "Kampfkarren/selene@0.32.0",
+    "StyLua": "JohnnyMorganz/StyLua@2.5.2"
+  },
+  "claude_plugins": [
+    {
+      "name": "ponytail@ponytail",
+      "version": "4.10.3",
+      "scope": "user"
+    },
+    {
+      "name": "roblox-dev@roblox-dev",
+      "version": "0.1.0",
+      "scope": "user"
+    },
+    {
+      "name": "roblox-studio@skills",
+      "version": "b1251cc3aaf6",
+      "scope": "user"
+    },
+    {
+      "name": "superpowers@claude-plugins-official",
+      "version": "7.0.0",
+      "scope": "user"
+    },
+    {
+      "name": "figma@claude-plugins-official",
+      "version": "2.2.157",
+      "scope": "user"
+    }
+  ],
+  "known_bundled_paths": {
+    "Blender": {
+      "path": "C:\\Program Files\\Blender Foundation\\Blender 4.4\\blender.exe",
+      "exists": true
+    },
+    "FFmpeg": {
+      "path": "C:\\Users\\hayks\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\imageio_ffmpeg\\binaries\\ffmpeg-win-x86_64-v7.1.exe",
+      "exists": true
+    }
+  }
+}

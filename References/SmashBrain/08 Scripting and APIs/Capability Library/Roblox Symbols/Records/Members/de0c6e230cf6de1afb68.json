@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/BasePart/properties/BasePart.Locked",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BasePart.yaml",
+  "source_sha256": "f5d0f480c5d10d86fd1a197ce1594cc54e5f6308679975e1a28235704c4f4e1e",
+  "member_sha256": "389f231db94994b84c1c4a807ec607ce5b2611b850f2d044823e2420d7282d80",
+  "source_ordinals": [
+    42
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BasePart.Locked",
+      "summary": "Determines whether a part is selectable in Studio.\n",
+      "description": "The `Locked` property determines whether a part (or a `Class.Model` it is\ncontained within) may be selected in Studio by clicking on it. This\nproperty is most often enabled on parts within environment models that\naren't being edited at the moment.\n",
+      "code_samples": [
+        "Recursive-Unlock"
+      ],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,63 @@
+{
+  "symbol_id": "classes/EditableMesh/methods/EditableMesh:AddTriangle",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/EditableMesh.yaml",
+  "source_sha256": "651ee351f71685090ff2cd1583c46a71bf7e7dc20bef423a7b9e349ff05b5576",
+  "member_sha256": "a7d3c9286e541a6a26386f66f06d19414b8a1e6bdcb981d0b22c1b2c04c57f72",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "EditableMesh:AddTriangle",
+      "summary": "Adds a new triangle to the mesh and returns a face ID.\n",
+      "description": "Adds a new triangle to the mesh and returns a stable face ID. This is\nequivalent to passing an array of 3 vertex IDs to\n`Class.EditableMesh:AddFace()|AddFace()`, but is slightly more performant\nas it avoids constructing an array for each call.\n\nSee `Class.EditableMesh:AddFace()|AddFace()` for information on how all\nfaces are added, including those added by\n`Class.EditableMesh:AddTriangle()|AddTriangle()`. This includes details\nrelated to automatic attribute assignment, overriding attributes, and\nmore.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "vertexId0",
+          "type": "int64",
+          "default": null,
+          "summary": "ID of the first vertex of the triangle.\n"
+        },
+        {
+          "name": "vertexId1",
+          "type": "int64",
+          "default": null,
+          "summary": "ID of the second vertex of the triangle.\n"
+        },
+        {
+          "name": "vertexId2",
+          "type": "int64",
+          "default": null,
+          "summary": "ID of the third vertex of the triangle.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "int64",
+          "summary": "Stable face ID of the new face.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,60 @@
+{
+  "symbol_id": "classes/VRService/methods/VRService:RequestNavigation",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VRService.yaml",
+  "source_sha256": "07629e92ba587e91f84d7d6aa6852bbd6077dc7d819c42ed5fd30ea1c396e948",
+  "member_sha256": "346974209a5317cf8462209cc0d46110541ac823a0a59413c82492853718920e",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "VRService:RequestNavigation",
+      "summary": "Requests navigation to the specified `Datatype.CFrame` using the specified\n`Enum.UserCFrame` as the origin for the visualizer parabola.\n",
+      "description": "This method requests navigation to the specified `Datatype.CFrame` using\nthe specified `Enum.UserCFrame` as the origin for the visualizer parabola.\nIt can be used to incorporate virtual reality (VR) into your game by\nproviding a means to visualize a navigation path from the user's VR device\nto a destination.\n\n`Class.VRService` has a similar event,\n`Class.VRService.NavigationRequested|NavigationRequested`, used to detect\nsuch requests. This can also be used alongside the several\n`Class.UserInputService` VR methods and events.\n\nThis method will only work when used in a `Class.LocalScript`.\n",
+      "code_samples": [
+        "VRService-RequestNavigation"
+      ],
+      "parameters": [
+        {
+          "name": "cframe",
+          "type": "CFrame",
+          "default": null,
+          "summary": "The specified `Datatype.CFrame` coordinates.\n"
+        },
+        {
+          "name": "inputUserCFrame",
+          "type": "UserCFrame",
+          "default": null,
+          "summary": "The VR device for which the navigation is requested.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/CapturesViewConfiguration/properties/CapturesViewConfiguration.Open",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/CapturesViewConfiguration.yaml",
+  "source_sha256": "b4f0b8ed35e8f4b5db332510627ec9665989a449860cd01e40995d2f102c0ab6",
+  "member_sha256": "40a723b6d0ebe0e0733c7e1d39036b030a9239fb93f4dbe221784ddec26ad998",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "CapturesViewConfiguration.Open",
+      "summary": "Determines whether the built-in captures view is currently open.\n",
+      "description": "When `true`, the built-in captures view is open and shown to the player;\nwhen `false`, the view is closed. Defaults to `false`.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI",
+        "Capture"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "BaseCoreGuiConfiguration"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

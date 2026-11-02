@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/RunService/methods/RunService:IsRunning",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/RunService.yaml",
+  "source_sha256": "b522390159a1a4f16b748fd5db7c7d0d14973256d08ab3e26a4134f3d6d54adb",
+  "member_sha256": "06a97d030fd69738b8259a1b194534cc3fc6c3b693b8c3c3c9dbde9103e9740c",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "RunService:IsRunning",
+      "summary": "Returns whether the experience is currently running.\n",
+      "description": "Returns whether the experience is currently running. `IsRunning()` will\nalways return the inverse of `Class.RunService:IsEdit()|IsEdit()` except\nwhen the simulation has been paused, in which case both methods will\nreturn `false`.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": "Whether the experience is currently running.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/Humanoid/methods/Humanoid:AddCustomStatus",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "912bc648227b85929a6d93c4f1a1f5f5a589558c08de37dcb09d6819eda9c081",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Humanoid:AddCustomStatus",
+      "summary": "Adds a custom status to the Humanoid.\n",
+      "description": "Adds a BoolValue to the Humanoid's _Status_ object, whose name is equal to\nthe string passed as the _status_ argument. If the status already exists,\na new BoolValue will not be created.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "status",
+          "type": "string",
+          "default": null,
+          "summary": "The custom status name to add to the Humanoid.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": "Whether the custom status was successfully added; returns false if it\nalready exists.\n"
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This item is deprecated, as it was a part of the unfinished RbxStatus\nlibrary which would have allowed you to add conditions to a Humanoid. Do\nnot use it for new work.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

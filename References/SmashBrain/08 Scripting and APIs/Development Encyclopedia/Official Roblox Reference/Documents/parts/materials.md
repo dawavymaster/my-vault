@@ -1,0 +1,1925 @@
+---
+title: Materials — Roblox reference
+tags:
+- roblox-reference
+- imported-source
+- creator-guide
+date: '2026-10-17'
+status: imported-official-documentation
+reviewed: false
+implementation: false
+upstream_commit: 70a0110fee0c0900103e545fcaee69a8bd2a942f
+upstream_path: parts/materials.md
+source: https://github.com/Roblox/creator-docs/blob/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/parts/materials.md
+license: CC-BY-4.0 prose; MIT code samples
+---
+
+# Materials
+
+> Official Roblox source snapshot — imported, not individually reviewed or runtime tested.
+> Attribution: Roblox and creator-docs contributors. Prose CC BY 4.0; sample code MIT. Adapted to Obsidian: YAML rendered, links rewritten, presentation components simplified; media stays upstream. Consult the pinned original for full formatting and update the snapshot before relying on changed platform behavior.
+
+[Pinned original](https://github.com/Roblox/creator-docs/blob/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/parts/materials.md) · [Attribution and licenses](../../Attribution%20and%20licenses.md)
+
+import BetaAlert from '../includes/beta-features/beta-alert.md'
+
+Roblox's materials are unlike materials on other platforms, in that their visual appearance **and** their [physical properties](#physical-properties) reflect those of materials in the real world. For example, concrete is heavier than plastic and sinks faster in water. When you set the material of a part or terrain, Roblox simulates its physical material properties to make this behavior just work.
+
+The Roblox Engine offers a range of [base materials](#base-materials) suitable to build many games, including various categories of metal, rock, and organic materials.
+
+You can also create your own [custom materials](#custom-materials) and apply them to parts or [terrain](terrain.md). Custom materials have an additional [adaptive materials](#adaptive-materials) behavior that lets you adapt any model to use your art style and custom materials, even if someone else created the model.
+
+## Apply materials
+
+You can quickly apply materials to [parts](index.md) through the [Material](#material-widget) widget. The [Material Manager](#material-manager) offers the same functionality and an additional "paint&nbsp;tool" application mode.
+
+### Material widget
+
+The **Material** widget is accessible from the **Home** or **Model** tab toolbars. Click‑holding over the small corner arrow on the button reveals a material picker. See [Parts](index.md#material) for more information.
+
+[Upstream media: Material widget](https://raw.githubusercontent.com/Roblox/creator-docs/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/assets/studio/general/Toolbar-Material-Picker.png)
+
+### Material Manager
+
+The **Material Manager** is accessible through **Window**&nbsp;⟩ **3D**&nbsp;⟩ **Material** or from the **Material** widget's picker popup. From the manager window, you can apply materials to [parts](index.md) through the following workflows.
+
+
+
+
+
+### Apply to Selected
+
+
+The default [Material](../reference/engine/enums/Material.md) property for new [Part](../reference/engine/classes/Part.md) instances is **Plastic**. To apply a different material to parts:
+
+1. In the 3D viewport or [Explorer](../studio/explorer.md), select one or more parts.
+2. In the **Material Manager** palette, hover your mouse over the desired material (you don't need to select it) and click the **Apply to Selected Parts** button.
+
+   [Upstream media: Apply to Selected Parts button indicated in Material Manager](https://raw.githubusercontent.com/Roblox/creator-docs/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/assets/studio/material-manager/Apply-To-Selected-Parts.png)
+
+
+
+
+
+### Paint Tool
+
+
+You can also use a material as a painting tool that applies to parts:
+
+1. In the **Material Manager**, select the material you want to apply.
+1. In the top-left corner, click the **Paint Parts With Selected Material** button to enable the material as a painting tool.
+
+   [Upstream media: Paint Parts With Selected Material button indicated in Material Manager](https://raw.githubusercontent.com/Roblox/creator-docs/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/assets/studio/material-manager/Paint-Parts-With-Selected-Material.png)
+
+1. In the 3D viewport, hover over and click the parts that you want to apply the material to.
+1. When you're done painting, click the button again to disable the tool.
+
+
+
+
+
+
+## Custom materials
+
+The [Material Manager](#material-manager) provides a user interface to interact with various aspects of [MaterialService](../reference/engine/classes/MaterialService.md), including creating new custom materials and applying them to parts and [terrain](terrain.md). Custom materials are represented by [MaterialVariant](../reference/engine/classes/MaterialVariant.md) instances within [MaterialService](../reference/engine/classes/MaterialService.md).
+
+[Upstream media: Explorer window showing two MaterialVariant instances within MaterialService](https://raw.githubusercontent.com/Roblox/creator-docs/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/assets/modeling/materials/Explorer-MaterialVariant-Instances.png)
+
+You can apply custom materials per-part or globally to both parts and terrain, and you can fine-tune how custom materials apply to faces of terrain with [TerrainDetail](../reference/engine/classes/TerrainDetail.md) instances.
+
+
+
+[MaterialVariant](../reference/engine/classes/MaterialVariant.md) and [SurfaceAppearance](../reference/engine/classes/SurfaceAppearance.md) instances both use [PBR](../art/modeling/surface-appearance.md) textures to customize the appearance of objects. The difference is that [MaterialVariant](../reference/engine/classes/MaterialVariant.md) is for customizing the appearance of reusable tileable material, whereas [SurfaceAppearance](../reference/engine/classes/SurfaceAppearance.md) is for customizing the visual appearance of a specific mesh with UV mapping. [MaterialVariant](../reference/engine/classes/MaterialVariant.md) instances also have [physical properties](#physical-properties) that [SurfaceAppearance](../reference/engine/classes/SurfaceAppearance.md) instances don't.
+
+
+
+### Create custom materials
+
+You can edit all properties of a custom material in the [Material Manager](#material-manager) or through the properties of a [MaterialVariant](../reference/engine/classes/MaterialVariant.md) instance. You can also generate custom materials through the prompt‑based [Material Generator](../studio/material-generator.md).
+
+To create a custom material in the [Material Manager](#material-manager):
+
+1. Click the **base material** from which your custom material will inherit [physical properties](#physical-properties). If you skip this step, the base material will be **Plastic**, but you can change it later.
+
+   [Upstream media: A Base material of Asphalt that](https://raw.githubusercontent.com/Roblox/creator-docs/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/assets/studio/material-manager/Base-Material-Selected.png)
+
+2. In the top-left corner, click **Create Material Variant**.
+
+   [Upstream media: Create Material Variant button indicated in Material Manager.](https://raw.githubusercontent.com/Roblox/creator-docs/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/assets/studio/material-manager/Create-Material-Variant.png)
+
+   A new variant appears in the palette with an icon in the bottom-right corner, indicating it's a custom material.
+
+   [Upstream media: New MaterialVariant tile in Material Manager with icon to indicate a custom material.](https://raw.githubusercontent.com/Roblox/creator-docs/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/assets/studio/material-manager/Custom-Material-Icon.png)
+
+3. In the inspector, rename your custom material to describe its purpose. You can change the name later, but if you do so **after** applying the material to parts, you'll need to re-apply it to those parts.
+4. For each **texture map** option such as **Color** or **Normal**, paste an asset&nbsp;ID or import a new texture from your computer. Square textures work best. If you don't specify an asset for a texture map, that texture remains blank.
+5. If desired, adjust the **Studs Per Tile** and **Pattern** values to change how the material looks.
+
+
+
+If necessary, you can delete a custom material from the [Material Manager](#material-manager) by selecting it and clicking the **Delete** button below its preview globe. Alternatively, you can delete its associated [MaterialVariant](../reference/engine/classes/MaterialVariant.md) instance within **MaterialService** of the [Explorer](../studio/explorer.md).
+
+
+
+### Apply custom materials
+
+For [parts](index.md), you can use a custom material just like any other material, applying it to selected parts through the [Material](#apply-materials) widget or the [Material Manager](#material-manager).&sup1;
+
+You can also apply the new material to a part by setting its **MaterialVariant** property in the [Properties](../studio/properties.md) window. In this case, Studio automatically sets its **Material** property to the base material you chose when creating the material.
+
+[Upstream media: Material and MaterialVariant properties set in the Properties window.](https://raw.githubusercontent.com/Roblox/creator-docs/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/assets/modeling/materials/Properties-Material-And-MaterialVariant.png)
+
+
+
+Note that if you rename a custom material **after** applying it to parts, those parts will not automatically use the custom material with the new name. This behavior allows for [Adaptive Materials](#adaptive-materials). If you want parts to continue using a custom material after you rename it, you'll need to re-apply the custom material.
+
+
+
+
+&sup1; Unlike on parts, you cannot **directly** apply custom materials to [terrain](terrain.md), although you can set a custom material as a [material override](#material-overrides) to an existing base material for all terrain using that material.
+
+
+### Material overrides
+
+You can set a custom material as a **material override** to make its base material serve as a reference to the custom material. When you do so, Studio will use the custom material for both the textures and [physical properties](#physical-properties) of any part or [terrain](terrain.md) that uses the custom material.
+
+
+
+Material overrides are the only way to apply custom materials to terrain. Note also that the materials for terrain are global per place, so you can't apply multiple variants of the same base material to the terrain in a single place.
+
+
+
+#### Set overrides
+
+To set a custom material as a material override in the [Material Manager](#material-manager):
+
+1. Click the custom material that you want to set as an override.
+1. In the inspector, scroll down to **Overrides** and enable **Set as Override**.
+
+   [Upstream media: .](https://raw.githubusercontent.com/Roblox/creator-docs/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/assets/studio/material-manager/Set-Override-Enabled.png)
+
+   The new override appears as a property of **MaterialService** in the [Properties](../studio/properties.md) window.
+
+   [Upstream media: ](https://raw.githubusercontent.com/Roblox/creator-docs/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/assets/modeling/materials/Properties-View-Override.png)
+
+#### Terrain details
+
+By default, applying a custom material to parts or as an override applies that custom material as tiles across each face. For terrain, you can optionally configure [TerrainDetail](../reference/engine/classes/TerrainDetail.md) instances to customize the **top**, **side**, and **bottom** of terrain voxels using that custom material.
+
+To customize the faces of terrain using a custom material:
+
+1. In the palette of the [Material Manager](#material-manager), click the custom material.
+1. In the inspector, confirm that its **Set as Override** toggle is enabled.
+
+   [Upstream media: ](https://raw.githubusercontent.com/Roblox/creator-docs/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/assets/studio/material-manager/Set-Override-Enabled.png)
+
+1. In the **Terrain Details** section, click **Create** for each face you want to customize.
+
+   [Upstream media: ](https://raw.githubusercontent.com/Roblox/creator-docs/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/assets/studio/material-manager/Terrain-Details-Create-Buttons.png)
+
+1. For each face you enable, expand the arrow to access and edit details such as its name, texture maps, studs per tile, and pattern.
+
+   [Upstream media: ](https://raw.githubusercontent.com/Roblox/creator-docs/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/assets/studio/material-manager/Terrain-Details-Edit.png)
+
+#### Disable overrides
+
+You can disable an entire material override and all base materials that it's currently overriding, or you can disable the override for a specific base material.
+
+
+
+
+
+### Disable Entire Override
+
+
+1. In the palette of the [Material Manager](#material-manager), click a **custom material** that's being used as an override.
+1. In the inspector, scroll down to **Overrides** and disable **Set as Override**.
+
+   [Upstream media: ](https://raw.githubusercontent.com/Roblox/creator-docs/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/assets/studio/material-manager/Set-Override-Disabled.png)
+
+
+
+
+### Disable Override for Specific Material
+
+
+1. In the palette of the [Material Manager](#material-manager), click a **base material** which is being overridden by a custom material.
+2. In the inspector, scroll down to **Material Override** and select **None** from the menu.
+
+   [Upstream media: ](https://raw.githubusercontent.com/Roblox/creator-docs/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/assets/studio/material-manager/Disable-Material-Override-Specific.png)
+
+
+
+
+
+## Physical properties
+
+All materials have built-in **physical properties** such as density, elasticity, and friction. Through the application of [custom materials](#custom-materials) with unique physical properties, you can affect global material behavior for all parts and [terrain](terrain.md) which use the custom material, such as creating an extremely slippery variant of the **Ice** material.
+
+When factoring physical properties, the engine prioritizes more granular per-part settings over material behaviors to determine the effective physical properties of a surface:
+
+
+
+	
+[Upstream media](https://raw.githubusercontent.com/Roblox/creator-docs/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/assets/misc/Arrow-Highest.png)
+
+	
+
+	Custom physical properties of the specific part.
+	
+
+
+
+
+
+	
+[Upstream media](https://raw.githubusercontent.com/Roblox/creator-docs/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/assets/misc/Arrow-Higher.png)
+
+	
+
+	Custom physical properties of the part's custom material.
+	
+
+
+
+
+
+	
+[Upstream media](https://raw.githubusercontent.com/Roblox/creator-docs/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/assets/misc/Arrow-High.png)
+
+	
+
+	Custom physical properties of the [material override](#set-overrides) of the part's material.
+	
+
+
+
+
+
+	
+[Upstream media](https://raw.githubusercontent.com/Roblox/creator-docs/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/assets/misc/Arrow-Neutral.png)
+
+	
+
+	The [default physical properties](#default-physical-properties) of the part's material.
+	
+
+
+
+
+
+
+
+
+### Applying to Custom Materials
+
+
+To set unique physical properties for any [custom material](#custom-materials) and automatically apply them to all parts and [terrain](terrain.md) which use the material:
+
+1. In the palette of the [Material Manager](#material-manager), click the custom material.
+2. In the inspector, scroll down to the **Physics** section and set custom physical properties as detailed in the [PhysicalProperties](../reference/engine/datatypes/PhysicalProperties.md) reference.
+
+   [Upstream media: Custom physical properties in Material Manager inspector pane](https://raw.githubusercontent.com/Roblox/creator-docs/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/assets/studio/material-manager/Physical-Properties.png)
+
+   For any part that uses the custom material and does **not** have [part-specific](#physical-properties) overrides, the **CurrentPhysicalProperties** branch in the [Properties](../studio/properties.md) window reveals that its default physical properties are overridden by the custom material's properties.
+
+   [Upstream media: Properties window showing physical properties overridden by those of custom material](https://raw.githubusercontent.com/Roblox/creator-docs/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/assets/modeling/materials/Properties-Physical-Overridden.png)
+
+
+
+
+
+### Per-Part Overrides
+
+
+If you need to override a part's custom material properties and set physical properties for that specific part, you can use its **CustomPhysicalProperties** toggle.
+
+1. With the part selected, enable **CustomPhysicalProperties** in the [Properties](../studio/properties.md) window.
+
+   [Upstream media: CustomPhysicalProperties enabled in a part](https://raw.githubusercontent.com/Roblox/creator-docs/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/assets/modeling/materials/Properties-Part-CustomPhysicalProperties.png)
+
+2. Set custom physical properties as detailed in the [PhysicalProperties](../reference/engine/datatypes/PhysicalProperties.md) reference.
+
+
+
+
+
+
+## Adaptive materials
+
+When you apply a custom material to a part, the part's [Part.MaterialVariant](../reference/engine/classes/Part.md) property becomes the name of its [MaterialVariant](../reference/engine/classes/MaterialVariant.md) rather than its specific instance. This means that when you reuse the part in the same or a different place, as in a model or package, it's easier for you to adapt different custom materials to adjust the part's look. The adaptive behavior of custom materials has the following effects:
+
+- If you create collections of custom materials with the same name but different textures, then you can quickly change the style of a place by changing which collection is a child of [MaterialService](../reference/engine/classes/MaterialService.md).
+- If you insert a model with parts that use a custom material, then you can modify its look by creating an instance of [MaterialVariant](../reference/engine/classes/MaterialVariant.md) in [MaterialService](../reference/engine/classes/MaterialService.md) and renaming it to the same name as the previous custom material, rather than applying the new material to the parts in the model.
+
+When you reuse custom materials in models and packages, each `MaterialVariant` instance must be in [MaterialService](../reference/engine/classes/MaterialService.md) for it to work.
+
+- If you distribute a model to the Creator Store with a custom material, include the [MaterialVariant](../reference/engine/classes/MaterialVariant.md) instance in the model. For more information about distributing models to the Creator Store, see [Distributing Assets](../production/creator-store.md).
+- If you insert a model from the Creator Store, look for any [MaterialVariant](../reference/engine/classes/MaterialVariant.md) instances and copy them to [MaterialService](../reference/engine/classes/MaterialService.md). For more information about importing models from the Creator Store, see [Creator Store](../production/creator-store.md).
+- If you want to use custom materials with packages, put the package in [MaterialService](../reference/engine/classes/MaterialService.md). For more information on packages, see [Packages](../projects/assets/packages.md).
+
+The [Creator Store](../production/creator-store.md) has a category called Materials for "material packs", models that contain only [MaterialVariant](../reference/engine/classes/MaterialVariant.md), [TerrainDetail](../reference/engine/classes/TerrainDetail.md), [Folder](../reference/engine/classes/Folder.md), and [Model](../reference/engine/classes/Model.md) instances. The Materials category is a way to promote and discover custom materials by other creators.
+
+
+
+To make the most of adaptive materials, use a consistent naming convention for your [MaterialVariant](../reference/engine/classes/MaterialVariant.md) instances. For example, you can use `PascalCase` with the base material of the custom material as the first word, as in `GrassWet`, `GrassDry`, and `GrassBurned`.
+
+
+
+## Asset and property reference
+
+### Base materials
+
+Shaders generate the look and feel of materials. The base material shaders work differently than the shader which [MaterialVariant](../reference/engine/classes/MaterialVariant.md) instances use, so you can't create custom materials that look exactly like base materials, but you can still create custom materials that use their textures. The following tables list the asset&nbsp;IDs for material details such as [ColorMap](../reference/engine/classes/SurfaceAppearance.md) and [RoughnessMap](../reference/engine/classes/SurfaceAppearance.md).
+
+
+
+
+
+### Current Base
+
+
+
+<table size="small">
+<thead>
+    <tr>
+        <th>Material</th>
+        <th>ColorMap</th>
+        <th>Normal</th>
+        <th>Metalness</th>
+        <th>Roughness</th>
+    </tr>
+</thead>
+<tbody>
+    <tr>
+        <td>[Asphalt](../reference/engine/enums/Material.md)</td>
+        <td>`9930003046`</td>
+        <td>`9429449876`</td>
+        <td></td>
+        <td>`9429450346`</td>
+    </tr>
+    <tr>
+        <td>[Basalt](../reference/engine/enums/Material.md)</td>
+        <td>`9920482056`</td>
+        <td>`9438412214`</td>
+        <td></td>
+        <td>`9438412457`</td>
+    </tr>
+    <tr>
+        <td>[Brick](../reference/engine/enums/Material.md)</td>
+        <td>`9920482813`</td>
+        <td>`9438453152`</td>
+        <td></td>
+        <td>`9438453413`</td>
+    </tr>
+		<tr>
+        <td>[Cardboard](../reference/engine/enums/Material.md)</td>
+        <td>`14108651729`</td>
+        <td>`14108654002`</td>
+        <td></td>
+        <td>`14108654299`</td>
+    </tr>
+		<tr>
+        <td>[Carpet](../reference/engine/enums/Material.md)</td>
+        <td>`14108662587`</td>
+        <td>`14108663154`</td>
+        <td></td>
+        <td>`14108663726`</td>
+    </tr>
+		<tr>
+        <td>[CeramicTiles](../reference/engine/enums/Material.md)</td>
+        <td>`17429425079`</td>
+        <td>`17429425915`</td>
+        <td>`17429426100`</td>
+        <td>`17429426861`</td>
+    </tr>
+		<tr>
+        <td>[ClayRoofTiles](../reference/engine/enums/Material.md)</td>
+        <td>`18147681935`</td>
+        <td>`18147683410`</td>
+        <td></td>
+        <td>`18147684855`</td>
+    </tr>
+    <tr>
+        <td>[Cobblestone](../reference/engine/enums/Material.md)</td>
+        <td>`9919718991`</td>
+        <td>`9438457162`</td>
+        <td></td>
+        <td>`9438457470`</td>
+    </tr>
+    <tr>
+        <td>[Concrete](../reference/engine/enums/Material.md)</td>
+        <td>`9920484153`</td>
+        <td>`9466554006`</td>
+        <td></td>
+        <td>`9466554186`</td>
+    </tr>
+    <tr>
+        <td>[CorrodedMetal](../reference/engine/enums/Material.md)</td>
+        <td>`9920589327`</td>
+        <td>`9439548484`</td>
+        <td>`9439548749`</td>
+        <td>`9439556441`</td>
+    </tr>
+    <tr>
+        <td>[CrackedLava](../reference/engine/enums/Material.md)</td>
+        <td>`9920484943`</td>
+        <td>`9438508790`</td>
+        <td></td>
+        <td>`9438509046`</td>
+    </tr>
+    <tr>
+        <td>[DiamondPlate](../reference/engine/enums/Material.md)</td>
+        <td>`10237720195`</td>
+        <td>`9438583222`</td>
+        <td>`9438583347`</td>
+        <td>`9438583558`</td>
+    </tr>
+    <tr>
+        <td>[Fabric](../reference/engine/enums/Material.md)</td>
+        <td>`9920517696`</td>
+        <td>`9873280412`</td>
+        <td></td>
+        <td>`9873282563`</td>
+    </tr>
+    <tr>
+        <td>[Foil](../reference/engine/enums/Material.md)</td>
+        <td>`9466552117`</td>
+        <td>`9424786192`</td>
+        <td>`9424786272`</td>
+        <td>`9424786620`</td>
+    </tr>
+		<tr>
+        <td>[ForceField](../reference/engine/enums/Material.md)&sup2;</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[Glacier](../reference/engine/enums/Material.md)</td>
+        <td>`9920518732`</td>
+        <td>`9438812958`</td>
+        <td></td>
+        <td>`9438851286`</td>
+    </tr>
+    <tr>
+        <td>[Glass](../reference/engine/enums/Material.md)&sup3;</td>
+        <td>`9438868521`</td>
+        <td>`7547304785`</td>
+        <td></td>
+        <td>`7547304892`</td>
+    </tr>
+    <tr>
+        <td>[Granite](../reference/engine/enums/Material.md)</td>
+        <td>`9920550238`</td>
+        <td>`9438882935`</td>
+        <td></td>
+        <td>`9438883109`</td>
+    </tr>
+    <tr>
+        <td>[Grass](../reference/engine/enums/Material.md)</td>
+        <td>`9920551868`</td>
+        <td>`9438955773`</td>
+        <td></td>
+        <td>`9438955997`</td>
+    </tr>
+    <tr>
+        <td>[Ground](../reference/engine/enums/Material.md)</td>
+        <td>`9920554482`</td>
+        <td>`9439043558`</td>
+        <td></td>
+        <td>`9439043765`</td>
+    </tr>
+    <tr>
+        <td>[Ice](../reference/engine/enums/Material.md)</td>
+        <td>`9920555943`</td>
+        <td>`9467301039`</td>
+        <td></td>
+        <td>`9467301203`</td>
+    </tr>
+    <tr>
+        <td>[LeafyGrass](../reference/engine/enums/Material.md)</td>
+        <td>`9920557906`</td>
+        <td>`9439080781`</td>
+        <td></td>
+        <td>`9439080950`</td>
+    </tr>
+		<tr>
+        <td>[Leather](../reference/engine/enums/Material.md)</td>
+        <td>`14108670073`</td>
+        <td>`14108670486`</td>
+        <td></td>
+        <td>`14108670748`</td>
+    </tr>
+    <tr>
+        <td>[Limestone](../reference/engine/enums/Material.md)</td>
+        <td>`9920561437`</td>
+        <td>`9439415191`</td>
+        <td></td>
+        <td>`9439415495`</td>
+    </tr>
+    <tr>
+        <td>[Marble](../reference/engine/enums/Material.md)</td>
+        <td>`9439430596`</td>
+        <td>`9439431240`</td>
+        <td></td>
+        <td>`9439431383`</td>
+    </tr>
+    <tr>
+        <td>[Metal](../reference/engine/enums/Material.md)</td>
+        <td>`9920574687`</td>
+        <td>`9873295432`</td>
+        <td>`9873318201`</td>
+        <td>`9873318890`</td>
+    </tr>
+    <tr>
+        <td>[Mud](../reference/engine/enums/Material.md)</td>
+        <td>`9920578473`</td>
+        <td>`9439509827`</td>
+        <td></td>
+        <td>`9439510012`</td>
+    </tr>
+		<tr>
+        <td>[Neon](../reference/engine/enums/Material.md)&sup2;</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[Pavement](../reference/engine/enums/Material.md)</td>
+        <td>`9920579943`</td>
+        <td>`9439519281`</td>
+        <td></td>
+        <td>`9439519532`</td>
+    </tr>
+    <tr>
+        <td>[Pebble](../reference/engine/enums/Material.md)</td>
+        <td>`9920581082`</td>
+        <td>`9439528644`</td>
+        <td></td>
+        <td>`9439537267`</td>
+    </tr>
+		<tr>
+        <td>[Plaster](../reference/engine/enums/Material.md)</td>
+        <td>`14108671255`</td>
+        <td>`14108671870`</td>
+        <td></td>
+        <td>`14108672378`</td>
+    </tr>
+		<tr>
+        <td>[Plastic](../reference/engine/enums/Material.md)&sup2;</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[Rock](../reference/engine/enums/Material.md)</td>
+        <td>`9920587470`</td>
+        <td>`9439538417`</td>
+        <td></td>
+        <td>`9439545859`</td>
+    </tr>
+		<tr>
+        <td>[RoofShingles](../reference/engine/enums/Material.md)</td>
+        <td>`119722544879522`</td>
+        <td>`77534750680073`</td>
+        <td></td>
+        <td>`129397260312247`</td>
+    </tr>
+		<tr>
+        <td>[Rubber](../reference/engine/enums/Material.md)</td>
+        <td>`14108673018`</td>
+        <td>`14108674698`</td>
+        <td>`14108674894`</td>
+        <td>`14108675142`</td>
+    </tr>
+    <tr>
+        <td>[Salt](../reference/engine/enums/Material.md)</td>
+        <td>`9920590225`</td>
+        <td>`9439565809`</td>
+        <td></td>
+        <td>9439566688</td>
+    </tr>
+    <tr>
+        <td>[Sand](../reference/engine/enums/Material.md)</td>
+        <td>`9920591683`</td>
+        <td>`9439577084`</td>
+        <td></td>
+        <td>`9439577327`</td>
+    </tr>
+    <tr>
+        <td>[Sandstone](../reference/engine/enums/Material.md)</td>
+        <td>`9920596120`</td>
+        <td>`9439596530`</td>
+        <td></td>
+        <td>`9439596711`</td>
+    </tr>
+    <tr>
+        <td>[Slate](../reference/engine/enums/Material.md)</td>
+        <td>`9920599782`</td>
+        <td>`9439612514`</td>
+        <td></td>
+        <td>`9439612733`</td>
+    </tr>
+		<tr>
+        <td>[SmoothPlastic](../reference/engine/enums/Material.md)&sup2;</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[Snow](../reference/engine/enums/Material.md)</td>
+        <td>`9920620284`</td>
+        <td>`9439632006`</td>
+        <td></td>
+        <td>`9439632145`</td>
+    </tr>
+    <tr>
+        <td>[Wood](../reference/engine/enums/Material.md)</td>
+        <td>`9920625290`</td>
+        <td>`9439641376`</td>
+        <td></td>
+        <td>`9439648605`</td>
+    </tr>
+    <tr>
+        <td>[WoodPlanks](../reference/engine/enums/Material.md)</td>
+        <td>`9920626778`</td>
+        <td>`9439650689`</td>
+        <td></td>
+        <td>`9439658127`</td>
+    </tr>
+</tbody>
+</table>
+
+&sup2; Material is unique and/or its texture assets are bundled with Studio instead of being accessible as a typical asset ID.
+
+
+
+&sup3; Refraction of light through the glass material is not supported on mobile devices due to computational limitations.
+
+
+
+
+
+
+
+### Pre-2022 Base
+
+
+<table size="small">
+<thead>
+    <tr>
+        <th>Material</th>
+        <th>Color</th>
+        <th>Normal</th>
+        <th>Metalness</th>
+        <th>Roughness</th>
+    </tr>
+</thead>
+<tbody>
+    <tr>
+        <td>[Brick](../reference/engine/enums/Material.md)</td>
+        <td>`7546648254`</td>
+        <td>`7546649654`</td>
+        <td></td>
+        <td>`7546650017`</td>
+    </tr>
+    <tr>
+        <td>[Cobblestone](../reference/engine/enums/Material.md)</td>
+        <td>`7546651802`</td>
+        <td>`7546652689`</td>
+        <td></td>
+        <td>`7546652892`</td>
+    </tr>
+    <tr>
+        <td>[Concrete](../reference/engine/enums/Material.md)</td>
+        <td>`7546653328`</td>
+        <td>`7546653707`</td>
+        <td></td>
+        <td>`7546653868`</td>
+    </tr>
+    <tr>
+        <td>[CorrodedMetal](../reference/engine/enums/Material.md)</td>
+        <td>`7547183598`</td>
+        <td>`7547181182`</td>
+        <td>`7547184321`</td>
+        <td>`7547184588`</td>
+    </tr>
+    <tr>
+        <td>[DiamondPlate](../reference/engine/enums/Material.md)</td>
+        <td>`7546654401`</td>
+        <td>`7546654536`</td>
+        <td>`7547162002`</td>
+        <td>`7547162137`</td>
+    </tr>
+    <tr>
+        <td>[Fabric](../reference/engine/enums/Material.md)</td>
+        <td>`7547100606`</td>
+        <td>`7547100915`</td>
+        <td></td>
+        <td>`7547101072`</td>
+    </tr>
+    <tr>
+        <td>[Foil](../reference/engine/enums/Material.md)</td>
+        <td>`7546644642`</td>
+        <td>`7546644903`</td>
+        <td>`7546644642`</td>
+        <td>`7546644963`</td>
+    </tr>
+    <tr>
+        <td>[Glass](../reference/engine/enums/Material.md)</td>
+        <td>`7547304577`</td>
+        <td>`7547304785`</td>
+        <td></td>
+        <td>`7547304892`</td>
+    </tr>
+    <tr>
+        <td>[Granite](../reference/engine/enums/Material.md)</td>
+        <td>`7547164400`</td>
+        <td>`7546654648`</td>
+        <td></td>
+        <td>`7547164660`</td>
+    </tr>
+    <tr>
+        <td>[Grass](../reference/engine/enums/Material.md)</td>
+        <td>`7547167347`</td>
+        <td>`7547168653`</td>
+        <td></td>
+        <td>`7547169207`</td>
+    </tr>
+    <tr>
+        <td>[Ice](../reference/engine/enums/Material.md)</td>
+        <td>`7546644642`</td>
+        <td>`7547171198`</td>
+        <td></td>
+        <td>`7547171276`</td>
+    </tr>
+    <tr>
+        <td>[Marble](../reference/engine/enums/Material.md)</td>
+        <td>`7547174345`</td>
+        <td>`7547176060`</td>
+        <td></td>
+        <td>`7547177213`</td>
+    </tr>
+    <tr>
+        <td>[Metal](../reference/engine/enums/Material.md)</td>
+        <td>`7547178395`</td>
+        <td>`7547287997`</td>
+        <td>`7547288112`</td>
+        <td>`7547179082`</td>
+    </tr>
+    <tr>
+        <td>[Pebble](../reference/engine/enums/Material.md)</td>
+        <td>`7547291174`</td>
+        <td>`7546645052`</td>
+        <td></td>
+        <td>`7547291306`</td>
+    </tr>
+    <tr>
+        <td>[Sand](../reference/engine/enums/Material.md)</td>
+        <td>`7547294684`</td>
+        <td>`7547294810`</td>
+        <td></td>
+        <td>`7547295087`</td>
+    </tr>
+    <tr>
+        <td>[Slate](../reference/engine/enums/Material.md)</td>
+        <td>`7547297050`</td>
+        <td>`7547297808`</td>
+        <td></td>
+        <td>`7547298051`</td>
+    </tr>
+    <tr>
+        <td>[Wood](../reference/engine/enums/Material.md)</td>
+        <td>`7547190453`</td>
+        <td>`7547190548`</td>
+        <td>`7547190619`</td>
+        <td>`7547303147`</td>
+    </tr>
+    <tr>
+        <td>[WoodPlanks](../reference/engine/enums/Material.md)</td>
+        <td>`7547301709`</td>
+        <td>`7547188159`</td>
+        <td>`7547188891`</td>
+        <td>`7547332869`</td>
+    </tr>
+</tbody>
+</table>
+
+
+
+
+### Current Terrain
+
+
+<table size="small">
+<thead>
+    <tr>
+        <th>Material</th>
+        <th>Terrain Face</th>
+        <th>Color</th>
+        <th>Normal</th>
+        <th>Roughness</th>
+    </tr>
+</thead>
+<tbody>
+    <tr>
+        <td rowspan="2">[Asphalt](../reference/engine/enums/Material.md)</td>
+        <td>Top</td>
+        <td>`9930003046`</td>
+        <td>`9429449876`</td>
+        <td>`9429450346`</td>
+    </tr>
+    <tr>
+        <td>Side</td>
+        <td>`9930005689`</td>
+        <td>`9429465046`</td>
+        <td>`9429466226`</td>
+    </tr>
+    <tr>
+        <td>[Basalt](../reference/engine/enums/Material.md)</td>
+        <td>(all)</td>
+        <td>`9920482056`</td>
+        <td>`9438412214`</td>
+        <td>`9438412457`</td>
+    </tr>
+    <tr>
+        <td>[Brick](../reference/engine/enums/Material.md)</td>
+        <td>(all)</td>
+        <td>`9920482813`</td>
+        <td>`9438453152`</td>
+        <td>`9438453413`</td>
+    </tr>
+    <tr>
+        <td>[Cobblestone](../reference/engine/enums/Material.md)</td>
+        <td>(all)</td>
+        <td>`9919718991`</td>
+        <td>`9438457162`</td>
+        <td>`9438457470`</td>
+    </tr>
+    <tr>
+        <td>[Concrete](../reference/engine/enums/Material.md)</td>
+        <td>(all)</td>
+        <td>`9920484153`</td>
+        <td>`9466554006`</td>
+        <td>`9466554186`</td>
+    </tr>
+    <tr>
+        <td>[CrackedLava](../reference/engine/enums/Material.md)</td>
+        <td>(all)</td>
+        <td>`9920484943`</td>
+        <td>`9438508790`</td>
+        <td>`9438509046`</td>
+    </tr>
+    <tr>
+        <td rowspan="3">[Glacier](../reference/engine/enums/Material.md)</td>
+        <td>Top</td>
+        <td>`9920518732`</td>
+        <td>`9438812958`</td>
+        <td>`9438851286`</td>
+    </tr>
+    <tr>
+        <td>Side</td>
+        <td>`9920520269`</td>
+        <td>`9438853412`</td>
+        <td>`9438853585`</td>
+    </tr>
+    <tr>
+        <td>Bottom</td>
+        <td>`9920521000`</td>
+        <td>`9438867267`</td>
+        <td>`9438867465`</td>
+    </tr>
+    <tr>
+        <td rowspan="3">[Grass](../reference/engine/enums/Material.md)</td>
+        <td>Top</td>
+        <td>`9920551868`</td>
+        <td>`9438955773`</td>
+        <td>`9438955997`</td>
+    </tr>
+    <tr>
+        <td>Side</td>
+        <td>`9932815307`</td>
+        <td>`9438958337`</td>
+        <td>`9439010060`</td>
+    </tr>
+    <tr>
+        <td>Bottom</td>
+        <td>`9932815307`</td>
+        <td>`9439011893`</td>
+        <td>`9439012136`</td>
+    </tr>
+    <tr>
+        <td>[Ground](../reference/engine/enums/Material.md)</td>
+        <td>(all)</td>
+        <td>`9920554482`</td>
+        <td>`9439043558`</td>
+        <td>`9439043765`</td>
+    </tr>
+    <tr>
+        <td rowspan="2">[Ice](../reference/engine/enums/Material.md)</td>
+        <td>Top</td>
+        <td>`9920555943`</td>
+        <td>`9467301039`</td>
+        <td>`9467301203`</td>
+    </tr>
+    <tr>
+        <td>Side</td>
+        <td>`9920556722`</td>
+        <td>`9439071195`</td>
+        <td>`9439071371`</td>
+    </tr>
+    <tr>
+        <td rowspan="3">[LeafyGrass](../reference/engine/enums/Material.md)</td>
+        <td>Top</td>
+        <td>`9920557906`</td>
+        <td>`9439080781`</td>
+        <td>`9439080950`</td>
+    </tr>
+    <tr>
+        <td>Side</td>
+        <td>`9932815307`</td>
+        <td>`9439151713`</td>
+        <td>`9439151929`</td>
+    </tr>
+    <tr>
+        <td>Bottom</td>
+        <td>`9932815307`</td>
+        <td>`9439151713`</td>
+        <td>`9439151929`</td>
+    </tr>
+    <tr>
+        <td rowspan="2">[Limestone](../reference/engine/enums/Material.md)</td>
+        <td>Top</td>
+        <td>`9920561437`</td>
+        <td>`9439415191`</td>
+        <td>`9439415495`</td>
+    </tr>
+    <tr>
+        <td>Side</td>
+        <td>`9920562675`</td>
+        <td>`9439417923`</td>
+        <td>`9439418334`</td>
+    </tr>
+    <tr>
+        <td>[Mud](../reference/engine/enums/Material.md)</td>
+        <td>(all)</td>
+        <td>`9920578473`</td>
+        <td>`9439509827`</td>
+        <td>`9439510012`</td>
+    </tr>
+    <tr>
+        <td rowspan="2">[Pavement](../reference/engine/enums/Material.md)</td>
+        <td>Top</td>
+        <td>`9920579943`</td>
+        <td>`9439519281`</td>
+        <td>`9439519532`</td>
+    </tr>
+    <tr>
+        <td>Side</td>
+        <td>`9920580293`</td>
+        <td>`9439527387`</td>
+        <td>`9439527572`</td>
+    </tr>
+    <tr>
+        <td>[Rock](../reference/engine/enums/Material.md)</td>
+        <td>(all)</td>
+        <td>`9920587470`</td>
+        <td>`9439538417`</td>
+        <td>`9439545859`</td>
+    </tr>
+    <tr>
+        <td rowspan="2">[Salt](../reference/engine/enums/Material.md)</td>
+        <td>Top</td>
+        <td>`9920590225`</td>
+        <td>`9439565809`</td>
+        <td>`9439566688`</td>
+    </tr>
+    <tr>
+        <td>Side</td>
+        <td>`9920590689`</td>
+        <td>`9439568299`</td>
+        <td>`9439575868`</td>
+    </tr>
+    <tr>
+        <td rowspan="2">[Sand](../reference/engine/enums/Material.md)</td>
+        <td>Top</td>
+        <td>`9920591683`</td>
+        <td>`9439577084`</td>
+        <td>`9439577327`</td>
+    </tr>
+    <tr>
+        <td>Side</td>
+        <td>`9920592270`</td>
+        <td>`9439586304`</td>
+        <td>`9439593887`</td>
+    </tr>
+    <tr>
+        <td rowspan="2">[Sandstone](../reference/engine/enums/Material.md)</td>
+        <td>Top</td>
+        <td>`9920596120`</td>
+        <td>`9439596530`</td>
+        <td>`9439596711`</td>
+    </tr>
+    <tr>
+        <td>Side</td>
+        <td>`9920628274`</td>
+        <td>`9439605275`</td>
+        <td>`9439605506`</td>
+    </tr>
+    <tr>
+        <td rowspan="2">[Slate](../reference/engine/enums/Material.md)</td>
+        <td>Top</td>
+        <td>`9920599782`</td>
+        <td>`9439612514`</td>
+        <td>`9439612733`</td>
+    </tr>
+    <tr>
+        <td>Side</td>
+        <td>`9920614158`</td>
+        <td>`9439615040`</td>
+        <td>`9439621979`</td>
+    </tr>
+    <tr>
+        <td rowspan="2">[Snow](../reference/engine/enums/Material.md)</td>
+        <td>Top</td>
+        <td>`9920620284`</td>
+        <td>`9439632006`</td>
+        <td>`9439632145`</td>
+    </tr>
+    <tr>
+        <td>Side</td>
+        <td>`9920620898`</td>
+        <td>`9439639648`</td>
+        <td>`9439640077`</td>
+    </tr>
+    <tr>
+        <td>[WoodPlanks](../reference/engine/enums/Material.md)</td>
+        <td>(all)</td>
+        <td>`9920626778`</td>
+        <td>`9439650689`</td>
+        <td>`9439658127`</td>
+    </tr>
+</tbody>
+</table>
+
+
+
+
+### Pre-2022 Terrain
+
+
+<table size="small">
+<thead>
+    <tr>
+        <th>Material</th>
+        <th>Terrain Face</th>
+        <th>Color</th>
+        <th>Normal</th>
+        <th>Roughness</th>
+    </tr>
+</thead>
+<tbody>
+    <tr>
+        <td rowspan="2">[Asphalt](../reference/engine/enums/Material.md)</td>
+        <td>Top</td>
+        <td>`7547349715`</td>
+        <td>`7547350415`</td>
+        <td>`7551984908`</td>
+    </tr>
+    <tr>
+        <td>Side</td>
+        <td>`7551989667`</td>
+        <td>`7547322693`</td>
+        <td>`7547350597`</td>
+    </tr>
+    <tr>
+        <td>[Basalt](../reference/engine/enums/Material.md)</td>
+        <td>(all)</td>
+        <td>`7551975939`</td>
+        <td>`7547348152`</td>
+        <td>`7551977581`</td>
+    </tr>
+    <tr>
+        <td>[Brick](../reference/engine/enums/Material.md)</td>
+        <td>(all)</td>
+        <td>`7547631333`</td>
+        <td>`7547633037`</td>
+        <td>`7546657679`</td>
+    </tr>
+    <tr>
+        <td rowspan="2">[Cobblestone](../reference/engine/enums/Material.md)</td>
+        <td>Top</td>
+        <td>`7551992689`</td>
+        <td>`7547351364`</td>
+        <td>`7547351553`</td>
+    </tr>
+    <tr>
+        <td>Side</td>
+        <td>`7547648825`</td>
+        <td>`7547352096`</td>
+        <td>`7547649793`</td>
+    </tr>
+    <tr>
+        <td rowspan="2">[Concrete](../reference/engine/enums/Material.md)</td>
+        <td>Top</td>
+        <td>`7547196561`</td>
+        <td>`7547337919`</td>
+        <td>`7547197958`</td>
+    </tr>
+    <tr>
+        <td>Side</td>
+        <td>`7547628584`</td>
+        <td>`7547199386`</td>
+        <td>`7547310473`</td>
+    </tr>
+    <tr>
+        <td>[CrackedLava](../reference/engine/enums/Material.md)</td>
+        <td>(all)</td>
+        <td>`7551980711`</td>
+        <td>`7547320674`</td>
+        <td>`7551982079`</td>
+    </tr>
+    <tr>
+        <td rowspan="3">[Glacier](../reference/engine/enums/Material.md)</td>
+        <td>Top</td>
+        <td>`7547646888`</td>
+        <td>`7551930815`</td>
+        <td>`7551932698`</td>
+    </tr>
+    <tr>
+        <td>Side</td>
+        <td>`7551937696`</td>
+        <td>`7551940030`</td>
+        <td>`7551941712`</td>
+    </tr>
+    <tr>
+        <td>Bottom</td>
+        <td>`7551946144`</td>
+        <td>`7551948150`</td>
+        <td>`7551932698`</td>
+    </tr>
+    <tr>
+        <td rowspan="3">[Grass](../reference/engine/enums/Material.md)</td>
+        <td>Top</td>
+        <td>`7547307376`</td>
+        <td>`7547336606`</td>
+        <td>`7547308019`</td>
+    </tr>
+    <tr>
+        <td>Side</td>
+        <td>`7547621556`</td>
+        <td>`7547191705`</td>
+        <td>`7547622691`</td>
+    </tr>
+    <tr>
+        <td>Bottom</td>
+        <td>`7551927733`</td>
+        <td>`7547193357`</td>
+        <td>`7547625590`</td>
+    </tr>
+    <tr>
+        <td>[Ground](../reference/engine/enums/Material.md)</td>
+        <td>(all)</td>
+        <td>`7547348623`</td>
+        <td>`7547348887`</td>
+        <td>`7547349016`</td>
+    </tr>
+    <tr>
+        <td rowspan="2">[Ice](../reference/engine/enums/Material.md)</td>
+        <td>Top</td>
+        <td>`7547352634`</td>
+        <td>`7547651999`</td>
+        <td>`7547652934`</td>
+    </tr>
+    <tr>
+        <td>Side</td>
+        <td>`7547656350`</td>
+        <td>`7547657495`</td>
+        <td>`7546663210`</td>
+    </tr>
+    <tr>
+        <td rowspan="2">[LeafyGrass](../reference/engine/enums/Material.md)</td>
+        <td>Top</td>
+        <td>`7546663659`</td>
+        <td>`7546664288`</td>
+        <td>`7546664614`</td>
+    </tr>
+    <tr>
+        <td>Side</td>
+        <td>`7546665232`</td>
+        <td>`7546666003`</td>
+        <td>`7546666120`</td>
+    </tr>
+    <tr>
+        <td rowspan="2">[Limestone](../reference/engine/enums/Material.md)</td>
+        <td>Top</td>
+        <td>`7547206319`</td>
+        <td>`7547670319`</td>
+        <td>`7547671387`</td>
+    </tr>
+    <tr>
+        <td>Side</td>
+        <td>`7547206579`</td>
+        <td>`7547674533`</td>
+        <td>`7547206799`</td>
+    </tr>
+    <tr>
+        <td>[Mud](../reference/engine/enums/Material.md)</td>
+        <td>(all)</td>
+        <td>`7551972606`</td>
+        <td>`7552022188`</td>
+        <td>`7552023936`</td>
+    </tr>
+    <tr>
+        <td rowspan="2">[Pavement](../reference/engine/enums/Material.md)</td>
+        <td>Top</td>
+        <td>`7547678151`</td>
+        <td>`7547207799`</td>
+        <td>`7547207869`</td>
+    </tr>
+    <tr>
+        <td>Side</td>
+        <td>`7547680765`</td>
+        <td>`7547208846`</td>
+        <td>`7547682025`</td>
+    </tr>
+    <tr>
+        <td>[Rock](../reference/engine/enums/Material.md)</td>
+        <td>(all)</td>
+        <td>`7546659890`</td>
+        <td>`7546660701`</td>
+        <td>`7547643804`</td>
+    </tr>
+    <tr>
+        <td rowspan="2">[Salt](../reference/engine/enums/Material.md)</td>
+        <td>Top</td>
+        <td>`7546666647`</td>
+        <td>`7547660879`</td>
+        <td>`7547661939`</td>
+    </tr>
+    <tr>
+        <td>Side</td>
+        <td>`7547665222`</td>
+        <td>`7547667170`</td>
+        <td>`7547668252`</td>
+    </tr>
+    <tr>
+        <td rowspan="2">[Sand](../reference/engine/enums/Material.md)</td>
+        <td>Top</td>
+        <td>`7547635114`</td>
+        <td>`7547311493`</td>
+        <td>`7546658153`</td>
+    </tr>
+    <tr>
+        <td>Side</td>
+        <td>`7546658461`</td>
+        <td>`7546659003`</td>
+        <td>`7546659187`</td>
+    </tr>
+    <tr>
+        <td rowspan="3">[Sandstone](../reference/engine/enums/Material.md)</td>
+        <td>Top</td>
+        <td>`7547202858`</td>
+        <td>`7547204511`</td>
+        <td>`7551954003`</td>
+    </tr>
+    <tr>
+        <td>Side</td>
+        <td>`7551958805`</td>
+        <td>`7551960790`</td>
+        <td>`7551962377`</td>
+    </tr>
+    <tr>
+        <td>Bottom</td>
+        <td>`7551967204`</td>
+        <td>`7551968869`</td>
+        <td>`7551970693`</td>
+    </tr>
+    <tr>
+        <td>[Slate](../reference/engine/enums/Material.md)</td>
+        <td>(all)</td>
+        <td>`7547309616`</td>
+        <td>`7546656859`</td>
+        <td>`7547626537`</td>
+    </tr>
+    <tr>
+        <td>[Snow](../reference/engine/enums/Material.md)</td>
+        <td>(all)</td>
+        <td>`7547315875`</td>
+        <td>`7547201338`</td>
+        <td>`7547316776`</td>
+    </tr>
+    <tr>
+        <td>[WoodPlanks](../reference/engine/enums/Material.md)</td>
+        <td>(all)</td>
+        <td>`7547637836`</td>
+        <td>`7547639230`</td>
+        <td>`7547640511`</td>
+    </tr>
+</tbody>
+</table>
+
+
+
+
+
+### Default colors
+
+The following table lists the default RGB values for each base material. For information on how to color parts and terrain, see [Parts](index.md#color) and [Environmental Terrain](terrain.md#custom-terrain-colors).
+
+<table size="small">
+<thead>
+    <tr>
+        <th>Material</th>
+        <th>RGB Value</th>
+        <th>Color</th>
+    </tr>
+</thead>
+<tbody>
+    <tr>
+        <td>[Asphalt](../reference/engine/enums/Material.md)</td>
+        <td>`[80, 84, 84]`</td>
+        <td><ColorSwatch value="rgb(80,84,84)" /></td>
+    </tr>
+    <tr>
+        <td>[Basalt](../reference/engine/enums/Material.md)</td>
+        <td>`[75, 74, 74]`</td>
+        <td><ColorSwatch value="rgb(75,74,74)" /></td>
+    </tr>
+    <tr>
+        <td>[Brick](../reference/engine/enums/Material.md)</td>
+        <td>`[138, 97, 73]`</td>
+        <td><ColorSwatch value="rgb(138,97,73)" /></td>
+    </tr>
+		<tr>
+        <td>[Cardboard](../reference/engine/enums/Material.md)</td>
+        <td>`[255, 206, 152]`</td>
+        <td><ColorSwatch value="rgb(255,206,152)" /></td>
+    </tr>
+		<tr>
+        <td>[Carpet](../reference/engine/enums/Material.md)</td>
+        <td>`[163, 162, 165]`</td>
+        <td><ColorSwatch value="rgb(163,162,165)" /></td>
+    </tr>
+		<tr>
+        <td>[CeramicTiles](../reference/engine/enums/Material.md)</td>
+        <td>`[181, 173, 156]`</td>
+        <td><ColorSwatch value="rgb(181,173,156)" /></td>
+    </tr>
+		<tr>
+        <td>[ClayRoofTiles](../reference/engine/enums/Material.md)</td>
+        <td>`[255, 142, 87]`</td>
+        <td><ColorSwatch value="rgb(255,142,87)" /></td>
+    </tr>
+    <tr>
+        <td>[Cobblestone](../reference/engine/enums/Material.md)</td>
+        <td>`[134, 134, 118]`</td>
+        <td><ColorSwatch value="rgb(134,134,118)" /></td>
+    </tr>
+    <tr>
+        <td>[Concrete](../reference/engine/enums/Material.md)</td>
+        <td>`[152, 152, 152]`</td>
+        <td><ColorSwatch value="rgb(152,152,152)" /></td>
+    </tr>
+    <tr>
+        <td>[CorrodedMetal](../reference/engine/enums/Material.md)</td>
+        <td>`[104, 140, 173]`</td>
+        <td><ColorSwatch value="rgb(104,140,173)" /></td>
+    </tr>
+    <tr>
+        <td>[CrackedLava](../reference/engine/enums/Material.md)</td>
+        <td>`[255, 24, 67]`</td>
+        <td><ColorSwatch value="rgb(255,24,67)" /></td>
+    </tr>
+    <tr>
+        <td>[DiamondPlate](../reference/engine/enums/Material.md)</td>
+        <td>`[168, 175, 176]`</td>
+        <td><ColorSwatch value="rgb(168,175,176)" /></td>
+    </tr>
+    <tr>
+        <td>[Fabric](../reference/engine/enums/Material.md)</td>
+        <td>`[194, 193, 168]`</td>
+        <td><ColorSwatch value="rgb(194,193,168)" /></td>
+    </tr>
+    <tr>
+        <td>[Foil](../reference/engine/enums/Material.md)</td>
+        <td>`[168, 175, 176]`</td>
+        <td><ColorSwatch value="rgb(168,175,176)" /></td>
+    </tr>
+		<tr>
+        <td>[ForceField](../reference/engine/enums/Material.md)</td>
+        <td>`[163, 162, 165]`</td>
+        <td><ColorSwatch value="rgb(163,162,165)" /></td>
+    </tr>
+    <tr>
+        <td>[Glacier](../reference/engine/enums/Material.md)</td>
+        <td>`[221, 228, 229]`</td>
+        <td><ColorSwatch value="rgb(221,228,229)" /></td>
+    </tr>
+    <tr>
+        <td>[Glass](../reference/engine/enums/Material.md)</td>
+        <td>`[138, 167, 168]`</td>
+        <td><ColorSwatch value="rgb(138,167,168)" /></td>
+    </tr>
+    <tr>
+        <td>[Granite](../reference/engine/enums/Material.md)</td>
+        <td>`[149, 146, 139]`</td>
+        <td><ColorSwatch value="rgb(149,146,139)" /></td>
+    </tr>
+    <tr>
+        <td>[Grass](../reference/engine/enums/Material.md)</td>
+        <td>`[111, 126, 62]`</td>
+        <td><ColorSwatch value="rgb(111,126,62)" /></td>
+    </tr>
+    <tr>
+        <td>[Ground](../reference/engine/enums/Material.md)</td>
+        <td>`[140, 130, 104]`</td>
+        <td><ColorSwatch value="rgb(140,130,104)" /></td>
+    </tr>
+    <tr>
+        <td>[Ice](../reference/engine/enums/Material.md)</td>
+        <td>`[204, 210, 223]`</td>
+        <td><ColorSwatch value="rgb(204,210,223)" /></td>
+    </tr>
+    <tr>
+        <td>[LeafyGrass](../reference/engine/enums/Material.md)</td>
+        <td>`[106, 134, 64]`</td>
+        <td><ColorSwatch value="rgb(106,134,64)" /></td>
+    </tr>
+		<tr>
+        <td>[Leather](../reference/engine/enums/Material.md)</td>
+        <td>`[110, 73, 53]`</td>
+        <td><ColorSwatch value="rgb(110,73,53)" /></td>
+    </tr>
+    <tr>
+        <td>[Limestone](../reference/engine/enums/Material.md)</td>
+        <td>`[255, 243, 192]`</td>
+        <td><ColorSwatch value="rgb(255,243,192)" /></td>
+    </tr>
+    <tr>
+        <td>[Marble](../reference/engine/enums/Material.md)</td>
+        <td>`[122, 122, 122]`</td>
+        <td><ColorSwatch value="rgb(122,122,122)" /></td>
+    </tr>
+    <tr>
+        <td>[Metal](../reference/engine/enums/Material.md)</td>
+        <td>`[168, 175, 176]`</td>
+        <td><ColorSwatch value="rgb(168,175,176)" /></td>
+    </tr>
+    <tr>
+        <td>[Mud](../reference/engine/enums/Material.md)</td>
+        <td>`[121, 112, 98]`</td>
+        <td><ColorSwatch value="rgb(121,112,98)" /></td>
+    </tr>
+		<tr>
+        <td>[Neon](../reference/engine/enums/Material.md)</td>
+        <td>`[163, 162, 165]`</td>
+        <td><ColorSwatch value="rgb(163,162,165)" /></td>
+    </tr>
+    <tr>
+        <td>[Pavement](../reference/engine/enums/Material.md)</td>
+        <td>`[143, 144, 135]`</td>
+        <td><ColorSwatch value="rgb(143, 144, 135)" /></td>
+    </tr>
+    <tr>
+        <td>[Pebble](../reference/engine/enums/Material.md)</td>
+        <td>`[122, 122, 118]`</td>
+        <td><ColorSwatch value="rgb(122,122,118)" /></td>
+    </tr>
+		<tr>
+        <td>[Plaster](../reference/engine/enums/Material.md)</td>
+        <td>`[204, 142, 105]`</td>
+        <td><ColorSwatch value="rgb(204,142,105)" /></td>
+    </tr>
+		<tr>
+        <td>[Plastic](../reference/engine/enums/Material.md)</td>
+        <td>`[163, 162, 165]`</td>
+        <td><ColorSwatch value="rgb(163,162,165)" /></td>
+    </tr>
+    <tr>
+        <td>[Rock](../reference/engine/enums/Material.md)</td>
+        <td>`[99, 100, 102]`</td>
+        <td><ColorSwatch value="rgb(99,100,102)" /></td>
+    </tr>
+		<tr>
+        <td>[RoofShingles](../reference/engine/enums/Material.md)</td>
+        <td>`[66, 66, 66]`</td>
+        <td><ColorSwatch value="rgb(66,66,66)" /></td>
+    </tr>
+		<tr>
+        <td>[Rubber](../reference/engine/enums/Material.md)</td>
+        <td>`[32, 32, 32]`</td>
+        <td><ColorSwatch value="rgb(32,32,32)" /></td>
+    </tr>
+    <tr>
+        <td>[Salt](../reference/engine/enums/Material.md)</td>
+        <td>`[255, 255, 254]`</td>
+        <td><ColorSwatch value="rgb(255,255,254)" /></td>
+    </tr>
+    <tr>
+        <td>[Sand](../reference/engine/enums/Material.md)</td>
+        <td>`[207, 203, 167]`</td>
+        <td><ColorSwatch value="rgb(207,203,167)" /></td>
+    </tr>
+    <tr>
+        <td>[Sandstone](../reference/engine/enums/Material.md)</td>
+        <td>`[148, 124, 95]`</td>
+        <td><ColorSwatch value="rgb(148,124,95)" /></td>
+    </tr>
+    <tr>
+        <td>[Slate](../reference/engine/enums/Material.md)</td>
+        <td>`[88, 89, 86]`</td>
+        <td><ColorSwatch value="rgb(88,89,86)" /></td>
+    </tr>
+		<tr>
+        <td>[SmoothPlastic](../reference/engine/enums/Material.md)</td>
+        <td>`[163, 162, 165]`</td>
+        <td><ColorSwatch value="rgb(163,162,165)" /></td>
+    </tr>
+    <tr>
+        <td>[Snow](../reference/engine/enums/Material.md)</td>
+        <td>`[235, 253, 255]`</td>
+        <td><ColorSwatch value="rgb(235,253,255)" /></td>
+    </tr>
+    <tr>
+        <td>[Wood](../reference/engine/enums/Material.md)</td>
+        <td>`[172, 148, 108]`</td>
+        <td><ColorSwatch value="rgb(172,148,108)" /></td>
+    </tr>
+    <tr>
+        <td>[WoodPlanks](../reference/engine/enums/Material.md)</td>
+        <td>`[172, 148, 108]`</td>
+        <td><ColorSwatch value="rgb(172,148,108)" /></td>
+    </tr>
+</tbody>
+</table>
+
+### Default physical properties
+
+The following table lists each material's default physical properties as detailed in the [PhysicalProperties](../reference/engine/datatypes/PhysicalProperties.md) reference. For information on customizing physical properties, see [physical properties](#physical-properties).
+
+<table size="small">
+  <thead>
+    <tr>
+      <th>Material</th>
+      <th>Density</th>
+      <th>Elasticity</th>
+      <th>ElasticityWeight</th>
+      <th>Friction</th>
+      <th>FrictionWeight</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>[Asphalt](../reference/engine/enums/Material.md)</td>
+      <td>`2.36`</td>
+      <td>`0.2`</td>
+      <td>`1`</td>
+      <td>`0.8`</td>
+      <td>`0.3`</td>
+    </tr>
+    <tr>
+      <td>[Basalt](../reference/engine/enums/Material.md)</td>
+      <td>`2.691`</td>
+      <td>`0.15`</td>
+      <td>`1`</td>
+      <td>`0.7`</td>
+      <td>`0.3`</td>
+    </tr>
+    <tr>
+      <td>[Brick](../reference/engine/enums/Material.md)</td>
+      <td>`1.922`</td>
+      <td>`0.15`</td>
+      <td>`1`</td>
+      <td>`0.8`</td>
+      <td>`0.3`</td>
+    </tr>
+		<tr>
+      <td>[Cardboard](../reference/engine/enums/Material.md)</td>
+      <td>`0.7`</td>
+      <td>`0.05`</td>
+      <td>`2`</td>
+      <td>`0.5`</td>
+      <td>`1`</td>
+    </tr>
+		<tr>
+      <td>[Carpet](../reference/engine/enums/Material.md)</td>
+      <td>`1.1`</td>
+      <td>`0.25`</td>
+      <td>`2`</td>
+      <td>`0.4`</td>
+      <td>`1`</td>
+    </tr>
+		<tr>
+      <td>[CeramicTiles](../reference/engine/enums/Material.md)</td>
+      <td>`2.4`</td>
+      <td>`0.2`</td>
+      <td>`1`</td>
+      <td>`0.51`</td>
+      <td>`1`</td>
+    </tr>
+		<tr>
+      <td>[ClayRoofTiles](../reference/engine/enums/Material.md)</td>
+      <td>`2`</td>
+      <td>`0.2`</td>
+      <td>`1`</td>
+      <td>`0.51`</td>
+      <td>`1`</td>
+    </tr>
+    <tr>
+      <td>[Cobblestone](../reference/engine/enums/Material.md)</td>
+      <td>`2.691`</td>
+      <td>`0.17`</td>
+      <td>`1`</td>
+      <td>`0.5`</td>
+      <td>`1`</td>
+    </tr>
+    <tr>
+      <td>[Concrete](../reference/engine/enums/Material.md)</td>
+      <td>`2.403`</td>
+      <td>`0.2`</td>
+      <td>`1`</td>
+      <td>`0.7`</td>
+      <td>`0.3`</td>
+    </tr>
+    <tr>
+      <td>[CorrodedMetal](../reference/engine/enums/Material.md)</td>
+      <td>`7.85`</td>
+      <td>`0.2`</td>
+      <td>`1`</td>
+      <td>`0.7`</td>
+      <td>`1`</td>
+    </tr>
+    <tr>
+      <td>[CrackedLava](../reference/engine/enums/Material.md)</td>
+      <td>`2.691`</td>
+      <td>`0.15`</td>
+      <td>`1`</td>
+      <td>`0.65`</td>
+      <td>`1`</td>
+    </tr>
+    <tr>
+      <td>[DiamondPlate](../reference/engine/enums/Material.md)</td>
+      <td>`7.85`</td>
+      <td>`0.25`</td>
+      <td>`1`</td>
+      <td>`0.35`</td>
+      <td>`1`</td>
+    </tr>
+    <tr>
+      <td>[Fabric](../reference/engine/enums/Material.md)</td>
+      <td>`0.7`</td>
+      <td>`0.05`</td>
+      <td>`1`</td>
+      <td>`0.35`</td>
+      <td>`1`</td>
+    </tr>
+    <tr>
+      <td>[Foil](../reference/engine/enums/Material.md)</td>
+      <td>`2.7`</td>
+      <td>`0.25`</td>
+      <td>`1`</td>
+      <td>`0.4`</td>
+      <td>`1`</td>
+    </tr>
+    <tr>
+      <td>[ForceField](../reference/engine/enums/Material.md)</td>
+      <td>`2.403`</td>
+      <td>`0.2`</td>
+      <td>`1`</td>
+      <td>`0.25`</td>
+      <td>`1`</td>
+    </tr>
+    <tr>
+      <td>[Glacier](../reference/engine/enums/Material.md)</td>
+      <td>`0.919`</td>
+      <td>`0.15`</td>
+      <td>`1`</td>
+      <td>`0.05`</td>
+      <td>`2`</td>
+    </tr>
+    <tr>
+      <td>[Glass](../reference/engine/enums/Material.md)</td>
+      <td>`2.403`</td>
+      <td>`0.2`</td>
+      <td>`1`</td>
+      <td>`0.25`</td>
+      <td>`1`</td>
+    </tr>
+    <tr>
+      <td>[Granite](../reference/engine/enums/Material.md)</td>
+      <td>`2.691`</td>
+      <td>`0.2`</td>
+      <td>`1`</td>
+      <td>`0.4`</td>
+      <td>`1`</td>
+    </tr>
+    <tr>
+      <td>[Grass](../reference/engine/enums/Material.md)</td>
+      <td>`0.9`</td>
+      <td>`0.1`</td>
+      <td>`1.5`</td>
+      <td>`0.4`</td>
+      <td>`1`</td>
+    </tr>
+    <tr>
+      <td>[Ground](../reference/engine/enums/Material.md)</td>
+      <td>`0.9`</td>
+      <td>`0.1`</td>
+      <td>`1`</td>
+      <td>`0.45`</td>
+      <td>`1`</td>
+    </tr>
+    <tr>
+      <td>[Ice](../reference/engine/enums/Material.md)</td>
+      <td>`0.919`</td>
+      <td>`0.15`</td>
+      <td>`1`</td>
+      <td>`0.02`</td>
+      <td>`3`</td>
+    </tr>
+    <tr>
+      <td>[LeafyGrass](../reference/engine/enums/Material.md)</td>
+      <td>`0.9`</td>
+      <td>`0.1`</td>
+      <td>`2`</td>
+      <td>`0.4`</td>
+      <td>`2`</td>
+    </tr>
+		<tr>
+      <td>[Leather](../reference/engine/enums/Material.md)</td>
+      <td>`0.86`</td>
+      <td>`0.25`</td>
+      <td>`1`</td>
+      <td>`0.35`</td>
+      <td>`1`</td>
+    </tr>
+    <tr>
+      <td>[Limestone](../reference/engine/enums/Material.md)</td>
+      <td>`2.691`</td>
+      <td>`0.15`</td>
+      <td>`1`</td>
+      <td>`0.5`</td>
+      <td>`1`</td>
+    </tr>
+    <tr>
+      <td>[Marble](../reference/engine/enums/Material.md)</td>
+      <td>`2.563`</td>
+      <td>`0.17`</td>
+      <td>`1`</td>
+      <td>`0.2`</td>
+      <td>`1`</td>
+    </tr>
+    <tr>
+      <td>[Metal](../reference/engine/enums/Material.md)</td>
+      <td>`7.85`</td>
+      <td>`0.25`</td>
+      <td>`1`</td>
+      <td>`0.4`</td>
+      <td>`1`</td>
+    </tr>
+    <tr>
+      <td>[Mud](../reference/engine/enums/Material.md)</td>
+      <td>`0.9`</td>
+      <td>`0.07`</td>
+      <td>`4`</td>
+      <td>`0.3`</td>
+      <td>`3`</td>
+    </tr>
+    <tr>
+      <td>[Neon](../reference/engine/enums/Material.md)</td>
+      <td>`0.7`</td>
+      <td>`0.2`</td>
+      <td>`1`</td>
+      <td>`0.3`</td>
+      <td>`1`</td>
+    </tr>
+    <tr>
+      <td>[Pavement](../reference/engine/enums/Material.md)</td>
+      <td>`2.691`</td>
+      <td>`0.17`</td>
+      <td>`1`</td>
+      <td>`0.5`</td>
+      <td>`0.3`</td>
+    </tr>
+    <tr>
+      <td>[Pebble](../reference/engine/enums/Material.md)</td>
+      <td>`2.403`</td>
+      <td>`0.17`</td>
+      <td>`1.5`</td>
+      <td>`0.4`</td>
+      <td>`1`</td>
+    </tr>
+		<tr>
+      <td>[Plaster](../reference/engine/enums/Material.md)</td>
+      <td>`0.75`</td>
+      <td>`0.2`</td>
+      <td>`1`</td>
+      <td>`0.6`</td>
+      <td>`0.3`</td>
+    </tr>
+    <tr>
+      <td>[Plastic](../reference/engine/enums/Material.md)</td>
+      <td>`0.7`</td>
+      <td>`0.5`</td>
+      <td>`1`</td>
+      <td>`0.3`</td>
+      <td>`1`</td>
+    </tr>
+    <tr>
+      <td>[Rock](../reference/engine/enums/Material.md)</td>
+      <td>`2.691`</td>
+      <td>`0.17`</td>
+      <td>`1`</td>
+      <td>`0.5`</td>
+      <td>`1`</td>
+    </tr>
+		<tr>
+      <td>[RoofShingles](../reference/engine/enums/Material.md)</td>
+      <td>`2.36`</td>
+      <td>`0.2`</td>
+      <td>`1`</td>
+      <td>`0.8`</td>
+      <td>`0.3`</td>
+    </tr>
+		<tr>
+      <td>[Rubber](../reference/engine/enums/Material.md)</td>
+      <td>`1.3`</td>
+      <td>`0.95`</td>
+      <td>`2`</td>
+      <td>`1.5`</td>
+      <td>`3`</td>
+    </tr>
+    <tr>
+      <td>[Salt](../reference/engine/enums/Material.md)</td>
+      <td>`2.165`</td>
+      <td>`0.05`</td>
+      <td>`1`</td>
+      <td>`0.5`</td>
+      <td>`1`</td>
+    </tr>
+    <tr>
+      <td>[Sand](../reference/engine/enums/Material.md)</td>
+      <td>`1.602`</td>
+      <td>`0.05`</td>
+      <td>`2.5`</td>
+      <td>`0.5`</td>
+      <td>`5`</td>
+    </tr>
+    <tr>
+      <td>[Sandstone](../reference/engine/enums/Material.md)</td>
+      <td>`2.691`</td>
+      <td>`0.15`</td>
+      <td>`1`</td>
+      <td>`0.5`</td>
+      <td>`5`</td>
+    </tr>
+    <tr>
+      <td>[SmoothPlastic](../reference/engine/enums/Material.md)</td>
+      <td>`0.7`</td>
+      <td>`0.5`</td>
+      <td>`1`</td>
+      <td>`0.2`</td>
+      <td>`1`</td>
+    </tr>
+    <tr>
+      <td>[Slate](../reference/engine/enums/Material.md)</td>
+      <td>`2.691`</td>
+      <td>`0.2`</td>
+      <td>`1`</td>
+      <td>`0.4`</td>
+      <td>`1`</td>
+    </tr>
+    <tr>
+      <td>[Snow](../reference/engine/enums/Material.md)</td>
+      <td>`0.9`</td>
+      <td>`0.03`</td>
+      <td>`4`</td>
+      <td>`0.3`</td>
+      <td>`3`</td>
+    </tr>
+    <tr>
+      <td>[Wood](../reference/engine/enums/Material.md)</td>
+      <td>`0.35`</td>
+      <td>`0.2`</td>
+      <td>`1`</td>
+      <td>`0.48`</td>
+      <td>`1`</td>
+    </tr>
+    <tr>
+      <td>[WoodPlanks](../reference/engine/enums/Material.md)</td>
+      <td>`0.35`</td>
+      <td>`0.2`</td>
+      <td>`1`</td>
+      <td>`0.48`</td>
+      <td>`1`</td>
+    </tr>
+  </tbody>
+</table>
+
+Related: [Subject index](../../Indexes/parts.md) · [Reference home](../../INDEX.md)

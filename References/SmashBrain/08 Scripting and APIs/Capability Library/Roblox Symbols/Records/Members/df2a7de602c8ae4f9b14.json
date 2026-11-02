@@ -1,0 +1,56 @@
+{
+  "symbol_id": "classes/Players/methods/Players:GetCharacterAppearanceInfoAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Players.yaml",
+  "source_sha256": "c7a3719b9687885cd322b592f941378d666b7dac7e6ffa475567b60820526362",
+  "member_sha256": "7d14a5683c35449b4f4eafb8c2a4e6980e30ef70905a336ce9255f40777f81e1",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Players:GetCharacterAppearanceInfoAsync",
+      "summary": "Returns information about the character appearance of a given user.\n",
+      "description": "This function returns information about a player's avatar on the Roblox\nwebsite in the form of a dictionary. It is not to be confused with\n`Class.Players:GetCharacterAppearanceAsync()|GetCharacterAppearanceAsync`,\nwhich actually loads the assets described by this method. You can use\n`Class.InsertService:LoadAsset()` to load the assets that are used in the\nplayer's avatar. The structure of the returned dictionary is as follows:\n\n<table>\n\t<thead>\n\t\t<tr>\n\t\t\t<th>Name</th>\n\t\t\t<th>Type</th>\n\t\t\t<th>Description</th>\n\t\t</tr>\n\t</thead>\n  <tr>\n    <td><code>assets</code></td>\n    <td>table (see below)</td>\n    <td>Describes the equipped assets (hats, body parts, etc)</td>\n  </tr>\n  <tr>\n    <td><code>bodyColors</code></td>\n    <td>table (see below)</td>\n    <td>Describes the BrickColor values for each limb</td>\n  </tr>\n  <tr>\n    <td><code>bodyColor3s</code></td>\n    <td>table (see below)</td>\n    <td>Describes the Color3 instance for each limb which may not match perfectly with bodyColors</td>\n  </tr>\n\t<tr>\n    <td><code>defaultPantsApplied</code></td>\n    <td>bool</td>\n    <td>Describes whether default pants are applied</td>\n  </tr>\n\t<tr>\n    <td><code>defaultShirtApplied</code></td>\n    <td>bool</td>\n    <td>Describes whether default shirt is applied</td>\n  </tr>\n  <tr>\n    <td><code>emotes</code></td>\n    <td>table (see below)</td>\n    <td>Describes the equipped emote animations</td>\n  </tr>\n\t<tr>\n    <td><code>playerAvatarType</code></td>\n    <td>string</td>\n    <td>Either \"R15\" or \"R6\"</td>\n  </tr>\n\t<tr>\n    <td><code>scales</code></td>\n    <td>table (see below)</td>\n    <td>Describes various body scaling factors</td>\n  </tr>\n</table>\n\n#### Assets Sub-Table\n\nThe `assets` table is an array of tables containing the following keys\nthat describe the assets currently equipped by the player:\n\n<table>\n\t<thead>\n\t\t<tr>\n\t\t\t<th>Name</th>\n\t\t\t<th>Type</th>\n\t\t\t<th>Description</th>\n\t\t</tr>\n\t</thead>\n\t<tr>\n    <td><code>id</code></td>\n    <td>number</td>\n    <td>The asset ID of the equipped asset</td>\n  </tr>\n\t<tr>\n    <td><code>assetType</code></td>\n    <td>table</td>\n    <td>A table with <code>name</code> and <code>id</code> fields, each describing the kind of asset equipped (\"Hat\", \"Face\", etc.)</td>\n  </tr>\n\t<tr>\n    <td><code>name</code></td>\n    <td>string</td>\n    <td>The name of the equipped asset</td>\n  </tr>\n</table>\n\n#### Scales Sub-Table\n\nThe `scales` table has the following keys, each a number corresponding to\none `Class.Humanoid` scaling property: `bodyType`, `head`, `height`,\n`proportion`, `depth`, `width`.\n\n#### Body Colors Sub-Table\n\nThe `bodyColors` table has the following keys, each a number corresponding\nto a `Datatype.BrickColor` ID number which can be used with\n`Datatype.BrickColor.new(id)`: `leftArmColorId`, `torsoColorId`,\n`rightArmColorId`, `headColorId`, `leftLegColorId`, `rightLegColorId`.\n",
+      "code_samples": [
+        "example-return-dictionary"
+      ],
+      "parameters": [
+        {
+          "name": "userId",
+          "type": "User",
+          "default": null,
+          "summary": "The \\*_userId_ of the specified player.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Dictionary",
+          "summary": "A dictionary containing information about the character appearance of\na given user.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

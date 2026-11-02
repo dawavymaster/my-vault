@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/SurfaceGui/properties/SurfaceGui.LightInfluence",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SurfaceGui.yaml",
+  "source_sha256": "f81867f935a2f332b8688372ff6e6217ba85bd025c5b0868bd4072e7de2a7d6e",
+  "member_sha256": "eb6c15e86c557af0f08c8b86afc1050b9592d739ef433bf615bf74683ded6ae6",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "SurfaceGui.LightInfluence",
+      "summary": "Controls how much the `Class.SurfaceGui` is influenced by environmental\nlighting.\n",
+      "description": "Controls how much the `Class.SurfaceGui` is influenced by environmental\nlighting, in a range from `0` to `1`. Setting this to `1` means that\nsurrounding lighting has complete control over the appearance, while\nsetting it to `0` means that the lighting has no effect.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "SurfaceGuiBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,129 @@
+{
+  "track": "Non-mesh VFX engine and lifecycle",
+  "createdUTC": "2026-10-17T06:13:02.295157+00:00",
+  "localWorkDate": "2026-10-16",
+  "notes": [
+    {
+      "path": "01 Specify particle birth and carrier motion separately.md",
+      "bodyWordCount": 770,
+      "sha256": "750385f84ffd453611c92d0fc8df100efe79c8931171f23567a9acb7f1855433",
+      "sourceURLs": [
+        "https://create.roblox.com/docs/effects/particle-emitters",
+        "https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter"
+      ],
+      "isIndex": false
+    },
+    {
+      "path": "02 Beam paths need attachment axes and texture units.md",
+      "bodyWordCount": 829,
+      "sha256": "b89f7a074ce2ac8c4caa900ffd6e597b1cf96457809dca0de952d68c4a677d7d",
+      "sourceURLs": [
+        "https://create.roblox.com/docs/effects/beams",
+        "https://create.roblox.com/docs/reference/engine/classes/Beam/Texture",
+        "https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Beam.yaml"
+      ],
+      "isIndex": false
+    },
+    {
+      "path": "03 Trails preserve history until the lifecycle clears it.md",
+      "bodyWordCount": 782,
+      "sha256": "e3ab564a878c185db1c5dd388c15b7f94a4e9407fca54e174488345d79fe6e05",
+      "sourceURLs": [
+        "https://create.roblox.com/docs/reference/engine/classes/Trail"
+      ],
+      "isIndex": false
+    },
+    {
+      "path": "04 Flipbook lifetime and texture sampling change the performance.md",
+      "bodyWordCount": 754,
+      "sha256": "8ad35b7a916d4a702bad87502c916d22dd9bff2a4f6d2780f596fbf0473ed95b",
+      "sourceURLs": [
+        "https://create.roblox.com/docs/effects/particle-emitters",
+        "https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter"
+      ],
+      "isIndex": false
+    },
+    {
+      "path": "05 Separate effect birth cancellation and replay authority.md",
+      "bodyWordCount": 752,
+      "sha256": "dbfd5d0ea3338b663e99a710f03a17307feacef918231d074e3f73eac3b9830c",
+      "sourceURLs": [
+        "https://create.roblox.com/docs/animation/events",
+        "https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter"
+      ],
+      "isIndex": false
+    },
+    {
+      "path": "06 Measure non-mesh cost without erasing the attack.md",
+      "bodyWordCount": 753,
+      "sha256": "0b7c3a9605469280a9e488eabd94062e98da48853fba6a8a3c9c7f7c6e0b008d",
+      "sourceURLs": [
+        "https://create.roblox.com/docs/performance-optimization/design",
+        "https://create.roblox.com/docs/performance-optimization/improve"
+      ],
+      "isIndex": false
+    },
+    {
+      "path": "07 Verify Forge editor runtime and export as separate contracts.md",
+      "bodyWordCount": 814,
+      "sha256": "caec6a89a7c96f31bc4265016b0ca95a6b1e2fd648237fb680ef14fba6c7e025",
+      "sourceURLs": [
+        "https://create.roblox.com/docs/reference/engine/classes/Beam/Texture",
+        "https://docs.zilibobi.dev/vfx-forge/effects/beam/",
+        "https://docs.zilibobi.dev/vfx-forge/effects/particle/",
+        "https://docs.zilibobi.dev/vfx-forge/module/usage/",
+        "https://github.com/zilibobi/forge-vfx/blob/main/README.md",
+        "https://zili.dev/forge",
+        "https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Beam.yaml"
+      ],
+      "isIndex": false
+    },
+    {
+      "path": "INDEX.md",
+      "bodyWordCount": 328,
+      "sha256": "ef4f2ddc490a92922d20c04433a7dd10cd922538526daafee4248b1a08121f90",
+      "sourceURLs": [],
+      "isIndex": true
+    }
+  ],
+  "substantiveNoteCount": 7,
+  "bodyWordsExcludingIndex": 5454,
+  "method": "Regex word count includes headings, link labels and URL tokens; excludes YAML frontmatter and index. Counts are not a claim of media review or tested implementation.",
+  "sourceURLs": [
+    "https://create.roblox.com/docs/animation/events",
+    "https://create.roblox.com/docs/effects/beams",
+    "https://create.roblox.com/docs/effects/particle-emitters",
+    "https://create.roblox.com/docs/performance-optimization/design",
+    "https://create.roblox.com/docs/performance-optimization/improve",
+    "https://create.roblox.com/docs/reference/engine/classes/Beam/Texture",
+    "https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter",
+    "https://create.roblox.com/docs/reference/engine/classes/Trail",
+    "https://docs.zilibobi.dev/vfx-forge/effects/beam/",
+    "https://docs.zilibobi.dev/vfx-forge/effects/particle/",
+    "https://docs.zilibobi.dev/vfx-forge/module/usage/",
+    "https://github.com/zilibobi/forge-vfx/blob/main/README.md",
+    "https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Beam.yaml",
+    "https://zili.dev/forge"
+  ],
+  "validation": {
+    "localMarkdownLinksChecked": true,
+    "brokenLocalLinks": [],
+    "metadataErrors": []
+  },
+  "evidence": {
+    "primaryDocumentationResearched": true,
+    "newMediaDownloaded": 0,
+    "continuousVideoReviews": 0,
+    "audioReviews": 0,
+    "newStudioTests": 0,
+    "liveGameChanges": 0,
+    "pluginInstalls": 0
+  },
+  "newForgeQuestions": [
+    "EmitDuration documentation repeats delay description; local implementation semantics unverified",
+    "Forge Beam Speed curve must not be equated automatically with native Beam.TextureSpeed",
+    "Finished promise completion is not established as all visible residue expired",
+    "Global deinit is not established as per-cast cancellation"
+  ],
+  "integrationReview": "Primary-source links added; modified hashes and word counts refreshed."
+}

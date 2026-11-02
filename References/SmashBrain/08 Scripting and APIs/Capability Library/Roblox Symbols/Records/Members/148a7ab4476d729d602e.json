@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Highlight/properties/Highlight.DepthMode",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Highlight.yaml",
+  "source_sha256": "f97a847a1b1b7fd00eb04efe486dd4a44b2649ab512862fa98f186c29a63461c",
+  "member_sha256": "fb11dbc2a3a2046ce9e63deb9311fec30d9a8e77c916ada49d815e0c81af0e57",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Highlight.DepthMode",
+      "summary": "Controls how the `Class.Highlight` effect displays with respect to other\nobjects in the world.\n",
+      "description": "Controls how the `Class.Highlight` effect displays with respect to other\nobjects in the world. You can set this property to one of the following\noptions:\n\n- `Enum.HighlightDepthMode.AlwaysOnTop|AlwaysOnTop` — Allows the highlight\n  to display regardless if there are objects between the camera and the\n  highlighted object. This means the viewer is always able to see the\n  highlight regardless of what is between the highlighted object and the\n  camera.\n\n- `Enum.HighlightDepthMode.Occluded|Occluded` — Hides the highlight if\n  there are objects between the camera and the highlighted object. This\n  means the viewer is only able to see the object if there are no\n  obstructing objects between the highlighted object and the camera's\n  view.\n\n<table size=\"small\">\n<tbody>\n  <tr>\n    <td width=\"50%\">\n      <figure>\n      <img src=\"/assets/ui/highlighting-objects/DepthMode-AlwaysOnTop.jpg\" />\n      <figcaption>DepthMode = AlwaysOnTop</figcaption>\n      </figure>\n    </td>\n    <td width=\"50%\">\n      <figure>\n      <img src=\"/assets/ui/highlighting-objects/DepthMode-Occluded.jpg\" />\n      <figcaption>DepthMode = Occluded</figcaption>\n      </figure>\n    </td>\n  </tr>\n</tbody>\n</table>\n",
+      "code_samples": [],
+      "type": "HighlightDepthMode",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

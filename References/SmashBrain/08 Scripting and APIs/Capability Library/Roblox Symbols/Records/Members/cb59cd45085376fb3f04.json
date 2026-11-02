@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/TextChannel/events/TextChannel.MessageReceived",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextChannel.yaml",
+  "source_sha256": "e0f6a686ba1232e37dd5d6a9bef0560d0c58ebd8627b1a3ecff2132d031a0779",
+  "member_sha256": "3ca98455f18a28570c116499dec80a58f7ea497c886fe1f9ed094b44dc87da9c",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "TextChannel.MessageReceived",
+      "summary": "Fires when `Class.TextChannel:DisplaySystemMessage()` is invoked on the\nclient, or when the client receives a valid\n`Class.TextChannel:SendAsync()` response from the server.\n",
+      "description": "Like `Class.TextChatService.MessageReceived`, fires when\n`Class.TextChannel:DisplaySystemMessage()` is invoked on the client, or\nwhen the client receives a valid `Class.TextChannel:SendAsync()` response\nfrom the server. This event is only fired on the client.\n\nIf the server's `Class.TextChannel.ShouldDeliverCallback` property is\nbound and returns `false`, the client will not fire\n`Class.TextChannel.MessageReceived`.\n\nUse the `Class.TextChatMessage` parameter to get the `Class.TextSource`\nand the text of the message (with `Class.TextChatMessage.Text`).\n\nThe `Class.TextChatMessage` parameter is the final result of any functions\nbound to `Class.TextChatService.OnIncomingMessage` or\n`Class.TextChannel.OnIncomingMessage`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "incomingMessage",
+          "type": "TextChatMessage",
+          "default": null,
+          "summary": "The received `Class.TextChatMessage`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

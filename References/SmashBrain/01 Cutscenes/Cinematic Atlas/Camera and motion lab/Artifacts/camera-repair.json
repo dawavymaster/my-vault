@@ -1,0 +1,72 @@
+{
+  "error": "Initial scene.camera assignment was overridden by bound timeline marker during rendering; three old crossed renders show safe camera and must not be used as control.",
+  "fix": "Bind Contact marker to alternate camera for control render; assert active camera before/after. Restore safe binding afterward.",
+  "correctedRenders": [
+    {
+      "frame": 24,
+      "actualCameraAfterRender": "Control opposite-side contact",
+      "screenOrder": -0.37804970145225525,
+      "path": "crossed-v2-024.png",
+      "sha256": "f73216f614e3bb3b6915ad0afbb01125f8fa1a76489ba7a5bb561c13c45de568"
+    },
+    {
+      "frame": 30,
+      "actualCameraAfterRender": "Control opposite-side contact",
+      "screenOrder": -0.3231581747531891,
+      "path": "crossed-v2-030.png",
+      "sha256": "9411676b7b47ec250be234723cdc1562d9af7f954c119fbcbe788afef5cb792f"
+    },
+    {
+      "frame": 36,
+      "actualCameraAfterRender": "Control opposite-side contact",
+      "screenOrder": -0.3231581747531891,
+      "path": "crossed-v2-036.png",
+      "sha256": "0b35ac5cdf1934ea2459f692b252384b09cd4d349883585b9a3d2be474c43469"
+    }
+  ],
+  "freshLoadChecks": [
+    {
+      "name": "fresh-load camera frame 1",
+      "pass": true
+    },
+    {
+      "name": "fresh-load camera frame 23",
+      "pass": true
+    },
+    {
+      "name": "fresh-load camera frame 24",
+      "pass": true
+    },
+    {
+      "name": "fresh-load camera frame 47",
+      "pass": true
+    },
+    {
+      "name": "fresh-load camera frame 48",
+      "pass": true
+    },
+    {
+      "name": "fresh-load camera frame 72",
+      "pass": true
+    },
+    {
+      "name": "fresh-load actual contact point error",
+      "pass": true
+    },
+    {
+      "name": "corrected control reverses projected order",
+      "pass": true
+    },
+    {
+      "name": "three corrected files differ from prior mislabeled renders",
+      "pass": true
+    }
+  ],
+  "actualContactGapAt30": 0.0,
+  "savedBlendUnchanged": true,
+  "failedFramesRetained": [
+    "crossed-024.png",
+    "crossed-030.png",
+    "crossed-036.png"
+  ]
+}

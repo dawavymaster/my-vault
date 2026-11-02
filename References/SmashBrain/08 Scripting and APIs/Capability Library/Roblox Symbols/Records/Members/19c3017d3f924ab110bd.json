@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/EditableMesh/methods/EditableMesh:GetVertexBoneWeights",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/EditableMesh.yaml",
+  "source_sha256": "651ee351f71685090ff2cd1583c46a71bf7e7dc20bef423a7b9e349ff05b5576",
+  "member_sha256": "fe2703971904426846f8570b97d5b6e662df33b4079a0e0a801ab2440b38b815",
+  "source_ordinals": [
+    53
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "EditableMesh:GetVertexBoneWeights",
+      "summary": "Returns skinning blend weights for each bone that is associated with the\nvertex.\n",
+      "description": "Returns an array of blend weights (each between `0` and `1`) for the bones\ninfluencing this vertex during skeletal deformation. The returned array\ncorresponds index-by-index with the bone IDs returned by\n`Class.EditableMesh:GetVertexBones()|GetVertexBones()` for the same\nvertex.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "vertexId",
+          "type": "int64",
+          "default": null,
+          "summary": "Vertex ID for which to get the associated bone weights.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "Skinning blend weights for each bone that is associated with the\nvertex.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": [
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,70 @@
+{
+  "symbol_id": "classes/UserInputService/events/UserInputService.TouchRotate",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UserInputService.yaml",
+  "source_sha256": "f0485ef80d6f5b5201b64a2d38a4c9e02a012a26a219068a0569c7b42bf81895",
+  "member_sha256": "5b001d5918fd7ba881a2d8652060a93aa1ec3672cc55a97fec8c8543a058db33",
+  "source_ordinals": [
+    19
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "UserInputService.TouchRotate",
+      "summary": "Fires when a user rotates two fingers on the screen of a\n`Class.UserInputService.TouchEnabled|TouchEnabled` device.\n",
+      "description": "This event fires when a user rotates two fingers on the screen of a\n`Class.UserInputService.TouchEnabled|TouchEnabled` device.\n\nNote that this event only fires when the Roblox client window is in focus.\nIt will not fire when the window is minimized.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "touchPositions",
+          "type": "Array",
+          "default": null,
+          "summary": "An array of `Datatype.Vector2|Vector2s` indicating the positions of\nthe fingers involved in the gesture.\n"
+        },
+        {
+          "name": "rotation",
+          "type": "float",
+          "default": null,
+          "summary": "The number of degree the gesture has rotated since the start of the\ngesture.\n"
+        },
+        {
+          "name": "velocity",
+          "type": "float",
+          "default": null,
+          "summary": "The change in rotation (in degrees) divided by the duration of the\nchange (in seconds).\n"
+        },
+        {
+          "name": "state",
+          "type": "UserInputState",
+          "default": null,
+          "summary": "The `Enum.UserInputState` of the gesture.\n"
+        },
+        {
+          "name": "gameProcessedEvent",
+          "type": "boolean",
+          "default": null,
+          "summary": "Indicates whether the engine internally observed this input and acted\non it. Generally this refers to UI processing, so if a button was\ntouched or clicked from this input, `gameProcessedEvent` will be\n`true`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

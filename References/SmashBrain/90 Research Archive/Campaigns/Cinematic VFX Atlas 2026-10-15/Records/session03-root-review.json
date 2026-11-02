@@ -1,0 +1,100 @@
+{
+  "reviewer": "verify_engineering_agents",
+  "reviewedUtc": "2026-10-16T08:48:09.031479+00:00",
+  "scope": "Read all five notes and folder index. Compared source claims with local publisher HTML and the live Omni-Effects v4 HTML. Inspected all seven existing contact sheets covering the 81 already-recorded requested samples. No new media downloads, continuous playback, audio review or runtime execution.",
+  "findings": [],
+  "boundaryAssessment": {
+    "particleDrivenVsMeshFree": "Correctly separates simulation data from rendered geometry; local Returnal text explicitly describes cylindrical meshes driven by NGP particle positions.",
+    "aiVideoVsRuntimeAsset": "Omni-Effects note stays within paper-described video synthesis; explicitly marks local execution and Roblox export as untested. Appendix G supports the stated degradation beyond two combined effect categories.",
+    "visualClaims": "Saros layer and silhouette descriptions and Twaff sampled-frame descriptions agree with inspected contact sheets. Transition and loop timing are bounded by explicit sampled-review caveats.",
+    "gameplayRules": "No implementation or control-denial changes proposed as already authorized; G-only constraint retained.",
+    "redundancy": "Notes cover distinct spawn staging, representation tradeoffs, style grammar, terminology and AI spatial ownership questions; no concrete padding defect identified."
+  },
+  "checks": {
+    "notesInManifest": 5,
+    "allNoteHashesMatch": true,
+    "recordedBodyWordsSum": 3761,
+    "bodyWordsSumMatches": true,
+    "localLinksChecked": 34,
+    "brokenLinks": [],
+    "mediaFiles": [
+      {
+        "id": "saros-08",
+        "fileExists": true,
+        "bytesMatch": true,
+        "hashMatches": true
+      },
+      {
+        "id": "saros-15",
+        "fileExists": true,
+        "bytesMatch": true,
+        "hashMatches": true
+      },
+      {
+        "id": "saros-19",
+        "fileExists": true,
+        "bytesMatch": true,
+        "hashMatches": true
+      },
+      {
+        "id": "saros-20",
+        "fileExists": true,
+        "bytesMatch": true,
+        "hashMatches": true
+      },
+      {
+        "id": "Jl4OLFWu63E",
+        "fileExists": true,
+        "bytesMatch": true,
+        "hashMatches": true
+      }
+    ],
+    "totalMediaBytes": 39466758,
+    "mediaBytesMatch": true,
+    "requestedSamples": 81,
+    "sampleCountMatches": true,
+    "sampleFilesMissing": []
+  },
+  "noteHashChecks": [
+    {
+      "path": "03 VFX/Cinematic Atlas/Studio VFX case studies/Saros spawn - assemble a body and then release the image.md",
+      "recordedHashMatches": true
+    },
+    {
+      "path": "03 VFX/Cinematic Atlas/Studio VFX case studies/Saros comparison clips - separate surface flow volume and reactive detail.md",
+      "recordedHashMatches": true
+    },
+    {
+      "path": "03 VFX/Cinematic Atlas/Studio VFX case studies/Twaff showcase - build a visual dialect before adding more detail.md",
+      "recordedHashMatches": true
+    },
+    {
+      "path": "03 VFX/Cinematic Atlas/Studio VFX case studies/Particle-driven is not the same as mesh-free.md",
+      "recordedHashMatches": true
+    },
+    {
+      "path": "03 VFX/Cinematic Atlas/Studio VFX case studies/Omni-Effects - spatial ownership tests for AI concept video.md",
+      "recordedHashMatches": true
+    }
+  ],
+  "sourcesInspected": [
+    {
+      "path": "outputs/SmashBrainCinematicAtlas/session03-returnal.html",
+      "sections": "NGP, cylindrical tentacles and volumetric effects"
+    },
+    {
+      "path": "outputs/SmashBrainCinematicAtlas/session03-saros.html",
+      "sections": "spawn spline targets, fog and reactive skull descriptions"
+    },
+    {
+      "url": "https://arxiv.org/html/2508.07981v4",
+      "sections": "introductory spatial-mask claims, method description and Appendix G limitation"
+    }
+  ],
+  "limits": [
+    "Reviewer inspected existing stills, not complete source playback.",
+    "Source descriptions are publisher/paper claims, not independently reproduced studio or model capabilities.",
+    "External link availability beyond the consulted paper was not revalidated; local saved publisher evidence was used."
+  ],
+  "writes": "This review JSON only; canonical notes and shared indexes left unchanged."
+}

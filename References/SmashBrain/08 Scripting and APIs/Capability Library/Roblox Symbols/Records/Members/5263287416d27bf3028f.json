@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/Player/events/Player.CharacterAdded",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "73b0089104546cca6038d0663bfcabb4933c1bcb9a3573826fc69bfa3ce61455",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Player.CharacterAdded",
+      "summary": "Fires when a player's character spawns or respawns.\n",
+      "description": "This event fires when a player's character spawns or respawns. It fires\nsoon after setting `Class.Player.Character|Character` to a non-`nil` value\nor calling `Class.Player:LoadCharacterAsync()|LoadCharacterAsync()`, which\nis before the character is parented to the `Class.Workspace`.\n\nThis can be used alongside the\n`Class.Player.CharacterRemoving|CharacterRemoving` event which fires right\nbefore a player's character is about to be removed, typically after death.\nAs such, both of these events can potentially fire many times as players\ndie then respawn in a place.\n\nNote that the `Class.Humanoid` and its default body parts (head, torso,\nand limbs) will exist on the server when this event fires, but clothing\nitems like `Class.Hat|Hats`, `Class.Shirt|Shirts`, and `Class.Pants` might\ntake a few seconds to be added to the character. The parts will also take\ntime to replicate to clients. Connect `Class.Instance.ChildAdded` on the\nadded character to detect these, or wait for the\n`Class.Player.CharacterAppearanceLoaded|CharacterAppearanceLoaded` event\nto be sure the character has everything equipped.\n\nIf you instead need to track when a player joins/leaves the experience,\nuse the events `Class.Players.PlayerAdded` and\n`Class.Players.PlayerRemoving`.\n",
+      "code_samples": [
+        "spawns-and-despawns",
+        "accessory-remover"
+      ],
+      "parameters": [
+        {
+          "name": "character",
+          "type": "Model",
+          "default": null,
+          "summary": "An instance of the character that spawned/respawned.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

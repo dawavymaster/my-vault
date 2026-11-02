@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/TremoloSoundEffect/properties/TremoloSoundEffect.Duty",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TremoloSoundEffect.yaml",
+  "source_sha256": "d7ce9ea6883e867d60a1af7ee95353b6ad40f976b25e8f0b488685f8d38636e8",
+  "member_sha256": "18e8da902087e091aba2a0d751048a1e2e31e9e974d629cbe14be04603cb9bf1",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TremoloSoundEffect.Duty",
+      "summary": "Controls how long during one volume oscillation the effect will be active.\n",
+      "description": "Range: 0 to 1 (default 0.5) Controls how long during one volume\noscillation the effect will be active, specifically what percentage\nbetween 0 (0%) and 1 (100%).\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "LegacySound"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "SoundEffect"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

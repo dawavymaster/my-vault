@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/UIStroke/properties/UIStroke.ZIndex",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UIStroke.yaml",
+  "source_sha256": "d005a1fe415e053d991d27e1034f4a31f9fe0f703434ba1c6bab775019c2856f",
+  "member_sha256": "4d1d3369ff8e19d8138a8fd4b468b275a7515fef5ff245e102f011418acc8627",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UIStroke.ZIndex",
+      "summary": "Determines the order in which the stroke renders relative to sibling\n`Class.UIStroke` instances.\n",
+      "description": "This property determines the order in which the stroke renders relative to\nsibling `Class.UIStroke` instances. Those with a lower `ZIndex` render\nunder (behind) those with a higher `ZIndex`.\n\nNote that the rendering order for `Class.UIStroke` instances with the same\n`ZIndex` is undefined. Do not apply multiple `Class.UIStroke` instances\nwith the same `ZIndex` if their rendering order matters.\n",
+      "code_samples": [],
+      "type": "int",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "UIComponent"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

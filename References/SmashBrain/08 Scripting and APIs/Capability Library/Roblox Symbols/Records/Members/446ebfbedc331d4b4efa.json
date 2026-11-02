@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/InputBinding/properties/InputBinding.ClampMagnitudeToOne",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/InputBinding.yaml",
+  "source_sha256": "d236f5bc710ba4009ca15c4f2bc23ceb01da59ec491deb0b0df064fa9461fdee",
+  "member_sha256": "37d6309c8e4c9e7d1be23d4f88d7234451f5ea4168d9e38888f36e8b64d66271",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "InputBinding.ClampMagnitudeToOne",
+      "summary": "Specifies how the binding normalizes composite directional input to a\nmaximum magnitude of `1`.\n",
+      "description": "Determines whether the binding normalizes the combined composite\ndirectional vector to a maximum magnitude of `1` only if it exceeds that\nlength. This prevents diagonal composite inputs (for example\n`Class.InputBinding.Up|Up` and `Class.InputBinding.Right|Right` pressed\nsimultaneously) from producing a magnitude greater than `1`, ensuring\nconsistent movement speed regardless of the keys held. Default is `true`.\n\nThis property only applies when the parent action's\n`Class.InputAction.Type|Type` is `Enum.InputActionType|Direction1D`,\n`Enum.InputActionType|Direction2D`, or `Enum.InputActionType|Direction3D`.\n\nSet this to `false` when input axes should remain independent of one\nanother, such as 3D freecam movement, or when combining inputs whose raw\nvalues can exceed `1` (for example mouse wheel velocity) and you want to\nhandle scaling yourself.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Composite Directions",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

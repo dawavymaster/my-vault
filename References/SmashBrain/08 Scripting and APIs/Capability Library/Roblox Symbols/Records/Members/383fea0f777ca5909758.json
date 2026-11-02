@@ -1,0 +1,29 @@
+{
+  "symbol_id": "datatypes/RaycastParams/properties/RaycastParams.ExcludeInstances",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/RaycastParams.yaml",
+  "source_sha256": "a4a683b8851e167877972d29ffcc1a662d0175ed2bad3edbc87efd82261a18a0",
+  "member_sha256": "42513c6c5203784f7febdb3b63be121609611ca2f1c23de74894e5995bd652d2",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "RaycastParams.ExcludeInstances",
+      "type": "{Instance}?",
+      "summary": "An optional array of instances whose descendants will be excluded from the\nquery.\n",
+      "description": "An optional array of instances whose descendants will be excluded from the\nquery. This property can be used simultaneously with\n`Datatype.RaycastParams.IncludeInstances|IncludeInstances` to allow for\nmixed filtering, for example including a large folder but excluding\nspecific child instances. If an instance matches both an exclude and\ninclude filter, exclusions take priority over inclusions.\n",
+      "default": null,
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

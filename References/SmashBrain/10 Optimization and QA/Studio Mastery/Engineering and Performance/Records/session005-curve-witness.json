@@ -1,0 +1,326 @@
+{
+  "scope": "Actual Blender FCurve evaluation versus original independent cubic reconstruction of selected companion scalar metadata; no Eclipse destination",
+  "started_utc": "2026-10-25T11:39:40.980260+00:00",
+  "finished_utc": "2026-10-25T11:39:41.139428+00:00",
+  "blender_version": "4.4.3",
+  "build_hash": "802179c51ccc",
+  "script_sha256": "2e9e5d36a4bf9ca1045e181fb0999c3f491a410c90d669ad12904b279e6c9dc5",
+  "sources": [
+    {
+      "file": "authored.py",
+      "sha256": "de6b3ae5365bc2a2f1c047737a2dc2ad9f86bb5365286596c64ee8f9bedc2016"
+    },
+    {
+      "file": "interpolation.py",
+      "sha256": "5ecd928c60c6a2dafc49a975279f507a251a37875d0843b6a2bb705ece2d4624"
+    }
+  ],
+  "cases": [
+    {
+      "name": "crossing-handles",
+      "record": {
+        "style": "BEZIER",
+        "easing": "AUTO",
+        "back": 1.7015800476074219,
+        "amplitude": 0.800000011920929,
+        "period": 4.099999904632568,
+        "start": 0.0,
+        "finish": 1.0,
+        "leftType": "FREE",
+        "rightType": "FREE",
+        "left": [
+          9.0,
+          5.0
+        ],
+        "right": [
+          1.0,
+          -3.0
+        ]
+      },
+      "samples": [
+        {
+          "source_frame": 0,
+          "destination_frame": 0,
+          "source_value": 0.0,
+          "reconstructed_value": 6.3527471044072525e-21,
+          "absolute_error": 6.3527471044072525e-21
+        },
+        {
+          "source_frame": 1.0,
+          "destination_frame": 1.0,
+          "source_value": 0.5389005541801453,
+          "reconstructed_value": 0.5389005542198896,
+          "absolute_error": 3.9744318947043666e-11
+        },
+        {
+          "source_frame": 2.3000000000000003,
+          "destination_frame": 2.3000000000000003,
+          "source_value": 1.1686598062515259,
+          "reconstructed_value": 1.1686598064322553,
+          "absolute_error": 1.807294314204455e-10
+        },
+        {
+          "source_frame": 4.0,
+          "destination_frame": 4.0,
+          "source_value": 1.6982711553573608,
+          "reconstructed_value": 1.6982711635763852,
+          "absolute_error": 8.219024349997994e-09
+        },
+        {
+          "source_frame": 5.0,
+          "destination_frame": 5.0,
+          "source_value": 0.875,
+          "reconstructed_value": 0.8750000000000011,
+          "absolute_error": 1.1102230246251565e-15
+        },
+        {
+          "source_frame": 6.1,
+          "destination_frame": 6.1,
+          "source_value": -0.16131591796875,
+          "reconstructed_value": -0.16131536053201323,
+          "absolute_error": 5.574367367700006e-07
+        },
+        {
+          "source_frame": 8.0,
+          "destination_frame": 8.0,
+          "source_value": 0.2071514129638672,
+          "reconstructed_value": 0.20715071000977892,
+          "absolute_error": 7.029540882719232e-07
+        },
+        {
+          "source_frame": 9.3,
+          "destination_frame": 9.3,
+          "source_value": 0.6986331939697266,
+          "reconstructed_value": 0.6986312218072297,
+          "absolute_error": 1.972162496866048e-06
+        },
+        {
+          "source_frame": 10,
+          "destination_frame": 10,
+          "source_value": 1.0,
+          "reconstructed_value": 1.0,
+          "absolute_error": 0.0
+        }
+      ],
+      "maximum_error": 1.972162496866048e-06
+    },
+    {
+      "name": "clipped-crossing",
+      "record": {
+        "style": "BEZIER",
+        "easing": "AUTO",
+        "back": 1.7015800476074219,
+        "amplitude": 0.800000011920929,
+        "period": 4.099999904632568,
+        "start": 1.033062219619751,
+        "finish": 0.2071514129638672,
+        "leftType": "FREE",
+        "rightType": "FREE",
+        "left": [
+          7.175550977512404,
+          3.432580384047903
+        ],
+        "right": [
+          2.8244490224845697,
+          -1.512651336384978
+        ]
+      },
+      "samples": [
+        {
+          "source_frame": 2,
+          "destination_frame": 2,
+          "source_value": 1.033062219619751,
+          "reconstructed_value": 1.033062219619751,
+          "absolute_error": 0.0
+        },
+        {
+          "source_frame": 2.6,
+          "destination_frame": 2.6,
+          "source_value": 1.2962931394577026,
+          "reconstructed_value": 1.296293233640032,
+          "absolute_error": 9.418232926883263e-08
+        },
+        {
+          "source_frame": 3.38,
+          "destination_frame": 3.38,
+          "source_value": 1.5747772455215454,
+          "reconstructed_value": 1.5747773674173358,
+          "absolute_error": 1.2189579035037923e-07
+        },
+        {
+          "source_frame": 4.4,
+          "destination_frame": 4.4,
+          "source_value": 1.6727280616760254,
+          "reconstructed_value": 1.672728128062522,
+          "absolute_error": 6.63864965222416e-08
+        },
+        {
+          "source_frame": 5.0,
+          "destination_frame": 5.0,
+          "source_value": 0.875,
+          "reconstructed_value": 0.8750000969425789,
+          "absolute_error": 9.694257885328739e-08
+        },
+        {
+          "source_frame": 5.66,
+          "destination_frame": 5.66,
+          "source_value": -0.07447052001953125,
+          "reconstructed_value": -0.07446958398934803,
+          "absolute_error": 9.360301832239681e-07
+        },
+        {
+          "source_frame": 6.800000000000001,
+          "destination_frame": 6.800000000000001,
+          "source_value": -0.1089487075805664,
+          "reconstructed_value": -0.10894763492573342,
+          "absolute_error": 1.0726548329842434e-06
+        },
+        {
+          "source_frame": 7.58,
+          "destination_frame": 7.58,
+          "source_value": 0.07594680786132812,
+          "reconstructed_value": 0.0759484155705162,
+          "absolute_error": 1.6077091880700722e-06
+        },
+        {
+          "source_frame": 8,
+          "destination_frame": 8,
+          "source_value": 0.2071514129638672,
+          "reconstructed_value": 0.2071514129638672,
+          "absolute_error": 0.0
+        }
+      ],
+      "maximum_error": 1.6077091880700722e-06
+    },
+    {
+      "name": "retimed-clipped",
+      "record": {
+        "style": "BEZIER",
+        "easing": "AUTO",
+        "back": 1.7015800476074219,
+        "amplitude": 0.800000011920929,
+        "period": 4.099999904632568,
+        "start": 1.033062219619751,
+        "finish": 0.2071514129638672,
+        "leftType": "FREE",
+        "rightType": "FREE",
+        "left": [
+          17.93887744378101,
+          3.432580384047903
+        ],
+        "right": [
+          7.061122556211425,
+          -1.512651336384978
+        ]
+      },
+      "samples": [
+        {
+          "source_frame": 2,
+          "destination_frame": 5.0,
+          "source_value": 1.033062219619751,
+          "reconstructed_value": 1.033062219619751,
+          "absolute_error": 0.0
+        },
+        {
+          "source_frame": 2.6,
+          "destination_frame": 6.5,
+          "source_value": 1.2962931394577026,
+          "reconstructed_value": 1.296293233640032,
+          "absolute_error": 9.418232926883263e-08
+        },
+        {
+          "source_frame": 3.38,
+          "destination_frame": 8.45,
+          "source_value": 1.5747772455215454,
+          "reconstructed_value": 1.5747773674173358,
+          "absolute_error": 1.2189579035037923e-07
+        },
+        {
+          "source_frame": 4.4,
+          "destination_frame": 11.0,
+          "source_value": 1.6727280616760254,
+          "reconstructed_value": 1.672728128062522,
+          "absolute_error": 6.63864965222416e-08
+        },
+        {
+          "source_frame": 5.0,
+          "destination_frame": 12.5,
+          "source_value": 0.875,
+          "reconstructed_value": 0.8750000969425789,
+          "absolute_error": 9.694257885328739e-08
+        },
+        {
+          "source_frame": 5.66,
+          "destination_frame": 14.15,
+          "source_value": -0.07447052001953125,
+          "reconstructed_value": -0.07446958398934803,
+          "absolute_error": 9.360301832239681e-07
+        },
+        {
+          "source_frame": 6.800000000000001,
+          "destination_frame": 17.0,
+          "source_value": -0.1089487075805664,
+          "reconstructed_value": -0.10894763492573387,
+          "absolute_error": 1.0726548325401541e-06
+        },
+        {
+          "source_frame": 7.58,
+          "destination_frame": 18.95,
+          "source_value": 0.07594680786132812,
+          "reconstructed_value": 0.0759484155705153,
+          "absolute_error": 1.6077091871818938e-06
+        },
+        {
+          "source_frame": 8,
+          "destination_frame": 20.0,
+          "source_value": 0.2071514129638672,
+          "reconstructed_value": 0.2071514129638672,
+          "absolute_error": 0.0
+        }
+      ],
+      "maximum_error": 1.6077091871818938e-06
+    }
+  ],
+  "checks": [
+    {
+      "name": "crossing-handles preserves tested scalar values",
+      "passed": true,
+      "maximum_error": 1.972162496866048e-06
+    },
+    {
+      "name": "clipped-crossing preserves tested scalar values",
+      "passed": true,
+      "maximum_error": 1.6077091880700722e-06
+    },
+    {
+      "name": "retimed-clipped preserves tested scalar values",
+      "passed": true,
+      "maximum_error": 1.6077091871818938e-06
+    },
+    {
+      "name": "segment spanning another authored key returns no single-segment representation",
+      "passed": true
+    },
+    {
+      "name": "ordinary active action provides evaluated values and segments",
+      "passed": true
+    },
+    {
+      "name": "active curve modifier disables exact values and segments metadata",
+      "passed": true
+    },
+    {
+      "name": "NLA records retain timing while omitting exact segment metadata",
+      "passed": true
+    }
+  ],
+  "passed": 7,
+  "total": 7,
+  "success": true,
+  "limits": [
+    "Scalar Bezier source-function fixture only.",
+    "No full pose, quaternion, arbitrary driver or destination consumer equivalence.",
+    "Curve metadata flags are not automatic approval of playback.",
+    "No source module registration or installed addon change."
+  ]
+}

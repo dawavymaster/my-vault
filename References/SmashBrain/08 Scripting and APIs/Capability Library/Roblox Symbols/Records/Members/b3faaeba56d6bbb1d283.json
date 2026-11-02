@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/Humanoid/properties/Humanoid.Sit",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "1b6c5acac5f18e0f1630754b3dea234b82c630fad651817b94bccadd15cac688",
+  "source_ordinals": [
+    30
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Humanoid.Sit",
+      "summary": "Describes whether the `Class.Humanoid` is currently sitting.\n",
+      "description": "The Sit property is a boolean that indicates whether the `Class.Humanoid`\nis currently sitting. `Class.Humanoid|Humanoids` can be forced into a\nsitting state by setting this property's value to true. If the\n`Class.Humanoid` isn't attached to a seat while in its sitting state, it\nwill trip over with no collision in its legs. A `Class.Humanoid` can\nescape from the sitting state by jumping.\n\nNote:\n\n- The `Class.Seat` or `Class.VehicleSeat` the `Class.Humanoid` is sitting\n  on can be obtained using the `Class.Humanoid.SeatPart` property\n- It is possible to detect when a Humanoid sits by connecting to the\n  `Class.Humanoid.Seated` event.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Control",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "AvatarBehavior"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

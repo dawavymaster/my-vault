@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/UnreliableRemoteEvent/events/UnreliableRemoteEvent.OnClientEvent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UnreliableRemoteEvent.yaml",
+  "source_sha256": "45d932ee9f438465c954b35efcf6861d948a6370a9afda82fb1283a98ff5001f",
+  "member_sha256": "530e5ba37414b6e15e6248b8cf7117a0e38218df4514a5d2118f33c62c756cc7",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "UnreliableRemoteEvent.OnClientEvent",
+      "summary": "Fires from a `Class.LocalScript` when either\n`Class.UnreliableRemoteEvent:FireClient()|FireClient()` or\n`Class.UnreliableRemoteEvent:FireAllClients()|FireAllClients()` is called\non the same `Class.UnreliableRemoteEvent` instance from a `Class.Script`,\nalthough this firing is not guaranteed even if one of the above methods\nare called. This can occur due to packet loss or to maintain optimal\nengine performance.\n",
+      "description": "Fires from a `Class.LocalScript` when either\n`Class.UnreliableRemoteEvent:FireClient()|FireClient()` or\n`Class.UnreliableRemoteEvent:FireAllClients()|FireAllClients()` is called\non the same `Class.UnreliableRemoteEvent` instance from a `Class.Script`,\nalthough this firing is not guaranteed even if one of the above methods\nare called. This can occur due to packet loss or to maintain optimal\nengine performance.\n\nAlso note that it is not guaranteed that the order of events will match\nthe order of `Class.UnreliableRemoteEvent:FireClient()|FireClient()` or\n`Class.UnreliableRemoteEvent:FireAllClients()|FireAllClients()` calls.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "arguments",
+          "type": "Tuple",
+          "default": null,
+          "summary": "The parameters sent through\n`Class.UnreliableRemoteEvent:FireClient()|FireClient()` or\n`Class.UnreliableRemoteEvent:FireAllClients()|FireAllClients()`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "RemoteEvent"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "BaseRemoteEvent"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

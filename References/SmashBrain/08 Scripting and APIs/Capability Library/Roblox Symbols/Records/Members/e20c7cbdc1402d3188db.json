@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/TextChatCommand/events/TextChatCommand.Triggered",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextChatCommand.yaml",
+  "source_sha256": "16b0785aaa36d5f1b7443a5cdcc6e07792d65bdc334846c9d71ce9d49cdbb137",
+  "member_sha256": "893b32609288ef7a75c9284a595d793c26a9a8b3660c77e3624e0a72b814ad8d",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "TextChatCommand.Triggered",
+      "summary": "An event that developers can bind to execute commands.\n",
+      "description": "An event that developers can bind to execute commands.\n\nWhen a user sends a message to the server via\n`Class.TextChannel:SendAsync()`, the message is intercepted by the\n`Class.TextChatCommand` and not replicated to other users if the content\nof the message matches the\n`Class.TextChatCommand.PrimaryAlias|PrimaryAlias` or\n`Class.TextChatCommand.SecondaryAlias|SecondaryAlias`.\n\nFor example, for a `Class.TextChatCommand` with\n`Class.TextChatCommand.PrimaryAlias` as \"mute\", if a user sends \"/mute\nSomeUserName\", then the relevant `Class.TextChatCommand` for mute will\nfire its `Class.TextChatCommand.Triggered`. The message \"/mute\nSomeUserName\" is not replicated to other users.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "originTextSource",
+          "type": "TextSource",
+          "default": null,
+          "summary": "A reference to the `Class.TextSource` responsible for triggering the\ncommand via `Class.TextChannel:SendAsync()`.\n"
+        },
+        {
+          "name": "unfilteredText",
+          "type": "string",
+          "default": null,
+          "summary": "The full, unfiltered text used to trigger the command that can be used\nto dissect parameters from the command message.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

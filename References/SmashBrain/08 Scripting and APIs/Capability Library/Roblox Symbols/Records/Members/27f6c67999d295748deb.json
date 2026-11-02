@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ParticleEmitter/properties/ParticleEmitter.Transparency",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ParticleEmitter.yaml",
+  "source_sha256": "d4c41ec398774118b8cf309ada64f4bf3b86525b03ec67edc577d205439ffefc",
+  "member_sha256": "0c57d14633a902e4d016e41b70d4320002f9f7c34a0bc7735a5bc1c4c98ac7e5",
+  "source_ordinals": [
+    34
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ParticleEmitter.Transparency",
+      "summary": "Determines the transparency of particles over their individual lifetimes.\n",
+      "description": "The **Transparency** property determines the transparency of all active\nparticles over their individual lifetimes. It works similar to\n`Class.ParticleEmitter.Size|Size` in how it affects particles over time.\nIn terms of rendering, a value of 0 is completely visible (opaque) and a\nvalue of 1 is completely invisible (not rendered at all).\n\nA particle's present transparency is determined by linearly interpolating\non this sequence using the particle's age and its total lifetime. For\nexample, if a particle spawned 2 seconds ago and has a 4 second lifetime,\nthe transparency will be whatever is 50% of the way through the\n`Datatype.NumberSequence`. For any `Datatype.NumberSequenceKeypoint` with\na non-zero envelope value, a random value in the envelope range is chosen\nfor each keypoint for each particle when it emits.\n",
+      "code_samples": [],
+      "type": "NumberSequence",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

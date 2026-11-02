@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/TextChatMessage/properties/TextChatMessage.BubbleChatMessageProperties",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextChatMessage.yaml",
+  "source_sha256": "faf376f16a815667609e3c8d8e299185555fe62866232d6656c8a396e65ed081",
+  "member_sha256": "1b59c3c462ebdfd3a1bc2fcb5747a1a04a266124d5f38efb060c10fc3f290b8d",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextChatMessage.BubbleChatMessageProperties",
+      "summary": "A reference to the `Class.BubbleChatMessageProperties` that overrides the\nappearance of this message's chat bubble.\n",
+      "description": "A reference to the `Class.BubbleChatMessageProperties` instance that\noverrides `Class.BubbleChatConfiguration` properties for this individual\nmessage's chat bubble.\n\nThis property is `nil` by default. It is populated when your\n`Class.TextChatService.OnBubbleAdded` callback returns a\n`Class.BubbleChatMessageProperties` instance: the returned instance is\nstored here on the resulting `Class.TextChatMessage`. Any properties set\non it take precedence over the shared `Class.BubbleChatConfiguration` when\nthe message's bubble is rendered.\n",
+      "code_samples": [],
+      "type": "BubbleChatMessageProperties",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

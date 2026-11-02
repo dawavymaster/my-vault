@@ -1,0 +1,47 @@
+{
+  "symbol_id": "datatypes/ValueCurveKey/constructors/ValueCurveKey.new",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/ValueCurveKey.yaml",
+  "source_sha256": "135bb06dff5980fb1c0f48affe8d3ace64b40df3f0268485f2d7410d3f9904ab",
+  "member_sha256": "a900087186efbb637104f1c770bdb17b894ef7bfda71a065de8dcf7f728a6811",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "constructors",
+  "source_members": [
+    {
+      "name": "ValueCurveKey.new",
+      "summary": "Returns a new `Datatype.ValueCurveKey` from the given time and value.\n",
+      "description": "Creates a new `Datatype.ValueCurveKey` at a given time and value.\n`Datatype.ValueCurveKey.LeftTangent|LeftTangent` and\n`Datatype.ValueCurveKey.RightTangent|RightTangent` are left uninitialized\nand, if not initialized, tangent values of '0' will be used when\nevaluating the curve.\n",
+      "parameters": [
+        {
+          "name": "time",
+          "type": "number",
+          "default": null,
+          "summary": "Time at which to create the new `Datatype.ValueCurveKey`.\n"
+        },
+        {
+          "name": "value",
+          "type": "any",
+          "default": null,
+          "summary": "Value of the new `Datatype.ValueCurveKey`.\n"
+        },
+        {
+          "name": "Interpolation",
+          "type": "KeyInterpolationMode",
+          "default": null,
+          "summary": "The interpolation mode for the curve segment starting at this key.\nDefaults to `Enum.KeyInterpolationMode.Constant` if omitted.\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

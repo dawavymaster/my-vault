@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/DataModel/properties/DataModel.JobId",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DataModel.yaml",
+  "source_sha256": "6ccd3a610059f42a9384fddbb5fb2daa45fc687c813f83d168b5e0343d5503a5",
+  "member_sha256": "94ca2087600d6d95bc88fcff6e29337f52100652edb0c919d8efd5e49d13fd91",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "DataModel.JobId",
+      "summary": "A unique identifier for the running game server instance.\n",
+      "description": "This property is a unique identifier for the running game server instance.\nIt is a universally unique identifier (UUID), meaning that no two servers,\npast or present, will ever have the same ID.\n\nDefaults to an empty string in Studio.\n\n#### See Also\n\n- `Class.TeleportService:GetPlayerPlaceInstanceAsync()` which can be used\n  to retrieve the `Class.DataModel.JobId` of a user's current server.\n- `Class.TeleportService:TeleportToPlaceInstance()` which can be used to\n  teleport a `Class.Player` to a specific server.\n- `Class.DataModel.PrivateServerId` describes the ID of the private server\n  the game server instance belongs to.\n- `Class.HttpService:GenerateGUID()`, a function that can be used to\n  generate your own UUIDs.\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "JobInfo",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "ServiceProvider"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,56 @@
+{
+  "symbol_id": "classes/AssetService/methods/AssetService:GetBundleDetailsAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AssetService.yaml",
+  "source_sha256": "44605093ec1bbabbb7eecf9ffe139040bf3e4a77011fd78fe989f16e2b93c2c1",
+  "member_sha256": "f8f689985a54ab280d1f1baecadf0347a20821c1622809abc6472946a48b7c5d",
+  "source_ordinals": [
+    16
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AssetService:GetBundleDetailsAsync",
+      "summary": "Returns details of the contents of specified bundle.\n",
+      "description": "This function returns details of the contents of the specified bundle.\n\nIf the bundle ID does not exist, it throws `HTTP 400 (Bad Request)`. If\n`bundleId` is not convertible to an integer, it throws\n`Unable to cast string to int64`.\n",
+      "code_samples": [
+        "getting-bundle-details"
+      ],
+      "parameters": [
+        {
+          "name": "bundleId",
+          "type": "int64",
+          "default": null,
+          "summary": "The ID of the specified bundle.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Dictionary",
+          "summary": "Dictionary with the following key-value pairs containing details about\nthe specified bundle:\n\n- `Id` — Bundle ID (same as passed `bundleId` argument)\n\n- `Name` — Bundle name\n\n- `Description` — Bundle description\n\n- `BundleType` — String representing the `Enum.BundleType`, for\n  example `\"BodyParts\"` or `\"DynamicHead\"`\n\n- `Items` — Array of items in the bundle, each with details\n  represented through the following keys:\n  - `Id` — Item ID\n\n  - `Name` — Item name\n\n  - `Type` — Item type such as `\"Asset\"`\n\n  - `AssetType` — String representing the `Enum.AvatarAssetType`\n\n  - `SupportsHeadShapes` — Whether the asset supports head shape\n    swapping. Only present if `AssetType` is `\"DynamicHead\"`.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AssetRead"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

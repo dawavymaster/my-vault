@@ -1,0 +1,54 @@
+{
+  "symbol_id": "classes/PhysicsService/methods/PhysicsService:GetCollisionGroupId",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PhysicsService.yaml",
+  "source_sha256": "b33b07b5136d3a764072c679a39892208ae24de27cbf9d5493aa78cde30c3a8b",
+  "member_sha256": "a54fc3aee3f77ef94e1c724f668ef1f008a0a87521e5fc3c90930f156ad85813",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "PhysicsService:GetCollisionGroupId",
+      "summary": "Returns the ID of the collision group with the specified name.\n",
+      "description": "This method returns the ID of the collision group with the specified name.\nIt will throw an error if no group with the given name exists.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "name",
+          "type": "string",
+          "default": null,
+          "summary": "The name of the collision group being retrieved.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "int",
+          "summary": "The ID of the retrieved collision group, or `nil` if no such group\nexists.\n"
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This method has been deprecated. It's recommended that you query collision\ngroups by **name** through a part's\n`Class.BasePart.CollisionGroup|CollisionGroup` property.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Physics"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "This service has been deprecated in favor of per-world collision group\nconfiguration through `Class.WorldRoot` which should be used for collision\ngroup management. Existing `Class.PhysicsService` calls will forward to\n`Class.Workspace`.\n",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

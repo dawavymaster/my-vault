@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/InputBinding/properties/InputBinding.Right",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/InputBinding.yaml",
+  "source_sha256": "d236f5bc710ba4009ca15c4f2bc23ceb01da59ec491deb0b0df064fa9461fdee",
+  "member_sha256": "0368173d22126e4f77e33c080cff16032e5eda245b54dcc5bfab7b0d8b8157ad",
+  "source_ordinals": [
+    13
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "InputBinding.Right",
+      "summary": "Specifies an alternate `Enum.KeyCode` for dispatching directionally\n\"right\" inputs to the parent `Class.InputAction`.\n",
+      "description": "Specifies an alternate `Enum.KeyCode` for dispatching directionally\n\"right\" inputs to `Class.InputAction:GetState()|GetState()` and the\n`Class.InputAction.StateChanged|StateChanged` event of the parent\n`Class.InputAction`.\n\nWhen the parent action's `Class.InputAction.Type|Type` is\n`Enum.InputActionType|Direction2D`, the dispatched value will be a\n`Datatype.Vector2` with its `Datatype.Vector2.X|X` component between `0`\nand `1`.\n\nWhen the parent action's `Class.InputAction.Type|Type` is\n`Enum.InputActionType|Direction3D`, the dispatched value will be a\n`Datatype.Vector3` with its `Datatype.Vector3.X|X` component between `0`\nand `1`.\n\nNot applicable when the parent action's `Class.InputAction.Type|Type` is\n`Enum.InputActionType|Direction1D` or `Enum.InputActionType|Bool`.\n",
+      "code_samples": [],
+      "type": "KeyCode",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Composite Directions",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/RocketPropulsion/properties/RocketPropulsion.Target",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/RocketPropulsion.yaml",
+  "source_sha256": "b7fd741d8c22cda5ac712b8b2a2c8cd87bc26a7935f7a34b3e29142319e7aa36",
+  "member_sha256": "d1c6f7e2e6b9d5b2e0e84764ef8d3862c738fe68ff079a52fa5ed733a9d6427e",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "RocketPropulsion.Target",
+      "summary": "Determines the object towards which the assembly should follow/face.\n",
+      "description": "This property determines the object towards which the `RocketPropulsion`\nwill exert force/torque. If set to `nil`, the\n`Class.RocketPropulsion.TargetOffset|TargetOffset` will be used instead.\n",
+      "code_samples": [],
+      "type": "BasePart",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Goals",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "Deprecated"
+    ],
+    "deprecation_message": "This object is deprecated and should not be used for new work. Use\n`Class.LineForce` instead, and see the\n[legacy conversion notes](../../../physics/mover-constraints.md#legacy-mover-conversion).\n",
+    "inherits": [
+      "BodyMover"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/VRService/methods/VRService:RecenterUserHeadCFrame",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VRService.yaml",
+  "source_sha256": "07629e92ba587e91f84d7d6aa6852bbd6077dc7d819c42ed5fd30ea1c396e948",
+  "member_sha256": "41730fd32741ab1b76d90d43551092f78471514e0f6785a3d76d90b014e3b9ff",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "VRService:RecenterUserHeadCFrame",
+      "summary": "Re-centers the `Datatype.CFrame` to the current location of the VR headset\nbeing worn by the user.\n",
+      "description": "This method re-centers the `Datatype.CFrame` of the user's head to the\ncurrent location of the VR headset being worn by the user. It can be used\nto ensure that the user's in-game head is positioned according to the\nlocation of the user's VR headset.\n\nThis behaves identically to\n`Class.UserInputService:RecenterUserHeadCFrame()`.\n\nThis method will only work when used in a `Class.LocalScript`.\n",
+      "code_samples": [
+        "VRService-RecenterUserHeadCFrame"
+      ],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

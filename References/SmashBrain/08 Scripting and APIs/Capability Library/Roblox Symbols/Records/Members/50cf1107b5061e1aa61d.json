@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/BodyForce/properties/BodyForce.force",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BodyForce.yaml",
+  "source_sha256": "3f41dbcdb2549e528d61a6c1208f46ae9702257a77dc165a5218327d043e8f12",
+  "member_sha256": "6197121b93b5195abb47de05c9b7546f39000dfba8e9d053e8facfc288687dd7",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BodyForce.force",
+      "summary": "Determines the amount of force applied on each axis.\n",
+      "description": "A deprecated variant of `Class.BodyForce.Force` that indicates the amount\nof force applied on each axis.\n",
+      "code_samples": [],
+      "type": "Vector3",
+      "tags": [
+        "NotReplicated",
+        "Deprecated"
+      ],
+      "deprecation_message": "This deprecated property is a variant of `Class.BodyForce.Force` which\nshould be used instead.\n",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Goals",
+      "serialization": {
+        "can_load": true,
+        "can_save": false
+      },
+      "capabilities": [
+        "Physics"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "Deprecated"
+    ],
+    "deprecation_message": "This object is deprecated and should not be used for new work. Use\n`Class.VectorForce` instead, and see the\n[legacy conversion notes](../../../physics/mover-constraints.md#legacy-mover-conversion).\n",
+    "inherits": [
+      "BodyMover"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

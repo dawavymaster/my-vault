@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/StudioDeviceSimulatorService/methods/StudioDeviceSimulatorService:SetScalingModeAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/StudioDeviceSimulatorService.yaml",
+  "source_sha256": "929498b441e6b3ee3d51b1a41021f9cf7750c619b8b945e4061a3c74eb550f29",
+  "member_sha256": "5d30e4a4ceb62f6a12a9343c3f59cb4dbe018d07b5923f22363e9bab485d8af4",
+  "source_ordinals": [
+    13
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "StudioDeviceSimulatorService:SetScalingModeAsync",
+      "summary": "Sets how the simulated resolution maps to the Studio viewport.\n",
+      "description": "Controls how the simulated resolution maps to the Studio viewport.\n\n- `ScaleToPhysicalSize` scales the viewport to approximate physical device\n  size.\n- `ActualResolution` renders at exact pixel resolution.\n- `FitToWindow` scales to fill the viewport.\n\nBoth methods require an active device. `SetScalingModeAsync` also errors\nin PlayServer mode.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "mode",
+          "type": "DeviceSimulatorScalingMode",
+          "default": null,
+          "summary": "The scaling mode to apply. One of\n`Enum.DeviceSimulatorScalingMode.ScaleToPhysicalSize`,\n`Enum.DeviceSimulatorScalingMode.ActualResolution`, or\n`Enum.DeviceSimulatorScalingMode.FitToWindow`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

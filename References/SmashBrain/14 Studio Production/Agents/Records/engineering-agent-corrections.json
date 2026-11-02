@@ -1,0 +1,599 @@
+{
+  "recordedAtUTC": "2026-10-16T05:52:42.425715+00:00",
+  "userFacingDate": "2026-10-15",
+  "scope": "Only the seven assigned canonical specialist profiles were modified in the vault; each was backed up byte-for-byte first. Shared charter, indexes, runtime registrations, native agent files and live applications were not modified.",
+  "profilesCorrected": 7,
+  "records": [
+    {
+      "profile": "Luau Architecture Specialist",
+      "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Luau Architecture Specialist.md",
+      "revision": "2026-10-15-r2",
+      "beforeSha256": "ef112993b4eb81e6da842f00b09886a910f89326789c238b9d11343ac9d88cbb",
+      "afterSha256": "de2a675c9349e7f92c8c09b1190e7e6120fe25c3c97c9ca0a16f70b894365597",
+      "backupPath": "C:\\Users\\hayks\\OneDrive\\Documents\\ChatGPT\\Roblox Studio\\outputs\\SmashBrainDevelopment\\backups-review\\Luau Architecture Specialist.ef112993b4eb.md",
+      "addressedFindings": [
+        {
+          "severity": "improvement",
+          "observation": "The challenge names generation and leases but does not explicitly require idempotent release or rejection immediately before mutation after the last yield.",
+          "recommendation": "Add those two checks to the expected challenge outcome so mentioning tokens alone cannot pass."
+        }
+      ],
+      "changedSections": [
+        {
+          "before": "2. Trace legal state transitions, actor generations, cancellation and resource owners across yields and callbacks.",
+          "after": "2. Trace legal state transitions, actor generations, cancellation and resource owners across yields and callbacks. Recheck actor generation and ownership immediately before each mutation after the last yield. Make release idempotent so repeated cleanup cannot restore settings owned by a newer action."
+        },
+        {
+          "before": "- Protects current locomotion and documents observable invariants.",
+          "after": "- Protects current locomotion and documents observable invariants.\n- Rejects stale completion immediately before mutation and demonstrates that repeated release cannot affect a successor lease."
+        }
+      ],
+      "localLinkChecks": [
+        {
+          "target": "INDEX.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\INDEX.md",
+          "exists": true
+        },
+        {
+          "target": "Operating%20charter.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Operating charter.md",
+          "exists": true
+        },
+        {
+          "target": "../Development/Luau%20architecture/INDEX.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\08 Scripting and APIs\\Development Studies\\Luau architecture\\INDEX.md",
+          "exists": true
+        },
+        {
+          "target": "../Development/Luau%20architecture/Module%20contracts%20that%20isolate%20combat%20policy.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\08 Scripting and APIs\\Development Studies\\Luau architecture\\Module contracts that isolate combat policy.md",
+          "exists": true
+        },
+        {
+          "target": "../Development/Luau%20architecture/Cancellation%20tokens%20across%20yielding%20operations.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\08 Scripting and APIs\\Development Studies\\Luau architecture\\Cancellation tokens across yielding operations.md",
+          "exists": true
+        },
+        {
+          "target": "../Development/Luau%20architecture/Movement%20ownership%20leases%20across%20combat%20systems.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\08 Scripting and APIs\\Development Studies\\Luau architecture\\Movement ownership leases across combat systems.md",
+          "exists": true
+        },
+        {
+          "target": "Multiplayer%20Networking%20Specialist.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Multiplayer Networking Specialist.md",
+          "exists": true
+        },
+        {
+          "target": "Data%20and%20Services%20Specialist.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Data and Services Specialist.md",
+          "exists": true
+        },
+        {
+          "target": "Quality%20Assurance%20Specialist.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Quality Assurance Specialist.md",
+          "exists": true
+        },
+        {
+          "target": "Evaluation%20and%20learning.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Evaluation and learning.md",
+          "exists": true
+        }
+      ],
+      "readbackVerified": true,
+      "remainingLimits": [
+        "The profile refinement is instruction text, not a runtime or service fix.",
+        "The competency answer was not rerun with the revised profile during this correction pass; independent coordinator review remains separate."
+      ]
+    },
+    {
+      "profile": "Multiplayer Networking Specialist",
+      "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Multiplayer Networking Specialist.md",
+      "revision": "2026-10-15-r2",
+      "beforeSha256": "9001a7149b51c3a6546aaf1980db04e63c593e96567678079dfe667f99507792",
+      "afterSha256": "2ad16b4bb8d30c9094788a54f1849cc41da8920faf670cdd15dd73d376ec427e",
+      "backupPath": "C:\\Users\\hayks\\OneDrive\\Documents\\ChatGPT\\Roblox Studio\\outputs\\SmashBrainDevelopment\\backups-review\\Multiplayer Networking Specialist.9001a7149b51.md",
+      "addressedFindings": [
+        {
+          "severity": "improvement",
+          "observation": "The expected challenge outcome does not explicitly require bounded missing-endpoint recovery, snapshot/update ordering, or duplicate confirmation handling.",
+          "recommendation": "Add one ordering case and one absent-endpoint case; require a public snapshot schema rather than an unspecified snapshot."
+        }
+      ],
+      "changedSections": [
+        {
+          "before": "3. Plan late-join snapshots, bounded waits, interpolation and correction without duplicate outcomes or effects.",
+          "after": "3. Plan late-join snapshots, bounded waits, interpolation and correction without duplicate outcomes or effects. Specify the public snapshot schema, snapshot/update ordering and confirmation deduplication. Give absent effect endpoints a bounded recovery or expiry path."
+        },
+        {
+          "before": "- Designs an active-state snapshot without replaying obsolete startup events.",
+          "after": "- Designs an active-state snapshot without replaying obsolete startup events.\n- Handles a delayed snapshot overtaken by an update, duplicate confirmation and a missing beam endpoint without indefinite waits or duplicate feedback."
+        }
+      ],
+      "localLinkChecks": [
+        {
+          "target": "INDEX.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\INDEX.md",
+          "exists": true
+        },
+        {
+          "target": "Operating%20charter.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Operating charter.md",
+          "exists": true
+        },
+        {
+          "target": "../Development/Networking/INDEX.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\09 Physics and Networking\\Development Studies\\Networking\\INDEX.md",
+          "exists": true
+        },
+        {
+          "target": "../Development/Networking/Combat%20intent%20as%20the%20network%20contract.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\09 Physics and Networking\\Development Studies\\Networking\\Combat intent as the network contract.md",
+          "exists": true
+        },
+        {
+          "target": "../Development/Networking/Prediction%20that%20can%20be%20corrected%20without%20duplicate%20effects.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\09 Physics and Networking\\Development Studies\\Networking\\Prediction that can be corrected without duplicate effects.md",
+          "exists": true
+        },
+        {
+          "target": "../Development/Networking/Late%20join%20snapshots%20and%20incremental%20updates.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\09 Physics and Networking\\Development Studies\\Networking\\Late join snapshots and incremental updates.md",
+          "exists": true
+        },
+        {
+          "target": "Combat%20Design%20Specialist.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Combat Design Specialist.md",
+          "exists": true
+        },
+        {
+          "target": "Security%20and%20Abuse%20Specialist.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Security and Abuse Specialist.md",
+          "exists": true
+        },
+        {
+          "target": "Luau%20Architecture%20Specialist.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Luau Architecture Specialist.md",
+          "exists": true
+        },
+        {
+          "target": "Evaluation%20and%20learning.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Evaluation and learning.md",
+          "exists": true
+        }
+      ],
+      "readbackVerified": true,
+      "remainingLimits": [
+        "The profile refinement is instruction text, not a runtime or service fix.",
+        "The competency answer was not rerun with the revised profile during this correction pass; independent coordinator review remains separate."
+      ]
+    },
+    {
+      "profile": "Data and Services Specialist",
+      "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Data and Services Specialist.md",
+      "revision": "2026-10-15-r2",
+      "beforeSha256": "ea65a60d67ac78270343370f8976f4a7af3c956c05ded79bd6586a61c4118ab5",
+      "afterSha256": "204949d638ad4a37024afbeeaadd2d0d1ec22db7c74767d8de22e66a733d2656",
+      "backupPath": "C:\\Users\\hayks\\OneDrive\\Documents\\ChatGPT\\Roblox Studio\\outputs\\SmashBrainDevelopment\\backups-review\\Data and Services Specialist.ea65a60d67ac.md",
+      "addressedFindings": [
+        {
+          "severity": "improvement",
+          "observation": "The profile requests retries and reconciliation but does not explicitly prohibit external side effects inside retryable update callbacks.",
+          "recommendation": "Add an explicit callback-purity check and distinguish a Credit purchase operation identifier from a platform receipt identifier. Retrieve current receipt documentation before implementation."
+        }
+      ],
+      "changedSections": [
+        {
+          "before": "2. Specify stable operation identities, idempotency, receipt handling and reconciliation. Distinguish unknown outcome from definite failure.",
+          "after": "2. Specify stable operation identities, idempotency, receipt handling and reconciliation. Distinguish unknown outcome from definite failure. Keep external side effects out of retryable update transformations. Distinguish a Credit purchase operation identifier from a platform receipt identifier, and retrieve current receipt documentation before implementing platform fulfillment."
+        },
+        {
+          "before": "- Uses stable transaction identity and durable fulfillment rather than reveal completion.",
+          "after": "- Uses stable transaction identity and durable fulfillment rather than reveal completion.\n- Explains why retryable update logic cannot replay external side effects, and identifies which operation or platform receipt supplies the deduplication identity."
+        }
+      ],
+      "localLinkChecks": [
+        {
+          "target": "INDEX.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\INDEX.md",
+          "exists": true
+        },
+        {
+          "target": "Operating%20charter.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Operating charter.md",
+          "exists": true
+        },
+        {
+          "target": "../Development/Data%20and%20services/INDEX.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\09 Physics and Networking\\Development Studies\\Data and services\\INDEX.md",
+          "exists": true
+        },
+        {
+          "target": "../Development/Data%20and%20services/Failed%20loads%20must%20not%20become%20writable%20defaults.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\09 Physics and Networking\\Development Studies\\Data and services\\Failed loads must not become writable defaults.md",
+          "exists": true
+        },
+        {
+          "target": "../Development/Data%20and%20services/Idempotent%20transactions%20under%20ambiguous%20retries.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\09 Physics and Networking\\Development Studies\\Data and services\\Idempotent transactions under ambiguous retries.md",
+          "exists": true
+        },
+        {
+          "target": "../Development/Data%20and%20services/Session%20leases%20and%20stale-writer%20fencing.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\09 Physics and Networking\\Development Studies\\Data and services\\Session leases and stale-writer fencing.md",
+          "exists": true
+        },
+        {
+          "target": "Economy%20and%20Progression%20Specialist.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Economy and Progression Specialist.md",
+          "exists": true
+        },
+        {
+          "target": "Security%20and%20Abuse%20Specialist.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Security and Abuse Specialist.md",
+          "exists": true
+        },
+        {
+          "target": "Production%20and%20Release%20Specialist.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Production and Release Specialist.md",
+          "exists": true
+        },
+        {
+          "target": "Evaluation%20and%20learning.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Evaluation and learning.md",
+          "exists": true
+        }
+      ],
+      "readbackVerified": true,
+      "remainingLimits": [
+        "The profile refinement is instruction text, not a runtime or service fix.",
+        "The competency answer was not rerun with the revised profile during this correction pass; independent coordinator review remains separate."
+      ]
+    },
+    {
+      "profile": "Security and Abuse Specialist",
+      "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Security and Abuse Specialist.md",
+      "revision": "2026-10-15-r2",
+      "beforeSha256": "c9751a0e06357695c0158988f7eca053bfcd7e7baeed8b42558164c6f96ef27f",
+      "afterSha256": "c899e056bc11045523fc555ab2e2b7b03450c95d8b2c2ca38a83824b5354c387",
+      "backupPath": "C:\\Users\\hayks\\OneDrive\\Documents\\ChatGPT\\Roblox Studio\\outputs\\SmashBrainDevelopment\\backups-review\\Security and Abuse Specialist.c9751a0e0635.md",
+      "addressedFindings": [
+        {
+          "severity": "improvement",
+          "observation": "The challenge expects cinematic context but could pass an answer that grants blanket immunity after any ability request.",
+          "recommendation": "Require accepted server action identity, bounded displacement/time, and an expired-exemption case in the challenge rubric. This strengthens the existing working-method requirement."
+        }
+      ],
+      "changedSections": [
+        {
+          "before": "3. Test malformed inputs alongside legitimate movement and high-latency scenarios. Recognize approved cinematic and movement exceptions when investigating anomalies.",
+          "after": "3. Test malformed inputs alongside legitimate movement and high-latency scenarios. Recognize approved cinematic and movement exceptions when investigating anomalies. Bind exceptions to an accepted server action, actor generation, bounded displacement and valid time window; a client request alone must not grant blanket immunity."
+        },
+        {
+          "before": "- Accounts for authored movement and avoids automatic punishment from one ambiguous signal.",
+          "after": "- Accounts for authored movement and avoids automatic punishment from one ambiguous signal.\n- Rejects blanket exemptions and includes an expired-exception case using the accepted action identity and its movement bounds."
+        }
+      ],
+      "localLinkChecks": [
+        {
+          "target": "INDEX.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\INDEX.md",
+          "exists": true
+        },
+        {
+          "target": "Operating%20charter.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Operating charter.md",
+          "exists": true
+        },
+        {
+          "target": "../Development/Security%20and%20abuse/INDEX.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\10 Optimization and QA\\Development Studies\\Security and abuse\\INDEX.md",
+          "exists": true
+        },
+        {
+          "target": "../Development/Security%20and%20abuse/A%20trust%20map%20for%20every%20consequential%20action.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\10 Optimization and QA\\Development Studies\\Security and abuse\\A trust map for every consequential action.md",
+          "exists": true
+        },
+        {
+          "target": "../Development/Security%20and%20abuse/Finite%20numbers%20units%20and%20range%20validation.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\10 Optimization and QA\\Development Studies\\Security and abuse\\Finite numbers units and range validation.md",
+          "exists": true
+        },
+        {
+          "target": "../Development/Security%20and%20abuse/Movement%20anomaly%20checks%20with%20authored-motion%20context.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\10 Optimization and QA\\Development Studies\\Security and abuse\\Movement anomaly checks with authored-motion context.md",
+          "exists": true
+        },
+        {
+          "target": "Multiplayer%20Networking%20Specialist.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Multiplayer Networking Specialist.md",
+          "exists": true
+        },
+        {
+          "target": "Data%20and%20Services%20Specialist.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Data and Services Specialist.md",
+          "exists": true
+        },
+        {
+          "target": "Quality%20Assurance%20Specialist.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Quality Assurance Specialist.md",
+          "exists": true
+        },
+        {
+          "target": "Evaluation%20and%20learning.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Evaluation and learning.md",
+          "exists": true
+        }
+      ],
+      "readbackVerified": true,
+      "remainingLimits": [
+        "The profile refinement is instruction text, not a runtime or service fix.",
+        "The competency answer was not rerun with the revised profile during this correction pass; independent coordinator review remains separate."
+      ]
+    },
+    {
+      "profile": "NPC AI Specialist",
+      "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\NPC AI Specialist.md",
+      "revision": "2026-10-15-r2",
+      "beforeSha256": "4e35971db5c5212e67501e7c974d578ceb2fe53ae29c29352dccf9c4faec143b",
+      "afterSha256": "32be595ea15aff039d188c0d5f528bbfa89a2ff9b8e8150423ef2a328f468e68",
+      "backupPath": "C:\\Users\\hayks\\OneDrive\\Documents\\ChatGPT\\Roblox Studio\\outputs\\SmashBrainDevelopment\\backups-review\\NPC AI Specialist.4e35971db5c5.md",
+      "addressedFindings": [
+        {
+          "severity": "improvement",
+          "observation": "The profile requires reward boundaries but the challenge does not explicitly require disposition of already accepted delayed outcomes during replacement.",
+          "recommendation": "Add a delayed-hit or delayed-reward scenario tied to the retired actor, and require the response to distinguish eligibility from whichever occupant now uses the slot."
+        }
+      ],
+      "changedSections": [
+        {
+          "before": "4. Integrate through the same combat policy, maintain actor identities during bot replacement and separate reward eligibility from visual participation.",
+          "after": "4. Integrate through the same combat policy, maintain actor identities during bot replacement and separate reward eligibility from visual participation. Resolve already accepted delayed outcomes against their original actor and applicable eligibility; never assign them to the new occupant merely because a population slot was reused."
+        },
+        {
+          "before": "- Creates new actor identity and preserves population/reward boundaries.",
+          "after": "- Creates new actor identity and preserves population/reward boundaries.\n- Traces a delayed hit or reward across bot replacement, preserving the original attribution and explicitly deciding eligibility without transferring old score or receipts to the human."
+        }
+      ],
+      "localLinkChecks": [
+        {
+          "target": "INDEX.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\INDEX.md",
+          "exists": true
+        },
+        {
+          "target": "Operating%20charter.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Operating charter.md",
+          "exists": true
+        },
+        {
+          "target": "../Development/NPC%20AI/INDEX.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\07 Game Design and Combat\\Development Studies\\NPC AI\\INDEX.md",
+          "exists": true
+        },
+        {
+          "target": "../Development/NPC%20AI/Bot%20perception%20with%20honest%20last-known%20information.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\07 Game Design and Combat\\Development Studies\\NPC AI\\Bot perception with honest last-known information.md",
+          "exists": true
+        },
+        {
+          "target": "../Development/NPC%20AI/Bots%20use%20the%20same%20combat%20policy%20through%20an%20adapter.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\07 Game Design and Combat\\Development Studies\\NPC AI\\Bots use the same combat policy through an adapter.md",
+          "exists": true
+        },
+        {
+          "target": "../Development/NPC%20AI/An%20arena%20AI%20regression%20matrix%20across%20maps%20and%20lifecycles.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\07 Game Design and Combat\\Development Studies\\NPC AI\\An arena AI regression matrix across maps and lifecycles.md",
+          "exists": true
+        },
+        {
+          "target": "World%20and%20Map%20Design%20Specialist.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\World and Map Design Specialist.md",
+          "exists": true
+        },
+        {
+          "target": "Combat%20Design%20Specialist.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Combat Design Specialist.md",
+          "exists": true
+        },
+        {
+          "target": "Luau%20Architecture%20Specialist.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Luau Architecture Specialist.md",
+          "exists": true
+        },
+        {
+          "target": "Evaluation%20and%20learning.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Evaluation and learning.md",
+          "exists": true
+        }
+      ],
+      "readbackVerified": true,
+      "remainingLimits": [
+        "The profile refinement is instruction text, not a runtime or service fix.",
+        "The competency answer was not rerun with the revised profile during this correction pass; independent coordinator review remains separate."
+      ]
+    },
+    {
+      "profile": "Performance Engineering Specialist",
+      "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Performance Engineering Specialist.md",
+      "revision": "2026-10-15-r2",
+      "beforeSha256": "0a38056fb5baa284b83efb2bcf7d140db721b79fd4f7d35fc01c1d09703b7d10",
+      "afterSha256": "2db6256d35659637c277b5a589664666ec0e2275f41b837bb146787388fc684b",
+      "backupPath": "C:\\Users\\hayks\\OneDrive\\Documents\\ChatGPT\\Roblox Studio\\outputs\\SmashBrainDevelopment\\backups-review\\Performance Engineering Specialist.0a38056fb5ba.md",
+      "addressedFindings": [
+        {
+          "severity": "improvement",
+          "observation": "The challenge mentions growing pools, but none of its three initial primers directly explains pool capacity, exhaustion, eviction or active ownership.",
+          "recommendation": "Add Pooling costs and retained resources as a fourth targeted primer for this challenge. Require treatment of pool exhaustion without evicting an active effect."
+        }
+      ],
+      "changedSections": [
+        {
+          "before": "- [Thermal decline and device baselines](../Development/Performance/Thermal%20decline%20and%20device%20baselines.md)",
+          "after": "- [Thermal decline and device baselines](../Development/Performance/Thermal%20decline%20and%20device%20baselines.md)\n- [Pooling costs and retained resources](../Development/Performance/Pooling%20costs%20and%20retained%20resources.md)"
+        },
+        {
+          "before": "3. Compare cold/warm behavior, crowded effects, long sessions and thermal decline. Check workload scaling and tail frame times, not only averages.",
+          "after": "3. Compare cold/warm behavior, crowded effects, long sessions and thermal decline. Check workload scaling and tail frame times, not only averages. For pools, specify capacity, reset and overflow behavior; capacity pressure must not evict an active effect or remove essential threat information."
+        },
+        {
+          "before": "- Measures the proposed fix while preserving threat meaning and cleanup.",
+          "after": "- Measures the proposed fix while preserving threat meaning and cleanup.\n- Covers pool exhaustion and immediate reuse after interruption without evicting an active owner or allowing an old callback to alter the new use."
+        }
+      ],
+      "localLinkChecks": [
+        {
+          "target": "INDEX.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\INDEX.md",
+          "exists": true
+        },
+        {
+          "target": "Operating%20charter.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Operating charter.md",
+          "exists": true
+        },
+        {
+          "target": "../Development/Performance/INDEX.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\10 Optimization and QA\\Development Studies\\Performance\\INDEX.md",
+          "exists": true
+        },
+        {
+          "target": "../Development/Performance/Frame%20pacing%20and%20tail%20latency.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\10 Optimization and QA\\Development Studies\\Performance\\Frame pacing and tail latency.md",
+          "exists": true
+        },
+        {
+          "target": "../Development/Performance/Memory%20plateaus%20after%20repeated%20sessions.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\10 Optimization and QA\\Development Studies\\Performance\\Memory plateaus after repeated sessions.md",
+          "exists": true
+        },
+        {
+          "target": "../Development/Performance/Thermal%20decline%20and%20device%20baselines.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\10 Optimization and QA\\Development Studies\\Performance\\Thermal decline and device baselines.md",
+          "exists": true
+        },
+        {
+          "target": "../Development/Performance/Pooling%20costs%20and%20retained%20resources.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\10 Optimization and QA\\Development Studies\\Performance\\Pooling costs and retained resources.md",
+          "exists": true
+        },
+        {
+          "target": "VFX%20Production%20Specialist.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\VFX Production Specialist.md",
+          "exists": true
+        },
+        {
+          "target": "Luau%20Architecture%20Specialist.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Luau Architecture Specialist.md",
+          "exists": true
+        },
+        {
+          "target": "Quality%20Assurance%20Specialist.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Quality Assurance Specialist.md",
+          "exists": true
+        },
+        {
+          "target": "Evaluation%20and%20learning.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Evaluation and learning.md",
+          "exists": true
+        }
+      ],
+      "readbackVerified": true,
+      "remainingLimits": [
+        "The profile refinement is instruction text, not a runtime or service fix.",
+        "The competency answer was not rerun with the revised profile during this correction pass; independent coordinator review remains separate."
+      ]
+    },
+    {
+      "profile": "Quality Assurance Specialist",
+      "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Quality Assurance Specialist.md",
+      "revision": "2026-10-15-r2",
+      "beforeSha256": "ec68de58c55aac60068a63bf77e8ba9823631415520f2b2083deb88c939ee6d7",
+      "afterSha256": "67504c09a02a1d02612afd228c301ff6032b7e48bd9d9fae345c860ad943138e",
+      "backupPath": "C:\\Users\\hayks\\OneDrive\\Documents\\ChatGPT\\Roblox Studio\\outputs\\SmashBrainDevelopment\\backups-review\\Quality Assurance Specialist.ec68de58c55a.md",
+      "addressedFindings": [
+        {
+          "severity": "improvement",
+          "observation": "The handoff asks for executed results with environment but does not prescribe a structured result record or explicitly distinguish reported third-party results from reviewed evidence.",
+          "recommendation": "Provide a compact required schema: case, revision, environment, oracle, status, artifact, limitations, and retest relationship. Add reported-but-unreviewed as an evidence state."
+        }
+      ],
+      "changedSections": [
+        {
+          "before": "Return risk matrix, scenarios, executed results with environment, defects and untested gaps. Distinguish static analysis, mocked service behavior, runtime observation and real-device evidence.",
+          "after": "Return risk matrix, scenarios, executed results with environment, defects and untested gaps. Each result record must contain case, revision, environment, independent oracle, execution status, evidence artifact, limitations and any related retest. Keep execution status (passed, failed or not run) separate from evidence level: reported-but-unreviewed, static analysis, mocked service behavior, runtime observation or real-device evidence. A third-party pass remains reported-but-unreviewed until its supporting artifact is examined."
+        },
+        {
+          "before": "- Reports actual scope and unresolved checks without inventing completion.",
+          "after": "- Reports actual scope and unresolved checks without inventing completion.\n- Supplies the structured result fields and keeps the helper's claim reported-but-unreviewed until its revision and artifacts have been examined."
+        }
+      ],
+      "localLinkChecks": [
+        {
+          "target": "INDEX.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\INDEX.md",
+          "exists": true
+        },
+        {
+          "target": "Operating%20charter.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Operating charter.md",
+          "exists": true
+        },
+        {
+          "target": "../Development/Quality%20assurance/INDEX.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\10 Optimization and QA\\Development Studies\\Quality assurance\\INDEX.md",
+          "exists": true
+        },
+        {
+          "target": "../Development/Quality%20assurance/Risk%20based%20test%20selection.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\10 Optimization and QA\\Development Studies\\Quality assurance\\Risk based test selection.md",
+          "exists": true
+        },
+        {
+          "target": "../Development/Quality%20assurance/Behavior%20oracles%20before%20automation.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\10 Optimization and QA\\Development Studies\\Quality assurance\\Behavior oracles before automation.md",
+          "exists": true
+        },
+        {
+          "target": "../Development/Quality%20assurance/Evidence%20labels%20and%20test%20completion.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\10 Optimization and QA\\Development Studies\\Quality assurance\\Evidence labels and test completion.md",
+          "exists": true
+        },
+        {
+          "target": "Production%20and%20Release%20Specialist.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Production and Release Specialist.md",
+          "exists": true
+        },
+        {
+          "target": "Security%20and%20Abuse%20Specialist.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Security and Abuse Specialist.md",
+          "exists": true
+        },
+        {
+          "target": "Combat%20Design%20Specialist.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Combat Design Specialist.md",
+          "exists": true
+        },
+        {
+          "target": "Evaluation%20and%20learning.md",
+          "resolved": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Evaluation and learning.md",
+          "exists": true
+        }
+      ],
+      "readbackVerified": true,
+      "remainingLimits": [
+        "The profile refinement is instruction text, not a runtime or service fix.",
+        "The competency answer was not rerun with the revised profile during this correction pass; independent coordinator review remains separate."
+      ]
+    }
+  ],
+  "checks": {
+    "profileCount": 7,
+    "allBackupsMatchBefore": true,
+    "allReadbacksMatchAfter": true,
+    "localLinkTargets": 71,
+    "missingLocalTargets": 0,
+    "runtimeTestsExecuted": 0
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/AudioPlayer/properties/AudioPlayer.AutoPlay",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioPlayer.yaml",
+  "source_sha256": "7bc31f6fb728b48e6e12b02b7fb1937f497f37fb6ecb408cea723dc6d79c56dc",
+  "member_sha256": "80d95d91cb4e4945647dc6436bd20450c73d939234ef9bf3ef3566e601a77418",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AudioPlayer.AutoPlay",
+      "summary": "Denotes whether this `Class.AudioPlayer` starts playing as soon as it\nspawns in for the first time.\n",
+      "description": "Denotes whether this `Class.AudioPlayer` starts playing as soon as it\nenters the `Class.DataModel` for the first time. This only applies to\n`Class.AudioPlayer|AudioPlayers` that are created or deserialized locally,\nand does not apply to `Class.AudioPlayer|AudioPlayers` generated via\nreplication. This property is primarily used at edit time in Studio to\nhave an `Class.AudioPlayer` begin when entering a play session.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Playback",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/Pants/properties/Pants.PantsTemplate",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Pants.yaml",
+  "source_sha256": "fe223bb2631e09d72eb52c3c9ef4cd08689111cc41ff2466cfea4e4ab2cb3d56",
+  "member_sha256": "3046b0b2c5bd61290ef3849fee1839bb2b2167a689a8b3e39a45e086b2d81d1b",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Pants.PantsTemplate",
+      "summary": "Determines the texture of the `Class.Pants`.\n",
+      "description": "The content ID link pointing to the pants template hosted on Roblox.\n\nThis content ID is different than the website URL of the pants. It can be\nfound by pasting the website URL of the pants into the **PantsTemplate**\nproperty in Studio. Alternatively, `Class.InsertService:LoadAsset()` can\nbe used to insert the pants into the workspace, for example:\n\n```\nlocal InsertService = game:GetService(\"InsertService\")\nlocal Workspace = game:GetService(\"Workspace\")\n\nlocal webURL = \"https://www.roblox.com/catalog/1804739/Jeans\"\nlocal assetId = tonumber(string.match(webURL, \"%d+\") or 0)  -- Extract the number\nlocal success, model = pcall(function()\n\treturn InsertService:LoadAsset(assetId)\nend)\nif success then\n\tmodel.Parent = Workspace\nend\n```\n\nFor a `Class.Shirt` object's template, see `Class.Shirt.ShirtTemplate`.\n",
+      "code_samples": [
+        "Shirt-Pants"
+      ],
+      "type": "ContentId",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Clothing"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

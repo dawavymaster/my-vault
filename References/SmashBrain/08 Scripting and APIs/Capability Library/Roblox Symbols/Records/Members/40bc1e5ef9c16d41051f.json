@@ -1,0 +1,46 @@
+{
+  "symbol_id": "globals/Luau globals/functions/loadstring",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/globals/LuaGlobals.yaml",
+  "source_sha256": "8466a6059c989d8ebdbcfdfc15ee7737b53372af338866b7546f656f86e426ea",
+  "member_sha256": "25ea31af3429ba9f930ff8d828263bcf20b98439d0efc225315c001517e47a8a",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "loadstring",
+      "summary": "Returns the provided code as a function that can be executed.\n",
+      "description": "Loads Luau code from a string and returns it as a function.\n\nUnlike standard Lua 5.1, Roblox's Luau cannot load the compiled bytecode\nusing `loadstring()`.\n\n`loadstring()` is disabled by default. For guidance around enabling it,\nsee `Class.ServerScriptService`.\n\n**WARNING:** This method disables certain Luau optimizations on the\nreturned function. Extreme caution should be taken when using\n`Global.LuaGlobals.loadstring()`; if your intention is to allow users to\nrun code in your experience, make sure to protect the returned function's\nenvironment by using `Global.LuaGlobals.getfenv()` and\n`Global.LuaGlobals.setfenv()`.\n",
+      "parameters": [
+        {
+          "name": "contents",
+          "type": "string",
+          "default": null,
+          "summary": "The specified string to be loaded as Luau code.\n"
+        },
+        {
+          "name": "chunkname",
+          "type": "string",
+          "default": null,
+          "summary": "An optional chunk name for error messages and debug information. If\nunspecified, Luau uses the `contents` string.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Variant",
+          "summary": "The compiled function on success, or `nil` followed by an error\nmessage string on failure.\n"
+        }
+      ],
+      "tags": [],
+      "code_samples": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "global",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

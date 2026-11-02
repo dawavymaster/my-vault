@@ -1,0 +1,60 @@
+{
+  "symbol_id": "classes/AudioEmitter/events/AudioEmitter.WiringChanged",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioEmitter.yaml",
+  "source_sha256": "2acb50f8c17352436b2da58488ef4652200904c6df4dee68d3e01a2494e4db5c",
+  "member_sha256": "177c29b3810e3321e1b34fe6e2b5fb1c9432d857b0949390ed2636b10c96d6be",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "AudioEmitter.WiringChanged",
+      "summary": "Fires when another instance is connected to or disconnected from the\n`Class.AudioEmitter` via a `Class.Wire`.\n",
+      "description": "Event that fires after a `Class.Wire` becomes connected or disconnected,\nand that `Class.Wire` is now or was previously connected to a pin on the\n`Class.AudioEmitter` and to some other wirable instance.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "connected",
+          "type": "boolean",
+          "default": null,
+          "summary": "Whether the instance got connected or disconnected.\n"
+        },
+        {
+          "name": "pin",
+          "type": "string",
+          "default": null,
+          "summary": "The pin on the `Class.AudioEmitter` that the `Class.Wire` targets.\n"
+        },
+        {
+          "name": "wire",
+          "type": "Wire",
+          "default": null,
+          "summary": "The `Class.Wire` between the `Class.AudioEmitter` and the other\ninstance.\n"
+        },
+        {
+          "name": "instance",
+          "type": "Instance",
+          "default": null,
+          "summary": "The other instance that is or was connected through the `Class.Wire`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

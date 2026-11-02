@@ -1,0 +1,259 @@
+{
+  "reviewedUtc": "2026-10-16T10:36:59.130727+00:00",
+  "tests": [
+    {
+      "name": "baseline atlas dimensions and RGBA mode",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "baseline row-major cells exactly match individual native frames",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "baseline eight-pixel gutters remain zero RGBA",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "baseline deliberate cell replacement is detected",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "baseline deliberate gutter contamination is detected",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "wider atlas dimensions and RGBA mode",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "wider row-major cells exactly match individual native frames",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "wider eight-pixel gutters remain zero RGBA",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "wider deliberate cell replacement is detected",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "wider deliberate gutter contamination is detected",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Separate-process renderer reproduces all32 saved images",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "All16 baseline images reproduce the previous long-lifetime case",
+      "passed": true,
+      "details": {
+        "matching": 16,
+        "total": 16
+      }
+    },
+    {
+      "name": "Baseline renderer archived without modifications",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Saved frame record hashes agree",
+      "passed": true,
+      "details": null
+    }
+  ],
+  "passed": 14,
+  "total": 14,
+  "minification": {
+    "file": "minification-comparison.png",
+    "method": "Pillow RGBA LANCZOS resize from240 to120, then linear-light preview composition; native and reduced tiles shown at actual pixel dimensions. This is an offline inspection transform, not measured Roblox sampling.",
+    "tiles": [
+      {
+        "variant": "baseline",
+        "nativeEffectPixels": 240,
+        "displayPixels": 240,
+        "seconds": 0.4,
+        "background": "dark"
+      },
+      {
+        "variant": "baseline",
+        "nativeEffectPixels": 240,
+        "displayPixels": 240,
+        "seconds": 0.7,
+        "background": "dark"
+      },
+      {
+        "variant": "baseline",
+        "nativeEffectPixels": 240,
+        "displayPixels": 240,
+        "seconds": 0.825,
+        "background": "dark"
+      },
+      {
+        "variant": "baseline",
+        "nativeEffectPixels": 240,
+        "displayPixels": 240,
+        "seconds": 0.4,
+        "background": "light"
+      },
+      {
+        "variant": "baseline",
+        "nativeEffectPixels": 240,
+        "displayPixels": 240,
+        "seconds": 0.7,
+        "background": "light"
+      },
+      {
+        "variant": "baseline",
+        "nativeEffectPixels": 240,
+        "displayPixels": 240,
+        "seconds": 0.825,
+        "background": "light"
+      },
+      {
+        "variant": "wider",
+        "nativeEffectPixels": 240,
+        "displayPixels": 240,
+        "seconds": 0.4,
+        "background": "dark"
+      },
+      {
+        "variant": "wider",
+        "nativeEffectPixels": 240,
+        "displayPixels": 240,
+        "seconds": 0.7,
+        "background": "dark"
+      },
+      {
+        "variant": "wider",
+        "nativeEffectPixels": 240,
+        "displayPixels": 240,
+        "seconds": 0.825,
+        "background": "dark"
+      },
+      {
+        "variant": "wider",
+        "nativeEffectPixels": 240,
+        "displayPixels": 240,
+        "seconds": 0.4,
+        "background": "light"
+      },
+      {
+        "variant": "wider",
+        "nativeEffectPixels": 240,
+        "displayPixels": 240,
+        "seconds": 0.7,
+        "background": "light"
+      },
+      {
+        "variant": "wider",
+        "nativeEffectPixels": 240,
+        "displayPixels": 240,
+        "seconds": 0.825,
+        "background": "light"
+      },
+      {
+        "variant": "baseline",
+        "nativeEffectPixels": 240,
+        "displayPixels": 120,
+        "seconds": 0.4,
+        "background": "dark"
+      },
+      {
+        "variant": "baseline",
+        "nativeEffectPixels": 240,
+        "displayPixels": 120,
+        "seconds": 0.7,
+        "background": "dark"
+      },
+      {
+        "variant": "baseline",
+        "nativeEffectPixels": 240,
+        "displayPixels": 120,
+        "seconds": 0.825,
+        "background": "dark"
+      },
+      {
+        "variant": "baseline",
+        "nativeEffectPixels": 240,
+        "displayPixels": 120,
+        "seconds": 0.4,
+        "background": "light"
+      },
+      {
+        "variant": "baseline",
+        "nativeEffectPixels": 240,
+        "displayPixels": 120,
+        "seconds": 0.7,
+        "background": "light"
+      },
+      {
+        "variant": "baseline",
+        "nativeEffectPixels": 240,
+        "displayPixels": 120,
+        "seconds": 0.825,
+        "background": "light"
+      },
+      {
+        "variant": "wider",
+        "nativeEffectPixels": 240,
+        "displayPixels": 120,
+        "seconds": 0.4,
+        "background": "dark"
+      },
+      {
+        "variant": "wider",
+        "nativeEffectPixels": 240,
+        "displayPixels": 120,
+        "seconds": 0.7,
+        "background": "dark"
+      },
+      {
+        "variant": "wider",
+        "nativeEffectPixels": 240,
+        "displayPixels": 120,
+        "seconds": 0.825,
+        "background": "dark"
+      },
+      {
+        "variant": "wider",
+        "nativeEffectPixels": 240,
+        "displayPixels": 120,
+        "seconds": 0.4,
+        "background": "light"
+      },
+      {
+        "variant": "wider",
+        "nativeEffectPixels": 240,
+        "displayPixels": 120,
+        "seconds": 0.7,
+        "background": "light"
+      },
+      {
+        "variant": "wider",
+        "nativeEffectPixels": 240,
+        "displayPixels": 120,
+        "seconds": 0.825,
+        "background": "light"
+      }
+    ]
+  },
+  "limitations": [
+    "Transparent gutters alone cannot prove absence of GPU mip bleeding.",
+    "Byte and decoded equality do not certify engine imports or playback.",
+    "Repeated baseline images are retained controls, not additional source footage."
+  ]
+}

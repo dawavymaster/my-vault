@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/Path2D/properties/Path2D.SelectedControlPointData",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Path2D.yaml",
+  "source_sha256": "b0394274e6fb7bae16d29896d4ce5d75e7a44bd101f62aa5263e0a74a1764e49",
+  "member_sha256": "925f3227f7bcba22fe11d51ddb3af85dcdfe4f17bec435ad221b3e83faa70fbb",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Path2D.SelectedControlPointData",
+      "summary": "`Datatype.Path2DControlPoint` data type representing the currently\nselected control point.\n",
+      "description": "A read-only computed property that returns the\n`Datatype.Path2DControlPoint` at the index specified by\n`Class.Path2D.SelectedControlPoint`. If the path has no control points,\nreturns a default-constructed `Datatype.Path2DControlPoint` (position and\ntangents all at `{0, 0, 0, 0}`).\n",
+      "code_samples": [],
+      "type": "Path2DControlPoint",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "RobloxScriptSecurity",
+        "write": "RobloxScriptSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Control Points",
+      "serialization": {
+        "can_load": true,
+        "can_save": false
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

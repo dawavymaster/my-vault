@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/Player/methods/Player:Move",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "0b056d3548ef5394f6308e90e0740059e28490202cf2234e64f92d8fcd20aae1",
+  "source_ordinals": [
+    37
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Player:Move",
+      "summary": "Causes the player's character to walk in the given direction until\nstopped, or interrupted by the player (by using their controls).\n",
+      "description": "This method causes the player's character to walk in the given direction\nuntil stopped, or interrupted by the player (by using their controls).\n\nThis is useful when scripting NPC `Class.Humanoid|Humanoids` that move\naround a map but are not controlled by an actual player's input.\n\nNote that the function's second argument indicates whether the provided\n`Datatype.Vector3` should move the player relative to world coordinates\n(`false`) or the player's `Class.Camera` (`true`).\n",
+      "code_samples": [
+        "Player-Move1"
+      ],
+      "parameters": [
+        {
+          "name": "walkDirection",
+          "type": "Vector3",
+          "default": null,
+          "summary": "The Vector3 direction that the player should move.\n"
+        },
+        {
+          "name": "relativeToCamera",
+          "type": "boolean",
+          "default": false,
+          "summary": "A boolean indicating whether the player should move relative to the\nplayer's camera.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,62 @@
+{
+  "symbol_id": "classes/BadgeService/methods/BadgeService:GetUserBadgesAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BadgeService.yaml",
+  "source_sha256": "33591430f4cbf91fd86f66552cf386ea8533f22183502aa4ed26a4cd1bc32f0a",
+  "member_sha256": "a5b9e02145e87302d3763ae99496ffdb7dae480aa7870d5ac23a476ce114a0d7",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "BadgeService:GetUserBadgesAsync",
+      "summary": "Checks a list of badge IDs against a `Datatype.User` and returns, for each\nbadge the player owns, its ID and the date it was awarded.\n",
+      "description": "Checks a list of badge IDs against a `Datatype.User` and returns, for each\nbadge the player owns, a dictionary containing the badge's ID and the date\nit was awarded. This method supports batches of up to 100 badges; use\n`Class.BadgeService:UserHasBadgeAsync()` for single badge lookups.\n\nEach entry in the returned list is a dictionary with the following fields:\n\n<table>\n\t<thead>\n\t\t<tr>\n\t\t\t<th>Key</th>\n\t\t\t<th>Type</th>\n\t\t\t<th>Description</th>\n\t\t</tr>\n\t</thead>\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><code>BadgeId</code></td>\n\t\t\t<td>int64</td>\n\t\t\t<td>The ID of the owned badge.</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><code>AwardedDate</code></td>\n\t\t\t<td>DateTime</td>\n\t\t\t<td>The date and time the badge was awarded to the user.</td>\n\t\t</tr>\n\t</tbody>\n</table>\n\nWhen called from a server script, any `Datatype.User` can be used. If the\nuser with the target `Datatype.User` has not recently been in the server,\nonly badge IDs that are associated with the requesting experience will be\nchecked, and any badge IDs that are not associated with the requesting\nexperience will not be included in the response (as if they were not\nowned).\n\nFor users that have recently been in the server, any badges for any\nexperiences can be queried, no matter who created the badge or which\nexperience it is used for.\n\nIn a client script (a `Class.LocalScript` or a `Class.Script` with\n`Class.BaseScript.RunContext|RunContext` of `Enum.RunContext.Client`),\nonly the `Datatype.User` of the local user whose client is running the\nscript can be used.\n\nRate limit is `10 + 5 * [number of players]` per minute in each server.\n",
+      "code_samples": [
+        "badges---getting-earned-badges"
+      ],
+      "parameters": [
+        {
+          "name": "userId",
+          "type": "User",
+          "default": null,
+          "summary": "The `Datatype.User` of the player to check for ownership of the\nspecified badges.\n"
+        },
+        {
+          "name": "badgeIds",
+          "type": "Array",
+          "default": null,
+          "summary": "The list of IDs of the badges to check ownership of. Maximum length\nof 100.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "A list of dictionaries, one for each badge the given user owns out of\nthe provided badge IDs. Each dictionary contains a `BadgeId` and an\n`AwardedDate`. Empty if none of the provided badges are owned by the\ngiven user. Not guaranteed to be in the same order as the input list.\nSome badge IDs may be omitted if the user with the target\n`Datatype.User` has not recently been in the server and the badge IDs\nare not associated with the requesting experience.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AssetManagement"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

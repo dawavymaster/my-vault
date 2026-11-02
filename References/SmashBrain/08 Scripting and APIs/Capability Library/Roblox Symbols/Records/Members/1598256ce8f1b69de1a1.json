@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/WrapLayer/properties/WrapLayer.Order",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/WrapLayer.yaml",
+  "source_sha256": "e66fcfd6fbac17ffe2d0af4569f230cc2552e991ea1c2443b38785e60f9504e2",
+  "member_sha256": "050b30814f8185059f5fadf356880cef1d75fcb5d834b9421621602f16f79795",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "WrapLayer.Order",
+      "summary": "Controls the composition order for layered clothing.\n",
+      "description": "Controls the composition order for layered clothing. Clothing items with\nhigher order will appear on top of clothing items with lower order. If two\nitems have the same order, the deformer composition order is ambiguous and\ndepends on serialization order. Default value is 1.\n",
+      "code_samples": [],
+      "type": "int",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "BaseWrap"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

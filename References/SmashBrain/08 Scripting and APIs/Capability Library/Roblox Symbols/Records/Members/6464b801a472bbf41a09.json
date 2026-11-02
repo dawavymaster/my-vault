@@ -1,0 +1,37 @@
+{
+  "symbol_id": "classes/Tool/events/Tool.Activated",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Tool.yaml",
+  "source_sha256": "bc4b46bc647727b287b890a88a59937dded4091f574ab82b3337c6f2392bd3e0",
+  "member_sha256": "28f2fdf1e304e9bbb00db99e9d968f52432c091566f0bc1172d39dc1973f52d6",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Tool.Activated",
+      "summary": "Fires when the player clicks while the tool is equipped.\n",
+      "description": "This event fires when the player clicks while the `Class.Tool` is\nequipped. It is **not** fired if the <kbd>Ctrl</kbd> key is pressed during\nthe click.\n\nThis event is typically used to perform an action when the player uses the\ntool, for instance to launch a rocket from a rocket launcher weapon tool.\n\nThe below code, when placed in a `Class.LocalScript`, creates a tool in\nthe local player's `Class.Backpack` and prints \"Tool activated\" when the\nplayer clicks while the created tool is equipped.\n",
+      "code_samples": [
+        "Tool-Activated"
+      ],
+      "parameters": [],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "BackpackItem"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

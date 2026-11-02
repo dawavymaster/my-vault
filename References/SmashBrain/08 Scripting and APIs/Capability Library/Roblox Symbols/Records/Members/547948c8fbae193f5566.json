@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Beam/properties/Beam.TextureMode",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Beam.yaml",
+  "source_sha256": "03ce2fcd3a4333a6cc0163551f9cfed3b4a4b51d66721d88c79e3416ce066296",
+  "member_sha256": "273cf028cd26e6f29a46c5777d0e5047d18ed8784805c8e0e21d8f0deb1fc588",
+  "source_ordinals": [
+    15
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Beam.TextureMode",
+      "summary": "Determines the manner in which the `Class.Beam.Texture|Texture` scales and\nrepeats.\n",
+      "description": "This property, alongside `Class.Beam.TextureLength|TextureLength`,\ndetermines how a beam's `Class.Beam.Texture|Texture` repeats.\n\nWhen set to `Enum.TextureMode.Wrap` or `Enum.TextureMode.Static`, the\ntexture repetitions will equal the beam's overall length (in&nbsp;studs)\ndivided by its `Class.Beam.TextureLength|TextureLength`.\n\n<img src=\"/assets/engine-api/enums/TextureMode/Wrap-Static.png\" width=\"720\" alt=\"TextureMode diagram with Wrap mode\" />\n\nWhen set to `Enum.TextureMode.Stretch`, the texture will repeat\n`Class.Beam.TextureLength|TextureLength` times across the beam's overall\nlength.\n\n<img src=\"/assets/engine-api/enums/TextureMode/Stretch.png\" width=\"720\" alt=\"TextureMode diagram with Stretch mode\" />\n",
+      "code_samples": [],
+      "type": "TextureMode",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

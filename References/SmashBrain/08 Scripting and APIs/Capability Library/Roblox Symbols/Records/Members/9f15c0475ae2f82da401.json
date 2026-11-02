@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/BodyPosition/properties/BodyPosition.MaxForce",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BodyPosition.yaml",
+  "source_sha256": "84747b30a65a8b77746d3b590006eb81b3643651ed84dc9576eb05c095462a87",
+  "member_sha256": "5ee1385c67c004517bbd058e745e41357368c591c8ace4a4798928186a33d51c",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BodyPosition.MaxForce",
+      "summary": "Determines the limit on how much force that may be applied to each axis.\n",
+      "description": "This property determines the limit on the amount of force that may be\napplied on each axis in reaching the goal\n`Class.BodyPosition.Position|Position`. If an assembly isn't moving,\nconsider increasing this value and also check that it is not\n`Class.BasePart.Anchored|Anchored` or attached to any anchored assemblies.\n",
+      "code_samples": [],
+      "type": "Vector3",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Goals",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "Deprecated"
+    ],
+    "deprecation_message": "This object is deprecated and should not be used for new work. Use\n`Class.AlignPosition` instead, and see the\n[legacy conversion notes](../../../physics/mover-constraints.md#legacy-mover-conversion).\n",
+    "inherits": [
+      "BodyMover"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

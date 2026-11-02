@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Workspace/properties/Workspace.PhysicsSteppingMethod",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Workspace.yaml",
+  "source_sha256": "2b92adb3943e0ed523ad8df7289e83753da8421e71f469279cb8d0162197fc80",
+  "member_sha256": "17344b829eb0acdccc901584ce0633119c16b1ac68578bd6362b856cebc6c4cb",
+  "source_ordinals": [
+    28
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Workspace.PhysicsSteppingMethod",
+      "summary": "Sets how the solver will advance the physics simulation forward in time.\n",
+      "description": "Sets how the solver will advance the physics simulation forward in time.\nThis option cannot be set through developer-facing Luau and must be set\nfrom the **PhysicsSteppingMethod** property of **Workspace** within\nStudio. See\n[Adaptive Timestepping](../../../physics/adaptive-timestepping.md) for\ndetails.\n\nNote that when assemblies of different simulation rates become connected\nvia `Class.Constraint|Constraints` or collisions, the combined mechanism\nwill default to the highest simulation rate for stability.\n",
+      "code_samples": [],
+      "type": "PhysicsSteppingMethod",
+      "tags": [
+        "NotScriptable"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "WorldRoot"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,92 @@
+{
+  "symbol_id": "classes/GuiObject/methods/GuiObject:TweenSizeAndPosition",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GuiObject.yaml",
+  "source_sha256": "bb493687dabcb35792764c2fc47b825ef0920c9bcf45717fb6e25ff2028d4075",
+  "member_sha256": "37cfb3aef88c0e0ff64edb15da35a16570d1306ba70a2b4e01ba16c8658fb6ef",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "GuiObject:TweenSizeAndPosition",
+      "summary": "Smoothly moves a GUI to a new size and position.\n",
+      "description": "Smoothly resizes and moves a GUI to a new `Datatype.UDim2` size and\nposition in the specified time using the specified `Enum.EasingDirection`\nand `Enum.EasingStyle`.\n\nThis function will return whether the tween will play. Normally this will\nalways return `true`, but it will return `false` if another tween is\nactive and override is set to `false`.\n\nSee also `Class.GuiObject:TweenSize()` and\n`Class.GuiObject:TweenSizeAndPosition()`.\n",
+      "code_samples": [
+        "GuiObject-TweenSizeAndPosition1"
+      ],
+      "parameters": [
+        {
+          "name": "endSize",
+          "type": "UDim2",
+          "default": null,
+          "summary": "The size that the GUI should resize.\n"
+        },
+        {
+          "name": "endPosition",
+          "type": "UDim2",
+          "default": null,
+          "summary": "Where the GUI should move to.\n"
+        },
+        {
+          "name": "easingDirection",
+          "type": "EasingDirection",
+          "default": "Out",
+          "summary": "The direction in which to ease the GUI to the _endSize_ and\n_endPosition_.\n"
+        },
+        {
+          "name": "easingStyle",
+          "type": "EasingStyle",
+          "default": "Quad",
+          "summary": "The style in which to ease the GUI to the _endSize_ and _endPosition_.\n"
+        },
+        {
+          "name": "time",
+          "type": "float",
+          "default": 1,
+          "summary": "How long, in seconds, the tween should take to complete.\n"
+        },
+        {
+          "name": "override",
+          "type": "boolean",
+          "default": false,
+          "summary": "Whether the tween will override an in-progress tween.\n"
+        },
+        {
+          "name": "callback",
+          "type": "Function",
+          "default": "nil",
+          "summary": "A callback function to execute when the tween completes.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": "Whether the tween will play.\n"
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This function is deprecated in favor of using `Class.TweenService`, which\nallows for better customization using an object-oriented and event-based\napproach.\n\n- The `easingDirection`, `easingStyle`, and `time` parameters are handled\n  by a `Datatype.TweenInfo`\n- The `override` parameter is no longer relevant; tweens always override\n  previous tweens on the same property.\n- The `callback` parameter is better suited by the `Class.Tween.Completed`\n  event. The `Enum.PlaybackState` enum passed by that event provides a\n  more detailed description of the tween's completion state.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiBase2d"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

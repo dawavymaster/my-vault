@@ -1,0 +1,92 @@
+---
+title: MDN — Want-Repr-Digest header
+date: '2026-10-24'
+tags:
+- research
+- studio-knowledge
+- mdn
+type: imported-reference
+source_url: https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Want-Repr-Digest
+source_revision: c6a89971a820ca6b76479a7ffc1b32c09aae2415
+source_sha256: 11225c3d36df00354e820693c6d871e145bb2baf50bd6f562c33b05d178a0b3a
+review_status: automatically-converted; not individually manually studied
+implementation_status: examples not executed
+license: CC-BY-SA-2.5 prose; code terms depend on original date
+platform: Web APIs and studio tooling; not Roblox APIs
+source_prose_words: 250
+---
+
+# MDN — Want-Repr-Digest header
+
+Related: [Topic index](INDEX.md) · [Scope and conversion guide](../READ%20ME.md) · [Quality values](../glossary/Glossary-Quality_values--eab633d3e7.md) · [Content-Digest header](Web-HTTP-Reference-Headers-Content-Digest--2475aad0ac.md) · [Repr-Digest header](Web-HTTP-Reference-Headers-Repr-Digest--c71c5bb57a.md) · [Want-Content-Digest header](Web-HTTP-Reference-Headers-Want-Content-Digest--faa9b8da7d.md)
+
+> **Evidence:** licensed primary reference, automatically converted from a pinned source. Not a manual study or a tested SMASH implementation. Web-specific syntax must not be pasted into Luau.
+
+## Attribution and scope
+
+Original authors: **MDN contributors**. [Canonical page](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Want-Repr-Digest) · [Pinned source](https://github.com/mdn/content/blob/c6a89971a820ca6b76479a7ffc1b32c09aae2415/files/en-us/web/http/reference/headers/want-repr-digest/index.md) · [Contributor history](https://github.com/mdn/content/commits/c6a89971a820ca6b76479a7ffc1b32c09aae2415/files/en-us/web/http/reference/headers/want-repr-digest/index.md).
+
+Prose and this converted prose derivative: [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/). Code examples have date-dependent CC0 or MIT terms; [complete upstream license](../Records/MDN-LICENSE.txt). Changes: local navigation, provenance metadata, template fallbacks and linked rather than copied media. Dynamic compatibility tables and executable samples are not bundled.
+
+- page-type: `http-header`
+- spec-urls: `https://datatracker.ietf.org/doc/html/rfc9530#section-4`
+
+## Reference text
+
+The HTTP **`Want-Repr-Digest`** [request](https://developer.mozilla.org/en-US/docs/Glossary/request%20header) and [response header](https://developer.mozilla.org/en-US/docs/Glossary/response%20header) indicates a preference for the recipient to send a [Repr-Digest](Web-HTTP-Reference-Headers-Repr-Digest--c71c5bb57a.md) integrity header in messages associated with the request URI and representation metadata.
+
+The header includes hashing algorithm preferences that the recipient can use in subsequent messages.
+The preferences only serve as a hint, and the recipient may ignore the algorithm choices, or the integrity headers entirely.
+
+Some implementations may send unsolicited `Repr-Digest` headers without requiring a `Want-Repr-Digest` header in a previous message.
+
+<table class="properties">
+  <tbody>
+    <tr>
+      <th scope="row">Header type</th>
+      <td>[Request header](https://developer.mozilla.org/en-US/docs/Glossary/Request%20header), [Response header](https://developer.mozilla.org/en-US/docs/Glossary/Response%20header), [Representation header](https://developer.mozilla.org/en-US/docs/Glossary/Representation%20header)</td>
+    </tr>
+    <tr>
+      <th scope="row">[Forbidden request header](https://developer.mozilla.org/en-US/docs/Glossary/Forbidden%20request%20header)</th>
+      <td>No</td>
+    </tr>
+  </tbody>
+</table>
+
+## Syntax
+
+```http
+Want-Repr-Digest: <algorithm>=<preference>
+Want-Repr-Digest: <algorithm>=<preference>, …, <algorithmN>=<preferenceN>
+```
+
+## Directives
+
+- `<algorithm>`
+  - : The requested algorithm to create a digest of the representation.
+    Only two registered digest algorithms are considered secure: `sha-512` and `sha-256`.
+    The insecure (legacy) registered digest algorithms are: `md5`, `sha` (SHA-1), `unixsum`, `unixcksum`, `adler` (ADLER32) and `crc32c`.
+- `<preference>`
+  - : An integer from 0 to 9 where `0` means "not acceptable", and the values `1` to `9` convey ascending, relative, weighted preference.
+    In contrast to earlier drafts of the specifications, the weighting is _not_ declared via `q` [quality values](../glossary/Glossary-Quality_values--eab633d3e7.md).
+
+## Examples
+
+```http
+Want-Repr-Digest: sha-512=8, sha-256=6, adler=0, sha=1
+Want-Repr-Digest: sha-512=10, sha-256=1, md5=0
+```
+
+## Specifications
+
+[Specification links — open upstream](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Want-Repr-Digest)
+
+## Browser compatibility
+
+This header has no specification-defined browser integration ("browser compatibility" does not apply).
+Developers can set and get HTTP headers using `fetch()` in order to provide application-specific implementation behavior.
+
+## See also
+
+- [Content-Digest](Web-HTTP-Reference-Headers-Content-Digest--2475aad0ac.md), [Repr-Digest](Web-HTTP-Reference-Headers-Repr-Digest--c71c5bb57a.md), [Want-Content-Digest](Web-HTTP-Reference-Headers-Want-Content-Digest--faa9b8da7d.md) digest headers
+- [Digital Signatures for APIs](https://developer.ebay.com/develop/guides/sell/digital-signatures-for-apis) SDK guide uses `Content-Digest`s for digital signatures in HTTP calls (developer.ebay.com)

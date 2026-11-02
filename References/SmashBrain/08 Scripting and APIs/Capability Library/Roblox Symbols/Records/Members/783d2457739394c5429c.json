@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/WrapLayer/properties/WrapLayer.ReferenceMeshContent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/WrapLayer.yaml",
+  "source_sha256": "e66fcfd6fbac17ffe2d0af4569f230cc2552e991ea1c2443b38785e60f9504e2",
+  "member_sha256": "cd5bdf854aa4aabf23073fe5fc44407ebb36fd2c9fe3c24cb60f155ce184d924",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "WrapLayer.ReferenceMeshContent",
+      "summary": "The reference mesh that defines the Inner Cage of the `Class.WrapLayer`,\nstored as a `Datatype.Content` value.\n",
+      "description": "The reference mesh that defines the inner cage of a `Class.WrapLayer`,\nstored as a `Datatype.Content` value. Together with the outer cage from\n`Class.BaseWrap.CageMeshContent|CageMeshContent`, the inner cage describes\nthe surfaces used to fit and deform the accessory around an avatar and\nunderlying accessories without clipping. A `Class.WrapLayer` is only\nconsidered valid once both its cage mesh and its reference mesh are set.\n\nThe reference mesh establishes the standard topology and UV coordinates\nused for index matching. It is expected that for all catalog avatars this\npoints to one of the 15 standard reference meshes provided by Roblox, but\nfor some NPCs or a custom avatar system it might point to a different\nmesh. This property is normally set up automatically by the Importer.\n\nThis `Datatype.Content`-typed property is the successor to\n`Class.WrapLayer.ReferenceMeshId` and reads and writes the same underlying\nstorage. Defaults to an empty `Datatype.Content`.\n",
+      "code_samples": [],
+      "type": "Content",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "PluginSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "BaseWrap"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

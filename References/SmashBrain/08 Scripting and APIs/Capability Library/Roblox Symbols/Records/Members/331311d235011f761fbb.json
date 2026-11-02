@@ -1,0 +1,29 @@
+{
+  "symbol_id": "datatypes/Collection/properties/Collection.Enabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/Collection.yaml",
+  "source_sha256": "fd259432d4592c6d8e81f549e06d7ddd0ee68c7b6cc125ac93a8df3a51925dd4",
+  "member_sha256": "97b3c719ae42ebc740cd4260c60f97e158517a08a03744269d84b0a6021943e5",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Collection.Enabled",
+      "type": "bool",
+      "summary": "Controls whether the collection is actively tracking instances and firing\ncallbacks.\n",
+      "description": "Defaults to `true`. Setting this to `false` fires `OnRemoved` for every\ninstance currently in the collection and stops all of its callbacks.\nSetting it back to `true` re-evaluates the query and fires `OnAdded` again\nfor every matching instance. Assigning a non-boolean value raises an\nerror.\n",
+      "default": null,
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

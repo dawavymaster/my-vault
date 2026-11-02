@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/RunService/events/RunService.Heartbeat",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/RunService.yaml",
+  "source_sha256": "b522390159a1a4f16b748fd5db7c7d0d14973256d08ab3e26a4134f3d6d54adb",
+  "member_sha256": "9328f9233c53c9f8ec446fd6ce6c6b1a04177190e2a2f4c05fa878ac4be84a77",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "RunService.Heartbeat",
+      "summary": "Fires every frame, after the physics simulation has completed.\n",
+      "description": "The `Heartbeat` event fires every frame, after the physics simulation has\ncompleted. The `deltaTime` argument indicates the time that has elapsed\nsince the previous frame.\n\nThis event is when most scripts run. It occurs at the end of each frame\nand it's also when any waiting scripts are executed, such as those\nscheduled with the `Library.task` library. `Heartbeat` is commonly used\nfor periodic tasks, such as updating core game systems like health\nregeneration.\n\nFollowing this step, the engine sends property updates and events to the\nserver or clients which are later received as part of the\n[replication](../../../projects/client-server.md#replication) receive\nstep.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "deltaTime",
+          "type": "double",
+          "default": null,
+          "summary": "The time (in seconds) that has elapsed since the previous frame.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

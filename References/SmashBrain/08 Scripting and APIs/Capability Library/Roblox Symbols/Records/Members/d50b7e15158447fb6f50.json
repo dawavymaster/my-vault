@@ -1,0 +1,35 @@
+{
+  "symbol_id": "datatypes/DateTime/constructors/DateTime.fromUnixTimestamp",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/DateTime.yaml",
+  "source_sha256": "10c5543141c52c17a0b46ad001f0c9e8c73ae84281fa3e59938debde8a5e056c",
+  "member_sha256": "ea120f293c5b2534349cf782140921acd15b31eb04f5d3b1049935e7f5a34bc8",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "constructors",
+  "source_members": [
+    {
+      "name": "DateTime.fromUnixTimestamp",
+      "summary": "Returns a `Datatype.DateTime` representing the given Unix timestamp.\n",
+      "description": "Returns a new `Datatype.DateTime` object from the given Unix timestamp, or\nthe number of **seconds** since January 1st, 1970 at 00:00 (UTC).\n\nThis function only has granularity to 1 second. To represent sub-second\ntimestamps, use `Datatype.DateTime.fromUnixTimestampMillis()` instead.\n",
+      "parameters": [
+        {
+          "name": "unixTimestamp",
+          "type": "number",
+          "default": null,
+          "summary": "The number of seconds since January 1st, 1970 at 00:00 UTC (the Unix\nepoch). Must be between -17,987,443,200 and 253,402,300,799\n(approximately years 1400 to 9999).\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

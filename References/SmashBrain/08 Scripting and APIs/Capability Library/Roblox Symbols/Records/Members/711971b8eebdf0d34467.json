@@ -1,0 +1,55 @@
+{
+  "symbol_id": "classes/TextFilterResult/methods/TextFilterResult:GetChatForUserAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextFilterResult.yaml",
+  "source_sha256": "d178e0be18ced69d7ae77660912fc5531afd9ffb9d51a8878ed1e693e90836cc",
+  "member_sha256": "8feb38df07fc27381c3579a03a8a0a9d09c05471ca045c28d8efc42758b4cbfd",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "TextFilterResult:GetChatForUserAsync",
+      "summary": "Returns the text in a properly filtered manner for the specified\n`Class.Player.UserId`.\n",
+      "description": "This method returns the text in a properly filtered manner for the\nspecified `Class.Player.UserId` using the least restrictive filtering\nappropriate for that user, with `Class.Chat` privacy settings of both\nusers enforced. This should be used in the context of chats between\nplayers, although there are some other cases where text filtering is\nrequired.\n\nThe returned string should only be shown to the target user, as it might\nnot be appropriate for all users.\n\nIf this method throws an error, the string should **not** be displayed to\nthe user. Cases for error include:\n\n- The two users are not allowed to chat, for example if\n  `Class.Chat:CanUserChatAsync()` would return `false` for the given\n  sender and receiver.\n- The user with the ID `toUserId` is not online on the current server.\n\nThis function will return immediately in most cases, although it will\nyield if the target user has just joined the server and their filtering\ninfo is not yet loaded.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "toUserId",
+          "type": "int64",
+          "default": null,
+          "summary": "`Class.Player.UserId` of the user being chatted.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "string",
+          "summary": "Filtered text string.\n"
+        }
+      ],
+      "tags": [
+        "Yields",
+        "Deprecated"
+      ],
+      "deprecation_message": "This method is deprecated and returns an empty string. Text filtering\npertaining to chat should be done through `Class.TextChatService`, and\nexperiences that do not properly filter player-generated chat text may be\nsubject to moderation.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

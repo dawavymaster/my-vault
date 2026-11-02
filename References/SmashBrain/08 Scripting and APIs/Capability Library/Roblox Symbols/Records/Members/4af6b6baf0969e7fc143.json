@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/PhysicsSettings/properties/PhysicsSettings.AreBodyTypesShown",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PhysicsSettings.yaml",
+  "source_sha256": "3f70ca05a428f1619143494658d2a2a550ee0434c16d3650f01ba520984ac711",
+  "member_sha256": "bed00f787ebd9dca41fb1267c948b83a1b1a29a5db9967afeaffd2583db03cfe",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "PhysicsSettings.AreBodyTypesShown",
+      "summary": "When set to true, `Class.Part` will be outlined with a specific color,\ndepending on the state of its root simulation body.\n",
+      "description": "When set to true, `Class.Part` will be outlined with a specific color,\ndepending on the state of its root simulation body.\n\n#### Body Types\n\n<table>\n\t<tbody><tr>\n\t\t<th width=\"50\">Color</th>\n\t\t<th>Body Type</th>\n\t\t<th>Description</th>\n\t</tr>\n\t<tr>\n\t\t<td bgcolor=\"#FF0000\"></td>\n\t\t<td>Real-Time Body</td>\n\t\t<td>Physics Body that is always simulated in real time, and is never throttled. Used for Humanoids.</td>\n\t</tr>\n\t<tr>\n\t\t<td bgcolor=\"#00FF00\"></td>\n\t\t<td>Free-Fall Body</td>\n\t\t<td>Physics Body that is freely moving with no physical contact.</td>\n\t</tr>\n\t<tr>\n\t\t<td bgcolor=\"#0000FF\"></td>\n\t\t<td>Joint Body</td>\n\t\t<td>Physics Body that is being influenced by a physically simulated joint, such as a Motor or a Hinge.</td>\n\t</tr>\n\t<tr>\n\t\t<td bgcolor=\"#FFFF00\"></td>\n\t\t<td>Contact Body</td>\n\t\t<td>Physics Body that is in contact with another physics body.</td>\n\t</tr>\n\t<tr>\n\t\t<td bgcolor=\"#FF7700\"></td>\n\t\t<td>Symmetric Contact Body</td>\n\t\t<td>Physics Body that is experiencing a torquing force, while in contact with another body.</td>\n\t</tr>\n\t<tr>\n\t\t<td bgcolor=\"#777700\"></td>\n\t\t<td>Vertical Contact Body</td>\n\t\t<td>Physics Body that is moving very little along the Y plane, while in contact with another body.</td>\n\t</tr>\n</tbody></table>\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "PluginSecurity",
+        "write": "PluginSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Display",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

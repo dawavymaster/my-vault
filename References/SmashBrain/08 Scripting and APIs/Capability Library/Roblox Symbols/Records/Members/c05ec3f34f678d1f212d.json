@@ -1,0 +1,38 @@
+{
+  "symbol_id": "classes/GuiButton/events/GuiButton.MouseButton1Click",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GuiButton.yaml",
+  "source_sha256": "1fae0c2cfe6022e3ee9481123ba03bc34f7136667f3b2a1890df7430deef89f7",
+  "member_sha256": "c1b6db26e2b6bc671c57ea90876b66ecd78b970dd9b477783ca7bbbd8939861b",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "GuiButton.MouseButton1Click",
+      "summary": "Fires when the user's mouse fully left clicks the `Class.GuiButton`.\n",
+      "description": "This event fires when the user's mouse fully left clicks the\n`Class.GuiButton`.\n\nIn regards to clicking, the mouse must be in bounds of the\n`Class.GuiButton` and the mouse button must be pressed down and up again\nbefore this event fires. If the mouse leaves the bounds of the\n`Class.GuiButton` and is released, the event will not fire. If you would\nlike to avoid this limitation, you can use\n`Class.GuiButton.MouseButton1Down|MouseButton1Down` and\n`Class.GuiButton.MouseButton1Up|MouseButton1Up`; these events are similar\nbut will fire whenever the user presses their left mouse button down or\nup, respectively.\n",
+      "code_samples": [],
+      "parameters": [],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

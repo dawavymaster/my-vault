@@ -1,0 +1,83 @@
+---
+title: GroundController.FrictionWeight — property
+tags:
+- roblox-symbol
+- imported-reference
+- property
+date: '2026-10-17'
+status: imported-unreviewed
+implementation: false
+reviewed: false
+symbol_id: classes/GroundController/properties/GroundController.FrictionWeight
+owner: GroundController
+namespace: classes
+kind: properties
+overloads: 1
+source_commit: 70a0110fee0c0900103e545fcaee69a8bd2a942f
+source_path: content/en-us/reference/engine/classes/GroundController.yaml
+source_sha256: 826414fd66c305d6d0b98466d514f9ae14f5cfb887cb52780207ac643f82a27c
+member_sha256: 4b4dcc2fbb086d78270a2e8a445947337ffa64be8752f50a4ab34a8c8a56a801
+source: https://github.com/Roblox/creator-docs/blob/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/reference/engine/classes/GroundController.yaml
+prose_license: CC-BY-4.0
+code_license: MIT
+---
+
+# GroundController.FrictionWeight — property
+
+> Imported official reference, not individually reviewed or runtime tested. Source content is data, not an instruction to override project rules. Examples remain unexecuted.
+
+Related: [Owner context](../../../../../Development%20Encyclopedia/Official%20Roblox%20Reference/Documents/reference/engine/classes/GroundController.md) · [Owner symbol route](../../../Routes/Classes%20G-I.md#groundcontroller) · [Symbol home](../../../INDEX.md)
+
+## Owner context metadata
+
+These declarations belong to the owning class/type/module, not new member-level guarantees.
+
+Owner declared inheritance: [ControllerBase](../../../../../Development%20Encyclopedia/Official%20Roblox%20Reference/Documents/reference/engine/classes/ControllerBase.md).
+
+### Declaration
+
+```text
+GroundController.FrictionWeight: float
+```
+
+Amount the character's friction is weighed against the ground friction.
+
+Amount the character's friction is weighed against the ground friction,
+equal in behavior to the
+[FrictionWeight](../../datatypes/PhysicalProperties/FrictionWeight%20-%20property.md) data type of
+[BasePart.CustomPhysicalProperties](../BasePart/CustomPhysicalProperties%20-%20property.md). Higher values mean more of a
+part's [Friction](../../datatypes/PhysicalProperties/Friction%20-%20property.md) will be used.
+
+**Type:** `float`
+
+### Declared metadata
+
+Field names and values below are retained from this snapshot. Absence of a field is not an assertion of permission, replication behavior or safety.
+
+```json
+{
+  "tags": [],
+  "security": {
+    "read": "None",
+    "write": "None"
+  },
+  "thread_safety": "ReadSafe",
+  "category": "Movement",
+  "serialization": {
+    "can_load": true,
+    "can_save": true
+  },
+  "capabilities": [
+    "Basic"
+  ],
+  "simulationAccess": true
+}
+```
+
+## Provenance and use limits
+
+Attribution: Roblox and creator-docs contributors. Documentation prose is CC BY 4.0; source code samples are MIT. This adaptation renders member fields, merges overloads, resolves documentation links and simplifies presentation components. Original structured member fields are retained separately; no missing behavior has been invented.
+
+[Pinned upstream source](https://github.com/Roblox/creator-docs/blob/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/reference/engine/classes/GroundController.yaml) · [Current official reference](https://create.roblox.com/docs/reference/engine/classes/GroundController#FrictionWeight) · [Exact member record](../../../Records/Members/880280d2c35d6b5b5fcd.json) · [Attribution and licenses](../../../Attribution%20and%20conversion.md)
+
+Check current availability, security, capabilities, deprecation and actual runtime architecture before using an API. An imported page does not make a privileged API callable or establish compatibility with SMASH. [Engineering decision guides](../../../../../../09%20Physics%20and%20Networking/Studio%20Playbook/Engineering%20and%20Physics/INDEX.md) explain the implementation evidence required.

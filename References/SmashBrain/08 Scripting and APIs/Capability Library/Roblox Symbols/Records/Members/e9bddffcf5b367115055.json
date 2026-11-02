@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/VideoFrame/properties/VideoFrame.VideoContent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VideoFrame.yaml",
+  "source_sha256": "0a1984d9b1148bddea21705f52789d59eeadbc381d9bb29b2f1b4486bd751c67",
+  "member_sha256": "6064b38346910b058ef912ea285c86dd9f662707a48697030a97f4d295269dd9",
+  "source_ordinals": [
+    11
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "VideoFrame.VideoContent",
+      "summary": "The video content a `Class.VideoFrame` is associated with, as either an\nasset content ID (same value as `Class.VideoFrame.Video|Video`) or a\ndirect reference to a `Class.VideoCapture` object for local screen\nrecordings.\n",
+      "description": "The video content a `Class.VideoFrame` object is associated with. Setting\nthis property is equivalent to setting `Class.VideoFrame.Video|Video`, and\nreading it returns a content ID equal to `Class.VideoFrame.Video|Video`.\n\nWhen referencing a video by content ID, build the value with the\ncorresponding `Datatype.Content` constructor:\n`Datatype.Content.fromAssetId()` for a numeric asset ID, or\n`Datatype.Content.fromUri()` for an `rbxassetid://` URI.\n\nUnlike `Class.VideoFrame.Video|Video`, which only accepts a content ID\nstring, `VideoContent` can also hold a direct reference to a\n`Class.VideoCapture` object, such as one retrieved through\n`Class.CaptureService:ReadCapturesFromGalleryAsync()`. This lets a local\nscreen recording play back on the `VideoFrame` without first uploading it\nto Roblox. Build the value with `Datatype.Content.fromObject()`, for\nexample `videoFrame.VideoContent = Content.fromObject(capture)`.\n",
+      "code_samples": [],
+      "type": "Content",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Video",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio",
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

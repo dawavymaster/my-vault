@@ -1,0 +1,54 @@
+{
+  "symbol_id": "classes/StarterGui/methods/StarterGui:GetCoreGuiEnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/StarterGui.yaml",
+  "source_sha256": "21082254a4f72f72e1265f076fe662177ed7b4823f7c4e2fc63878e913972a11",
+  "member_sha256": "58b941cb0b29a93eb141429afeb39acd6adaf5efd1fc8a6bf85533f796f6a5ff",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "StarterGui:GetCoreGuiEnabled",
+      "summary": "Returns whether the given `Enum.CoreGuiType`is enabled, or if it has been\ndisabled using `Class.StarterGui:SetCoreGuiEnabled()`.\n",
+      "description": "This function returns whether the given `Enum.CoreGuiType`is enabled, or\nif it has been disabled using `Class.StarterGui:SetCoreGuiEnabled()`. This\nfunction should be called on the client.\n\nNote that setting `\"TopbarEnabled\"` to `false` using\n`Class.StarterGui:SetCore()|SetCore()` hides all\n`Enum.CoreGuiType|CoreGuiTypes` but does not affect the result of this\nfunction.\n",
+      "code_samples": [
+        "StarterGui-GetCoreGuiEnabled1"
+      ],
+      "parameters": [
+        {
+          "name": "coreGuiType",
+          "type": "CoreGuiType",
+          "default": null,
+          "summary": "The given `Enum.CoreGuiType`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": "Whether the given `Enum.CoreGuiType` is enabled.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "BasePlayerGui"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/RayValue/events/RayValue.Changed",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/RayValue.yaml",
+  "source_sha256": "cccc57fc7dffaf1240087c057b087dd75f5bf096e388fa725c23429a4cd007a3",
+  "member_sha256": "4079410e893a72609c50e1a8f94cf4dad2174a3ce43a818b0908f91a2ed43df1",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "RayValue.Changed",
+      "summary": "Fired when `Class.RayValue.Value` is changed.\n",
+      "description": "This event fires whenever the `Class.RayValue.Value` property is changed.\nIt will run with the new value being stored in the argument object,\ninstead of a string representing the property being changed.\n\nThis event, like other changed events, can be used to track when an\nRayValue changes and to track the different values that it may change to.\n\nEquivalent changed events exist for similar objects, such as\n`Class.NumberValue` and `Class.StringValue`, depending on what object type\nbest suits the need.\n",
+      "code_samples": [
+        "how-to-use-rayvalue-changed"
+      ],
+      "parameters": [
+        {
+          "name": "value",
+          "type": "Ray",
+          "default": null,
+          "summary": "The value after the change.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "ValueBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

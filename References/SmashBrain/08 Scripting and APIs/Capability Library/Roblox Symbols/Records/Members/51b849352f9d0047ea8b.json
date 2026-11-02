@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/Humanoid/methods/Humanoid:RemoveStatus",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "db45de77c76b66fd5f48798a5081511a6c5286b507aa3e1e7db3041447f46512",
+  "source_ordinals": [
+    30
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Humanoid:RemoveStatus",
+      "summary": "Removes the defined status from the Status model in the Humanoid.\n",
+      "description": "The RemoveStatus method removes the defined status from the Status model\nin the Humanoid.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "status",
+          "type": "Status",
+          "default": "Poison",
+          "summary": "The `Enum.Status` value to remove from the Humanoid.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": "Whether the status was successfully removed; returns false if it does\nnot exist.\n"
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This item is deprecated, as it was a part of the unfinished RbxStatus\nlibrary which would have allowed you to add conditions to a Humanoid. Do\nnot use it for new work.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

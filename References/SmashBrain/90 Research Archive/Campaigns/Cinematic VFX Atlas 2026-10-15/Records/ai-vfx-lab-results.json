@@ -1,0 +1,187 @@
+{
+  "executedUTC": "2026-10-16T07:27:44.301292+00:00",
+  "scope": "offline Python declaration validation only; no rendering/export/engine test",
+  "cases": [
+    {
+      "case": "baseline brief",
+      "passed": true,
+      "expectedErrorContains": null,
+      "errors": []
+    },
+    {
+      "case": "undeclared attachment",
+      "passed": true,
+      "expectedErrorContains": "attachment is undeclared",
+      "errors": [
+        "layer 1: attachment is undeclared"
+      ]
+    },
+    {
+      "case": "lifetime beyond cleanup",
+      "passed": true,
+      "expectedErrorContains": "outlasts cleanup",
+      "errors": [
+        "layer 2: particle lifetime outlasts cleanup"
+      ]
+    },
+    {
+      "case": "out of order opacity",
+      "passed": true,
+      "expectedErrorContains": "strictly increase",
+      "errors": [
+        "layer 0: opacity ages must strictly increase"
+      ]
+    },
+    {
+      "case": "non-finite time",
+      "passed": true,
+      "expectedErrorContains": "finite and nonnegative",
+      "errors": [
+        "layer 0: emitSeconds must be finite and nonnegative"
+      ]
+    },
+    {
+      "case": "boolean count",
+      "passed": true,
+      "expectedErrorContains": "positive integer",
+      "errors": [
+        "layer 0: count must be positive integer"
+      ]
+    },
+    {
+      "case": "negative count",
+      "passed": true,
+      "expectedErrorContains": "positive integer",
+      "errors": [
+        "layer 0: count must be positive integer"
+      ]
+    },
+    {
+      "case": "excessive total particles",
+      "passed": true,
+      "expectedErrorContains": "exceeds declared budget",
+      "errors": [
+        "sum of burst counts exceeds declared budget"
+      ]
+    },
+    {
+      "case": "incorrect units",
+      "passed": true,
+      "expectedErrorContains": "seconds/studs",
+      "errors": [
+        "explicit seconds/studs units required"
+      ]
+    },
+    {
+      "case": "gameplay mutation",
+      "passed": true,
+      "expectedErrorContains": "no gameplay mutations",
+      "errors": [
+        "cosmetic brief must contain no gameplay mutations"
+      ]
+    },
+    {
+      "case": "unbounded effect",
+      "passed": true,
+      "expectedErrorContains": "cleanup must be finite",
+      "errors": [
+        "cleanup must be finite, positive and <=10s for this exercise"
+      ]
+    },
+    {
+      "case": "missing endpoint fade",
+      "passed": true,
+      "expectedErrorContains": "transparent final state",
+      "errors": [
+        "layer 2: exercise requires transparent final state"
+      ]
+    },
+    {
+      "case": "duplicate layer identity",
+      "passed": true,
+      "expectedErrorContains": "layer names must be unique",
+      "errors": [
+        "layer names must be unique"
+      ]
+    },
+    {
+      "case": "unsupported geometry claim",
+      "passed": true,
+      "expectedErrorContains": "only particle-burst",
+      "errors": [
+        "layer 0: only particle-burst is implemented by this validator"
+      ]
+    },
+    {
+      "case": "missing space",
+      "passed": true,
+      "expectedErrorContains": "space must be explicit",
+      "errors": [
+        "layer 0: space must be explicit"
+      ]
+    },
+    {
+      "case": "huge cleanup integer",
+      "passed": true,
+      "expectedErrorContains": "cleanup must be finite",
+      "errors": [
+        "cleanup must be finite, positive and <=10s for this exercise"
+      ]
+    },
+    {
+      "case": "huge emission integer",
+      "passed": true,
+      "expectedErrorContains": "finite and nonnegative",
+      "errors": [
+        "layer 0: emitSeconds must be finite and nonnegative"
+      ]
+    },
+    {
+      "case": "huge lifetime integer",
+      "passed": true,
+      "expectedErrorContains": "finite and positive",
+      "errors": [
+        "layer 0: lifetimeSeconds must be finite and positive"
+      ]
+    },
+    {
+      "case": "huge opacity age",
+      "passed": true,
+      "expectedErrorContains": "finite [normalizedAge",
+      "errors": [
+        "layer 0: opacity samples must be finite [normalizedAge, opacity] pairs"
+      ]
+    },
+    {
+      "case": "huge opacity amplitude",
+      "passed": true,
+      "expectedErrorContains": "finite [normalizedAge",
+      "errors": [
+        "layer 0: opacity samples must be finite [normalizedAge, opacity] pairs"
+      ]
+    },
+    {
+      "case": "decimal cleanup boundary",
+      "passed": true,
+      "expectedErrorContains": null,
+      "errors": []
+    },
+    {
+      "case": "meaningful cleanup overrun",
+      "passed": true,
+      "expectedErrorContains": "outlasts cleanup",
+      "errors": [
+        "layer 0: particle lifetime outlasts cleanup"
+      ]
+    }
+  ],
+  "passed": 22,
+  "total": 22,
+  "limitations": [
+    "Not an exhaustive schema or security boundary",
+    "Does not prove actual attachment existence",
+    "No texture files, asset IDs, visual quality or GPU cost tested",
+    "Burst count sum is a conservative declaration check, not overdraw measurement",
+    "Example timings and budgets are exercise choices, not Roblox limits"
+  ]
+}

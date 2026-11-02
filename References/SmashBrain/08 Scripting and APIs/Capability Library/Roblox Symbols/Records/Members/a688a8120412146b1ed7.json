@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/WrapDeformer/methods/WrapDeformer:CreateEditableMeshAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/WrapDeformer.yaml",
+  "source_sha256": "32d19b2590b30c9c63c9a1a2a9dd34818e9feffff0ff932299f1215280b7800a",
+  "member_sha256": "01fff773fc9cc5358535db5fdb5430155ee4f77e615aa1ea8814971e17c68f6e",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "WrapDeformer:CreateEditableMeshAsync",
+      "summary": "Returns an `Class.EditableMesh` (currently unskinned) equivalent to the\ndeformed parent mesh.\n",
+      "description": "Constructs and returns an `Class.EditableMesh` corresponding to the\ndeformed parent mesh geometry. This method respects all updates made to\nthe deformation inputs prior to the request. It also sets the returned\nresult's `Class.EditableMesh.FixedSize|FixedSize` to `true`.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "EditableMesh",
+          "summary": "An `Class.EditableMesh` matching the deformed parent mesh geometry,\nwith its `Class.EditableMesh.FixedSize|FixedSize` set to `true`.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "BaseWrap"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/AudioDeviceInput/properties/AudioDeviceInput.IsReady",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioDeviceInput.yaml",
+  "source_sha256": "0e407e646a2d3111abe19e63e99f784744cfe62d81c004e9299d66bbbc9fad6e",
+  "member_sha256": "840c58a223b2b1b6cfecbc7eda9efa0c3488585c707ca4ab08b16f344ae2a0aa",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AudioDeviceInput.IsReady",
+      "summary": "Denotes whether this `Class.AudioDeviceInput` is ready to produce sound.\n",
+      "description": "Denotes whether this `Class.AudioDeviceInput` is ready to produce sound,\nmeaning all network connections have been established.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "RobloxScriptSecurity",
+        "write": "RobloxScriptSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Recording",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio",
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

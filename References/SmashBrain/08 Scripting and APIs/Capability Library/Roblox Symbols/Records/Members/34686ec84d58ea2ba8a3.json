@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/Dragger/methods/Dragger:MouseMove",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Dragger.yaml",
+  "source_sha256": "d70906968327e6f21c2d448d4b0bed4247d9516a623d74f83d22f9ea73c61839",
+  "member_sha256": "fcc759c927779740fae08a75206939add961728b91da9677e1c912f9abeff3dd",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Dragger:MouseMove",
+      "summary": "Tries to move the currently dragged part to the point where MouseRay hits\nanother part.\n",
+      "description": "Attempts to move the currently dragged parts to the location indicated by\n`mouseRay`. Must be called after `Class.Dragger:MouseDown()`.\n\nOn the first call that detects sufficient mouse movement (exceeding half\nthe grid snap distance), the method transitions into active dragging: it\nun-joins the dragged parts from surrounding geometry, aligns them to the\ngrid, and begins tracking movement. On each subsequent call, the ray is\ncast against other parts in the `Class.Workspace` (or against the world\nground plane at Y = 0 if nothing is hit), and the dragged parts are moved\ntoward that snap point using a collision-aware algorithm that prevents\nthem from overlapping existing geometry. Single-part drags use surface\nsnapping; multi-part drags use grid-aligned displacement with Y-drop\ncollision avoidance.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "mouseRay",
+          "type": "Ray",
+          "default": null,
+          "summary": "A `Datatype.Ray` representing the current mouse position in world\nspace (origin at the camera, direction toward the pointer).\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Physics"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "This class has been deprecated, as it does not work well with\n`Class.Workspace.FilteringEnabled|FilteringEnabled`, and should not be used in\nnew work.\n",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/Plugin/methods/Plugin:ImportFbxAnimationAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Plugin.yaml",
+  "source_sha256": "89a91bfee8b616b48648789c5cf32f4902d227d674ae37d1a1a1b1c20cc8d876",
+  "member_sha256": "64701886f11f8216e9677a10ec12effec8753d207d3fac759343c36904a2a93c",
+  "source_ordinals": [
+    13
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Plugin:ImportFbxAnimationAsync",
+      "summary": "Prompts the user to open a `.fbx` animation file that can be loaded onto\nthe `rigModel`, then proceeds to insert the animation as a\n`Class.KeyframeSequence` in the `Class.Workspace`.\n",
+      "description": "This function prompts the user to open a `.fbx` animation file that can be\nloaded onto the `rigModel`, then proceeds to insert the animation as a\n`Class.KeyframeSequence` in the `Class.Workspace`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "rigModel",
+          "type": "Instance",
+          "default": null,
+          "summary": "The rig model that the imported animation will be applied to.\n"
+        },
+        {
+          "name": "isR15",
+          "type": "boolean",
+          "default": true,
+          "summary": "Whether the animation file should be interpreted as an R15 rig.\nDefaults to `true`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Instance",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

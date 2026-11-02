@@ -1,0 +1,54 @@
+{
+  "symbol_id": "classes/AvatarCreationService/methods/AvatarCreationService:PrepareAvatarForPreviewAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AvatarCreationService.yaml",
+  "source_sha256": "8be8fc6c7812191145926b99f1b1db6f7a87ba558ee23fdfd3079287156ce863",
+  "member_sha256": "ab9279e2a8c65d94f3c3f03cebcb850be96fd9c0ef28545f890e4d5105c0464e",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AvatarCreationService:PrepareAvatarForPreviewAsync",
+      "summary": "Prepares in-experience avatar for preview.\n",
+      "description": "Triggers HSR generation and attachment point updating for in-experience\navatar previews. This allows for previewing of avatars created in\nexperience with layered clothing and accessories in the same way they will\nappear when published through\n`Class.AvatarCreationService:PromptCreateAvatarAsync()|PromptCreateAvatarAsync()`.\n\nWhen developers use `Class.EditableMesh` and `Class.WrapDeformer` to\nmodify avatars before publishing, the original HSR data may not accurately\naccount for the new deformations. This method generates updated HSR data\nand corrects attachment points based on the `Class.WrapDeformer`\nmodifications, ensuring consistent preview and published avatar\nappearance.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "humanoidModel",
+          "type": "Model",
+          "default": null,
+          "summary": "The `Class.Model` containing `Class.MeshPart` children with\n`Class.WrapDeformer` instances that require HSR data updating for\npreview.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": "void\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

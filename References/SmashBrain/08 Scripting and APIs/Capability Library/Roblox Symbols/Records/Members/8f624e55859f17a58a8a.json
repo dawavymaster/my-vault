@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/AdGui/properties/AdGui.FallbackImage",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AdGui.yaml",
+  "source_sha256": "5596a996faf81c8268aaf4e18bbfadd1e805e147ef7aee2b2819ced59598a514",
+  "member_sha256": "47e654af9bc811566421d64c6c7faf5faae1b36105af1366172cfd09e0009992",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AdGui.FallbackImage",
+      "summary": "The image the `Class.AdGui` displays when no ad is available to serve.\n",
+      "description": "A creator-supplied image that the `Class.AdGui` displays when it has no\nserved ad to render. Defaults to an empty content string; while empty, the\n`Class.AdGui` renders a default Roblox fallback image instead.\n",
+      "code_samples": [],
+      "type": "ContentId",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "SurfaceGuiBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

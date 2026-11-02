@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/Terrain/properties/Terrain.MaxExtents",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Terrain.yaml",
+  "source_sha256": "0ba0204989857705ff6955de82b2754f028903173ed42df3f1f5089db7459f77",
+  "member_sha256": "9de50bf18bbe5feca106c925fb00cfe60da272d3c5a01848e1541e0494ae217e",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Terrain.MaxExtents",
+      "summary": "Displays the boundaries of the largest possible editable region.\n",
+      "description": "Displays the boundaries of the largest possible editable region as a\n`Datatype.Region3int16`. The returned value spans from\n`(-32000, -32000, -32000)` to `(32000, 32000, 32000)` in cell coordinates,\nwhere each cell is 4 studs wide. This corresponds to a world-space volume\nof -128,000 to 128,000 studs on each axis. The property is read-only.\n",
+      "code_samples": [],
+      "type": "Region3int16",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Environment"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "BasePart"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

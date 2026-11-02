@@ -1,0 +1,60 @@
+{
+  "symbol_id": "classes/AudioFilter/events/AudioFilter.WiringChanged",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioFilter.yaml",
+  "source_sha256": "e4ce512846e961acfeef9df2d27b447a7366811f2b3cbd2873a25f7d4b3e19eb",
+  "member_sha256": "224e1e6f46cfda3e621b81a5d2e2999f85c12f76bf31ab81af7c94e243d1725d",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "AudioFilter.WiringChanged",
+      "summary": "Fires when another instance is connected to or disconnected from the\n`Class.AudioFilter` via a `Class.Wire`.\n",
+      "description": "Event that fires after a `Class.Wire` becomes connected or disconnected,\nand that `Class.Wire` is now or was previously connected to a pin on the\n`Class.AudioFilter` and to some other wirable instance.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "connected",
+          "type": "boolean",
+          "default": null,
+          "summary": "Whether the instance got connected or disconnected.\n"
+        },
+        {
+          "name": "pin",
+          "type": "string",
+          "default": null,
+          "summary": "The pin on the `Class.AudioFilter` that the `Class.Wire` targets.\n"
+        },
+        {
+          "name": "wire",
+          "type": "Wire",
+          "default": null,
+          "summary": "The `Class.Wire` between the `Class.AudioFilter` and the other\ninstance.\n"
+        },
+        {
+          "name": "instance",
+          "type": "Instance",
+          "default": null,
+          "summary": "The other instance that is or was connected through the `Class.Wire`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

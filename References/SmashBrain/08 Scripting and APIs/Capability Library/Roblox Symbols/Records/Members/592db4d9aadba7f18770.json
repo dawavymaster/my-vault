@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Beam/properties/Beam.TextureSpeed",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Beam.yaml",
+  "source_sha256": "03ce2fcd3a4333a6cc0163551f9cfed3b4a4b51d66721d88c79e3416ce066296",
+  "member_sha256": "92fc03ffd8ecda07cca7b34e4f8908bd8fa8911aba60f8f6108e24dc5c9191b7",
+  "source_ordinals": [
+    16
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Beam.TextureSpeed",
+      "summary": "Determines the speed at which the `Class.Beam.Texture|Texture` image moves\nalong the beam.\n",
+      "description": "Sets the number of texture cycles per second at which the\n`Class.Beam.Texture|Texture` image moves along the beam, where one cycle\nis a full traversal of the texture's UV range. When this property is a\npositive value, the beam's texture will move from\n`Class.Beam.Attachment0|Attachment0` to\n`Class.Beam.Attachment1|Attachment1`. This direction can be inverted by\nsetting this property to a negative number. The default value is `1`.\n\nHow far one cycle travels along the beam in studs depends on\n`Class.Beam.TextureMode|TextureMode` and\n`Class.Beam.TextureLength|TextureLength`.\n\n#### Examples\n\n- `-2` — Texture scrolls from `Class.Beam.Attachment1|Attachment1` toward\n  `Class.Beam.Attachment0|Attachment0`, completing two cycles per second.\n- `0` — Texture is static.\n- `1` — Texture scrolls from `Class.Beam.Attachment0|Attachment0` toward\n  `Class.Beam.Attachment1|Attachment1`, completing one cycle per second\n  (default).\n- `2` — Texture scrolls from `Class.Beam.Attachment0|Attachment0` toward\n  `Class.Beam.Attachment1|Attachment1`, completing two cycles per second.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

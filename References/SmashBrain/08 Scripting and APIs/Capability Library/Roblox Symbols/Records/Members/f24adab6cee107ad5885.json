@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/Mouse/properties/Mouse.IconContent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Mouse.yaml",
+  "source_sha256": "2dfbc823e52dd6c65f1c81a3051eaef895627098ad45d971ddd6f081210c1da4",
+  "member_sha256": "5b1012f9d6908101be13bee433ec8ddb1b2a0d39c4f6d180501604f6a2814af0",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Mouse.IconContent",
+      "summary": "The content of the image used as the `Class.Mouse` icon. Only supports\nasset URIs.\n",
+      "description": "**Icon** is a property that determines the image used as the pointer. If\nblank, a default arrow is used. While the cursor hovers over a\n`Class.GuiButton`, this property is temporarily ignored. This property\nonly supports asset URIs.\n\nTo hide the cursor entirely, **do not** use a transparent image &ndash;\ninstead, set `Class.UserInputService.MouseIconEnabled` to false.\n\nFor getting/setting the user mouse icon in experiences, you should use\n`Class.UserInputService.MouseIcon`. `Class.Mouse.Icon` will be deprecated\nafter the new API for plugins to set the mouse cursor is released.\n\n##### Designing a Cursor\n\nThe following guidelines may prove useful when creating your own mouse\ncursors:\n\n- The dimensions of the image used determines the size of the cursor.\n- The dimensions of the image should not exceed 256 pixels on any axis.\n- The **center** of the image is where mouse inputs are issued.\n- The default mouse image is 64x64 pixels, with the mouse taking up 17x24\n  pixels of space.\n\n##### System Cursors\n\nWhen using a `Class.PluginMouse` retrieved from `Class.Plugin:GetMouse()`,\nyou can use the following icons similar to your system's default cursors,\nsuch as hands, arrows, I-beams, etc. You can use these with GUI events\nlike `Class.GuiObject.MouseEnter|MouseEnter`,\n`Class.GuiObject.MouseLeave|MouseLeave`, and\n`Class.GuiButton.MouseButton1Down|MouseButton1Down` to provide a\nconsistent Studio experience when interacting with certain kinds of GUI\ncomponents. Note that these only work for Studio plugins; they will not\nwork for other `Class.Mouse` objects.\n\n<table>\n    <thead>\n        <tr>\n            <th>Look*</th>\n            <th>Asset</th>\n            <th>Suggested Use</th>\n        </tr>\n    </thead>\n    <tbody>\n        <tr>\n            <td><img src=\"../../../assets/misc/Mouse-Icon-Pointer.png\" width=\"30\" /></td>\n            <td><code>rbxasset://SystemCursors/Arrow</code></td>\n            <td>Default clicking and selection.</td>\n        </tr>\n        <tr>\n            <td><img src=\"../../../assets/misc/Mouse-Icon-PointingHand.png\" width=\"30\" /></td>\n            <td><code>rbxasset://SystemCursors/PointingHand</code></td>\n            <td>Hovering over an active link/button.</td>\n        </tr>\n        <tr>\n            <td><img src=\"../../../assets/misc/Mouse-Icon-OpenHand.png\" width=\"30\" /></td>\n            <td><code>rbxasset://SystemCursors/OpenHand</code></td>\n            <td>Hovering over a draggable item.</td>\n        </tr>\n        <tr>\n            <td><img src=\"../../../assets/misc/Mouse-Icon-GrabbingHand.png\" width=\"30\" /></td>\n            <td><code>rbxasset://SystemCursors/ClosedHand</code></td>\n            <td>Dragging an item.</td>\n        </tr>\n        <tr>\n            <td><img src=\"../../../assets/misc/Mouse-Icon-IBeam.png\" width=\"30\" /></td>\n            <td><code>rbxasset://SystemCursors/IBeam</code></td>\n            <td>Hovering in a text field.</td>\n        </tr>\n        <tr>\n            <td><img src=\"../../../assets/misc/Mouse-Icon-ResizeNS.png\" width=\"30\" /></td>\n            <td><code>rbxasset://SystemCursors/SizeNS</code></td>\n            <td>Hovering over a vertical resize handle.</td>\n        </tr>\n        <tr>\n            <td><img src=\"../../../assets/misc/Mouse-Icon-ResizeEW.png\" width=\"30\" /></td>\n            <td><code>rbxasset://SystemCursors/SizeEW</code></td>\n            <td>Hovering over a horizontal resize handle.</td>\n        </tr>\n        <tr>\n            <td><img src=\"../../../assets/misc/Mouse-Icon-ResizeNESW.png\" width=\"30\" /></td>\n            <td><code>rbxasset://SystemCursors/SizeNESW</code></td>\n            <td>Hovering over a corner resize handle.</td>\n        </tr>\n        <tr>\n            <td><img src=\"../../../assets/misc/Mouse-Icon-ResizeNWSE.png\" width=\"30\" /></td>\n            <td><code>rbxasset://SystemCursors/SizeNWSE</code></td>\n            <td>Hovering over a corner resize handle.</td>\n        </tr>\n        <tr>\n            <td><img src=\"../../../assets/misc/Mouse-Icon-ResizeAll.png\" width=\"30\" /></td>\n            <td><code>rbxasset://SystemCursors/SizeAll</code></td>\n            <td>Hovering over a multi-direction resize handle.</td>\n        </tr>\n        <tr>\n            <td><img src=\"../../../assets/misc/Mouse-Icon-ResizeSplitV.png\" width=\"30\" /></td>\n            <td><code>rbxasset://SystemCursors/SplitNS</code></td>\n            <td>Hovering over a vertical \"split\" handle.</td>\n        </tr>\n        <tr>\n            <td><img src=\"../../../assets/misc/Mouse-Icon-ResizeSplitH.png\" width=\"30\" /></td>\n            <td><code>rbxasset://SystemCursors/SplitEW</code></td>\n            <td>Hovering over a horizontal \"split\" handle.</td>\n        </tr>\n        <tr>\n            <td><img src=\"../../../assets/misc/Mouse-Icon-Forbidden.png\" width=\"30\" /></td>\n            <td><code>rbxasset://SystemCursors/Forbidden</code></td>\n            <td>Hovering over a locked/forbidden item.</td>\n        </tr>\n        <tr>\n            <td><img src=\"../../../assets/misc/Mouse-Icon-Wait.png\" width=\"30\" /></td>\n            <td><code>rbxasset://SystemCursors/Wait</code></td>\n            <td>Indicating an action is in progress.</td>\n        </tr>\n        <tr>\n            <td><img src=\"../../../assets/misc/Mouse-Icon-Busy.png\" width=\"30\" /></td>\n            <td><code>rbxasset://SystemCursors/Busy</code></td>\n            <td>Indicating the system is busy.</td>\n        </tr>\n        <tr>\n            <td><img src=\"../../../assets/misc/Mouse-Icon-Crosshair.png\" width=\"30\" /></td>\n            <td><code>rbxasset://SystemCursors/Cross</code></td>\n            <td>Hovering over a pinpoint selection area.</td>\n        </tr>\n    </tbody>\n</table>\n\n<figcaption>* These appearances are approximations &mdash; the actual look is dependent on your operating system.</figcaption>\n",
+      "code_samples": [
+        "dragon-mouse-icon"
+      ],
+      "type": "Content",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

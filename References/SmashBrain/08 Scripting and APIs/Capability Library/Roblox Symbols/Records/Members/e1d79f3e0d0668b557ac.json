@@ -1,0 +1,41 @@
+{
+  "symbol_id": "datatypes/Region3/constructors/Region3.new",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/Region3.yaml",
+  "source_sha256": "043aa7d9f82308af8dcae17a898e5b53fb02fac11cc192a4b9ce8250cdd8c4a4",
+  "member_sha256": "4d6d82642c8f8888672a2d8340de39e637392738007a73106777e379a7ab2c63",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "constructors",
+  "source_members": [
+    {
+      "name": "Region3.new",
+      "summary": "Returns a new `Datatype.Region3` using the provided vectors as boundaries.\n",
+      "description": "Returns a new `Datatype.Region3` given the `Datatype.Vector3` bounds of\nthe rectangular prism volume.\n\nNote that the order of the provided bounds matters: by switching them, the\npolarity of the size components will switch. It is possible to create a\n`Datatype.Region3` with a **negative volume**.\n",
+      "parameters": [
+        {
+          "name": "min",
+          "type": "Vector3",
+          "default": null,
+          "summary": "The lower corner of the rectangular volume.\n"
+        },
+        {
+          "name": "max",
+          "type": "Vector3",
+          "default": null,
+          "summary": "The upper corner of the rectangular volume.\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

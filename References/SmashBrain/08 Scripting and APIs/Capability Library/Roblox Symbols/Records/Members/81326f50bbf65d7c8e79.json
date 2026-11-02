@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/AudioCompressor/properties/AudioCompressor.Threshold",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioCompressor.yaml",
+  "source_sha256": "2d66d2af0428248a7b79e1880667769532ddc40d1a27153b7ec4fe8a4bbd1645",
+  "member_sha256": "d4494295588b3e4956c15761aae97b08f8473b0a76d9fcbf17a22b075555518a",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AudioCompressor.Threshold",
+      "summary": "Gain value at which the compressor will start to modify the input stream.\n",
+      "description": "Gain value at which the compressor will start to modify the input stream,\nin decibels, with a range of -60 to 0. When the input stream's volume\nsurpasses `Class.AudioCompressor.Threshold|Threshold`, the compressor will\ntake `Class.AudioCompressor.Attack|Attack` seconds to kick in. When the\ninput stream's volume recedes below\n`Class.AudioCompressor.Threshold|Threshold`, the compressor will take\n`Class.AudioCompressor.Release|Release` seconds to stop acting.\n\nIf any `Class.Wire|Wires` are connected to the **Sidechain** pin of the\ncompressor, this threshold analyzes those streams instead of the **Input**\nstreams; this can be used to duck the volume of one stream in response to\nanother.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

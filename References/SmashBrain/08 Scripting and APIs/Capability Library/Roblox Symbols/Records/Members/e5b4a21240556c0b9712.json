@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/TextService/methods/TextService:GetFamilyInfoAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextService.yaml",
+  "source_sha256": "776a7428b0fce361ca7cd9a1a9c575e4a2428e76dbccf7262c47354340802023",
+  "member_sha256": "d24c062da31ee3a129f51c138f557e449f01dc02c1db5f3ac4c64f5403065086",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "TextService:GetFamilyInfoAsync",
+      "summary": "Returns a table containing the name and faces of a font family.\n",
+      "description": "Returns a table containing the name and faces of a font family. If the\nfont family has already been loaded by a previous call to\n`GetFamilyInfoAsync()`, `Class.ContentProvider:PreloadAsync()`, or a text\nobject with the `Class.TextLabel.FontFace` property set, then the method\nreturns without yielding.\n\nThis method can fail because of network errors and should be wrapped in\n`Global.LuaGlobals.pcall()` to catch and handle errors.\n",
+      "code_samples": [
+        "TextService-GetFamilyInfoAsync-1"
+      ],
+      "parameters": [
+        {
+          "name": "assetId",
+          "type": "ContentId",
+          "default": null,
+          "summary": "Asset ID of the font family to look up.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Dictionary",
+          "summary": "The information about the font family.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

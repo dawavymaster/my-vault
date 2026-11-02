@@ -1,0 +1,74 @@
+{
+  "symbol_id": "classes/WorldRoot/methods/WorldRoot:Shapecast",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/WorldRoot.yaml",
+  "source_sha256": "6f49529f617f2c423fc5d5c71028e68d8c181f3ef31ad6fb26a6a05e7c262f2b",
+  "member_sha256": "c3d78e544653ed10e76146307b314661c04c6193a7293765a626abd6db6432db",
+  "source_ordinals": [
+    25
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "WorldRoot:Shapecast",
+      "summary": "Casts the shape of a given `Class.BasePart` in a direction and returns a\n`Datatype.RaycastResult` if the shape hits a `Class.BasePart` or\n`Class.Terrain` cell.\n",
+      "description": "Casts the shape of the given `Class.BasePart` in a given direction and\nreturns the first collision with a `Class.BasePart` or `Class.Terrain`\ncell. This is analogous to how `Class.WorldRoot:Raycast()` casts a linear\nray in a direction to find a collision, but it uses a 3D shape instead of\na ray. Unlike `Class.WorldRoot:Blockcast()` and\n`Class.WorldRoot:Spherecast()`, which use a simple box or sphere, this\nmethod casts the actual geometry of the provided part.\n\nUnlike `Class.WorldRoot:GetPartsInPart()`, this method does not detect\n`Class.BasePart|BaseParts` that **initially** intersect the shape.\n\nIf a hit is detected, a `Datatype.RaycastResult` is returned containing\nthe hit information. The `Datatype.RaycastResult.Distance|Distance`\nproperty represents the distance the shape has to travel to find a hit,\nand the `Datatype.RaycastResult.Position|Position` property represents the\nintersection point that causes the hit.\n\nThis method throws an error if it is passed a non-existent part, an\ninvalid direction, or a part with `Class.Terrain` geometry.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "part",
+          "type": "BasePart",
+          "default": null,
+          "summary": "The part whose shape is cast. The cast uses this part's geometry\n(block, ball, mesh, and so on) and size; excessively large parts may\nnot be supported, and it cannot be a `Class.Terrain` part.\n"
+        },
+        {
+          "name": "direction",
+          "type": "Vector3",
+          "default": null,
+          "summary": "Direction of the shapecast, with the magnitude representing the\nmaximum distance the shape can travel. The maximum distance is 1024\nstuds.\n"
+        },
+        {
+          "name": "params",
+          "type": "RaycastParams",
+          "default": "RaycastParams{IgnoreWater=false, BruteForceAllSlow=false, RespectCanCollide=false, CollisionGroup=Default, FilterDescendantsInstances={}}",
+          "summary": "An object used to specify hit eligibility in the shapecast operation.\nIf not provided, default values are used where all other parts are\nconsidered and `Class.Terrain` water is not ignored. The part being\ncast is always excluded from the results.\n"
+        },
+        {
+          "name": "cframeOverride",
+          "type": "CFrame?",
+          "default": "nil",
+          "summary": "The `Datatype.CFrame` from which the shape begins the cast. If not\nprovided, the part's own `Class.BasePart.CFrame|CFrame` is used.\n"
+        },
+        {
+          "name": "sizeOverride",
+          "type": "Vector3?",
+          "default": "nil",
+          "summary": "The size of the cast shape. If not provided, the part's own\n`Class.BasePart.Size|Size` is used. Every component must be finite and\ngreater than or equal to `0`, and the shape must not exceed the\nmaximum supported side length.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "RaycastResult?",
+          "summary": "Contains the result of the shapecast operation, or `nil` if no\neligible `Class.BasePart` or `Class.Terrain` cell was hit.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Model"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

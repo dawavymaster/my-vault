@@ -1,0 +1,43 @@
+{
+  "symbol_id": "classes/ChangeHistoryService/methods/ChangeHistoryService:GetCanRedo",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ChangeHistoryService.yaml",
+  "source_sha256": "95fe52effe8142a5d802bd8855da4d1046b0742b2e8bbe4a0366c78fe0567520",
+  "member_sha256": "cc7f374fc6afdb78bf7b36dd7326a7598ea3d2e8c9fbb60479f736e4c76c0cdc",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ChangeHistoryService:GetCanRedo",
+      "summary": "Returns whether there is an action available to redo and, if so, the name\nof that action.\n",
+      "description": "Reports whether `Class.ChangeHistoryService:Redo()|Redo()` currently has\nan action available to replay. It returns a boolean that is `true` when a\nredoable waypoint exists ahead of the current position in the undo/redo\nhistory; when that boolean is `true`, it also returns the name of the\nwaypoint that the next redo would replay.\n\nThe boolean is `false`, with no name returned, when the redo stack is\nempty because the newest waypoint is already the current one, or when the\nservice is disabled (which is always the case at runtime).\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "`true` followed by the name of the action that would be redone when a\nredo is available; otherwise `false`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

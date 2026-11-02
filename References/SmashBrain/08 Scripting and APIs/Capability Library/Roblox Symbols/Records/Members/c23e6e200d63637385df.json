@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/PluginConnectionService/events/PluginConnectionService.Connected",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PluginConnectionService.yaml",
+  "source_sha256": "ba418859a8646f72a7e97813c6f3f1de3eb65b4acd6802c129d1b9185faa8022",
+  "member_sha256": "cf1fd69db97591aaa63646b97b38e24ebc964518aeea0132c80fd86d97319c49",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "PluginConnectionService.Connected",
+      "summary": "Fires just after a new `Class.PluginConnection` successfully connects.\n",
+      "description": "Fires just after a new `Class.PluginConnection` successfully connects.\nPlugins may listen for this signal to learn when a new data model that\nthey can communicate with becomes available.\n\nNote: On startup, it is possible some\n`Class.PluginConnection|PluginConnections` already exist. Plugins should\nquery `Class.PluginConnectionService:GetPluginConnectionsOfType()` for\neach type they are interested in after connecting to this function.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "conn",
+          "type": "PluginConnection",
+          "default": null,
+          "summary": "The newly connected `Class.PluginConnection`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

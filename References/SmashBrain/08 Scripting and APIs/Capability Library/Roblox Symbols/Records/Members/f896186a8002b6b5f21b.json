@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/BodyPosition/properties/BodyPosition.Position",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BodyPosition.yaml",
+  "source_sha256": "84747b30a65a8b77746d3b590006eb81b3643651ed84dc9576eb05c095462a87",
+  "member_sha256": "2d0acc495b1ae8d07cf6f57b0b1efba2988db86eaef02a895fb6fe884cac65ec",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BodyPosition.Position",
+      "summary": "Determines the goal position towards which force will be applied.\n",
+      "description": "This property determines the goal position towards which the\n`Class.BodyPosition` will apply force.\n",
+      "code_samples": [],
+      "type": "Vector3",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Goals",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "Deprecated"
+    ],
+    "deprecation_message": "This object is deprecated and should not be used for new work. Use\n`Class.AlignPosition` instead, and see the\n[legacy conversion notes](../../../physics/mover-constraints.md#legacy-mover-conversion).\n",
+    "inherits": [
+      "BodyMover"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

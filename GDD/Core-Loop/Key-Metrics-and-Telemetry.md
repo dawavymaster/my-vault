@@ -31,5 +31,5 @@ tags:
 
 ## LihFolk References
 - [[Analytics and Funnels]]
-- [[Unit Economics - ARPDAU, Payer Conversion, LTV and Ad Payback]]
+- [[References/LihFolk/11 Monetization Publishing and Live Ops/Unit Economics - ARPDAU, Payer Conversion, LTV and Ad Payback|Unit Economics - ARPDAU, Payer Conversion, LTV and Ad Payback]]
 - [[Measuring Onboarding - Funnels, Drop-off and A-B Tests]]

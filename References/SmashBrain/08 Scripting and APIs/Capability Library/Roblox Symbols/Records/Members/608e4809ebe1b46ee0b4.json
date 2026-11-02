@@ -1,0 +1,59 @@
+{
+  "symbol_id": "classes/EditableMesh/methods/EditableMesh:SetFaceUVs",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/EditableMesh.yaml",
+  "source_sha256": "651ee351f71685090ff2cd1583c46a71bf7e7dc20bef423a7b9e349ff05b5576",
+  "member_sha256": "99e171271b7a888088d126984ea53cbef989a522a465aac4500d079bd39cf8c5",
+  "source_ordinals": [
+    81
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "EditableMesh:SetFaceUVs",
+      "summary": "Sets the face's vertex UVs to new UV IDs.\n",
+      "description": "Assigns new UV IDs to the corners of a face, replacing whatever UV IDs\nwere previously set. The array must contain one UV ID per vertex of the\nface, in the same winding order as\n`Class.EditableMesh:GetFaceVertices()|GetFaceVertices()`. Use this to\ncreate a UV seam at a vertex shared by multiple faces.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "faceId",
+          "type": "int64",
+          "default": null,
+          "summary": "Face ID for which to update the vertex UVs.\n"
+        },
+        {
+          "name": "ids",
+          "type": "Array",
+          "default": null,
+          "summary": "List of new UV IDs to use for the given face's vertices.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "CustomLuaState"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

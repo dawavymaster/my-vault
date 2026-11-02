@@ -1,0 +1,52 @@
+{
+  "symbol_id": "classes/ScriptDocument/methods/ScriptDocument:ReviewableTextEditsAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ScriptDocument.yaml",
+  "source_sha256": "e2348a62542209186365286c08383c14d724063432e78f6bd9b78922e2a8940b",
+  "member_sha256": "0f4c0f8f86855963356d13c065ab1feedafd3a28819140453b5ade7f4c5c9dad",
+  "source_ordinals": [
+    16
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ScriptDocument:ReviewableTextEditsAsync",
+      "summary": "Applies a batch of line-based text edits that appear in the editor as\nreviewable inline diffs, allowing users to accept or reject each change.\n",
+      "description": "Applies a batch of line-based text edits to the document that are\npresented to the user as reviewable inline diffs in the Script Editor\ngutter. Each entry in the `changes` array is a table with the following\nfields:\n\n- `Text`: The replacement text to insert. Must be a non-empty string\n  unless `EndLine` is provided.\n- `StartLine`: The 1-indexed line number where the edit begins. If\n  `EndLine` is omitted, the text is inserted before this line. If\n  `EndLine` is provided, lines from `StartLine` through `EndLine` are\n  replaced.\n- `EndLine`: Optional. The 1-indexed last line of the range to replace\n  (inclusive). Must be greater than or equal to `StartLine`.\n\nThe edits must not overlap or border each other; there must be at least\none unchanged line between any two edits. Edits are applied atomically.\nThe function throws an error if any entry has invalid fields. If the\nfunction fails due to a version mismatch or other editor-side issue, it\nreturns (`false`, `string`).\n\nThis method cannot be used on the Command bar.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "changes",
+          "type": "Array",
+          "default": null,
+          "summary": "An array of tables, each with a `Text` field (the replacement string),\na `StartLine` field (1-indexed line to insert or begin replacing at),\nand an optional `EndLine` field (1-indexed last line to replace,\ninclusive).\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "A tuple where the first element is `true` if the edits were applied\nsuccessfully, or `false` followed by a string describing the failure\nreason.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

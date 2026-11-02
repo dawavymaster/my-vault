@@ -1,0 +1,1 @@
+object = workspace.SomeFolder.SomeModel

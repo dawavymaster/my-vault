@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Camera/properties/Camera.Focus",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Camera.yaml",
+  "source_sha256": "2a0c038e5cb21dbc34610adc5be64bbe604e8222a83edf2cc2b2b08c779c0ee6",
+  "member_sha256": "ad9e273e5c6eb6be3c12d330a48acabae5dede394a340d11763a38be3822b018",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Camera.Focus",
+      "summary": "Sets the area in 3D space that is prioritized by Roblox's graphical\nsystems.\n",
+      "description": "Certain graphical operations the engine performs, such as updating\nlighting, can take time or computational effort to complete. The camera's\n`Focus` property tells the engine which area in 3D space to prioritize\nwhen performing such operations. For example, dynamic lighting from\nobjects such as `Class.PointLight|PointLights` may not render at distances\nfar from the focus.\n\nThe default Roblox camera scripts automatically set `Focus` to follow the\n`Class.Camera.CameraSubject|CameraSubject` (usually a `Class.Humanoid`).\nHowever, `Focus` will **not** automatically update when\n`Class.Camera.CameraType|CameraType` is set to\n`Enum.CameraType.Scriptable` or when the default camera scripts are not\nbeing used. In these cases, you should update `Focus` every frame, using\n`Class.RunService:BindToRenderStep()` method at the\n`Enum.RenderPriority.Camera` priority.\n\n`Focus` has no bearing on the position or orientation of the camera; see\n`Class.Camera.CFrame|CFrame` for this.\n",
+      "code_samples": [],
+      "type": "CFrame",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

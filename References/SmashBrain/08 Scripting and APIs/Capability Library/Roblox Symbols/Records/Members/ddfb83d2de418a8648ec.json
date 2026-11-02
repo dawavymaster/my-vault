@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/SceneAnalysisService/methods/SceneAnalysisService:GetScriptMemoryAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SceneAnalysisService.yaml",
+  "source_sha256": "c2a115d111ca95f50b6541cd9f63f66ce690a8dd6c046157d14f017e97a26edb",
+  "member_sha256": "03e3a3ab8b2db139647b1fed1d2a89299891e8513d17f172682e9f6e2dee15f7",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "SceneAnalysisService:GetScriptMemoryAsync",
+      "summary": "",
+      "description": "Returns per-script Luau VM heap memory usage in bytes. Scripts are grouped\nfirst by their containing service (derived from the first segment of the\ndotted path), then split into `\"ModuleScripts\"` and `\"Scripts\"` subgroups\nbased on the instance's class.\n\n#### Root dictionary\n\n| Key        | Type   | Description                        |\n| ---------- | ------ | ---------------------------------- |\n| `Name`     | string | Always `\"ScriptMemory\"`.           |\n| `Size`     | number | Total Luau VM memory in bytes.     |\n| `Children` | array  | Array of service category entries. |\n\n#### Service category entry\n\n| Key        | Type   | Description                                                                  |\n| ---------- | ------ | ---------------------------------------------------------------------------- |\n| `Name`     | string | Service name (e.g. `\"ServerScriptService\"`, `\"ReplicatedStorage\"`).          |\n| `Size`     | number | Sum of all script memory in this service, in bytes.                          |\n| `Children` | array  | One or two script-type group entries (`\"ModuleScripts\"` and/or `\"Scripts\"`). |\n\n#### Script-type group entry\n\n| Key        | Type   | Description                                        |\n| ---------- | ------ | -------------------------------------------------- |\n| `Name`     | string | Either `\"ModuleScripts\"` or `\"Scripts\"`.           |\n| `Size`     | number | Sum of memory for scripts in this group, in bytes. |\n| `Children` | array  | Array of individual script entries.                |\n\n#### Script entry (leaf)\n\n| Key    | Type   | Description                                                            |\n| ------ | ------ | ---------------------------------------------------------------------- |\n| `Name` | string | Dotted path to the script (e.g. `\"ServerScriptService.Shared.Utils\"`). |\n| `Size` | number | Heap memory used by this script, in bytes.                             |\n\n#### Example\n\n```lua\n{\n  Name = \"ScriptMemory\",\n  Size = 8388608,\n  Children = {\n    { Name = \"ServerScriptService\", Size = 524288, Children = {\n        { Name = \"ModuleScripts\", Size = 409600, Children = {\n            { Name = \"ServerScriptService.Shared.Utils\", Size = 204800 },\n            { Name = \"ServerScriptService.Shared.Config\", Size = 204800 },\n        }},\n        { Name = \"Scripts\", Size = 114688, Children = {\n            { Name = \"ServerScriptService.MainScript\", Size = 114688 },\n        }},\n    }},\n    { Name = \"ReplicatedStorage\", Size = 262144, Children = {\n        { Name = \"ModuleScripts\", Size = 262144, Children = {\n            { Name = \"ReplicatedStorage.SharedModule\", Size = 262144 },\n        }},\n    }},\n  }\n}\n```\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "ScriptMemoryResult",
+          "summary": "A dictionary tree of per-script Luau VM heap memory grouped by service\nand script type.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

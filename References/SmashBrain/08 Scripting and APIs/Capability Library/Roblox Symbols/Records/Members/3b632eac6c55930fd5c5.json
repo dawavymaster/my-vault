@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/UICorner/properties/UICorner.CornerRadius",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UICorner.yaml",
+  "source_sha256": "6307cd6b2c06c2e54e4b5306338d52e26d8bea3c4b6f7520e8a30625a4bdaa23",
+  "member_sha256": "f9d5197a5803c0d450ddc975e1e1a891be8d7432ac712d09af83336919abbcb8",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UICorner.CornerRadius",
+      "summary": "Sets all four corner radii at once and reads from\n`Class.UICorner.TopLeftRadius|TopLeftRadius`.\n",
+      "description": "A convenience `Datatype.UDim` property that acts as a shorthand for the\nfour individual corner radius properties. Writing to this property sets\n`Class.UICorner.TopLeftRadius|TopLeftRadius`,\n`Class.UICorner.TopRightRadius|TopRightRadius`,\n`Class.UICorner.BottomRightRadius|BottomRightRadius`, and\n`Class.UICorner.BottomLeftRadius|BottomLeftRadius` to the same value.\nReading this property returns the value of\n`Class.UICorner.TopLeftRadius|TopLeftRadius`.\n",
+      "code_samples": [],
+      "type": "UDim",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": false
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "UIComponent"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

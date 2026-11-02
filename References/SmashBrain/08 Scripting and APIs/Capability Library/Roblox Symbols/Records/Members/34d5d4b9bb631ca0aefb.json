@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/Humanoid/methods/Humanoid:AddAccessory",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "ef659d55893fb95ca574395907b37232e79f0964fefc54d0a606186b86178ecd",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Humanoid:AddAccessory",
+      "summary": "Attaches the specified `Class.Accessory` to the humanoid's parent.\n",
+      "description": "This method attaches the specified `Class.Accessory` to the humanoid's\nparent.\n\nWhen this method is called, an `Class.Accessory` is attached to the\ncharacter by searching for an `Class.Attachment` in the humanoid's parent\nthat shares the same name as an `Class.Attachment` in the accessory's\n**Handle** `Class.Part`. If one is found, the **Handle** part will be\nconnected to the parent of the `Class.Attachment` using a `Class.Weld`,\nand the weld will be configured so the `Class.Attachment|Attachments`\noccupy the same space.\n\nIf the required `Class.Attachment` can not be found, then the\n`Class.Accessory` will remain parented to the humanoid's parent but it\nwill be unattached.\n\nTypically, accessory welds are created on the server, but they can be\ncreated on the client under certain circumstances. In these situations,\nclient-sided calls to `Class.Humanoid:AddAccessory()|AddAccessory()` may\nnot always produce the desired behavior and you can use\n`Class.Humanoid:BuildRigFromAttachments()|BuildRigFromAttachments()` to\nforce the expected weld creation.\n",
+      "code_samples": [
+        "Humanoid-AddAccessory-Example"
+      ],
+      "parameters": [
+        {
+          "name": "accessory",
+          "type": "Instance",
+          "default": null,
+          "summary": "The `Class.Accessory` to be attached.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

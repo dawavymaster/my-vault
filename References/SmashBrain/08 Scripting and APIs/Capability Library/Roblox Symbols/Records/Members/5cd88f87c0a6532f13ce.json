@@ -1,0 +1,43 @@
+{
+  "symbol_id": "classes/ChangeHistoryService/events/ChangeHistoryService.OnUndo",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ChangeHistoryService.yaml",
+  "source_sha256": "95fe52effe8142a5d802bd8855da4d1046b0742b2e8bbe4a0366c78fe0567520",
+  "member_sha256": "53d03e38c79f66628e00c197e08265a6e07d2cc7a232a05f59f666b2a8a0f130",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "ChangeHistoryService.OnUndo",
+      "summary": "Fires after an action is undone, reporting the name of the action that was\nreverted.\n",
+      "description": "Fires immediately after `Class.ChangeHistoryService:Undo()|Undo()` reverts\na waypoint, whether the undo was triggered by the user through Studio or\ninvoked programmatically. The `waypoint` argument is the name of the\naction that was undone, matching the name that was recorded for that\nwaypoint.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "waypoint",
+          "type": "string",
+          "default": null,
+          "summary": "The name of the waypoint (action) that was undone.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

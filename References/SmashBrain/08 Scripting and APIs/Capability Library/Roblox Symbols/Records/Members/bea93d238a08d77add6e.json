@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/GroupService/methods/GroupService:PromptJoinAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GroupService.yaml",
+  "source_sha256": "2f281695005cad04452b33ad28af82aa0453869b6d2d0ec599326bc96b0c80cd",
+  "member_sha256": "715770c212aadf91bbddfe561e04791b4b338858811522e2ebd911db09da2b2d",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "GroupService:PromptJoinAsync",
+      "summary": "Prompts the local `Class.Player` to join a specified Roblox group via a\nnative modal.\n",
+      "description": "`PromptJoinAsync()` displays a prompt to the local player through which\nthey may join the specified Roblox group. The group must exist and the\nplayer must meet the eligibility criteria to join. If the player is\nineligible, this method will return `Enum.GroupMembershipStatus.None`.\n\nNote that you can use `Class.Player:IsInGroupAsync()` to check the\nplayer's current membership status before calling this method.\n\nIf the player successfully joins, any cached results from\n`Class.GroupService:GetRolesInGroupAsync()`,\n`Class.Player:GetRankInGroupAsync()`, and\n`Class.Player:GetRoleInGroupAsync()` for that player and group will be\ncleared on the client where the prompt was shown.\n",
+      "code_samples": [
+        "GroupService-PromptJoinAsync1"
+      ],
+      "parameters": [
+        {
+          "name": "groupId",
+          "type": "int64",
+          "default": null,
+          "summary": "ID of the group to prompt the player to join. This must be a valid\ngroup ID.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "GroupMembershipStatus",
+          "summary": "`Enum.GroupMembershipStatus` indicating the player's group membership\nstatus after the prompt is closed. If the player closes the prompt\nwithout joining, this will return `Enum.GroupMembershipStatus.None` or\ntheir previous status if they were already a member.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Groups"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

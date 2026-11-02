@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/TextLabel/properties/TextLabel.TextDirection",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextLabel.yaml",
+  "source_sha256": "2591bdc586ffd70b3792fa6705e26b5a64867446d9a155fed0c4b8e78d468991",
+  "member_sha256": "9aa83c91fc2d2aa0287789d63573e99b6837ab6c16b445f8e4a9c0f9f016451e",
+  "source_ordinals": [
+    14
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextLabel.TextDirection",
+      "summary": "Direction in which the text is rendered.\n",
+      "description": "This property sets the base direction in which the `Class.TextLabel`\norders and renders its text, using a value of the `Enum.TextDirection`\nenum. It defaults to `Enum.TextDirection.Auto`, which infers the direction\nfrom the content of `Class.TextLabel.Text|Text` so that left-to-right and\nright-to-left scripts are ordered correctly. Set it to\n`Enum.TextDirection.LeftToRight` or `Enum.TextDirection.RightToLeft` to\nforce a specific direction regardless of the text content.\n\nThis property supports [styling](../../../ui/styling/index.md).\n",
+      "code_samples": [],
+      "type": "TextDirection",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Text",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiLabel"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

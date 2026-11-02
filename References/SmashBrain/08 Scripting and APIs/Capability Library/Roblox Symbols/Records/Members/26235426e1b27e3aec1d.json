@@ -1,0 +1,59 @@
+{
+  "symbol_id": "classes/EditableMesh/methods/EditableMesh:BatchSetValues",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/EditableMesh.yaml",
+  "source_sha256": "651ee351f71685090ff2cd1583c46a71bf7e7dc20bef423a7b9e349ff05b5576",
+  "member_sha256": "22a87a0230cc7baa24f81856585be284ebbcd332ca51cedb8627660c954f3178",
+  "source_ordinals": [
+    14
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "EditableMesh:BatchSetValues",
+      "summary": "Writes attribute values to a batch of mesh element IDs.\n",
+      "description": "Writes attribute values to the given IDs. `values[i]` is written to\n`ids[i]`; the `ids` and `values` arrays must be the same length, unless\n`values` is `nil` to reset normals.\n\nFor color IDs, pass an array of `Datatype.Color3` to set the colors, or an\narray of numbers to set the alphas. Mixing types in one call is an error.\n\n```lua\nmesh:BatchSetValues(vertexIds, positions) -- Positions: {Vector3}\nmesh:BatchSetValues(normalIds, normals)   -- Normals: {Vector3}\nmesh:BatchSetValues(uvIds, uvs)           -- UVs: {Vector2}\nmesh:BatchSetValues(colorIds, colors)     -- Colors: {Color3}\nmesh:BatchSetValues(colorIds, alphas)     -- Alphas: {number}\nmesh:BatchSetValues(normalIds, nil)       -- Resets each normal to auto-computed\n```\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "ids",
+          "type": "Array",
+          "default": null,
+          "summary": "IDs of the elements to write. All must be the same attribute type —\nvertex, normal, color, or UV. The attribute is determined by the ID\ntype, so no `Enum.MeshAttribute` argument is needed. Mixing types, or\npassing face or bone IDs, throws an error.\n"
+        },
+        {
+          "name": "values",
+          "type": "Array",
+          "default": null,
+          "summary": "Values to assign. Type depends on the ID type: `Datatype.Vector3` for\nvertex or normal IDs, `Datatype.Vector2` for UV IDs, `Datatype.Color3`\nor a number for color IDs. Pass `nil` for normal IDs to reset each\nnormal to auto-computed values, equivalent to calling\n`Class.EditableMesh:ResetNormal()|ResetNormal()` on each.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "CustomLuaState"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

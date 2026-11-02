@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/PluginGui/methods/PluginGui:GetRelativeMousePosition",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PluginGui.yaml",
+  "source_sha256": "815948b74a97079822edb1f6d386c60363a18913b6c39d8bdcbdc69e883cc9d3",
+  "member_sha256": "7fc159d356852d58b794005178b38376fe10589f23dd0a8f31a5215d2f695a1b",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "PluginGui:GetRelativeMousePosition",
+      "summary": "Returns the position of the mouse relative to the PluginGui.\n",
+      "description": "GetRelativeMousePosition returns the position of the mouse relative to the\ntop-left corner of the `Class.PluginGui`. The returned value changes only\nif a mouse input began on the PluginGui, or if the mouse is presently\nhovering over the window.\n",
+      "code_samples": [
+        "plugingui-getrelativemouseposition"
+      ],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Vector2",
+          "summary": "The screen position of the mouse relative to the PluginGui in pixels.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "LayerCollector"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

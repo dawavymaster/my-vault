@@ -1,0 +1,187 @@
+{
+  "recorded_utc": "2026-10-18T03:37:00.864372+00:00",
+  "owner_local_date": "2026-10-17",
+  "scope": "Research, selected sampled-frame review, source inspection and knowledge/instruction updates only",
+  "live_game_changed": false,
+  "plugin_ui_operated": false,
+  "new_installations": false,
+  "new_tutorial_video_count": 1,
+  "tutorial": {
+    "id": "kBKwmw2hcSk",
+    "title": "Eclipse | Official Tutorial",
+    "channel": "just7",
+    "channel_url": "https://www.youtube.com/channel/UCSVK3w6CYfkG5pkAjLUVGZA",
+    "duration": 791,
+    "upload_date": "20261014",
+    "webpage_url": "https://www.youtube.com/watch?v=kBKwmw2hcSk"
+  },
+  "tutorial_sample_times_seconds": [
+    31,
+    68,
+    86,
+    96,
+    175,
+    179,
+    195,
+    214,
+    258,
+    267,
+    282,
+    303,
+    320,
+    536,
+    549,
+    584,
+    680,
+    712
+  ],
+  "reviewed_captions_seconds": [
+    [
+      65,
+      104
+    ],
+    [
+      274,
+      329
+    ],
+    [
+      531,
+      568
+    ]
+  ],
+  "continuous_viewing": false,
+  "audio_review": false,
+  "live_forge": {
+    "path": "ReplicatedStorage.EmitModule",
+    "placeId": 123183928199368,
+    "effects": {
+      "particle": [
+        {
+          "text": "",
+          "line": 10
+        },
+        {
+          "text": "  local delay = utility.getAttribute(ref, \"EmitDelay\", 0)",
+          "line": 11
+        },
+        {
+          "text": "  local count = utility.getAttribute(ref, \"EmitCount\", 1)",
+          "line": 12
+        },
+        {
+          "text": "  local duration = utility.getAttribute(ref, \"EmitDuration\", 0)",
+          "line": 13
+        },
+        {
+          "text": "  local delay = utility.getAttribute(ref, \"EmitDelay\", 0)",
+          "line": 11
+        },
+        {
+          "text": "  local count = utility.getAttribute(ref, \"EmitCount\", 1)",
+          "line": 12
+        },
+        {
+          "text": "  local duration = utility.getAttribute(ref, \"EmitDuration\", 0)",
+          "line": 13
+        },
+        {
+          "text": "",
+          "line": 14
+        },
+        {
+          "text": "  local count = utility.getAttribute(ref, \"EmitCount\", 1)",
+          "line": 12
+        },
+        {
+          "text": "  local duration = utility.getAttribute(ref, \"EmitDuration\", 0)",
+          "line": 13
+        },
+        {
+          "text": "",
+          "line": 14
+        },
+        {
+          "text": "  local useDuration = duration > 0",
+          "line": 15
+        }
+      ],
+      "beam": [
+        {
+          "text": "",
+          "line": 25
+        },
+        {
+          "text": "  local emitDelay = utility.getAttribute(ref, \"EmitDelay\", 0)",
+          "line": 26
+        },
+        {
+          "text": "",
+          "line": 27
+        },
+        {
+          "text": "  local legacy_duration = utility.getAttribute(ref, \"Duration\", 1, true)",
+          "line": 28
+        },
+        {
+          "text": "    ref,",
+          "line": 32
+        },
+        {
+          "text": "    \"EffectDuration\",",
+          "line": 33
+        },
+        {
+          "text": "    NumberRange.new(legacy_duration, legacy_duration),",
+          "line": 34
+        },
+        {
+          "text": "    NumberRange.new(0, math.huge)",
+          "line": 35
+        }
+      ]
+    },
+    "source_bytes_utf8": 24583,
+    "source_sha256": "69bd08865a37f25b106a5556b6ed5b150fa284c4268afa33b334e63b050cd507",
+    "source_read_only": true,
+    "required_or_initialized": false,
+    "methods_declared": [
+      "init",
+      "deinit",
+      "emit"
+    ],
+    "clear_identifier_occurrences": 0
+  },
+  "forge_plugin_file": {
+    "path": "C:/Users/hayks/AppData/Local/Roblox/Plugins/forge-v2.4.0-rc1.rbxm",
+    "bytes": 1309462,
+    "sha256": "6787e3db20e6acd64447b1ac0566b9f3592dd5ea489f98348c34d5b7f2d2ba17",
+    "active_editor_version": "unknown"
+  },
+  "eclipse_installed_status": "owner-reported; exact active build not independently verified",
+  "training_guides": 10,
+  "practice_exercises": 12,
+  "practice_exercises_run": 0,
+  "source_cache": "C:\\Users\\hayks\\OneDrive\\Documents\\ChatGPT\\Roblox Studio\\outputs\\EclipseForgeStudy",
+  "media": [
+    {
+      "file": "Media/contact-sheet-1.jpg",
+      "bytes": 315537,
+      "sha256": "d6c16d52d1c240c55b0622740a36d820d506815ae8a11893dda93b58a6e02542"
+    },
+    {
+      "file": "Media/contact-sheet-2.jpg",
+      "bytes": 356610,
+      "sha256": "64aabad326022b68de462a913b7776d689dec9ba9e12bfb95be3eb9837cc1844"
+    },
+    {
+      "file": "Media/contact-sheet-3.jpg",
+      "bytes": 364363,
+      "sha256": "578dddbfa6d86ed7c0933cf98402d51d3a169139a81456cb2f8f6ef15e207e29"
+    },
+    {
+      "file": "Media/Eclipse Official Tutorial.mp4",
+      "bytes": 29137763,
+      "sha256": "39cd2bf560f58fdfd1c561b2ef24641c467fb92ef9d49f3d026333870957d2e5"
+    }
+  ]
+}

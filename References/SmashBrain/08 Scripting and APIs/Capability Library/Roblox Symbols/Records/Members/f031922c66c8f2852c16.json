@@ -1,0 +1,55 @@
+{
+  "symbol_id": "classes/WrapDeformer/methods/WrapDeformer:SetCageMeshContent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/WrapDeformer.yaml",
+  "source_sha256": "32d19b2590b30c9c63c9a1a2a9dd34818e9feffff0ff932299f1215280b7800a",
+  "member_sha256": "71c52c9785ca13ef70ce696418b0a9018d7fd064f4a5b1301ab95e6c5162ab4d",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "WrapDeformer:SetCageMeshContent",
+      "summary": "Sets the cage mesh used to deform against a sibling `Class.WrapTarget`\ncage mesh.\n",
+      "description": "Sets the cage mesh used to deform the parent `Class.MeshPart` in\nconjunction with a sibling `Class.WrapTarget` cage mesh. The `content`\nparameter should represent a Roblox mesh asset ID or an\n`Class.EditableMesh` reference in your `Class.DataModel`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "content",
+          "type": "Content",
+          "default": null,
+          "summary": "A Roblox mesh asset ID or an `Class.EditableMesh` reference specifying\nthe cage mesh to deform against the sibling `Class.WrapTarget`.\n"
+        },
+        {
+          "name": "cageOrigin",
+          "type": "CFrame?",
+          "default": null,
+          "summary": "An optional `Datatype.CFrame`, in the parent `Class.MeshPart` space,\nthat sets the cage's `Class.BaseWrap.CageOrigin|CageOrigin`. When\nomitted, the existing `Class.BaseWrap.CageOrigin|CageOrigin` is left\nunchanged.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "BaseWrap"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

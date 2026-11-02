@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/SwimController/properties/SwimController.PitchMaxTorque",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SwimController.yaml",
+  "source_sha256": "2b5556628990abb5e71b82f45b825d97dd6c7ce9d0c75329cbcae53598c17199",
+  "member_sha256": "b3569de0e8af868688177674a70ca5f2e173c5cfc0cfc8da9abebb34bff1c00a",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "SwimController.PitchMaxTorque",
+      "summary": "The maximum torque used to rotate to the desired pitch.\n",
+      "description": "The maximum torque used to rotate on the local **X** axis to the desired\npitch orientation. Has no effect if `Class.ControllerBase.RigidityEnabled`\nis true.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Balance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "ControllerBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

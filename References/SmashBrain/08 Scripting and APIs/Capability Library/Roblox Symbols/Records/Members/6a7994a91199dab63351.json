@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Lighting/properties/Lighting.ExposureCompensation",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Lighting.yaml",
+  "source_sha256": "cfb69e7518308d9da487d301f44decff24024501a16e5517006248df6a6a3378",
+  "member_sha256": "5e3ffc7d4abe4ea9fc7e98d8b7205b5cd3d7613da838d8548383e6c37f1bb9f1",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Lighting.ExposureCompensation",
+      "summary": "The exposure compensation value.\n",
+      "description": "This property determines the exposure compensation amount which applies a\nbias to the exposure level of the scene prior to the tonemap step.\nDefaults to `0` (no exposure compensation) and has a range from `-5` to\n`5`. A value of `1` indicates twice as much exposure and `-1` means half\nas much exposure.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Exposure",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Environment"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

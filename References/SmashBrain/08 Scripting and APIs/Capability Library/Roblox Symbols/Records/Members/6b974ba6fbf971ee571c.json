@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/SpringConstraint/properties/SpringConstraint.LimitsEnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SpringConstraint.yaml",
+  "source_sha256": "11d205fc39228d79ddf0bbec64313309c0b7fbd97883b8b8b91b5863ba57e320",
+  "member_sha256": "a9dd0ab2e0a42bd9ffb52dad0328485a41a143a923f753700df93a7e18c2890a",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "SpringConstraint.LimitsEnabled",
+      "summary": "Sets whether the `Class.SpringConstraint` enforces a minimum and maximum\nlength.\n",
+      "description": "Sets whether the `Class.SpringConstraint` enforces a minimum and maximum\nlength. If the constraint's `Class.Attachment|Attachments` reach these\nlimits, they will simply stop moving apart from one another without\nrestitution. If you need restitution or elasticity at the ends of the\nrange of motion, you can combine a `Class.SpringConstraint` with another\nconstraint that allows restitution at the end of its range, such as a\n`Class.PrismaticConstraint` or `Class.RopeConstraint`.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Spring",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

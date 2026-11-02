@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/GuiObject/properties/GuiObject.Selectable",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GuiObject.yaml",
+  "source_sha256": "bb493687dabcb35792764c2fc47b825ef0920c9bcf45717fb6e25ff2028d4075",
+  "member_sha256": "d037317f29357e5252490e8885883238972825e957715f4247ee105d0de15054",
+  "source_ordinals": [
+    22
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "GuiObject.Selectable",
+      "summary": "Determine whether the `Class.GuiObject` can be selected by a gamepad.\n",
+      "description": "This property determines whether the `Class.GuiObject` can be selected\nwhen navigating GUIs using a gamepad.\n\nIf this property is `true`, a GUI can be selected. Selecting a GUI also\nsets the `Class.GuiService.SelectedObject` property to that object.\n\nWhen this is `false`, the GUI cannot be selected. However, setting this to\n`false` when a GUI is selected will not deselect it nor change the value\nof the `Class.GuiService.SelectedObject` property.\n\nAdd `Class.GuiObject.SelectionGained` and `Class.GuiObject.SelectionLost`\nwill not fire for the element. To deselect a GuiObject, you must change\nthe `Class.GuiService.SelectedObject` property.\n\nThis property is useful if a GUI is connected to several GUIs via\nproperties such as this `Class.GuiObject.NextSelectionUp`,\n`Class.GuiObject.NextSelectionDown`, `Class.GuiObject|NextSelectionRight`,\nor `Class.GuiObject|NextSelectionLeft`. Rather than change all of the\nproperties so that the Gamepad cannot select the GUI, you can disable its\nSelectable property to temporarily prevent it from being selected. Then,\nwhen you want the gamepad selector to be able to select the GUI, simply\nre-enable its selectable property.\n",
+      "code_samples": [
+        "limiting-textbox-selection"
+      ],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Selection",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiBase2d"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

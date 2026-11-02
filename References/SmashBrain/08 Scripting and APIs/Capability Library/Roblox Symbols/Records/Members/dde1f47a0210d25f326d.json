@@ -1,0 +1,72 @@
+{
+  "symbol_id": "classes/MarketplaceService/methods/MarketplaceService:PromptProductPurchase",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MarketplaceService.yaml",
+  "source_sha256": "c90a421df354f891085850ea4e96c8d489b34276bf221578179efe0bb074b86f",
+  "member_sha256": "30f66686356e63c40e738493de2fca3c64d6e256d7dc2942a628c9993b202cde",
+  "source_ordinals": [
+    20
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "MarketplaceService:PromptProductPurchase",
+      "summary": "Prompts a user to purchase a developer product with the given `productId`.\n",
+      "description": "Prompts a user to purchase a\n[developer product](../../../production/monetization/developer-products.md)\nwith the given `productId`.\n",
+      "code_samples": [
+        "MarketplaceService-PromptProductPurchase1"
+      ],
+      "parameters": [
+        {
+          "name": "player",
+          "type": "Instance",
+          "default": null,
+          "summary": "The `Class.Player` to prompt.\n"
+        },
+        {
+          "name": "productId",
+          "type": "int64",
+          "default": null,
+          "summary": "The ID of the developer product to purchase.\n"
+        },
+        {
+          "name": "equipIfPurchased",
+          "type": "boolean",
+          "default": true,
+          "summary": "Ignored.\n"
+        },
+        {
+          "name": "currencyType",
+          "type": "CurrencyType",
+          "default": "Default",
+          "summary": "Ignored.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "PromptExternalPurchase"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/BasePart/properties/BasePart.FrontParamA",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BasePart.yaml",
+  "source_sha256": "f5d0f480c5d10d86fd1a197ce1594cc54e5f6308679975e1a28235704c4f4e1e",
+  "member_sha256": "bb20ce88617a55003ec7c23921edf496ccaa3358267ba060e8606359def75617",
+  "source_ordinals": [
+    33
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BasePart.FrontParamA",
+      "summary": "Determines the first parameter for the SurfaceType on the Front face of a\npart.\n",
+      "description": "The `FrontParamA` property is relevant when a part's\n`Class.BasePart.FrontSurface` is set to Motor or SteppingMotor and\n`Class.BasePart.FrontSurfaceInput` is set to Sin. It determines the\n**amplitude** of the motor's rotational velocity.\n",
+      "code_samples": [
+        "Motor-Control"
+      ],
+      "type": "float",
+      "tags": [
+        "Hidden",
+        "Deprecated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Surface Inputs",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

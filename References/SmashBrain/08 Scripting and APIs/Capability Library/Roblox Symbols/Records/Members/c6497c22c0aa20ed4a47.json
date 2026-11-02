@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/Workspace/properties/Workspace.AirDensity",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Workspace.yaml",
+  "source_sha256": "2b92adb3943e0ed523ad8df7289e83753da8421e71f469279cb8d0162197fc80",
+  "member_sha256": "ef64156067b4ac3cec36bda1bdc53e1cb53db3890f687ff83bfb052324cc12a9",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Workspace.AirDensity",
+      "summary": "The air density at ground level, used in the aerodynamic force model.\n",
+      "description": "The ground level (**Y** of 0) air density in RMU/stud&sup3; units (see\n[Roblox Units](../../../physics/units.md)), used to calculate the\naerodynamic force if `Class.Workspace.FluidForces` is\n`Enum.FluidForces|Experimental`. The default corresponds to realistic sea\nlevel air density at standard temperature and pressure. Air density decays\nas the **Y** altitude increases, reaching 5% of its ground level value at\n100,000 studs. Below **Y** of 0, the air density is fixed at the input\nvalue.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "AirProperties",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics",
+        "Environment"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "WorldRoot"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

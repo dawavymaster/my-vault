@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/Sound/events/Sound.DidLoop",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Sound.yaml",
+  "source_sha256": "fe7c51430f13386bb6cdeffddfcc4f910748f5f90e22cf7a1c75f8ab96698112",
+  "member_sha256": "43b943235ddf78f1168c15a659df7125e11859e16ca53eacbda6eb9fe23f93c2",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Sound.DidLoop",
+      "summary": "Fires whenever the `Class.Sound` loops.\n",
+      "description": "Fires whenever the `Class.Sound` loops. Returns `soundId` and\n`numOfTimesLooped`, giving the content ID of the sound and the number of\ntimes looped respectively.\n\nWhen the `Class.Sound` is stopped through `Class.Sound:Stop()|Stop()`, the\nlooped counter resets meaning the next `Class.Sound.DidLoop|DidLoop` event\nwill return `1` for `numOfTimesLooped`.\n",
+      "code_samples": [
+        "Sound-Looping-2"
+      ],
+      "parameters": [
+        {
+          "name": "soundId",
+          "type": "string",
+          "default": null,
+          "summary": "The `Class.Sound.SoundId|SoundId` of the `Class.Sound` that looped.\n"
+        },
+        {
+          "name": "numOfTimesLooped",
+          "type": "int",
+          "default": null,
+          "summary": "The number of times the `Class.Sound` has looped.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "LegacySound"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

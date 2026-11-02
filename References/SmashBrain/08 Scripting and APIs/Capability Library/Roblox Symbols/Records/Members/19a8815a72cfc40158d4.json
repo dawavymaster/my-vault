@@ -1,0 +1,83 @@
+{
+  "symbol_id": "classes/TweenService/methods/TweenService:SmoothDamp",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TweenService.yaml",
+  "source_sha256": "99d1b66a5527ca1e8c8538294a5b591c68f1e353f56662f442a757bc0ab609e9",
+  "member_sha256": "df568a01801b0f90f66b1a41dd2057b185fbada9c641a2c5690f67d5e128eeff",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "TweenService:SmoothDamp",
+      "summary": "Smoothly interpolates a value towards a target, simulating a critically\ndamped spring.\n",
+      "description": "Smoothly interpolates a value towards a target, simulating a critically\ndamped spring. Returns a tuple with `(newValue, newVelocity`).\n`newVelocity` needs to be fed to the next call of SmoothDamp to ensure\nsmooth results. Supports `Datatype.number`, `Datatype.Vector2`,\n`Datatype.Vector3`, and `Datatype.CFrame`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "current",
+          "type": "Variant",
+          "default": null,
+          "summary": "The current value to smooth.\n"
+        },
+        {
+          "name": "target",
+          "type": "Variant",
+          "default": null,
+          "summary": "The target value to reach.\n"
+        },
+        {
+          "name": "velocity",
+          "type": "Variant",
+          "default": null,
+          "summary": "The current velocity with which the current value should approach the\ntarget value. You shouldn't modify this value between calls yourself,\nit's used to store the stateful velocity. In most cases, initialize\nthis with `0`, `Vector2.zero`, `Vector3.zero`, or `CFrame.identity`\ndepending on the type, or if needed, with your initial velocity.\n"
+        },
+        {
+          "name": "smoothTime",
+          "type": "float",
+          "default": null,
+          "summary": "The duration over which the total smoothing operation should take\nplace. Note that since this is a damped spring, there's no guarantee\n`current` will be exactly `target` after this time, but it will be\nclose. Smaller values result in quicker smoothing.\n"
+        },
+        {
+          "name": "maxSpeed",
+          "type": "float?",
+          "default": null,
+          "summary": "The maximum speed at which the current value should approach the\ntarget value. Leaving this nil defaults to `math.huge`, meaning the\nvelocity isn't clamped.\n"
+        },
+        {
+          "name": "dt",
+          "type": "float?",
+          "default": null,
+          "summary": "The rate at which the smoothing operation should be applied. If left\nnil, the current engine delta time will be used.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "The new value and new velocity calculated from the smoothing\noperation.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": [
+        "Basic"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

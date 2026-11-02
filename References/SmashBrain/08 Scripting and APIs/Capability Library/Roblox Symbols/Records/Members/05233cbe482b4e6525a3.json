@@ -1,0 +1,55 @@
+{
+  "symbol_id": "classes/AssetService/methods/AssetService:GetCreatorAssetID",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AssetService.yaml",
+  "source_sha256": "44605093ec1bbabbb7eecf9ffe139040bf3e4a77011fd78fe989f16e2b93c2c1",
+  "member_sha256": "a7b418a56b479dbadca5e113071255a82601cbf4f6561b5863bcc69e3e4e9a2e",
+  "source_ordinals": [
+    17
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AssetService:GetCreatorAssetID",
+      "summary": "Returns the UserId of the account who created the creationID asset.\n",
+      "description": "The GetCreatorAssetID function returns the `Class.Player.UserId` of the\naccount who created the _creationID_ asset.\n\nThis member is broken and doesn't function correctly. Avoid using it.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "creationID",
+          "type": "int64",
+          "default": null,
+          "summary": "The asset ID to look up for creator information.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "int64",
+          "summary": "The `Class.Player.UserId` of the account that created the asset.\n"
+        }
+      ],
+      "tags": [
+        "Yields",
+        "Deprecated"
+      ],
+      "deprecation_message": "This item is deprecated and no longer functions correctly. Do not use it\nfor new work.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AssetRead"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ImageButton/properties/ImageButton.SliceScale",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ImageButton.yaml",
+  "source_sha256": "a759144ea458d57ceacd82724571b2370e299c670c8123af1031b8e82e5f40c9",
+  "member_sha256": "59e808860f08583efc18cd02a810fc4b31ff94ecdad0fdda9e0a755788af4cc7",
+  "source_ordinals": [
+    14
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ImageButton.SliceScale",
+      "summary": "Scales the 9-slice edges by the specified ratio.\n",
+      "description": "Scales the 9-slice edges by the specified ratio. This means that the edges\naround the 9‑slice will grow as if you'd uploaded a new version of the\ntexture upscaled. Defaults to `1.0`.\n\nAs a multiplier for the borders of a 9-slice, it is useful for reusing one\nrounded corner image for multiple radii.\n\nSee also `Class.ImageButton.ScaleType|ScaleType` which determines how an\nimage will scale if displayed in a UI element whose size differs from the\nsource image.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Image",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiButton"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

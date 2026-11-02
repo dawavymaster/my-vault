@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/AudioFilter/methods/AudioFilter:GetGainAt",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioFilter.yaml",
+  "source_sha256": "e4ce512846e961acfeef9df2d27b447a7366811f2b3cbd2873a25f7d4b3e19eb",
+  "member_sha256": "9f928b3c1ee1393b9d4cbe8f5078669d70be59d76244f578c987a13ed53721b5",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AudioFilter:GetGainAt",
+      "summary": "Returns the magnitude response of the filter at the given frequency.\n",
+      "description": "Returns the gain value, in decibels, of the frequency response curve\nrepresented by the filter at the given frequency, in hertz. This can be\nused to sample the exact shape of the filter in key places or as a whole.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "frequency",
+          "type": "float",
+          "default": null,
+          "summary": "The frequency, in hertz, to sample.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "float",
+          "summary": "The gain value, in decibels, at the given frequency.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

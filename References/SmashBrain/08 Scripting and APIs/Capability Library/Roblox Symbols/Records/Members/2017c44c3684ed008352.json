@@ -1,0 +1,55 @@
+{
+  "symbol_id": "classes/HttpService/methods/HttpService:UrlEncode",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/HttpService.yaml",
+  "source_sha256": "ad954b84482e5a4f7af6fbd112a17cf3b497dd97c8430756b97e05382d483ee6",
+  "member_sha256": "105acda6829ade5ebb2eb53991221b4cd11edb11633bfe8c781f9f62720ecd09",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "HttpService:UrlEncode",
+      "summary": "Replaces URL-unsafe characters with '%' and two hexadecimal characters.\n",
+      "description": "This method\n[percent-encodes](https://en.wikipedia.org/wiki/Percent-encoding) a given\nstring so that reserved characters properly encoded with `%` and two\nhexadecimal characters.\n\nThis is useful when formatting URLs for use with\n`Class.HttpService:GetAsync()`/`Class.HttpService:PostAsync()`, or `POST`\ndata of the media type `application/x-www-form-urlencoded`\n(`Enum.HttpContentType|Enum.HttpContentType.ApplicationUrlEncoded`).\n\nFor instance, when you encode the URL `https://www.roblox.com/discover#/`,\nthis method returns `https%3A%2F%2Fwww%2Eroblox%2Ecom%2Fdiscover%23%2F`.\n",
+      "code_samples": [
+        "HttpService-UrlEncode",
+        "HttpService-Pastebin"
+      ],
+      "parameters": [
+        {
+          "name": "input",
+          "type": "string",
+          "default": null,
+          "summary": "The string (URL) to encode.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "string",
+          "summary": "The encoded string.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": [
+        "Network"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

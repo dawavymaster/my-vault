@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/PluginManager/methods/PluginManager:CreatePlugin",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PluginManager.yaml",
+  "source_sha256": "11db5c04868af7d4b16fe5ee379504cc312892a005a710e45010037faddfa306",
+  "member_sha256": "2014ef5a8fd8a6793a443f089f0fc1fb82000b7da69af63502200e49b9434390",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "PluginManager:CreatePlugin",
+      "summary": "Creates a new `Class.Plugin` object and returns it.\n",
+      "description": "Creates a new `Class.Plugin` object and returns it.\n\nCreating plugins this way is deprecated; see `Class.Plugin` for the\ncurrent process. `CreatePlugin` still has limited uses, such as creating a\n`Class.Plugin` from Studio's\n[Command Bar](../../../studio/ui-overview.md#command-bar).\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Instance",
+          "summary": "The newly created `Class.Plugin`.\n"
+        }
+      ],
+      "tags": [
+        "Deprecated",
+        "CustomLuaState"
+      ],
+      "deprecation_message": "The steps to create a plugin have changed. To learn more, see\n`Class.Plugin`.\n",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

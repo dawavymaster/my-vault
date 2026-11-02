@@ -1,0 +1,202 @@
+{
+  "track": "Animation Research",
+  "date": "2026-10-17",
+  "validatedUTC": "2026-10-17T22:51:27.669502+00:00",
+  "studyCount": 12,
+  "bodyWords": 10312,
+  "minimumStudyWords": 823,
+  "wordCountMethod": "Exclude YAML, headings, Related sections, fenced code, and link URL destinations; retain meaningful citation labels and prose.",
+  "studyLocalLinks": 72,
+  "distinctCitedURLs": 27,
+  "sourceURLs": [
+    "https://create.roblox.com/docs/animation/editor",
+    "https://create.roblox.com/docs/characters/adaptive-animation",
+    "https://create.roblox.com/docs/reference/engine/classes/AnimationConstraint",
+    "https://create.roblox.com/docs/reference/engine/classes/AnimationTrack",
+    "https://create.roblox.com/docs/reference/engine/classes/Animator",
+    "https://create.roblox.com/docs/reference/engine/classes/HumanoidRigDescription",
+    "https://create.roblox.com/docs/reference/engine/classes/IKControl",
+    "https://create.roblox.com/docs/reference/engine/classes/Motor6D",
+    "https://create.roblox.com/docs/reference/engine/classes/Motor6D/Transform",
+    "https://create.roblox.com/docs/reference/engine/classes/RunService",
+    "https://create.roblox.com/docs/reference/engine/enums/AnimationPriority",
+    "https://developer.blender.org/docs/release_notes/4.4/animation_rigging/",
+    "https://devforum.roblox.com/t/action-required-advancing-avatars-on-roblox/4541689",
+    "https://devforum.roblox.com/t/animation-clip-editor-update-better-authoring-playback/3956668",
+    "https://devforum.roblox.com/t/avatar-joint-upgrade-aju-phase-2-rollout-updated-migration-recommendations/4656414",
+    "https://devforum.roblox.com/t/avatar-joint-upgrade-causes-ikcontrol-limbs-to-become-incorrectly-restricted-by-generated-ballsocketconstraint-limits/4817993",
+    "https://devforum.roblox.com/t/avatar-joint-upgrade-for-physically-simulated-character-movement-is-now-live/4298561",
+    "https://devforum.roblox.com/t/blender-rig-exporteranimation-importer/34729",
+    "https://devforum.roblox.com/t/deprecating-loadanimation-on-humanoid-and-animationcontroller/857129",
+    "https://devforum.roblox.com/t/full-release-adaptive-animation-use-one-animation-across-any-rig/4605672",
+    "https://devforum.roblox.com/t/inverse-kinematics-control-instance-for-animation-is-now-in-beta/1999010",
+    "https://devforum.roblox.com/t/new-animation-curve-editor-fine-grain-control-of-animations/1770367",
+    "https://devforum.roblox.com/t/new-animation-runtime-rollout-upcoming-property-removal/2018704",
+    "https://devforum.roblox.com/t/new-property-motor6dtransform/46813",
+    "https://devforum.roblox.com/t/r6-ik-fk-blender-rig-v24/3586405",
+    "https://docs.blender.org/manual/en/3.2/editors/graph_editor/fcurves/properties.html",
+    "https://docs.blender.org/manual/sl/5.2/editors/nla/editing/strip.html"
+  ],
+  "devForumTopicsOpenedAndEvaluated": 13,
+  "evidence": {
+    "primaryDocumentationReviewed": true,
+    "devForumPublicJSONRead": true,
+    "imagesInspected": 0,
+    "continuousVideosViewed": 0,
+    "audioReviewed": 0,
+    "runtimeTestsPerformed": 0,
+    "blenderTestsPerformed": 0,
+    "liveGameChanges": 0,
+    "installations": 0,
+    "largeMediaDownloads": 0
+  },
+  "scope": "New written technical studies and proposed production protocols; no implementation certification.",
+  "protectedRules": [
+    "Loco190 locomotion preserved",
+    "Theme089/Inked Steel preserved",
+    "G-only opponent control denial",
+    "E-RIDE excluded"
+  ],
+  "remainingGaps": [
+    "Runtime implementation and multiplayer playback are untested.",
+    "No animation clips or reference footage were played during this track.",
+    "Third-party rig/exporter compatibility is author-documented, not installation-tested.",
+    "Blender current English manual direct retrieval was unavailable; search-returned official manual text and developer release notes were reviewed with versions labeled.",
+    "Global vault integration belongs to the parent agent."
+  ],
+  "notes": [
+    {
+      "file": "01 Audit the actual R6 joint contract before migration.md",
+      "bodyWords": 885,
+      "localLinkCount": 6,
+      "sourceURLs": [
+        "https://devforum.roblox.com/t/avatar-joint-upgrade-for-physically-simulated-character-movement-is-now-live/4298561",
+        "https://devforum.roblox.com/t/avatar-joint-upgrade-aju-phase-2-rollout-updated-migration-recommendations/4656414",
+        "https://create.roblox.com/docs/reference/engine/classes/AnimationConstraint",
+        "https://create.roblox.com/docs/reference/engine/classes/Motor6D"
+      ],
+      "implementation": false
+    },
+    {
+      "file": "02 Compose procedural motion without accumulating stale poses.md",
+      "bodyWords": 901,
+      "localLinkCount": 6,
+      "sourceURLs": [
+        "https://devforum.roblox.com/t/new-property-motor6dtransform/46813",
+        "https://create.roblox.com/docs/reference/engine/classes/Motor6D/Transform",
+        "https://create.roblox.com/docs/reference/engine/classes/RunService",
+        "https://create.roblox.com/docs/reference/engine/classes/Animator",
+        "https://devforum.roblox.com/t/avatar-joint-upgrade-aju-phase-2-rollout-updated-migration-recommendations/4656414"
+      ],
+      "implementation": false
+    },
+    {
+      "file": "03 Prove animation replication with three observers.md",
+      "bodyWords": 866,
+      "localLinkCount": 6,
+      "sourceURLs": [
+        "https://devforum.roblox.com/t/deprecating-loadanimation-on-humanoid-and-animationcontroller/857129",
+        "https://create.roblox.com/docs/reference/engine/classes/Animator",
+        "https://devforum.roblox.com/t/avatar-joint-upgrade-for-physically-simulated-character-movement-is-now-live/4298561"
+      ],
+      "implementation": false
+    },
+    {
+      "file": "04 Design a per-joint blend matrix for combat.md",
+      "bodyWords": 830,
+      "localLinkCount": 6,
+      "sourceURLs": [
+        "https://devforum.roblox.com/t/new-animation-runtime-rollout-upcoming-property-removal/2018704",
+        "https://create.roblox.com/docs/reference/engine/enums/AnimationPriority",
+        "https://create.roblox.com/docs/reference/engine/classes/AnimationTrack"
+      ],
+      "implementation": false
+    },
+    {
+      "file": "05 Separate Blender control rigs from the exported R6 skeleton.md",
+      "bodyWords": 863,
+      "localLinkCount": 6,
+      "sourceURLs": [
+        "https://devforum.roblox.com/t/r6-ik-fk-blender-rig-v24/3586405",
+        "https://docs.blender.org/manual/sl/5.2/editors/nla/editing/strip.html",
+        "https://developer.blender.org/docs/release_notes/4.4/animation_rigging/"
+      ],
+      "implementation": false
+    },
+    {
+      "file": "06 Export equipment animation with a stable joint topology.md",
+      "bodyWords": 874,
+      "localLinkCount": 6,
+      "sourceURLs": [
+        "https://devforum.roblox.com/t/blender-rig-exporteranimation-importer/34729",
+        "https://devforum.roblox.com/t/r6-ik-fk-blender-rig-v24/3586405",
+        "https://devforum.roblox.com/t/action-required-advancing-avatars-on-roblox/4541689"
+      ],
+      "implementation": false
+    },
+    {
+      "file": "07 Preserve anime timing through curve representation changes.md",
+      "bodyWords": 835,
+      "localLinkCount": 6,
+      "sourceURLs": [
+        "https://devforum.roblox.com/t/new-animation-curve-editor-fine-grain-control-of-animations/1770367",
+        "https://docs.blender.org/manual/en/3.2/editors/graph_editor/fcurves/properties.html"
+      ],
+      "implementation": false
+    },
+    {
+      "file": "08 Retarget the performance without inventing R6 joints.md",
+      "bodyWords": 823,
+      "localLinkCount": 6,
+      "sourceURLs": [
+        "https://devforum.roblox.com/t/full-release-adaptive-animation-use-one-animation-across-any-rig/4605672",
+        "https://create.roblox.com/docs/reference/engine/classes/HumanoidRigDescription",
+        "https://create.roblox.com/docs/characters/adaptive-animation"
+      ],
+      "implementation": false
+    },
+    {
+      "file": "09 Evaluate R6 contact reachability before adding IK.md",
+      "bodyWords": 856,
+      "localLinkCount": 6,
+      "sourceURLs": [
+        "https://devforum.roblox.com/t/inverse-kinematics-control-instance-for-animation-is-now-in-beta/1999010",
+        "https://create.roblox.com/docs/reference/engine/classes/IKControl",
+        "https://devforum.roblox.com/t/avatar-joint-upgrade-causes-ikcontrol-limbs-to-become-incorrectly-restricted-by-generated-ballsocketconstraint-limits/4817993"
+      ],
+      "implementation": false
+    },
+    {
+      "file": "10 Separate editor preview changes from runtime regressions.md",
+      "bodyWords": 845,
+      "localLinkCount": 6,
+      "sourceURLs": [
+        "https://devforum.roblox.com/t/animation-clip-editor-update-better-authoring-playback/3956668",
+        "https://devforum.roblox.com/t/new-animation-curve-editor-fine-grain-control-of-animations/1770367"
+      ],
+      "implementation": false
+    },
+    {
+      "file": "11 Treat animation assets and track caches as stateful resources.md",
+      "bodyWords": 859,
+      "localLinkCount": 6,
+      "sourceURLs": [
+        "https://create.roblox.com/docs/reference/engine/classes/Animator",
+        "https://create.roblox.com/docs/reference/engine/classes/AnimationTrack",
+        "https://create.roblox.com/docs/animation/editor"
+      ],
+      "implementation": false
+    },
+    {
+      "file": "12 Test interruptions as animation state transitions.md",
+      "bodyWords": 875,
+      "localLinkCount": 6,
+      "sourceURLs": [
+        "https://create.roblox.com/docs/reference/engine/classes/AnimationTrack",
+        "https://create.roblox.com/docs/reference/engine/enums/AnimationPriority"
+      ],
+      "implementation": false
+    }
+  ],
+  "validationErrors": []
+}

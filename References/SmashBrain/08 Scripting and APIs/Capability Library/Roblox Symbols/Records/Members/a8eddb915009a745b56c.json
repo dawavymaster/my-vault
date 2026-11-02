@@ -1,0 +1,35 @@
+{
+  "symbol_id": "datatypes/Content/constructors/Content.fromAssetId",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/Content.yaml",
+  "source_sha256": "86733eda32cdaf13c2ee3970738744e75dc2f4d47e075b07a9b3d0ddd3699929",
+  "member_sha256": "ede7f75889b9d97d123a700d05caf93058cb322f249732d1777c2e17a48dc743",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "constructors",
+  "source_members": [
+    {
+      "name": "Content.fromAssetId",
+      "summary": "Returns a new `Content` from a numeric asset ID.\n",
+      "description": "Returns a new `Content` from a numeric asset ID. This is a convenience\nconstructor equivalent to calling\n`Content.fromUri(\"rbxassetid://\" .. tostring(assetId))`.\n\n`Datatype.Content.SourceType` will be `Enum.ContentSourceType|Uri`, and\n`Datatype.Content.Uri` will contain the formatted `rbxassetid://` URI\nstring.\n\nIf `assetId` is `0`, `Datatype.Content.none` will be returned instead.\n\nThrows if `assetId` is non‑finite, for example `Library.math.huge()` or\n`0/0`.\n",
+      "parameters": [
+        {
+          "name": "assetId",
+          "type": "number",
+          "default": null,
+          "summary": "The numeric asset ID.\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

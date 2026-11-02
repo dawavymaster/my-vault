@@ -1,0 +1,69 @@
+{
+  "symbol_id": "classes/WorldRoot/methods/WorldRoot:FindPartOnRay",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/WorldRoot.yaml",
+  "source_sha256": "6f49529f617f2c423fc5d5c71028e68d8c181f3ef31ad6fb26a6a05e7c262f2b",
+  "member_sha256": "5881ea907c041477b7320b8b59113f4f0056c1edfc07f2843fafb7c078ee9c3d",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "WorldRoot:FindPartOnRay",
+      "summary": "Returns the first `Class.BasePart` or `Class.Terrain` cell intersecting\nwith the given `Datatype.Ray`.\n",
+      "description": "**FindPartOnRay** uses [raycasting](../../../workspace/raycasting.md) to\nfind the first `Class.BasePart` or `Class.Terrain` cell intersecting with\na given `Datatype.Ray`. This function returns the `Class.BasePart` or\nterrain cell hit, the point of intersection, the surface normal at the\npoint of intersection, and the associated `Enum.Material` hit.\n\nIf the `ignoreDescendantsInstance` parameter is provided, the raycasting\ncalculation will ignore the given object and all of its descendants. It\nbehaves similar to the `Class.Mouse.TargetFilter` property.\n\nThe `terrainCellsAreCubes` and `ignoreWater` parameters determine whether\n`Class.Terrain` cells should be treated as cubes or not, and whether water\nshould be ignored or not.\n\nIn order to include or exclude multiple objects and their descendants, use\nthe `Class.WorldRoot:FindPartOnRayWithWhitelist()` and\n`Class.WorldRoot:FindPartOnRayWithIgnoreList()` variants.\n\n#### Notes\n\n- Theoretically, a ray extends infinitely in one direction. However, the\n  max length of the direction vector on Roblox is 15000 studs.\n- The length (magnitude) of the directional vector is important, as parts\n  further away than its length will not be tested.\n- If the ray does not intersect anything, the return values will be `nil`\n  and the point at the end of the ray, respectively.\n- Parts that are in a\n  [collision group](../../../workspace/collisions.md#collision-filtering)\n  that does not collide with the \"Default\" collision group are ignored\n  implicitly.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "ray",
+          "type": "Ray",
+          "default": null,
+          "summary": "A `Datatype.Ray` whose origin and direction define the raycast.\n"
+        },
+        {
+          "name": "ignoreDescendantsInstance",
+          "type": "Instance",
+          "default": "nil",
+          "summary": "An `Class.Instance` whose descendants are ignored in the raycast.\n"
+        },
+        {
+          "name": "terrainCellsAreCubes",
+          "type": "boolean",
+          "default": false,
+          "summary": "Whether `Class.Terrain` cells are treated as full cubes when\ncalculating intersection. Default is false.\n"
+        },
+        {
+          "name": "ignoreWater",
+          "type": "boolean",
+          "default": false,
+          "summary": "Whether `Class.Terrain` water cells are ignored by the ray. Default is\nfalse.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "The `Class.BasePart` or `Class.Terrain` cell hit, the\n`Datatype.Vector3` point of intersection, the `Datatype.Vector3`\nsurface normal at the point of intersection, and the `Enum.Material`\nof the `Class.BasePart` or terrain cell hit.\n"
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This function has been deprecated. Use `Class.WorldRoot:Raycast()` along\nwith `Datatype.RaycastParams` for new work.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Model"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

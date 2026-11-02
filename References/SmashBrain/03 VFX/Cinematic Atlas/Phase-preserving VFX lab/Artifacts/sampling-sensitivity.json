@@ -1,0 +1,68 @@
+{
+  "checkedUtc": "2026-10-16T09:38:06.428981+00:00",
+  "source": "Exact same analytic accent envelope as exported comparison; no geometry, color, alpha or seed edit",
+  "rows": [
+    {
+      "cells": 8,
+      "gridStepSeconds": 0.15,
+      "offsetsEvaluated": 1001,
+      "offsetDomain": "[0,gridStepSeconds)",
+      "fixedOriginCapturedPeak": 0.18946457081379997,
+      "worstOffsetCapturedPeak": 0.17188942494698284,
+      "bestOffsetCapturedPeak": 0.9113601533113843,
+      "evaluatedOffsetsAtLeastPoint8": 150,
+      "note": "Fraction of enumerated source-grid offsets, not a measured detection probability."
+    },
+    {
+      "cells": 16,
+      "gridStepSeconds": 0.075,
+      "offsetsEvaluated": 1001,
+      "offsetDomain": "[0,gridStepSeconds)",
+      "fixedOriginCapturedPeak": 0.5689263134456501,
+      "worstOffsetCapturedPeak": 0.5254257905212766,
+      "bestOffsetCapturedPeak": 0.9114138156165799,
+      "evaluatedOffsetsAtLeastPoint8": 300,
+      "note": "Fraction of enumerated source-grid offsets, not a measured detection probability."
+    },
+    {
+      "cells": 32,
+      "gridStepSeconds": 0.0375,
+      "offsetsEvaluated": 1001,
+      "offsetDomain": "[0,gridStepSeconds)",
+      "fixedOriginCapturedPeak": 0.7794496090977808,
+      "worstOffsetCapturedPeak": 0.7205333093431978,
+      "bestOffsetCapturedPeak": 0.9114138156165799,
+      "evaluatedOffsetsAtLeastPoint8": 600,
+      "note": "Fraction of enumerated source-grid offsets, not a measured detection probability."
+    },
+    {
+      "cells": 64,
+      "gridStepSeconds": 0.01875,
+      "offsetsEvaluated": 1001,
+      "offsetDomain": "[0,gridStepSeconds)",
+      "fixedOriginCapturedPeak": 0.888582229159092,
+      "worstOffsetCapturedPeak": 0.8197272046179758,
+      "bestOffsetCapturedPeak": 0.9114138156165799,
+      "evaluatedOffsetsAtLeastPoint8": 1001,
+      "note": "Fraction of enumerated source-grid offsets, not a measured detection probability."
+    }
+  ],
+  "threshold": 0.8,
+  "thresholdMeaning": "Chosen diagnostic scalar envelope level, not human salience or Roblox brightness",
+  "tests": [
+    {
+      "name": "fixed16 agrees with original export metric",
+      "passed": true
+    },
+    {
+      "name": "doubling16 to32 still misses selected point8 threshold at fixed origin",
+      "passed": true
+    },
+    {
+      "name": "64 fixed-origin captures chosen high threshold",
+      "passed": true
+    }
+  ],
+  "runtime": "UNTESTED",
+  "imagesCreated": 0
+}

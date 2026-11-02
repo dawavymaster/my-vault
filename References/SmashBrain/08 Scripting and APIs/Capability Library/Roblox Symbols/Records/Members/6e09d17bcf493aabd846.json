@@ -1,0 +1,40 @@
+{
+  "symbol_id": "classes/Selection/events/Selection.SelectionChanged",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Selection.yaml",
+  "source_sha256": "87c1d63ea5c1a6f547fc2f5d6888c7f8095a4825fcf050e1a2ec3fd9f0ab4bf3",
+  "member_sha256": "aa1258cc2f9f654d05840c786942ba8327ef6a0d93e85530479c28672a52202f",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Selection.SelectionChanged",
+      "summary": "Fires when the `Class.Instance|Instances` selected in Roblox Studio\nchanges.\n",
+      "description": "Fires when the `Class.Instance|Instances` selected in Roblox Studio\nchanges.\n\nNote this event does not give the new selection. Developers will need to\nuse the `Class.Selection:Get()` function to obtain the current selection.\n\nAlthough this event can be used outside of plugins and the command bar, it\nonly applies to the selection in Roblox Studio and therefore has no\nfunctionality outside of Studio.\n\nTo change the selection use the `Class.Selection:Set()` function.\n",
+      "code_samples": [
+        "Selection-SelectionChanged1"
+      ],
+      "parameters": [],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

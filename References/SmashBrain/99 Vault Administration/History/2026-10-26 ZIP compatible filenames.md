@@ -1,0 +1,1 @@
+Renamed 54 Unicode filenames to ASCII for Windows Explorer ZIP compatibility. Updated references in 222 text files. No incompatible names remain. Original text backups and rename map: C:\Users\hayks\OneDrive\Documents\ChatGPT\Roblox Studio\outputs\VaultFilenameRepair20261026. Historical evidence receipts retain their original measurement meaning.

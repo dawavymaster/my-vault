@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/Humanoid/properties/Humanoid.MaxSlopeAngle",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "2d706e2be83f474532083c456ee76f3b3a1ef88370714291b3c32770c2be6083",
+  "source_ordinals": [
+    20
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Humanoid.MaxSlopeAngle",
+      "summary": "The maximum slope angle that a humanoid can walk on without slipping.\n",
+      "description": "This property determines the maximum slope angle that a humanoid can\nclimb. If the angle of a slope is greater than a humanoid's MaxSlopeAngle,\nthey will slide down the slope.\n\nWhen a character spawns, this property is set according to the value of\n`Class.StarterPlayer.CharacterMaxSlopeAngle`.\n\nThe value of this property is constrained to values between 0° and 89°. It\ndefaults to 89°, so humanoids can climb pretty much any slope they want by\ndefault.\n",
+      "code_samples": [
+        "limiting-the-slope-a-humanoid-can-walk-up"
+      ],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Game",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarBehavior"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

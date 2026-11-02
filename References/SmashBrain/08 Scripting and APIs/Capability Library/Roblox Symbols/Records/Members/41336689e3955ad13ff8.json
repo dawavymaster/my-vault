@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Dialog/methods/Dialog:GetCurrentPlayers",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Dialog.yaml",
+  "source_sha256": "c1cd6f1cfc12613c802d3b6948a0bb4ccb57be061408efb1423ba9a69b201173",
+  "member_sha256": "e9bec92da81ac10f3bc7cc8e0b468525b24e36c32aa8de37daf00ef88fe1e79c",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Dialog:GetCurrentPlayers",
+      "summary": "Returns a list of players currently using the Dialog.\n",
+      "description": "The GetCurrentPlayers function of a Dialog will return a list of\n`Class.Player` currently using the Dialog. If there are no players using\nthe dialog then the returned list will be empty.\n",
+      "code_samples": [
+        "Dialog-GetCurrentPlayers1"
+      ],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Instances",
+          "summary": "A list of `Class.Player` objects currently engaged in the Dialog.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

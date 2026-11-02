@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/AudioListener/properties/AudioListener.AudioInteractionGroup",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioListener.yaml",
+  "source_sha256": "32f3d8c20916c9f91c2487c3b677d95240282c59f7aeaa961c99fba0791ac538",
+  "member_sha256": "a3ed61b1a902121c9013e30e8539c2fc5b4111c38bac8ed8e3dbf06b5269f869",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AudioListener.AudioInteractionGroup",
+      "summary": "Controls which `Class.AudioEmitter|AudioEmitters` are audible to this\n`Class.AudioListener`.\n",
+      "description": "Controls which `Class.AudioEmitter|AudioEmitters` are audible to this\n`Class.AudioListener`. Emitters that share an interaction group can be\nheard by this Listener.\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Interactions",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

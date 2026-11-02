@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/TextChatMessage/properties/TextChatMessage.Translation",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextChatMessage.yaml",
+  "source_sha256": "faf376f16a815667609e3c8d8e299185555fe62866232d6656c8a396e65ed081",
+  "member_sha256": "8167df80f4bd6cad5bcf2f4a15d2e6318a52cde54f35deea5c7562f11b6048c0",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextChatMessage.Translation",
+      "summary": "Translated and filtered text message.\n",
+      "description": "Represents translated and filtered text messages based on users'\nlocalization settings. The system doesn't translate messages between users\nwith the same localization settings or using languages without the text\nfilter support, so this property can be an empty string if no translation\nhappens. For customization, see\n[Customizing Translated Messages](../../../chat/chat-window.md).\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

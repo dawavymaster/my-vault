@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/RotationCurve/methods/RotationCurve:GetValueAtTime",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/RotationCurve.yaml",
+  "source_sha256": "0d59ff6f4b6073b6455bbe73bceee9d154585ad63f6339ff0abe1f119687ab59",
+  "member_sha256": "8920f293ea0104cde480dff5976fab56b994601fafa926920c2e52d93c9f4d80",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "RotationCurve:GetValueAtTime",
+      "summary": "Samples the rotation curve at a given time and returns the corresponding\nrotation as a `Datatype.CFrame`.\n",
+      "description": "Samples the rotation curve at a given time and returns the corresponding\nrotation as a `Datatype.CFrame`. Empty rotation curves are evaluated as\n`Datatype.CFrame.identity`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "time",
+          "type": "float",
+          "default": null,
+          "summary": "Time at which to sample the curve.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "CFrame?",
+          "summary": "Value of the curve at the requested `time`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

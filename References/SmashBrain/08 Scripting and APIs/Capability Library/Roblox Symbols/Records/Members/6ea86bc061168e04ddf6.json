@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/Instance/methods/Instance:FindFirstChildWhichIsA",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Instance.yaml",
+  "source_sha256": "c33d7492848cbfc84df6e94edae30c3dbe128ed8a3303fffb33cf6a05b22731e",
+  "member_sha256": "3ff7e2577e4e59ecd81df730a5d98821fc89820e18600603e849e664631f2434",
+  "source_ordinals": [
+    13
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Instance:FindFirstChildWhichIsA",
+      "summary": "Returns the first child of the `Class.Instance` for whom\n`Class.Object:IsA()` returns true for the given className.\n",
+      "description": "Returns the first child of the `Class.Instance` for whom\n`Class.Object:IsA()` returns true for the given className.\n\nIf no matching child is found, this method returns `nil`. If the optional\nrecursive argument is true, this method searches all descendants rather\nthan only the immediate children of the `Class.Instance`.\n\nUnlike `Class.Instance:FindFirstChildOfClass()`, this method uses\n`Class.Object:IsA()` which respects class inheritance. For example:\n\n```lua\nprint(part:IsA(\"Part\")) --> true\nprint(part:IsA(\"BasePart\")) --> true\nprint(part:IsA(\"Instance\")) --> true\n```\n\nTherefore, the following code sample will return the first\n`Class.BasePart` child, regardless of if it is a `Class.WedgePart`,\n`Class.MeshPart` or `Class.Part`.\n\n```\nlocal part = object:FindFirstChildWhichIsA(\"BasePart\")\n```\n\nDevelopers looking for a child by name, should use\n`Class.Instance:FindFirstChild()` instead.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "className",
+          "type": "string",
+          "default": null,
+          "summary": "The `Class.Object.ClassName` to be searched for.\n"
+        },
+        {
+          "name": "recursive",
+          "type": "boolean",
+          "default": false,
+          "summary": "Whether or not the search should be conducted recursively.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Instance?",
+          "summary": "The `Class.Instance` found.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": [],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

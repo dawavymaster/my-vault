@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/TextLabel/properties/TextLabel.TextFits",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextLabel.yaml",
+  "source_sha256": "2591bdc586ffd70b3792fa6705e26b5a64867446d9a155fed0c4b8e78d468991",
+  "member_sha256": "f6fa7723e0dbd17d4d68b4b36b336b3b9cd9663f9e3a195ca4707dc2d12cb08b",
+  "source_ordinals": [
+    15
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextLabel.TextFits",
+      "summary": "A boolean representation of whether the label's text fits within the size\nof it.\n",
+      "description": "This read-only property is `true` when the text rendered by the\n`Class.TextLabel` fits entirely within the element's\n`Class.GuiBase2d.AbsoluteSize`, and `false` when the text is too large and\nis therefore clipped or truncated. It's computed from\n`Class.TextLabel.TextBounds|TextBounds` relative to the available space,\nso it reflects the combined effect of\n`Class.TextLabel.TextWrapped|TextWrapped`,\n`Class.TextLabel.TextTruncate|TextTruncate`, and\n`Class.TextLabel.TextScaled|TextScaled`.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Text",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiLabel"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

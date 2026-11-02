@@ -1,0 +1,87 @@
+{
+  "observed_utc": "2026-10-25T06:19:00Z",
+  "mode": "Edit",
+  "result": {
+    "scope": "member access only; no capture, testing session or analysis calls",
+    "ScriptProfilerService": {
+      "serviceAccessible": true,
+      "members": {
+        "ClientStart": {
+          "readable": true,
+          "kind": "function"
+        },
+        "ServerStop": {
+          "readable": true,
+          "kind": "function"
+        },
+        "DeserializeJSON": {
+          "readable": true,
+          "kind": "function"
+        },
+        "ClientStop": {
+          "readable": true,
+          "kind": "function"
+        },
+        "ServerStart": {
+          "readable": true,
+          "kind": "function"
+        },
+        "ClientRequestData": {
+          "readable": true,
+          "kind": "function"
+        },
+        "ServerRequestData": {
+          "readable": true,
+          "kind": "function"
+        }
+      }
+    },
+    "StudioTestService": {
+      "serviceAccessible": true,
+      "members": {
+        "ExecuteMultiplayerTestAsync": {
+          "readable": true,
+          "kind": "function"
+        },
+        "ExecutePlayModeAsync": {
+          "readable": true,
+          "kind": "function"
+        },
+        "ExecuteRunModeAsync": {
+          "readable": true,
+          "kind": "function"
+        }
+      }
+    },
+    "SceneAnalysisService": {
+      "serviceAccessible": true,
+      "members": {
+        "GetTriangleCompositionAsync": {
+          "readable": true,
+          "kind": "function"
+        },
+        "GetAnimationMemoryAsync": {
+          "readable": true,
+          "kind": "function"
+        },
+        "GetAudioMemoryAsync": {
+          "readable": true,
+          "kind": "function"
+        },
+        "GetScriptMemoryAsync": {
+          "readable": true,
+          "kind": "function"
+        },
+        "GetInstanceCompositionAsync": {
+          "readable": true,
+          "kind": "function"
+        },
+        "GetUnparentedInstancesAsync": {
+          "readable": true,
+          "kind": "function"
+        }
+      }
+    }
+  },
+  "limits": "Member access does not prove invocation permission or meaningful runtime data. No method invoked; no play session, profiler capture or game mutation."
+}

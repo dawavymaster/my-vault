@@ -1,0 +1,1 @@
+DamageBillboardHandler:ShowDamageBillboard(damage, adornmentPart)

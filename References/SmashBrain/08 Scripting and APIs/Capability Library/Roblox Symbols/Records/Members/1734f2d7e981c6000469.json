@@ -1,0 +1,52 @@
+{
+  "symbol_id": "classes/WireframeHandleAdornment/methods/WireframeHandleAdornment:AddLines",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/WireframeHandleAdornment.yaml",
+  "source_sha256": "e2310908bf1bb1b0eae9a3c2961890b73e4baee2cc28d12c21d8748847546e44",
+  "member_sha256": "28c16434de42c0709cf190c89e372c20d3659c75781bef37a3cf39f7573922ca",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "WireframeHandleAdornment:AddLines",
+      "summary": "Adds one or more lines to the wireframe adornment using an array.\n",
+      "description": "This method adds one or more lines of the current\n`Class.WireframeHandleAdornment.Color3|Color3` color to the wireframe\nadornment using an array. Each pair of `Datatype.Vector3` points in the\narray acts as a starting point and ending point for a line, relative to\nthe center of the `Class.WireframeHandleAdornment.Adornee|Adornee`.\n\nNote that lines are rendered independently and their ending points are not\nconnected to the starting point of any other line. To connect multiple\nline segments in a sequence from point to point, see\n`Class.WireframeHandleAdornment:AddPath()|AddPath()`.\n",
+      "code_samples": [
+        "WireframeHandleAdornment-Lines-Array"
+      ],
+      "parameters": [
+        {
+          "name": "points",
+          "type": "Array",
+          "default": null,
+          "summary": "Array of `Datatype.Vector3` points in which each pair acts as a\nstarting point and ending point for a line.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic",
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "HandleAdornment"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

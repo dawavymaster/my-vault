@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/NumberValue/events/NumberValue.Changed",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/NumberValue.yaml",
+  "source_sha256": "f15d27320b8d15a94212b06557f838b872a8536a0b675eacec8a09bc6371faed",
+  "member_sha256": "f3032aa82520bad1c740e0746e67a19ab1950ae965a7bd3e1d473c38f6d6060e",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "NumberValue.Changed",
+      "summary": "Fires whenever the `Class.NumberValue.Value` is changed.\n",
+      "description": "Fires whenever the `Class.NumberValue.Value` changes. It runs with the new\nvalue being stored in the argument object, instead of a string\nrepresenting the property being changed.\n\nListening for the `Changed` signal can be useful in games that use\n`NumberValues` to track values like leaderboard statistics or item prices.\n",
+      "code_samples": [
+        "NumberValue-Changed1"
+      ],
+      "parameters": [
+        {
+          "name": "value",
+          "type": "double",
+          "default": null,
+          "summary": "The new value after the change.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "ValueBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

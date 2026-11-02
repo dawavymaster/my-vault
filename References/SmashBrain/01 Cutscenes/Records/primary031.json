@@ -1,0 +1,71 @@
+{
+  "utc": "2026-10-26T19:04:53.722681+00:00",
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/ParticleEmitter.yaml",
+      "sha256": "d4c41ec398774118b8cf309ada64f4bf3b86525b03ec67edc577d205439ffefc",
+      "class": "ParticleEmitter",
+      "properties": [
+        {
+          "name": "ParticleEmitter.Enabled",
+          "summary": "Determines if particles emit from the emitter.\n",
+          "description": "The **Enabled** property determines if particles emit from the emitter.\nSetting this to `false` stops further particles from spawning, but any\nexisting particles remain active until they expire. This property is\nuseful when you have a pre-made particle effect that you want to remain\ndisabled until you need it to emit particles.\n\nIf you want to clear all particles from a disabled emitter, call\n`Class.ParticleEmitter:Clear()|Clear()`. Then, if desired, call\n`Class.ParticleEmitter:Emit()|Emit()` on the emitter to emit and render\nparticles.\n"
+        },
+        {
+          "name": "ParticleEmitter.FlipbookFramerate",
+          "summary": "Determines how fast the flipbook texture animates in frames per second.\n",
+          "description": "The **FlipbookFramerate** property determines how fast the flipbook\ntexture animates in frames per second. Like\n`Class.ParticleEmitter.Lifetime|Lifetime`, you can set a minimum and\nmaximum range to randomize the framerate of the flipbook, with a maximum\nof 30 frames per second.\n"
+        },
+        {
+          "name": "ParticleEmitter.FlipbookMode",
+          "summary": "Determines the type of the flipbook animation. Must be Loop, OneShot,\nPingPong, or Random.\n",
+          "description": "The **FlipbookMode** property determines the type of the flipbook\nanimation. It can be any value of the `Enum.ParticleFlipbookMode` enum:\n\n- **Loop** &ndash; Continuously play through all frames, starting back at\n  the first frame after playing the last.\n- **OneShot** &ndash; Play through the animation only once across the\n  particle's lifetime. With this setting, the\n  `Class.ParticleEmitter.FlipbookFramerate|FlipbookFramerate` property\n  doesn't apply; instead, the framerate is determined by the particle's\n  `Class.ParticleEmitter.Lifetime|Lifetime` divided evenly by the number\n  of frames in the animation. **OneShot** animations are useful for clear\n  non-repeating animations, such as an explosion that creates a puff of\n  smoke and then fades out.\n- **PingPong** &ndash; Play from the first to the last frame, then in\n  reverse from the last to the first, repeating throughout the\n  `Class.ParticleEmitter.Lifetime|Lifetime` of the particle.\n- **Random** &ndash; Play the frames in a random order,\n  blending/crossfading from one frame to the next. This can be useful for\n  organic particle textures at low framerates, such as stars slowly\n  twinkling between subtly different shapes.\n"
+        },
+        {
+          "name": "ParticleEmitter.LightEmission",
+          "summary": "Determines how much particles' colors are blended with the colors behind\nthem.\n",
+          "description": "The **LightEmission** property determines the blending of the\n`Class.ParticleEmitter.Texture|Texture` colors with the colors behind\nthem. A value of 0 uses normal blending mode while a value of 1 uses\nadditive blending. When changed, this property instantly affects all\nparticles owned by the emitter, both current and future.\n\nThis property should not be confused with\n`Class.ParticleEmitter.LightInfluence|LightInfluence` which determines how\nparticles are affected by environmental light.\n\nThis property does **not** cause particles to light the environment around\nthem. To accomplish that, consider using a `Class.PointLight`.\n"
+        },
+        {
+          "name": "ParticleEmitter.LockedToPart",
+          "summary": "Determines whether the particles rigidly move with the part they're being\nemitted from.\n",
+          "description": "The **LockedToPart** property determines if particles \"stick\" to the\nemission source (the `Class.Attachment` or `Class.BasePart` to which the\n`Class.ParticleEmitter` is parented). If `true`, active particles will\nmove in lock step if the parent object moves.\n\nAlternatively, consider using the\n`Class.ParticleEmitter.VelocityInheritance|VelocityInheritance` property\nwith a value of 1 which may be more appropriate for some effects.\n"
+        },
+        {
+          "name": "ParticleEmitter.VelocityInheritance",
+          "summary": "Determines how much of the parent's velocity is inherited by particles\nwhen emitted.\n",
+          "description": "The **VelocityInheritance** property determines how much of the parent\npart's `Class.BasePart.Velocity|Velocity` is inherited by particles when\nthey are emitted. A value of 0 means that no velocity is inherited, while\na value of 1 means the particle will have the exact same speed as the\nparent `Class.BasePart`.\n\nWhen used in conjunction with `Class.ParticleEmitter.Drag|Drag`, a\nparticle emitter can appear to \"shed\" particles from a moving part.\n"
+        }
+      ],
+      "mode": "official source definitions read; no engine execution"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Beam.yaml",
+      "sha256": "03ce2fcd3a4333a6cc0163551f9cfed3b4a4b51d66721d88c79e3416ce066296",
+      "class": "Beam",
+      "properties": [
+        {
+          "name": "Beam.CurveSize0",
+          "summary": "Determines, along with `Class.Beam.Attachment0|Attachment0`, the position\nof the second control point in the beam's B\u00e9zier curve.\n",
+          "description": "Determines, along with `Class.Beam.Attachment0|Attachment0`, the position\nof the second control point in the beam's B\u00e9zier curve. See\n[Beams](../../../effects/beams.md#curve) for more details.\n\nThe position of this point can be determined by the following equation:\n"
+        },
+        {
+          "name": "Beam.CurveSize1",
+          "summary": "Determines, along with `Class.Beam.Attachment1|Attachment1`, the position\nof the third control point in the beam's B\u00e9zier curve.\n",
+          "description": "Determines, along with `Class.Beam.Attachment1|Attachment1`, the position\nof the third control point in the beam's B\u00e9zier curve. See\n[Beams](../../../effects/beams.md#curve) for more details.\n\nThe position of this point can be determined by the following equation:\n"
+        },
+        {
+          "name": "Beam.FaceCamera",
+          "summary": "Determines whether the `Class.Beam.Segments|Segments` of the beam will\nalways face the camera, regardless of its orientation.\n",
+          "description": "A `Class.Beam` is a 2D projection existing in 3D space, meaning that it\nmay not be visible from every angle. The **FaceCamera** property, when set\nto `true`, ensures that the beam always faces the\n`Class.Workspace.CurrentCamera|CurrentCamera`, regardless of its\norientation.\n"
+        },
+        {
+          "name": "Beam.Segments",
+          "summary": "Sets how many straight segments the beam is made up of.\n",
+          "description": "Rather than being a perfect curve, a beam is made up of straight segments.\nThe more segments, the higher the resolution of the curve. The\n**Segments** property sets how many straight segments the beam is made up\nof, with a default value of 10.\n\nNote that the `Class.Beam.Color|Color` and\n`Class.Beam.Transparency|Transparency` properties require a certain number\nof segments to display correctly. This is because each segment can only\nshow a transition between two colors or transparencies. Therefore a\n`Class.Beam` requires at least `n-1` segments to display correctly, where\n`n` is the number of keypoint associated with the beam's\n`Class.Beam.Color|Color` and `Class.Beam.Transparency|Transparency`.\n"
+        }
+      ],
+      "mode": "official source definitions read; no engine execution"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "symbol_id": "classes/Terrain/methods/Terrain:ReadVoxelChannels",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Terrain.yaml",
+  "source_sha256": "0ba0204989857705ff6955de82b2754f028903173ed42df3f1f5089db7459f77",
+  "member_sha256": "8c71f6af189e457661ef13d8a47b60fa1e56462860f443f4c2dc4fcf28d90032",
+  "source_ordinals": [
+    17
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Terrain:ReadVoxelChannels",
+      "summary": "Returns a region of terrain voxel data in table format based on the\nchannel names.\n",
+      "description": "Returns voxel data from a region of terrain, separated by channel. Unlike\n`Class.Terrain:ReadVoxels()|ReadVoxels()`, this method lets you specify\nexactly which channels to read (`SolidMaterial`, `SolidOccupancy`, and/or\n`LiquidOccupancy`), and returns a dictionary keyed by channel ID. The\n`region` must be aligned to the voxel grid, `resolution` must be `4`, and\nthe region cannot exceed 4,194,304 voxels.\n",
+      "code_samples": [
+        "terrain-readvoxelchannels-code-example"
+      ],
+      "parameters": [
+        {
+          "name": "region",
+          "type": "Region3",
+          "default": null,
+          "summary": "Target region to read from. Must be aligned to the voxel grid. Will\nthrow an error if region is too large; limit is currently 4194304\nvoxels&sup3;.\n"
+        },
+        {
+          "name": "resolution",
+          "type": "float",
+          "default": null,
+          "summary": "Voxel resolution. Must be 4.\n"
+        },
+        {
+          "name": "channelIds",
+          "type": "Array",
+          "default": null,
+          "summary": "Array of channel IDs (strings) that need to be accessed from the voxel\ndata. Each channel ID represents a type of data that's stored in\nvoxel. Current supported IDs are\n`{\"SolidMaterial\", \"SolidOccupancy\", \"LiquidOccupancy\"}`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Dictionary",
+          "summary": "Returns voxel data as a dictionary based on the `channelIds` input.\nKeys represent each channel ID with their respective value as an array\nof 3D data.\n\n- `SolidMaterial` — The `Enum.Material` material of the voxel. Note\n  that `Enum.Material|Water` is not supported anymore; instead, a\n  voxel that contains water will have a value of `LiquidOccupancy`.\n- `SolidOccupancy` — The occupancy of the voxel's material as\n  specified in the `SolidMaterial` channel. This is a value between 0\n  (empty) and 1 (full).\n- `LiquidOccupancy` — Specifies the occupancy of the\n  `Enum.Material|Water` material in a voxel as a value between 0 (no\n  water) and 1 (full of water). If the `SolidOccupancy` is 1 and the\n  `SolidMaterial` is not `Enum.Material|Air`, this will be 0.\n\nThe dictionary also contains a `Size` key with a value representing\nthe 3D array size of each channel data.\n"
+        }
+      ],
+      "tags": [
+        "CustomLuaState"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": [
+        "Environment"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "BasePart"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

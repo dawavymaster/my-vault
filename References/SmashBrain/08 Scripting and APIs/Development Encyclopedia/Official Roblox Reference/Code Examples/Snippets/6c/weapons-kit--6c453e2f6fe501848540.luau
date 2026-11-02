@@ -1,0 +1,1 @@
+self.DirectionalIndicatorGuiManager:ActivateDirectionalIndicator(indicatorName, worldPos)

@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/VRService/properties/VRService.ControllerModels",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VRService.yaml",
+  "source_sha256": "07629e92ba587e91f84d7d6aa6852bbd6077dc7d819c42ed5fd30ea1c396e948",
+  "member_sha256": "6bf336d663ee5c0625d01f930aa6e2347b72eaa8c7f282773b79726a517fdefc",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "VRService.ControllerModels",
+      "summary": "Controls whether and how the player's VR hand controllers are rendered in\nthe experience.\n",
+      "description": "Controls how the models representing the player's VR hand controllers are\ndisplayed (`Enum.VRControllerModelMode`). When set to\n`Enum.VRControllerModelMode.Transparent|Transparent`, the controller\nmodels are shown with transparency; when set to\n`Enum.VRControllerModelMode.Disabled|Disabled`, the controller models are\nnot rendered.\n\nDefaults to `Enum.VRControllerModelMode.Transparent|Transparent`.\n",
+      "code_samples": [],
+      "type": "VRControllerModelMode",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

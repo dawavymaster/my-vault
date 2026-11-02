@@ -1,0 +1,55 @@
+{
+  "symbol_id": "classes/GuiService/methods/GuiService:GetInsetArea",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GuiService.yaml",
+  "source_sha256": "581011d8695bc9b8bc85908f82313432abd58504462bbe128b41b7efac77269e",
+  "member_sha256": "fc1eda96f8af8ededc6c637b7cdce5e634eb71c5a0fc3631d65afc4ded555976",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "GuiService:GetInsetArea",
+      "summary": "Takes an `Enum.ScreenInsets` value and returns a `Datatype.Rect`\ndescribing the inset region, relative to the\n`Enum.ScreenInsets.CoreUISafeInsets|CoreUISafeInsets` area.\n",
+      "description": "Takes an `Enum.ScreenInsets` value and returns a `Datatype.Rect`\ndescribing the inset region relative to the\n`Enum.ScreenInsets.CoreUISafeInsets|CoreUISafeInsets` area, effectively\nthe usable rectangle for a particular `Enum.ScreenInsets` area.\n\nOn a mobile device screen, for example, querying\n`GetInsetArea(Enum.ScreenInsets.None)` may return a result such as\n`-59, -58, 792, 334`, meaning the usable rectangle for\n`Enum.ScreenInsets.None` has a top‑left corner `59` pixels left and `58`\npixels up from the top‑left corner of the core UI area, and a bottom‑right\ncorner `792` pixels right and `334` pixels down from the top‑left corner\nof the core UI area.\n\n<img src=\"../../../assets/engine-api/classes/GuiService/GetInsetArea.png\" width=\"840\" />\n",
+      "code_samples": [
+        "GuiService-GetInsetArea"
+      ],
+      "parameters": [
+        {
+          "name": "screenInsets",
+          "type": "ScreenInsets",
+          "default": null,
+          "summary": "The `Enum.ScreenInsets` value indicating which inset area to query.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Rect",
+          "summary": "A `Datatype.Rect` of the usable region for the specified\n`Enum.ScreenInsets` area.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/RodConstraint/properties/RodConstraint.LimitsEnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/RodConstraint.yaml",
+  "source_sha256": "7adfa83863da663efc1cd4215932ff55aaf5243ca76ffa8ae51c56c3238bab25",
+  "member_sha256": "8dd75e5fe71dd3578b56a386046cbc93b5dbbfed68a83a7783b471da2e2dc3bd",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "RodConstraint.LimitsEnabled",
+      "summary": "Determines whether `Class.RodConstraint.LimitAngle0|LimitAngle0` and\n`Class.RodConstraint.LimitAngle1|LimitAngle1` control the angles between\nthe rod and the respective attachments.\n",
+      "description": "This property determines whether the\n`Class.RodConstraint.LimitAngle0|LimitAngle0` and\n`Class.RodConstraint.LimitAngle1|LimitAngle1` properties control the\nangles between the rod and the respective attachments.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Rod",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

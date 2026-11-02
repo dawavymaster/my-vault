@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/Workspace/properties/Workspace.PlayerScriptsUseInputActionSystem",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Workspace.yaml",
+  "source_sha256": "2b92adb3943e0ed523ad8df7289e83753da8421e71f469279cb8d0162197fc80",
+  "member_sha256": "581e4214277f1a931b414b7d207972f20fd4f04225577a7a86b4496647b0ecd8",
+  "source_ordinals": [
+    30
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Workspace.PlayerScriptsUseInputActionSystem",
+      "summary": "Controls whether the built-in player scripts are updated to use the Input\nAction System.\n",
+      "description": "Controls whether the built-in player scripts are updated to use the\n[Input Action System](../../../input/input-action-system.md). When\nenabled, the player scripts live under `Class.StarterPlayer` (controlled\nby `Class.StarterPlayer.CreateDefaultPlayerModule`) and the server is able\nto process player inputs.\n",
+      "code_samples": [],
+      "type": "RolloutState",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "RobloxScriptSecurity",
+        "write": "RobloxScriptSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "WorldRoot"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/FunctionalTest/methods/FunctionalTest:Error",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/FunctionalTest.yaml",
+  "source_sha256": "8f44f64f1278d140bec43be3836dcf28b17b081f772feeaae57ddb83e245bbce",
+  "member_sha256": "95faebf8d292e32b0d2b041cb2be6d17841c17f3eb09a19c0024bc66e5ef2636",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "FunctionalTest:Error",
+      "summary": "Prints a red failure message to the output and signals test completion.\n",
+      "description": "Prints a red message to the output, prefixed by _\"TestService: \"_, then\nsignals test completion. Same behavior as `Class.FunctionalTest:Failed()`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "message",
+          "type": "string",
+          "default": null,
+          "summary": ""
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "FunctionalTest has been deprecated, developers are advised to use\n`Class.TestService` instead.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "Deprecated"
+    ],
+    "deprecation_message": "FunctionalTest has been deprecated, developers are advised to use\n`Class.TestService` instead.\n",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

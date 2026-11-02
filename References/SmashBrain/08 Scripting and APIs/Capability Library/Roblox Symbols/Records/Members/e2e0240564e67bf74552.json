@@ -1,0 +1,59 @@
+{
+  "symbol_id": "classes/ContentProvider/methods/ContentProvider:RegisterSessionEncryptedAsset",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ContentProvider.yaml",
+  "source_sha256": "e01c5c828f597c51ab6053589abf6668ea3e43f455770793297e3ea44740bf25",
+  "member_sha256": "f569df307ba99b1dd9f04af7a139b9b0e0f35ccf70ba7cb195663a99a75272b2",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ContentProvider:RegisterSessionEncryptedAsset",
+      "summary": "Decrypts the provided session key and registers it as the encryption key\nfor a specific asset.\n",
+      "description": "Decrypts `sessionKey` using the session's cryptographic context and then\nregisters the decrypted result as the encryption key for `contentId`,\nexactly as\n`Class.ContentProvider:RegisterEncryptedAsset()|RegisterEncryptedAsset()`\ndoes. Use this variant when the per-asset key is delivered to the client\nin session-encrypted form rather than as plaintext.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "contentId",
+          "type": "ContentId",
+          "default": null,
+          "summary": "The asset to associate the decrypted key with.\n"
+        },
+        {
+          "name": "sessionKey",
+          "type": "string",
+          "default": null,
+          "summary": "The session-encrypted key to decrypt and register for the specified\nasset.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AssetManagement"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

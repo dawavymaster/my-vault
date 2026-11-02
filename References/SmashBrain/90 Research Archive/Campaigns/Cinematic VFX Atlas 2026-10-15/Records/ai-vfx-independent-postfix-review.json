@@ -1,0 +1,1013 @@
+{
+  "reviewedUTC": "2026-10-16T07:30:13.692299+00:00",
+  "target": "C:\\Users\\hayks\\OneDrive\\Documents\\ChatGPT\\Roblox Studio\\outputs\\SmashBrainCinematicAtlas\\ai_vfx_lab.py",
+  "reviewedSha256": "6af612c71526ff60ab2cb8364aa09b7cb4067c4a50039408257cb5236b94a38b",
+  "originalReview": "C:\\Users\\hayks\\OneDrive\\Documents\\ChatGPT\\Roblox Studio\\outputs\\SmashBrainCinematicAtlas\\ai-vfx-independent-review.json",
+  "originalReviewSha256": "04beb1b0edd8c85fce02cceed7284a7bec3b7ad6fed4a6b54299869fc44a944e",
+  "originalReviewedScriptSha256": "84402597d1f72b2f932b6633d229728b5ef586ce935432a25e35caed98bd46f5",
+  "originalReviewPreserved": true,
+  "targetUnchangedDuringReview": true,
+  "scope": "Post-fix independent rerun of the same 61 declaration probes, plus the current built-in experiment function. No engine, export, rendering or runtime claim.",
+  "caseInventoryAndExpectationsMatchOriginal": true,
+  "builtInCases": {
+    "passed": 22,
+    "total": 22,
+    "results": [
+      {
+        "case": "baseline brief",
+        "passed": true,
+        "expectedErrorContains": null,
+        "errors": []
+      },
+      {
+        "case": "undeclared attachment",
+        "passed": true,
+        "expectedErrorContains": "attachment is undeclared",
+        "errors": [
+          "layer 1: attachment is undeclared"
+        ]
+      },
+      {
+        "case": "lifetime beyond cleanup",
+        "passed": true,
+        "expectedErrorContains": "outlasts cleanup",
+        "errors": [
+          "layer 2: particle lifetime outlasts cleanup"
+        ]
+      },
+      {
+        "case": "out of order opacity",
+        "passed": true,
+        "expectedErrorContains": "strictly increase",
+        "errors": [
+          "layer 0: opacity ages must strictly increase"
+        ]
+      },
+      {
+        "case": "non-finite time",
+        "passed": true,
+        "expectedErrorContains": "finite and nonnegative",
+        "errors": [
+          "layer 0: emitSeconds must be finite and nonnegative"
+        ]
+      },
+      {
+        "case": "boolean count",
+        "passed": true,
+        "expectedErrorContains": "positive integer",
+        "errors": [
+          "layer 0: count must be positive integer"
+        ]
+      },
+      {
+        "case": "negative count",
+        "passed": true,
+        "expectedErrorContains": "positive integer",
+        "errors": [
+          "layer 0: count must be positive integer"
+        ]
+      },
+      {
+        "case": "excessive total particles",
+        "passed": true,
+        "expectedErrorContains": "exceeds declared budget",
+        "errors": [
+          "sum of burst counts exceeds declared budget"
+        ]
+      },
+      {
+        "case": "incorrect units",
+        "passed": true,
+        "expectedErrorContains": "seconds/studs",
+        "errors": [
+          "explicit seconds/studs units required"
+        ]
+      },
+      {
+        "case": "gameplay mutation",
+        "passed": true,
+        "expectedErrorContains": "no gameplay mutations",
+        "errors": [
+          "cosmetic brief must contain no gameplay mutations"
+        ]
+      },
+      {
+        "case": "unbounded effect",
+        "passed": true,
+        "expectedErrorContains": "cleanup must be finite",
+        "errors": [
+          "cleanup must be finite, positive and <=10s for this exercise"
+        ]
+      },
+      {
+        "case": "missing endpoint fade",
+        "passed": true,
+        "expectedErrorContains": "transparent final state",
+        "errors": [
+          "layer 2: exercise requires transparent final state"
+        ]
+      },
+      {
+        "case": "duplicate layer identity",
+        "passed": true,
+        "expectedErrorContains": "layer names must be unique",
+        "errors": [
+          "layer names must be unique"
+        ]
+      },
+      {
+        "case": "unsupported geometry claim",
+        "passed": true,
+        "expectedErrorContains": "only particle-burst",
+        "errors": [
+          "layer 0: only particle-burst is implemented by this validator"
+        ]
+      },
+      {
+        "case": "missing space",
+        "passed": true,
+        "expectedErrorContains": "space must be explicit",
+        "errors": [
+          "layer 0: space must be explicit"
+        ]
+      },
+      {
+        "case": "huge cleanup integer",
+        "passed": true,
+        "expectedErrorContains": "cleanup must be finite",
+        "errors": [
+          "cleanup must be finite, positive and <=10s for this exercise"
+        ]
+      },
+      {
+        "case": "huge emission integer",
+        "passed": true,
+        "expectedErrorContains": "finite and nonnegative",
+        "errors": [
+          "layer 0: emitSeconds must be finite and nonnegative"
+        ]
+      },
+      {
+        "case": "huge lifetime integer",
+        "passed": true,
+        "expectedErrorContains": "finite and positive",
+        "errors": [
+          "layer 0: lifetimeSeconds must be finite and positive"
+        ]
+      },
+      {
+        "case": "huge opacity age",
+        "passed": true,
+        "expectedErrorContains": "finite [normalizedAge",
+        "errors": [
+          "layer 0: opacity samples must be finite [normalizedAge, opacity] pairs"
+        ]
+      },
+      {
+        "case": "huge opacity amplitude",
+        "passed": true,
+        "expectedErrorContains": "finite [normalizedAge",
+        "errors": [
+          "layer 0: opacity samples must be finite [normalizedAge, opacity] pairs"
+        ]
+      },
+      {
+        "case": "decimal cleanup boundary",
+        "passed": true,
+        "expectedErrorContains": null,
+        "errors": []
+      },
+      {
+        "case": "meaningful cleanup overrun",
+        "passed": true,
+        "expectedErrorContains": "outlasts cleanup",
+        "errors": [
+          "layer 0: particle lifetime outlasts cleanup"
+        ]
+      }
+    ]
+  },
+  "additionalCases": [
+    {
+      "case": "top-level null",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "manifest must be an object"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "top-level list",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "manifest must be an object"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "top-level string",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "manifest must be an object"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "top-level integer",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "manifest must be an object"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "missing required schema",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "unsupported schema"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "missing required scope",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "scope must be cosmetic-only"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "missing required units",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "explicit seconds/studs units required"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "missing required gameplayMutations",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "cosmetic brief must contain no gameplay mutations"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "missing required seed",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "seed must be an integer in range"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "missing required cleanupSeconds",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "cleanup must be finite, positive and <=10s for this exercise"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "missing required declaredParticleBudget",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "exercise particle budget must be 1..256"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "missing required attachments",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "attachments must be nonempty names",
+        "unique attachment names required",
+        "layer 0: attachment is undeclared",
+        "layer 1: attachment is undeclared",
+        "layer 2: attachment is undeclared"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "missing required layers",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "nonempty layer array required"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "wrong nested units shape",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "explicit seconds/studs units required"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "negative seed",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "seed must be an integer in range"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "seed upper bound",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "seed must be an integer in range"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "boolean seed",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "seed must be an integer in range"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "zero cleanup",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "cleanup must be finite, positive and <=10s for this exercise"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "cleanup beyond exercise bound",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "cleanup must be finite, positive and <=10s for this exercise"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "nonnumeric cleanup",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "cleanup must be finite, positive and <=10s for this exercise"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "boolean cleanup",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "cleanup must be finite, positive and <=10s for this exercise"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "zero declared budget",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "exercise particle budget must be 1..256",
+        "sum of burst counts exceeds declared budget"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "budget above exercise maximum",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "exercise particle budget must be 1..256"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "boolean declared budget",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "exercise particle budget must be 1..256"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "duplicate attachment names",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "unique attachment names required"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "invalid attachment list element",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "attachments must be nonempty names",
+        "unique attachment names required",
+        "layer 0: attachment is undeclared",
+        "layer 1: attachment is undeclared",
+        "layer 2: attachment is undeclared"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "empty attachment list",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "unique attachment names required",
+        "layer 0: attachment is undeclared",
+        "layer 1: attachment is undeclared",
+        "layer 2: attachment is undeclared"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "layers wrong container",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "nonempty layer array required"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "empty layers",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "nonempty layer array required"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "nondict layer",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "layer 3: must be an object"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "nine unique layers",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "exercise permits at most eight layers"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "invalid layer name type",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "layer 0: name required"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "invalid attachment type",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "layer 0: attachment is undeclared"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "negative emission time",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "layer 0: emitSeconds must be finite and nonnegative"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "zero lifetime",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "layer 0: lifetimeSeconds must be finite and positive"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "infinite lifetime",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "layer 0: lifetimeSeconds must be finite and positive"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "float particle count",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "layer 0: count must be positive integer"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "integer count far beyond budget",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "sum of burst counts exceeds declared budget"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "opacity wrong container",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "layer 0: opacity needs at least two samples"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "opacity only one sample",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "layer 0: opacity needs at least two samples"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "opacity pair with three members",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "layer 0: opacity samples must be finite [normalizedAge, opacity] pairs"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "opacity scalar instead of pair",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "layer 0: opacity samples must be finite [normalizedAge, opacity] pairs"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "opacity string instead of number",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "layer 0: opacity samples must be finite [normalizedAge, opacity] pairs"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "opacity bool instead of number",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "layer 0: opacity samples must be finite [normalizedAge, opacity] pairs"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "opacity missing age-zero endpoint",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "layer 0: opacity must cover normalized ages zero through one"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "opacity missing age-one endpoint",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "layer 0: opacity must cover normalized ages zero through one"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "opacity value above one",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "layer 0: opacity values out of range"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "duplicate opacity age",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "layer 0: opacity ages must strictly increase"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "nonfinite opacity age",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "layer 0: opacity samples must be finite [normalizedAge, opacity] pairs"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": ""
+    },
+    {
+      "case": "huge finite JSON integer in cleanupSeconds",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "cleanup must be finite, positive and <=10s for this exercise"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "crash",
+      "rationale": "The declaration is invalid for this field but should yield diagnostics, not raise OverflowError."
+    },
+    {
+      "case": "huge finite JSON integer in emitSeconds",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "layer 0: emitSeconds must be finite and nonnegative"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "crash",
+      "rationale": "The declaration is invalid for this field but should yield diagnostics, not raise OverflowError."
+    },
+    {
+      "case": "huge finite JSON integer in lifetimeSeconds",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "layer 0: lifetimeSeconds must be finite and positive"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "crash",
+      "rationale": "The declaration is invalid for this field but should yield diagnostics, not raise OverflowError."
+    },
+    {
+      "case": "huge finite JSON integer in opacityAge",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "layer 0: opacity samples must be finite [normalizedAge, opacity] pairs"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "crash",
+      "rationale": "The declaration is invalid for this field but should yield diagnostics, not raise OverflowError."
+    },
+    {
+      "case": "huge finite JSON integer in opacityValue",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "layer 0: opacity samples must be finite [normalizedAge, opacity] pairs"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "crash",
+      "rationale": "The declaration is invalid for this field but should yield diagnostics, not raise OverflowError."
+    },
+    {
+      "case": "decimal sum exactly at cleanup",
+      "expected": "accept",
+      "actual": "accept",
+      "matchedExpected": true,
+      "errors": [],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": "0.1+0.2 seconds is mathematically the declared 0.3-second boundary; binary float addition produces 0.30000000000000004."
+    },
+    {
+      "case": "binary-exact cleanup boundary",
+      "expected": "accept",
+      "actual": "accept",
+      "matchedExpected": true,
+      "errors": [],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "accept",
+      "rationale": ""
+    },
+    {
+      "case": "material lifetime excess beyond decimal boundary",
+      "expected": "reject",
+      "actual": "reject",
+      "matchedExpected": true,
+      "errors": [
+        "layer 0: particle lifetime outlasts cleanup"
+      ],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "reject",
+      "rationale": "A numeric-tolerance repair must still reject a meaningful excess."
+    },
+    {
+      "case": "unknown top-level field ignored",
+      "expected": "accept",
+      "actual": "accept",
+      "matchedExpected": true,
+      "errors": [],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "accept",
+      "rationale": "Recorded scope limitation, not a defect for the deliberately tiny validator; a future adapter must not interpret unchecked fields."
+    },
+    {
+      "case": "unknown layer field ignored",
+      "expected": "accept",
+      "actual": "accept",
+      "matchedExpected": true,
+      "errors": [],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "accept",
+      "rationale": "No runtime consumer exists; do not promote this pass into a comprehensive schema claim."
+    },
+    {
+      "case": "whitespace-only matched anchor",
+      "expected": "accept",
+      "actual": "accept",
+      "matchedExpected": true,
+      "errors": [],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "accept",
+      "rationale": "Names are checked for nonempty strings, not semantic usability; actual attachment existence explicitly remains out of scope."
+    },
+    {
+      "case": "fully invisible opacity",
+      "expected": "accept",
+      "actual": "accept",
+      "matchedExpected": true,
+      "errors": [],
+      "exception": null,
+      "inputMutated": false,
+      "originalActual": "accept",
+      "rationale": "Visual quality is explicitly outside the exercise; this acceptance is not a bug."
+    }
+  ],
+  "summary": {
+    "additionalTotal": 61,
+    "matchedExpected": 61,
+    "unexpectedRejects": 0,
+    "crashes": 0,
+    "unexpectedAccepts": 0,
+    "inputMutationObserved": false
+  },
+  "findingDisposition": [
+    {
+      "id": "VFXLAB-01",
+      "status": "resolved for reproduced cases",
+      "evidence": "All five large JSON integer probes now return validation errors without exceptions."
+    },
+    {
+      "id": "VFXLAB-02",
+      "status": "resolved for reproduced cases",
+      "evidence": "The 0.1 + 0.2 = 0.3 decimal boundary is accepted. The 0.200001-second lifetime overrun remains rejected."
+    }
+  ],
+  "acceptedScopeLimits": [
+    "Unknown top-level and layer keys are ignored; acceptable for the declared exercise, but any future adapter must consume only explicitly validated fields.",
+    "Whitespace-only attachment names pass the nonempty-name check; actual scene attachment existence is expressly untested.",
+    "All-zero opacity can pass; this is consistent with the stated absence of visual-quality judgment.",
+    "The sum of all burst counts is conservative and intentionally not a concurrency or GPU measurement."
+  ],
+  "newScopeRelevantFailures": [],
+  "conclusion": "The two reproduced defects are repaired in the reviewed version. All 61 independent probes and 22 current built-in cases match their expectations. This supports the bounded offline exercise only; it is not comprehensive schema coverage or runtime certification."
+}

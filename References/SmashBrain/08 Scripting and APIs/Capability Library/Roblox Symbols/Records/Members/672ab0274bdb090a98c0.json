@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/PhysicsSettings/properties/PhysicsSettings.IsTreeShown",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PhysicsSettings.yaml",
+  "source_sha256": "3f70ca05a428f1619143494658d2a2a550ee0434c16d3650f01ba520984ac711",
+  "member_sha256": "5c442a5233d26ae2a590bea285780361869c8803364c90aa8571aeb95d44ab50",
+  "source_ordinals": [
+    38
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "PhysicsSettings.IsTreeShown",
+      "summary": "When set to true, the joint connections of each part, and the states of\ntheir underlying primitive components are visualized as a spanning tree.\n",
+      "description": "When set to true, the joint connections of each part, and the states of\ntheir underlying primitive components are visualized as a spanning tree.\n\n##### Spanning Tree Table\n\nThere are several visualizations made available when this property is set\nto true:\n\n<table>\n\t<tbody><tr>\n\t\t<th width=\"50\">Color</th>\n\t\t<th width=\"125\">Adorn Type</th>\n\t\t<th>Description</th>\n\t</tr>\n\t<tr>\n\t\t<td bgcolor=\"#FF0000\"></td>\n\t\t<td>Box</td>\n\t\t<td>Root Primitive of a Mechanism that is currently anchored, or connected to an anchored primitive. See <code>Class.BasePart:IsGrounded()</code>.</td>\n\t</tr>\n\t<tr>\n\t\t<td bgcolor=\"#FF7F00\"></td>\n\t\t<td>Box</td>\n\t\t<td>Root Primitive of a Mechanism that is free to be physically simulated.</td>\n\t</tr>\n\t<tr>\n\t\t<td bgcolor=\"#0000FF\"></td>\n\t\t<td>Box</td>\n\t\t<td>Root Primitive of a Mechanism that has moving components.</td>\n\t</tr>\n\t<tr>\n\t\t<td bgcolor=\"#CCCC00\"></td>\n\t\t<td>Sphere</td>\n\t\t<td>Root Primitive of an Assembly.</td>\n\t</tr>\n\t<tr>\n\t\t<td bgcolor=\"#0000FF\"></td>\n\t\t<td>Line</td>\n\t\t<td>Connection between two Primitives that share the same Assembly.</td>\n\t</tr>\n\t<tr>\n\t\t<td bgcolor=\"#29D0D0\"></td>\n\t\t<td>Line</td>\n\t\t<td>Connection between two Primitives.</td>\n\t</tr>\n</tbody></table>\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "PluginSecurity",
+        "write": "PluginSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Display",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

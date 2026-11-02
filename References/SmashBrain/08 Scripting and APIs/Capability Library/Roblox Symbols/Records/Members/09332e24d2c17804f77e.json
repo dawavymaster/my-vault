@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/RocketPropulsion/properties/RocketPropulsion.CartoonFactor",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/RocketPropulsion.yaml",
+  "source_sha256": "b7fd741d8c22cda5ac712b8b2a2c8cd87bc26a7935f7a34b3e29142319e7aa36",
+  "member_sha256": "30b43beac2e1cca3aeaeb0f46f36341bf35a683091e9a1530c8706f80dfa3ed0",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "RocketPropulsion.CartoonFactor",
+      "summary": "Determines the tendency of the assembly to face the\n`Class.RocketPropulsion.Target|Target`.\n",
+      "description": "This property determines the tendency of the assembly to face the\n`Class.RocketPropulsion.Target|Target`. By default, this property is set\nto `0.7`. If set to `0`, the assembly will make no effort to face the\ntarget.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Goals",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "Deprecated"
+    ],
+    "deprecation_message": "This object is deprecated and should not be used for new work. Use\n`Class.LineForce` instead, and see the\n[legacy conversion notes](../../../physics/mover-constraints.md#legacy-mover-conversion).\n",
+    "inherits": [
+      "BodyMover"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

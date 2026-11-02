@@ -1,0 +1,48 @@
+{
+  "schema_version": 2,
+  "session": "002",
+  "status": "research-and-artifacts-complete-final-audit-follows",
+  "observed_start_utc": "2026-10-25T09:56:19+00:00",
+  "research_end_utc": "2026-10-25T10:15:14.815143+00:00",
+  "active_minutes_conservative": 18.93,
+  "idle_minutes_counted": 0,
+  "parent_campaign_start_context_utc": "2026-10-25T09:54:26Z",
+  "time_policy": "Observed child interval only. Parent owns shared wall-clock accounting; do not add simultaneous helper minutes. Final validation record contains subsequent audit time.",
+  "new_studies": [
+    "EP13",
+    "EP14",
+    "EP15",
+    "EP16",
+    "EP17",
+    "EP18",
+    "EP19",
+    "EP20"
+  ],
+  "new_source_reviews": 16,
+  "new_distinct_sources_after_merge": 15,
+  "new_original_artifact": "Tools/camera_space_witness.py",
+  "new_artifact_scope": "Original bounded rigid-transform and ideal symmetric pinhole math; no Blender, Roblox or Forge imports or engine connection.",
+  "new_test_methods_expected": 38,
+  "legacy_authority_test_methods_expected": 48,
+  "reviewed": {
+    "primary_source_bodies_or_selected_functions": true,
+    "manually_reviewed_new_studies": 8,
+    "new_footage_viewed": 0,
+    "new_media_downloads": 0,
+    "installed_plugin_execution": false
+  },
+  "meaningful_findings": [
+    "Emission-space and rendered-facing contracts must be separated.",
+    "Public Forge Clear capability differs from recorded local runtime contract.",
+    "Tween completion includes cancellation, requiring outcome-aware continuations.",
+    "Wrong paired conversions can round-trip while changing framing.",
+    "Two full turns can evade start/midpoint/end-only comparisons."
+  ],
+  "limits": [
+    "No Studio or Blender changes or tests.",
+    "No key-density slowdown or Forge orientation defect reproduced.",
+    "Failed Blender docs routes are separate from actual primary-source fallback reading.",
+    "Source dates distinguish access, update and unknown publication dates.",
+    "Math evidence cannot establish rendered occlusion or visual quality."
+  ]
+}

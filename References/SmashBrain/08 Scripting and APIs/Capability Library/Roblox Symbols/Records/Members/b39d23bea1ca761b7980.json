@@ -1,0 +1,65 @@
+{
+  "symbol_id": "classes/TweenService/methods/TweenService:GetValue",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TweenService.yaml",
+  "source_sha256": "99d1b66a5527ca1e8c8538294a5b591c68f1e353f56662f442a757bc0ab609e9",
+  "member_sha256": "48422d015c2678da7aea6653dd1b290f9eb12511fdbba2d80f48b4e983b68718",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "TweenService:GetValue",
+      "summary": "Calculates a new alpha given an `Enum.EasingStyle` and\n`Enum.EasingDirection`.\n",
+      "description": "Returns a new alpha value for interpolating using the given alpha value,\n`Enum.EasingStyle`, and `Enum.EasingDirection`. The provided `alpha` value\nwill be clamped between `0` and `1`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "alpha",
+          "type": "float",
+          "default": null,
+          "summary": "An interpolation value between `0` and `1`.\n"
+        },
+        {
+          "name": "easingStyle",
+          "type": "EasingStyle",
+          "default": null,
+          "summary": "The easing style to use.\n"
+        },
+        {
+          "name": "easingDirection",
+          "type": "EasingDirection",
+          "default": null,
+          "summary": "The easing direction to use.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "float",
+          "summary": "A new alpha value generated from the given easing style and direction.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": [
+        "Basic"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/Keyframe/methods/Keyframe:RemovePose",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Keyframe.yaml",
+  "source_sha256": "f8a53291884390a95c492283e737db48c50a27e5cc52fc9f07f3355f72bdc0c3",
+  "member_sha256": "5a23eb5b58ce1598a20b334572331e5e938a6a4205cf452af79e002028db13cc",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Keyframe:RemovePose",
+      "summary": "Removes a `Class.Pose` from the `Class.Keyframe` by setting its\n`Class.Instance.Parent` to `nil`.\n",
+      "description": "This function removes a `Class.Pose` from the `Class.Keyframe` by setting\nits `Class.Instance.Parent` to `nil` without destroying it. This means the\nprovided the pose is referenced and it can be re-parented later.\n\nNote, this function will not error when an instance other than a\n`Class.Pose` is given as the pose parameter.\n",
+      "code_samples": [
+        "Keyframe-Add-Remove-Pose"
+      ],
+      "parameters": [
+        {
+          "name": "pose",
+          "type": "Instance",
+          "default": null,
+          "summary": "The `Class.Pose` to be removed.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Animation"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

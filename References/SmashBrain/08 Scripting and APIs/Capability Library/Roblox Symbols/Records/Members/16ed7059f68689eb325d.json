@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/PluginConnectionService/methods/PluginConnectionService:GetPluginConnectionsOfType",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PluginConnectionService.yaml",
+  "source_sha256": "ba418859a8646f72a7e97813c6f3f1de3eb65b4acd6802c129d1b9185faa8022",
+  "member_sha256": "ab2dbfffb640f90c1fd5e6e6b194742c07f1c792f9e818d0d20c26a797556712",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "PluginConnectionService:GetPluginConnectionsOfType",
+      "summary": "Returns a list of currently connected `Class.PluginConnection` objects\nwith the given connection type.\n",
+      "description": "Returns a list of currently connected `Class.PluginConnection` objects\nwith the given connection type. Each `PluginConnection` from this list\nwill initially have their `Connected` property set to true and correspond\nto a connected data model related to the current data model according to\ntheir `Enum.PluginConnectionTargetType`. For example, an edit data model\nmay have `Enum.PluginConnectionTargetType.Test` connections to communicate\nwith its ongoing playtest data models, and each test data model will have\nan `Enum.PluginConnectionTargetType.Edit` connection back to its edit data\nmodel.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "type",
+          "type": "PluginConnectionTargetType",
+          "default": null,
+          "summary": "The connection type to check.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "List<PluginConnection>",
+          "summary": "An array of the currently connected `Class.PluginConnection` objects\nwith that target type.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

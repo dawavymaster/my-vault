@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/TextLabel/properties/TextLabel.Font",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextLabel.yaml",
+  "source_sha256": "2591bdc586ffd70b3792fa6705e26b5a64867446d9a155fed0c4b8e78d468991",
+  "member_sha256": "f36b6043e9fcc041dd92a76c95a3f989fde029a609b4c216eb23c5d4d29ec914",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextLabel.Font",
+      "summary": "Determines the font used to render text.\n",
+      "description": "This property selects one of several pre-defined fonts with which the\n`Class.TextLabel` will render its text. Some fonts have bold, italic\nand/or light variants.\n\nWith the exception of the `Enum.Font.Legacy` font, each font will render\ntext with the line height equal to the `Class.TextLabel.TextSize|TextSize`\nproperty.\n\nThe `Enum.Font.Code` font is the only monospace font. It has the unique\nproperty that each character has the exact same width and height ratio of\n1:2, where the width of each character is approximately half the\n`Class.TextLabel.TextSize|TextSize` property.\n\nThis property is kept in sync with the `Class.TextLabel.FontFace|FontFace`\nproperty.\n",
+      "code_samples": [
+        "Show-All-Fonts",
+        "Cycle-Font"
+      ],
+      "type": "Enum.Font",
+      "tags": [
+        "Hidden",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Text",
+      "serialization": {
+        "can_load": true,
+        "can_save": false
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiLabel"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

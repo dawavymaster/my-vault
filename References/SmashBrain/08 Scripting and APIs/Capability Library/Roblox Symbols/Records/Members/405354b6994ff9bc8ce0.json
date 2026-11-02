@@ -1,0 +1,78 @@
+{
+  "symbol_id": "classes/GenerationService/methods/GenerationService:GenerateMeshAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GenerationService.yaml",
+  "source_sha256": "10f63f13a058ad247096040966afe5c3bec5db982031f8e8fc707fe0621668ee",
+  "member_sha256": "5e80a8b2552a55bd01d58d76b401d385caf415a361b3937d467f1464e6ac242a",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "GenerationService:GenerateMeshAsync",
+      "summary": "Starts the generation of a new 3D mesh from a text prompt and returns\nunique IDs used to track and retrieve the result.\n",
+      "description": "Starts the generation of a new 3D mesh from a text prompt and returns\nunique IDs used to track and retrieve the result. Must be called from\nserver scripts. You can optionally receive intermediate results, such as\nthe untextured mesh, by providing an `intermediateResultCallback`\nfunction.\n\nAfter the generation is complete, use\n`Class.GenerationService:LoadGeneratedMeshAsync|LoadGeneratedMeshAsync()`\nto load and display the generated mesh.\n\n#### Error Codes\n\n| Error                                      | Description                                                              | Recommended action                                                                   |\n| ------------------------------------------ | ------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ |\n| Rate limit exceeded                        | The maximum number of mesh generations has been exceeded for the minute. | Wait until the rate limit resets.                                                    |\n| Moderation failed                          | The mesh generation was flagged for moderation.                          | Review and modify the prompt to ensure it adheres to Roblox's moderation guidelines. |\n| Internal server error                      | An unexpected issue occurred on the server.                              | Retry the request later or check server status for issues.                           |\n| Character limit exceeded                   | The input prompt length for this generation request exceeded the limit.  | Reduce the number of characters in the `Prompt` string of the `input` dictionary.    |\n| Service overloaded                         | The service is overloaded.                                               | Retry the request later.                                                             |\n| Size dimensions must all be greater than 0 | Invalid size provided.                                                   | Change the size to above `0`.                                                        |\n",
+      "code_samples": [
+        "GenerationService-ClientSideMeshGeneration",
+        "GenerationService-ServerSideMeshGeneration",
+        "GenerationService-ClientSideMeshGeneration-WithSuggestedSize",
+        "GenerationService-ServerSideMeshGeneration-WithSuggestedSize",
+        "GenerationService-StarterPlayerScripts-WithSuggestedSize"
+      ],
+      "parameters": [
+        {
+          "name": "inputs",
+          "type": "Dictionary",
+          "default": null,
+          "summary": "A dictionary containing the mesh generation prompts. Currently, the\nonly supported key is the `Prompt` (string) that describes the mesh to\ngenerate.\n"
+        },
+        {
+          "name": "player",
+          "type": "Player",
+          "default": null,
+          "summary": "The `Class.Player` requesting the generation.\n"
+        },
+        {
+          "name": "options",
+          "type": "Dictionary",
+          "default": null,
+          "summary": "A dictionary for additional generation options to influence the\nresult. The optional `SuggestedSize` key (`Datatype.Vector3`)\nrepresents a size guide for the generated asset, meaning\n`GenerationService` will attempt to create a model with a size and\nproportion similar to the provided `Datatype.Vector3`, although there\nis no guarantee on the final output size.\n"
+        },
+        {
+          "name": "intermediateResultCallback",
+          "type": "Function?",
+          "default": null,
+          "summary": "A callback function triggered with intermediate generation results.\nUseful for retrieving early mesh versions before textures are applied.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "A tuple of the generation ID (a unique ID returned for each invocation\nof `GenerateMeshAsync()`) and context ID (not currently used).\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "This method is scheduled for future deprecation. Explore\n`Class.GenerationService:GenerateModelAsync()|GenerateModelAsync()` as a\nnewer method.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

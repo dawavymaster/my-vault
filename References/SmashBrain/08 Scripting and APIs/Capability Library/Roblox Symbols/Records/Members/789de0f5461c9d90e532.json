@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/RemoteFunction/methods/RemoteFunction:InvokeServer",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/RemoteFunction.yaml",
+  "source_sha256": "341386016df40475730cdb7255156ae53cc5d84663a6dcbe6a7abe43fed02573",
+  "member_sha256": "6d5fcbfae070ae9d79e24444f035bade3fda2d0bad8ecd9677bdb3f8fcd22566",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "RemoteFunction:InvokeServer",
+      "summary": "Invokes the `Class.RemoteFunction` which in turn calls the\n`Class.RemoteFunction.OnServerInvoke|OnServerInvoke` callback.\n",
+      "description": "Invokes the `Class.RemoteFunction` which in turn calls the\n`Class.RemoteFunction.OnServerInvoke|OnServerInvoke` callback. Since this\nmethod is used to communicate from a client to the server, it will only\nwork when used in a `Class.LocalScript`.\n\nIf a returned result is not needed, it's recommended to use\n`Class.RemoteEvent:FireServer()` instead, as its call is asynchronous and\ndoesn't need to wait for a response to continue execution.\n\nAny type of Roblox object such as an `Datatype.Enum`, `Class.Instance`, or\nothers can be passed as a parameter to\n`Class.RemoteFunction:InvokeServer()|InvokeServer()`, as well as Luau\ntypes such as numbers, strings, and booleans, although you should\ncarefully explore the\n[limitations](../../../scripting/events/remote.md#argument-limitations).\n\nSee [Remote Events and Callbacks](../../../scripting/events/remote.md) for\ncode samples and further details on `Class.RemoteFunction`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "arguments",
+          "type": "Tuple",
+          "default": null,
+          "summary": "Values to pass to the\n`Class.RemoteFunction.OnServerInvoke|OnServerInvoke` callback.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "Values returned from the\n`Class.RemoteFunction.OnServerInvoke|OnServerInvoke` callback.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "RemoteEvent"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

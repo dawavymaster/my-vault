@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/EditableMesh/methods/EditableMesh:SetVertexBones",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/EditableMesh.yaml",
+  "source_sha256": "651ee351f71685090ff2cd1583c46a71bf7e7dc20bef423a7b9e349ff05b5576",
+  "member_sha256": "a277f46847086ee70f79b91fa75a3f69ea9eaac68fa7385605dceedbbaa5aa28",
+  "source_ordinals": [
+    89
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "EditableMesh:SetVertexBones",
+      "summary": "Assign a list of bones with the vertex for skinning.\n",
+      "description": "Assign a list of bones with the vertex for skinning.\n\nCorresponds with the skinning blend weights used in\n`Class.EditableMesh:SetVertexBoneWeights()|SetVertexBoneWeights()`. In\nother words,\n`Class.EditableMesh:GetVertexBoneWeights()|GetVertexBoneWeights(vertexId)[i]`\nis the weight on this vertex for\n`Class.EditableMesh:GetVertexBones()|GetVertexBones(vertexId)[i]`.\n\nThis method should be called before calling\n`Class.EditableMesh:SetVertexBoneWeights()|SetVertexBoneWeights()`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "vertexId",
+          "type": "int64",
+          "default": null,
+          "summary": "Vertex ID to set vertex skinning bones.\n"
+        },
+        {
+          "name": "boneIDs",
+          "type": "Array",
+          "default": null,
+          "summary": "Bone IDs to use with this vertex for skinning.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

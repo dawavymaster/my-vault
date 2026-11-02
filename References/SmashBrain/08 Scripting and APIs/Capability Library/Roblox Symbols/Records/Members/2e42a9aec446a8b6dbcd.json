@@ -1,0 +1,35 @@
+{
+  "symbol_id": "datatypes/Content/constructors/Content.fromObject",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/Content.yaml",
+  "source_sha256": "86733eda32cdaf13c2ee3970738744e75dc2f4d47e075b07a9b3d0ddd3699929",
+  "member_sha256": "c3eae4a1abeb406be991d563e1cfc24f3269a20c0a81eec7c7b786ee8cc907dc",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "constructors",
+  "source_members": [
+    {
+      "name": "Content.fromObject",
+      "summary": "Returns a new `Content` with a strong reference to an `Class.Object`.\n",
+      "description": "Returns a new `Content` with a strong reference to an `Class.Object`.\n\n`Datatype.Content.SourceType` will be `Enum.ContentSourceType|Object`, and\n`Datatype.Content.Object` will contain a non‑`nil` `Class.Object`\nreference.\n\n`Datatype.Content.Object` references are **strong** references that hold\n**shared ownership** of the `Class.Object`. Any `Datatype.Content.Object`\nreference will extend the lifetime of that `Class.Object` and prevent it\nfrom being garbage collected.\n\nThrows if `object` is `nil`.\n",
+      "parameters": [
+        {
+          "name": "object",
+          "type": "Object",
+          "default": null,
+          "summary": "The `Class.Object` to reference.\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/VehicleSeat/properties/VehicleSeat.Disabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VehicleSeat.yaml",
+  "source_sha256": "43ebe604d8a6e296a5522d144418aee2ae9722f4ed829ecb361d52691de58396",
+  "member_sha256": "4d3a30828c5ff9b8dc73c4a9b82b0f7a6cfb6c5827294d3792182caba93557ca",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "VehicleSeat.Disabled",
+      "summary": "Toggles whether the `VehicleSeat` is active or not.\n",
+      "description": "Toggles whether the `VehicleSeat` is active or not. If the seat is\ndisabled, it will not automatically weld a character to it on collision\nand will not allow a character to control the connected vehicle.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Control",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic",
+        "AvatarBehavior"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "BasePart"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

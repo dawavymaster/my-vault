@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/BasePart/properties/BasePart.Size",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BasePart.yaml",
+  "source_sha256": "f5d0f480c5d10d86fd1a197ce1594cc54e5f6308679975e1a28235704c4f4e1e",
+  "member_sha256": "f0f5c1eb2205e1e32c9eb44190a7a23fdda4d86b43c5d124de2ad9edd7ef0823",
+  "source_ordinals": [
+    61
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BasePart.Size",
+      "summary": "Determines the dimensions of a part (length, height, width).\n",
+      "description": "A part's `Size` property determines its **visual** dimensions, while\n`Class.BasePart.ExtentsSize|ExtentsSize` represents the actual size used\nby the physics engine, such as in\n[collision detection](../../../workspace/collisions.md). The individual\ndimensions (length, height, width) can be as low as `0.001` and as high as\n`2048`. Size dimensions below `0.05` will be **physically** simulated as\nif the part's dimensions are `0.05`, while visual rendering preserves the\nactual size.\n\nA part's `Size` is used in a variety of additional ways:\n\n- To influence its mass as given by `Class.BasePart:GetMass()|GetMass()`.\n- By `Class.ParticleEmitter` to determine the area from which particles\n  are spawned.\n- By `Class.BlockMesh` to partially determine the rendered rectangular\n  prism.\n- By `Class.SpecialMesh` for certain\n  `Class.SpecialMesh.MeshType|MeshTypes` to determine the size of the\n  rendered mesh.\n- By `Class.SurfaceLight` to determine the space to illuminate.\n",
+      "code_samples": [
+        "Pyramid-Builder"
+      ],
+      "type": "Vector3",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Transform",
+      "serialization": {
+        "can_load": true,
+        "can_save": false
+      },
+      "capabilities": [],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,152 @@
+{
+  "symbol_id": "datatypes/PhysicalProperties/constructors/PhysicalProperties.new",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/PhysicalProperties.yaml",
+  "source_sha256": "dc07e98bc18e6d7e1e279ca32242304d30f62b4bcf4b2d09e484fa5836e51a18",
+  "member_sha256": "e3fb027e23899c6d2f7ee918973da135e18438f88a1d0a77439a4413c5adf1d1",
+  "source_ordinals": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "member_kind": "constructors",
+  "source_members": [
+    {
+      "name": "PhysicalProperties.new",
+      "summary": "Returns a `Datatype.PhysicalProperties` with the default properties for\nthe given material.\n",
+      "description": "Returns a `Datatype.PhysicalProperties` container, with the density,\nfriction, and elasticity specified for this material.\n",
+      "parameters": [
+        {
+          "name": "material",
+          "type": "Material",
+          "default": null,
+          "summary": "The `Enum.Material` for which to retrieve default physical properties.\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    },
+    {
+      "name": "PhysicalProperties.new",
+      "summary": "Returns a `Datatype.PhysicalProperties` with the specified density,\nfriction, and elasticity.\n",
+      "description": "Returns a `Datatype.PhysicalProperties` container, with the specified\ndensity, friction, and elasticity.\n",
+      "parameters": [
+        {
+          "name": "density",
+          "type": "number",
+          "default": null,
+          "summary": "The mass per unit volume of the part, clamped to the range [0.0001,\n100].\n"
+        },
+        {
+          "name": "friction",
+          "type": "number",
+          "default": null,
+          "summary": "The coefficient of friction opposing sliding motion, clamped to [0,\n2].\n"
+        },
+        {
+          "name": "elasticity",
+          "type": "number",
+          "default": null,
+          "summary": "The coefficient of restitution (bounciness) applied on collision,\nclamped to [0, 1].\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    },
+    {
+      "name": "PhysicalProperties.new",
+      "summary": "Creates a `Datatype.PhysicalProperties` container with the specified\ndensity, friction, elasticity, weight of friction, and weight of\nelasticity.\n",
+      "description": "Creates a `Datatype.PhysicalProperties` container with the specified\ndensity, friction, elasticity, weight of friction, and weight of\nelasticity.\n",
+      "parameters": [
+        {
+          "name": "density",
+          "type": "number",
+          "default": null,
+          "summary": "The mass per unit volume of the part, clamped to the range [0.0001,\n100].\n"
+        },
+        {
+          "name": "friction",
+          "type": "number",
+          "default": null,
+          "summary": "The coefficient of friction opposing sliding motion, clamped to [0,\n2].\n"
+        },
+        {
+          "name": "elasticity",
+          "type": "number",
+          "default": null,
+          "summary": "The coefficient of restitution (bounciness) applied on collision,\nclamped to [0, 1].\n"
+        },
+        {
+          "name": "frictionWeight",
+          "type": "number",
+          "default": null,
+          "summary": "The weight of this part's friction in the pairwise weighted average,\nclamped to [0, 100].\n"
+        },
+        {
+          "name": "elasticityWeight",
+          "type": "number",
+          "default": null,
+          "summary": "The weight of this part's elasticity in the pairwise weighted average,\nclamped to [0, 100].\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    },
+    {
+      "name": "PhysicalProperties.new",
+      "summary": "Creates a `Datatype.PhysicalProperties` container with the specified\ndensity, friction, elasticity, weight of friction, weight of elasticity,\nand acoustic absorption.\n",
+      "description": "Creates a `Datatype.PhysicalProperties` container with the specified\ndensity, friction, elasticity, weight of friction, weight of elasticity,\nand acoustic absorption.\n",
+      "parameters": [
+        {
+          "name": "density",
+          "type": "number",
+          "default": null,
+          "summary": "The mass per unit volume of the part, clamped to the range [0.0001,\n100].\n"
+        },
+        {
+          "name": "friction",
+          "type": "number",
+          "default": null,
+          "summary": "The coefficient of friction opposing sliding motion, clamped to [0,\n2].\n"
+        },
+        {
+          "name": "elasticity",
+          "type": "number",
+          "default": null,
+          "summary": "The coefficient of restitution (bounciness) applied on collision,\nclamped to [0, 1].\n"
+        },
+        {
+          "name": "frictionWeight",
+          "type": "number",
+          "default": null,
+          "summary": "The weight of this part's friction in the pairwise weighted average,\nclamped to [0, 100].\n"
+        },
+        {
+          "name": "elasticityWeight",
+          "type": "number",
+          "default": null,
+          "summary": "The weight of this part's elasticity in the pairwise weighted average,\nclamped to [0, 100].\n"
+        },
+        {
+          "name": "acousticAbsorption",
+          "type": "number",
+          "default": null,
+          "summary": "How much sound energy the surface absorbs during acoustic simulation,\nclamped to [0, 1].\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

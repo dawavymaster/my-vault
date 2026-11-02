@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/Mouse/properties/Mouse.Origin",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Mouse.yaml",
+  "source_sha256": "2dfbc823e52dd6c65f1c81a3051eaef895627098ad45d971ddd6f081210c1da4",
+  "member_sha256": "617673cad724a05363cf0172009cbac7a7b5c92565ffbc1237413ef14dfeaccf",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Mouse.Origin",
+      "summary": "A `Datatype.CFrame` positioned at the `Class.Workspace.CurrentCamera` and\noriented toward the mouse's 3D position.\n",
+      "description": "The origin `Class.Mouse` property is a `Datatype.CFrame` indicating where\nthe mouse originated from. It is positioned at the\n`Class.Workspace.CurrentCamera` and oriented toward the mouse's 3D\nposition.\n\n`Class.Mouse.UnitRay` starts at the same position as Origin, and extends\nfor a stud in the same direction.\n\n```lua\nlocal unitRay = mouse.UnitRay\nlocal origin = mouse.Origin\n-- unitRay.Direction = origin.p\n-- unitRay.Direction ≈ origin.lookVector\n```\n\nFor the position of the `Class.Mouse` in 3D space, see `Class.Mouse.Hit`.\n",
+      "code_samples": [
+        "mouse-origin-v-mouse-hit"
+      ],
+      "type": "CFrame",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

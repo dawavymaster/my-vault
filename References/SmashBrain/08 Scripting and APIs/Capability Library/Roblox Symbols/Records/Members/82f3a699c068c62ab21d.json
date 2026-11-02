@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/ContentProvider/properties/ContentProvider.RequestQueueSize",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ContentProvider.yaml",
+  "source_sha256": "e01c5c828f597c51ab6053589abf6668ea3e43f455770793297e3ea44740bf25",
+  "member_sha256": "736c31ed2798809b9f1aca07fb0b7bc0e76f96760264f31fb2066ec0db443ed7",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ContentProvider.RequestQueueSize",
+      "summary": "Gives the number of items in the `Class.ContentProvider` request queue\nthat need to be downloaded.\n",
+      "description": "Gives the number of items in the `Class.ContentProvider` request queue\nthat need to be downloaded.\n\nItems are added to the client's request queue when an asset is used for\nthe first time or `Class.ContentProvider:PreloadAsync()` is called.\n\nDevelopers are advised not to use RequestQueueSize to create loading bars.\nThis is because the queue size can both increase and decrease over time as\nnew assets are added and downloaded. Developers looking to display loading\nprogress should load assets one at a time (see example below).\n",
+      "code_samples": [
+        "ContentProvider-Loading-Bar"
+      ],
+      "type": "int",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": [
+        "AssetManagement"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

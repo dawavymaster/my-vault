@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/AlignOrientation/properties/AlignOrientation.Mode",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AlignOrientation.yaml",
+  "source_sha256": "747e15c75eaebece0f6807b983e50fac48d58e02867590bb6c17f9870d755981",
+  "member_sha256": "3c8c7e32b46650ff49eb44936a40e2702810f47266dfa166cfd5d9d39fb5ae97",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AlignOrientation.Mode",
+      "summary": "Whether the constraint uses one or two attachments in calculating its\ngoal.\n",
+      "description": "Whether the constraint uses **one** or **two** attachments in calculating\nits goal. By default, this is\n`Enum.OrientationAlignmentMode|TwoAttachment`, meaning that the constraint\nattempts to match the orientation of\n`Class.Constraint.Attachment0|Attachment0` with the orientation of\n`Class.Constraint.Attachment1|Attachment1`, disregarding\n`Class.AlignOrientation.CFrame|CFrame`,\n`Class.AlignOrientation.PrimaryAxis|PrimaryAxis`, and\n`Class.AlignOrientation.SecondaryAxis|SecondaryAxis`.\n\nIf set to `Enum.OrientationAlignmentMode|OneAttachment`, the constraint\ndisregards `Class.Constraint.Attachment1|Attachment1` and attempts to\nmatch the orientation of `Class.Constraint.Attachment0|Attachment0` with\nthe orientation of `Class.AlignOrientation.CFrame|CFrame`, or match the\nattachment's `Class.Attachment.Axis|Axis` and\n`Class.Attachment.SecondaryAxis|SecondaryAxis` with the constraint's\n`Class.AlignOrientation.PrimaryAxis|PrimaryAxis` and\n`Class.AlignOrientation.SecondaryAxis|SecondaryAxis` properties\nrespectively.\n",
+      "code_samples": [],
+      "type": "OrientationAlignmentMode",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "AlignmentMode",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

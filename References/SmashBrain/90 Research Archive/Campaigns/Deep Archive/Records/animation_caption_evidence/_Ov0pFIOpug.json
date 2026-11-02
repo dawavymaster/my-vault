@@ -1,0 +1,7593 @@
+{
+  "source": "https://www.youtube.com/watch?v=_Ov0pFIOpug",
+  "caption_type": "automatic English",
+  "events": [
+    {
+      "t": 4.24,
+      "text": "Okay, good afternoon everybody. Welcome"
+    },
+    {
+      "t": 7.99,
+      "text": ""
+    },
+    {
+      "t": 8.0,
+      "text": "to this session about facial rigging uh"
+    },
+    {
+      "t": 12.47,
+      "text": ""
+    },
+    {
+      "t": 12.48,
+      "text": "for stylized character animation. I uh"
+    },
+    {
+      "t": 15.99,
+      "text": ""
+    },
+    {
+      "t": 16.0,
+      "text": "wrote in parenthesis on the top a very"
+    },
+    {
+      "t": 18.31,
+      "text": ""
+    },
+    {
+      "t": 18.32,
+      "text": "particular way of facial rigging since"
+    },
+    {
+      "t": 21.429,
+      "text": ""
+    },
+    {
+      "t": 21.439,
+      "text": "facial rigging is a very multifaceted"
+    },
+    {
+      "t": 25.509,
+      "text": ""
+    },
+    {
+      "t": 25.519,
+      "text": "topic. Um there are many school of"
+    },
+    {
+      "t": 27.91,
+      "text": ""
+    },
+    {
+      "t": 27.92,
+      "text": "thoughts about how to do facial rigging"
+    },
+    {
+      "t": 30.31,
+      "text": ""
+    },
+    {
+      "t": 30.32,
+      "text": "but also there are many purposes for"
+    },
+    {
+      "t": 32.95,
+      "text": ""
+    },
+    {
+      "t": 32.96,
+      "text": "facial rigging when you're rigging for"
+    },
+    {
+      "t": 35.11,
+      "text": ""
+    },
+    {
+      "t": 35.12,
+      "text": "either games for movies for VR or real"
+    },
+    {
+      "t": 39.83,
+      "text": ""
+    },
+    {
+      "t": 39.84,
+      "text": "time uh rigging. So, um, and especially"
+    },
+    {
+      "t": 43.59,
+      "text": ""
+    },
+    {
+      "t": 43.6,
+      "text": "if it comes from a non-rigger, uh, I'm"
+    },
+    {
+      "t": 47.59,
+      "text": ""
+    },
+    {
+      "t": 47.6,
+      "text": "actually a more arrogant animator, I"
+    },
+    {
+      "t": 50.63,
+      "text": ""
+    },
+    {
+      "t": 50.64,
+      "text": "would say, where, uh, I come from the"
+    },
+    {
+      "t": 53.91,
+      "text": ""
+    },
+    {
+      "t": 53.92,
+      "text": "perspective of using rigs and, uh,"
+    },
+    {
+      "t": 57.43,
+      "text": ""
+    },
+    {
+      "t": 57.44,
+      "text": "curious about how it's made and how, uh,"
+    },
+    {
+      "t": 61.029,
+      "text": ""
+    },
+    {
+      "t": 61.039,
+      "text": "some of the rigging techniques we can"
+    },
+    {
+      "t": 62.709,
+      "text": ""
+    },
+    {
+      "t": 62.719,
+      "text": "use in uh, Blender."
+    },
+    {
+      "t": 65.75,
+      "text": ""
+    },
+    {
+      "t": 65.76,
+      "text": "Um, of course, bone rigs, facial rigs,"
+    },
+    {
+      "t": 69.51,
+      "text": ""
+    },
+    {
+      "t": 69.52,
+      "text": "uh, can consist of many different"
+    },
+    {
+      "t": 71.75,
+      "text": ""
+    },
+    {
+      "t": 71.76,
+      "text": "features. Um, bones, shape keys. I've"
+    },
+    {
+      "t": 76.55,
+      "text": ""
+    },
+    {
+      "t": 76.56,
+      "text": "even seen fully, uh, facial rigs done"
+    },
+    {
+      "t": 79.35,
+      "text": ""
+    },
+    {
+      "t": 79.36,
+      "text": "with geometry nodes. Uh, super exciting."
+    },
+    {
+      "t": 82.469,
+      "text": ""
+    },
+    {
+      "t": 82.479,
+      "text": "I think there are a bunch of talks about"
+    },
+    {
+      "t": 84.469,
+      "text": ""
+    },
+    {
+      "t": 84.479,
+      "text": "nodebased rigging um, at the conference,"
+    },
+    {
+      "t": 87.67,
+      "text": ""
+    },
+    {
+      "t": 87.68,
+      "text": "which I'm very excited to attend as"
+    },
+    {
+      "t": 89.83,
+      "text": ""
+    },
+    {
+      "t": 89.84,
+      "text": "well. Next to that, I will go over the"
+    },
+    {
+      "t": 93.83,
+      "text": ""
+    },
+    {
+      "t": 93.84,
+      "text": "character that we um are currently"
+    },
+    {
+      "t": 96.39,
+      "text": ""
+    },
+    {
+      "t": 96.4,
+      "text": "developing at the Blender studio called"
+    },
+    {
+      "t": 99.19,
+      "text": ""
+    },
+    {
+      "t": 99.2,
+      "text": "Storm. Um it's the facial rig and that I"
+    },
+    {
+      "t": 102.87,
+      "text": ""
+    },
+    {
+      "t": 102.88,
+      "text": "have been made um where I will show some"
+    },
+    {
+      "t": 106.71,
+      "text": ""
+    },
+    {
+      "t": 106.72,
+      "text": "of the uh solutions I chose to"
+    },
+    {
+      "t": 109.59,
+      "text": ""
+    },
+    {
+      "t": 109.6,
+      "text": "implement."
+    },
+    {
+      "t": 111.51,
+      "text": ""
+    },
+    {
+      "t": 111.52,
+      "text": "Um the facial rigging, this particular"
+    },
+    {
+      "t": 115.109,
+      "text": ""
+    },
+    {
+      "t": 115.119,
+      "text": "way of facial rigging is very um"
+    },
+    {
+      "t": 118.55,
+      "text": ""
+    },
+    {
+      "t": 118.56,
+      "text": "conventional I would say."
+    },
+    {
+      "t": 120.55,
+      "text": ""
+    },
+    {
+      "t": 120.56,
+      "text": "and how I got there. Um I will talk a"
+    },
+    {
+      "t": 123.67,
+      "text": ""
+    },
+    {
+      "t": 123.68,
+      "text": "little bit about"
+    },
+    {
+      "t": 125.51,
+      "text": ""
+    },
+    {
+      "t": 125.52,
+      "text": "um my own background and how I came"
+    },
+    {
+      "t": 129.51,
+      "text": ""
+    },
+    {
+      "t": 129.52,
+      "text": "until this point. Um so just to give you"
+    },
+    {
+      "t": 132.869,
+      "text": ""
+    },
+    {
+      "t": 132.879,
+      "text": "a brief summary of this session, do a"
+    },
+    {
+      "t": 135.83,
+      "text": ""
+    },
+    {
+      "t": 135.84,
+      "text": "little bit of a background check. Who am"
+    },
+    {
+      "t": 137.27,
+      "text": ""
+    },
+    {
+      "t": 137.28,
+      "text": "I? What did I do to get here? Um just a"
+    },
+    {
+      "t": 142.39,
+      "text": ""
+    },
+    {
+      "t": 142.4,
+      "text": "brief contextual overview of approaches"
+    },
+    {
+      "t": 144.71,
+      "text": ""
+    },
+    {
+      "t": 144.72,
+      "text": "to facial rigging. introducing the"
+    },
+    {
+      "t": 147.67,
+      "text": ""
+    },
+    {
+      "t": 147.68,
+      "text": "studio character asset storm"
+    },
+    {
+      "t": 150.39,
+      "text": ""
+    },
+    {
+      "t": 150.4,
+      "text": "and talk a bit about the tools and"
+    },
+    {
+      "t": 152.47,
+      "text": ""
+    },
+    {
+      "t": 152.48,
+      "text": "workflow."
+    },
+    {
+      "t": 154.15,
+      "text": ""
+    },
+    {
+      "t": 154.16,
+      "text": "Then we'll dive into Blender and show"
+    },
+    {
+      "t": 156.309,
+      "text": ""
+    },
+    {
+      "t": 156.319,
+      "text": "the rig and its featur facial features"
+    },
+    {
+      "t": 160.55,
+      "text": ""
+    },
+    {
+      "t": 160.56,
+      "text": "and uh talk about control widgets as"
+    },
+    {
+      "t": 163.67,
+      "text": ""
+    },
+    {
+      "t": 163.68,
+      "text": "well and ultimately what is next."
+    },
+    {
+      "t": 168.47,
+      "text": ""
+    },
+    {
+      "t": 168.48,
+      "text": "Okay. So,"
+    },
+    {
+      "t": 171.509,
+      "text": ""
+    },
+    {
+      "t": 171.519,
+      "text": "come on."
+    },
+    {
+      "t": 175.509,
+      "text": ""
+    },
+    {
+      "t": 175.519,
+      "text": "Next."
+    },
+    {
+      "t": 177.509,
+      "text": ""
+    },
+    {
+      "t": 177.519,
+      "text": "Come on. All right. Never mind. Let me"
+    },
+    {
+      "t": 180.47,
+      "text": ""
+    },
+    {
+      "t": 180.48,
+      "text": "just"
+    },
+    {
+      "t": 181.99,
+      "text": ""
+    },
+    {
+      "t": 182.0,
+      "text": "try that again."
+    },
+    {
+      "t": 185.19,
+      "text": ""
+    },
+    {
+      "t": 185.2,
+      "text": "Okay. So, I've been working in the"
+    },
+    {
+      "t": 188.63,
+      "text": ""
+    },
+    {
+      "t": 188.64,
+      "text": "animation industry as an animator by"
+    },
+    {
+      "t": 190.55,
+      "text": ""
+    },
+    {
+      "t": 190.56,
+      "text": "trade for over 10 years. I started uh"
+    },
+    {
+      "t": 194.07,
+      "text": ""
+    },
+    {
+      "t": 194.08,
+      "text": "working on The Little Vampire, which was"
+    },
+    {
+      "t": 196.63,
+      "text": ""
+    },
+    {
+      "t": 196.64,
+      "text": "back in 2015. the f very first um Dutch"
+    },
+    {
+      "t": 201.11,
+      "text": ""
+    },
+    {
+      "t": 201.12,
+      "text": "animation production where we were where"
+    },
+    {
+      "t": 203.67,
+      "text": ""
+    },
+    {
+      "t": 203.68,
+      "text": "we were very proud of uh pulling off a"
+    },
+    {
+      "t": 206.55,
+      "text": ""
+    },
+    {
+      "t": 206.56,
+      "text": "3D animated movie uh small budget"
+    },
+    {
+      "t": 210.63,
+      "text": ""
+    },
+    {
+      "t": 210.64,
+      "text": "uh and worked on a couple of European"
+    },
+    {
+      "t": 212.949,
+      "text": ""
+    },
+    {
+      "t": 212.959,
+      "text": "productions. After that in 2017 I got"
+    },
+    {
+      "t": 216.789,
+      "text": ""
+    },
+    {
+      "t": 216.799,
+      "text": "hired by Sony Image Works where I"
+    },
+    {
+      "t": 219.03,
+      "text": ""
+    },
+    {
+      "t": 219.04,
+      "text": "started working uh on Small Foot, Vivo"
+    },
+    {
+      "t": 221.75,
+      "text": ""
+    },
+    {
+      "t": 221.76,
+      "text": "and Spider-Man: Into the Spider-Verse."
+    },
+    {
+      "t": 224.07,
+      "text": ""
+    },
+    {
+      "t": 224.08,
+      "text": "Uh my time at Sony was uh a very um I"
+    },
+    {
+      "t": 229.03,
+      "text": ""
+    },
+    {
+      "t": 229.04,
+      "text": "learned a lot about their pipeline,"
+    },
+    {
+      "t": 231.509,
+      "text": ""
+    },
+    {
+      "t": 231.519,
+      "text": "about how they create their characters"
+    },
+    {
+      "t": 233.589,
+      "text": ""
+    },
+    {
+      "t": 233.599,
+      "text": "and particularly on FIVO where I was the"
+    },
+    {
+      "t": 236.869,
+      "text": ""
+    },
+    {
+      "t": 236.879,
+      "text": "first animator hired on the show which"
+    },
+    {
+      "t": 238.55,
+      "text": ""
+    },
+    {
+      "t": 238.56,
+      "text": "means that um there the the"
+    },
+    {
+      "t": 242.149,
+      "text": ""
+    },
+    {
+      "t": 242.159,
+      "text": "pre-production phase was still ongoing."
+    },
+    {
+      "t": 245.509,
+      "text": ""
+    },
+    {
+      "t": 245.519,
+      "text": "So there was a lot of uh rig testing,"
+    },
+    {
+      "t": 248.309,
+      "text": ""
+    },
+    {
+      "t": 248.319,
+      "text": "giving rig rigging feedback to um the"
+    },
+    {
+      "t": 250.869,
+      "text": ""
+    },
+    {
+      "t": 250.879,
+      "text": "rigging department to get the um the"
+    },
+    {
+      "t": 253.509,
+      "text": ""
+    },
+    {
+      "t": 253.519,
+      "text": "main characters ready for um for"
+    },
+    {
+      "t": 256.31,
+      "text": ""
+    },
+    {
+      "t": 256.32,
+      "text": "production. And that was a very um uh"
+    },
+    {
+      "t": 260.15,
+      "text": ""
+    },
+    {
+      "t": 260.16,
+      "text": "yeah a big learning experience in that"
+    },
+    {
+      "t": 262.629,
+      "text": ""
+    },
+    {
+      "t": 262.639,
+      "text": "regard. And after uh 2020 when co hit uh"
+    },
+    {
+      "t": 268.39,
+      "text": ""
+    },
+    {
+      "t": 268.4,
+      "text": "me and my family decided to move back to"
+    },
+    {
+      "t": 270.55,
+      "text": ""
+    },
+    {
+      "t": 270.56,
+      "text": "the Netherlands where I'm from. But I"
+    },
+    {
+      "t": 272.79,
+      "text": ""
+    },
+    {
+      "t": 272.8,
+      "text": "still wanted to animate and work in an"
+    },
+    {
+      "t": 274.55,
+      "text": ""
+    },
+    {
+      "t": 274.56,
+      "text": "environment where uh high quality"
+    },
+    {
+      "t": 277.59,
+      "text": ""
+    },
+    {
+      "t": 277.6,
+      "text": "animation uh is the target. And in the"
+    },
+    {
+      "t": 280.629,
+      "text": ""
+    },
+    {
+      "t": 280.639,
+      "text": "Netherlands, there's not a lot. But"
+    },
+    {
+      "t": 282.71,
+      "text": ""
+    },
+    {
+      "t": 282.72,
+      "text": "Blender, the Blender Studio was actually"
+    },
+    {
+      "t": 284.95,
+      "text": ""
+    },
+    {
+      "t": 284.96,
+      "text": "one of the places where I found uh very"
+    },
+    {
+      "t": 288.55,
+      "text": ""
+    },
+    {
+      "t": 288.56,
+      "text": "high um um goal for for um quality"
+    },
+    {
+      "t": 293.83,
+      "text": ""
+    },
+    {
+      "t": 293.84,
+      "text": "animation, but also the in the"
+    },
+    {
+      "t": 297.43,
+      "text": ""
+    },
+    {
+      "t": 297.44,
+      "text": "innovative part of uh tool development."
+    },
+    {
+      "t": 300.95,
+      "text": ""
+    },
+    {
+      "t": 300.96,
+      "text": "So that was a um um a great uh jump into"
+    },
+    {
+      "t": 306.469,
+      "text": ""
+    },
+    {
+      "t": 306.479,
+      "text": "but I I never worked with Blender"
+    },
+    {
+      "t": 308.31,
+      "text": ""
+    },
+    {
+      "t": 308.32,
+      "text": "beforehand. I actually worked all my uh"
+    },
+    {
+      "t": 311.189,
+      "text": ""
+    },
+    {
+      "t": 311.199,
+      "text": "life in Autodesk Maya. So I started on"
+    },
+    {
+      "t": 314.87,
+      "text": ""
+    },
+    {
+      "t": 314.88,
+      "text": "sprite fright and next to that I was"
+    },
+    {
+      "t": 316.95,
+      "text": ""
+    },
+    {
+      "t": 316.96,
+      "text": "also teaching at Anom school doing a"
+    },
+    {
+      "t": 319.51,
+      "text": ""
+    },
+    {
+      "t": 319.52,
+      "text": "facial animation course. So"
+    },
+    {
+      "t": 323.11,
+      "text": ""
+    },
+    {
+      "t": 323.12,
+      "text": "um along that journey there was a lot of"
+    },
+    {
+      "t": 326.31,
+      "text": ""
+    },
+    {
+      "t": 326.32,
+      "text": "facial animation uh involved and with"
+    },
+    {
+      "t": 329.51,
+      "text": ""
+    },
+    {
+      "t": 329.52,
+      "text": "all of these productions up till working"
+    },
+    {
+      "t": 331.59,
+      "text": ""
+    },
+    {
+      "t": 331.6,
+      "text": "at Blender uh one thing that stood out"
+    },
+    {
+      "t": 334.469,
+      "text": ""
+    },
+    {
+      "t": 334.479,
+      "text": "to me is that all of these stylus"
+    },
+    {
+      "t": 336.79,
+      "text": ""
+    },
+    {
+      "t": 336.8,
+      "text": "animations used a lot of shape keys,"
+    },
+    {
+      "t": 339.67,
+      "text": ""
+    },
+    {
+      "t": 339.68,
+      "text": "blend shapes. And um when I started"
+    },
+    {
+      "t": 344.79,
+      "text": ""
+    },
+    {
+      "t": 344.8,
+      "text": "working at Blender, it was uh a very"
+    },
+    {
+      "t": 347.51,
+      "text": ""
+    },
+    {
+      "t": 347.52,
+      "text": "unique aspect of Blender rigging which"
+    },
+    {
+      "t": 349.43,
+      "text": ""
+    },
+    {
+      "t": 349.44,
+      "text": "is called Benny Bones. And um that um"
+    },
+    {
+      "t": 353.27,
+      "text": ""
+    },
+    {
+      "t": 353.28,
+      "text": "was something that I wasn't used to. But"
+    },
+    {
+      "t": 356.31,
+      "text": ""
+    },
+    {
+      "t": 356.32,
+      "text": "I wanted to explore um"
+    },
+    {
+      "t": 360.15,
+      "text": ""
+    },
+    {
+      "t": 360.16,
+      "text": "um facial rigging after I started uh"
+    },
+    {
+      "t": 365.189,
+      "text": ""
+    },
+    {
+      "t": 365.199,
+      "text": "working um at um Sony and but also uh"
+    },
+    {
+      "t": 369.35,
+      "text": ""
+    },
+    {
+      "t": 369.36,
+      "text": "doing the uh animation facial course uh"
+    },
+    {
+      "t": 372.39,
+      "text": ""
+    },
+    {
+      "t": 372.4,
+      "text": "at Anom School."
+    },
+    {
+      "t": 374.39,
+      "text": ""
+    },
+    {
+      "t": 374.4,
+      "text": "Um so we jump into some a brief overview"
+    },
+    {
+      "t": 378.95,
+      "text": ""
+    },
+    {
+      "t": 378.96,
+      "text": "of very u different ways of rigging and"
+    },
+    {
+      "t": 381.909,
+      "text": ""
+    },
+    {
+      "t": 381.919,
+      "text": "this comes down to there's not uh a good"
+    },
+    {
+      "t": 385.029,
+      "text": ""
+    },
+    {
+      "t": 385.039,
+      "text": "or a bad way of rigging there's a facial"
+    },
+    {
+      "t": 387.27,
+      "text": ""
+    },
+    {
+      "t": 387.28,
+      "text": "rigging. It's really about the purpose"
+    },
+    {
+      "t": 389.35,
+      "text": ""
+    },
+    {
+      "t": 389.36,
+      "text": "of what do we try to achieve."
+    },
+    {
+      "t": 392.469,
+      "text": ""
+    },
+    {
+      "t": 392.479,
+      "text": "Whereas for uh the the movie Wing It"
+    },
+    {
+      "t": 395.35,
+      "text": ""
+    },
+    {
+      "t": 395.36,
+      "text": "where the where you see the dog, it was"
+    },
+    {
+      "t": 397.909,
+      "text": ""
+    },
+    {
+      "t": 397.919,
+      "text": "a very curve oriented uh workflow which"
+    },
+    {
+      "t": 400.87,
+      "text": ""
+    },
+    {
+      "t": 400.88,
+      "text": "which um um yeah really serve a"
+    },
+    {
+      "t": 404.23,
+      "text": ""
+    },
+    {
+      "t": 404.24,
+      "text": "different purpose than if you work with"
+    },
+    {
+      "t": 406.309,
+      "text": ""
+    },
+    {
+      "t": 406.319,
+      "text": "for example very realistic characters"
+    },
+    {
+      "t": 409.189,
+      "text": ""
+    },
+    {
+      "t": 409.199,
+      "text": "where u shape keys might be more heavy"
+    },
+    {
+      "t": 413.51,
+      "text": ""
+    },
+    {
+      "t": 413.52,
+      "text": "um a heavy part of the workflow. Um so"
+    },
+    {
+      "t": 419.83,
+      "text": ""
+    },
+    {
+      "t": 419.84,
+      "text": "for me it was uh during this period I I"
+    },
+    {
+      "t": 424.07,
+      "text": ""
+    },
+    {
+      "t": 424.08,
+      "text": "I"
+    },
+    {
+      "t": 425.749,
+      "text": ""
+    },
+    {
+      "t": 425.759,
+      "text": "felt like I wanted to implement a"
+    },
+    {
+      "t": 427.51,
+      "text": ""
+    },
+    {
+      "t": 427.52,
+      "text": "workflow where uh shape keys um were the"
+    },
+    {
+      "t": 431.27,
+      "text": ""
+    },
+    {
+      "t": 431.28,
+      "text": "basis of the facial rig since I've been"
+    },
+    {
+      "t": 434.629,
+      "text": ""
+    },
+    {
+      "t": 434.639,
+      "text": "um uh involved in some facial rigging"
+    },
+    {
+      "t": 437.99,
+      "text": ""
+    },
+    {
+      "t": 438.0,
+      "text": "courses where shape keys were um a big"
+    },
+    {
+      "t": 441.909,
+      "text": ""
+    },
+    {
+      "t": 441.919,
+      "text": "part of uh the the rigging process"
+    },
+    {
+      "t": 446.15,
+      "text": ""
+    },
+    {
+      "t": 446.16,
+      "text": "and ma mainly because shape keys uh were"
+    },
+    {
+      "t": 449.27,
+      "text": ""
+    },
+    {
+      "t": 449.28,
+      "text": "very suitable for art direction in big"
+    },
+    {
+      "t": 451.99,
+      "text": ""
+    },
+    {
+      "t": 452.0,
+      "text": "studios."
+    },
+    {
+      "t": 453.589,
+      "text": ""
+    },
+    {
+      "t": 453.599,
+      "text": "Um so"
+    },
+    {
+      "t": 456.15,
+      "text": ""
+    },
+    {
+      "t": 456.16,
+      "text": "there I was I became a little bit of an"
+    },
+    {
+      "t": 458.79,
+      "text": ""
+    },
+    {
+      "t": 458.8,
+      "text": "activist for shape keys and I made this"
+    },
+    {
+      "t": 461.67,
+      "text": ""
+    },
+    {
+      "t": 461.68,
+      "text": "whole diagram or like uh where uh I"
+    },
+    {
+      "t": 465.749,
+      "text": ""
+    },
+    {
+      "t": 465.759,
+      "text": "pointed out which shape keys I and how I"
+    },
+    {
+      "t": 468.55,
+      "text": ""
+    },
+    {
+      "t": 468.56,
+      "text": "wanted to make the facial rig. But I"
+    },
+    {
+      "t": 472.23,
+      "text": ""
+    },
+    {
+      "t": 472.24,
+      "text": "soon found out that using only shape"
+    },
+    {
+      "t": 475.35,
+      "text": ""
+    },
+    {
+      "t": 475.36,
+      "text": "keys, it comes with its limitations. And"
+    },
+    {
+      "t": 479.189,
+      "text": ""
+    },
+    {
+      "t": 479.199,
+      "text": "um talking to"
+    },
+    {
+      "t": 481.51,
+      "text": ""
+    },
+    {
+      "t": 481.52,
+      "text": "um a bunch of riggers, modelers in the"
+    },
+    {
+      "t": 484.79,
+      "text": ""
+    },
+    {
+      "t": 484.8,
+      "text": "industry, I noticed that there there is"
+    },
+    {
+      "t": 487.909,
+      "text": ""
+    },
+    {
+      "t": 487.919,
+      "text": "uh there's never a a facial rig that"
+    },
+    {
+      "t": 491.35,
+      "text": ""
+    },
+    {
+      "t": 491.36,
+      "text": "only uses one type of um rigging. And"
+    },
+    {
+      "t": 496.629,
+      "text": ""
+    },
+    {
+      "t": 496.639,
+      "text": "where shape keys are part of the system,"
+    },
+    {
+      "t": 499.589,
+      "text": ""
+    },
+    {
+      "t": 499.599,
+      "text": "it's usually a hybrid system where uh"
+    },
+    {
+      "t": 503.189,
+      "text": ""
+    },
+    {
+      "t": 503.199,
+      "text": "both curves um joint deformers and shape"
+    },
+    {
+      "t": 506.629,
+      "text": ""
+    },
+    {
+      "t": 506.639,
+      "text": "keys are combined."
+    },
+    {
+      "t": 509.99,
+      "text": ""
+    },
+    {
+      "t": 510.0,
+      "text": "Um, so I had to pedal back a little bit"
+    },
+    {
+      "t": 513.029,
+      "text": ""
+    },
+    {
+      "t": 513.039,
+      "text": "and uh wanted to um uh implement this"
+    },
+    {
+      "t": 517.509,
+      "text": ""
+    },
+    {
+      "t": 517.519,
+      "text": "into this new character where um both"
+    },
+    {
+      "t": 522.949,
+      "text": ""
+    },
+    {
+      "t": 522.959,
+      "text": "uh shape keys but also um bone deformers"
+    },
+    {
+      "t": 526.71,
+      "text": ""
+    },
+    {
+      "t": 526.72,
+      "text": "and additional uh other deformers were"
+    },
+    {
+      "t": 529.509,
+      "text": ""
+    },
+    {
+      "t": 529.519,
+      "text": "were implemented."
+    },
+    {
+      "t": 531.35,
+      "text": ""
+    },
+    {
+      "t": 531.36,
+      "text": "So I'm going to show you a quick video"
+    },
+    {
+      "t": 533.99,
+      "text": ""
+    },
+    {
+      "t": 534.0,
+      "text": "of uh the process showing the design"
+    },
+    {
+      "t": 537.91,
+      "text": ""
+    },
+    {
+      "t": 537.92,
+      "text": "process of storm where the concept and"
+    },
+    {
+      "t": 540.63,
+      "text": ""
+    },
+    {
+      "t": 540.64,
+      "text": "design is done by Viven Lowski, modeling"
+    },
+    {
+      "t": 544.07,
+      "text": ""
+    },
+    {
+      "t": 544.08,
+      "text": "by Julian Casper, shading by Simon"
+    },
+    {
+      "t": 546.79,
+      "text": ""
+    },
+    {
+      "t": 546.8,
+      "text": "Thomas and a body rigging actually done"
+    },
+    {
+      "t": 548.63,
+      "text": ""
+    },
+    {
+      "t": 548.64,
+      "text": "by Demiter Zadic. Um"
+    },
+    {
+      "t": 553.59,
+      "text": ""
+    },
+    {
+      "t": 553.6,
+      "text": "so without"
+    },
+    {
+      "t": 558.07,
+      "text": ""
+    },
+    {
+      "t": 558.08,
+      "text": "Oh, we don't have audio."
+    },
+    {
+      "t": 561.509,
+      "text": ""
+    },
+    {
+      "t": 561.519,
+      "text": "Hold on."
+    },
+    {
+      "t": 565.59,
+      "text": ""
+    },
+    {
+      "t": 565.6,
+      "text": "This is only"
+    },
+    {
+      "t": 576.63,
+      "text": ""
+    },
+    {
+      "t": 576.64,
+      "text": "I got to sing it yet."
+    },
+    {
+      "t": 579.59,
+      "text": ""
+    },
+    {
+      "t": 579.6,
+      "text": "Nope."
+    },
+    {
+      "t": 581.43,
+      "text": ""
+    },
+    {
+      "t": 581.44,
+      "text": "That's a little sad. Well, there's very"
+    },
+    {
+      "t": 584.23,
+      "text": ""
+    },
+    {
+      "t": 584.24,
+      "text": "cool music underneath it. Okay."
+    },
+    {
+      "t": 589.43,
+      "text": ""
+    },
+    {
+      "t": 589.44,
+      "text": "Um, I'll talk a bit over it. The concept"
+    },
+    {
+      "t": 592.87,
+      "text": ""
+    },
+    {
+      "t": 592.88,
+      "text": "sculpting and then ultimately the"
+    },
+    {
+      "t": 596.23,
+      "text": ""
+    },
+    {
+      "t": 596.24,
+      "text": "character"
+    },
+    {
+      "t": 612.23,
+      "text": ""
+    },
+    {
+      "t": 612.24,
+      "text": "Anyway,"
+    },
+    {
+      "t": 645.829,
+      "text": ""
+    },
+    {
+      "t": 645.839,
+      "text": "I went fully out of it."
+    },
+    {
+      "t": 652.71,
+      "text": ""
+    },
+    {
+      "t": 652.72,
+      "text": "All right."
+    },
+    {
+      "t": 657.99,
+      "text": ""
+    },
+    {
+      "t": 658.0,
+      "text": "So,"
+    },
+    {
+      "t": 659.59,
+      "text": ""
+    },
+    {
+      "t": 659.6,
+      "text": "um, yep. Storm um is currently almost"
+    },
+    {
+      "t": 664.47,
+      "text": ""
+    },
+    {
+      "t": 664.48,
+      "text": "done. Uh, still work in progress. Um and"
+    },
+    {
+      "t": 669.19,
+      "text": ""
+    },
+    {
+      "t": 669.2,
+      "text": "it was main it main purpose was to"
+    },
+    {
+      "t": 673.91,
+      "text": ""
+    },
+    {
+      "t": 673.92,
+      "text": "be a proof of concept where uh uh these"
+    },
+    {
+      "t": 677.67,
+      "text": ""
+    },
+    {
+      "t": 677.68,
+      "text": "rigging methods of heavily based on"
+    },
+    {
+      "t": 680.63,
+      "text": ""
+    },
+    {
+      "t": 680.64,
+      "text": "shape keys"
+    },
+    {
+      "t": 682.949,
+      "text": ""
+    },
+    {
+      "t": 682.959,
+      "text": "uh were were implemented and see how"
+    },
+    {
+      "t": 684.949,
+      "text": ""
+    },
+    {
+      "t": 684.959,
+      "text": "that works within the Blender pipeline"
+    },
+    {
+      "t": 688.069,
+      "text": ""
+    },
+    {
+      "t": 688.079,
+      "text": "and some additional tool development um"
+    },
+    {
+      "t": 691.35,
+      "text": ""
+    },
+    {
+      "t": 691.36,
+      "text": "uh happened from the developers where um"
+    },
+    {
+      "t": 695.59,
+      "text": ""
+    },
+    {
+      "t": 695.6,
+      "text": "yeah uh shape key management ment shape"
+    },
+    {
+      "t": 698.31,
+      "text": ""
+    },
+    {
+      "t": 698.32,
+      "text": "key operators were added to um to"
+    },
+    {
+      "t": 701.59,
+      "text": ""
+    },
+    {
+      "t": 701.6,
+      "text": "accommodate the workflow and for me it"
+    },
+    {
+      "t": 704.23,
+      "text": ""
+    },
+    {
+      "t": 704.24,
+      "text": "was an extra excuse to uh learn about"
+    },
+    {
+      "t": 706.87,
+      "text": ""
+    },
+    {
+      "t": 706.88,
+      "text": "facial rigging. Um now storm's facial"
+    },
+    {
+      "t": 711.35,
+      "text": ""
+    },
+    {
+      "t": 711.36,
+      "text": "rig setup um I wanted to hit a few"
+    },
+    {
+      "t": 714.15,
+      "text": ""
+    },
+    {
+      "t": 714.16,
+      "text": "targets and a few um"
+    },
+    {
+      "t": 717.67,
+      "text": ""
+    },
+    {
+      "t": 717.68,
+      "text": "um properties where uh it consists of"
+    },
+    {
+      "t": 721.269,
+      "text": ""
+    },
+    {
+      "t": 721.279,
+      "text": "hybrid of bone bones uh ribbon guides"
+    },
+    {
+      "t": 724.949,
+      "text": ""
+    },
+    {
+      "t": 724.959,
+      "text": "and we'll jump into each feature"
+    },
+    {
+      "t": 727.67,
+      "text": ""
+    },
+    {
+      "t": 727.68,
+      "text": "separately and shape keys. Uh, I wanted"
+    },
+    {
+      "t": 732.55,
+      "text": ""
+    },
+    {
+      "t": 732.56,
+      "text": "like the overarching perspective here is"
+    },
+    {
+      "t": 735.11,
+      "text": ""
+    },
+    {
+      "t": 735.12,
+      "text": "I wanted to make this rig from a"
+    },
+    {
+      "t": 737.269,
+      "text": ""
+    },
+    {
+      "t": 737.279,
+      "text": "animator's perspective. I want it to be"
+    },
+    {
+      "t": 739.59,
+      "text": ""
+    },
+    {
+      "t": 739.6,
+      "text": "quick and intuitive to pose, especially"
+    },
+    {
+      "t": 742.15,
+      "text": ""
+    },
+    {
+      "t": 742.16,
+      "text": "for stylized character animation."
+    },
+    {
+      "t": 745.11,
+      "text": ""
+    },
+    {
+      "t": 745.12,
+      "text": "Um, design and staying on model is very"
+    },
+    {
+      "t": 748.949,
+      "text": ""
+    },
+    {
+      "t": 748.959,
+      "text": "important and the the less time I have"
+    },
+    {
+      "t": 751.59,
+      "text": ""
+    },
+    {
+      "t": 751.6,
+      "text": "to spend on tweaking a pose, I can spend"
+    },
+    {
+      "t": 754.71,
+      "text": ""
+    },
+    {
+      "t": 754.72,
+      "text": "way more time actually thinking about"
+    },
+    {
+      "t": 756.629,
+      "text": ""
+    },
+    {
+      "t": 756.639,
+      "text": "motion and thinking about the"
+    },
+    {
+      "t": 757.99,
+      "text": ""
+    },
+    {
+      "t": 758.0,
+      "text": "performance itself."
+    },
+    {
+      "t": 759.99,
+      "text": ""
+    },
+    {
+      "t": 760.0,
+      "text": "Um, but next to that also have the"
+    },
+    {
+      "t": 762.629,
+      "text": ""
+    },
+    {
+      "t": 762.639,
+      "text": "detailed controls for uh polishing."
+    },
+    {
+      "t": 766.71,
+      "text": ""
+    },
+    {
+      "t": 766.72,
+      "text": "Um"
+    },
+    {
+      "t": 768.31,
+      "text": ""
+    },
+    {
+      "t": 768.32,
+      "text": "ultimately this is not the case right"
+    },
+    {
+      "t": 770.15,
+      "text": ""
+    },
+    {
+      "t": 770.16,
+      "text": "now. It's a very custommade rig but the"
+    },
+    {
+      "t": 773.43,
+      "text": ""
+    },
+    {
+      "t": 773.44,
+      "text": "setup should be partially generatable"
+    },
+    {
+      "t": 775.269,
+      "text": ""
+    },
+    {
+      "t": 775.279,
+      "text": "and scalable for um bigger productions"
+    },
+    {
+      "t": 779.67,
+      "text": ""
+    },
+    {
+      "t": 779.68,
+      "text": "uh performance efficient being real time"
+    },
+    {
+      "t": 783.35,
+      "text": ""
+    },
+    {
+      "t": 783.36,
+      "text": "um and fun to animate um"
+    },
+    {
+      "t": 787.43,
+      "text": ""
+    },
+    {
+      "t": 787.44,
+      "text": "so"
+    },
+    {
+      "t": 790.87,
+      "text": ""
+    },
+    {
+      "t": 790.88,
+      "text": "let's talk a little bit about tools and"
+    },
+    {
+      "t": 792.949,
+      "text": ""
+    },
+    {
+      "t": 792.959,
+      "text": "workflow."
+    },
+    {
+      "t": 795.509,
+      "text": ""
+    },
+    {
+      "t": 795.519,
+      "text": "Um, Kiss. Oh, yeah. I've wrote that"
+    },
+    {
+      "t": 798.31,
+      "text": ""
+    },
+    {
+      "t": 798.32,
+      "text": "down. I had to Kiss. Not the band. It's"
+    },
+    {
+      "t": 802.47,
+      "text": ""
+    },
+    {
+      "t": 802.48,
+      "text": "really about keep it simple, stupid. Uh,"
+    },
+    {
+      "t": 805.35,
+      "text": ""
+    },
+    {
+      "t": 805.36,
+      "text": "try to be straightforward with solutions"
+    },
+    {
+      "t": 808.23,
+      "text": ""
+    },
+    {
+      "t": 808.24,
+      "text": "and um there is a little bit of uh"
+    },
+    {
+      "t": 811.67,
+      "text": ""
+    },
+    {
+      "t": 811.68,
+      "text": "geometry nodes involved, but it's very"
+    },
+    {
+      "t": 813.43,
+      "text": ""
+    },
+    {
+      "t": 813.44,
+      "text": "minimal. also because my lack of"
+    },
+    {
+      "t": 815.75,
+      "text": ""
+    },
+    {
+      "t": 815.76,
+      "text": "geometry nodes but also the fluctuation"
+    },
+    {
+      "t": 818.23,
+      "text": ""
+    },
+    {
+      "t": 818.24,
+      "text": "of the development of geometry nodes. I"
+    },
+    {
+      "t": 820.15,
+      "text": ""
+    },
+    {
+      "t": 820.16,
+      "text": "want to be um yeah quite"
+    },
+    {
+      "t": 824.069,
+      "text": ""
+    },
+    {
+      "t": 824.079,
+      "text": "straightforward. Um one add-on that I"
+    },
+    {
+      "t": 827.91,
+      "text": ""
+    },
+    {
+      "t": 827.92,
+      "text": "use heavily which I'm very happy and"
+    },
+    {
+      "t": 830.389,
+      "text": ""
+    },
+    {
+      "t": 830.399,
+      "text": "excited to show you guys is the post"
+    },
+    {
+      "t": 833.11,
+      "text": ""
+    },
+    {
+      "t": 833.12,
+      "text": "shape keys add-on uh made by Demiter."
+    },
+    {
+      "t": 836.389,
+      "text": ""
+    },
+    {
+      "t": 836.399,
+      "text": "Um,"
+    },
+    {
+      "t": 837.91,
+      "text": ""
+    },
+    {
+      "t": 837.92,
+      "text": "this is an add-on where um you um start"
+    },
+    {
+      "t": 842.949,
+      "text": ""
+    },
+    {
+      "t": 842.959,
+      "text": "with uh making an action. I I can show"
+    },
+    {
+      "t": 844.87,
+      "text": ""
+    },
+    {
+      "t": 844.88,
+      "text": "you in a bit. Let me not talk about it."
+    },
+    {
+      "t": 847.67,
+      "text": ""
+    },
+    {
+      "t": 847.68,
+      "text": "Um the easy weights add-on also made by"
+    },
+    {
+      "t": 849.75,
+      "text": ""
+    },
+    {
+      "t": 849.76,
+      "text": "Dameter. Thank you, Derer. You're"
+    },
+    {
+      "t": 851.509,
+      "text": ""
+    },
+    {
+      "t": 851.519,
+      "text": "amazing."
+    },
+    {
+      "t": 852.949,
+      "text": ""
+    },
+    {
+      "t": 852.959,
+      "text": "um just a quality of life improvements"
+    },
+    {
+      "t": 855.67,
+      "text": ""
+    },
+    {
+      "t": 855.68,
+      "text": "on uh weight painting and then some"
+    },
+    {
+      "t": 858.949,
+      "text": ""
+    },
+    {
+      "t": 858.959,
+      "text": "geometry notes uh for automatic uh life"
+    },
+    {
+      "t": 863.03,
+      "text": ""
+    },
+    {
+      "t": 863.04,
+      "text": "linking shape keys uh for the brows and"
+    },
+    {
+      "t": 865.269,
+      "text": ""
+    },
+    {
+      "t": 865.279,
+      "text": "the cheeks. And then on top of that, I"
+    },
+    {
+      "t": 867.91,
+      "text": ""
+    },
+    {
+      "t": 867.92,
+      "text": "did a bit of sketchy Python scripting uh"
+    },
+    {
+      "t": 870.71,
+      "text": ""
+    },
+    {
+      "t": 870.72,
+      "text": "just to automate some parts of the"
+    },
+    {
+      "t": 873.59,
+      "text": ""
+    },
+    {
+      "t": 873.6,
+      "text": "updating um that actually developers"
+    },
+    {
+      "t": 877.189,
+      "text": ""
+    },
+    {
+      "t": 877.199,
+      "text": "took over and uh properly implemented as"
+    },
+    {
+      "t": 880.47,
+      "text": ""
+    },
+    {
+      "t": 880.48,
+      "text": "operators for the shape key um um yeah"
+    },
+    {
+      "t": 884.79,
+      "text": ""
+    },
+    {
+      "t": 884.8,
+      "text": "module."
+    },
+    {
+      "t": 887.11,
+      "text": ""
+    },
+    {
+      "t": 887.12,
+      "text": "Okay. So here is a video where I briefly"
+    },
+    {
+      "t": 889.59,
+      "text": ""
+    },
+    {
+      "t": 889.6,
+      "text": "want to show the post shape keys add-on"
+    },
+    {
+      "t": 891.43,
+      "text": ""
+    },
+    {
+      "t": 891.44,
+      "text": "which is a big part and a big uh help"
+    },
+    {
+      "t": 895.189,
+      "text": ""
+    },
+    {
+      "t": 895.199,
+      "text": "for um creating additional uh corrective"
+    },
+    {
+      "t": 899.269,
+      "text": ""
+    },
+    {
+      "t": 899.279,
+      "text": "shapes. So here what you see is I'm it's"
+    },
+    {
+      "t": 902.949,
+      "text": ""
+    },
+    {
+      "t": 902.959,
+      "text": "going a little bit fast one sec."
+    },
+    {
+      "t": 906.87,
+      "text": ""
+    },
+    {
+      "t": 906.88,
+      "text": "I created a new action where the"
+    },
+    {
+      "t": 909.03,
+      "text": ""
+    },
+    {
+      "t": 909.04,
+      "text": "eyebrows are moving down"
+    },
+    {
+      "t": 911.67,
+      "text": ""
+    },
+    {
+      "t": 911.68,
+      "text": "and"
+    },
+    {
+      "t": 913.189,
+      "text": ""
+    },
+    {
+      "t": 913.199,
+      "text": "naming the action I you see here on the"
+    },
+    {
+      "t": 915.91,
+      "text": ""
+    },
+    {
+      "t": 915.92,
+      "text": "right side. Let me actually Oh, that's"
+    },
+    {
+      "t": 918.23,
+      "text": ""
+    },
+    {
+      "t": 918.24,
+      "text": "not great."
+    },
+    {
+      "t": 921.03,
+      "text": ""
+    },
+    {
+      "t": 921.04,
+      "text": "One sec."
+    },
+    {
+      "t": 927.11,
+      "text": ""
+    },
+    {
+      "t": 927.12,
+      "text": "Here we go."
+    },
+    {
+      "t": 929.189,
+      "text": ""
+    },
+    {
+      "t": 929.199,
+      "text": "So, on the right side,"
+    },
+    {
+      "t": 932.79,
+      "text": ""
+    },
+    {
+      "t": 932.8,
+      "text": "yep, that's the action. Create the"
+    },
+    {
+      "t": 934.949,
+      "text": ""
+    },
+    {
+      "t": 934.959,
+      "text": "action. And both of those main eyebrow"
+    },
+    {
+      "t": 938.15,
+      "text": ""
+    },
+    {
+      "t": 938.16,
+      "text": "uh shape uh widgets have keys. And on"
+    },
+    {
+      "t": 941.43,
+      "text": ""
+    },
+    {
+      "t": 941.44,
+      "text": "the right side, next to shape keys,"
+    },
+    {
+      "t": 942.87,
+      "text": ""
+    },
+    {
+      "t": 942.88,
+      "text": "there are post shape keys. and creating"
+    },
+    {
+      "t": 945.75,
+      "text": ""
+    },
+    {
+      "t": 945.76,
+      "text": "a new post shape key"
+    },
+    {
+      "t": 948.79,
+      "text": ""
+    },
+    {
+      "t": 948.8,
+      "text": "like that. You will assign the action"
+    },
+    {
+      "t": 952.31,
+      "text": ""
+    },
+    {
+      "t": 952.32,
+      "text": "and it will automatically detect uh the"
+    },
+    {
+      "t": 955.189,
+      "text": ""
+    },
+    {
+      "t": 955.199,
+      "text": "right um action and sending a pose. It"
+    },
+    {
+      "t": 959.67,
+      "text": ""
+    },
+    {
+      "t": 959.68,
+      "text": "already is on the right frame and while"
+    },
+    {
+      "t": 962.31,
+      "text": ""
+    },
+    {
+      "t": 962.32,
+      "text": "overriding the mesh it will create a"
+    },
+    {
+      "t": 964.15,
+      "text": ""
+    },
+    {
+      "t": 964.16,
+      "text": "duplicate of the mesh uh in its current"
+    },
+    {
+      "t": 967.269,
+      "text": ""
+    },
+    {
+      "t": 967.279,
+      "text": "pose and there you can add your"
+    },
+    {
+      "t": 969.91,
+      "text": ""
+    },
+    {
+      "t": 969.92,
+      "text": "adjustments um your correctives. Again,"
+    },
+    {
+      "t": 973.35,
+      "text": ""
+    },
+    {
+      "t": 973.36,
+      "text": "this corrective is only to demonstrate."
+    },
+    {
+      "t": 976.069,
+      "text": ""
+    },
+    {
+      "t": 976.079,
+      "text": "It's a not a very elegant shape. But"
+    },
+    {
+      "t": 979.67,
+      "text": ""
+    },
+    {
+      "t": 979.68,
+      "text": "with those adjustments, I can go back"
+    },
+    {
+      "t": 981.749,
+      "text": ""
+    },
+    {
+      "t": 981.759,
+      "text": "into the post shape key and add new"
+    },
+    {
+      "t": 985.189,
+      "text": ""
+    },
+    {
+      "t": 985.199,
+      "text": "target shape keys. And this is where the"
+    },
+    {
+      "t": 987.35,
+      "text": ""
+    },
+    {
+      "t": 987.36,
+      "text": "actual shape keys uh native to Blender"
+    },
+    {
+      "t": 990.55,
+      "text": ""
+    },
+    {
+      "t": 990.56,
+      "text": "will be um created. I only need to make"
+    },
+    {
+      "t": 994.949,
+      "text": ""
+    },
+    {
+      "t": 994.959,
+      "text": "one shape key. and being able to use uh"
+    },
+    {
+      "t": 997.99,
+      "text": ""
+    },
+    {
+      "t": 998.0,
+      "text": "the right side and the left side on the"
+    },
+    {
+      "t": 1000.389,
+      "text": ""
+    },
+    {
+      "t": 1000.399,
+      "text": "face. It needs to u normalize the the"
+    },
+    {
+      "t": 1004.389,
+      "text": ""
+    },
+    {
+      "t": 1004.399,
+      "text": "actual shapes and then it will be added"
+    },
+    {
+      "t": 1007.91,
+      "text": ""
+    },
+    {
+      "t": 1007.92,
+      "text": "uh as a uh as two separate shape keys."
+    },
+    {
+      "t": 1011.509,
+      "text": ""
+    },
+    {
+      "t": 1011.519,
+      "text": "Now this is I'm skipping over it a"
+    },
+    {
+      "t": 1013.829,
+      "text": ""
+    },
+    {
+      "t": 1013.839,
+      "text": "little bit fast."
+    },
+    {
+      "t": 1015.59,
+      "text": ""
+    },
+    {
+      "t": 1015.6,
+      "text": "Um what you see here which is I find"
+    },
+    {
+      "t": 1019.749,
+      "text": ""
+    },
+    {
+      "t": 1019.759,
+      "text": "super helpful is those little arrows are"
+    },
+    {
+      "t": 1023.03,
+      "text": ""
+    },
+    {
+      "t": 1023.04,
+      "text": "actually auto initializing drivers. So"
+    },
+    {
+      "t": 1026.23,
+      "text": ""
+    },
+    {
+      "t": 1026.24,
+      "text": "it takes a look at the action that"
+    },
+    {
+      "t": 1029.029,
+      "text": ""
+    },
+    {
+      "t": 1029.039,
+      "text": "target shape uh the target pose and"
+    },
+    {
+      "t": 1033.27,
+      "text": ""
+    },
+    {
+      "t": 1033.28,
+      "text": "automatically assigns uh a driver to it"
+    },
+    {
+      "t": 1036.949,
+      "text": ""
+    },
+    {
+      "t": 1036.959,
+      "text": "and that um also respects the left side"
+    },
+    {
+      "t": 1041.029,
+      "text": ""
+    },
+    {
+      "t": 1041.039,
+      "text": "and the right side with uh the proper uh"
+    },
+    {
+      "t": 1044.23,
+      "text": ""
+    },
+    {
+      "t": 1044.24,
+      "text": "suffixes."
+    },
+    {
+      "t": 1045.909,
+      "text": ""
+    },
+    {
+      "t": 1045.919,
+      "text": "So you can see here it will detect it's"
+    },
+    {
+      "t": 1049.11,
+      "text": ""
+    },
+    {
+      "t": 1049.12,
+      "text": "uh the the position of those controls"
+    },
+    {
+      "t": 1052.31,
+      "text": ""
+    },
+    {
+      "t": 1052.32,
+      "text": "and now when moving up and down um the"
+    },
+    {
+      "t": 1056.39,
+      "text": ""
+    },
+    {
+      "t": 1056.4,
+      "text": "corrective is been activated by uh the"
+    },
+    {
+      "t": 1060.15,
+      "text": ""
+    },
+    {
+      "t": 1060.16,
+      "text": "actual um yeah the post shape keys."
+    },
+    {
+      "t": 1064.789,
+      "text": ""
+    },
+    {
+      "t": 1064.799,
+      "text": "So talking about the mouth"
+    },
+    {
+      "t": 1068.71,
+      "text": ""
+    },
+    {
+      "t": 1068.72,
+      "text": "uh the mouth consists of deformed bones"
+    },
+    {
+      "t": 1071.11,
+      "text": ""
+    },
+    {
+      "t": 1071.12,
+      "text": "as a base like the jaw. Um, it uses a"
+    },
+    {
+      "t": 1074.95,
+      "text": ""
+    },
+    {
+      "t": 1074.96,
+      "text": "lip ribbon guide. And this is where I"
+    },
+    {
+      "t": 1077.909,
+      "text": ""
+    },
+    {
+      "t": 1077.919,
+      "text": "initially wanted it to be fully shaped"
+    },
+    {
+      "t": 1079.909,
+      "text": ""
+    },
+    {
+      "t": 1079.919,
+      "text": "keys, but I I found it to lacking it"
+    },
+    {
+      "t": 1084.87,
+      "text": ""
+    },
+    {
+      "t": 1084.88,
+      "text": "lacked a lot of um um yeah, like"
+    },
+    {
+      "t": 1088.71,
+      "text": ""
+    },
+    {
+      "t": 1088.72,
+      "text": "flexibility basically. Um, and with the"
+    },
+    {
+      "t": 1092.31,
+      "text": ""
+    },
+    {
+      "t": 1092.32,
+      "text": "lip ribbon guide, I was able to make a a"
+    },
+    {
+      "t": 1095.35,
+      "text": ""
+    },
+    {
+      "t": 1095.36,
+      "text": "lip zipper. And on top of the lip ribbon"
+    },
+    {
+      "t": 1098.63,
+      "text": ""
+    },
+    {
+      "t": 1098.64,
+      "text": "guide, the post space deformers that"
+    },
+    {
+      "t": 1101.83,
+      "text": ""
+    },
+    {
+      "t": 1101.84,
+      "text": "were created with the um uh the post"
+    },
+    {
+      "t": 1105.35,
+      "text": ""
+    },
+    {
+      "t": 1105.36,
+      "text": "shape key add-on and additionally some"
+    },
+    {
+      "t": 1108.87,
+      "text": ""
+    },
+    {
+      "t": 1108.88,
+      "text": "mouth squash as well. Teeth and tongue"
+    },
+    {
+      "t": 1112.07,
+      "text": ""
+    },
+    {
+      "t": 1112.08,
+      "text": "controls. Those are pretty"
+    },
+    {
+      "t": 1113.83,
+      "text": ""
+    },
+    {
+      "t": 1113.84,
+      "text": "straightforward."
+    },
+    {
+      "t": 1115.43,
+      "text": ""
+    },
+    {
+      "t": 1115.44,
+      "text": "Um before going into the mouth, I wanted"
+    },
+    {
+      "t": 1117.75,
+      "text": ""
+    },
+    {
+      "t": 1117.76,
+      "text": "to give a little bit of a principle"
+    },
+    {
+      "t": 1121.909,
+      "text": ""
+    },
+    {
+      "t": 1121.919,
+      "text": "um theory about how to treat the the"
+    },
+    {
+      "t": 1125.43,
+      "text": ""
+    },
+    {
+      "t": 1125.44,
+      "text": "mouth or and also the eye where the"
+    },
+    {
+      "t": 1127.669,
+      "text": ""
+    },
+    {
+      "t": 1127.679,
+      "text": "weight distribution is using the three"
+    },
+    {
+      "t": 1129.75,
+      "text": ""
+    },
+    {
+      "t": 1129.76,
+      "text": "curve principle."
+    },
+    {
+      "t": 1132.31,
+      "text": ""
+    },
+    {
+      "t": 1132.32,
+      "text": "It's a football shape where the corners"
+    },
+    {
+      "t": 1136.549,
+      "text": ""
+    },
+    {
+      "t": 1136.559,
+      "text": "um are having a very sharp fall-off"
+    },
+    {
+      "t": 1139.43,
+      "text": ""
+    },
+    {
+      "t": 1139.44,
+      "text": "while um um the middle and the left and"
+    },
+    {
+      "t": 1143.029,
+      "text": ""
+    },
+    {
+      "t": 1143.039,
+      "text": "right side have their own falloff and"
+    },
+    {
+      "t": 1145.19,
+      "text": ""
+    },
+    {
+      "t": 1145.2,
+      "text": "they they overlap each other um in a"
+    },
+    {
+      "t": 1148.63,
+      "text": ""
+    },
+    {
+      "t": 1148.64,
+      "text": "linear way where you keep those corners"
+    },
+    {
+      "t": 1151.75,
+      "text": ""
+    },
+    {
+      "t": 1151.76,
+      "text": "very uh nice and and sharp. It allows us"
+    },
+    {
+      "t": 1155.19,
+      "text": ""
+    },
+    {
+      "t": 1155.2,
+      "text": "to uh maintain very clean shapes with"
+    },
+    {
+      "t": 1157.99,
+      "text": ""
+    },
+    {
+      "t": 1158.0,
+      "text": "only weight distribution. And this is a"
+    },
+    {
+      "t": 1160.87,
+      "text": ""
+    },
+    {
+      "t": 1160.88,
+      "text": "principle uh both applied to uh the"
+    },
+    {
+      "t": 1163.99,
+      "text": ""
+    },
+    {
+      "t": 1164.0,
+      "text": "mouth as well as the eyes and adding uh"
+    },
+    {
+      "t": 1168.71,
+      "text": ""
+    },
+    {
+      "t": 1168.72,
+      "text": "controls like that. You can already see"
+    },
+    {
+      "t": 1170.39,
+      "text": ""
+    },
+    {
+      "t": 1170.4,
+      "text": "a little bit on how that would work. Um"
+    },
+    {
+      "t": 1175.35,
+      "text": ""
+    },
+    {
+      "t": 1175.36,
+      "text": "so we'll dive into Blender right now"
+    },
+    {
+      "t": 1180.47,
+      "text": ""
+    },
+    {
+      "t": 1180.48,
+      "text": "taking a look at the character."
+    },
+    {
+      "t": 1185.99,
+      "text": ""
+    },
+    {
+      "t": 1186.0,
+      "text": "So the mouth rig itself"
+    },
+    {
+      "t": 1189.029,
+      "text": ""
+    },
+    {
+      "t": 1189.039,
+      "text": "as I'm opening the mouth here you can"
+    },
+    {
+      "t": 1192.23,
+      "text": ""
+    },
+    {
+      "t": 1192.24,
+      "text": "already see it it it keeps that uh that"
+    },
+    {
+      "t": 1195.11,
+      "text": ""
+    },
+    {
+      "t": 1195.12,
+      "text": "football shape and it allows us to to"
+    },
+    {
+      "t": 1197.99,
+      "text": ""
+    },
+    {
+      "t": 1198.0,
+      "text": "maintain very clean curves uh like that"
+    },
+    {
+      "t": 1201.99,
+      "text": ""
+    },
+    {
+      "t": 1202.0,
+      "text": "and um"
+    },
+    {
+      "t": 1205.83,
+      "text": ""
+    },
+    {
+      "t": 1205.84,
+      "text": "let me also"
+    },
+    {
+      "t": 1208.47,
+      "text": ""
+    },
+    {
+      "t": 1208.48,
+      "text": "there we go."
+    },
+    {
+      "t": 1211.59,
+      "text": ""
+    },
+    {
+      "t": 1211.6,
+      "text": "So here we see the ribbon guide"
+    },
+    {
+      "t": 1215.75,
+      "text": ""
+    },
+    {
+      "t": 1215.76,
+      "text": "and when I'm also turning on the bones"
+    },
+    {
+      "t": 1219.029,
+      "text": ""
+    },
+    {
+      "t": 1219.039,
+      "text": "here,"
+    },
+    {
+      "t": 1220.549,
+      "text": ""
+    },
+    {
+      "t": 1220.559,
+      "text": "this guide is it's a bit light but"
+    },
+    {
+      "t": 1227.11,
+      "text": ""
+    },
+    {
+      "t": 1227.12,
+      "text": "um is using that principle. So if I move"
+    },
+    {
+      "t": 1230.07,
+      "text": ""
+    },
+    {
+      "t": 1230.08,
+      "text": "this up and down, you will see that uh"
+    },
+    {
+      "t": 1232.789,
+      "text": ""
+    },
+    {
+      "t": 1232.799,
+      "text": "all those bones are pointing towards"
+    },
+    {
+      "t": 1234.789,
+      "text": ""
+    },
+    {
+      "t": 1234.799,
+      "text": "separate vertex groups that only consist"
+    },
+    {
+      "t": 1237.19,
+      "text": ""
+    },
+    {
+      "t": 1237.2,
+      "text": "of one uh vertex and the corners."
+    },
+    {
+      "t": 1241.59,
+      "text": ""
+    },
+    {
+      "t": 1241.6,
+      "text": "Similarly, and you see with the three"
+    },
+    {
+      "t": 1243.99,
+      "text": ""
+    },
+    {
+      "t": 1244.0,
+      "text": "curve principle, you get quite clean"
+    },
+    {
+      "t": 1246.71,
+      "text": ""
+    },
+    {
+      "t": 1246.72,
+      "text": "shapes right out of the gate. And um"
+    },
+    {
+      "t": 1250.23,
+      "text": ""
+    },
+    {
+      "t": 1250.24,
+      "text": "that is a base for how we set up the um"
+    },
+    {
+      "t": 1254.07,
+      "text": ""
+    },
+    {
+      "t": 1254.08,
+      "text": "the mouth. And um the weights are then"
+    },
+    {
+      "t": 1258.47,
+      "text": ""
+    },
+    {
+      "t": 1258.48,
+      "text": "redistributed over smaller bones where"
+    },
+    {
+      "t": 1260.95,
+      "text": ""
+    },
+    {
+      "t": 1260.96,
+      "text": "we can use more local bones up to"
+    },
+    {
+      "t": 1267.43,
+      "text": ""
+    },
+    {
+      "t": 1267.44,
+      "text": "actual per edge loop bones where uh we"
+    },
+    {
+      "t": 1270.789,
+      "text": ""
+    },
+    {
+      "t": 1270.799,
+      "text": "can uh use and these are actually not"
+    },
+    {
+      "t": 1275.029,
+      "text": ""
+    },
+    {
+      "t": 1275.039,
+      "text": "attached to the actual curve but these"
+    },
+    {
+      "t": 1277.35,
+      "text": ""
+    },
+    {
+      "t": 1277.36,
+      "text": "are directly uh moving the um the mesh"
+    },
+    {
+      "t": 1281.83,
+      "text": ""
+    },
+    {
+      "t": 1281.84,
+      "text": "itself. So right here. So from very"
+    },
+    {
+      "t": 1285.11,
+      "text": ""
+    },
+    {
+      "t": 1285.12,
+      "text": "global controls, you can move the uh the"
+    },
+    {
+      "t": 1288.789,
+      "text": ""
+    },
+    {
+      "t": 1288.799,
+      "text": "whole upper and lower lip and even have"
+    },
+    {
+      "t": 1291.19,
+      "text": ""
+    },
+    {
+      "t": 1291.2,
+      "text": "the ability to move the whole uh mouth"
+    },
+    {
+      "t": 1293.75,
+      "text": ""
+    },
+    {
+      "t": 1293.76,
+      "text": "the the lips around. You can uh scale"
+    },
+    {
+      "t": 1297.669,
+      "text": ""
+    },
+    {
+      "t": 1297.679,
+      "text": "down to local and to micro bones like"
+    },
+    {
+      "t": 1300.47,
+      "text": ""
+    },
+    {
+      "t": 1300.48,
+      "text": "that. Um"
+    },
+    {
+      "t": 1303.83,
+      "text": ""
+    },
+    {
+      "t": 1303.84,
+      "text": "and all of these are uh basically"
+    },
+    {
+      "t": 1306.789,
+      "text": ""
+    },
+    {
+      "t": 1306.799,
+      "text": "stretch two bones that are stretching to"
+    },
+    {
+      "t": 1309.19,
+      "text": ""
+    },
+    {
+      "t": 1309.2,
+      "text": "that ribbon guide that will be that is"
+    },
+    {
+      "t": 1311.669,
+      "text": ""
+    },
+    {
+      "t": 1311.679,
+      "text": "the the main um uh shape definer of the"
+    },
+    {
+      "t": 1315.909,
+      "text": ""
+    },
+    {
+      "t": 1315.919,
+      "text": "mouth. And additionally, if I move this"
+    },
+    {
+      "t": 1318.39,
+      "text": ""
+    },
+    {
+      "t": 1318.4,
+      "text": "counter uh corner down, you will see"
+    },
+    {
+      "t": 1321.27,
+      "text": ""
+    },
+    {
+      "t": 1321.28,
+      "text": "that it's creating"
+    },
+    {
+      "t": 1323.909,
+      "text": ""
+    },
+    {
+      "t": 1323.919,
+      "text": "uh deformations that are activated by"
+    },
+    {
+      "t": 1326.149,
+      "text": ""
+    },
+    {
+      "t": 1326.159,
+      "text": "those corrective shape keys. So moving"
+    },
+    {
+      "t": 1328.63,
+      "text": ""
+    },
+    {
+      "t": 1328.64,
+      "text": "in and out um will will create nice"
+    },
+    {
+      "t": 1332.47,
+      "text": ""
+    },
+    {
+      "t": 1332.48,
+      "text": "deformations and as an animator I don't"
+    },
+    {
+      "t": 1334.549,
+      "text": ""
+    },
+    {
+      "t": 1334.559,
+      "text": "need to worry about uh well most of the"
+    },
+    {
+      "t": 1337.669,
+      "text": ""
+    },
+    {
+      "t": 1337.679,
+      "text": "time they'll worry about the um the skin"
+    },
+    {
+      "t": 1341.43,
+      "text": ""
+    },
+    {
+      "t": 1341.44,
+      "text": "deformation. On top of that, there is"
+    },
+    {
+      "t": 1344.47,
+      "text": ""
+    },
+    {
+      "t": 1344.48,
+      "text": "the uh the lip zipper where we're able"
+    },
+    {
+      "t": 1348.549,
+      "text": ""
+    },
+    {
+      "t": 1348.559,
+      "text": "to um and it's it's a quite also a quite"
+    },
+    {
+      "t": 1351.83,
+      "text": ""
+    },
+    {
+      "t": 1351.84,
+      "text": "simple setup where it uses the um the"
+    },
+    {
+      "t": 1355.43,
+      "text": ""
+    },
+    {
+      "t": 1355.44,
+      "text": "upper vertex and the lower vertex of uh"
+    },
+    {
+      "t": 1358.149,
+      "text": ""
+    },
+    {
+      "t": 1358.159,
+      "text": "the ribbon and basically um blends"
+    },
+    {
+      "t": 1361.909,
+      "text": ""
+    },
+    {
+      "t": 1361.919,
+      "text": "between the um the original point"
+    },
+    {
+      "t": 1364.95,
+      "text": ""
+    },
+    {
+      "t": 1364.96,
+      "text": "towards the middle of the um of the"
+    },
+    {
+      "t": 1368.95,
+      "text": ""
+    },
+    {
+      "t": 1368.96,
+      "text": "mouth."
+    },
+    {
+      "t": 1370.95,
+      "text": ""
+    },
+    {
+      "t": 1370.96,
+      "text": "Um, just as a caveat, so this is not a"
+    },
+    {
+      "t": 1375.11,
+      "text": ""
+    },
+    {
+      "t": 1375.12,
+      "text": "um how to rig a character in 50 minutes."
+    },
+    {
+      "t": 1378.149,
+      "text": ""
+    },
+    {
+      "t": 1378.159,
+      "text": "It is really like uh briefly I'm trying"
+    },
+    {
+      "t": 1380.549,
+      "text": ""
+    },
+    {
+      "t": 1380.559,
+      "text": "to briefly point some of these features."
+    },
+    {
+      "t": 1383.11,
+      "text": ""
+    },
+    {
+      "t": 1383.12,
+      "text": "Um the plan is to make a full facial"
+    },
+    {
+      "t": 1385.83,
+      "text": ""
+    },
+    {
+      "t": 1385.84,
+      "text": "rigging course at studio on the"
+    },
+    {
+      "t": 1387.909,
+      "text": ""
+    },
+    {
+      "t": 1387.919,
+      "text": "studio.blender.org website."
+    },
+    {
+      "t": 1390.789,
+      "text": ""
+    },
+    {
+      "t": 1390.799,
+      "text": "But for now, yeah, this is just a brief"
+    },
+    {
+      "t": 1393.51,
+      "text": ""
+    },
+    {
+      "t": 1393.52,
+      "text": "overview on how this works. Um,"
+    },
+    {
+      "t": 1398.87,
+      "text": ""
+    },
+    {
+      "t": 1398.88,
+      "text": "so additionally, uh, to the mouth there"
+    },
+    {
+      "t": 1401.19,
+      "text": ""
+    },
+    {
+      "t": 1401.2,
+      "text": "are the the"
+    },
+    {
+      "t": 1405.51,
+      "text": ""
+    },
+    {
+      "t": 1405.52,
+      "text": "yep, there we go. So, let's pull these"
+    },
+    {
+      "t": 1409.35,
+      "text": ""
+    },
+    {
+      "t": 1409.36,
+      "text": "out. The teeth controls."
+    },
+    {
+      "t": 1412.789,
+      "text": ""
+    },
+    {
+      "t": 1412.799,
+      "text": "And they probably they should come with"
+    },
+    {
+      "t": 1416.149,
+      "text": ""
+    },
+    {
+      "t": 1416.159,
+      "text": "some additional"
+    },
+    {
+      "t": 1418.23,
+      "text": ""
+    },
+    {
+      "t": 1418.24,
+      "text": "bones that are not visible, but they"
+    },
+    {
+      "t": 1421.27,
+      "text": ""
+    },
+    {
+      "t": 1421.28,
+      "text": "come with a lattice deformer as well in"
+    },
+    {
+      "t": 1423.99,
+      "text": ""
+    },
+    {
+      "t": 1424.0,
+      "text": "order to uh manipulate and deform the"
+    },
+    {
+      "t": 1426.63,
+      "text": ""
+    },
+    {
+      "t": 1426.64,
+      "text": "teeth as well. Um"
+    },
+    {
+      "t": 1431.51,
+      "text": ""
+    },
+    {
+      "t": 1431.52,
+      "text": "so the base uh of of the mouth as I said"
+    },
+    {
+      "t": 1435.11,
+      "text": ""
+    },
+    {
+      "t": 1435.12,
+      "text": "is the ribbon guide and on top of that"
+    },
+    {
+      "t": 1438.07,
+      "text": ""
+    },
+    {
+      "t": 1438.08,
+      "text": "if I close the mouth here"
+    },
+    {
+      "t": 1442.07,
+      "text": ""
+    },
+    {
+      "t": 1442.08,
+      "text": "uh"
+    },
+    {
+      "t": 1448.07,
+      "text": ""
+    },
+    {
+      "t": 1448.08,
+      "text": "on top of that you will see uh those"
+    },
+    {
+      "t": 1450.789,
+      "text": ""
+    },
+    {
+      "t": 1450.799,
+      "text": "post shape key deforms at play where"
+    },
+    {
+      "t": 1453.029,
+      "text": ""
+    },
+    {
+      "t": 1453.039,
+      "text": "some volume retention has been baked in."
+    },
+    {
+      "t": 1456.47,
+      "text": ""
+    },
+    {
+      "t": 1456.48,
+      "text": "Uh and additionally"
+    },
+    {
+      "t": 1458.95,
+      "text": ""
+    },
+    {
+      "t": 1458.96,
+      "text": "some um some um flip roll has been"
+    },
+    {
+      "t": 1464.23,
+      "text": ""
+    },
+    {
+      "t": 1464.24,
+      "text": "implemented as well and that those are"
+    },
+    {
+      "t": 1467.029,
+      "text": ""
+    },
+    {
+      "t": 1467.039,
+      "text": "all additional shape keys on top of that"
+    },
+    {
+      "t": 1469.029,
+      "text": ""
+    },
+    {
+      "t": 1469.039,
+      "text": "main uh ribbon structure."
+    },
+    {
+      "t": 1474.07,
+      "text": ""
+    },
+    {
+      "t": 1474.08,
+      "text": "Okay, so let's talk about the eyes."
+    },
+    {
+      "t": 1477.83,
+      "text": ""
+    },
+    {
+      "t": 1477.84,
+      "text": "It's similar to the mouse setup. It uses"
+    },
+    {
+      "t": 1480.549,
+      "text": ""
+    },
+    {
+      "t": 1480.559,
+      "text": "that three uh curve principle. There's"
+    },
+    {
+      "t": 1483.59,
+      "text": ""
+    },
+    {
+      "t": 1483.6,
+      "text": "an autoblink feature uh that allows the"
+    },
+    {
+      "t": 1486.23,
+      "text": ""
+    },
+    {
+      "t": 1486.24,
+      "text": "animator to just with one um control"
+    },
+    {
+      "t": 1490.549,
+      "text": ""
+    },
+    {
+      "t": 1490.559,
+      "text": "using a blink and being able to control"
+    },
+    {
+      "t": 1493.029,
+      "text": ""
+    },
+    {
+      "t": 1493.039,
+      "text": "the blink height. Um there's some"
+    },
+    {
+      "t": 1496.789,
+      "text": ""
+    },
+    {
+      "t": 1496.799,
+      "text": "eyelids follow control highlight"
+    },
+    {
+      "t": 1499.029,
+      "text": ""
+    },
+    {
+      "t": 1499.039,
+      "text": "control. Okay. So"
+    },
+    {
+      "t": 1502.47,
+      "text": ""
+    },
+    {
+      "t": 1502.48,
+      "text": "switching to"
+    },
+    {
+      "t": 1505.35,
+      "text": ""
+    },
+    {
+      "t": 1505.36,
+      "text": "the eyes here. Okay."
+    },
+    {
+      "t": 1509.35,
+      "text": ""
+    },
+    {
+      "t": 1509.36,
+      "text": "So if I go into wireframe mode, you will"
+    },
+    {
+      "t": 1512.789,
+      "text": ""
+    },
+    {
+      "t": 1512.799,
+      "text": "see a similar setup as to um how how the"
+    },
+    {
+      "t": 1516.95,
+      "text": ""
+    },
+    {
+      "t": 1516.96,
+      "text": "uh mouth has been set up except that"
+    },
+    {
+      "t": 1519.75,
+      "text": ""
+    },
+    {
+      "t": 1519.76,
+      "text": "these bones are not a stretch to bone."
+    },
+    {
+      "t": 1523.029,
+      "text": ""
+    },
+    {
+      "t": 1523.039,
+      "text": "These bones are actually uh using a damp"
+    },
+    {
+      "t": 1526.23,
+      "text": ""
+    },
+    {
+      "t": 1526.24,
+      "text": "track constraint and that allows us to"
+    },
+    {
+      "t": 1528.95,
+      "text": ""
+    },
+    {
+      "t": 1528.96,
+      "text": "when I move this up and down that these"
+    },
+    {
+      "t": 1531.35,
+      "text": ""
+    },
+    {
+      "t": 1531.36,
+      "text": "bones are staying uh at the same length."
+    },
+    {
+      "t": 1534.71,
+      "text": ""
+    },
+    {
+      "t": 1534.72,
+      "text": "So, no matter where I move these bones,"
+    },
+    {
+      "t": 1537.11,
+      "text": ""
+    },
+    {
+      "t": 1537.12,
+      "text": "you can actually see the ribbon here"
+    },
+    {
+      "t": 1539.43,
+      "text": ""
+    },
+    {
+      "t": 1539.44,
+      "text": "that is stretching, but because of the"
+    },
+    {
+      "t": 1542.47,
+      "text": ""
+    },
+    {
+      "t": 1542.48,
+      "text": "bones having a um"
+    },
+    {
+      "t": 1545.83,
+      "text": ""
+    },
+    {
+      "t": 1545.84,
+      "text": "a static length, they won't uh move away"
+    },
+    {
+      "t": 1548.549,
+      "text": ""
+    },
+    {
+      "t": 1548.559,
+      "text": "from from the eye. Um, so there's the"
+    },
+    {
+      "t": 1551.99,
+      "text": ""
+    },
+    {
+      "t": 1552.0,
+      "text": "main bone and then you have those"
+    },
+    {
+      "t": 1553.59,
+      "text": ""
+    },
+    {
+      "t": 1553.6,
+      "text": "smaller bones where you can um"
+    },
+    {
+      "t": 1557.19,
+      "text": ""
+    },
+    {
+      "t": 1557.2,
+      "text": "manipulate more local areas and it comes"
+    },
+    {
+      "t": 1560.23,
+      "text": ""
+    },
+    {
+      "t": 1560.24,
+      "text": "with all the the control of doing"
+    },
+    {
+      "t": 1562.47,
+      "text": ""
+    },
+    {
+      "t": 1562.48,
+      "text": "rotation, scale, and translation."
+    },
+    {
+      "t": 1566.23,
+      "text": ""
+    },
+    {
+      "t": 1566.24,
+      "text": "And that's the flexibility that I was"
+    },
+    {
+      "t": 1568.23,
+      "text": ""
+    },
+    {
+      "t": 1568.24,
+      "text": "looking for uh beyond only using shape"
+    },
+    {
+      "t": 1571.43,
+      "text": ""
+    },
+    {
+      "t": 1571.44,
+      "text": "keys. And eyes are uh particularly um"
+    },
+    {
+      "t": 1575.59,
+      "text": ""
+    },
+    {
+      "t": 1575.6,
+      "text": "yeah"
+    },
+    {
+      "t": 1577.11,
+      "text": ""
+    },
+    {
+      "t": 1577.12,
+      "text": "meant to be set up with with bones. Um"
+    },
+    {
+      "t": 1581.43,
+      "text": ""
+    },
+    {
+      "t": 1581.44,
+      "text": "so when we rotate the eye around there"
+    },
+    {
+      "t": 1583.35,
+      "text": ""
+    },
+    {
+      "t": 1583.36,
+      "text": "are some automatic follow and that can"
+    },
+    {
+      "t": 1587.11,
+      "text": ""
+    },
+    {
+      "t": 1587.12,
+      "text": "be I think it's right here. No it's not."
+    },
+    {
+      "t": 1590.789,
+      "text": ""
+    },
+    {
+      "t": 1590.799,
+      "text": "Um it's right here in the autoblink. So"
+    },
+    {
+      "t": 1595.59,
+      "text": ""
+    },
+    {
+      "t": 1595.6,
+      "text": "there's an autoblink. It's just a uh up"
+    },
+    {
+      "t": 1598.63,
+      "text": ""
+    },
+    {
+      "t": 1598.64,
+      "text": "and down slider and that can also"
+    },
+    {
+      "t": 1602.149,
+      "text": ""
+    },
+    {
+      "t": 1602.159,
+      "text": "determine the"
+    },
+    {
+      "t": 1604.31,
+      "text": ""
+    },
+    {
+      "t": 1604.32,
+      "text": "height of the blink. Uh so um"
+    },
+    {
+      "t": 1609.59,
+      "text": ""
+    },
+    {
+      "t": 1609.6,
+      "text": "when you move your eye in a certain and"
+    },
+    {
+      "t": 1612.31,
+      "text": ""
+    },
+    {
+      "t": 1612.32,
+      "text": "of course when the auto blink is on"
+    },
+    {
+      "t": 1615.59,
+      "text": ""
+    },
+    {
+      "t": 1615.6,
+      "text": "when I post the eye in a certain way"
+    },
+    {
+      "t": 1618.549,
+      "text": ""
+    },
+    {
+      "t": 1618.559,
+      "text": "technically it should still still blink"
+    },
+    {
+      "t": 1621.669,
+      "text": ""
+    },
+    {
+      "t": 1621.679,
+      "text": "to to that middle point. Now, the"
+    },
+    {
+      "t": 1624.549,
+      "text": ""
+    },
+    {
+      "t": 1624.559,
+      "text": "autoblink works works a bit differently"
+    },
+    {
+      "t": 1626.23,
+      "text": ""
+    },
+    {
+      "t": 1626.24,
+      "text": "than the lip zipper because the"
+    },
+    {
+      "t": 1628.07,
+      "text": ""
+    },
+    {
+      "t": 1628.08,
+      "text": "autoblink is actually using a separate"
+    },
+    {
+      "t": 1632.149,
+      "text": ""
+    },
+    {
+      "t": 1632.159,
+      "text": "guide."
+    },
+    {
+      "t": 1635.99,
+      "text": ""
+    },
+    {
+      "t": 1636.0,
+      "text": "And let me show you this. There we go."
+    },
+    {
+      "t": 1639.99,
+      "text": ""
+    },
+    {
+      "t": 1640.0,
+      "text": "It's a bit hard to see like this, but"
+    },
+    {
+      "t": 1644.87,
+      "text": ""
+    },
+    {
+      "t": 1644.88,
+      "text": "it basically uses uh a blend shape from"
+    },
+    {
+      "t": 1647.909,
+      "text": ""
+    },
+    {
+      "t": 1647.919,
+      "text": "the upper lip to the lower lip where uh"
+    },
+    {
+      "t": 1650.789,
+      "text": ""
+    },
+    {
+      "t": 1650.799,
+      "text": "the uh individual bones are pointing"
+    },
+    {
+      "t": 1655.11,
+      "text": ""
+    },
+    {
+      "t": 1655.12,
+      "text": "towards."
+    },
+    {
+      "t": 1656.63,
+      "text": ""
+    },
+    {
+      "t": 1656.64,
+      "text": "So"
+    },
+    {
+      "t": 1661.35,
+      "text": ""
+    },
+    {
+      "t": 1661.36,
+      "text": "when using the blink height, you will"
+    },
+    {
+      "t": 1663.269,
+      "text": ""
+    },
+    {
+      "t": 1663.279,
+      "text": "actually see that um that those shape"
+    },
+    {
+      "t": 1667.029,
+      "text": ""
+    },
+    {
+      "t": 1667.039,
+      "text": "keys being activated from the lower to"
+    },
+    {
+      "t": 1669.909,
+      "text": ""
+    },
+    {
+      "t": 1669.919,
+      "text": "the to the upper um upper lid."
+    },
+    {
+      "t": 1674.23,
+      "text": ""
+    },
+    {
+      "t": 1674.24,
+      "text": "Um then there's the highlight control."
+    },
+    {
+      "t": 1678.549,
+      "text": ""
+    },
+    {
+      "t": 1678.559,
+      "text": "Can scale them up and down. And for the"
+    },
+    {
+      "t": 1681.51,
+      "text": ""
+    },
+    {
+      "t": 1681.52,
+      "text": "eyes, um there is an eye target here."
+    },
+    {
+      "t": 1685.269,
+      "text": ""
+    },
+    {
+      "t": 1685.279,
+      "text": "It's pretty straightforward. But there's"
+    },
+    {
+      "t": 1687.51,
+      "text": ""
+    },
+    {
+      "t": 1687.52,
+      "text": "also the ability to scale the eyes and"
+    },
+    {
+      "t": 1689.909,
+      "text": ""
+    },
+    {
+      "t": 1689.919,
+      "text": "with this shrink wrap modifier"
+    },
+    {
+      "t": 1692.31,
+      "text": ""
+    },
+    {
+      "t": 1692.32,
+      "text": "maintaining uh the circular or the the"
+    },
+    {
+      "t": 1695.59,
+      "text": ""
+    },
+    {
+      "t": 1695.6,
+      "text": "spherical uh volume"
+    },
+    {
+      "t": 1698.549,
+      "text": ""
+    },
+    {
+      "t": 1698.559,
+      "text": "um and moving it in and out you have the"
+    },
+    {
+      "t": 1701.35,
+      "text": ""
+    },
+    {
+      "t": 1701.36,
+      "text": "dial of um the um pupil itself."
+    },
+    {
+      "t": 1706.87,
+      "text": ""
+    },
+    {
+      "t": 1706.88,
+      "text": "Okay."
+    },
+    {
+      "t": 1710.87,
+      "text": ""
+    },
+    {
+      "t": 1710.88,
+      "text": "So going for the cheeks and brows um as"
+    },
+    {
+      "t": 1714.549,
+      "text": ""
+    },
+    {
+      "t": 1714.559,
+      "text": "I mentioned like the ribbon guide was"
+    },
+    {
+      "t": 1717.43,
+      "text": ""
+    },
+    {
+      "t": 1717.44,
+      "text": "was a big is a big feature for the mouth"
+    },
+    {
+      "t": 1719.75,
+      "text": ""
+    },
+    {
+      "t": 1719.76,
+      "text": "and the eyes. For the cheeks and brows,"
+    },
+    {
+      "t": 1722.149,
+      "text": ""
+    },
+    {
+      "t": 1722.159,
+      "text": "I went for a more conventional like"
+    },
+    {
+      "t": 1725.19,
+      "text": ""
+    },
+    {
+      "t": 1725.2,
+      "text": "classic uh shape key approach where it"
+    },
+    {
+      "t": 1728.149,
+      "text": ""
+    },
+    {
+      "t": 1728.159,
+      "text": "is very shape key based but it uses a"
+    },
+    {
+      "t": 1730.87,
+      "text": ""
+    },
+    {
+      "t": 1730.88,
+      "text": "link linking shape keys with geo nodes"
+    },
+    {
+      "t": 1733.19,
+      "text": ""
+    },
+    {
+      "t": 1733.2,
+      "text": "setup and on top of that there is a"
+    },
+    {
+      "t": 1737.19,
+      "text": ""
+    },
+    {
+      "t": 1737.2,
+      "text": "secondary bone deformation"
+    },
+    {
+      "t": 1739.59,
+      "text": ""
+    },
+    {
+      "t": 1739.6,
+      "text": "um to tweak u small small adjustments."
+    },
+    {
+      "t": 1744.71,
+      "text": ""
+    },
+    {
+      "t": 1744.72,
+      "text": "Oh,"
+    },
+    {
+      "t": 1746.549,
+      "text": ""
+    },
+    {
+      "t": 1746.559,
+      "text": "okay."
+    },
+    {
+      "t": 1748.23,
+      "text": ""
+    },
+    {
+      "t": 1748.24,
+      "text": "So"
+    },
+    {
+      "t": 1750.07,
+      "text": ""
+    },
+    {
+      "t": 1750.08,
+      "text": "let's take a look at the browse here"
+    },
+    {
+      "t": 1753.19,
+      "text": ""
+    },
+    {
+      "t": 1753.2,
+      "text": "and let me actually go into oh"
+    },
+    {
+      "t": 1757.269,
+      "text": ""
+    },
+    {
+      "t": 1757.279,
+      "text": "there we go just to get a bit of so just"
+    },
+    {
+      "t": 1761.669,
+      "text": ""
+    },
+    {
+      "t": 1761.679,
+      "text": "to give a bit of context on how the"
+    },
+    {
+      "t": 1764.23,
+      "text": ""
+    },
+    {
+      "t": 1764.24,
+      "text": "browser set up. Uh for each direction"
+    },
+    {
+      "t": 1767.43,
+      "text": ""
+    },
+    {
+      "t": 1767.44,
+      "text": "there is a separate shape key. So up and"
+    },
+    {
+      "t": 1770.47,
+      "text": ""
+    },
+    {
+      "t": 1770.48,
+      "text": "down you get your shape keys like that."
+    },
+    {
+      "t": 1774.31,
+      "text": ""
+    },
+    {
+      "t": 1774.32,
+      "text": "There's the in and out. And let me turn"
+    },
+    {
+      "t": 1777.59,
+      "text": ""
+    },
+    {
+      "t": 1777.6,
+      "text": "on that."
+    },
+    {
+      "t": 1779.75,
+      "text": ""
+    },
+    {
+      "t": 1779.76,
+      "text": "And then on top of that there is some"
+    },
+    {
+      "t": 1781.75,
+      "text": ""
+    },
+    {
+      "t": 1781.76,
+      "text": "additional rotation going on. Now those"
+    },
+    {
+      "t": 1784.549,
+      "text": ""
+    },
+    {
+      "t": 1784.559,
+      "text": "are the main shapes that are created."
+    },
+    {
+      "t": 1787.35,
+      "text": ""
+    },
+    {
+      "t": 1787.36,
+      "text": "And with those main shapes there are um"
+    },
+    {
+      "t": 1790.31,
+      "text": ""
+    },
+    {
+      "t": 1790.32,
+      "text": "there these main shapes are the bases of"
+    },
+    {
+      "t": 1793.669,
+      "text": ""
+    },
+    {
+      "t": 1793.679,
+      "text": "uh the local shapes which are um"
+    },
+    {
+      "t": 1797.11,
+      "text": ""
+    },
+    {
+      "t": 1797.12,
+      "text": "basically split into smaller shapes"
+    },
+    {
+      "t": 1799.99,
+      "text": ""
+    },
+    {
+      "t": 1800.0,
+      "text": "where you can move the inner and outer"
+    },
+    {
+      "t": 1802.07,
+      "text": ""
+    },
+    {
+      "t": 1802.08,
+      "text": "part."
+    },
+    {
+      "t": 1803.669,
+      "text": ""
+    },
+    {
+      "t": 1803.679,
+      "text": "And"
+    },
+    {
+      "t": 1805.43,
+      "text": ""
+    },
+    {
+      "t": 1805.44,
+      "text": "on top of that, there are the local"
+    },
+    {
+      "t": 1807.59,
+      "text": ""
+    },
+    {
+      "t": 1807.6,
+      "text": "bones which are actually the form bones"
+    },
+    {
+      "t": 1809.51,
+      "text": ""
+    },
+    {
+      "t": 1809.52,
+      "text": "to really tweak smaller sections of the"
+    },
+    {
+      "t": 1812.95,
+      "text": ""
+    },
+    {
+      "t": 1812.96,
+      "text": "brow um to get the full range of broad"
+    },
+    {
+      "t": 1816.71,
+      "text": ""
+    },
+    {
+      "t": 1816.72,
+      "text": "shapes towards really uh tweaking and"
+    },
+    {
+      "t": 1819.669,
+      "text": ""
+    },
+    {
+      "t": 1819.679,
+      "text": "polishing your shapes. Now, how is that"
+    },
+    {
+      "t": 1822.23,
+      "text": ""
+    },
+    {
+      "t": 1822.24,
+      "text": "set up?"
+    },
+    {
+      "t": 1824.07,
+      "text": ""
+    },
+    {
+      "t": 1824.08,
+      "text": "Here we see the armature deforms and for"
+    },
+    {
+      "t": 1827.59,
+      "text": ""
+    },
+    {
+      "t": 1827.6,
+      "text": "each one of them uh XY Z positive and"
+    },
+    {
+      "t": 1831.99,
+      "text": ""
+    },
+    {
+      "t": 1832.0,
+      "text": "negative it uses a separate shape"
+    },
+    {
+      "t": 1836.149,
+      "text": ""
+    },
+    {
+      "t": 1836.159,
+      "text": "and the reason for that is because of"
+    },
+    {
+      "t": 1838.549,
+      "text": ""
+    },
+    {
+      "t": 1838.559,
+      "text": "the complexity of the skull um I wanted"
+    },
+    {
+      "t": 1841.75,
+      "text": ""
+    },
+    {
+      "t": 1841.76,
+      "text": "to to design each shape with their own"
+    },
+    {
+      "t": 1845.19,
+      "text": ""
+    },
+    {
+      "t": 1845.2,
+      "text": "weights. So there's no um sculpting"
+    },
+    {
+      "t": 1848.47,
+      "text": ""
+    },
+    {
+      "t": 1848.48,
+      "text": "involved at in this part. It's really"
+    },
+    {
+      "t": 1851.11,
+      "text": ""
+    },
+    {
+      "t": 1851.12,
+      "text": "about uh moving the uh shapes towards a"
+    },
+    {
+      "t": 1854.87,
+      "text": ""
+    },
+    {
+      "t": 1854.88,
+      "text": "place to to the target that is designed"
+    },
+    {
+      "t": 1857.51,
+      "text": ""
+    },
+    {
+      "t": 1857.52,
+      "text": "with only using weight painting. And one"
+    },
+    {
+      "t": 1861.19,
+      "text": ""
+    },
+    {
+      "t": 1861.2,
+      "text": "of them is for example the brow down"
+    },
+    {
+      "t": 1864.95,
+      "text": ""
+    },
+    {
+      "t": 1864.96,
+      "text": "where we I really wanted to create a"
+    },
+    {
+      "t": 1867.269,
+      "text": ""
+    },
+    {
+      "t": 1867.279,
+      "text": "flat line and then when going up"
+    },
+    {
+      "t": 1869.909,
+      "text": ""
+    },
+    {
+      "t": 1869.919,
+      "text": "creating uh more of an arc. Um, these"
+    },
+    {
+      "t": 1874.23,
+      "text": ""
+    },
+    {
+      "t": 1874.24,
+      "text": "shapes are also using a"
+    },
+    {
+      "t": 1879.19,
+      "text": ""
+    },
+    {
+      "t": 1879.2,
+      "text": "uh let me see these shapes are also"
+    },
+    {
+      "t": 1882.789,
+      "text": ""
+    },
+    {
+      "t": 1882.799,
+      "text": "using a shrink wrap modifier and it uses"
+    },
+    {
+      "t": 1886.47,
+      "text": ""
+    },
+    {
+      "t": 1886.48,
+      "text": "the base skull in order to uh maintain"
+    },
+    {
+      "t": 1890.07,
+      "text": ""
+    },
+    {
+      "t": 1890.08,
+      "text": "the volume of the skull. So you get a"
+    },
+    {
+      "t": 1892.149,
+      "text": ""
+    },
+    {
+      "t": 1892.159,
+      "text": "little bit of that sliding along the"
+    },
+    {
+      "t": 1893.99,
+      "text": ""
+    },
+    {
+      "t": 1894.0,
+      "text": "skull um effect to it."
+    },
+    {
+      "t": 1896.95,
+      "text": ""
+    },
+    {
+      "t": 1896.96,
+      "text": "Um now these are the main shapes and"
+    },
+    {
+      "t": 1899.669,
+      "text": ""
+    },
+    {
+      "t": 1899.679,
+      "text": "they will be then uh exported"
+    },
+    {
+      "t": 1902.95,
+      "text": ""
+    },
+    {
+      "t": 1902.96,
+      "text": "into only the left side. So only the"
+    },
+    {
+      "t": 1906.31,
+      "text": ""
+    },
+    {
+      "t": 1906.32,
+      "text": "left side here and that's where we can"
+    },
+    {
+      "t": 1908.549,
+      "text": ""
+    },
+    {
+      "t": 1908.559,
+      "text": "do a little bit of tweaking on the"
+    },
+    {
+      "t": 1910.87,
+      "text": ""
+    },
+    {
+      "t": 1910.88,
+      "text": "actual shape keys. So on top of that we"
+    },
+    {
+      "t": 1914.07,
+      "text": ""
+    },
+    {
+      "t": 1914.08,
+      "text": "can do a little bit of cleanup"
+    },
+    {
+      "t": 1916.389,
+      "text": ""
+    },
+    {
+      "t": 1916.399,
+      "text": "and then these shapes will be added as"
+    },
+    {
+      "t": 1919.35,
+      "text": ""
+    },
+    {
+      "t": 1919.36,
+      "text": "the main shapes to uh to the character."
+    },
+    {
+      "t": 1924.95,
+      "text": ""
+    },
+    {
+      "t": 1924.96,
+      "text": "But to get the local shapes, we go into"
+    },
+    {
+      "t": 1929.029,
+      "text": ""
+    },
+    {
+      "t": 1929.039,
+      "text": "this part and it's splitting the weight"
+    },
+    {
+      "t": 1932.23,
+      "text": ""
+    },
+    {
+      "t": 1932.24,
+      "text": "the weights using a switch."
+    },
+    {
+      "t": 1935.19,
+      "text": ""
+    },
+    {
+      "t": 1935.2,
+      "text": "Now what is a switch? It basically has"
+    },
+    {
+      "t": 1937.75,
+      "text": ""
+    },
+    {
+      "t": 1937.76,
+      "text": "all the uh separate"
+    },
+    {
+      "t": 1940.87,
+      "text": ""
+    },
+    {
+      "t": 1940.88,
+      "text": "um directions in there and it splits the"
+    },
+    {
+      "t": 1944.95,
+      "text": ""
+    },
+    {
+      "t": 1944.96,
+      "text": "weights into the inner bone, the middle"
+    },
+    {
+      "t": 1947.35,
+      "text": ""
+    },
+    {
+      "t": 1947.36,
+      "text": "bone and the outer local bone. So as you"
+    },
+    {
+      "t": 1950.47,
+      "text": ""
+    },
+    {
+      "t": 1950.48,
+      "text": "can see here it automatically uh"
+    },
+    {
+      "t": 1953.75,
+      "text": ""
+    },
+    {
+      "t": 1953.76,
+      "text": "transfers those local weights over into"
+    },
+    {
+      "t": 1956.31,
+      "text": ""
+    },
+    {
+      "t": 1956.32,
+      "text": "those separate parts. Um so these guys"
+    },
+    {
+      "t": 1959.909,
+      "text": ""
+    },
+    {
+      "t": 1959.919,
+      "text": "are using a uh geometry very simple"
+    },
+    {
+      "t": 1963.99,
+      "text": ""
+    },
+    {
+      "t": 1964.0,
+      "text": "geometry nodes system where it uh life"
+    },
+    {
+      "t": 1967.19,
+      "text": ""
+    },
+    {
+      "t": 1967.2,
+      "text": "updates the the deformation of that"
+    },
+    {
+      "t": 1970.95,
+      "text": ""
+    },
+    {
+      "t": 1970.96,
+      "text": "switch and that's where we export those"
+    },
+    {
+      "t": 1974.63,
+      "text": ""
+    },
+    {
+      "t": 1974.64,
+      "text": "into smaller chunks where the inner"
+    },
+    {
+      "t": 1978.389,
+      "text": ""
+    },
+    {
+      "t": 1978.399,
+      "text": "uh part is been uh deformed and those"
+    },
+    {
+      "t": 1981.83,
+      "text": ""
+    },
+    {
+      "t": 1981.84,
+      "text": "shapes are then re um exported or like"
+    },
+    {
+      "t": 1985.909,
+      "text": ""
+    },
+    {
+      "t": 1985.919,
+      "text": "added to the uh rig. Um, now I use, as I"
+    },
+    {
+      "t": 1990.549,
+      "text": ""
+    },
+    {
+      "t": 1990.559,
+      "text": "said, I'm using uh from the beginning I"
+    },
+    {
+      "t": 1993.269,
+      "text": ""
+    },
+    {
+      "t": 1993.279,
+      "text": "was using uh my own sketchy uh Python uh"
+    },
+    {
+      "t": 1997.269,
+      "text": ""
+    },
+    {
+      "t": 1997.279,
+      "text": "scripts in order to update these"
+    },
+    {
+      "t": 1999.029,
+      "text": ""
+    },
+    {
+      "t": 1999.039,
+      "text": "automatically."
+    },
+    {
+      "t": 2000.71,
+      "text": ""
+    },
+    {
+      "t": 2000.72,
+      "text": "But there are some new operators in the"
+    },
+    {
+      "t": 2003.029,
+      "text": ""
+    },
+    {
+      "t": 2003.039,
+      "text": "shape key system where I can update from"
+    },
+    {
+      "t": 2006.23,
+      "text": ""
+    },
+    {
+      "t": 2006.24,
+      "text": "selected objects and uh some some"
+    },
+    {
+      "t": 2009.59,
+      "text": ""
+    },
+    {
+      "t": 2009.6,
+      "text": "flipping. I think there is currently uh"
+    },
+    {
+      "t": 2013.43,
+      "text": ""
+    },
+    {
+      "t": 2013.44,
+      "text": "a patch where you can also update the"
+    },
+    {
+      "t": 2015.75,
+      "text": ""
+    },
+    {
+      "t": 2015.76,
+      "text": "mirrored version which is very important"
+    },
+    {
+      "t": 2017.509,
+      "text": ""
+    },
+    {
+      "t": 2017.519,
+      "text": "since we're only uh building one side"
+    },
+    {
+      "t": 2021.11,
+      "text": ""
+    },
+    {
+      "t": 2021.12,
+      "text": "but when your character is symmetrical"
+    },
+    {
+      "t": 2023.509,
+      "text": ""
+    },
+    {
+      "t": 2023.519,
+      "text": "you should be able to uh automatically"
+    },
+    {
+      "t": 2026.31,
+      "text": ""
+    },
+    {
+      "t": 2026.32,
+      "text": "update for both sides. That's how"
+    },
+    {
+      "t": 2029.509,
+      "text": ""
+    },
+    {
+      "t": 2029.519,
+      "text": "technically yeah like the the the the"
+    },
+    {
+      "t": 2032.389,
+      "text": ""
+    },
+    {
+      "t": 2032.399,
+      "text": "brows are set up. And uh another"
+    },
+    {
+      "t": 2035.669,
+      "text": ""
+    },
+    {
+      "t": 2035.679,
+      "text": "important thing for the brows as well as"
+    },
+    {
+      "t": 2038.31,
+      "text": ""
+    },
+    {
+      "t": 2038.32,
+      "text": "the mouth corners is that I separated"
+    },
+    {
+      "t": 2041.35,
+      "text": ""
+    },
+    {
+      "t": 2041.36,
+      "text": "and locked the Z-axis. So the animator"
+    },
+    {
+      "t": 2044.71,
+      "text": ""
+    },
+    {
+      "t": 2044.72,
+      "text": "can easily move it up and down but there"
+    },
+    {
+      "t": 2047.35,
+      "text": ""
+    },
+    {
+      "t": 2047.36,
+      "text": "is no uh Z um direction being activated"
+    },
+    {
+      "t": 2051.51,
+      "text": ""
+    },
+    {
+      "t": 2051.52,
+      "text": "going quickly off model. The same goes"
+    },
+    {
+      "t": 2053.829,
+      "text": ""
+    },
+    {
+      "t": 2053.839,
+      "text": "with the mouth. I can easily drag it"
+    },
+    {
+      "t": 2056.95,
+      "text": ""
+    },
+    {
+      "t": 2056.96,
+      "text": "along and it will stay within the par"
+    },
+    {
+      "t": 2059.51,
+      "text": ""
+    },
+    {
+      "t": 2059.52,
+      "text": "the"
+    },
+    {
+      "t": 2061.03,
+      "text": ""
+    },
+    {
+      "t": 2061.04,
+      "text": "um the directions without using that C"
+    },
+    {
+      "t": 2063.589,
+      "text": ""
+    },
+    {
+      "t": 2063.599,
+      "text": "factor. However, sometimes you do want"
+    },
+    {
+      "t": 2066.629,
+      "text": ""
+    },
+    {
+      "t": 2066.639,
+      "text": "to move that in and out and that's been"
+    },
+    {
+      "t": 2068.55,
+      "text": ""
+    },
+    {
+      "t": 2068.56,
+      "text": "distributed by a separate bone where"
+    },
+    {
+      "t": 2071.75,
+      "text": ""
+    },
+    {
+      "t": 2071.76,
+      "text": "we're able to move the uh and that"
+    },
+    {
+      "t": 2073.589,
+      "text": ""
+    },
+    {
+      "t": 2073.599,
+      "text": "activates the uh y direction of of the"
+    },
+    {
+      "t": 2078.629,
+      "text": ""
+    },
+    {
+      "t": 2078.639,
+      "text": "um u of the uh actual browse. So, it's a"
+    },
+    {
+      "t": 2084.389,
+      "text": ""
+    },
+    {
+      "t": 2084.399,
+      "text": "quality of life that I you I saw a lot"
+    },
+    {
+      "t": 2087.19,
+      "text": ""
+    },
+    {
+      "t": 2087.2,
+      "text": "working at Sony Image Works where they"
+    },
+    {
+      "t": 2089.03,
+      "text": ""
+    },
+    {
+      "t": 2089.04,
+      "text": "wanted to um make it a little bit more"
+    },
+    {
+      "t": 2091.99,
+      "text": ""
+    },
+    {
+      "t": 2092.0,
+      "text": "foolproof for for the animator and"
+    },
+    {
+      "t": 2094.79,
+      "text": ""
+    },
+    {
+      "t": 2094.8,
+      "text": "quickly able to to pose them um like"
+    },
+    {
+      "t": 2098.069,
+      "text": ""
+    },
+    {
+      "t": 2098.079,
+      "text": "that."
+    },
+    {
+      "t": 2100.069,
+      "text": ""
+    },
+    {
+      "t": 2100.079,
+      "text": "Okay. So, similarly, I'm not going over"
+    },
+    {
+      "t": 2102.63,
+      "text": ""
+    },
+    {
+      "t": 2102.64,
+      "text": "that in detail, but that's also how the"
+    },
+    {
+      "t": 2108.15,
+      "text": ""
+    },
+    {
+      "t": 2108.16,
+      "text": "the cheeks are being set up. As you can"
+    },
+    {
+      "t": 2110.23,
+      "text": ""
+    },
+    {
+      "t": 2110.24,
+      "text": "see here, it's a temporary armature and"
+    },
+    {
+      "t": 2112.95,
+      "text": ""
+    },
+    {
+      "t": 2112.96,
+      "text": "all of these shapes are not ultimately"
+    },
+    {
+      "t": 2115.27,
+      "text": ""
+    },
+    {
+      "t": 2115.28,
+      "text": "included in in the rig since they will"
+    },
+    {
+      "t": 2117.349,
+      "text": ""
+    },
+    {
+      "t": 2117.359,
+      "text": "be um baked down as shape keys. But it's"
+    },
+    {
+      "t": 2120.47,
+      "text": ""
+    },
+    {
+      "t": 2120.48,
+      "text": "a temporary armature setup where we use"
+    },
+    {
+      "t": 2123.109,
+      "text": ""
+    },
+    {
+      "t": 2123.119,
+      "text": "those same switch and uh redistribute"
+    },
+    {
+      "t": 2126.15,
+      "text": ""
+    },
+    {
+      "t": 2126.16,
+      "text": "them over uh those local shapes."
+    },
+    {
+      "t": 2129.91,
+      "text": ""
+    },
+    {
+      "t": 2129.92,
+      "text": "Let's see how that works. So moving this"
+    },
+    {
+      "t": 2132.63,
+      "text": ""
+    },
+    {
+      "t": 2132.64,
+      "text": "around,"
+    },
+    {
+      "t": 2134.15,
+      "text": ""
+    },
+    {
+      "t": 2134.16,
+      "text": "you can see uh that some of those shapes"
+    },
+    {
+      "t": 2136.87,
+      "text": ""
+    },
+    {
+      "t": 2136.88,
+      "text": "are um"
+    },
+    {
+      "t": 2139.75,
+      "text": ""
+    },
+    {
+      "t": 2139.76,
+      "text": "for example going inwards, I wanted to"
+    },
+    {
+      "t": 2141.91,
+      "text": ""
+    },
+    {
+      "t": 2141.92,
+      "text": "to enhance that crease a little bit. And"
+    },
+    {
+      "t": 2144.39,
+      "text": ""
+    },
+    {
+      "t": 2144.4,
+      "text": "that's done with with the um with those"
+    },
+    {
+      "t": 2148.15,
+      "text": ""
+    },
+    {
+      "t": 2148.16,
+      "text": "um separate shapes as well. Now on top"
+    },
+    {
+      "t": 2151.19,
+      "text": ""
+    },
+    {
+      "t": 2151.2,
+      "text": "of that, I also implemented rotation and"
+    },
+    {
+      "t": 2155.349,
+      "text": ""
+    },
+    {
+      "t": 2155.359,
+      "text": "scale. Um that is we'll we'll get to"
+    },
+    {
+      "t": 2159.51,
+      "text": ""
+    },
+    {
+      "t": 2159.52,
+      "text": "that in a minute. Um because by default"
+    },
+    {
+      "t": 2163.19,
+      "text": ""
+    },
+    {
+      "t": 2163.2,
+      "text": "shape keys are only um activated with"
+    },
+    {
+      "t": 2166.069,
+      "text": ""
+    },
+    {
+      "t": 2166.079,
+      "text": "trans transform like a location."
+    },
+    {
+      "t": 2170.069,
+      "text": ""
+    },
+    {
+      "t": 2170.079,
+      "text": "All right."
+    },
+    {
+      "t": 2173.67,
+      "text": ""
+    },
+    {
+      "t": 2173.68,
+      "text": "Okay. So going into additional"
+    },
+    {
+      "t": 2176.069,
+      "text": ""
+    },
+    {
+      "t": 2176.079,
+      "text": "deformers. Uh there are the global face"
+    },
+    {
+      "t": 2179.19,
+      "text": ""
+    },
+    {
+      "t": 2179.2,
+      "text": "deformers. We add some squash and"
+    },
+    {
+      "t": 2181.91,
+      "text": ""
+    },
+    {
+      "t": 2181.92,
+      "text": "stretch and additional latises on top of"
+    },
+    {
+      "t": 2185.43,
+      "text": ""
+    },
+    {
+      "t": 2185.44,
+      "text": "that."
+    },
+    {
+      "t": 2189.349,
+      "text": ""
+    },
+    {
+      "t": 2189.359,
+      "text": "So, if I go to"
+    },
+    {
+      "t": 2192.47,
+      "text": ""
+    },
+    {
+      "t": 2192.48,
+      "text": "the main rig here, there's a couple of"
+    },
+    {
+      "t": 2196.31,
+      "text": ""
+    },
+    {
+      "t": 2196.32,
+      "text": "poses."
+    },
+    {
+      "t": 2197.91,
+      "text": ""
+    },
+    {
+      "t": 2197.92,
+      "text": "Um,"
+    },
+    {
+      "t": 2200.39,
+      "text": ""
+    },
+    {
+      "t": 2200.4,
+      "text": "so for there's the um"
+    },
+    {
+      "t": 2204.31,
+      "text": ""
+    },
+    {
+      "t": 2204.32,
+      "text": "wait a minute. Yeah."
+    },
+    {
+      "t": 2207.75,
+      "text": ""
+    },
+    {
+      "t": 2207.76,
+      "text": "So, there's the ability to uh only um"
+    },
+    {
+      "t": 2211.19,
+      "text": ""
+    },
+    {
+      "t": 2211.2,
+      "text": "pose the upper side of the face and the"
+    },
+    {
+      "t": 2213.19,
+      "text": ""
+    },
+    {
+      "t": 2213.2,
+      "text": "lower side. And both of them have a"
+    },
+    {
+      "t": 2216.63,
+      "text": ""
+    },
+    {
+      "t": 2216.64,
+      "text": "squash control that is um uh that will"
+    },
+    {
+      "t": 2220.47,
+      "text": ""
+    },
+    {
+      "t": 2220.48,
+      "text": "add a bit of fleshiness when you're"
+    },
+    {
+      "t": 2221.829,
+      "text": ""
+    },
+    {
+      "t": 2221.839,
+      "text": "animating and you want to to add that to"
+    },
+    {
+      "t": 2224.55,
+      "text": ""
+    },
+    {
+      "t": 2224.56,
+      "text": "it."
+    },
+    {
+      "t": 2226.069,
+      "text": ""
+    },
+    {
+      "t": 2226.079,
+      "text": "Um"
+    },
+    {
+      "t": 2227.75,
+      "text": ""
+    },
+    {
+      "t": 2227.76,
+      "text": "for the mouth, I forgot to say that"
+    },
+    {
+      "t": 2230.39,
+      "text": ""
+    },
+    {
+      "t": 2230.4,
+      "text": "going up and down. There's a little bit"
+    },
+    {
+      "t": 2231.91,
+      "text": ""
+    },
+    {
+      "t": 2231.92,
+      "text": "of that as well. It's just small yeah uh"
+    },
+    {
+      "t": 2237.829,
+      "text": ""
+    },
+    {
+      "t": 2237.839,
+      "text": "little"
+    },
+    {
+      "t": 2239.75,
+      "text": ""
+    },
+    {
+      "t": 2239.76,
+      "text": "presence for the animator to play with."
+    },
+    {
+      "t": 2241.67,
+      "text": ""
+    },
+    {
+      "t": 2241.68,
+      "text": "And that's but that's able you are able"
+    },
+    {
+      "t": 2243.349,
+      "text": ""
+    },
+    {
+      "t": 2243.359,
+      "text": "to turn it off and on based on if you"
+    },
+    {
+      "t": 2246.069,
+      "text": ""
+    },
+    {
+      "t": 2246.079,
+      "text": "want to uh uh add that in your animation"
+    },
+    {
+      "t": 2249.19,
+      "text": ""
+    },
+    {
+      "t": 2249.2,
+      "text": "or not. Um so what we're looking at here"
+    },
+    {
+      "t": 2253.43,
+      "text": ""
+    },
+    {
+      "t": 2253.44,
+      "text": "for the lower cheeks or the cheek puff"
+    },
+    {
+      "t": 2256.31,
+      "text": ""
+    },
+    {
+      "t": 2256.32,
+      "text": "control is that on one axis it's"
+    },
+    {
+      "t": 2259.43,
+      "text": ""
+    },
+    {
+      "t": 2259.44,
+      "text": "actually using a shape key."
+    },
+    {
+      "t": 2262.63,
+      "text": ""
+    },
+    {
+      "t": 2262.64,
+      "text": "So this is a shape. Let me close the"
+    },
+    {
+      "t": 2265.51,
+      "text": ""
+    },
+    {
+      "t": 2265.52,
+      "text": "mouth here. But on the other axis it's"
+    },
+    {
+      "t": 2268.55,
+      "text": ""
+    },
+    {
+      "t": 2268.56,
+      "text": "taken over by the um by the lattice"
+    },
+    {
+      "t": 2271.51,
+      "text": ""
+    },
+    {
+      "t": 2271.52,
+      "text": "itself."
+    },
+    {
+      "t": 2273.03,
+      "text": ""
+    },
+    {
+      "t": 2273.04,
+      "text": "So in that way we can combine uh latis"
+    },
+    {
+      "t": 2275.75,
+      "text": ""
+    },
+    {
+      "t": 2275.76,
+      "text": "deformers"
+    },
+    {
+      "t": 2277.51,
+      "text": ""
+    },
+    {
+      "t": 2277.52,
+      "text": "um but using a shape key for a certain"
+    },
+    {
+      "t": 2280.95,
+      "text": ""
+    },
+    {
+      "t": 2280.96,
+      "text": "direction and that same principle is"
+    },
+    {
+      "t": 2283.75,
+      "text": ""
+    },
+    {
+      "t": 2283.76,
+      "text": "going on for the cheeks where uh it's"
+    },
+    {
+      "t": 2287.75,
+      "text": ""
+    },
+    {
+      "t": 2287.76,
+      "text": "primary primary primary shapes are being"
+    },
+    {
+      "t": 2291.349,
+      "text": ""
+    },
+    {
+      "t": 2291.359,
+      "text": "made by the shape keys but when I start"
+    },
+    {
+      "t": 2294.15,
+      "text": ""
+    },
+    {
+      "t": 2294.16,
+      "text": "rotating it's actually using the latis"
+    },
+    {
+      "t": 2296.47,
+      "text": ""
+    },
+    {
+      "t": 2296.48,
+      "text": "deform"
+    },
+    {
+      "t": 2298.23,
+      "text": ""
+    },
+    {
+      "t": 2298.24,
+      "text": "um how that has been set up will not go"
+    },
+    {
+      "t": 2300.15,
+      "text": ""
+    },
+    {
+      "t": 2300.16,
+      "text": "into the tech technical details But um u"
+    },
+    {
+      "t": 2304.63,
+      "text": ""
+    },
+    {
+      "t": 2304.64,
+      "text": "the facial rigging course will uh"
+    },
+    {
+      "t": 2307.27,
+      "text": ""
+    },
+    {
+      "t": 2307.28,
+      "text": "elaborate on that. Um so yeah, there's"
+    },
+    {
+      "t": 2311.19,
+      "text": ""
+    },
+    {
+      "t": 2311.2,
+      "text": "the upper one. It's a lower one. And you"
+    },
+    {
+      "t": 2314.55,
+      "text": ""
+    },
+    {
+      "t": 2314.56,
+      "text": "know, it's always the question, how much"
+    },
+    {
+      "t": 2316.95,
+      "text": ""
+    },
+    {
+      "t": 2316.96,
+      "text": "squash and stretch does a character"
+    },
+    {
+      "t": 2318.87,
+      "text": ""
+    },
+    {
+      "t": 2318.88,
+      "text": "need? Um and then that's very particular"
+    },
+    {
+      "t": 2321.27,
+      "text": ""
+    },
+    {
+      "t": 2321.28,
+      "text": "for the style of um show you're working"
+    },
+    {
+      "t": 2324.87,
+      "text": ""
+    },
+    {
+      "t": 2324.88,
+      "text": "on. I try to keep it relatively"
+    },
+    {
+      "t": 2327.829,
+      "text": ""
+    },
+    {
+      "t": 2327.839,
+      "text": "contained but still you have quite quite"
+    },
+    {
+      "t": 2330.23,
+      "text": ""
+    },
+    {
+      "t": 2330.24,
+      "text": "a bit of uh flexibility going on there."
+    },
+    {
+      "t": 2338.47,
+      "text": ""
+    },
+    {
+      "t": 2338.48,
+      "text": "So for the control widgets"
+    },
+    {
+      "t": 2341.349,
+      "text": ""
+    },
+    {
+      "t": 2341.359,
+      "text": "um there is something called override"
+    },
+    {
+      "t": 2343.75,
+      "text": ""
+    },
+    {
+      "t": 2343.76,
+      "text": "transforms"
+    },
+    {
+      "t": 2346.15,
+      "text": ""
+    },
+    {
+      "t": 2346.16,
+      "text": "um"
+    },
+    {
+      "t": 2348.15,
+      "text": ""
+    },
+    {
+      "t": 2348.16,
+      "text": "and the control combinations will get"
+    },
+    {
+      "t": 2350.47,
+      "text": ""
+    },
+    {
+      "t": 2350.48,
+      "text": "into that just to give a bit of an"
+    },
+    {
+      "t": 2352.63,
+      "text": ""
+    },
+    {
+      "t": 2352.64,
+      "text": "explanation on how that works. Uh if we"
+    },
+    {
+      "t": 2356.15,
+      "text": ""
+    },
+    {
+      "t": 2356.16,
+      "text": "look at a shape key and the shape key"
+    },
+    {
+      "t": 2359.03,
+      "text": ""
+    },
+    {
+      "t": 2359.04,
+      "text": "has been made by the artist,"
+    },
+    {
+      "t": 2361.589,
+      "text": ""
+    },
+    {
+      "t": 2361.599,
+      "text": "it results obviously in a mesh deform."
+    },
+    {
+      "t": 2364.71,
+      "text": ""
+    },
+    {
+      "t": 2364.72,
+      "text": "But that mesh deform you you want the"
+    },
+    {
+      "t": 2367.109,
+      "text": ""
+    },
+    {
+      "t": 2367.119,
+      "text": "the control widgets or the bones to"
+    },
+    {
+      "t": 2369.349,
+      "text": ""
+    },
+    {
+      "t": 2369.359,
+      "text": "follow the mesh with either a vertx"
+    },
+    {
+      "t": 2372.15,
+      "text": ""
+    },
+    {
+      "t": 2372.16,
+      "text": "constraint. Um but once you want to use"
+    },
+    {
+      "t": 2376.79,
+      "text": ""
+    },
+    {
+      "t": 2376.8,
+      "text": "that bone also to drive the shape key"
+    },
+    {
+      "t": 2379.109,
+      "text": ""
+    },
+    {
+      "t": 2379.119,
+      "text": "again again you get into a dependency"
+    },
+    {
+      "t": 2381.99,
+      "text": ""
+    },
+    {
+      "t": 2382.0,
+      "text": "cycle."
+    },
+    {
+      "t": 2383.67,
+      "text": ""
+    },
+    {
+      "t": 2383.68,
+      "text": "Um, and the solution right now in"
+    },
+    {
+      "t": 2386.63,
+      "text": ""
+    },
+    {
+      "t": 2386.64,
+      "text": "Blender is to use the override transform"
+    },
+    {
+      "t": 2389.91,
+      "text": ""
+    },
+    {
+      "t": 2389.92,
+      "text": "where you use a separate bone that's not"
+    },
+    {
+      "t": 2392.069,
+      "text": ""
+    },
+    {
+      "t": 2392.079,
+      "text": "attached to the mesh, but it uses the"
+    },
+    {
+      "t": 2394.71,
+      "text": ""
+    },
+    {
+      "t": 2394.72,
+      "text": "visual location and the visual um"
+    },
+    {
+      "t": 2397.43,
+      "text": ""
+    },
+    {
+      "t": 2397.44,
+      "text": "override of that bone that is actually"
+    },
+    {
+      "t": 2400.39,
+      "text": ""
+    },
+    {
+      "t": 2400.4,
+      "text": "attached to um to the mesh and that"
+    },
+    {
+      "t": 2404.23,
+      "text": ""
+    },
+    {
+      "t": 2404.24,
+      "text": "causes"
+    },
+    {
+      "t": 2406.069,
+      "text": ""
+    },
+    {
+      "t": 2406.079,
+      "text": "uh that basically breaks that dependency"
+    },
+    {
+      "t": 2408.31,
+      "text": ""
+    },
+    {
+      "t": 2408.32,
+      "text": "cycle. And there are some updates been"
+    },
+    {
+      "t": 2410.95,
+      "text": ""
+    },
+    {
+      "t": 2410.96,
+      "text": "made. And let me see I can show you."
+    },
+    {
+      "t": 2416.63,
+      "text": ""
+    },
+    {
+      "t": 2416.64,
+      "text": "So for example, if I move the brow up"
+    },
+    {
+      "t": 2418.87,
+      "text": ""
+    },
+    {
+      "t": 2418.88,
+      "text": "and down."
+    },
+    {
+      "t": 2425.51,
+      "text": ""
+    },
+    {
+      "t": 2425.52,
+      "text": "So in the uh bone property tab, there's"
+    },
+    {
+      "t": 2429.27,
+      "text": ""
+    },
+    {
+      "t": 2429.28,
+      "text": "the override transform."
+    },
+    {
+      "t": 2431.829,
+      "text": ""
+    },
+    {
+      "t": 2431.839,
+      "text": "And if I turn off the effect gizmo, you"
+    },
+    {
+      "t": 2434.31,
+      "text": ""
+    },
+    {
+      "t": 2434.32,
+      "text": "will see that the shape key does not uh"
+    },
+    {
+      "t": 2437.51,
+      "text": ""
+    },
+    {
+      "t": 2437.52,
+      "text": "update the gizmo."
+    },
+    {
+      "t": 2439.27,
+      "text": ""
+    },
+    {
+      "t": 2439.28,
+      "text": "um um position updated position and this"
+    },
+    {
+      "t": 2443.109,
+      "text": ""
+    },
+    {
+      "t": 2443.119,
+      "text": "is a a updated"
+    },
+    {
+      "t": 2445.67,
+      "text": ""
+    },
+    {
+      "t": 2445.68,
+      "text": "feature um that allows us to draw the"
+    },
+    {
+      "t": 2449.67,
+      "text": ""
+    },
+    {
+      "t": 2449.68,
+      "text": "gizmo right at the place where uh the"
+    },
+    {
+      "t": 2453.03,
+      "text": ""
+    },
+    {
+      "t": 2453.04,
+      "text": "bone is located. Additionally, there is"
+    },
+    {
+      "t": 2456.39,
+      "text": ""
+    },
+    {
+      "t": 2456.4,
+      "text": "a temp switch and what that does because"
+    },
+    {
+      "t": 2459.589,
+      "text": ""
+    },
+    {
+      "t": 2459.599,
+      "text": "if I turn off rotation, for example, it"
+    },
+    {
+      "t": 2463.109,
+      "text": ""
+    },
+    {
+      "t": 2463.119,
+      "text": "will actually rotate from its original"
+    },
+    {
+      "t": 2465.19,
+      "text": ""
+    },
+    {
+      "t": 2465.2,
+      "text": "position,"
+    },
+    {
+      "t": 2466.79,
+      "text": ""
+    },
+    {
+      "t": 2466.8,
+      "text": "but with the temp switch and again I"
+    },
+    {
+      "t": 2468.55,
+      "text": ""
+    },
+    {
+      "t": 2468.56,
+      "text": "think the naming is still work in"
+    },
+    {
+      "t": 2470.55,
+      "text": ""
+    },
+    {
+      "t": 2470.56,
+      "text": "progress. Um, turning that on, it uses"
+    },
+    {
+      "t": 2475.589,
+      "text": ""
+    },
+    {
+      "t": 2475.599,
+      "text": "magic under the hood where I can now"
+    },
+    {
+      "t": 2478.15,
+      "text": ""
+    },
+    {
+      "t": 2478.16,
+      "text": "actually uh rotate from the um"
+    },
+    {
+      "t": 2483.589,
+      "text": ""
+    },
+    {
+      "t": 2483.599,
+      "text": "from the the local position of the bone."
+    },
+    {
+      "t": 2487.589,
+      "text": ""
+    },
+    {
+      "t": 2487.599,
+      "text": "And it's kind of doing that. Oh, I I"
+    },
+    {
+      "t": 2489.829,
+      "text": ""
+    },
+    {
+      "t": 2489.839,
+      "text": "know what's going on because under the"
+    },
+    {
+      "t": 2491.589,
+      "text": ""
+    },
+    {
+      "t": 2491.599,
+      "text": "hood, this bone is actually Let me try"
+    },
+    {
+      "t": 2494.39,
+      "text": ""
+    },
+    {
+      "t": 2494.4,
+      "text": "it with this guy."
+    },
+    {
+      "t": 2496.63,
+      "text": ""
+    },
+    {
+      "t": 2496.64,
+      "text": "Yeah. So, it's actually rotating in that"
+    },
+    {
+      "t": 2499.109,
+      "text": ""
+    },
+    {
+      "t": 2499.119,
+      "text": "local space. Even though if I turn this"
+    },
+    {
+      "t": 2501.43,
+      "text": ""
+    },
+    {
+      "t": 2501.44,
+      "text": "off, you see the original position is"
+    },
+    {
+      "t": 2503.829,
+      "text": ""
+    },
+    {
+      "t": 2503.839,
+      "text": "actually over here. So in that way you"
+    },
+    {
+      "t": 2506.23,
+      "text": ""
+    },
+    {
+      "t": 2506.24,
+      "text": "can combine uh the visual transform as a"
+    },
+    {
+      "t": 2509.51,
+      "text": ""
+    },
+    {
+      "t": 2509.52,
+      "text": "local transform on uh bones that are"
+    },
+    {
+      "t": 2512.309,
+      "text": ""
+    },
+    {
+      "t": 2512.319,
+      "text": "driven by shape keys. Um and this"
+    },
+    {
+      "t": 2515.349,
+      "text": ""
+    },
+    {
+      "t": 2515.359,
+      "text": "becomes very handy when we are using"
+    },
+    {
+      "t": 2517.91,
+      "text": ""
+    },
+    {
+      "t": 2517.92,
+      "text": "combining shape keys with de deformation"
+    },
+    {
+      "t": 2520.39,
+      "text": ""
+    },
+    {
+      "t": 2520.4,
+      "text": "where the bones are no matter how much"
+    },
+    {
+      "t": 2523.43,
+      "text": ""
+    },
+    {
+      "t": 2523.44,
+      "text": "you deform the face uh or add additional"
+    },
+    {
+      "t": 2527.109,
+      "text": ""
+    },
+    {
+      "t": 2527.119,
+      "text": "shape keys they will always uh come"
+    },
+    {
+      "t": 2529.27,
+      "text": ""
+    },
+    {
+      "t": 2529.28,
+      "text": "along with the"
+    },
+    {
+      "t": 2531.589,
+      "text": ""
+    },
+    {
+      "t": 2531.599,
+      "text": "um with the deformation of the mesh"
+    },
+    {
+      "t": 2533.19,
+      "text": ""
+    },
+    {
+      "t": 2533.2,
+      "text": "itself. So that's pretty cool."
+    },
+    {
+      "t": 2535.589,
+      "text": ""
+    },
+    {
+      "t": 2535.599,
+      "text": ">> Shout out to Kristoff."
+    },
+    {
+      "t": 2537.109,
+      "text": ""
+    },
+    {
+      "t": 2537.119,
+      "text": ">> Kristoff, are you in in the room right"
+    },
+    {
+      "t": 2540.23,
+      "text": ""
+    },
+    {
+      "t": 2540.24,
+      "text": "now? He's not. But Kristoff made this"
+    },
+    {
+      "t": 2544.47,
+      "text": ""
+    },
+    {
+      "t": 2544.48,
+      "text": "happen and he is amazing."
+    },
+    {
+      "t": 2547.08,
+      "text": ""
+    },
+    {
+      "t": 2547.09,
+      "text": "[Laughter]"
+    },
+    {
+      "t": 2551.349,
+      "text": ""
+    },
+    {
+      "t": 2551.359,
+      "text": "Thank you."
+    },
+    {
+      "t": 2555.589,
+      "text": ""
+    },
+    {
+      "t": 2555.599,
+      "text": "Okay,"
+    },
+    {
+      "t": 2558.23,
+      "text": ""
+    },
+    {
+      "t": 2558.24,
+      "text": "what is next"
+    },
+    {
+      "t": 2560.39,
+      "text": ""
+    },
+    {
+      "t": 2560.4,
+      "text": "now for the storm uh character asset?"
+    },
+    {
+      "t": 2563.99,
+      "text": ""
+    },
+    {
+      "t": 2564.0,
+      "text": "This will be released with Blender 5.0"
+    },
+    {
+      "t": 2566.55,
+      "text": ""
+    },
+    {
+      "t": 2566.56,
+      "text": "since it has these new updates for"
+    },
+    {
+      "t": 2568.79,
+      "text": ""
+    },
+    {
+      "t": 2568.8,
+      "text": "override transforms in uh November."
+    },
+    {
+      "t": 2572.79,
+      "text": ""
+    },
+    {
+      "t": 2572.8,
+      "text": "Uh and additionally, that's what I said."
+    },
+    {
+      "t": 2576.55,
+      "text": ""
+    },
+    {
+      "t": 2576.56,
+      "text": "Uh additionally, the plan is to create a"
+    },
+    {
+      "t": 2579.67,
+      "text": ""
+    },
+    {
+      "t": 2579.68,
+      "text": "facial rigging course on"
+    },
+    {
+      "t": 2580.95,
+      "text": ""
+    },
+    {
+      "t": 2580.96,
+      "text": "studio.blender.org that goes over these"
+    },
+    {
+      "t": 2583.43,
+      "text": ""
+    },
+    {
+      "t": 2583.44,
+      "text": "steps and um and additional to that uh"
+    },
+    {
+      "t": 2588.55,
+      "text": ""
+    },
+    {
+      "t": 2588.56,
+      "text": "some proper documentation on um these"
+    },
+    {
+      "t": 2592.39,
+      "text": ""
+    },
+    {
+      "t": 2592.4,
+      "text": "features as well."
+    },
+    {
+      "t": 2594.23,
+      "text": ""
+    },
+    {
+      "t": 2594.24,
+      "text": "Um,"
+    },
+    {
+      "t": 2596.55,
+      "text": ""
+    },
+    {
+      "t": 2596.56,
+      "text": "I would love to work on actually uh rig"
+    },
+    {
+      "t": 2600.15,
+      "text": ""
+    },
+    {
+      "t": 2600.16,
+      "text": "generation regarding this setup where I"
+    },
+    {
+      "t": 2603.109,
+      "text": ""
+    },
+    {
+      "t": 2603.119,
+      "text": "think a lot of these pointer bones and"
+    },
+    {
+      "t": 2606.069,
+      "text": ""
+    },
+    {
+      "t": 2606.079,
+      "text": "um I setups are generatable and and that"
+    },
+    {
+      "t": 2610.23,
+      "text": ""
+    },
+    {
+      "t": 2610.24,
+      "text": "way it will scale easily into bigger"
+    },
+    {
+      "t": 2612.47,
+      "text": ""
+    },
+    {
+      "t": 2612.48,
+      "text": "productions"
+    },
+    {
+      "t": 2614.069,
+      "text": ""
+    },
+    {
+      "t": 2614.079,
+      "text": "um where characters can be partially"
+    },
+    {
+      "t": 2616.95,
+      "text": ""
+    },
+    {
+      "t": 2616.96,
+      "text": "automated like facial rigging. Um"
+    },
+    {
+      "t": 2621.589,
+      "text": ""
+    },
+    {
+      "t": 2621.599,
+      "text": "then there is the whole topic of"
+    },
+    {
+      "t": 2623.349,
+      "text": ""
+    },
+    {
+      "t": 2623.359,
+      "text": "geometry nodes hair simulation based on"
+    },
+    {
+      "t": 2626.23,
+      "text": ""
+    },
+    {
+      "t": 2626.24,
+      "text": "animated input. Right now uh the hair it"
+    },
+    {
+      "t": 2630.23,
+      "text": ""
+    },
+    {
+      "t": 2630.24,
+      "text": "is animatable. You can use simple FK"
+    },
+    {
+      "t": 2633.589,
+      "text": ""
+    },
+    {
+      "t": 2633.599,
+      "text": "bones in order to uh manipulate the"
+    },
+    {
+      "t": 2635.91,
+      "text": ""
+    },
+    {
+      "t": 2635.92,
+      "text": "hair. But um Lucas"
+    },
+    {
+      "t": 2641.75,
+      "text": ""
+    },
+    {
+      "t": 2641.76,
+      "text": "Thorn"
+    },
+    {
+      "t": 2643.19,
+      "text": ""
+    },
+    {
+      "t": 2643.2,
+      "text": ">> Ton uh he will give a talk uh later this"
+    },
+    {
+      "t": 2646.79,
+      "text": ""
+    },
+    {
+      "t": 2646.8,
+      "text": "conference about uh the the progress on"
+    },
+    {
+      "t": 2649.829,
+      "text": ""
+    },
+    {
+      "t": 2649.839,
+      "text": "hair simulation. Um but the goal is to"
+    },
+    {
+      "t": 2652.71,
+      "text": ""
+    },
+    {
+      "t": 2652.72,
+      "text": "to um combine or like have hair"
+    },
+    {
+      "t": 2656.309,
+      "text": ""
+    },
+    {
+      "t": 2656.319,
+      "text": "simulation based on on animated input"
+    },
+    {
+      "t": 2659.19,
+      "text": ""
+    },
+    {
+      "t": 2659.2,
+      "text": "and that would be really uh cool"
+    },
+    {
+      "t": 2663.19,
+      "text": ""
+    },
+    {
+      "t": 2663.2,
+      "text": "and that was the talk. So thank you very"
+    },
+    {
+      "t": 2665.829,
+      "text": ""
+    },
+    {
+      "t": 2665.839,
+      "text": "much."
+    },
+    {
+      "t": 2678.309,
+      "text": ""
+    },
+    {
+      "t": 2678.319,
+      "text": "There's still some room for questions."
+    },
+    {
+      "t": 2681.43,
+      "text": ""
+    },
+    {
+      "t": 2681.44,
+      "text": "Uh, keep in mind I'm an animator, but go"
+    },
+    {
+      "t": 2684.069,
+      "text": ""
+    },
+    {
+      "t": 2684.079,
+      "text": "ahead. Uh, yeah."
+    },
+    {
+      "t": 2685.829,
+      "text": ""
+    },
+    {
+      "t": 2685.839,
+      "text": ">> Uh, I have a question in regards to"
+    },
+    {
+      "t": 2687.99,
+      "text": ""
+    },
+    {
+      "t": 2688.0,
+      "text": "action constraints. Is there a specific"
+    },
+    {
+      "t": 2690.47,
+      "text": ""
+    },
+    {
+      "t": 2690.48,
+      "text": "reason"
+    },
+    {
+      "t": 2691.43,
+      "text": ""
+    },
+    {
+      "t": 2691.44,
+      "text": ">> that you didn't talk about action"
+    },
+    {
+      "t": 2692.79,
+      "text": ""
+    },
+    {
+      "t": 2692.8,
+      "text": "constraints in the setup? Are they"
+    },
+    {
+      "t": 2694.63,
+      "text": ""
+    },
+    {
+      "t": 2694.64,
+      "text": "included? And, uh,"
+    },
+    {
+      "t": 2696.79,
+      "text": ""
+    },
+    {
+      "t": 2696.8,
+      "text": ">> I've been thinking about it. This is"
+    },
+    {
+      "t": 2698.47,
+      "text": ""
+    },
+    {
+      "t": 2698.48,
+      "text": "merely my"
+    },
+    {
+      "t": 2701.19,
+      "text": ""
+    },
+    {
+      "t": 2701.2,
+      "text": ">> lack of"
+    },
+    {
+      "t": 2703.829,
+      "text": ""
+    },
+    {
+      "t": 2703.839,
+      "text": "experience into using action"
+    },
+    {
+      "t": 2706.069,
+      "text": ""
+    },
+    {
+      "t": 2706.079,
+      "text": "constraints. Um"
+    },
+    {
+      "t": 2708.23,
+      "text": ""
+    },
+    {
+      "t": 2708.24,
+      "text": ">> repeat the question into the microphone."
+    },
+    {
+      "t": 2709.75,
+      "text": ""
+    },
+    {
+      "t": 2709.76,
+      "text": ">> Yes, I will repeat the question into the"
+    },
+    {
+      "t": 2712.069,
+      "text": ""
+    },
+    {
+      "t": 2712.079,
+      "text": "microphone. Thank you. Uh the question"
+    },
+    {
+      "t": 2714.55,
+      "text": ""
+    },
+    {
+      "t": 2714.56,
+      "text": "is um what about uh action constraints"
+    },
+    {
+      "t": 2718.069,
+      "text": ""
+    },
+    {
+      "t": 2718.079,
+      "text": "and why is it not uh and that is not"
+    },
+    {
+      "t": 2721.19,
+      "text": ""
+    },
+    {
+      "t": 2721.2,
+      "text": "incorporated in this uh rig? Um"
+    },
+    {
+      "t": 2725.589,
+      "text": ""
+    },
+    {
+      "t": 2725.599,
+      "text": "yeah, I don't have enough experience to"
+    },
+    {
+      "t": 2727.99,
+      "text": ""
+    },
+    {
+      "t": 2728.0,
+      "text": "give you a proper answer on that, but uh"
+    },
+    {
+      "t": 2732.15,
+      "text": ""
+    },
+    {
+      "t": 2732.16,
+      "text": "I for me it wasn't needed yet until um"
+    },
+    {
+      "t": 2736.23,
+      "text": ""
+    },
+    {
+      "t": 2736.24,
+      "text": "with with the flexibility that I got out"
+    },
+    {
+      "t": 2738.79,
+      "text": ""
+    },
+    {
+      "t": 2738.8,
+      "text": "of the rig without action constraints."
+    },
+    {
+      "t": 2741.51,
+      "text": ""
+    },
+    {
+      "t": 2741.52,
+      "text": "So yeah."
+    },
+    {
+      "t": 2743.109,
+      "text": ""
+    },
+    {
+      "t": 2743.119,
+      "text": ">> Okay. Then I had a a quick second"
+    },
+    {
+      "t": 2744.87,
+      "text": ""
+    },
+    {
+      "t": 2744.88,
+      "text": "question in regards to the override the"
+    },
+    {
+      "t": 2747.03,
+      "text": ""
+    },
+    {
+      "t": 2747.04,
+      "text": "um the rotation or the temp switch. I"
+    },
+    {
+      "t": 2750.15,
+      "text": ""
+    },
+    {
+      "t": 2750.16,
+      "text": "think how does that reflect in the graph"
+    },
+    {
+      "t": 2752.39,
+      "text": ""
+    },
+    {
+      "t": 2752.4,
+      "text": "editor when you are"
+    },
+    {
+      "t": 2753.43,
+      "text": ""
+    },
+    {
+      "t": 2753.44,
+      "text": ">> yeah that's a good question that is a"
+    },
+    {
+      "t": 2754.95,
+      "text": ""
+    },
+    {
+      "t": 2754.96,
+      "text": "trade-off I have to say because it uses"
+    },
+    {
+      "t": 2758.309,
+      "text": ""
+    },
+    {
+      "t": 2758.319,
+      "text": "um yeah the it uses the the values of"
+    },
+    {
+      "t": 2762.39,
+      "text": ""
+    },
+    {
+      "t": 2762.4,
+      "text": "its local position so you will end up"
+    },
+    {
+      "t": 2764.87,
+      "text": ""
+    },
+    {
+      "t": 2764.88,
+      "text": "with interpolation that is both rotation"
+    },
+    {
+      "t": 2767.829,
+      "text": ""
+    },
+    {
+      "t": 2767.839,
+      "text": "and translation so yeah that's a"
+    },
+    {
+      "t": 2771.27,
+      "text": ""
+    },
+    {
+      "t": 2771.28,
+      "text": "trade-off for sure yeah anyone else yeah"
+    },
+    {
+      "t": 2775.19,
+      "text": ""
+    },
+    {
+      "t": 2775.2,
+      "text": ">> it was about the just to know what kind"
+    },
+    {
+      "t": 2778.309,
+      "text": ""
+    },
+    {
+      "t": 2778.319,
+      "text": "of object is Is it is it a bendy bone or"
+    },
+    {
+      "t": 2782.95,
+      "text": ""
+    },
+    {
+      "t": 2782.96,
+      "text": ">> No, I I simply used an one edge loop of"
+    },
+    {
+      "t": 2786.71,
+      "text": ""
+    },
+    {
+      "t": 2786.72,
+      "text": "the actual mesh and duplicate like"
+    },
+    {
+      "t": 2789.19,
+      "text": ""
+    },
+    {
+      "t": 2789.2,
+      "text": "extracted that so I have the exact"
+    },
+    {
+      "t": 2791.19,
+      "text": ""
+    },
+    {
+      "t": 2791.2,
+      "text": "position of the lip um as um as the"
+    },
+    {
+      "t": 2795.829,
+      "text": ""
+    },
+    {
+      "t": 2795.839,
+      "text": "ribbon guide. So it's it's not a fancy"
+    },
+    {
+      "t": 2797.91,
+      "text": ""
+    },
+    {
+      "t": 2797.92,
+      "text": "curve or anything. It's just a weighted"
+    },
+    {
+      "t": 2800.55,
+      "text": ""
+    },
+    {
+      "t": 2800.56,
+      "text": "geometry and that has been used as like"
+    },
+    {
+      "t": 2805.67,
+      "text": ""
+    },
+    {
+      "t": 2805.68,
+      "text": ">> and you conrain with"
+    },
+    {
+      "t": 2807.99,
+      "text": ""
+    },
+    {
+      "t": 2808.0,
+      "text": ">> um it uses uh a location constraint"
+    },
+    {
+      "t": 2810.63,
+      "text": ""
+    },
+    {
+      "t": 2810.64,
+      "text": "based on the vertex group. So you can"
+    },
+    {
+      "t": 2812.87,
+      "text": ""
+    },
+    {
+      "t": 2812.88,
+      "text": "just select one single vertex and that"
+    },
+    {
+      "t": 2815.43,
+      "text": ""
+    },
+    {
+      "t": 2815.44,
+      "text": "will uh then be the the pointer for for"
+    },
+    {
+      "t": 2819.51,
+      "text": ""
+    },
+    {
+      "t": 2819.52,
+      "text": "the individual bones. Yeah, relatively"
+    },
+    {
+      "t": 2821.91,
+      "text": ""
+    },
+    {
+      "t": 2821.92,
+      "text": "simple in that sense. Yeah."
+    },
+    {
+      "t": 2823.99,
+      "text": ""
+    },
+    {
+      "t": 2824.0,
+      "text": ">> Cool."
+    },
+    {
+      "t": 2825.67,
+      "text": ""
+    },
+    {
+      "t": 2825.68,
+      "text": ">> Yeah."
+    },
+    {
+      "t": 2826.39,
+      "text": ""
+    },
+    {
+      "t": 2826.4,
+      "text": ">> Um I saw that you have multiple like a"
+    },
+    {
+      "t": 2829.51,
+      "text": ""
+    },
+    {
+      "t": 2829.52,
+      "text": "nomen capture for your bone groups like"
+    },
+    {
+      "t": 2831.67,
+      "text": ""
+    },
+    {
+      "t": 2831.68,
+      "text": "global local micro. Could you share a"
+    },
+    {
+      "t": 2834.15,
+      "text": ""
+    },
+    {
+      "t": 2834.16,
+      "text": "bit about why you think this is"
+    },
+    {
+      "t": 2837.27,
+      "text": ""
+    },
+    {
+      "t": 2837.28,
+      "text": ">> okay that part is was it yeah so the"
+    },
+    {
+      "t": 2842.15,
+      "text": ""
+    },
+    {
+      "t": 2842.16,
+      "text": "question is about bone groups and why I"
+    },
+    {
+      "t": 2844.63,
+      "text": ""
+    },
+    {
+      "t": 2844.64,
+      "text": "use specific names for specific bone"
+    },
+    {
+      "t": 2846.63,
+      "text": ""
+    },
+    {
+      "t": 2846.64,
+      "text": "groups and how to that is not final."
+    },
+    {
+      "t": 2850.63,
+      "text": ""
+    },
+    {
+      "t": 2850.64,
+      "text": "So uh that was mainly um"
+    },
+    {
+      "t": 2855.19,
+      "text": ""
+    },
+    {
+      "t": 2855.2,
+      "text": "I would say an initial setup where as an"
+    },
+    {
+      "t": 2857.91,
+      "text": ""
+    },
+    {
+      "t": 2857.92,
+      "text": "animator I would like to block in global"
+    },
+    {
+      "t": 2860.55,
+      "text": ""
+    },
+    {
+      "t": 2860.56,
+      "text": "controls and then turn on local controls"
+    },
+    {
+      "t": 2863.51,
+      "text": ""
+    },
+    {
+      "t": 2863.52,
+      "text": "and then go into micro controls so to"
+    },
+    {
+      "t": 2865.99,
+      "text": ""
+    },
+    {
+      "t": 2866.0,
+      "text": "speak. So it's more of a animation"
+    },
+    {
+      "t": 2868.95,
+      "text": ""
+    },
+    {
+      "t": 2868.96,
+      "text": "workflow rather than a rigging u yeah"
+    },
+    {
+      "t": 2872.55,
+      "text": ""
+    },
+    {
+      "t": 2872.56,
+      "text": "distribution. So"
+    },
+    {
+      "t": 2874.63,
+      "text": ""
+    },
+    {
+      "t": 2874.64,
+      "text": ">> yeah,"
+    },
+    {
+      "t": 2875.03,
+      "text": ""
+    },
+    {
+      "t": 2875.04,
+      "text": ">> sorry to this question. You have an LTC"
+    },
+    {
+      "t": 2878.069,
+      "text": ""
+    },
+    {
+      "t": 2878.079,
+      "text": "bone group."
+    },
+    {
+      "t": 2880.39,
+      "text": ""
+    },
+    {
+      "t": 2880.4,
+      "text": ">> Yes. Uh the question is like there's an"
+    },
+    {
+      "t": 2883.109,
+      "text": ""
+    },
+    {
+      "t": 2883.119,
+      "text": "LTC bone group. Uh what is that? LTC"
+    },
+    {
+      "t": 2886.47,
+      "text": ""
+    },
+    {
+      "t": 2886.48,
+      "text": "stands for latis. So the latises that"
+    },
+    {
+      "t": 2889.19,
+      "text": ""
+    },
+    {
+      "t": 2889.2,
+      "text": "are hooked up to bones are are a"
+    },
+    {
+      "t": 2891.75,
+      "text": ""
+    },
+    {
+      "t": 2891.76,
+      "text": "separate group just for my own sanity."
+    },
+    {
+      "t": 2894.87,
+      "text": ""
+    },
+    {
+      "t": 2894.88,
+      "text": "Anybody else? Yep."
+    },
+    {
+      "t": 2896.71,
+      "text": ""
+    },
+    {
+      "t": 2896.72,
+      "text": ">> Uh speaking about the rib, how do you"
+    },
+    {
+      "t": 2899.91,
+      "text": ""
+    },
+    {
+      "t": 2899.92,
+      "text": "achieve that the itself is about the"
+    },
+    {
+      "t": 2903.51,
+      "text": ""
+    },
+    {
+      "t": 2903.52,
+      "text": "ribbon but then the ribbon itself is by"
+    },
+    {
+      "t": 2906.549,
+      "text": ""
+    },
+    {
+      "t": 2906.559,
+      "text": "the rig without dependence."
+    },
+    {
+      "t": 2909.91,
+      "text": ""
+    },
+    {
+      "t": 2909.92,
+      "text": ">> Um"
+    },
+    {
+      "t": 2912.549,
+      "text": ""
+    },
+    {
+      "t": 2912.559,
+      "text": "yeah that's"
+    },
+    {
+      "t": 2916.069,
+      "text": ""
+    },
+    {
+      "t": 2916.079,
+      "text": "uh how does that even work? Um"
+    },
+    {
+      "t": 2920.39,
+      "text": ""
+    },
+    {
+      "t": 2920.4,
+      "text": "uh let me see let me see if I can let me"
+    },
+    {
+      "t": 2923.51,
+      "text": ""
+    },
+    {
+      "t": 2923.52,
+      "text": "repeat the question first and then"
+    },
+    {
+      "t": 2924.95,
+      "text": ""
+    },
+    {
+      "t": 2924.96,
+      "text": "meanwhile I think about it. The question"
+    },
+    {
+      "t": 2926.95,
+      "text": ""
+    },
+    {
+      "t": 2926.96,
+      "text": "is how does the ribbon"
+    },
+    {
+      "t": 2930.309,
+      "text": ""
+    },
+    {
+      "t": 2930.319,
+      "text": "um is deformed by by the rig but it's"
+    },
+    {
+      "t": 2936.309,
+      "text": ""
+    },
+    {
+      "t": 2936.319,
+      "text": "also deforming the mesh itself. And how"
+    },
+    {
+      "t": 2938.79,
+      "text": ""
+    },
+    {
+      "t": 2938.8,
+      "text": "does that not create a dependency cycle?"
+    },
+    {
+      "t": 2941.589,
+      "text": ""
+    },
+    {
+      "t": 2941.599,
+      "text": "Um the bones that are guiding the ribbon"
+    },
+    {
+      "t": 2945.829,
+      "text": ""
+    },
+    {
+      "t": 2945.839,
+      "text": "are not attached like they're they're"
+    },
+    {
+      "t": 2948.069,
+      "text": ""
+    },
+    {
+      "t": 2948.079,
+      "text": "not uh in the same hierarchy as the"
+    },
+    {
+      "t": 2950.71,
+      "text": ""
+    },
+    {
+      "t": 2950.72,
+      "text": "deform bones on the mesh. So the control"
+    },
+    {
+      "t": 2953.19,
+      "text": ""
+    },
+    {
+      "t": 2953.2,
+      "text": "bones are only deforming the ribbon and"
+    },
+    {
+      "t": 2957.349,
+      "text": ""
+    },
+    {
+      "t": 2957.359,
+      "text": "that uh is the way to to separate those"
+    },
+    {
+      "t": 2961.19,
+      "text": ""
+    },
+    {
+      "t": 2961.2,
+      "text": "two and avoid that dependency cycle."
+    },
+    {
+      "t": 2963.75,
+      "text": ""
+    },
+    {
+      "t": 2963.76,
+      "text": "Yeah."
+    },
+    {
+      "t": 2967.75,
+      "text": ""
+    },
+    {
+      "t": 2967.76,
+      "text": "Okay. Well, thanks everybody for"
+    },
+    {
+      "t": 2969.75,
+      "text": ""
+    },
+    {
+      "t": 2969.76,
+      "text": "attending."
+    },
+    {
+      "t": 2971.82,
+      "text": ""
+    },
+    {
+      "t": 2971.83,
+      "text": "[Applause]"
+    }
+  ],
+  "requested_windows": [
+    [
+      1063,
+      1220
+    ]
+  ],
+  "review_scope": "Only selected windows read; full caption file retained as source evidence, not a full review."
+}

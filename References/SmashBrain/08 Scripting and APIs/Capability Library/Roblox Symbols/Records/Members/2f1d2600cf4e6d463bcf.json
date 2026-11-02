@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/Explosion/properties/Explosion.Position",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Explosion.yaml",
+  "source_sha256": "7dbfbf638c1d190e0fbc8de99092b9ab43a01ee379166d357df8c7110fa67b05",
+  "member_sha256": "399b38ef9c40fc6518c1a76ece6bd5298c57883bd430345801da2d106d2054f8",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Explosion.Position",
+      "summary": "This property is the position of the center of the `Class.Explosion`. It\nis defined in world-space and not influenced by the `Class.Explosion`\nparent.\n",
+      "description": "This property is the position of the center of the `Class.Explosion`. It\nis defined in world-space and not influenced by the `Class.Explosion`\nparent.\n\n`Class.BasePart|BaseParts` will be influenced by the `Class.Explosion` if\nthey are within `Class.Explosion.BlastRadius` studs of the explosion's\nposition.\n\nThe effect of an explosion is instantaneous. This means that although the\nposition of an explosion can be changed after it has been set it cannot\naffect two different areas. Once an explosion has been 'detonated',\nshortly after parenting it to a descendant of the `Class.Workspace`, it\nwill not do so again. In some cases the visual effect of the explosion\nwill move but it will have no effect.\n\nFor this reason a new Explosion should be created if the developer wants\nan explosion to appear at a different position.\n",
+      "code_samples": [
+        "Explosion-Instantiation"
+      ],
+      "type": "Vector3",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarBehavior"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,15 @@
+PASS bucket burst and fractional refill
+PASS bucket backward timestamp denied without refill
+PASS bucket excessive cost and nonfinite input rejected
+PASS retry bounded growth and injected jitter
+PASS retry rejects invalid contract
+PASS scope reverses cleanup and expires old work
+PASS scope isolates cleanup error and rejects stale registration
+PASS revision old acknowledgement keeps newer edits dirty
+PASS revision stale ack cannot move durable backward
+PASS ring capacity ordering and copy ownership
+PASS ring truncation and empty read
+PASS cue crossing catches skipped exact timestamp
+PASS cue interval boundary has no repeat and rewind is empty
+PASS cue invalid times rejected
+TOTAL 14 PASSED

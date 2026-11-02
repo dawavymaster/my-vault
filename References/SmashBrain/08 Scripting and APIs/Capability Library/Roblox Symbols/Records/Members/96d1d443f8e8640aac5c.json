@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/EditableImage/properties/EditableImage.Size",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/EditableImage.yaml",
+  "source_sha256": "3b0b5c47634272300b9c4cf9e547706057b1189de8871af167ed381569c99067",
+  "member_sha256": "b5172ffc34c80101c01d8986823913bc7e180aff24f5241a697d7a2b07816187",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "EditableImage.Size",
+      "summary": "Size of the `EditableImage` in pixels.\n",
+      "description": "Size of the `EditableImage` in pixels. The maximum size is\n1024&times;1024. An `EditableImage` cannot be resized; this property is\nread-only. In order to resize or crop an image, create a new\n`EditableImage` and use\n`Class.EditableImage:DrawImageTransformed()|DrawImageTransformed()` to\ntransfer the contents; then call\n`Class.EditableImage:Destroy()|Destroy()`.\n",
+      "code_samples": [],
+      "type": "Vector2",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": [
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

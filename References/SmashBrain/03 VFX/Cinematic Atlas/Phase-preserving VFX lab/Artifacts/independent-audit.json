@@ -1,0 +1,71 @@
+{
+  "checkedUtc": "2026-10-16T09:36:47.129714+00:00",
+  "checks": [
+    {
+      "name": "uniform stored schedule finite strictly ordered and declared clock valid",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "uniform saved RGBA frames native and atlas cells exact with transparent gutters",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "phase stored schedule finite strictly ordered and declared clock valid",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "phase saved RGBA frames native and atlas cells exact with transparent gutters",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "all32 saved PNG raw-byte hashes match",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "fresh audit process reproduces32 decoded RGBA frames",
+      "passed": true,
+      "evidence": {
+        "matched": 32,
+        "total": 32
+      }
+    },
+    {
+      "name": "exactly15 paired native images unchanged",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "reject swapped blank and peak atlas cells",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "reject contaminated gutter",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "reject truncated atlas",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "reject duplicated source timestamp",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "reject nonfinite source timestamp",
+      "passed": true,
+      "evidence": null
+    }
+  ],
+  "passed": 12,
+  "total": 12,
+  "scope": "Independent saved-export reader and fresh-process regeneration. Synthetic corruptions existed in memory only. Checks do not emulate GPU filtering, Roblox frame traversal or network clocks."
+}

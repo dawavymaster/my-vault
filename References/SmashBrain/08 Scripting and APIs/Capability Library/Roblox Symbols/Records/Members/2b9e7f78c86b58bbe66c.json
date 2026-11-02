@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/InputBinding/properties/InputBinding.PrimaryModifier",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/InputBinding.yaml",
+  "source_sha256": "d236f5bc710ba4009ca15c4f2bc23ceb01da59ec491deb0b0df064fa9461fdee",
+  "member_sha256": "3289f5062c74397da2c570f547214f18d8f9086e19f763993fd5f86bc0204c02",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "InputBinding.PrimaryModifier",
+      "summary": "Specifies a primary `Enum.KeyCode` that must be pressed for the binding to\nactivate.\n",
+      "description": "Specifies a `Enum.KeyCode` that serves as a required modifier for the\nbinding. The `Class.InputBinding` will only trigger the parent\n`Class.InputAction` if this input is pressed prior to\n`Class.InputBinding.KeyCode|KeyCode`,\n`Class.InputBinding.UIButton|UIButton`, or composite directions.\n\nThere is no ordering requirement between\n`Class.InputBinding.PrimaryModifier|PrimaryModifier` and\n`Class.InputBinding.SecondaryModifier|SecondaryModifier`. If both\nproperties are set, both modifiers must be pressed to activate the\nbinding, but the order in which they are pressed does not matter.\n\nIf set to `Enum.KeyCode.Unknown`, no primary modifier is required.\n",
+      "code_samples": [],
+      "type": "KeyCode",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

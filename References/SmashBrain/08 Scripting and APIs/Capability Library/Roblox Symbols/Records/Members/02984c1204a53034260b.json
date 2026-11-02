@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/EditableMesh/methods/EditableMesh:Clear",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/EditableMesh.yaml",
+  "source_sha256": "651ee351f71685090ff2cd1583c46a71bf7e7dc20bef423a7b9e349ff05b5576",
+  "member_sha256": "cdff8adf17dc9e02e0b901c5f8f18e3243787e00cb4fd234a2c3a6571b5074f6",
+  "source_ordinals": [
+    16
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "EditableMesh:Clear",
+      "summary": "Clears all of an EditableMesh's geometry.\n",
+      "description": "Removes all vertex data (including positions, normals, UV coordinates, and\ncolors), faces, bones, and FACS data without destroying the\n`Class.EditableMesh` or its allocated space.\n\nThis method cannot be called on a fixed-size mesh (where\n`Class.EditableMesh.FixedSize|FixedSize` is `true`). Attempting to do so\nthrows an error because fixed-size meshes do not allow adding or removing\nelements.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,520 @@
+{
+  "reviewedAtUTC": "2026-10-16T10:25:28.157070+00:00",
+  "reviewer": "verify_engineering_agents",
+  "scope": "Independent read-only claim, link, provenance and arithmetic review; saved-scene reports examined, not rerun in Blender. Three existing demo files decoded for structural validation. No source or vault files edited.",
+  "filesRead": [
+    "session06_bake_lab.py",
+    "session06_bake_compatible.py",
+    "session06_bake_verify.py",
+    "session06_bake_targeted.py",
+    "session06_bake_package.py",
+    "session06-root-manifest.json",
+    "session06-bake/experiment.json",
+    "session06-bake/compatible-euler/experiment.json",
+    "session06-bake/verification.json",
+    "session06-bake/targeted-verification.json",
+    "session06-bake/summary.json",
+    "session06-bake/README.md",
+    "session06-maskedmimic/sampling.json",
+    "02 R6 Animation/Cinematic Atlas/Dense motion bake lab/More animation keys can amplify a rotation discontinuity.md",
+    "02 R6 Animation/Cinematic Atlas/Dense motion bake lab/Judge bake error in both scene space and the shot camera.md",
+    "02 R6 Animation/Cinematic Atlas/Dense motion bake lab/Random animation probes can miss a known brief failure.md",
+    "02 R6 Animation/Cinematic Atlas/Dense motion bake lab/A bake tolerance must state what it accepts and what it does not.md",
+    "02 R6 Animation/Cinematic Atlas/Dense motion bake lab/Give an AI animation assistant a failure case before a quality adjective.md",
+    "02 R6 Animation/Cinematic Atlas/Dense motion bake lab/Plan an expressive reach after the contact math is stable.md",
+    "02 R6 Animation/Cinematic Atlas/Dense motion bake lab/MaskedMimic - inspect constrained motion without confusing it with directed acting.md"
+  ],
+  "visualReview": {
+    "bakeSheets": [
+      "flip-comparison.png",
+      "baseline-time-compatible.png"
+    ],
+    "nativeRenderPositionsInspected": 12,
+    "sourceSheets": [
+      "reach-sheet-1.jpg",
+      "reach-sheet-2.jpg",
+      "chair-sheet-1.jpg",
+      "chair-sheet-2.jpg",
+      "sparse-cartwheel-sheet-3.jpg"
+    ],
+    "sourceSamplePositionsInspected": 39,
+    "observations": [
+      "Raw upper-arm orientation at frame 21.3125 crosses the torso; compatible and direct-source images retain the descending upper segment and forward lower segment.",
+      "The six baseline-time compatible images look very similar at the displayed native scale; this does not establish pixel equality.",
+      "The reached-marker changes, crouch/kneeling configurations, chair approach and seated posture, and sampled cartwheel inversion agree with the notes.",
+      "No continuous playback, audio inspection, perceptual scoring, or source-frame PTS verification."
+    ]
+  },
+  "primarySourcesChecked": [
+    {
+      "url": "https://research.nvidia.com/labs/par/projects/maskedmimic/",
+      "scope": "Controller conditioning, partial constraints, official demonstration categories, and code destination."
+    },
+    {
+      "url": "https://arxiv.org/html/2409.14393v1",
+      "scope": "Sections 8.3, 8.4 and 9 checked against pelvis-distance evaluation, remaining jitter, difficult motions, long-term planning and proposed dynamic interactions. No execution or benchmark reproduction."
+    },
+    {
+      "url": "https://github.com/NVlabs/ProtoMotions",
+      "scope": "Current repository overview and broader framework identity; no clone/install."
+    },
+    {
+      "url": "https://www.disneyanimation.com/process/animation/",
+      "scope": "Performance and staging statements."
+    },
+    {
+      "url": "https://www.disneyanimation.com/process/hand-drawn-animation/",
+      "scope": "Mini Maui pantomime and CG/hand-drawn eyeline coordination."
+    },
+    {
+      "url": "https://docs.blender.org/api/main/mathutils.html",
+      "scope": "Reviewer retrieval failed with web tool internal error and direct HTTP403. The actual executed code and saved logs support that the compatibility argument was accepted by local Blender 4.4.3; reviewer did not independently reread this API page."
+    }
+  ],
+  "checks": [
+    {
+      "name": "Seven canonical note hashes match root manifest",
+      "pass": true,
+      "detail": [
+        {
+          "path": "02 R6 Animation/Cinematic Atlas/Dense motion bake lab/More animation keys can amplify a rotation discontinuity.md",
+          "sha256": "269d455eb6c31444083d3ffc149acc6d0876f1a34d024de1e474da54cb907791",
+          "matches": true
+        },
+        {
+          "path": "02 R6 Animation/Cinematic Atlas/Dense motion bake lab/Judge bake error in both scene space and the shot camera.md",
+          "sha256": "bb87eae84b2962315214a18fcd28e8b7718980f2aa8eb0a9260e9c5d90ef13d2",
+          "matches": true
+        },
+        {
+          "path": "02 R6 Animation/Cinematic Atlas/Dense motion bake lab/Random animation probes can miss a known brief failure.md",
+          "sha256": "ed8e62201560b22b856558e28bb38dc802775f8dd7e54f93d5d143bc16c5e312",
+          "matches": true
+        },
+        {
+          "path": "02 R6 Animation/Cinematic Atlas/Dense motion bake lab/A bake tolerance must state what it accepts and what it does not.md",
+          "sha256": "d5fba9ee3b090fea1449971a968961522244046b27fa237699aabc7d8b429141",
+          "matches": true
+        },
+        {
+          "path": "02 R6 Animation/Cinematic Atlas/Dense motion bake lab/Give an AI animation assistant a failure case before a quality adjective.md",
+          "sha256": "efce8ec184c147415add3c3623efee4e382425c49b6bceb14073f982e23f18d8",
+          "matches": true
+        },
+        {
+          "path": "02 R6 Animation/Cinematic Atlas/Dense motion bake lab/Plan an expressive reach after the contact math is stable.md",
+          "sha256": "0fe897c438e195a77d0bfe74ab4dfbe9d604719e6259fb131e8c21771120aa01",
+          "matches": true
+        },
+        {
+          "path": "02 R6 Animation/Cinematic Atlas/Dense motion bake lab/MaskedMimic - inspect constrained motion without confusing it with directed acting.md",
+          "sha256": "e076a57386c4bd63246aa66a858b4357a82d2617c7bd2b312a3465123318dd40",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "name": "Declared body word counts sum to 3675",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Reviewed local Markdown link targets exist",
+      "pass": true,
+      "detail": {
+        "count": 73,
+        "missing": []
+      }
+    },
+    {
+      "name": "All sixteen saved bake scene hashes match",
+      "pass": true,
+      "detail": [
+        {
+          "path": "session06-bake\\planted-step-1.blend",
+          "matches": true
+        },
+        {
+          "path": "session06-bake\\planted-step-0p5.blend",
+          "matches": true
+        },
+        {
+          "path": "session06-bake\\planted-step-0p25.blend",
+          "matches": true
+        },
+        {
+          "path": "session06-bake\\planted-step-0p125.blend",
+          "matches": true
+        },
+        {
+          "path": "session06-bake\\following-step-1.blend",
+          "matches": true
+        },
+        {
+          "path": "session06-bake\\following-step-0p5.blend",
+          "matches": true
+        },
+        {
+          "path": "session06-bake\\following-step-0p25.blend",
+          "matches": true
+        },
+        {
+          "path": "session06-bake\\following-step-0p125.blend",
+          "matches": true
+        },
+        {
+          "path": "session06-bake\\compatible-euler\\planted-step-1.blend",
+          "matches": true
+        },
+        {
+          "path": "session06-bake\\compatible-euler\\planted-step-0p5.blend",
+          "matches": true
+        },
+        {
+          "path": "session06-bake\\compatible-euler\\planted-step-0p25.blend",
+          "matches": true
+        },
+        {
+          "path": "session06-bake\\compatible-euler\\planted-step-0p125.blend",
+          "matches": true
+        },
+        {
+          "path": "session06-bake\\compatible-euler\\following-step-1.blend",
+          "matches": true
+        },
+        {
+          "path": "session06-bake\\compatible-euler\\following-step-0p5.blend",
+          "matches": true
+        },
+        {
+          "path": "session06-bake\\compatible-euler\\following-step-0p25.blend",
+          "matches": true
+        },
+        {
+          "path": "session06-bake\\compatible-euler\\following-step-0p125.blend",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "name": "All eighteen native render hashes and sizes match",
+      "pass": true,
+      "detail": [
+        {
+          "path": "session06-bake\\planted-step1.png",
+          "matches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "path": "session06-bake\\planted-step0p125.png",
+          "matches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "path": "session06-bake\\planted-live-source.png",
+          "matches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "path": "session06-bake\\following-step1.png",
+          "matches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "path": "session06-bake\\following-step0p125.png",
+          "matches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "path": "session06-bake\\following-live-source.png",
+          "matches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "path": "session06-bake\\compatible-euler\\planted-step1.png",
+          "matches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "path": "session06-bake\\compatible-euler\\planted-step0p125.png",
+          "matches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "path": "session06-bake\\compatible-euler\\planted-live-source.png",
+          "matches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "path": "session06-bake\\compatible-euler\\following-step1.png",
+          "matches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "path": "session06-bake\\compatible-euler\\following-step0p125.png",
+          "matches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "path": "session06-bake\\compatible-euler\\following-live-source.png",
+          "matches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "path": "session06-bake\\planted-flip-raw.png",
+          "matches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "path": "session06-bake\\planted-flip-compatible.png",
+          "matches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "path": "session06-bake\\planted-flip-source.png",
+          "matches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "path": "session06-bake\\following-flip-raw.png",
+          "matches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "path": "session06-bake\\following-flip-compatible.png",
+          "matches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "path": "session06-bake\\following-flip-source.png",
+          "matches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Two source scene hashes remain unchanged",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "All bake evidence copies agree with external originals",
+      "pass": true,
+      "detail": {
+        "count": 53,
+        "mismatches": []
+      }
+    },
+    {
+      "name": "Archived script matches session06_bake_lab.py",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Archived script matches session06_bake_compatible.py",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Archived script matches session06_bake_verify.py",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Archived script matches session06_bake_targeted.py",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Schedule independently regenerates 634 positions and detects the 48.5 key-time coincidence",
+      "pass": true,
+      "detail": {
+        "1": [],
+        "0.5": [
+          48.5
+        ],
+        "0.25": [
+          48.5
+        ],
+        "0.125": [
+          48.5
+        ]
+      }
+    },
+    {
+      "name": "Sample and scalar-key counts agree with declared four schedules",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Reported worst world errors agree with saved endpoints",
+      "pass": true,
+      "detail": {
+        "maxRecomputationDelta": 1.190466075717822e-08
+      }
+    },
+    {
+      "name": "Raw failures and missed-random expectations remain explicit",
+      "pass": true,
+      "detail": {
+        "groups": [
+          [
+            2,
+            6
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            8,
+            10
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Targeted saved-scene results preserve failure and repaired bound",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Compatible source-key residual exceeds old bound but meets documented revised bound",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Three official demo hashes, sizes and decode checks pass",
+      "pass": true,
+      "detail": [
+        {
+          "id": "maskedmimic-reach",
+          "bytes": 6502757,
+          "hashMatches": true,
+          "decodeExitCode": 0,
+          "streamLine": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x720 [SAR 1:1 DAR 16:9], 1729 kb/s, 30 fps, 30 tbr, 15360 tbn (default)",
+          "decodedFrames": 901
+        },
+        {
+          "id": "maskedmimic-sparse-cartwheel",
+          "bytes": 1174021,
+          "hashMatches": true,
+          "decodeExitCode": 0,
+          "streamLine": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1280x720 [SAR 1:1 DAR 16:9], 1242 kb/s, 30 fps, 30 tbr, 15360 tbn (default)",
+          "decodedFrames": 226
+        },
+        {
+          "id": "maskedmimic-chair",
+          "bytes": 2471418,
+          "hashMatches": true,
+          "decodeExitCode": 0,
+          "streamLine": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1280x720 [SAR 1:1 DAR 16:9], 655 kb/s, 30 fps, 30 tbr, 15360 tbn (default)",
+          "decodedFrames": 900
+        }
+      ]
+    },
+    {
+      "name": "55 source sample frames and canonical copies match hashes",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Requested sampling sets contain 55 distinct per-file positions",
+      "pass": true,
+      "detail": null
+    }
+  ],
+  "findings": [
+    {
+      "severity": "low",
+      "status": "reported-to-root",
+      "title": "634 probe positions are not all off-grid at the denser schedules",
+      "locations": [
+        "session06_bake_lab.py PROBES comment",
+        "session06_bake_compatible.py PROBES comment",
+        "experiment.json withheldProbeTimes/offGridProbeTimes",
+        "More animation keys can amplify a rotation discontinuity.md",
+        "Random animation probes can miss a known brief failure.md"
+      ],
+      "evidence": "12.137 + 51 * 0.713 equals 48.5. This position is an exact key in the half-, quarter-, and eighth-frame schedules. Those densities have 633 off-grid positions plus one key-time position; step1 has 634 off-grid positions.",
+      "impact": "Small reporting error; saved maxima, known failing times, and the representation repair conclusion remain valid.",
+      "recommendation": "Qualify 634 as total probe positions and record one coincident key time for denser schedules; preserve raw historical reports rather than rewriting the evidence."
+    }
+  ],
+  "limits": [
+    "Review did not rerun sixteen Blender bakes or solver evaluation; it checked saved measurements, scripts, endpoint arithmetic, visual evidence and hashes.",
+    "No full-body retarget/export/runtime, model execution, continuous viewing or production certification established.",
+    "Two source cartwheel overview sheets and raw baseline sheet were not visually inspected by this reviewer; root reports its own broader review separately."
+  ],
+  "summary": {
+    "checksPassed": 20,
+    "checksTotal": 20,
+    "concreteIssues": 1,
+    "localLinkCount": 73
+  },
+  "rootRemediation": {
+    "utc": "2026-10-16T10:26:58.795510+00:00",
+    "issue": "Probe48.5 classified as off-grid for dense schedules",
+    "resolution": "Updated scripts, both measurement records, README and two notes to634 total probes /633 off-grid for dense schedules; values and scene files unchanged.",
+    "updatedNotesManifest": "session06-root-manifest.json",
+    "correctionRecord": "session06-audit-correction.json"
+  }
+}

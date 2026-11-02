@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Player/properties/Player.CameraMaxZoomDistance",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "c7a94be196dbae1a5bdcb7d7b48aa21f6de53fdae737eb3dc0f882952cfc65e3",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Player.CameraMaxZoomDistance",
+      "summary": "The maximum distance the player's camera is allowed to zoom out.\n",
+      "description": "This property sets the maximum distance the player's camera is allowed to\nzoom out, in studs.\n\nThe default value of this property is set by\n`Class.StarterPlayer.CameraMaxZoomDistance`. If this value is set to a\nlower value than\n`Class.Player.CameraMinZoomDistance|CameraMinZoomDistance`, it will be\nincreased to `Class.Player.CameraMinZoomDistance|CameraMinZoomDistance`.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Camera",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

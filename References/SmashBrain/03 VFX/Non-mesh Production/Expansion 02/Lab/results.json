@@ -1,0 +1,55 @@
+{
+  "scope": "Offline synthetic image/atlas and sampling experiment; no Roblox render or GPU test",
+  "checks": {
+    "png_rgba_and_row_major_roundtrip": true,
+    "reversed_row_control_detected_in_all_16_cells": true,
+    "all_16_frames_have_zero_alpha_in_eight_pixel_border": true,
+    "oversize_control_reaches_top_border": true,
+    "duplicate_control_reduces_unique_frames_16_to_15": true,
+    "registration_control_has_more_than_ten_pixel_adjacent_jump": true,
+    "alpha_weighted_filter_removes_hidden_blue_contamination": true,
+    "single_cell_peak_missed_at_30_seen_at_60": true
+  },
+  "allChecksPass": true,
+  "frameCount": 16,
+  "cellSize": 128,
+  "atlasSize": [
+    512,
+    512
+  ],
+  "gutter": 8,
+  "uncompressedRGBABytes": 1048576,
+  "rowReverseMismatches": 16,
+  "oversizeBorderSamples": 46,
+  "registration": {
+    "cleanMaxInjectedShift": 0,
+    "badMaxInjectedShift": 7,
+    "badAdjacentShiftMax": 13
+  },
+  "linearSyntheticComposites": {
+    "naive": [
+      0.35,
+      0.1,
+      0.35
+    ],
+    "alphaWeighted": [
+      0.6,
+      0.1,
+      0.1
+    ]
+  },
+  "singlePeakCell": 7,
+  "lifetimeSeconds": 0.4,
+  "peakSamplesByFPS": {
+    "30": 0,
+    "60": 1,
+    "144": 3
+  },
+  "caveats": [
+    "Pixel and alpha checks do not prove good artistic texture design.",
+    "Eight-pixel transparent border is this experiment input, not a universal safe mip budget.",
+    "No assumption that Roblox uses the deliberately incorrect synthetic filter.",
+    "PNG bytes, decoded storage and GPU residency are different quantities.",
+    "No alpha screenshot can establish smooth motion."
+  ]
+}

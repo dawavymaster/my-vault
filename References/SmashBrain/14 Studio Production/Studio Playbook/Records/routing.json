@@ -1,0 +1,283 @@
+{
+  "schema": 1,
+  "date": "2026-10-24",
+  "mode": "read-only routing; not autonomous dispatch",
+  "mandatory": [
+    "INDEX.md",
+    "99 Vault Administration/Rules/INDEX.md",
+    "99 Vault Administration/Rules/Owner preferences.md"
+  ],
+  "shared": [
+    "14 Studio Production/Agents/Operating charter.md",
+    "14 Studio Production/Studio Playbook/Studio operating contract.md"
+  ],
+  "roles": {
+    "animation": {
+      "agent": "smash-animation",
+      "profile": "14 Studio Production/Agents/Animation and Rigging Specialist.md",
+      "problem": "Pose, support, timing, rig/export/runtime continuity",
+      "deliverable": "Support ledger, reference excerpts, normal-speed candidate, known failing intervals",
+      "reading_routes": [
+        "14 Studio Production/Agents/Animation and Rigging Specialist.md",
+        "02 R6 Animation/Development Studies/Animation and rigging/INDEX.md",
+        "14 Studio Production/Studio Playbook/Efficient Production/INDEX.md",
+        "13 Tools and Plugins/Plugin Training/INDEX.md",
+        "13 Tools and Plugins/Plugin Training/Eclipse R6 animation workflow.md",
+        "02 R6 Animation/Directed Production/Eclipse and Animation/INDEX.md",
+        "02 R6 Animation/Studio Practice/Animation and Evaluation/INDEX.md",
+        "90 Research Archive/Campaigns/Studio Practice Expansion 2026-10-24/Second Pass/Animation and Reference Lab/INDEX.md"
+      ],
+      "evidence_required": "Support ledger, reference excerpts, normal-speed candidate, known failing intervals"
+    },
+    "vfx": {
+      "agent": "smash-vfx",
+      "profile": "14 Studio Production/Agents/VFX Production Specialist.md",
+      "problem": "Power readability, non-mesh spatial construction and lifecycle",
+      "deliverable": "Layer/phase/carrier sheet, target view, effect-off comparison, cancellation and reuse",
+      "reading_routes": [
+        "14 Studio Production/Agents/VFX Production Specialist.md",
+        "03 VFX/Development Studies/VFX production/INDEX.md",
+        "14 Studio Production/Studio Playbook/Efficient Production/INDEX.md",
+        "13 Tools and Plugins/Plugin Training/INDEX.md",
+        "13 Tools and Plugins/Plugin Training/Forge non-mesh authoring playbook.md",
+        "03 VFX/Directed Production/Modeling and Cinematic VFX/INDEX.md"
+      ],
+      "evidence_required": "Layer/phase/carrier sheet, target view, effect-off comparison, cancellation and reuse"
+    },
+    "cinematography": {
+      "agent": "smash-cinematography",
+      "profile": "14 Studio Production/Agents/Cinematography Specialist.md",
+      "problem": "Shot purpose, paired staging and camera handback",
+      "deliverable": "Beat/shot sheet, screen direction, contact evidence, interruption and return",
+      "reading_routes": [
+        "14 Studio Production/Agents/Cinematography Specialist.md",
+        "01 Cutscenes/Development Studies/Cinematography/INDEX.md",
+        "14 Studio Production/Studio Playbook/Efficient Production/INDEX.md",
+        "13 Tools and Plugins/Plugin Training/INDEX.md",
+        "13 Tools and Plugins/Plugin Training/Eclipse cameras layers and export.md",
+        "01 Cutscenes/Directed Production/Direction and Trailers/INDEX.md",
+        "02 R6 Animation/Studio Practice/Animation Studio Methods/INDEX.md",
+        "90 Research Archive/Campaigns/Studio Practice Expansion 2026-10-24/Second Pass/Animation and Reference Lab/INDEX.md"
+      ],
+      "evidence_required": "Beat/shot sheet, screen direction, contact evidence, interruption and return"
+    },
+    "modeling": {
+      "agent": "smash-modeling",
+      "profile": "14 Studio Production/Agents/Modeling and Materials Specialist.md",
+      "problem": "Silhouette, material response, topology and export",
+      "deliverable": "Scale/UV/material report, target-distance views, actual import comparison",
+      "reading_routes": [
+        "14 Studio Production/Agents/Modeling and Materials Specialist.md",
+        "05 Models and Materials/Development Studies/Modeling and materials/INDEX.md",
+        "14 Studio Production/Studio Playbook/Efficient Production/INDEX.md",
+        "03 VFX/Directed Production/Modeling and Cinematic VFX/INDEX.md",
+        "03 VFX/Studio Practice/Art VFX and Audio/INDEX.md",
+        "90 Research Archive/Campaigns/Studio Practice Expansion 2026-10-24/Second Pass/Art and World Production/INDEX.md"
+      ],
+      "evidence_required": "Scale/UV/material report, target-distance views, actual import comparison"
+    },
+    "world": {
+      "agent": "smash-world",
+      "profile": "14 Studio Production/Agents/World and Map Design Specialist.md",
+      "problem": "Arena routes, cover, verticality and landmarks",
+      "deliverable": "Route/visibility/clearance study, traversal playtest, load evidence",
+      "reading_routes": [
+        "14 Studio Production/Agents/World and Map Design Specialist.md",
+        "14 Studio Production/Knowledge/Development/World design/INDEX.md",
+        "07 Game Design and Combat/Studio Playbook/Player Experience/INDEX.md"
+      ],
+      "evidence_required": "Route/visibility/clearance study, traversal playtest, load evidence"
+    },
+    "luau": {
+      "agent": "smash-luau",
+      "profile": "14 Studio Production/Agents/Luau Architecture Specialist.md",
+      "problem": "State ownership, typed contracts, cancellation and maintainability",
+      "deliverable": "State diagram, exact diff, boundary tests, cleanup and regression scope",
+      "reading_routes": [
+        "14 Studio Production/Agents/Luau Architecture Specialist.md",
+        "08 Scripting and APIs/Development Studies/Luau architecture/INDEX.md",
+        "09 Physics and Networking/Studio Playbook/Engineering and Physics/INDEX.md"
+      ],
+      "evidence_required": "State diagram, exact diff, boundary tests, cleanup and regression scope"
+    },
+    "networking": {
+      "agent": "smash-networking",
+      "profile": "14 Studio Production/Agents/Multiplayer Networking Specialist.md",
+      "problem": "Authority, prediction, reconciliation and bandwidth",
+      "deliverable": "Authority-mode inspection, message/state contract, paired-client and latency evidence",
+      "reading_routes": [
+        "14 Studio Production/Agents/Multiplayer Networking Specialist.md",
+        "09 Physics and Networking/Development Studies/Networking/INDEX.md",
+        "09 Physics and Networking/Studio Playbook/Engineering and Physics/INDEX.md"
+      ],
+      "evidence_required": "Authority-mode inspection, message/state contract, paired-client and latency evidence"
+    },
+    "data": {
+      "agent": "smash-data",
+      "profile": "14 Studio Production/Agents/Data and Services Specialist.md",
+      "problem": "Persistence, receipts, concurrency, migration and recovery",
+      "deliverable": "Idempotency contract, failure matrix, rollback/reconciliation evidence",
+      "reading_routes": [
+        "14 Studio Production/Agents/Data and Services Specialist.md",
+        "09 Physics and Networking/Development Studies/Data and services/INDEX.md",
+        "09 Physics and Networking/Studio Playbook/Engineering and Physics/INDEX.md"
+      ],
+      "evidence_required": "Idempotency contract, failure matrix, rollback/reconciliation evidence"
+    },
+    "security": {
+      "agent": "smash-security",
+      "profile": "14 Studio Production/Agents/Security and Abuse Specialist.md",
+      "problem": "Trust, validation, abuse limits and safe telemetry",
+      "deliverable": "Threat boundary, hostile-input checks, rejection/recovery behavior",
+      "reading_routes": [
+        "14 Studio Production/Agents/Security and Abuse Specialist.md",
+        "10 Optimization and QA/Development Studies/Security and abuse/INDEX.md",
+        "09 Physics and Networking/Studio Playbook/Engineering and Physics/INDEX.md"
+      ],
+      "evidence_required": "Threat boundary, hostile-input checks, rejection/recovery behavior"
+    },
+    "ai": {
+      "agent": "smash-ai",
+      "profile": "14 Studio Production/Agents/NPC AI Specialist.md",
+      "problem": "Observable information, decisions, native rules and navigation",
+      "deliverable": "Policy/action contract, fairness scenarios, navigation recovery and cost",
+      "reading_routes": [
+        "14 Studio Production/Agents/NPC AI Specialist.md",
+        "07 Game Design and Combat/Development Studies/NPC AI/INDEX.md",
+        "09 Physics and Networking/Studio Playbook/Engineering and Physics/INDEX.md"
+      ],
+      "evidence_required": "Policy/action contract, fairness scenarios, navigation recovery and cost"
+    },
+    "design": {
+      "agent": "smash-design",
+      "profile": "14 Studio Production/Agents/Game Design Specialist.md",
+      "problem": "Player decisions, mastery, social play and core-loop scope",
+      "deliverable": "Experience hypothesis, smallest playable slice, observed player evidence",
+      "reading_routes": [
+        "14 Studio Production/Agents/Game Design Specialist.md",
+        "07 Game Design and Combat/Development Studies/Game design/INDEX.md",
+        "07 Game Design and Combat/Studio Playbook/Player Experience/INDEX.md"
+      ],
+      "evidence_required": "Experience hypothesis, smallest playable slice, observed player evidence"
+    },
+    "combat": {
+      "agent": "smash-combat",
+      "profile": "14 Studio Production/Agents/Combat Design Specialist.md",
+      "problem": "Character movesets, readable threats and counterplay",
+      "deliverable": "Phase/contact/geometry sheet, defender choices, current constraints, abuse cases",
+      "reading_routes": [
+        "14 Studio Production/Agents/Combat Design Specialist.md",
+        "07 Game Design and Combat/Development Studies/Combat design/INDEX.md",
+        "07 Game Design and Combat/Studio Playbook/Player Experience/INDEX.md"
+      ],
+      "evidence_required": "Phase/contact/geometry sheet, defender choices, current constraints, abuse cases"
+    },
+    "ui": {
+      "agent": "smash-ui",
+      "profile": "14 Studio Production/Agents/UI and Accessibility Specialist.md",
+      "problem": "State clarity, input, feedback and accessible presentation",
+      "deliverable": "Theme-preserving interaction states, device/input checks, readability evidence",
+      "reading_routes": [
+        "14 Studio Production/Agents/UI and Accessibility Specialist.md",
+        "11 UI and UX/Development Studies/UI and accessibility/INDEX.md",
+        "07 Game Design and Combat/Studio Playbook/Player Experience/INDEX.md"
+      ],
+      "evidence_required": "Theme-preserving interaction states, device/input checks, readability evidence"
+    },
+    "economy": {
+      "agent": "smash-economy",
+      "profile": "14 Studio Production/Agents/Economy and Progression Specialist.md",
+      "problem": "Earn/spend/ownership promises and sustainable rewards",
+      "deliverable": "Sources/sinks ledger, receipt invariants, fairness and exploit checks",
+      "reading_routes": [
+        "14 Studio Production/Agents/Economy and Progression Specialist.md",
+        "07 Game Design and Combat/Development Studies/Economy and progression/INDEX.md",
+        "07 Game Design and Combat/Studio Playbook/Player Experience/INDEX.md"
+      ],
+      "evidence_required": "Sources/sinks ledger, receipt invariants, fairness and exploit checks"
+    },
+    "onboarding": {
+      "agent": "smash-onboarding",
+      "profile": "14 Studio Production/Agents/Player Onboarding Specialist.md",
+      "problem": "First-session learning and early competence",
+      "deliverable": "Learning task, unprompted demonstration, observed confusion and exit reasons",
+      "reading_routes": [
+        "14 Studio Production/Agents/Player Onboarding Specialist.md",
+        "07 Game Design and Combat/Development Studies/Player onboarding/INDEX.md",
+        "07 Game Design and Combat/Studio Playbook/Player Experience/INDEX.md"
+      ],
+      "evidence_required": "Learning task, unprompted demonstration, observed confusion and exit reasons"
+    },
+    "audio": {
+      "agent": "smash-audio",
+      "profile": "14 Studio Production/Agents/Audio Design Specialist.md",
+      "problem": "Audible combat meaning, mix and character identity",
+      "deliverable": "Cue ownership/priority map, overlap/attenuation review, audio receipt",
+      "reading_routes": [
+        "14 Studio Production/Agents/Audio Design Specialist.md",
+        "12 Audio and Voice/Development Studies/Audio/INDEX.md",
+        "14 Studio Production/Studio Playbook/Efficient Production/INDEX.md"
+      ],
+      "evidence_required": "Cue ownership/priority map, overlap/attenuation review, audio receipt"
+    },
+    "performance": {
+      "agent": "smash-performance",
+      "profile": "14 Studio Production/Agents/Performance Engineering Specialist.md",
+      "problem": "Measured client/server/loading/memory bottlenecks",
+      "deliverable": "Representative scene/device profile, before/after traces, visual guardrails",
+      "reading_routes": [
+        "14 Studio Production/Agents/Performance Engineering Specialist.md",
+        "10 Optimization and QA/Development Studies/Performance/INDEX.md",
+        "09 Physics and Networking/Studio Playbook/Engineering and Physics/INDEX.md"
+      ],
+      "evidence_required": "Representative scene/device profile, before/after traces, visual guardrails"
+    },
+    "qa": {
+      "agent": "smash-qa",
+      "profile": "14 Studio Production/Agents/Quality Assurance Specialist.md",
+      "problem": "Reproduction, regressions and evidence gaps",
+      "deliverable": "Acceptance matrix, exact build/environment, actual pass/fail/not-run artifacts",
+      "reading_routes": [
+        "14 Studio Production/Agents/Quality Assurance Specialist.md",
+        "10 Optimization and QA/Development Studies/Quality assurance/INDEX.md",
+        "14 Studio Production/Studio Playbook/Efficient Production/INDEX.md"
+      ],
+      "evidence_required": "Acceptance matrix, exact build/environment, actual pass/fail/not-run artifacts"
+    },
+    "release": {
+      "agent": "smash-release",
+      "profile": "14 Studio Production/Agents/Production and Release Specialist.md",
+      "problem": "Scope, integration, deployment readiness and recovery",
+      "deliverable": "Dependency plan, release evidence, rollback decision, unresolved blockers",
+      "reading_routes": [
+        "14 Studio Production/Agents/Production and Release Specialist.md",
+        "14 Studio Production/Development Studies/Production and release/INDEX.md",
+        "14 Studio Production/Studio Playbook/Efficient Production/INDEX.md"
+      ],
+      "evidence_required": "Dependency plan, release evidence, rollback decision, unresolved blockers"
+    },
+    "analytics": {
+      "agent": "smash-analytics",
+      "profile": "14 Studio Production/Agents/Analytics and Live Operations Specialist.md",
+      "problem": "Measurement, experiments, cohorts and service health",
+      "deliverable": "Event semantics, data QA, hypothesis/guardrails, defensible decision",
+      "reading_routes": [
+        "14 Studio Production/Agents/Analytics and Live Operations Specialist.md",
+        "07 Game Design and Combat/Development Studies/Analytics and live operations/INDEX.md",
+        "07 Game Design and Combat/Studio Playbook/Player Experience/INDEX.md"
+      ],
+      "evidence_required": "Event semantics, data QA, hypothesis/guardrails, defensible decision"
+    },
+    "physics": {
+      "agent": "smash-physics",
+      "profile": "14 Studio Production/Agents/Physics and Movement Specialist.md",
+      "problem": "Assembly, gravity, impulses, contacts and motion ownership",
+      "deliverable": "Units/space ledger, assembly/constraint graph, authority timeline, reproducible motion evidence",
+      "reading_routes": [
+        "14 Studio Production/Agents/Physics and Movement Specialist.md",
+        "09 Physics and Networking/Studio Playbook/Engineering and Physics/INDEX.md"
+      ],
+      "evidence_required": "Units/space ledger, assembly/constraint graph, authority timeline, reproducible motion evidence"
+    }
+  }
+}

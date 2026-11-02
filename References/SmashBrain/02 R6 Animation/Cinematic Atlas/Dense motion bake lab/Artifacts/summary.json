@@ -1,0 +1,35 @@
+{
+  "nativePixels": [
+    640,
+    360
+  ],
+  "rawDensityRuns": 8,
+  "compatibleDensityRuns": 8,
+  "firstProbeTimesPerArtifact": 634,
+  "randomProbeTimesPerArtifact": 401,
+  "targetedFailureTimes": [
+    21.3125,
+    21.406
+  ],
+  "originalRenderOperations": 18,
+  "sourceVideoSampleCount": 0,
+  "referenceVideoDownloads": 0,
+  "rawAuthoringChecks": {
+    "passed": 2,
+    "total": 6
+  },
+  "compatibleAuthoringChecks": {
+    "passed": 6,
+    "total": 6
+  },
+  "randomValidationChecks": {
+    "passed": 8,
+    "total": 10
+  },
+  "targetedChecks": {
+    "passed": 2,
+    "total": 2
+  },
+  "importantFailure": "401 random times miss the narrow raw step0.125 discontinuity while finding raw step0.25 error. Retain both failed random expectations; targeted saved-scene probes reproduce the known step0.125 failure.",
+  "limits": "One source diagnostic, finite off-grid probes, no engine/export/skin/audio/continuous viewing. Scene-unit bounds are experimental choices, not production acceptance criteria."
+}

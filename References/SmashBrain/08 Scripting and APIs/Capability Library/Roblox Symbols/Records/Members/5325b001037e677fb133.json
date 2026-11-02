@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/BasePart/properties/BasePart.CanCollide",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BasePart.yaml",
+  "source_sha256": "f5d0f480c5d10d86fd1a197ce1594cc54e5f6308679975e1a28235704c4f4e1e",
+  "member_sha256": "ec63bd83493187c7bd1ce3111803acf3e3d543bb4c6e5722360d2086be58880a",
+  "source_ordinals": [
+    17
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BasePart.CanCollide",
+      "summary": "Determines whether a part may collide with other parts.\n",
+      "description": "`CanCollide` determines whether a part will physically interact with other\nparts. When disabled, other parts can pass through the part uninterrupted.\nParts used for **decoration** usually have `CanCollide` disabled, as they\nneed not be considered by the physics engine.\n\nIf a part is not `Class.BasePart.Anchored|Anchored` and has `CanCollide`\ndisabled, it may fall out of the world to be eventually destroyed by\n`Class.Workspace.FallenPartsDestroyHeight`.\n\nWhen `CanCollide` is disabled, parts may still fire the\n`Class.BasePart.Touched|Touched` event (as well the other parts touching\nthem). You can disable this with `Class.BasePart.CanTouch|CanTouch`.\n\nFor more information on collisions, see\n[Collisions](../../../workspace/collisions.md).\n",
+      "code_samples": [
+        "Fade-Door"
+      ],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Collision",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

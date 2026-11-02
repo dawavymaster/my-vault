@@ -1,0 +1,64 @@
+{
+  "symbol_id": "classes/WorldRoot/methods/WorldRoot:GetPartBoundsInBox",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/WorldRoot.yaml",
+  "source_sha256": "6f49529f617f2c423fc5d5c71028e68d8c181f3ef31ad6fb26a6a05e7c262f2b",
+  "member_sha256": "fd83c94a3710841f607f728c49005fd1bd715ddbf2a3da0ed47a44051ca90f2a",
+  "source_ordinals": [
+    14
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "WorldRoot:GetPartBoundsInBox",
+      "summary": "Returns an array of parts whose **bounding boxes** overlap a given box.\n",
+      "description": "`Class.WorldRoot:GetPartBoundsInBox()` returns an array of parts whose\n**bounding boxes** overlap a box whose volume is described using the given\ncenter (`Datatype.CFrame`) and size (`Datatype.Vector3`).\n\nAs emphasized, this spatial query method efficiently considers the volume\nof parts' bounding boxes rather than their actual occupied volume. This\nmay be important when considering cylinders, spheres, unions, and\n`Class.MeshPart|MeshParts` which have non-block shapes. For cases where\naccuracy especially matters, use `Class.WorldRoot:GetPartsInPart()`\ninstead, or further filter the results of this method yourself.\n\nThis method uses a `Datatype.OverlapParams` object to describe reusable\nportions of the spatial query, such as an inclusion or exclusion list, the\nmaximum number of parts to query, what\n[collision group](../../../workspace/collisions.md#collision-filtering) to\nuse, and whether the query favors an intersected part's\n`Class.BasePart.CanCollide` value over its `Class.BasePart.CanQuery`\nvalue.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "cframe",
+          "type": "CFrame",
+          "default": null,
+          "summary": "The location of the center of the given box volume to be queried.\n"
+        },
+        {
+          "name": "size",
+          "type": "Vector3",
+          "default": null,
+          "summary": "The size of the given box volume to be queried.\n"
+        },
+        {
+          "name": "overlapParams",
+          "type": "OverlapParams",
+          "default": "OverlapParams{MaxParts=0, Tolerance=0, BruteForceAllSlow=false, RespectCanCollide=false, CollisionGroup=Default, FilterDescendantsInstances={}}",
+          "summary": "Contains reusable portions of the spatial query parameters.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "List<BasePart>",
+          "summary": "An array of `Class.BasePart|BaseParts` which matched the spatial\nquery.\n"
+        }
+      ],
+      "tags": [
+        "CustomLuaState"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": [],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Model"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

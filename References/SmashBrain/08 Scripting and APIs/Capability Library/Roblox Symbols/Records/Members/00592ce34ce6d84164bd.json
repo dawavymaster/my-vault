@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/Terrain/properties/Terrain.WaterColor",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Terrain.yaml",
+  "source_sha256": "0ba0204989857705ff6955de82b2754f028903173ed42df3f1f5089db7459f77",
+  "member_sha256": "0c832e15fa49d5327a60125219171827c67bee7cf70db73cca4ae106b01c992a",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Terrain.WaterColor",
+      "summary": "The tint of `Terrain` water.\n",
+      "description": "The tint color applied to `Terrain` water. This `Datatype.Color3` value is\nblended with the water's base appearance to shift its overall hue. The\ndefault value is `[0.05, 0.33, 0.36]` (a dark teal).\n",
+      "code_samples": [],
+      "type": "Color3",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Environment"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "BasePart"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

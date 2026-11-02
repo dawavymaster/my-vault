@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/DataStoreObjectVersionInfo/properties/DataStoreObjectVersionInfo.IsDeleted",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DataStoreObjectVersionInfo.yaml",
+  "source_sha256": "acc45e434d1a76eb0073176691895c52622ed23e335f1b82da0d4d32936fe7e8",
+  "member_sha256": "12a1ecef3b7e7ac1cb92ae55b38716fea7c5168da07dace1c567720a43e08666",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "DataStoreObjectVersionInfo.IsDeleted",
+      "summary": "Whether the version has been marked as deleted.\n",
+      "description": "This property describes whether the version has been marked as deleted.\nDeleted versions will be permanently deleted after 30 days.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": [
+        "DataStore"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

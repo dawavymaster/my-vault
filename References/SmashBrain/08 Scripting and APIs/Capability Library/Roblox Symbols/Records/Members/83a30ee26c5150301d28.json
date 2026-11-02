@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/BasePart/properties/BasePart.CollisionGroup",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BasePart.yaml",
+  "source_sha256": "f5d0f480c5d10d86fd1a197ce1594cc54e5f6308679975e1a28235704c4f4e1e",
+  "member_sha256": "e363b1bb96acadb88b6fc7c2101273b5133e8652701c686f1f371f207c8884d8",
+  "source_ordinals": [
+    23
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BasePart.CollisionGroup",
+      "summary": "Describes the name of a part's collision group.\n",
+      "description": "The `CollisionGroup` property describes the name of the part's collision\ngroup (maximum of 100 characters). Parts start off in the default group\nwhose name is `\"Default\"`. This value cannot be empty.\n\nAlthough this property itself is non-replicated, the engine internally\nreplicates the value through another private property to solve backward\ncompatibility issues.\n",
+      "code_samples": [
+        "WorldRoot-RegisterCollisionGroup"
+      ],
+      "type": "string",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Collision",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

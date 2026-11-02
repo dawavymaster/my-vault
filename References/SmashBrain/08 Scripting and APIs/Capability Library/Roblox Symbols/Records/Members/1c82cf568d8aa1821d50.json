@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Humanoid/events/Humanoid.Running",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "30c114e68cb21ce0b53fe1bfbbe40742dc2ef1d484bb1213621b8d678478c7c4",
+  "source_ordinals": [
+    14
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Humanoid.Running",
+      "summary": "Fires when the speed at which a `Class.Humanoid` is running changes.\n",
+      "description": "This event fires when the speed at which a `Class.Humanoid` is running\nchanges.\n\nWhile running `Class.Humanoid|Humanoids` cover, on average, their\n`Class.Humanoid.WalkSpeed` in studs per second.\n\nWhen the `Class.Humanoid` stops running this event will fire with a speed\nof 0.\n\nSee also:\n\n- For swimming and climbing see the `Class.Humanoid.Swimming` and\n  `Class.Humanoid.Climbing` events\n- You can also detect when a `Class.Humanoid` is running using the\n  `Class.Humanoid.StateChanged` event\n",
+      "code_samples": [
+        "Humanoid-Running1"
+      ],
+      "parameters": [
+        {
+          "name": "speed",
+          "type": "float",
+          "default": null,
+          "summary": "The speed at which the `Class.Humanoid` is running.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "AvatarBehavior"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

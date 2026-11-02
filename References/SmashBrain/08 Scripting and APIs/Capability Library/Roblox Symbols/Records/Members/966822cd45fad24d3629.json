@@ -1,0 +1,67 @@
+{
+  "symbol_id": "classes/ChangeHistoryService/events/ChangeHistoryService.OnRecordingFinished",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ChangeHistoryService.yaml",
+  "source_sha256": "95fe52effe8142a5d802bd8855da4d1046b0742b2e8bbe4a0366c78fe0567520",
+  "member_sha256": "df74fc146ac022d32ec7f6e83a80a6baf1c5802798efd8fad602146abcb18f56",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "ChangeHistoryService.OnRecordingFinished",
+      "summary": "Fired when the user completes an action. Parameters come from\n`Class.ChangeHistoryService:TryBeginRecording()|TryBeginRecording()` and\n`Class.ChangeHistoryService:FinishRecording()|FinishRecording()`.\n",
+      "description": "Fires when a recording started with\n`Class.ChangeHistoryService:TryBeginRecording()|TryBeginRecording()` is\ncompleted through\n`Class.ChangeHistoryService:FinishRecording()|FinishRecording()`. The\n`operation` argument reports how the recording was finished (`Commit`,\n`Cancel`, or `Append`), and `finalOptions` is the optional table that was\npassed to `FinishRecording()`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "name",
+          "type": "string",
+          "default": null,
+          "summary": "Name of the action being performed suitable for logging and coding\npurposes.\n"
+        },
+        {
+          "name": "displayName",
+          "type": "string?",
+          "default": null,
+          "summary": "Name of the action being performed to display to the user.\n"
+        },
+        {
+          "name": "identifier",
+          "type": "string?",
+          "default": null,
+          "summary": "The identifier for the recording.\n"
+        },
+        {
+          "name": "operation",
+          "type": "FinishRecordingOperation",
+          "default": null,
+          "summary": "The `Enum.FinishRecordingOperation` that completed the recording,\neither `Commit`, `Cancel`, or `Append`.\n"
+        },
+        {
+          "name": "finalOptions",
+          "type": "Dictionary?",
+          "default": null,
+          "summary": "Optional table from\n`Class.ChangeHistoryService.FinishOperation()| FinishOperation()`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

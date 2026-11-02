@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/EditableMesh/methods/EditableMesh:GetVertexUVs",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/EditableMesh.yaml",
+  "source_sha256": "651ee351f71685090ff2cd1583c46a71bf7e7dc20bef423a7b9e349ff05b5576",
+  "member_sha256": "b2f5cd7590962d172a00375155fec54a76cadd7a2d28d89f99e9cfaf2d395bab",
+  "source_ordinals": [
+    60
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "EditableMesh:GetVertexUVs",
+      "summary": "Returns the UV IDs of the faces attached to the given vertex.\n",
+      "description": "Returns an array of UV IDs used on all face corners that reference the\ngiven vertex. A vertex shared by multiple faces can have different UV IDs\non each face (a UV seam); this method returns all of them.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "vertexId",
+          "type": "int64",
+          "default": null,
+          "summary": "Vertex ID to find UV IDs.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "Array of UV IDs of faces attached to the given vertex.\n"
+        }
+      ],
+      "tags": [
+        "CustomLuaState"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": [
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

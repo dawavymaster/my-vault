@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/TextBox/properties/TextBox.MaxVisibleGraphemes",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextBox.yaml",
+  "source_sha256": "e6397a7a79a5c19b410e14132381523c7414d30522977899c982816ad457e842",
+  "member_sha256": "38ecaf23e32b936c5590813338ad3d58d8ca81fa474a0b14760e966945895162",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextBox.MaxVisibleGraphemes",
+      "summary": "The maximum number of graphemes the `TextBox` can show.\n",
+      "description": "This property controls the maximum number of graphemes (or units of text)\nthat are shown on the `TextBox`, regardless of whether it's showing the\n`Class.TextBox.PlaceholderText|PlaceholderText` or\n`Class.TextBox.Text|Text`.\n\nChanging the property does not change the position or size of the visible\ngraphemes; the layout will be calculated as if all graphemes are visible.\n\nSetting the property to `-1` disables the limit and shows the entirety of\nthe `Class.TextBox.Text|Text`.\n",
+      "code_samples": [],
+      "type": "int",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Text",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

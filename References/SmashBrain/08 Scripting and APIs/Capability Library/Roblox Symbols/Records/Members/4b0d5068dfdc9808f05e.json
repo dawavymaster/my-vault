@@ -1,0 +1,29 @@
+{
+  "symbol_id": "datatypes/NumberSequenceKeypoint/properties/NumberSequenceKeypoint.Value",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/NumberSequenceKeypoint.yaml",
+  "source_sha256": "0b4792ea564079bbfd9694e7d2d21bcc08c5538130cdcb587a4cf5d67b305137",
+  "member_sha256": "44c9662b93ffc068cca0b0b1a084f36a3d3460611d9a5207323433332d88c56f",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "NumberSequenceKeypoint.Value",
+      "type": "number",
+      "summary": "The base value of the keypoint.\n",
+      "description": "The base numeric value at this keypoint's position in the sequence. When\nthe engine evaluates a `Datatype.NumberSequence`, it linearly interpolates\nbetween adjacent keypoints' values based on time. If\n`Datatype.NumberSequenceKeypoint.Envelope|Envelope` is greater than 0, the\nactual output at runtime may vary randomly within the range\n[Value&nbsp;&minus;&nbsp;Envelope,&nbsp;Value&nbsp;+&nbsp;Envelope].\nDefaults to 0.\n",
+      "default": null,
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

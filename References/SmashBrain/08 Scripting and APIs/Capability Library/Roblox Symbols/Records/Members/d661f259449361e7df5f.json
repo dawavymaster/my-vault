@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/Humanoid/properties/Humanoid.JumpHeight",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "72ad136c9e67f95870dd7d7e32b6f0ab27116b419eb16fe951818170163acb4b",
+  "source_ordinals": [
+    15
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Humanoid.JumpHeight",
+      "summary": "Provides control over the height that the `Class.Humanoid` jumps to.\n",
+      "description": "Provides control over the height a `Class.Humanoid` jumps, in studs. The\nstarting value of this property is determined by the value of\n`Class.StarterPlayer.CharacterJumpHeight` which defaults to 7.2.\n\nAlthough setting this property to 0 will effectively prevent the humanoid\nfrom jumping, it's recommended to disable jumping by disabling the\n`Enum.HumanoidStateType.Jumping` state through\n`Class.Humanoid:SetStateEnabled()`.\n\nThis property is only visible in the\n[Properties](../../../studio/properties.md) window if\n`Class.Humanoid.UseJumpPower` is set to **false**, as it is not relevant\notherwise (instead, `Class.Humanoid.JumpPower` is used).\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Jump Settings",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarBehavior"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

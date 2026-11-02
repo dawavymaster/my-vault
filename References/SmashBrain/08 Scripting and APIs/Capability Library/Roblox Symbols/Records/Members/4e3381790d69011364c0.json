@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/RunService/events/RunService.Rollback",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/RunService.yaml",
+  "source_sha256": "b522390159a1a4f16b748fd5db7c7d0d14973256d08ab3e26a4134f3d6d54adb",
+  "member_sha256": "e22b3ee3c472439889416218f21be1a7cf1500b2f02e58f944bc833307231d29",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "RunService.Rollback",
+      "summary": "In the server authority model, this fires after rolling back the predicted\nstate due to a misprediction, but before resimulation begins.\n",
+      "description": "When server authority is enabled, the `Rollback` event fires after the\nengine detects a misprediction and rolls back all eligible state\n(properties, attributes, and related physics and animation state), but\nbefore the engine resimulates the rolled-back steps.\n\nUse this event to update state in your place that wouldn't otherwise be\nrolled back after a misprediction. For example, if you maintain gameplay\nstate that can't be stored in a property or attribute with simulation\naccess, you can listen for this event, compare the rolled-back-to step\nagainst your farthest-reached step, and rewind your custom state\naccordingly.\n",
+      "code_samples": [
+        "RunService-Rollback"
+      ],
+      "parameters": [
+        {
+          "name": "time",
+          "type": "double",
+          "default": null,
+          "summary": "The time (in seconds) that we are rolling back to.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

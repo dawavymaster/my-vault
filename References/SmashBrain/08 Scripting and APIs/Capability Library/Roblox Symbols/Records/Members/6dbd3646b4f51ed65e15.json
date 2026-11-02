@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/UniversalConstraint/properties/UniversalConstraint.MaxAngle",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UniversalConstraint.yaml",
+  "source_sha256": "a5c8535dfbf89da65ddaa2f2a6bb42dec1318ac1ceebe6e96cfb5522771c162f",
+  "member_sha256": "e95649609910899f2747720e5b0af0cd51fda86c6a9ee8c33253fda3eeffb0dd",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UniversalConstraint.MaxAngle",
+      "summary": "The max angle, in degrees, of the constraint's limiting cone.\n",
+      "description": "This property determines the max angle, in degrees, of the constraint's\nlimiting cone, formed from `Class.Constraint.Attachment0|Attachment0` and\nits primary axis. The default value is 45 degrees.\n\nIn order for this property to take affect, the constraint's\n`Class.UniversalConstraint.LimitsEnabled|LimitsEnabled` property must be\nset to true.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Limits",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

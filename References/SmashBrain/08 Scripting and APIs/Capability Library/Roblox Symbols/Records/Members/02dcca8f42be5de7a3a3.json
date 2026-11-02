@@ -1,0 +1,59 @@
+{
+  "symbol_id": "classes/EditableMesh/methods/EditableMesh:BatchGetFaceAttributes",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/EditableMesh.yaml",
+  "source_sha256": "651ee351f71685090ff2cd1583c46a71bf7e7dc20bef423a7b9e349ff05b5576",
+  "member_sha256": "6876454a0e3e4cb145c18b3cb25b9fa8e1b8616774e092ab2d2164d24d5529ca",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "EditableMesh:BatchGetFaceAttributes",
+      "summary": "Returns the per-corner attribute IDs for each face in a batch.\n",
+      "description": "Returns, for each face, the array of per-corner attribute IDs, one per\ncorner in the same order as\n`Class.EditableMesh:GetFaceVertices()|GetFaceVertices()`.\n\n```lua\nlocal faceNormals = mesh:BatchGetFaceAttributes(Enum.MeshAttribute.Normal, faceIds) -- {{normalId}}\nlocal faceVerts = mesh:BatchGetFaceAttributes(Enum.MeshAttribute.Vertex, faceIds)   -- {{vertexId}}\n```\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "attr",
+          "type": "MeshAttribute",
+          "default": null,
+          "summary": "The attribute to retrieve for each face's corners. Must be\n`Enum.MeshAttribute.Vertex`, `Enum.MeshAttribute.Normal`,\n`Enum.MeshAttribute.Color`, or `Enum.MeshAttribute.UV`;\n`Enum.MeshAttribute.Face` is not supported and throws an error.\n"
+        },
+        {
+          "name": "faceIds",
+          "type": "Array",
+          "default": null,
+          "summary": "Faces to query.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "2D array where `result[i]` is the array of attribute IDs at the\ncorners of `faceIds[i]`.\n"
+        }
+      ],
+      "tags": [
+        "CustomLuaState"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": [
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

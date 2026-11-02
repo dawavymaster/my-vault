@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/Player/methods/Player:IsVerified",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "2092d94a80100bb10f419ad4ff0560c113f00c63458ceaa490ec2183291a86d6",
+  "source_ordinals": [
+    22
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Player:IsVerified",
+      "summary": "Returns whether the player meets the specified verification level.\n",
+      "description": "Returns a boolean value indicating whether the player meets the specified\n`Enum.VerifiedLevel`. When `level` is omitted, this method defaults to\n`Enum.VerifiedLevel.Low`. Note that this is a distinct check from the\nverified badge.\n\nVerification uses concrete, real-world signals, including, but not limited\nto, phone number or government ID verification.\n\nWhen implementing `IsVerified`, exercise caution to ensure that the\nimplementation does not inadvertently block all unverified users.\n\nNote that the method can only be called on the backend server. Calling it\nclient-side results in an error. Additionally, this method will always\nreturn `false` in Studio.\n",
+      "code_samples": [
+        "Player-IsVerified"
+      ],
+      "parameters": [
+        {
+          "name": "level",
+          "type": "VerifiedLevel",
+          "default": "Low",
+          "summary": "The verification level to check. Defaults to `Enum.VerifiedLevel.Low`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": "A boolean indicating whether the player meets the specified\nverification level.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

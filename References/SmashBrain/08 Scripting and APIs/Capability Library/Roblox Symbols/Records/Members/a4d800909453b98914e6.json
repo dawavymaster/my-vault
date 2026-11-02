@@ -1,0 +1,29 @@
+{
+  "symbol_id": "datatypes/CFrame/properties/CFrame.UpVector",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/CFrame.yaml",
+  "source_sha256": "42e0818ffb5475328f8b91d624100cfb8edea75840648bf272bb4000c449c1fb",
+  "member_sha256": "2ee86ce1185f995aea0fc18bb28f9e4601fabe9806aecf234a10c713f3a9906b",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "CFrame.UpVector",
+      "type": "Vector3",
+      "summary": "The up-direction component of the `Datatype.CFrame` object's orientation.\n",
+      "description": "The up-direction component of the `Datatype.CFrame` object's orientation.\nEquivalent to `Datatype.CFrame.YVector|YVector` or the second column of\nthe rotation matrix.\n\n```lua\nlocal cf = CFrame.new(0, 0, 0)\nlocal x, y, z, R00, R01, R02, R10, R11, R12, R20, R21, R22 = cf:GetComponents()\n\nprint(cf.UpVector)    --> (0, 1, 0)\nprint(cf.YVector)     --> (0, 1, 0)\nprint(R01, R11, R21)  --> (0 1 0)\n```\n",
+      "default": null,
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

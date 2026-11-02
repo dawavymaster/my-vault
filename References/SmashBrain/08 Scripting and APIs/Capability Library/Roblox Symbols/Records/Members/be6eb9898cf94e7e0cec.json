@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/Path2D/properties/Path2D.SelectedControlPoint",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Path2D.yaml",
+  "source_sha256": "b0394274e6fb7bae16d29896d4ce5d75e7a44bd101f62aa5263e0a74a1764e49",
+  "member_sha256": "371df4dcf73f5086c13ef24dafc1ba49003874a545272ec43f6c513d4593c7f7",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Path2D.SelectedControlPoint",
+      "summary": "Index of the currently selected `Datatype.Path2DControlPoint`.\n",
+      "description": "The 1-based index of the currently selected control point. Defaults to `1`\nand is clamped to the range [1, number of control points]. Changing this\nvalue updates `Class.Path2D.SelectedControlPointData` to reflect the\ncontrol point at the new index.\n",
+      "code_samples": [],
+      "type": "int",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "RobloxScriptSecurity",
+        "write": "RobloxScriptSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Control Points",
+      "serialization": {
+        "can_load": true,
+        "can_save": false
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

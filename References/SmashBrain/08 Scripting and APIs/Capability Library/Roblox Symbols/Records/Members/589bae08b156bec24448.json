@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/Workspace/properties/Workspace.Terrain",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Workspace.yaml",
+  "source_sha256": "2b92adb3943e0ed523ad8df7289e83753da8421e71f469279cb8d0162197fc80",
+  "member_sha256": "f2fa6104fe97751bd33e0893130dba5bb0cbcf80f45d20f1e79a0a0ed19f69f5",
+  "source_ordinals": [
+    47
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Workspace.Terrain",
+      "summary": "A reference to the `Class.Terrain` object parented to the\n`Class.Workspace`.\n",
+      "description": "This property is a reference to the `Class.Terrain` object parented to the\n`Class.Workspace`.\n\n<img src=\"/assets/studio/explorer/Workspace-Terrain.png\" width=\"320\"\nalt=\"Terrain object within the Workspace hierarchy\" />\n\nSee [Environmental Terrain](../../../parts/terrain.md) for more\ninformation.\n",
+      "code_samples": [],
+      "type": "Terrain",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "WorldRoot"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

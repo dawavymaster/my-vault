@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/GuiBase2d/events/GuiBase2d.SelectionChanged",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GuiBase2d.yaml",
+  "source_sha256": "5da436ca6688fe84c75b8858c08252049e0bff4a96f0c23b5c0bf60add711b28",
+  "member_sha256": "4b5fabb4eea004dd82534427315adbbf56ecc07bddad46955ba7c652cb89b6fd",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "GuiBase2d.SelectionChanged",
+      "summary": "Fires when the gamepad selection moves to, leaves, or changes within the\nconnected `Class.GuiBase2d` or any descendant\n`Class.GuiObject|GuiObjects`.\n",
+      "description": "This event fires when the gamepad selection moves to, leaves, or changes\nwithin the connected `Class.GuiBase2d` or any descendant\n`Class.GuiObject|GuiObjects`. When the selection highlight moves to a\n`Class.GuiObject`, the event bubbles from that `Class.GuiObject` to all of\nits ancestors, informing them that the selection has\nchanged/entered/exited to a `Class.GuiObject` in their descendant tree.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "amISelected",
+          "type": "boolean",
+          "default": null,
+          "summary": "True if the new selection matches the attached GuiBase2d.\n"
+        },
+        {
+          "name": "previousSelection",
+          "type": "GuiObject",
+          "default": null,
+          "summary": "The `Class.GuiObject` that was previously selected before the\nselection changed, or nil if nothing was selected.\n"
+        },
+        {
+          "name": "newSelection",
+          "type": "GuiObject",
+          "default": null,
+          "summary": "The `Class.GuiObject` that is now selected after the selection\nchanged, or nil if nothing is selected.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

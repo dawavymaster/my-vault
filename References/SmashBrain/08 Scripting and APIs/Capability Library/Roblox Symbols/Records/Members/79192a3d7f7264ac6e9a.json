@@ -1,0 +1,62 @@
+{
+  "symbol_id": "classes/AdService/methods/AdService:GetCampaignEligibilityAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AdService.yaml",
+  "source_sha256": "eebcb9e2bbd330e58daadfe5e8288cec40b73d8c0520272541c9e740be44da81",
+  "member_sha256": "9c56409835288ec8a79b8f238f53ebf8b3fbdf1b90f5712be36451c0260076c2",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AdService:GetCampaignEligibilityAsync",
+      "summary": "Checks a `Class.Player`'s eligibility to be shown an\n[ad integration](../../../production/promotion/ad-integrations.md)\ncampaign.\n",
+      "description": "`Class.AdService:GetCampaignEligibilityAsync()|GetCampaignEligibilityAsync`\nchecks whether a `Class.Player` is eligible to be shown a specific\n[ad integration](../../../production/promotion/ad-integrations.md)\ncampaign, returning a dictionary that looks like\n`{ IsEligible: boolean }`.\n\nCall this method and confirm that `result.IsEligible` is `true` before you\ndisplay any of the campaign's ad integration assets or register their\ndisclosure buttons with\n`Class.AdService:RegisterDisclosureButton()|RegisterDisclosureButton`. All\nad integration assets should remain hidden until the `Class.Player` is\nconfirmed eligible.\n\nWhen called from the client, the `player` argument defaults to the\n`Class.Players.LocalPlayer|LocalPlayer`. When called from the server,\n`player` is required. The call raises an error if the supplied\n`campaignId` exceeds the maximum allowed length.\n",
+      "code_samples": [
+        "AdService-AdIntegrations"
+      ],
+      "parameters": [
+        {
+          "name": "campaignId",
+          "type": "string",
+          "default": null,
+          "summary": "The ID of the campaign that you want to check a `Class.Player`'s\neligibility for.\n"
+        },
+        {
+          "name": "player",
+          "type": "Player?",
+          "default": "nil",
+          "summary": "The `Class.Player` you want to check eligibility for. If omitted, it\nwill default to the `Class.Players.LocalPlayer|LocalPlayer`. On the\nserver, `player` argument is required.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "GetCampaignEligibilityResult",
+          "summary": "A dictionary that looks like `{ IsEligible: boolean }`.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Monetization"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

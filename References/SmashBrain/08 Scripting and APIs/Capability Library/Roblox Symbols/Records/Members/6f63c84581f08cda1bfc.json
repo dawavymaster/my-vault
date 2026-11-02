@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/AlignOrientation/properties/AlignOrientation.LookAtPosition",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AlignOrientation.yaml",
+  "source_sha256": "747e15c75eaebece0f6807b983e50fac48d58e02867590bb6c17f9870d755981",
+  "member_sha256": "3ea0a6e4ca3bc2accbfbe787804197c6d93c59f1fe11a9d353f79547fb5738e8",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AlignOrientation.LookAtPosition",
+      "summary": "A `Datatype.Vector3` world space location toward which the primary axis\nwill attempt to align.\n",
+      "description": "A `Datatype.Vector3` world space location toward which the primary axis\nwill attempt to align. This is only active when\n`Class.AlignOrientation.AlignType|AlignType` is set to\n`Enum.AlignType|PrimaryAxisLookAt` and `Class.AlignOrientation.Mode|Mode`\nis set to `Enum.OrientationAlignmentMode|OneAttachment`.\n",
+      "code_samples": [],
+      "type": "Vector3",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "TargetOrientation",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

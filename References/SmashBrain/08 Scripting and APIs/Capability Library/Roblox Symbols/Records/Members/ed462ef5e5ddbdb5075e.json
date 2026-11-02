@@ -1,0 +1,60 @@
+{
+  "symbol_id": "classes/LogService/methods/LogService:Warn",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/LogService.yaml",
+  "source_sha256": "f85b35852b31216963a3b581e00c10508b4c2158094858a8ea544f5057698dc7",
+  "member_sha256": "676180aaa9e6022046f46cdbea43564d3669825e8342a60bac95f63953cd33bf",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "LogService:Warn",
+      "summary": "Logs a message at the `Enum.MessageType.MessageWarning` level with\noptional structured context.\n",
+      "description": "Logs a message at the `Enum.MessageType.MessageWarning` level with\noptional structured context. When a `context` table is provided, template\nplaceholders like `{key}` in the message are replaced with the\ncorresponding context values. The context is preserved as structured data\nfor display in the Developer Console and Studio's **Output** window.\n\n```lua\nlocal LogService = game:GetService(\"LogService\")\n\nLogService:Warn(\"Memory usage at {pct}%\", {pct = 95})\n-- Output: \"Memory usage at 95%\"\n```\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "message",
+          "type": "string",
+          "default": null,
+          "summary": "The message string. Supports `{key}` template placeholders when a\ncontext table is provided.\n"
+        },
+        {
+          "name": "context",
+          "type": "Dictionary",
+          "default": "nil",
+          "summary": "An optional dictionary of key-value pairs. When provided, `{key}`\nplaceholders in the message are replaced with the corresponding\nvalues.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "CustomLuaState"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Logging"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

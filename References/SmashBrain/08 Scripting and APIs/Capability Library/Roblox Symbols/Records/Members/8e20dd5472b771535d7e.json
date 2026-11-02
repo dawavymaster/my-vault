@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/InputAction/properties/InputAction.Direction2DState",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/InputAction.yaml",
+  "source_sha256": "e1a702e50dc89a197e2ac3758ee9907362bbf6f771422c1fa7abb7ffd9590e09",
+  "member_sha256": "113512c71d9a5f32b3ca9d2e92928212c7cd91885a795fb030b975cc4b0579f4",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "InputAction.Direction2DState",
+      "summary": "Non-scriptable read-only property useful for debugging\n`Enum.InputActionType|Direction2D` input actions.\n",
+      "description": "A non-scriptable read-only property only visible in Studio, primarily\nuseful for debugging while testing an `InputAction` with\n`Class.InputAction.Type|Type` of `Enum.InputActionType|Direction2D`.\n",
+      "code_samples": [],
+      "type": "Vector2",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated",
+        "NotScriptable"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "RobloxScriptSecurity",
+        "write": "RobloxScriptSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

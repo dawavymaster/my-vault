@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/GuiBase2d/properties/GuiBase2d.SelectionBehaviorRight",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GuiBase2d.yaml",
+  "source_sha256": "5da436ca6688fe84c75b8858c08252049e0bff4a96f0c23b5c0bf60add711b28",
+  "member_sha256": "71b8bae6a53168a858dd1728c62e155dae02a19b0672d2ab8d93f8ba7e58879e",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "GuiBase2d.SelectionBehaviorRight",
+      "summary": "Customizes gamepad selection behavior in the right direction.\n",
+      "description": "`Class.GuiBase2d.SelectionBehaviorRight|SelectionBehaviorRight` customizes\nhow gamepad selection moves in the right direction out of a selection\ngroup. It only has an effect when\n`Class.GuiBase2d.SelectionGroup|SelectionGroup` is `true`;\n`SelectionGroup` is `false` by default, and while it remains `false` this\nproperty has no effect.\n\nIts default value is `Enum.SelectionBehavior.Escape`, which prioritizes\nbuttons within the selection group but allows the selection to move to a\n`Class.GuiObject` outside the group in the right direction if no suitable\nbutton is found inside. Setting it to `Enum.SelectionBehavior.Stop`\ninstead constrains the selection to the group, preventing it from moving\nrightward out of the group.\n\nSee also `Class.GuiBase2d.SelectionGroup|SelectionGroup`.\n",
+      "code_samples": [],
+      "type": "SelectionBehavior",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Selection",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

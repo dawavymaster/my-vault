@@ -1,0 +1,29 @@
+{
+  "symbol_id": "datatypes/ColorSequenceKeypoint/properties/ColorSequenceKeypoint.Time",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/ColorSequenceKeypoint.yaml",
+  "source_sha256": "22664fa7887b18fd68249f55c108b9b9f6aad3549047b357f08788ef67020116",
+  "member_sha256": "ce592ef975f47caaa8352e952791a0832ad79437521184defe70bc50d818faa2",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ColorSequenceKeypoint.Time",
+      "type": "number",
+      "summary": "The relative time at which the keypoint is located.\n",
+      "description": "The relative time at which this keypoint is positioned within the parent\n`Datatype.ColorSequence`, expressed as a number from 0 to 1 where 0 is the\nbeginning of the sequence and 1 is the end. Within a\n`Datatype.ColorSequence`, the first keypoint must have a time of 0 and the\nlast keypoint must have a time of 1; any intermediate keypoints must be in\nascending time order. The engine linearly interpolates colors between\nconsecutive keypoints in RGB color space based on their time positions.\nDefaults to 0.\n",
+      "default": null,
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

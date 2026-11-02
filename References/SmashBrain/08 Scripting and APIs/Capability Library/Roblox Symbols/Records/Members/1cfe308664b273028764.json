@@ -1,0 +1,43 @@
+{
+  "symbol_id": "classes/ScriptProfilerService/methods/ScriptProfilerService:ServerRequestData",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ScriptProfilerService.yaml",
+  "source_sha256": "e1d3cff7c506c391969d8f38c1a38a53409c057b552acc1ab22bc6d3b19d3873",
+  "member_sha256": "2329f26a73a44a4380d6bfe5e988a7d84b5a6625cc0526b95d6b1f4be868fbf9",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ScriptProfilerService:ServerRequestData",
+      "summary": "Requests the current script profiling data from the server.\n",
+      "description": "Requests a snapshot of the profiling data collected on the server. The\ndata is not returned directly; instead it is delivered asynchronously\nthrough the `Class.ScriptProfilerService.OnNewData|OnNewData` event as a\nJSON string, with no associated player.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

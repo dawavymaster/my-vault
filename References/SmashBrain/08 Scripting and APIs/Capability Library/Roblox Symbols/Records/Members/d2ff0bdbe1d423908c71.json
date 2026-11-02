@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/CaptureService/events/CaptureService.CaptureBegan",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/CaptureService.yaml",
+  "source_sha256": "2de3ede844dee58542f0bb79049f4a3d815f21f9c771f8d9bffd70424de02461",
+  "member_sha256": "5e35fb1302dd1b4be0bdbe3715603dbf22c8dd2f72051ec5b168c072fdc300ec",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "CaptureService.CaptureBegan",
+      "summary": "Fires immediately before a capture begins.\n",
+      "description": "This event fires right before a new capture is taken. It can be used to\ncustomize the capture experience, for example by hiding certain GUI\nelements.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "captureType",
+          "type": "CaptureType",
+          "default": null,
+          "summary": "An `Enum.CaptureType` indicating whether the capture is a screenshot\nor video.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Capture"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

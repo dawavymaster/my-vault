@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/PackageLink/properties/PackageLink.Status",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PackageLink.yaml",
+  "source_sha256": "99e43bd75722c3c023fd4ee2a82eb686ac002e46e8788703b43bddf40d39a2e3",
+  "member_sha256": "a0139f1111bef98c5f763fde36fb135fdbad7f544bc6e66e45da8b651717e47c",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "PackageLink.Status",
+      "summary": "The status of the package.\n",
+      "description": "The status of the package. It can be one of the following statuses: Up To\nDate, Changed, New Version Available, Changed + New Version Available.\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "RobloxScriptSecurity",
+        "write": "RobloxScriptSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Link",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "AssetRead"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

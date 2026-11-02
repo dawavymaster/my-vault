@@ -1,0 +1,67 @@
+{
+  "symbol_id": "classes/HeapProfilerService/events/HeapProfilerService.OnNewData",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/HeapProfilerService.yaml",
+  "source_sha256": "f0a20ac2ecc4402408fd4efc51b4dc16ef0639ce4a5a666650d965b91247c254",
+  "member_sha256": "1fe69bca795832c093534def65b0dd82720af961ed0e1b4effe2b4326ac92ca5",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "HeapProfilerService.OnNewData",
+      "summary": "Fires on the requesting machine with the compressed Luau heap profile\nproduced for an earlier request.\n",
+      "description": "Delivers a Luau heap profile that was generated on a remote machine in\nresponse to a `Class.HeapProfilerService:ClientRequestDataAsync()` or\n`Class.HeapProfilerService:ServerRequestDataAsync()` call. The profile\nJSON is zstd-compressed and carried in `jsonString`; the receiving service\ndecompresses it, matches it to the pending request by `id`, and resolves\nthe yielding call. The `compressedLength` and `uncompressedLength`\narguments report the buffer's size before and after decompression.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "player",
+          "type": "Player",
+          "default": null,
+          "summary": "The `Class.Player` the profile is being delivered to, or `nil` when\nthe data is replicated to the server.\n"
+        },
+        {
+          "name": "jsonString",
+          "type": "buffer",
+          "default": null,
+          "summary": "A buffer holding the zstd-compressed JSON heap profile.\n"
+        },
+        {
+          "name": "id",
+          "type": "int",
+          "default": null,
+          "summary": "The identifier of the request this data corresponds to.\n"
+        },
+        {
+          "name": "compressedLength",
+          "type": "int",
+          "default": null,
+          "summary": "The size, in bytes, of the compressed profile buffer.\n"
+        },
+        {
+          "name": "uncompressedLength",
+          "type": "int",
+          "default": null,
+          "summary": "The size, in bytes, of the heap profile JSON after decompression.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

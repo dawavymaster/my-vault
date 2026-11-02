@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/UserInputService/properties/UserInputService.TouchScreenEnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UserInputService.yaml",
+  "source_sha256": "f0485ef80d6f5b5201b64a2d38a4c9e02a012a26a219068a0569c7b42bf81895",
+  "member_sha256": "0b698e491f4946fb376e5f6620bc7bb1956aec87b82de4b39d3d25a4eb2fd070",
+  "source_ordinals": [
+    16
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UserInputService.TouchScreenEnabled",
+      "summary": "Describes whether the user's device has a touch screen, reflecting the\ndevice's true hardware capability.\n",
+      "description": "Read-only. Whether the user's device has a touch screen. Defaults to\n`false`; the engine sets it to `true` on devices with a physical touch\nscreen.\n\nUnlike `Class.UserInputService.TouchEnabled|TouchEnabled`, which reports\n`false` on some touch-capable desktop hardware (such as a Windows laptop\nwith a touch screen) to avoid switching those devices to mobile-style\ncontrols, `TouchScreenEnabled` reflects the device's true touch\ncapability.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "RobloxScriptSecurity",
+        "write": "RobloxScriptSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

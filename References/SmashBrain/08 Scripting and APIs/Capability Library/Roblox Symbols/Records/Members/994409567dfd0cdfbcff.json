@@ -1,0 +1,74 @@
+{
+  "symbol_id": "classes/AssetService/methods/AssetService:CreateAssetVersionAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AssetService.yaml",
+  "source_sha256": "44605093ec1bbabbb7eecf9ffe139040bf3e4a77011fd78fe989f16e2b93c2c1",
+  "member_sha256": "3328343128626068331e0e5fcb492b63250210260baabd1859edb1c9c7416944",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AssetService:CreateAssetVersionAsync",
+      "summary": "Uploads a new version for an existing asset from the given object.\n",
+      "description": "Uploads a new version for an existing asset from the given object.\n\nCurrently, this method can only be used in locally loaded plugins and\nuploads assets without prompting first.\n",
+      "code_samples": [
+        "AssetService-CreateAssetVersionAsync"
+      ],
+      "parameters": [
+        {
+          "name": "object",
+          "type": "Object",
+          "default": null,
+          "summary": "The object to be created as an asset.\n"
+        },
+        {
+          "name": "assetType",
+          "type": "AssetType",
+          "default": null,
+          "summary": "Currently supported types are:\n\n- `Enum.AssetType.Model` – with `object` as any valid `Class.Instance`\n  root.\n- `Enum.AssetType.Plugin` – with `object` as any valid\n  `Class.Instance` root.\n- `Enum.AssetType.Mesh` – with `object` as any valid\n  `Class.EditableMesh` root.\n- `Enum.AssetType.Image` – with `object` as any valid\n  `Class.EditableImage` root.\n"
+        },
+        {
+          "name": "assetId",
+          "type": "int64",
+          "default": null,
+          "summary": "The ID of the asset for the new version.\n"
+        },
+        {
+          "name": "requestParameters",
+          "type": "Dictionary",
+          "default": "nil",
+          "summary": "Options table containing asset metadata:\n\n- `Name` – A `string`. Name of the asset. Default: object.Name.\n- `Description` – A `string`. Description of the asset. Default:\n  \"Created with AssetService:CreateAssetAsync\".\n- `CreatorId` – A `number`. ID of the asset creator. Default: The\n  logged in Roblox Studio user for Plugin context. Required for Open\n  Cloud Luau Execution context.\n- `CreatorType` – A `Enum.AssetCreatorType`. Type of asset creator.\n  Default: `Enum.AssetCreatorType.User` in Plugin context. Required\n  for Open Cloud Luau Execution context.\n- `IsPackage` – A `bool`. Only applicable to the\n  `Enum.AssetType.Model` type. Default: true.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "The `Enum.CreateAssetResult` and asset version number pair if\nsuccessful.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AssetCreateUpdate"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

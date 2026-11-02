@@ -1,0 +1,40 @@
+{
+  "symbol_id": "classes/BinaryStringValue/events/BinaryStringValue.Changed",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BinaryStringValue.yaml",
+  "source_sha256": "62bc1e0e9b6949a60cedcc1aba1a53862b9bc6a6d031f79f638a8b699bcd5483",
+  "member_sha256": "da47e3b828a80e1c4aa52065ccdd02e44ee600f46227f34a0d2cdc900c065e1a",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "BinaryStringValue.Changed",
+      "summary": "Fires if the BinaryStringValue's value is changed.\n",
+      "description": "Fires if the `Class.BinaryStringValue.Value` of the\n`Class.BinaryStringValue` is changed by the engine.\n\nIn practice, this object is stored out of reach from normal scripts, so\nthis event cannot be connected to. If a BinaryStringValue is created by a\nscript, the engine will not do anything with it, so the event will never\nfire.\n\nEquivalent changed events exist for similar objects, such as\n`Class.NumberValue` and `Class.StringValue`, depending on what object type\nbest suits the need.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "value",
+          "type": "BinaryString",
+          "default": null,
+          "summary": "The new value after the change.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "ValueBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

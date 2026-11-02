@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/GuiObject/properties/GuiObject.ClipsDescendants",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GuiObject.yaml",
+  "source_sha256": "bb493687dabcb35792764c2fc47b825ef0920c9bcf45717fb6e25ff2028d4075",
+  "member_sha256": "1c38de2bb013e3ba2fb9ccf9c007cb8dd565fbd42fa32348c79f66d344da5218",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "GuiObject.ClipsDescendants",
+      "summary": "Determines if descendant `Class.GuiObject|GuiObjects` outside of the\nbounds of a parent GUI element should render.\n",
+      "description": "This property determines if the `Class.GuiObject` will clip (make\ninvisible) any portion of descendant GUI elements that would otherwise\nrender outside the bounds of the rectangle.\n\n#### Rotation Behavior\n\nWhen `Class.StarterGui.ClipsDescendantsSupportsRotation` is enabled,\nclipping works correctly for rotated shapes. However, clipping **by**\nrotated shapes (when the clipping parent itself is rotated) or by rounded\ncorners (`Class.UICorner`) is not supported.\n\nWhen `Class.StarterGui.ClipsDescendantsSupportsRotation` is **not**\nenabled and this `Class.GuiObject` or any ancestor `Class.GuiObject` has a\n**non‑zero** `Class.GuiObject.Rotation|Rotation`, this property is\n**ignored** and descendant GUI elements will render regardless of this\nproperty's value.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiBase2d"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

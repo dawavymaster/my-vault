@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/UIPageLayout/properties/UIPageLayout.GamepadInputEnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UIPageLayout.yaml",
+  "source_sha256": "e56a0c574c6c8519c3a8527ef8de18e5aef0c1224d6ea214ab0f63421f489034",
+  "member_sha256": "2f7c108c92d34bb8d91b577fd5b78a92d3c6772ecf5e037831f8a05982c84f88",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UIPageLayout.GamepadInputEnabled",
+      "summary": "Controls the overrides of `NextSelection{Up, Down, Left, Right}`. Defaults\nto true.\n",
+      "description": "When set to true, the layout overrides sibling\n`Class.GuiObject.NextSelectionLeft` and\n`Class.GuiObject.NextSelectionRight` (for horizontal fill direction) or\n`Class.GuiObject.NextSelectionUp` and `Class.GuiObject.NextSelectionDown`\n(for vertical fill direction) so that gamepad directional navigation moves\nbetween pages. Additionally, the L1 and R1 bumper buttons advance to the\nprevious and next page respectively. When false, gamepad input does not\ninteract with the layout. Defaults to `true`.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Input",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "UIGridStyleLayout"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

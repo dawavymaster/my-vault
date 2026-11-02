@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Camera/methods/Camera:GetRoll",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Camera.yaml",
+  "source_sha256": "2a0c038e5cb21dbc34610adc5be64bbe604e8222a83edf2cc2b2b08c779c0ee6",
+  "member_sha256": "ba2983e965d3a44bb5ad14b4e0d10b0a42453a7479d43ccfd7650fcca510285c",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Camera:GetRoll",
+      "summary": "Returns in radians the current roll, or rotation around the camera's\nZ-axis, applied to the `Class.Camera` using\n`Class.Camera:SetRoll()|SetRoll()`.\n",
+      "description": "This method returns, in radians, the current roll applied to the\n`Class.Camera` using `Class.Camera:SetRoll()|SetRoll()`. Roll is defined\nas rotation around the camera's Z-axis.\n\nThis method only returns roll applied using the\n`Class.Camera:SetRoll()|SetRoll()` method. Roll manually applied to the\ncamera's `Class.Camera.CFrame|CFrame` is not accounted for. To obtain the\nactual roll of the `Class.Camera`, including roll manually applied, you\ncan use the following snippet:\n",
+      "code_samples": [
+        "Camera-GetRoll1",
+        "Camera-GetRoll"
+      ],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "float",
+          "summary": "The current roll applied by `Class.Camera:SetRoll()|SetRoll()`, in\nradians.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "This method has been deprecated.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

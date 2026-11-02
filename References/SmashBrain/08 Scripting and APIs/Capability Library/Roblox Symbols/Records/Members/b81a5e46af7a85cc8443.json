@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ScrollingFrame/properties/ScrollingFrame.CanvasPosition",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ScrollingFrame.yaml",
+  "source_sha256": "e08dcfb8d9de984ff41e7dca14e4972958cc9a3d48c04b3c3c8b75774b674e1a",
+  "member_sha256": "e7b9edb39b234847c31db1495279902bdd31c0dd212d5fedbbc5744e5ee5e4d7",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ScrollingFrame.CanvasPosition",
+      "summary": "Reflects the **current** positional offset of the canvas within the frame,\nin pixels, and sets the position of scroll bars accordingly.\n",
+      "description": "Reflects the **current** positional offset of the canvas within the frame,\nin pixels, and sets the position of scroll bars accordingly. Note that\nthis property doesn't do anything if scroll bars aren't visible.\n",
+      "code_samples": [],
+      "type": "Vector2",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Scrolling",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

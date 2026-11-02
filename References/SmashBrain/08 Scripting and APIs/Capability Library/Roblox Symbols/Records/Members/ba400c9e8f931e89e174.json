@@ -1,0 +1,40 @@
+{
+  "symbol_id": "libraries/bit32/functions/bit32.bnot",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/libraries/bit32.yaml",
+  "source_sha256": "c8db8c7c6266b97e54147b8093ed4bf0903f3dc3dad18c958b5c9a98e5772b6a",
+  "member_sha256": "99ceefa057a451c377b6e10fc2557e7a42f6fff461977439853d3b137338f466",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "bit32.bnot",
+      "summary": "Returns the bitwise negation of a given number.\n",
+      "description": "Returns the bitwise negation of `x`.\n\n<img src=\"../../../assets/engine-api/libraries/bit32/NOT.png\" width=\"500\" alt=\"Negation of a provided number\" />\n\nFor any integer `x`, the following identity holds:\n\n```lua\nlocal x = 0xF0\nassert(bit32.bnot(x) == (-1 - x) % 2^32)\n```\n",
+      "parameters": [
+        {
+          "name": "x",
+          "type": "number",
+          "default": null,
+          "summary": "The number to negate.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "number",
+          "summary": "The bitwise negation of `x`.\n"
+        }
+      ],
+      "tags": [],
+      "code_samples": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "library",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

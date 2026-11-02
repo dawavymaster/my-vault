@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/TextBox/properties/TextBox.TextEditable",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextBox.yaml",
+  "source_sha256": "e6397a7a79a5c19b410e14132381523c7414d30522977899c982816ad457e842",
+  "member_sha256": "ffd00338df112954005ba68ec794861a6eaabc41ea8684d120f0a223244e37a0",
+  "source_ordinals": [
+    21
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextBox.TextEditable",
+      "summary": "Determines whether the player can change the `Class.TextBox.Text|Text`.\n",
+      "description": "This property determines whether the player can change the\n`Class.TextBox.Text|Text` through input. It is recommended to disable\n`Class.TextBox.ClearTextOnFocus|ClearTextOnFocus` when this property is\ndisabled, otherwise the text can be cleared on-focus.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

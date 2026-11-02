@@ -1,0 +1,62 @@
+{
+  "symbol_id": "classes/AvatarEditorService/methods/AvatarEditorService:GetOutfits",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AvatarEditorService.yaml",
+  "source_sha256": "16c9a7d3db295aee1822953bee2d5d516a2cb42e7c6e65e697c0fdbd72913064",
+  "member_sha256": "9692ad89b7a085da61b5903caa3ff8099846cd6afeae13e67778d9e2205c0f5b",
+  "source_ordinals": [
+    19
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AvatarEditorService:GetOutfits",
+      "summary": "Returns outfit data for the `Class.Players.LocalPlayer`.\n",
+      "description": "Deprecated in favor of `Class.AvatarEditorService:GetOutfitsAsync()`. This\nmethod has the same behavior: it returns outfit data for the\n`Class.Players.LocalPlayer`. See\n`Class.AvatarEditorService:GetOutfitsAsync()` for the response format.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "outfitSource",
+          "type": "OutfitSource",
+          "default": "All",
+          "summary": "An `Enum.OutfitSource` filter specifying which outfits to include.\nDefaults to `Enum.OutfitSource.All`.\n"
+        },
+        {
+          "name": "outfitType",
+          "type": "OutfitType",
+          "default": "All",
+          "summary": "An `Enum.OutfitType` filter specifying the type of outfits to return.\nDefaults to `Enum.OutfitType.All`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "OutfitPages",
+          "summary": "An `Class.OutfitPages` object containing the outfit data for the local\nplayer.\n"
+        }
+      ],
+      "tags": [
+        "Yields",
+        "Deprecated"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Players",
+        "AssetRead"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

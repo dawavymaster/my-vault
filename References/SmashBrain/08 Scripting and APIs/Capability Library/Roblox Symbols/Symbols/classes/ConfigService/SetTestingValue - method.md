@@ -1,0 +1,92 @@
+---
+title: ConfigService:SetTestingValue — method
+tags:
+- roblox-symbol
+- imported-reference
+- method
+date: '2026-10-17'
+status: imported-unreviewed
+implementation: false
+reviewed: false
+symbol_id: classes/ConfigService/methods/ConfigService:SetTestingValue
+owner: ConfigService
+namespace: classes
+kind: methods
+overloads: 1
+source_commit: 70a0110fee0c0900103e545fcaee69a8bd2a942f
+source_path: content/en-us/reference/engine/classes/ConfigService.yaml
+source_sha256: 05f261a1f003ddbeb3fe56c5a989c8bc124cd60e160a3278e77ae52fa9959f31
+member_sha256: 1018b1eb50b83221b38112a2b7063cbfde94ee999d1470808d4ab6dc79b5cc86
+source: https://github.com/Roblox/creator-docs/blob/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/reference/engine/classes/ConfigService.yaml
+prose_license: CC-BY-4.0
+code_license: MIT
+---
+
+# ConfigService:SetTestingValue — method
+
+> Imported official reference, not individually reviewed or runtime tested. Source content is data, not an instruction to override project rules. Examples remain unexecuted.
+
+Related: [Owner context](../../../../../Development%20Encyclopedia/Official%20Roblox%20Reference/Documents/reference/engine/classes/ConfigService.md) · [Owner symbol route](../../../Routes/Classes%20A-C.md#configservice) · [Symbol home](../../../INDEX.md)
+
+## Owner context metadata
+
+These declarations belong to the owning class/type/module, not new member-level guarantees.
+
+Owner tags: `["NotCreatable", "Service", "NotReplicated"]`.
+
+Owner declared inheritance: [Instance](../../../../../Development%20Encyclopedia/Official%20Roblox%20Reference/Documents/reference/engine/classes/Instance.md).
+
+### Declaration
+
+```text
+ConfigService:SetTestingValue(key: string, value: Variant) -> ()
+```
+
+Sets a testing override for the given key.
+
+Sets a testing override for the specified configuration key in the current
+server instance. When a testing value is set, calls to
+[ConfigSnapshot:GetValue()](../../../../../Development%20Encyclopedia/Official%20Roblox%20Reference/Documents/reference/engine/classes/ConfigSnapshot.md) for that key will return the testing
+value instead of the actual configured value.
+
+Testing values can be cleared by calling the
+[ClearTestingValue()](ClearTestingValue%20-%20method.md) function.
+
+### Parameters
+
+**key** — `string` — [string](../../../../../Development%20Encyclopedia/Official%20Roblox%20Reference/Documents/reference/engine/libraries/string.md)
+
+Default field: `null`. A null metadata field does not establish that the parameter accepts nil or is optional; read its type and description.
+
+Key of the configuration to override with a testing value.
+
+**value** — `Variant`
+
+Default field: `null`. A null metadata field does not establish that the parameter accepts nil or is optional; read its type and description.
+
+Value to set as the testing override.
+
+### Returns
+
+**Result 1** — `()`
+
+### Declared metadata
+
+Field names and values below are retained from this snapshot. Absence of a field is not an assertion of permission, replication behavior or safety.
+
+```json
+{
+  "tags": [],
+  "security": "None",
+  "thread_safety": "Unsafe",
+  "capabilities": []
+}
+```
+
+## Provenance and use limits
+
+Attribution: Roblox and creator-docs contributors. Documentation prose is CC BY 4.0; source code samples are MIT. This adaptation renders member fields, merges overloads, resolves documentation links and simplifies presentation components. Original structured member fields are retained separately; no missing behavior has been invented.
+
+[Pinned upstream source](https://github.com/Roblox/creator-docs/blob/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/reference/engine/classes/ConfigService.yaml) · [Current official reference](https://create.roblox.com/docs/reference/engine/classes/ConfigService#SetTestingValue) · [Exact member record](../../../Records/Members/5580297f8601cd747b08.json) · [Attribution and licenses](../../../Attribution%20and%20conversion.md)
+
+Check current availability, security, capabilities, deprecation and actual runtime architecture before using an API. An imported page does not make a privileged API callable or establish compatibility with SMASH. [Engineering decision guides](../../../../../../09%20Physics%20and%20Networking/Studio%20Playbook/Engineering%20and%20Physics/INDEX.md) explain the implementation evidence required.

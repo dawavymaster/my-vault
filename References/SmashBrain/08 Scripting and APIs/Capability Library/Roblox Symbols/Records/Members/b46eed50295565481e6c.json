@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/UIShadow/properties/UIShadow.Spread",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UIShadow.yaml",
+  "source_sha256": "a4cd4bf4785f3c2a78f9420a644ecb4f3d66f83aa84b6fba78386b8f100df581",
+  "member_sha256": "fc736333c0bafeebe4716733d81a50d199da62d71f897bd8596d21f67119544d",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UIShadow.Spread",
+      "summary": "Expands or shrinks the shadow relative to the parent's size.\n",
+      "description": "This property expands or shrinks the shadow relative to the parent's size.\nThe X scale factor is relative to the parent's width, and the Y scale\nfactor is relative to the parent's height. Properties that are relative to\nthe parent's size, such as the scale factors of\n`Class.UIShadow.BlurRadius|BlurRadius` and `Class.UIShadow.Offset|Offset`,\nare not affected by `Spread`.\n\nThis property has no effect when `Class.UIShadow.Mode|Mode` is\n`Enum.ApplyShadowMode.Text`.\n\nWhen `Class.UIShadow.Inset|Inset` is `true`, positive `Spread` values\nexpand the shadow toward the center of the parent instead of outward.\n",
+      "code_samples": [],
+      "type": "UDim2",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "UIComponent"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

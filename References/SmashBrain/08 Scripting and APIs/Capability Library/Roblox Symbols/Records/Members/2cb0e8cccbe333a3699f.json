@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Workspace/methods/Workspace:GetRealPhysicsFPS",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Workspace.yaml",
+  "source_sha256": "2b92adb3943e0ed523ad8df7289e83753da8421e71f469279cb8d0162197fc80",
+  "member_sha256": "60acf39674029877d0918260bb17b13ea143f53c0acb7f4028ece09702f84f59",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Workspace:GetRealPhysicsFPS",
+      "summary": "Returns the number of frames per second that physics is currently being\nsimulated at.\n",
+      "description": "Returns the number of frames per second that physics is currently being\nsimulated at.\n\n#### Using GetRealPhysicsFPS to combat exploiters\n\nA common use of this function is to detect if exploiters are increasing\ntheir local physics frame rate to move faster. This is generally done by\ncomparing the result returned by a client's GetRealPhysicsFPS to a maximum\nthat will not be breached in normal circumstances (usually 65 or 70). If\nthis limit is breached, developers can use the `Class.Player:Kick()`\nfunction to remove that `Class.Player` from the game. It is important to\nremember that, although this practice may be effective sometimes,\nclient-side anti-exploiter measures are never 100% reliable.\n",
+      "code_samples": [
+        "Workspace-GetRealPhysicsFPS1"
+      ],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "double",
+          "summary": "Returns the number of frames per second that physics is currently\nbeing simulated at.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "WorldRoot"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

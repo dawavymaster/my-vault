@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Dialog/properties/Dialog.ConversationDistance",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Dialog.yaml",
+  "source_sha256": "c1cd6f1cfc12613c802d3b6948a0bb4ccb57be061408efb1423ba9a69b201173",
+  "member_sha256": "e543fb2749cf9937c692b7855025a96bd5d0e43407a991889a0d7c6c3fb815ba",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Dialog.ConversationDistance",
+      "summary": "The furthest distance that a player can be from the Dialog's parent to\nstart a conversation.\n",
+      "description": "The maximum distance in studs between the player's character and the\nDialog's parent `Class.BasePart` at which the player can click on the\nspeech bubble to begin or continue a conversation. If the player moves\nfurther than this distance from the parent part, they cannot initiate the\ndialog. The engine uses this value to select the nearest available Dialog\nwhen multiple are in range.\n\nDefault is 25.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

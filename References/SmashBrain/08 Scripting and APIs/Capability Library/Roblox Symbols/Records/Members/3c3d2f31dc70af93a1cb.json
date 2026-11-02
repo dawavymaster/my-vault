@@ -1,0 +1,29 @@
+{
+  "symbol_id": "datatypes/OverlapParams/properties/OverlapParams.IncludeInstances",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/OverlapParams.yaml",
+  "source_sha256": "6a0597ea526724fd65c285bcecaa38446b35c51f80670a33fbbd4182a8b0cfa3",
+  "member_sha256": "a05e2aeeb5f69167b81c073d6c1f135e40574e59e2bcbb1a3b1e12541ba42f74",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "OverlapParams.IncludeInstances",
+      "type": "{Instance}?",
+      "summary": "An optional array of instances whose descendants will be included in the\nquery.\n",
+      "description": "An optional array of instances whose descendants will be included in the\nquery. This property can be used simultaneously with\n`Datatype.OverlapParams.ExcludeInstances|ExcludeInstances` to allow for\nmixed filtering. If an instance matches both an exclude and include\nfilter, exclusions take priority over inclusions.\n\nSetting `IncludeInstances` to `nil` versus an empty array (`{}`) has\nopposite effects. `IncludeInstances = nil` is the most permissive filter\n(includes everything), whereas `IncludeInstances = {}` is the most\nrestrictive filter (includes nothing).\n",
+      "default": null,
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

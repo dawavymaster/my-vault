@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/UIFlexItem/properties/UIFlexItem.GrowRatio",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UIFlexItem.yaml",
+  "source_sha256": "15e7e5dd97509e524b6bfded80d9d0777613b8e625756689eb956900483dcdd6",
+  "member_sha256": "0eab49eda85072ec44ddd6f7dcac85dd57f3fdface004d93391839b601c04c32",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UIFlexItem.GrowRatio",
+      "summary": "Determines the amount the parent `Class.GuiObject` grows relative to other\nitems in the line. Applies only if `Class.UIFlexItem.FlexMode|FlexMode` is\nset to `Enum.UIFlexMode.Custom`.\n",
+      "description": "If there is free space in the flex line, this property determines the\namount the parent `Class.GuiObject` grows relative to other flex items in\nthe line. Applies only if `Class.UIFlexItem.FlexMode|FlexMode` is set to\n`Enum.UIFlexMode.Custom`.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "UIComponent"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

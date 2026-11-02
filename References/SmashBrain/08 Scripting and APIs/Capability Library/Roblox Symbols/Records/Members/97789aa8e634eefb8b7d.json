@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/PartOperation/properties/PartOperation.RenderFidelity",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PartOperation.yaml",
+  "source_sha256": "8a6932b2836cfde97d18c3e4d8229a33f04a7edef377532a72b3e7abeeee0165",
+  "member_sha256": "ab42cc7669282f603a60ab36f26ebdf90ecd13b670337266940d3eb88e89a3f2",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "PartOperation.RenderFidelity",
+      "summary": "The level of detail used to render the solid modeled part.\n",
+      "description": "This property determines the level of detail that the solid modeled part\nwill be shown in. It can be set to the possible values of the\n`Enum.RenderFidelity` enum except for\n`Enum.RenderFidelity.Performance|Performance`.\n\nThe default value is `Enum.RenderFidelity.Automatic|Automatic`, meaning\nthe part's detail is based on its distance from the camera as outlined in\nthe following table.\n\n<table>\n    <thead>\n        <tr>\n            <th>Distance From Camera</th>\n            <th>Render Fidelity</th>\n        </tr>\n    </thead>\n    <tbody>\n        <tr>\n            <td>Less than 250 studs</td>\n            <td>Highest</td>\n        </tr>\n        <tr>\n            <td>250-500 studs</td>\n            <td>Medium</td>\n        </tr>\n        <tr>\n            <td>500 or more studs</td>\n            <td>Lowest</td>\n        </tr>\n    </tbody>\n</table>\n",
+      "code_samples": [],
+      "type": "RenderFidelity",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic",
+        "CSG"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "TriangleMeshPart"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

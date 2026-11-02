@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Player/properties/Player.ThirdPartyTextChatRestrictionStatus",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "e9e642576647781db0bf536d5b504607f5161e215d1e0dfc020d142c90e37c50",
+  "source_ordinals": [
+    36
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Player.ThirdPartyTextChatRestrictionStatus",
+      "summary": "A read-only value reflecting the player's text-chat restriction status as\nreported by a third-party platform.\n",
+      "description": "This read-only property holds the `Enum.ChatRestrictionStatus` that a\nthird-party platform (for example, a console platform's parental or\ncommunication settings) reports for the player's text chat. The default\nvalue is `Enum.ChatRestrictionStatus.Unknown`.\n\nThis property cannot be set from scripts.\n",
+      "code_samples": [],
+      "type": "ChatRestrictionStatus",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "RobloxScriptSecurity",
+        "write": "RobloxScriptSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

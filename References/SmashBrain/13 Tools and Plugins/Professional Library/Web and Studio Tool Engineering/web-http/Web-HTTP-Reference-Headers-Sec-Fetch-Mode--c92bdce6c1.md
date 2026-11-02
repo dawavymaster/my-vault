@@ -1,0 +1,123 @@
+---
+title: MDN — Sec-Fetch-Mode header
+date: '2026-10-24'
+tags:
+- research
+- studio-knowledge
+- mdn
+type: imported-reference
+source_url: https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Sec-Fetch-Mode
+source_revision: c6a89971a820ca6b76479a7ffc1b32c09aae2415
+source_sha256: 91f1b290c9ea6c89ec1633bd750a845cfe29756bdbe439f75ed0db4df72883ac
+review_status: automatically-converted; not individually manually studied
+implementation_status: examples not executed
+license: CC-BY-SA-2.5 prose; code terms depend on original date
+platform: Web APIs and studio tooling; not Roblox APIs
+source_prose_words: 331
+---
+
+# MDN — Sec-Fetch-Mode header
+
+Related: [Topic index](INDEX.md) · [Scope and conversion guide](../READ%20ME.md) · [Request: mode property](../web-api/Web-API-Request-mode--ccf8750b05.md) · [WebSocket API (WebSockets)](../web-api/Web-API-WebSockets_API--04504fba31.md) · [`<img>` HTML image embed element](../web-html/Web-HTML-Reference-Elements-img--54b84efd38.md) · [Cross-Origin Resource Sharing (CORS)](Web-HTTP-Guides-CORS--171fb169f5.md) · [Fetch metadata](Web-HTTP-Guides-Fetch_metadata--9e4201ba1a.md) · [Sec-Fetch-Dest header](Web-HTTP-Reference-Headers-Sec-Fetch-Dest--6c2409483d.md)
+
+> **Evidence:** licensed primary reference, automatically converted from a pinned source. Not a manual study or a tested SMASH implementation. Web-specific syntax must not be pasted into Luau.
+
+## Attribution and scope
+
+Original authors: **MDN contributors**. [Canonical page](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Sec-Fetch-Mode) · [Pinned source](https://github.com/mdn/content/blob/c6a89971a820ca6b76479a7ffc1b32c09aae2415/files/en-us/web/http/reference/headers/sec-fetch-mode/index.md) · [Contributor history](https://github.com/mdn/content/commits/c6a89971a820ca6b76479a7ffc1b32c09aae2415/files/en-us/web/http/reference/headers/sec-fetch-mode/index.md).
+
+Prose and this converted prose derivative: [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/). Code examples have date-dependent CC0 or MIT terms; [complete upstream license](../Records/MDN-LICENSE.txt). Changes: local navigation, provenance metadata, template fallbacks and linked rather than copied media. Dynamic compatibility tables and executable samples are not bundled.
+
+- page-type: `http-header`
+- browser-compat: `http.headers.Sec-Fetch-Mode`
+
+## Reference text
+
+The HTTP **`Sec-Fetch-Mode`** [fetch metadata request header](Web-HTTP-Guides-Fetch_metadata--9e4201ba1a.md) indicates the [mode](../web-api/Web-API-Request-mode--ccf8750b05.md) of the request.
+
+Broadly speaking, this allows a server to distinguish between requests originating from a user navigating between HTML pages, and requests to load images and other resources.
+For example, this header would contain `navigate` for top level navigation requests, while `no-cors` is used for loading an image.
+
+The header is only included in requests to [potentially trustworthy URLs](../web-security/Web-Security-Defenses-Secure_Contexts--e2300c7b1e.md).
+
+<table class="properties">
+  <tbody>
+    <tr>
+      <th scope="row">Header type</th>
+      <td>[Fetch Metadata Request Header](https://developer.mozilla.org/en-US/docs/Glossary/Fetch%20Metadata%20Request%20Header)</td>
+    </tr>
+    <tr>
+      <th scope="row">[Forbidden request header](https://developer.mozilla.org/en-US/docs/Glossary/Forbidden%20request%20header)</th>
+      <td>Yes (<code>Sec-</code> prefix)</td>
+    </tr>
+    <tr>
+      <th scope="row">
+        [CORS-safelisted request header](https://developer.mozilla.org/en-US/docs/Glossary/CORS-safelisted%20request%20header)
+      </th>
+      <td>No</td>
+    </tr>
+  </tbody>
+</table>
+
+## Syntax
+
+```http
+Sec-Fetch-Mode: cors
+Sec-Fetch-Mode: navigate
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Mode: same-origin
+Sec-Fetch-Mode: websocket
+```
+
+Servers should ignore this header if it contains any other value.
+
+## Directives
+
+> [!NOTE]
+> These directives correspond to the values in [`Request.mode`](../web-api/Web-API-Request-mode--ccf8750b05.md).
+
+- `cors`
+  - : The request is a [CORS protocol](Web-HTTP-Guides-CORS--171fb169f5.md) request.
+- `navigate`
+  - : The request is initiated by navigation between HTML documents.
+- `no-cors`
+  - : The request is a no-cors request (see [`Request.mode`](../web-api/Web-API-Request-mode--ccf8750b05.md)).
+- `same-origin`
+  - : The request is made from the same origin as the resource that is being requested.
+- `websocket`
+  - : The request is being made to establish a [WebSocket](../web-api/Web-API-WebSockets_API--04504fba31.md) connection.
+
+## Examples
+
+### Using Sec-Fetch-Mode
+
+If a user clicks on a page link to another page on the same origin, the resulting request would have the following headers (note that the mode is `navigate`):
+
+```http
+Sec-Fetch-Dest: document
+Sec-Fetch-Mode: navigate
+Sec-Fetch-Site: same-origin
+Sec-Fetch-User: ?1
+```
+
+A cross-site request generated by an [img](../web-html/Web-HTML-Reference-Elements-img--54b84efd38.md) element would result in a request with the following HTTP request headers (note that the mode is `no-cors`):
+
+```http
+Sec-Fetch-Dest: image
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Site: cross-site
+```
+
+## Specifications
+
+[Specification links — open upstream](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Sec-Fetch-Mode)
+
+## Browser compatibility
+
+[Browser compatibility table — open upstream](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Sec-Fetch-Mode)
+
+## See also
+
+- [Sec-Fetch-Dest](Web-HTTP-Reference-Headers-Sec-Fetch-Dest--6c2409483d.md), [Sec-Fetch-Site](Web-HTTP-Reference-Headers-Sec-Fetch-Site--d9cd0935b5.md), [Sec-Fetch-User](Web-HTTP-Reference-Headers-Sec-Fetch-User--a61455f342.md) fetch metadata request headers
+- [Protect your resources from web attacks with Fetch Metadata](https://web.dev/articles/fetch-metadata) (web.dev)
+- [Fetch Metadata Request Headers playground](https://secmetadata.appspot.com/) (secmetadata.appspot.com)

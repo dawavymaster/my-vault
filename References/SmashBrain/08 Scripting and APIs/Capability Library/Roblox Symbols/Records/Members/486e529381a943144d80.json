@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Humanoid/properties/Humanoid.HealthDisplayType",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "9faa77a1d86f954136e60531befe6202aca440cc4e51e9665d6ca7fad55556cc",
+  "source_ordinals": [
+    12
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Humanoid.HealthDisplayType",
+      "summary": "Controls when the humanoid's health bar is allowed to be displayed.\n",
+      "description": "This property controls when a humanoid's health bar is allowed to be\ndisplayed. By default, this property is set to\n`Enum.HumanoidHealthDisplayType|DisplayWhenDamaged`, which makes the\nhealth bar only display when a humanoid's `Class.Humanoid.Health|Health`\nis less than its `Class.Humanoid.MaxHealth|MaxHealth`. It can also be set\nto `Enum.HumanoidHealthDisplayType|AlwaysOn`, which makes the health bar\nalways display, or `Enum.HumanoidHealthDisplayType|AlwaysOff`, which\nprevents it from ever displaying.\n\nNote that this property functions independently of the humanoid's\n`Class.Humanoid.HealthDisplayDistance|HealthDisplayDistance` property\nwhich is responsible for making the health bar fade out at certain\ndistances. If `Humanoid.HealthDisplayType|HealthDisplayType` is set to\n`Enum.HumanoidHealthDisplayType|AlwaysOn`, it will still fade out\ndepending the how\n`Class.Humanoid.HealthDisplayDistance|HealthDisplayDistance` is\nconfigured.\n\nSee\n[Character Name/Health Display](../../../characters/name-health-display.md)\nfor an in-depth guide on controlling the appearance of character names and\nhealth bars.\n",
+      "code_samples": [],
+      "type": "HumanoidHealthDisplayType",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

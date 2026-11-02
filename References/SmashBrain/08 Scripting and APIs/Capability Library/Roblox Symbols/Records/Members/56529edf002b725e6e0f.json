@@ -1,0 +1,48 @@
+{
+  "symbol_id": "libraries/table/functions/table.foreachi",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/libraries/table.yaml",
+  "source_sha256": "bee24fdfe2789c10c9eda1c551ac4c75b2b9609d8e157a01f483660454c1b22a",
+  "member_sha256": "2bfca81cac84c761d5db69ba0f89740b82ec67c61a734f044165bcc356270c74",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "table.foreachi",
+      "summary": "Similar to `Library.table.foreach()` except index-value pairs are passed\ninstead of key-value pairs.\n",
+      "description": "This is similar to `Library.table.foreach()` except that index-value pairs\nare passed, not key-value pairs. This function has been deprecated and is\nnot recommended for use in new code; use a `for` loop instead.\n",
+      "parameters": [
+        {
+          "name": "t",
+          "type": "Array",
+          "default": null,
+          "summary": "The table to be iterated over.\n"
+        },
+        {
+          "name": "f",
+          "type": "function",
+          "default": null,
+          "summary": "The function that will be used for the iteration. This function will\nreceive 2 arguments for each iteration, where the 1st argument is the\nindex, and the 2nd argument is the value.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "code_samples": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "library",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

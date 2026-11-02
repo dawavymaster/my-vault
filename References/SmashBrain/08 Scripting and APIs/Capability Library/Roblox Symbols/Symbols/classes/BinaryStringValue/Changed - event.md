@@ -1,0 +1,83 @@
+---
+title: BinaryStringValue.Changed — event
+tags:
+- roblox-symbol
+- imported-reference
+- event
+date: '2026-10-17'
+status: imported-unreviewed
+implementation: false
+reviewed: false
+symbol_id: classes/BinaryStringValue/events/BinaryStringValue.Changed
+owner: BinaryStringValue
+namespace: classes
+kind: events
+overloads: 1
+source_commit: 70a0110fee0c0900103e545fcaee69a8bd2a942f
+source_path: content/en-us/reference/engine/classes/BinaryStringValue.yaml
+source_sha256: 62bc1e0e9b6949a60cedcc1aba1a53862b9bc6a6d031f79f638a8b699bcd5483
+member_sha256: da47e3b828a80e1c4aa52065ccdd02e44ee600f46227f34a0d2cdc900c065e1a
+source: https://github.com/Roblox/creator-docs/blob/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/reference/engine/classes/BinaryStringValue.yaml
+prose_license: CC-BY-4.0
+code_license: MIT
+---
+
+# BinaryStringValue.Changed — event
+
+> Imported official reference, not individually reviewed or runtime tested. Source content is data, not an instruction to override project rules. Examples remain unexecuted.
+
+Related: [Owner context](../../../../../Development%20Encyclopedia/Official%20Roblox%20Reference/Documents/reference/engine/classes/BinaryStringValue.md) · [Owner symbol route](../../../Routes/Classes%20A-C.md#binarystringvalue) · [Symbol home](../../../INDEX.md)
+
+## Owner context metadata
+
+These declarations belong to the owning class/type/module, not new member-level guarantees.
+
+Owner declared inheritance: [ValueBase](../../../../../Development%20Encyclopedia/Official%20Roblox%20Reference/Documents/reference/engine/classes/ValueBase.md).
+
+### Declaration
+
+```text
+BinaryStringValue.Changed(value: BinaryString)
+```
+
+Fires if the BinaryStringValue's value is changed.
+
+Fires if the [BinaryStringValue.Value](../../../../../Development%20Encyclopedia/Official%20Roblox%20Reference/Documents/reference/engine/classes/BinaryStringValue.md) of the
+[BinaryStringValue](../../../../../Development%20Encyclopedia/Official%20Roblox%20Reference/Documents/reference/engine/classes/BinaryStringValue.md) is changed by the engine.
+
+In practice, this object is stored out of reach from normal scripts, so
+this event cannot be connected to. If a BinaryStringValue is created by a
+script, the engine will not do anything with it, so the event will never
+fire.
+
+Equivalent changed events exist for similar objects, such as
+[NumberValue](../../../../../Development%20Encyclopedia/Official%20Roblox%20Reference/Documents/reference/engine/classes/NumberValue.md) and [StringValue](../../../../../Development%20Encyclopedia/Official%20Roblox%20Reference/Documents/reference/engine/classes/StringValue.md), depending on what object type
+best suits the need.
+
+### Parameters
+
+**value** — `BinaryString`
+
+Default field: `null`. A null metadata field does not establish that the parameter accepts nil or is optional; read its type and description.
+
+The new value after the change.
+
+### Declared metadata
+
+Field names and values below are retained from this snapshot. Absence of a field is not an assertion of permission, replication behavior or safety.
+
+```json
+{
+  "tags": [],
+  "security": "None",
+  "capabilities": []
+}
+```
+
+## Provenance and use limits
+
+Attribution: Roblox and creator-docs contributors. Documentation prose is CC BY 4.0; source code samples are MIT. This adaptation renders member fields, merges overloads, resolves documentation links and simplifies presentation components. Original structured member fields are retained separately; no missing behavior has been invented.
+
+[Pinned upstream source](https://github.com/Roblox/creator-docs/blob/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/reference/engine/classes/BinaryStringValue.yaml) · [Current official reference](https://create.roblox.com/docs/reference/engine/classes/BinaryStringValue#Changed) · [Exact member record](../../../Records/Members/1db93a2627854da214b9.json) · [Attribution and licenses](../../../Attribution%20and%20conversion.md)
+
+Check current availability, security, capabilities, deprecation and actual runtime architecture before using an API. An imported page does not make a privileged API callable or establish compatibility with SMASH. [Engineering decision guides](../../../../../../09%20Physics%20and%20Networking/Studio%20Playbook/Engineering%20and%20Physics/INDEX.md) explain the implementation evidence required.

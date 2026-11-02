@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/TextFilterTranslatedResult/methods/TextFilterTranslatedResult:GetTranslations",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextFilterTranslatedResult.yaml",
+  "source_sha256": "fc429e5462baabc2b5854a046c979553531d9ebb68ff3aa33c2b8d003e0b2ffd",
+  "member_sha256": "f2a4ae0bc9fbbbf330ae76fa1b105d33a3035ae536d239eaccd2d2627190a2a0",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "TextFilterTranslatedResult:GetTranslations",
+      "summary": "Returns all filtered translations of the source text, keyed by language.\n",
+      "description": "Returns a dictionary that maps each translation's language string to its\nfiltered `Class.TextFilterResult`. The keys are the languages that the\nsource text was translated into for the requested target locales; use\n`Class.TextFilterTranslatedResult:GetTranslationForLocale()` to look up a\nsingle locale directly.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Dictionary",
+          "summary": "A dictionary mapping each translation's language string to its\nfiltered `Class.TextFilterResult`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

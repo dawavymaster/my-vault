@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/Sound/properties/Sound.MinDistance",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Sound.yaml",
+  "source_sha256": "fe7c51430f13386bb6cdeffddfcc4f910748f5f90e22cf7a1c75f8ab96698112",
+  "member_sha256": "f40d1301b14e6657d097aa6bb4cf9fb9bef48d0b9872faac8f69b1b2b3b454e6",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Sound.MinDistance",
+      "summary": "The minimum distance at which a 3D `Class.Sound` (direct child of a\n`Class.BasePart` or `Class.Attachment`) will begin to attenuate.\nEffectively, the emitter size.\n",
+      "description": "The minimum distance at which a 3D `Class.Sound` (direct child of a\n`Class.BasePart` or `Class.Attachment`) will begin to attenuate.\nEffectively, the emitter size.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "MinDistance has been superseded by `Class.Sound.EmitterSize`, whose name\nbetter describes this properties behavior.\n",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": false
+      },
+      "capabilities": [
+        "LegacySound"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

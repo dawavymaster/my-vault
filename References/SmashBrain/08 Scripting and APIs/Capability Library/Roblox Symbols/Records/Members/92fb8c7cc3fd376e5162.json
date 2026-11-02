@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/UIStroke/properties/UIStroke.ApplyStrokeMode",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UIStroke.yaml",
+  "source_sha256": "d005a1fe415e053d991d27e1034f4a31f9fe0f703434ba1c6bab775019c2856f",
+  "member_sha256": "a25a46ca2d4c6cd04c197d23d494a00d9ebb0af6ab4e216d64db8f8668f9494f",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UIStroke.ApplyStrokeMode",
+      "summary": "Determines whether to apply the stroke to the object's border instead of\nthe text itself.\n",
+      "description": "When a `Class.UIStroke` instance is applied to a text object, this\nproperty determines whether to apply the stroke to the object's border\ninstead of the text itself.\n\n<figure>\n<img src=\"../../../assets/ui/ui-objects/UIStroke-As-Text-Outline.png\" width=\"376\" />\n<figcaption><code>ApplyStrokeMode</code> = <code>Enum.ApplyStrokeMode.Contextual|Contextual</code></figcaption>\n</figure>\n<figure>\n<img src=\"../../../assets/ui/ui-objects/UIStroke-Stroke-Mode-Border.png\" width=\"376\" />\n<figcaption><code>ApplyStrokeMode</code> = <code>Enum.ApplyStrokeMode.Border|Border</code></figcaption>\n</figure>\n",
+      "code_samples": [],
+      "type": "ApplyStrokeMode",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "UIComponent"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

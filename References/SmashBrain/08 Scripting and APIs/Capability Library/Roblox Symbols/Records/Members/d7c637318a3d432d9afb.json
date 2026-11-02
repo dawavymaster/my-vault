@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/ScriptDocument/events/ScriptDocument.ViewportChanged",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ScriptDocument.yaml",
+  "source_sha256": "e2348a62542209186365286c08383c14d724063432e78f6bd9b78922e2a8940b",
+  "member_sha256": "c62ebdc3ff47871db0a75f7e11989dc9916b5fe8d8d97f37cdd1f694e327e881",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "ScriptDocument.ViewportChanged",
+      "summary": "Fires when the displayed line numbers in the editor change.\n",
+      "description": "Fires when the displayed line numbers in the editor change. See\n`Class.ScriptDocument.GetViewport` for details.\n",
+      "code_samples": [
+        "ScriptDocument-ViewportChanged"
+      ],
+      "parameters": [
+        {
+          "name": "startLine",
+          "type": "int64",
+          "default": null,
+          "summary": "The 1-indexed first line currently visible in the editor viewport.\n"
+        },
+        {
+          "name": "endLine",
+          "type": "int64",
+          "default": null,
+          "summary": "The 1-indexed last line currently visible in the editor viewport.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

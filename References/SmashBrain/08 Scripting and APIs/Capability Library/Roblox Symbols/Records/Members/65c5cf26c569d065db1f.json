@@ -1,0 +1,56 @@
+{
+  "symbol_id": "classes/CollectionService/methods/CollectionService:GetCollection",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/CollectionService.yaml",
+  "source_sha256": "8525cc659c47d3365a705a7924698befbc3f52488ce84185c73b601a3c5e86a3",
+  "member_sha256": "0246fe74cd1e345bd25110821b1a9b1c7d634efba72f90b1dfc46239b3df72fe",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "CollectionService:GetCollection",
+      "summary": "Returns all instances of a given class which are in the `Class.DataModel`.\n",
+      "description": "This function returns all instances of a given class which are in the\n`Class.DataModel`. Only works for `Class.Configuration`,\n`Class.CustomEvent`, `Class.CustomEventReceiver`, `Class.Dialog`, and\n`Class.VehicleSeat`.\n",
+      "code_samples": [
+        "CollectionService-GetCollection1"
+      ],
+      "parameters": [
+        {
+          "name": "class",
+          "type": "string",
+          "default": null,
+          "summary": "The class type to retrieve instances of.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Instances",
+          "summary": "An array of all instances of the specified class in the\n`Class.DataModel`.\n"
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This item has been superseded by a `Class.CollectionService` tagging\nmethod. The equivalent function using the new method is\n`Class.CollectionService:GetTagged()` which should be used in new work.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

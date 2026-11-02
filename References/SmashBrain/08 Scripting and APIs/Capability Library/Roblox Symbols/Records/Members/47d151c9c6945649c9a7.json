@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/Stats/properties/Stats.HeartbeatTimeMs",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Stats.yaml",
+  "source_sha256": "8a22b1eec1f9859a7ed1bca1216c63ba001e2bdf2d7f01c64c71a4f77176a156",
+  "member_sha256": "ff887870005f85b782af9c5e8eb0f1d756adaf0c6fb6d560ae974fe143a2640f",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Stats.HeartbeatTimeMs",
+      "summary": "A measurement of the total amount of time it takes long it takes for\nRoblox to update all of its task scheduler jobs, in milliseconds.\n",
+      "description": "The `HeartbeatTimeMs` property is a measurement of the total amount of\ntime it takes long it takes for Roblox to update all of its task scheduler\njobs, in milliseconds. If this value is high, then it means one of the\ntasks are hogging up a lot of resources.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated",
+        "Deprecated"
+      ],
+      "deprecation_message": "Use `Class.Stats.HeartbeatTime` instead.\n",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

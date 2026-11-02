@@ -1,0 +1,54 @@
+{
+  "symbol_id": "classes/ContextActionService/methods/ContextActionService:GetButton",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ContextActionService.yaml",
+  "source_sha256": "38278733faeb7c90400e8832a3c9533fc150b7c6d886de1ae35d80b8efe1f215",
+  "member_sha256": "8552d05228ae1d3ebe904bf0f35e3614819b1083eceeec3a1073069fad4ca713",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ContextActionService:GetButton",
+      "summary": "Retrieves a `Class.ImageButton` of a\n`Class.ContextActionService:BindAction()|bound` action that had a touch\ninput button created.\n",
+      "description": "GetButton returns the `Class.ImageButton` created by\n`Class.ContextActionService:BindAction()|BindAction` if its third\nparameter was true and the device is\n`Class.UserInputService.TouchEnabled|TouchEnabled`. The only parameter to\nthis function must match exactly the name of the action originally sent to\nBindAction.\n\nIf no such action was bound or if a button was not created, this function\nreturns `nil`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "actionName",
+          "type": "string",
+          "default": null,
+          "summary": "The name of the action originally passed to BindAction.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Instance",
+          "summary": "An ImageButton created by BindAction.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

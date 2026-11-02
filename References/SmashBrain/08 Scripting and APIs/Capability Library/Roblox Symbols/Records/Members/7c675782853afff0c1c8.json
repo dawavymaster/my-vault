@@ -1,0 +1,54 @@
+{
+  "symbol_id": "classes/CaptureService/methods/CaptureService:CheckUploadCaptureStatusAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/CaptureService.yaml",
+  "source_sha256": "2de3ede844dee58542f0bb79049f4a3d815f21f9c771f8d9bffd70424de02461",
+  "member_sha256": "b4a16329928b1d6826b6bc2994a3be1b9f1ea5422ad16623dcbe09fede845024",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "CaptureService:CheckUploadCaptureStatusAsync",
+      "summary": "Polls the status of an in-progress capture upload started by\n`Class.CaptureService:StartUploadCaptureAsync()|StartUploadCaptureAsync()`.\n",
+      "description": "Client-side function that checks the status of a capture upload started\nwith\n`Class.CaptureService:StartUploadCaptureAsync()|StartUploadCaptureAsync()`,\nusing the returned `token`. Returns a tuple of the current\n`Enum.UploadCaptureResult` and, once the upload finishes successfully, the\nasset ID of the uploaded capture.\n\nPoll until a terminal state. While processing, the result is\n`Enum.UploadCaptureResult.UploadPending` and the asset ID is `0`.\n`Enum.UploadCaptureResult.Success` includes the final asset ID;\n`Enum.UploadCaptureResult.CaptureModerated` means moderation rejected the\ncapture; `Enum.UploadCaptureResult.UploadFailed` means the upload did not\ncomplete.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "token",
+          "type": "string",
+          "default": null,
+          "summary": "The token returned by\n`Class.CaptureService:StartUploadCaptureAsync()|StartUploadCaptureAsync()`\nthat identifies the in-progress upload.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "Tuple of (result: `Enum.UploadCaptureResult`, assetId: `number`)\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Capture"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

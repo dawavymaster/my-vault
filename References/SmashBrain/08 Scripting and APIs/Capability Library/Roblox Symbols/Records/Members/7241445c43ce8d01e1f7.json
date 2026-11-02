@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/CylinderHandleAdornment/properties/CylinderHandleAdornment.Shading",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/CylinderHandleAdornment.yaml",
+  "source_sha256": "c7611ab768a10342660b7f7a00d5807d9d5724c0662cfa62f476b2e99adba5b7",
+  "member_sha256": "0535345c5f1b3ef6bda89d5dc334fb289c8e7cda54a6cbda9b9456c435fdf595",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "CylinderHandleAdornment.Shading",
+      "summary": "Determines how the cylinder adornment is shaded and whether it draws\nthrough geometry that would otherwise occlude it.\n",
+      "description": "`Shading` selects the material and render pass used to draw the cylinder,\nusing a value of the `Enum.AdornShading` enum. It defaults to\n`Enum.AdornShading|Default`, which draws the cylinder unlit and occluded\nby scene geometry like an ordinary world object.\n\n`Enum.AdornShading|Shaded` and `Enum.AdornShading|XRayShaded` light the\ncylinder with the scene's lighting instead of drawing it unlit, while\n`Enum.AdornShading|XRay` and `Enum.AdornShading|XRayShaded` draw the\ncylinder through geometry that would otherwise occlude it.\n`Enum.AdornShading|AlwaysOnTop` draws the cylinder on top of everything\nelse with no depth testing.\n\nThe legacy `Class.HandleAdornment.AlwaysOnTop` property only takes effect\nwhile `Shading` is `Enum.AdornShading|Default`; any other `Shading` value\ndetermines the render pass on its own.\n",
+      "code_samples": [],
+      "type": "AdornShading",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic",
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "HandleAdornment"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,168 @@
+{
+  "checkedUtc": "2026-10-16T10:05:37.015328+00:00",
+  "tests": [
+    {
+      "name": "short atlas contains exact native cells and clean gutters",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "long atlas contains exact native cells and clean gutters",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "fresh audit process reproduces32 RGBA frames",
+      "passed": true,
+      "details": {
+        "matched": 32,
+        "total": 32
+      }
+    },
+    {
+      "name": "32 frame raw-byte hashes match",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "reader rejects swapped blank and moving cells",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "reader rejects gutter contamination",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "reader rejects truncated atlas",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "24Hz catches up exact24 birth identities and source times",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "60Hz catches up exact24 birth identities and source times",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "irregular catches up exact24 birth identities and source times",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "naive per-update emission changes count with clock",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "catch-up ledger does not claim zero dispatch delay",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "short exact final death produces no residual pixels",
+      "passed": true,
+      "details": 0.795
+    },
+    {
+      "name": "long exact final death produces no residual pixels",
+      "passed": true,
+      "details": 0.9750000000000001
+    }
+  ],
+  "passed": 14,
+  "total": 14,
+  "clocks": [
+    {
+      "clock": "24Hz",
+      "updates": 25,
+      "acceptedBirths": 24,
+      "scheduledLedgerMatches": true,
+      "maximumDispatchLatenessSeconds": 0.033333333333333326,
+      "naiveOnePerUpdateBirthCount": 14,
+      "naiveBirthTimes": [
+        0.125,
+        0.16666666666666666,
+        0.20833333333333334,
+        0.25,
+        0.2916666666666667,
+        0.3333333333333333,
+        0.375,
+        0.4166666666666667,
+        0.4583333333333333,
+        0.5,
+        0.5416666666666666,
+        0.5833333333333334,
+        0.625,
+        0.6666666666666666
+      ]
+    },
+    {
+      "clock": "60Hz",
+      "updates": 61,
+      "acceptedBirths": 24,
+      "scheduledLedgerMatches": true,
+      "maximumDispatchLatenessSeconds": 0.00833333333333336,
+      "naiveOnePerUpdateBirthCount": 36,
+      "naiveBirthTimes": [
+        0.1,
+        0.11666666666666667,
+        0.13333333333333333,
+        0.15,
+        0.16666666666666666,
+        0.18333333333333332,
+        0.2,
+        0.21666666666666667,
+        0.23333333333333334,
+        0.25,
+        0.26666666666666666,
+        0.2833333333333333,
+        0.3,
+        0.31666666666666665,
+        0.3333333333333333,
+        0.35,
+        0.36666666666666664,
+        0.38333333333333336,
+        0.4,
+        0.4166666666666667,
+        0.43333333333333335,
+        0.45,
+        0.4666666666666667,
+        0.48333333333333334,
+        0.5,
+        0.5166666666666667,
+        0.5333333333333333,
+        0.55,
+        0.5666666666666667,
+        0.5833333333333334,
+        0.6,
+        0.6166666666666667,
+        0.6333333333333333,
+        0.65,
+        0.6666666666666666,
+        0.6833333333333333
+      ]
+    },
+    {
+      "clock": "irregular",
+      "updates": 11,
+      "acceptedBirths": 24,
+      "scheduledLedgerMatches": true,
+      "maximumDispatchLatenessSeconds": 0.19499999999999995,
+      "naiveOnePerUpdateBirthCount": 5,
+      "naiveBirthTimes": [
+        0.13,
+        0.131,
+        0.27,
+        0.31,
+        0.5
+      ]
+    }
+  ],
+  "scope": "Synthetic CPU scheduling preserves declared birth ledger and historical positions. Dispatch delays are measured. No claim Roblox Emit can backdate particle age; no actual frame-rate, network or GPU test. Corrupted atlas controls are in memory only."
+}

@@ -1,0 +1,43 @@
+{
+  "scope": "declared support interval and point proxy in moving rigid surface coordinates",
+  "capture_id": "synthetic-contact-example",
+  "subject_identity": "synthetic-actor",
+  "subject_generation": 1,
+  "proxy_identity": "left-leg-bottom-center-proxy",
+  "surface_identity": "moving-platform-fixture",
+  "support_interval_description": "declared three-sample hold, not inferred",
+  "units": "studs",
+  "surface_frame": "rigid-local-y-up",
+  "expected_local_height": 0.0,
+  "evidence_state": "synthetic",
+  "samples": 3,
+  "duration_s": 1.0,
+  "max_sample_gap_s": 0.5,
+  "endpoint_tangential_displacement_studs": 0.0,
+  "maximum_tangential_excursion_studs": 0.0,
+  "sampled_tangential_path_studs": 0.0,
+  "peak_sampled_tangential_speed_studs_s": 0.0,
+  "maximum_absolute_height_error_studs": 0.0,
+  "quality_verdict": "not evaluated",
+  "limits": [
+    "No ankle, sole or contact inferred from R6 geometry.",
+    "Does not infer support, slips, pivots or intended takeoff.",
+    "Unknown motion between samples can exceed every reported measure.",
+    "Only a rigid local Y-up plane is modeled; not arbitrary deformation or terrain collision."
+  ],
+  "execution_receipt": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "interpreter": "C:\\Users\\hayks\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "input_files": [
+      {
+        "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\10 Optimization and QA\\Studio Mastery\\Engineering and Performance\\Tools\\Fixtures\\session003_contact_surface_hold.json",
+        "bytes": 2569,
+        "sha256": "b33e8e19f30c8fea3032a4dd67718581d07c9eb5f7a68beb438bca2422c4f4e1",
+        "meaning": "identity of bytes parsed, not authenticity of the declared capture"
+      }
+    ],
+    "implementation_sha256": "4a8ea33673d823b257f0233baf0e50b15fdfb142787c49e2ef254505526010a2",
+    "rigid_math_sha256": "322e3f42c058fd2bd46ccfc2e6ee50e2f55adc75e7455b682b696369307ea700",
+    "engine_connected": false
+  }
+}

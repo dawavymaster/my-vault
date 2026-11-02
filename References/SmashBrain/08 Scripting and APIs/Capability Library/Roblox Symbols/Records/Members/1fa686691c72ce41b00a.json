@@ -1,0 +1,61 @@
+{
+  "symbol_id": "classes/AvatarEditorService/methods/AvatarEditorService:GetFavoriteAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AvatarEditorService.yaml",
+  "source_sha256": "16c9a7d3db295aee1822953bee2d5d516a2cb42e7c6e65e697c0fdbd72913064",
+  "member_sha256": "24ecae98a0d6c9df825a93c0788d6d9a4748861871d5854e955e6b1e60b3d459",
+  "source_ordinals": [
+    11
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AvatarEditorService:GetFavoriteAsync",
+      "summary": "Returns if the `Class.Players.LocalPlayer` has favorited the given bundle\nor asset.\n",
+      "description": "This function returns if the `Class.Players.LocalPlayer` has favorited the\ngiven bundle or asset.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "itemId",
+          "type": "int64",
+          "default": null,
+          "summary": "The ID of the specified asset or bundle.\n"
+        },
+        {
+          "name": "itemType",
+          "type": "AvatarItemType",
+          "default": null,
+          "summary": "The `Enum.AvatarItemType` of the specified asset or bundle.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": "Whether the `LocalPlayer` has favorited the given bundle or asset.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Players",
+        "AssetRead"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,15 @@
+{
+  "dateUTC": "2026-10-16T08:17:06.443730+00:00",
+  "exerciseReviewer": "verify_engineering_agents",
+  "issue": "Hand release transform could change while claiming a fixed world path.",
+  "resolution": "Retiming comparison now varies fingers while preserving and explicitly comparing palm position/orientation at release.",
+  "forgeIndependentSourceCheck": "Second reader independently fetched pinned init.luau, index.d.ts and package.json; confirmed dropped scale argument and version2.4.0.",
+  "rootRenderReview": "Inspected timing comparison and v1/v2 separation comparison; clearer gaps trade off against a three-claw appearance.",
+  "testsNotClaimed": [
+    "Live Roblox implementation",
+    "Mobile performance",
+    "VFXForge runtime behavior",
+    "Continuous source-video viewing",
+    "Source audio review"
+  ]
+}

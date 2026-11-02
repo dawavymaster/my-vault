@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/SpringConstraint/properties/SpringConstraint.Damping",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SpringConstraint.yaml",
+  "source_sha256": "11d205fc39228d79ddf0bbec64313309c0b7fbd97883b8b8b91b5863ba57e320",
+  "member_sha256": "6b9e603f39582321579c732809ce0962995515b22cf16a078f045a4eeca83ace",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "SpringConstraint.Damping",
+      "summary": "Damping constant for the `Class.SpringConstraint`. Multiplied to the\nvelocity of the constraint's `Class.Attachment|Attachments` to reduce the\nspring force applied.\n",
+      "description": "Damping constant for the `Class.SpringConstraint`. Multiplied to the\nvelocity of the constraint's `Class.Attachment|Attachments` to reduce the\nspring force applied.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Spring",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

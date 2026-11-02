@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/Humanoid/methods/Humanoid:HasStatus",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "85cdcfc7023c83223f0bb62f6b2421fabe738fe58fb0ecb6424dbda51a1e1f94",
+  "source_ordinals": [
+    21
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Humanoid:HasStatus",
+      "summary": "Returns a boolean based on if a status exists.\n",
+      "description": "The HasStatus method returns a boolean based on if a status exists.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "status",
+          "type": "Status",
+          "default": "Poison",
+          "summary": "The `Enum.Status` value to check for.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": "Whether the specified status exists on the Humanoid.\n"
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This item is deprecated, as it was a part of the unfinished RbxStatus\nlibrary which would have allowed you to add conditions to a Humanoid. Do\nnot use it for new work.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

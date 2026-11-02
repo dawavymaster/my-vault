@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ImageButton/properties/ImageButton.ImageTransparency",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ImageButton.yaml",
+  "source_sha256": "a759144ea458d57ceacd82724571b2370e299c670c8123af1031b8e82e5f40c9",
+  "member_sha256": "e02f61ab2c4dd88ded1aa83d7ecdf5435aefe6732cebd821080061eda94bb112",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ImageButton.ImageTransparency",
+      "summary": "Determines the transparency of the rendered image.\n",
+      "description": "This property determines the alpha of the element's rendered image. A\nvalue of `0` is completely opaque and a value of `1` is completely\ntransparent (invisible). This property behaves similarly to\n`Class.GuiObject.BackgroundTransparency` or `Class.BasePart.Transparency`.\n\nIf you disable image rendering by setting\n`Class.ImageButton.ImageTransparency|ImageTransparency` to `1`, it will\nresult in a plain rectangle that can be used as a button. However, it may\nbe better to use a blank `Class.TextButton` instead.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Image",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiButton"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

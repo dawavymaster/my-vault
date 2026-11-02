@@ -1,0 +1,59 @@
+{
+  "symbol_id": "classes/Plugin/methods/Plugin:OpenScript",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Plugin.yaml",
+  "source_sha256": "89a91bfee8b616b48648789c5cf32f4902d227d674ae37d1a1a1b1c20cc8d876",
+  "member_sha256": "184d80d06e5e902a297d453d52d87767d260e9590339bd36ab73eddf279e2926",
+  "source_ordinals": [
+    20
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Plugin:OpenScript",
+      "summary": "Used to open the given script instance in an editor window, in Roblox\nstudio, at the given line. If no line is given as an argument it will\ndefault to 1.\n",
+      "description": "Used to open the given script instance in an editor window, in Roblox\nstudio, at the given line. If no line is given as an argument it will\ndefault to 1.\n\nPrefer\n`Class.ScriptEditorService:OpenScriptDocumentAsync()|ScriptEditorService:OpenScriptDocumentAsync()`,\nwhich provides better integration with other script editor APIs and is\nmore extensible.\n",
+      "code_samples": [
+        "Plugin-OpenScript1"
+      ],
+      "parameters": [
+        {
+          "name": "script",
+          "type": "LuaSourceContainer",
+          "default": null,
+          "summary": "The `Class.LuaSourceContainer` script instance to open.\n"
+        },
+        {
+          "name": "lineNumber",
+          "type": "int",
+          "default": 1,
+          "summary": "The line number to navigate to in the editor. Defaults to `1`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

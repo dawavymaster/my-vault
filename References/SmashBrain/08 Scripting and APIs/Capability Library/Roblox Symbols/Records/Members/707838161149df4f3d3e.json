@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/BindableFunction/methods/BindableFunction:Invoke",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BindableFunction.yaml",
+  "source_sha256": "b67d11d8c293b019835d596a48299f0d8f7fc9e429474b61fb9f50cca75a0cfe",
+  "member_sha256": "0b976ddca1f1c36ba590605967ca7bd7617475eef396fcb2e030e6cfe1913d21",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "BindableFunction:Invoke",
+      "summary": "Invokes the `Class.BindableFunction` which in turn calls the\n`Class.BindableFunction.OnInvoke|OnInvoke` callback, returning any values\nreturned by the callback.\n",
+      "description": "Invokes the `Class.BindableFunction` which in turn calls the\n`Class.BindableFunction.OnInvoke|OnInvoke` callback, returning any values\nreturned by the callback. Invocations yield until the corresponding\ncallback is found, and if the callback was never set, the script that\ninvokes it will not resume execution.\n\nAny type of Roblox object such as an `Datatype.Enum`, `Class.Instance`, or\nothers can be passed as a parameter to\n`Class.BindableFunction:Invoke()|Invoke()`, as well as Luau types such as\nnumbers, strings, and booleans, although you should carefully explore the\n[limitations](../../../scripting/events/bindable.md#argument-limitations).\n\nOnly one function can be bound to\n`Class.BindableFunction:Invoke()|Invoke()` at a time. If you assign\nmultiple functions, only the last one assigned will be used.\n\nSee [Bindable events and callbacks](../../../scripting/events/bindable.md)\nfor code samples and further details on\n`Class.BindableFunction:Invoke()|Invoke()`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "arguments",
+          "type": "Tuple",
+          "default": null,
+          "summary": "Values to pass to the `Class.BindableFunction.OnInvoke|OnInvoke`\ncallback.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "Values returned from the `Class.BindableFunction.OnInvoke|OnInvoke`\ncallback.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

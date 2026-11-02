@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/BaseScript/properties/BaseScript.LinkedSource",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BaseScript.yaml",
+  "source_sha256": "a719d42e0a848de8a7766aef52d1de3e1929abe10c96e87b822c06915e7af59a",
+  "member_sha256": "5b3c4fa9bef25b0a1a6bec34677f09c70200c961c4e318340eaea0dbf88bf76b",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BaseScript.LinkedSource",
+      "summary": "The content ID of an uploaded script. When set binds the uploaded code to\nthe script's `Class.Script.Source`.\n",
+      "description": "The content ID of an uploaded script. When set binds the uploaded code to\nthe script's `Class.Script.Source`.\n\nBy default, this property is set to _'[Embedded]'_. This means the source\nof the script is not linked to an upload script and is instead written in\nthe script.\n\n```lua\nscript.LinkedSource = \"http://www.roblox.com/asset/?id=1014476\" -- link source\n```\n\nDevelopers should remove a linked source via the properties window, rather\nthan setting the property to _'[Embedded]'_.\n\nFor the LinkedSource property for `Class.ModuleScript|ModuleScripts`,\nplease see `Class.ModuleScript.LinkedSource`.\n",
+      "code_samples": [],
+      "type": "ContentId",
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This property is now replaced by\n[packages](../../../projects/assets/packages.md) which has greater\nfunctionality.\n",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "LoadUnownedAsset"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "LuaSourceContainer"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

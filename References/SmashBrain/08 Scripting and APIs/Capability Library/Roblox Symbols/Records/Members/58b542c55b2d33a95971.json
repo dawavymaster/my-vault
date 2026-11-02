@@ -1,0 +1,233 @@
+{
+  "symbol_id": "datatypes/CFrame/constructors/CFrame.new",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/CFrame.yaml",
+  "source_sha256": "42e0818ffb5475328f8b91d624100cfb8edea75840648bf272bb4000c449c1fb",
+  "member_sha256": "cf78391372d589536d22c8933b71f670cc666e6de2ecfcbc6526f681c7878e5d",
+  "source_ordinals": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "member_kind": "constructors",
+  "source_members": [
+    {
+      "name": "CFrame.new",
+      "summary": "Returns a blank identity `Datatype.CFrame`.\n",
+      "description": "Creates an identity `Datatype.CFrame` with position `(0, 0, 0)` and no\nrotation (identity rotation matrix). This is equivalent to\n`Datatype.CFrame.identity`.\n",
+      "parameters": [],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    },
+    {
+      "name": "CFrame.new",
+      "summary": "Returns a `Datatype.CFrame` with no rotation with the position of the\nprovided `Datatype.Vector3`.\n",
+      "description": "Returns a `Datatype.CFrame` positioned at `pos` with no rotation (identity\nrotation matrix). The orientation defaults to the identity, meaning the\nlocal axes align with the world axes.\n",
+      "parameters": [
+        {
+          "name": "pos",
+          "type": "Vector3",
+          "default": null,
+          "summary": "The 3D position for the new CFrame.\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    },
+    {
+      "name": "CFrame.new",
+      "summary": "Returns a `Datatype.CFrame` with the position of the first\n`Datatype.Vector3` and an orientation pointed toward the second.\n",
+      "description": "Returns a new `Datatype.CFrame` located at `pos` and facing towards\n`lookAt`, assuming that `(0, 1, 0)` is considered \"up\" in world space.\n\nThis constructor overload has been replaced by `Datatype.CFrame.lookAt()`,\nwhich accomplishes a similar goal. It remains for the sake of backward\ncompatibility.\n\nAt high pitch angles (around 82 degrees), you may experience numerical\ninstability. If this is an issue, or if you require a different \"up\"\nvector, use `Datatype.CFrame.fromMatrix()` to more accurately construct\nthe `Datatype.CFrame`. Additionally, if `lookAt` is directly above `pos`\n(pitch angle of 90 degrees), the \"up\" vector switches to the X axis.\n",
+      "parameters": [
+        {
+          "name": "pos",
+          "type": "Vector3",
+          "default": null,
+          "summary": "The world-space position of the CFrame.\n"
+        },
+        {
+          "name": "lookAt",
+          "type": "Vector3",
+          "default": null,
+          "summary": "The world-space point the CFrame should face toward.\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    },
+    {
+      "name": "CFrame.new",
+      "summary": "Returns a `Datatype.CFrame` with a position comprised of the provided `x`,\n`y`, and `z` components.\n",
+      "description": "Returns a `Datatype.CFrame` positioned at `(x, y, z)` with no rotation\n(identity rotation matrix). This is equivalent to\n`CFrame.new(Vector3.new(x, y, z))`.\n",
+      "parameters": [
+        {
+          "name": "x",
+          "type": "number",
+          "default": null,
+          "summary": "The X component of the position.\n"
+        },
+        {
+          "name": "y",
+          "type": "number",
+          "default": null,
+          "summary": "The Y component of the position.\n"
+        },
+        {
+          "name": "z",
+          "type": "number",
+          "default": null,
+          "summary": "The Z component of the position.\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    },
+    {
+      "name": "CFrame.new",
+      "summary": "Returns a `Datatype.CFrame` from position (`x`, `y`, `z`) and quaternion\n(`qX`, `qY`, `qZ`, `qW`).\n",
+      "description": "Returns a `Datatype.CFrame` from position (`x`, `y`, `z`) and quaternion\n(`qX`, `qY`, `qZ`, `qW`). The quaternion is expected to be of unit length\nto represent a valid rotation. If this isn't the case, the quaternion will\nbe normalized.\n",
+      "parameters": [
+        {
+          "name": "x",
+          "type": "number",
+          "default": null,
+          "summary": "The X component of the position.\n"
+        },
+        {
+          "name": "y",
+          "type": "number",
+          "default": null,
+          "summary": "The Y component of the position.\n"
+        },
+        {
+          "name": "z",
+          "type": "number",
+          "default": null,
+          "summary": "The Z component of the position.\n"
+        },
+        {
+          "name": "qX",
+          "type": "number",
+          "default": null,
+          "summary": "The X component of the quaternion rotation.\n"
+        },
+        {
+          "name": "qY",
+          "type": "number",
+          "default": null,
+          "summary": "The Y component of the quaternion rotation.\n"
+        },
+        {
+          "name": "qZ",
+          "type": "number",
+          "default": null,
+          "summary": "The Z component of the quaternion rotation.\n"
+        },
+        {
+          "name": "qW",
+          "type": "number",
+          "default": null,
+          "summary": "The W (scalar) component of the quaternion rotation.\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    },
+    {
+      "name": "CFrame.new",
+      "summary": "Returns a `Datatype.CFrame` from position (`x`, `y`, `z`) with an\norientation specified by the rotation matrix.\n",
+      "description": "Creates a `Datatype.CFrame` from position (`x`, `y`, `z`) with an\norientation specified by the rotation matrix.\n\n`[[R00 R01 R02] [R10 R11 R12] [R20 R21 R22]]`\n",
+      "parameters": [
+        {
+          "name": "x",
+          "type": "number",
+          "default": null,
+          "summary": "The X component of the position.\n"
+        },
+        {
+          "name": "y",
+          "type": "number",
+          "default": null,
+          "summary": "The Y component of the position.\n"
+        },
+        {
+          "name": "z",
+          "type": "number",
+          "default": null,
+          "summary": "The Z component of the position.\n"
+        },
+        {
+          "name": "R00",
+          "type": "number",
+          "default": null,
+          "summary": "The row 1, column 1 element of the rotation matrix.\n"
+        },
+        {
+          "name": "R01",
+          "type": "number",
+          "default": null,
+          "summary": "The row 1, column 2 element of the rotation matrix.\n"
+        },
+        {
+          "name": "R02",
+          "type": "number",
+          "default": null,
+          "summary": "The row 1, column 3 element of the rotation matrix.\n"
+        },
+        {
+          "name": "R10",
+          "type": "number",
+          "default": null,
+          "summary": "The row 2, column 1 element of the rotation matrix.\n"
+        },
+        {
+          "name": "R11",
+          "type": "number",
+          "default": null,
+          "summary": "The row 2, column 2 element of the rotation matrix.\n"
+        },
+        {
+          "name": "R12",
+          "type": "number",
+          "default": null,
+          "summary": "The row 2, column 3 element of the rotation matrix.\n"
+        },
+        {
+          "name": "R20",
+          "type": "number",
+          "default": null,
+          "summary": "The row 3, column 1 element of the rotation matrix.\n"
+        },
+        {
+          "name": "R21",
+          "type": "number",
+          "default": null,
+          "summary": "The row 3, column 2 element of the rotation matrix.\n"
+        },
+        {
+          "name": "R22",
+          "type": "number",
+          "default": null,
+          "summary": "The row 3, column 3 element of the rotation matrix.\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

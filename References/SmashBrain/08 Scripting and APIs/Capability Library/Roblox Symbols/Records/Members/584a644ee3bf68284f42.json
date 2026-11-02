@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Beam/properties/Beam.LightEmission",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Beam.yaml",
+  "source_sha256": "03ce2fcd3a4333a6cc0163551f9cfed3b4a4b51d66721d88c79e3416ce066296",
+  "member_sha256": "cb46d89688648bab48015a39de86bcf97798058a78c78cb86fff6dcd129d9db1",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Beam.LightEmission",
+      "summary": "Determines to what degree the colors of the beam are blended with the\ncolors behind it.\n",
+      "description": "Determines to what degree the colors of the beam are blended with the\ncolors behind it. It should be set in the range of 0 to 1. A value of 0\nuses normal blending modes and a value of 1 uses additive blending.\n\nThis property should not be confused with\n`Class.Beam.LightInfluence|LightInfluence` which determines how the beam\nis affected by environmental light.\n\nThis property does **not** cause the beam to light the environment.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

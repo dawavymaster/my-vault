@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/IKControl/methods/IKControl:GetChainLength",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/IKControl.yaml",
+  "source_sha256": "8f691362d0960b58e6c1b481a13d1f419ce602e40a6695236794a3d23e06a9ab",
+  "member_sha256": "7667c5ba82099f321177d0798582c4a7c03b6b05a45aad76d864115266131929",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "IKControl:GetChainLength",
+      "summary": "Returns the total length, in studs, of the IK chain between the\n`Class.IKControl.ChainRoot|ChainRoot` and the\n`Class.IKControl.EndEffector|EndEffector`.\n",
+      "description": "Returns the total length of the IK chain in studs, computed as the sum of\nthe world-space distances between each consecutive part from the\n`Class.IKControl.EndEffector|EndEffector` up to the\n`Class.IKControl.ChainRoot|ChainRoot`. This is the maximum reach of the\nchain: a `Class.IKControl.Target|Target` placed farther than this distance\nfrom the chain's base can't be reached, and the chain extends toward it as\nfar as it can.\n\nThis returns `0` when the `Class.IKControl` doesn't resolve to a valid\nchain, such as when its required properties aren't set.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "float",
+          "summary": "The combined length of the chain in studs, or `0` if the chain isn't\nvalid.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Animation"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

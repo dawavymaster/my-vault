@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/VoiceChatService/properties/VoiceChatService.EnableVoiceVolumeControls",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VoiceChatService.yaml",
+  "source_sha256": "2663db4c7b90876b637ea0f740a9987084c7e8f17b8e8048d48c18bf0941dae8",
+  "member_sha256": "a48860546bb5b5b1f57d27264dca8c7d9cb06d9f0f0210c31102d03ac7943412",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "VoiceChatService.EnableVoiceVolumeControls",
+      "summary": "Controls whether Roblox's built-in voice chat volume controls are\navailable to players.\n",
+      "description": "This `Enum.RolloutState` property controls whether Roblox's built-in voice\nchat volume controls are available to players, including a global voice\nchat volume slider and per-user volume adjustments.\n\nWhen set to `Enum.RolloutState|Enabled`, these controls are available to\nplayers. When set to `Enum.RolloutState|Disabled`, the built-in controls\nare hidden, though creators can still implement their own custom voice\nvolume controls. `Enum.RolloutState|Default` follows the default for this\nfeature.\n\nIf `Class.VoiceChatService.UseAudioApi|UseAudioApi` is disabled, this\nproperty has no effect and built-in controls will be hidden.\n",
+      "code_samples": [],
+      "type": "RolloutState",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "RobloxScriptSecurity",
+        "write": "RobloxScriptSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio",
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

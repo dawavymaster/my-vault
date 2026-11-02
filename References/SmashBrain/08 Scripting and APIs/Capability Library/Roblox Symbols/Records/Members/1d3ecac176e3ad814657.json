@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/TextChatCommand/properties/TextChatCommand.AutocompleteVisible",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextChatCommand.yaml",
+  "source_sha256": "16b0785aaa36d5f1b7443a5cdcc6e07792d65bdc334846c9d71ce9d49cdbb137",
+  "member_sha256": "647e2ba9407232953dbc829e8a203b8d77e075488add763a1fd78e939266f83a",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextChatCommand.AutocompleteVisible",
+      "summary": "Determines whether the `Class.TextChatCommand` is shown as a suggestion in\nthe chat autocomplete menu.\n",
+      "description": "Whether this `Class.TextChatCommand` appears as a suggestion in the chat\nautocomplete menu. Defaults to `true`.\n\nWhen `true`, `Class.TextChatCommand.PrimaryAlias|PrimaryAlias` is offered\nin the autocomplete list. Set to `false` to hide it from suggestions; the\ncommand still works when typed in full via\n`Class.TextChatCommand.PrimaryAlias|PrimaryAlias` or\n`Class.TextChatCommand.SecondaryAlias|SecondaryAlias`.\n\nAutocomplete itself is controlled by\n`Class.ChatInputBarConfiguration.AutocompleteEnabled`.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

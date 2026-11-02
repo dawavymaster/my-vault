@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/Controller/events/Controller.ButtonChanged",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Controller.yaml",
+  "source_sha256": "d513a3bbbb864e7e2d9ddbf1f9541138a49516297af85d95a087e7a3909bc41e",
+  "member_sha256": "0ce1320a431b135f8b167b71c635666daf9c835005dbb01c130fc3de9f91b448",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Controller.ButtonChanged",
+      "summary": "Fired when the pressed state of a bound button is changed. This event can\nbe used in conjunction with `Class.Controller:GetButton()` to see whether\na bound button is being pressed down or not.\n",
+      "description": "Fired when the pressed state of a bound button is changed. This event can\nbe used in conjunction with `Class.Controller:GetButton()` to see whether\na bound button is being pressed down or not.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "button",
+          "type": "Button",
+          "default": null,
+          "summary": "The `Enum.Button` whose pressed state changed.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

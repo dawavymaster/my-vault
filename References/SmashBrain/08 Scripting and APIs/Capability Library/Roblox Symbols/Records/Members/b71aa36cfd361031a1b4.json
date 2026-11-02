@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/ChatInputBarConfiguration/properties/ChatInputBarConfiguration.TextBox",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ChatInputBarConfiguration.yaml",
+  "source_sha256": "4f2b71f80be5509add972889c2e454da810fa526d131bc5d9c4da1a6f616ede2",
+  "member_sha256": "127c3a5c2608cc9f6ace3d70828d30521789347737f771ef428401400ff5139c",
+  "source_ordinals": [
+    11
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ChatInputBarConfiguration.TextBox",
+      "summary": "Reference to a designated `Class.TextBox` instance that sends messages on\nbehalf of the user.\n",
+      "description": "Reference to a designated `Class.TextBox` instance that sends messages on\nbehalf of the user. You can use it to further integrate your custom chat\ninput bar UI into your experience by freely manipulating appearance,\nlocation, and layout. When opting to set this property to a custom\n`Class.TextBox`, you don't need to write any code for the following\nbehavior:\n\n- When a user types a message and presses `Enum.KeyCode.Return`, the\n  message will be sent to\n  `Class.ChatInputBarConfiguration.TargetTextChannel`.\n- When a message is sent, `Class.TextBox.Text` will automatically clear.\n\nFor security, some limitations are imposed on the `Class.TextBox` when it\nis promoted to `Class.ChatInputBarConfiguration.TextBox`. Luau code will\nnot be able to:\n\n- Change the `Class.TextBox.Text` property.\n- Use the `Class.TextBox:CaptureFocus()` or `Class.TextBox:ReleaseFocus()`\n  methods.\n",
+      "code_samples": [],
+      "type": "TextBox",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "TextChatConfigurations"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

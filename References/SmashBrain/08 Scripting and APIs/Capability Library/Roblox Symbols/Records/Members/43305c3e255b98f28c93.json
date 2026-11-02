@@ -1,0 +1,55 @@
+{
+  "symbol_id": "classes/AvatarEditorService/methods/AvatarEditorService:CheckApplyDefaultClothing",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AvatarEditorService.yaml",
+  "source_sha256": "16c9a7d3db295aee1822953bee2d5d516a2cb42e7c6e65e697c0fdbd72913064",
+  "member_sha256": "663d6fcfb63a043d1c50dbe3a9f6c09b20f39a4fdf9622f338255c405bc39e43",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AvatarEditorService:CheckApplyDefaultClothing",
+      "summary": "Used to apply default clothing to the `Class.HumanoidDescription` if\nnecessary.\n",
+      "description": "Deprecated in favor of\n`Class.AvatarEditorService:CheckApplyDefaultClothingAsync()`. This method\nhas the same behavior: it returns a new `Class.HumanoidDescription` with\nthe Shirt and Pants properties updated if necessary, or `nil` if default\nclothing was not needed.\n\nDefault clothing is necessary if the HumanoidDescription does not\ncurrently have Shirt and Pants equipped and the body colors are too\nsimilar.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "humanoidDescription",
+          "type": "HumanoidDescription",
+          "default": null,
+          "summary": "The HumanoidDescription to check if default clothing is required.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "HumanoidDescription",
+          "summary": "Returns a HumanoidDescription if default clothing was necessary.\nOtherwise returns `nil`.\n"
+        }
+      ],
+      "tags": [
+        "Yields",
+        "Deprecated"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

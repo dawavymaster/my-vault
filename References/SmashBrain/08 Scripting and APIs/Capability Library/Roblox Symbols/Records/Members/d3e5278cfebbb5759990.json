@@ -1,0 +1,73 @@
+{
+  "symbol_id": "classes/Terrain/methods/Terrain:WriteVoxels",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Terrain.yaml",
+  "source_sha256": "0ba0204989857705ff6955de82b2754f028903173ed42df3f1f5089db7459f77",
+  "member_sha256": "fa85b371bad7e385c343b8b816e23d470ec37d7d07e1c1edd1ae3beeeed532b6",
+  "source_ordinals": [
+    28
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Terrain:WriteVoxels",
+      "summary": "Sets a certain region of smooth terrain using table format.\n",
+      "description": "Sets a region of smooth terrain from two 3D arrays: `materials` (an array\nof `Enum.Material` values) and `occupancy` (an array of numbers between\n`0` and `1`). Both arrays must have dimensions that exactly match the\ntarget region in voxels. The `region` must be aligned to the voxel grid,\n`resolution` must be `4`, and the region cannot exceed 4,194,304 voxels.\nFor more granular channel control, see\n`Class.Terrain:WriteVoxelChannels()|WriteVoxelChannels()`.\n",
+      "code_samples": [
+        "terrain-writevoxels-example"
+      ],
+      "parameters": [
+        {
+          "name": "region",
+          "type": "Region3",
+          "default": null,
+          "summary": "Target region to write to. Must be aligned to the voxel grid. Will\nthrow an error if region is too large.\n"
+        },
+        {
+          "name": "resolution",
+          "type": "float",
+          "default": null,
+          "summary": "Voxel resolution. Must be `4`.\n"
+        },
+        {
+          "name": "materials",
+          "type": "Array",
+          "default": null,
+          "summary": "3D array of `Enum.Material`. Dimensions must exactly match the size of\nthe target region in voxels.\n"
+        },
+        {
+          "name": "occupancy",
+          "type": "Array",
+          "default": null,
+          "summary": "3D array of voxel occupancies (number between `0` and `1`). Dimensions\nmust exactly match the size of the target region in voxels.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "CustomLuaState"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Environment"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "BasePart"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

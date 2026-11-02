@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/ValueCurve/properties/ValueCurve.ValueType",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ValueCurve.yaml",
+  "source_sha256": "e55d88483d95d3d9af92172c5c6fec3beb73271e57f286bce15bce1974b4253b",
+  "member_sha256": "aabc6161f6a8a4acfcc255663fdf760cf417e41bcb8aa7fc7e5d717ffa7e8d90",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ValueCurve.ValueType",
+      "summary": "Read-only value indicating the type held in this curve.\n",
+      "description": "Read-only value indicating the type held in this curve, or the string\n`\"Nil\"` if there are no keys.\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

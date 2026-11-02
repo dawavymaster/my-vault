@@ -1,0 +1,741 @@
+{
+  "python_metadata_warnings": [
+    {
+      "path": "bpy.ops.asset.bundle_install.asset_library_reference",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.asset.bundle_install.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.brush.asset_load_preview.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.brush.asset_save_as.asset_library_reference",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.buttons.directory_browse.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.buttons.file_browse.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.cachefile.layer_add.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.cachefile.open.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.clip.open.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.collection.objects_add_active.collection",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.collection.objects_remove.collection",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.collection.objects_remove_active.collection",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.ed.lib_id_load_custom_preview.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.export_scene.gltf.export_format",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.extensions.package_install_files.repo",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.extensions.package_install_files.target",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.file.find_missing_files.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.font.open.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.font.text_paste_from_file.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.graph.sound_to_samples.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.image.file_browse.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.image.open.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.image.replace.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.image.save_as.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.marker.make_links_scene.scene",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.mesh.blend_from_shape.shape",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.nla.actionclip_add.action",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.node.add_file.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.node.new_node_tree.type",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.object.collection_external_asset_drop.collection",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.object.collection_instance_add.collection",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.object.collection_link.collection",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.object.constraint_add.type",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.object.constraint_add_with_targets.type",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.object.data_transfer.data_type",
+      "field": "enum_default",
+      "error": "Extracted default does not match the preserved static enum; do not treat it as an executable argument."
+    },
+    {
+      "path": "bpy.ops.object.datalayout_transfer.data_type",
+      "field": "enum_default",
+      "error": "Extracted default does not match the preserved static enum; do not treat it as an executable argument."
+    },
+    {
+      "path": "bpy.ops.object.empty_image_add.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.object.hook_assign.modifier",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.object.hook_recenter.modifier",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.object.hook_remove.modifier",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.object.hook_reset.modifier",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.object.hook_select.modifier",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.object.make_links_scene.scene",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.object.multires_external_save.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.object.vertex_group_clean.group_select_mode",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.object.vertex_group_invert.group_select_mode",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.object.vertex_group_levels.group_select_mode",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.object.vertex_group_limit_total.group_select_mode",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.object.vertex_group_normalize_all.group_select_mode",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.object.vertex_group_quantize.group_select_mode",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.object.vertex_group_set_active.group",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.object.vertex_group_smooth.group_select_mode",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.object.volume_import.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.outliner.action_set.action",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.outliner.id_remap.old_id",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.outliner.id_remap.new_id",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.paint.project_image.image",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.pose.constraint_add.type",
+      "field": "enum_default",
+      "error": "Extracted default does not match the preserved static enum; do not treat it as an executable argument."
+    },
+    {
+      "path": "bpy.ops.pose.constraint_add_with_targets.type",
+      "field": "enum_default",
+      "error": "Extracted default does not match the preserved static enum; do not treat it as an executable argument."
+    },
+    {
+      "path": "bpy.ops.poselib.create_pose_asset.asset_library_reference",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.preferences.addon_install.target",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.preferences.asset_library_add.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.screen.screenshot.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.screen.screenshot_area.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.sequencer.change_path.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.sequencer.change_scene.scene",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.sequencer.export_subtitles.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.sequencer.image_strip_add.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.sequencer.mask_strip_add.mask",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.sequencer.movie_strip_add.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.sequencer.movieclip_strip_add.clip",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.sequencer.scene_strip_add.scene",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.sequencer.sound_strip_add.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.sequencer.strip_modifier_add.type",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.sound.mixdown.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.sound.open.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.sound.open_mono.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.text.open.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.text.save_as.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.transform.bbone_resize.orient_type",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.transform.bbone_resize.orient_matrix_type",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.transform.mirror.orient_type",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.transform.mirror.orient_matrix_type",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.transform.resize.orient_type",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.transform.resize.orient_matrix_type",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.transform.rotate.orient_type",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.transform.rotate.orient_matrix_type",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.transform.rotate_normal.orient_type",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.transform.rotate_normal.orient_matrix_type",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.transform.select_orientation.orientation",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.transform.shear.orient_type",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.transform.shear.orient_matrix_type",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.transform.skin_resize.orient_type",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.transform.skin_resize.orient_matrix_type",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.transform.transform.orient_type",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.transform.transform.orient_matrix_type",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.transform.translate.orient_type",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.transform.translate.orient_matrix_type",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.view3d.bone_select_menu.name",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.view3d.select_menu.name",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.wm.alembic_export.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.wm.alembic_import.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.wm.append.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.wm.collada_export.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.wm.collada_import.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.wm.grease_pencil_export_pdf.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.wm.grease_pencil_export_svg.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.wm.grease_pencil_import_svg.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.wm.lib_reload.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.wm.lib_relocate.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.wm.link.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.wm.obj_export.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.wm.obj_import.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.wm.open_mainfile.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.wm.ply_export.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.wm.ply_import.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.wm.properties_edit.subtype",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.wm.recover_auto_save.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.wm.save_as_mainfile.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.wm.save_mainfile.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.wm.stl_export.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.wm.stl_import.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.wm.url_open_preset.type",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.wm.usd_export.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    },
+    {
+      "path": "bpy.ops.wm.usd_import.sort_method",
+      "field": "enum_default",
+      "error": "No static enum values; context-dependent choices/default not established."
+    }
+  ],
+  "extraction_failures": [],
+  "source_ast_parse_warnings": [],
+  "native_warning_lines": [
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'asset_library_reference', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'asset_library_reference', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'collection', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'collection', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'collection', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'export_format', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'repo', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'target', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '1' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'scene', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'shape', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'action', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'type', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'collection', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'collection', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'collection', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'type', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'type', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'data_type', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'data_type', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'modifier', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'modifier', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'modifier', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'modifier', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'modifier', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'scene', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '1' matches no enum in 'EnumProperty', 'group_select_mode', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '1' matches no enum in 'EnumProperty', 'group_select_mode', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '1' matches no enum in 'EnumProperty', 'group_select_mode', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'group_select_mode', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'group_select_mode', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '1' matches no enum in 'EnumProperty', 'group_select_mode', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'group', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '1' matches no enum in 'EnumProperty', 'group_select_mode', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'action', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'old_id', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'new_id', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'image', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '327680' matches no enum in 'FloatProperty', 'clean_angle', 'subtype'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '327680' matches no enum in 'FloatProperty', 'dirt_angle', 'subtype'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'type', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'type', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'asset_library_reference', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'target', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'scene', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'mask', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'clip', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'scene', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'type', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'name', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'name', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'subtype', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '3' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'type', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'",
+    "WARN (bpy.rna): C:\\Users\\blender\\git\\blender-v440\\blender.git\\source\\blender\\python\\intern\\bpy_rna.cc:1357 pyrna_enum_to_py: current value '0' matches no enum in 'EnumProperty', 'sort_method', 'default'"
+  ]
+}

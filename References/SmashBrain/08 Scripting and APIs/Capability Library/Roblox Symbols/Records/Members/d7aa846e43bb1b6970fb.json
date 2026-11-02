@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Beam/properties/Beam.Segments",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Beam.yaml",
+  "source_sha256": "03ce2fcd3a4333a6cc0163551f9cfed3b4a4b51d66721d88c79e3416ce066296",
+  "member_sha256": "6a40da3e557c4f02329d8e13cbaa3f31ebf12cd2e24242f896c3ea35056c64ac",
+  "source_ordinals": [
+    11
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Beam.Segments",
+      "summary": "Sets how many straight segments the beam is made up of.\n",
+      "description": "Rather than being a perfect curve, a beam is made up of straight segments.\nThe more segments, the higher the resolution of the curve. The\n**Segments** property sets how many straight segments the beam is made up\nof, with a default value of 10.\n\nNote that the `Class.Beam.Color|Color` and\n`Class.Beam.Transparency|Transparency` properties require a certain number\nof segments to display correctly. This is because each segment can only\nshow a transition between two colors or transparencies. Therefore a\n`Class.Beam` requires at least `n-1` segments to display correctly, where\n`n` is the number of keypoint associated with the beam's\n`Class.Beam.Color|Color` and `Class.Beam.Transparency|Transparency`.\n",
+      "code_samples": [],
+      "type": "int",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Shape",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "query": "Roblox ParticleEmitter Emit count Enabled false burst emission official documentation",
+    "auth": "none; public test endpoint documented by provider",
+    "utc": "2026-10-25T06:12:59.844180+00:00",
+    "http_status": 200,
+    "response_sha256": "d87ee0ba31a10e3c7d9377c12a1f7314ce1f377bd23aafb96739723da2322b38",
+    "top_level_fields": [
+      "codeSnippets",
+      "infoSnippets"
+    ],
+    "code_snippets": 3,
+    "info_snippets": 0,
+    "samples": [
+      {
+        "libraryId": "/websites/robloxapi_github_io_ref",
+        "codeTitle": "ParticleEmitter Members",
+        "codeDescription": "This section details the members of the ParticleEmitter class, including its properties and methods."
+      },
+      {
+        "libraryId": "/websites/robloxapi_github_io_ref",
+        "codeTitle": "Control Fire Particle Emission with Enabled Property",
+        "codeDescription": "The Enabled property controls whether new flame particles are emitted. Setting it to false stops new particles, while existing ones continue to render until their lifetime expires. This is useful for managing fire effects and can be combined with DebrisService for clean removal."
+      },
+      {
+        "libraryId": "/websites/robloxapi_github_io_ref",
+        "codeTitle": "Lifetime",
+        "codeDescription": "Defines the maximum and minimum ages for newly emitted particles. A lifetime of 0 prevents particles from emitting."
+      }
+    ],
+    "seconds": 2.485
+  },
+  {
+    "query": "Blender 4.4 Python action slots layered actions animation data API",
+    "auth": "none; public test endpoint documented by provider",
+    "utc": "2026-10-25T06:13:02.325196+00:00",
+    "http_status": 200,
+    "response_sha256": "0c50668f7eeceb0de4d0bdfa30d39c228e9d74ed672b35feca241a114dd95822",
+    "top_level_fields": [
+      "codeSnippets",
+      "infoSnippets"
+    ],
+    "code_snippets": 5,
+    "info_snippets": 21,
+    "samples": [
+      {
+        "libraryId": "/websites/blender_api_current",
+        "codeTitle": "Create and Access an Action Slot via Keyframe Insertion",
+        "codeDescription": "Blender automatically creates an Action and ActionSlot when inserting a keyframe on an object. The resulting slot can be accessed through the object's animation_data.action.slots collection."
+      },
+      {
+        "libraryId": "/websites/blender_api_current",
+        "codeTitle": "Explicitly assign a compatible ActionSlot",
+        "codeDescription": "Assign an action to an object's animation data and select the first compatible slot. The anim_data.action_suitable_slots property filters the action's slots to only those compatible with the data-block owner."
+      },
+      {
+        "libraryId": "/blender/blender",
+        "codeTitle": "bpy_struct.keyframe_insert API signature",
+        "codeDescription": "Official RNA documentation string for the keyframe_insert method used to insert a keyframe on a property (e.g. an animatable curve property such as bevel_factor_end), including data_path, index, frame, group, options and keytype parameters."
+      },
+      {
+        "libraryId": "/websites/blender_api_4_2",
+        "codeTitle": "Insert keyframes using low-level F-curve functions",
+        "codeDescription": "Creates keyframes manually using low-level functions: creates animation data and an action, adds an F-curve for the Z location, and sets two keyframe points at frames 10 and 20."
+      },
+      {
+        "libraryId": "/blender/blender",
+        "codeTitle": "RenderEngine Subclass with __init__",
+        "codeDescription": "Example of defining __init__ for a RenderEngine subclass. Must call super().__init__() before any data access. Since Blender 4.4, calling the parent constructor is a hard requirement."
+      }
+    ],
+    "seconds": 8.312
+  }
+]

@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/HumanoidDescription/properties/HumanoidDescription.HeadColor",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/HumanoidDescription.yaml",
+  "source_sha256": "931298b3b1c184fdb779a64e5e7ffd98f9dd0b972033f6a35265867d30df0a4e",
+  "member_sha256": "9692160f8210691a2b91dbb8959404dd2aef4e13e1e6fe0750a355ad600aba02",
+  "source_ordinals": [
+    13
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "HumanoidDescription.HeadColor",
+      "summary": "Determines the `Class.BodyColors.HeadColor3` and\n`Class.BodyColors.HeadColor` of a `Class.Humanoid` when\n`Class.Humanoid:ApplyDescriptionAsync()|applied`.\n",
+      "description": "**HeadColor** determines the `Class.BodyColors.HeadColor3` and\n`Class.BodyColors.HeadColor` of a `Class.Humanoid` when the description is\n`Class.Humanoid:ApplyDescriptionAsync()|applied`.\n\nSee also:\n\n- [HumanoidDescription System](../../../characters/appearance.md#humanoiddescription),\n  for more information on `Class.HumanoidDescription`.\n- `Class.HumanoidDescription.TorsoColor|TorsoColor`,\n  `Class.HumanoidDescription.LeftArmColor|LeftArmColor`,\n  `Class.HumanoidDescription.RightArmColor|RightArmColor`,\n  `Class.HumanoidDescription.LeftLegColor|LeftLegColor`, and\n  `Class.HumanoidDescription.RightLegColor|RightLegColor`, which are\n  similar properties that also control body colors\n- `Class.HumanoidDescription.Head|Head`, which controls the mesh used for\n  the head\n- `Class.HumanoidDescription.Face|Face`, which applies a texture to the\n  front of the head\n",
+      "code_samples": [],
+      "type": "Color3",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Body Colors",
+      "serialization": {
+        "can_load": true,
+        "can_save": false
+      },
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

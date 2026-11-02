@@ -1,0 +1,188 @@
+{
+  "query": "cinematic scale contrast destruction trails camera anticipation",
+  "engine": "FTS5 BM25 multi-query fusion + vocabulary expansion + bounded link expansion + evidence-aware reranking",
+  "embeddings": false,
+  "indexed_utc": "2026-10-26T13:03:25.990803+00:00",
+  "plan": {
+    "original_terms": [
+      "cinematic",
+      "scale",
+      "contrast",
+      "destruction",
+      "trails",
+      "camera",
+      "anticipation"
+    ],
+    "terms": [
+      "cinematic",
+      "scale",
+      "contrast",
+      "destruction",
+      "trails",
+      "camera",
+      "anticipation"
+    ],
+    "expanded_terms": [
+      "cutscene",
+      "shot",
+      "camera",
+      "staging",
+      "trail"
+    ],
+    "corrections": {},
+    "routes": [
+      "cinematics",
+      "vfx"
+    ],
+    "route_paths": [
+      "01 Cutscenes",
+      "Cinematics",
+      "Directed Production",
+      "Visual Evidence",
+      "03 VFX",
+      "VFX",
+      "Plugin Training",
+      "Visual Evidence"
+    ]
+  },
+  "results": [
+    {
+      "id": 5482,
+      "doc_id": 109,
+      "ordinal": 31,
+      "start_line": 227,
+      "end_line": 233,
+      "heading": "Ledger 02 — Cinematic VFX Atlas: cinematography, motion, contact, performance (batch B02) > 01 Cutscenes\\Cinematic Atlas\\Character scale and control studies > L02-0026 · FX-IGNITE, trail policy",
+      "body": "### L02-0026 · FX-IGNITE, trail policy\n- **Path:** `01 Cutscenes\\Cinematic Atlas\\Character scale and control studies\\Magik portals sword direction and transformation contrast.md`\n- **Gist:** Portals need readable thresholds; a bright event should separate two readable poses; a transformation keeps identity through a stable landmark; trails need a discontinuity policy.\n- **Verdict:** REFERENCE\n- **Applies to:** FX-IGNITE; V_DARK_STAND → V_IGNITE; S02, S03; SaberTrailPolicy133; C4\n- **How:** The ignition is our transformation: dark silhouette to red-lit lord, bridged by the stable helmet shape, with the 0.18 s emitter flare separating the two poses rather than replacing the body. The trail-discontinuity question is answered by policy: no Trails at all.\n- **Check:** QA-CAM-11, QA-VFX-01",
+      "body_sha256": "9b836fe2f8529e9d83b1f6b5992b4ef00d305ca5aab0b75efaf104a33a953357",
+      "title": "Darth Vader Ultimate 324 — Ledger 02 (Atlas cinematography, motion, contact, performance)",
+      "authority": "project-note",
+      "domain": "character",
+      "evidence": "phase-b-ledger",
+      "sha256": "eb3c6890eee6025d8aea0b39dda8adefb7d413f5f1113f773929cd15a2d049c4",
+      "relative_path": "04 Characters and Pop Culture/SMASH Roster/Darth Vader Ultimate 324/ledgers/ledger_02.md",
+      "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\04 Characters and Pop Culture\\SMASH Roster\\Darth Vader Ultimate 324\\ledgers\\ledger_02.md",
+      "citation": "04 Characters and Pop Culture/SMASH Roster/Darth Vader Ultimate 324/ledgers/ledger_02.md:L227-L233",
+      "retrieval_reason": [
+        "any-terms",
+        "title-heading",
+        "vocabulary-expansion"
+      ],
+      "index_matches_current_file": true,
+      "freshness_basis": "indexed file SHA256 verified against disk",
+      "source_urls": [],
+      "media_links": [],
+      "source_url_scope": "document-level pointers; not verified support for each passage claim",
+      "related_notes": [
+        "04 Characters and Pop Culture/SMASH Roster/Battle Beast Ultimate 324/ledgers/ledger_02.md",
+        "04 Characters and Pop Culture/SMASH Roster/Darth Vader Ultimate 324/00 Master brief.md",
+        "04 Characters and Pop Culture/SMASH Roster/Darth Vader Ultimate 324/01 Chapter plan.md",
+        "04 Characters and Pop Culture/SMASH Roster/Darth Vader Ultimate 324/02 Note ledger plan.md",
+        "04 Characters and Pop Culture/SMASH Roster/Spider-Man Ultimate 323/ledgers/ledger_02.md"
+      ],
+      "score": 0.644443,
+      "query_coverage": 0.543
+    },
+    {
+      "id": 24578,
+      "doc_id": 2167,
+      "ordinal": 2,
+      "start_line": 15,
+      "end_line": 26,
+      "heading": "Study sequence",
+      "body": "## Study sequence\n\n- [Sprite and flipbook authoring for nonmesh effects](VE01%20Sprite%20and%20flipbook%20authoring%20for%20nonmesh%20effects.md): Design readable sprites and image sequences before adding particle density.\n- [Lightning trails and beams with readable power paths](VE02%20Lightning%20trails%20and%20beams%20with%20readable%20power%20paths.md): Keep lightning, beams, trails and afterimages connected to a clear action.\n- [Materialization shields and disappearance states](VE03%20Materialization%20shields%20and%20disappearance%20states.md): Give shields and constructs coherent formation, impact and cleanup states.\n- [Fire ice smoke and impacts as distinct materials](VE04%20Fire%20ice%20smoke%20and%20impacts%20as%20distinct%20materials.md): Make fire, ice, dust and impact responses behave like distinct materials.\n- [Smooth model silhouettes topology and sculpting](VE05%20Smooth%20model%20silhouettes%20topology%20and%20sculpting.md): Separate silhouette geometry, shading, topology and sculpted detail.\n- [Modular kits UV density and material consistency](VE06%20Modular%20kits%20UV%20density%20and%20material%20consistency.md): Build reusable arena kits with consistent scale, UVs and surface detail.\n- [Kahndaq sand rock and organic terrain transitions](VE07%20Kahndaq%20sand%20rock%20and%20organic%20terrain%20transitions.md): Apply Kahndaq’s dusty sand direction to usable arena terrain.\n- [Gotham and Metropolis arena composition and navigation](VE08%20Gotham%20and%20Metropolis%20arena%20composition%20and%20navigation.md): Design Gotham and Metropolis around engagement, escape and orientation.\n- [Cinematic sets lighting and camera clearance](VE09%20Cinematic%20sets%20lighting%20and%20camera%20clearance.md): Stage cinematic sets around readable poses and camera clearance.\n- [Arena runtime budgets collision destruction and VFX readability](VE10%20Arena%20runtime%20budgets%20collision%20destruction%20and%20VFX%20readability.md): Test overlap, collision, destruction, remote effects and streaming together.",
+      "body_sha256": "b5cd6932d2e3f4a173516877e98e174b479bf31c7b7b5b2d6966a92c48ae56a9",
+      "title": "VFX modeling and map curriculum",
+      "authority": "research-or-guidance",
+      "domain": "studio",
+      "evidence": "unspecified; inspect source",
+      "sha256": "36477531fb91e0abcddf71455cfa24d7160a6ed0fe16ac89af617f5e599804d5",
+      "relative_path": "90 Research Archive/Campaigns/Deep Archive/Studies/VFX modeling and map curriculum INDEX.md",
+      "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\90 Research Archive\\Campaigns\\Deep Archive\\Studies\\VFX modeling and map curriculum INDEX.md",
+      "citation": "90 Research Archive/Campaigns/Deep Archive/Studies/VFX modeling and map curriculum INDEX.md:L15-L26",
+      "retrieval_reason": [
+        "any-terms",
+        "vocabulary-expansion"
+      ],
+      "index_matches_current_file": true,
+      "freshness_basis": "indexed file SHA256 verified against disk",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=S6CDLfXQZ78",
+        "https://www.youtube.com/watch?v=8NWqTKYEIlU",
+        "https://www.youtube.com/watch?v=Er99e0OOBgc",
+        "https://www.youtube.com/watch?v=_SaBXY-Ejqo",
+        "https://www.youtube.com/watch?v=cZRp8Jr1xx0",
+        "https://www.youtube.com/watch?v=gLWe_Wzc8Xc",
+        "https://www.youtube.com/watch?v=IZAzckJaSO8",
+        "https://www.youtube.com/watch?v=dPJQuD93-Ks"
+      ],
+      "media_links": [],
+      "source_url_scope": "document-level pointers; not verified support for each passage claim",
+      "related_notes": [
+        "90 Research Archive/Campaigns/Deep Archive/INDEX.md",
+        "90 Research Archive/Campaigns/Deep Archive/Media/INDEX.md",
+        "90 Research Archive/Campaigns/Deep Archive/Studies/INDEX.md",
+        "90 Research Archive/Campaigns/Deep Archive/Studies/VE01 Sprite and flipbook authoring for nonmesh effects.md",
+        "90 Research Archive/Campaigns/Deep Archive/Studies/VE02 Lightning trails and beams with readable power paths.md",
+        "90 Research Archive/Campaigns/Deep Archive/Studies/VE03 Materialization shields and disappearance states.md",
+        "90 Research Archive/Campaigns/Deep Archive/Studies/VE04 Fire ice smoke and impacts as distinct materials.md",
+        "90 Research Archive/Campaigns/Deep Archive/Studies/VE05 Smooth model silhouettes topology and sculpting.md",
+        "90 Research Archive/Campaigns/Deep Archive/Studies/VE06 Modular kits UV density and material consistency.md",
+        "90 Research Archive/Campaigns/Deep Archive/Studies/VE07 Kahndaq sand rock and organic terrain transitions.md",
+        "90 Research Archive/Campaigns/Deep Archive/Studies/VE08 Gotham and Metropolis arena composition and navigation.md",
+        "90 Research Archive/Campaigns/Deep Archive/Studies/VE09 Cinematic sets lighting and camera clearance.md"
+      ],
+      "score": 0.524033,
+      "query_coverage": 0.716
+    },
+    {
+      "id": 351438,
+      "doc_id": 41822,
+      "ordinal": 6,
+      "start_line": 57,
+      "end_line": 79,
+      "heading": "Cinematic master prompt > Prompt begins > 3. Plan a complete sequence before decorating it",
+      "body": "### 3. Plan a complete sequence before decorating it\n\nChoose a clear dramatic idea. Write a short concept, a continuous action description and a shot timeline before final animation. Decide where the characters start, what path they take, where contact happens and where they end. Draw or describe a simple staging map with stable landmarks.\n\nUse three levels of scale: intimate details, readable full-body action, and environmental consequence. Reserve the widest or most overwhelming composition for a meaningful escalation. Keep a quieter beat before the largest release. Avoid making the first second so visually maximal that nothing later can grow.\n\nA possible 30-second structure is below. It is a pacing template, not a mandatory choreography or a replacement for the server's damage timing.\n\n| Time | Dramatic purpose | Camera and action |\n|---|---|---|\n| 0–1.8 | Establish danger and place | Environmental detail leads to a readable wide with hero and target geography. |\n| 1.8–4.2 | Establish the hero | Low reveal or restrained push; show stance, face and a signature costume detail. |\n| 4.2–6.4 | Connect hero and threat | Over-shoulder or side composition establishes direction and distance. |\n| 6.4–8 | Show intention | A hand, eye, grip or planted foot prepares the action. |\n| 8–10.6 | Build pressure | Power affects nearby objects; camera movement grows with the action. |\n| 10.6–11.2 | Create contrast | Brief controlled stillness or held anticipation. |\n| 11.2–14 | Release | A motivated tracking move follows acceleration; preserve the action vector. |\n| 14–16.2 | Prove scale | Wider view relates the action to architecture, terrain or a huge creature. |\n| 16.2–19.4 | Develop the encounter | A distinct second action changes the situation; foreground parallax sells travel. |\n| 19.4–22 | Prepare the decisive turn | Reestablish the target and compress the staging for the final move. |\n| 22–25.8 | Deliver the payoff | Readable contact, then directional destruction and a larger consequence shot. |\n| 25.8–28.6 | Own the aftermath | Dramatic hero pose, settling weight and receding debris. |\n| 28.6–30 | Return control | Resolve camera and effects cleanly into the game's current state. |",
+      "body_sha256": "7db42b338a4b11f10250c0e889e64bfc2f05c4ddf7294241fff514143e9991ae",
+      "title": "Cinematic master prompt",
+      "authority": "project-note",
+      "domain": "studio",
+      "evidence": "unspecified; inspect source",
+      "sha256": "09909d17177a66b4b5485972ac614573d05a5e916cc6efa0e3ce1145def2595e",
+      "relative_path": "01 Cutscenes/Production Guides/Cinematic master prompt.md",
+      "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\01 Cutscenes\\Production Guides\\Cinematic master prompt.md",
+      "citation": "01 Cutscenes/Production Guides/Cinematic master prompt.md:L57-L79",
+      "retrieval_reason": [
+        "any-terms",
+        "vocabulary-expansion"
+      ],
+      "index_matches_current_file": true,
+      "freshness_basis": "indexed file SHA256 verified against disk",
+      "source_urls": [
+        "https://create.roblox.com/docs/environment/post-processing-effects",
+        "https://create.roblox.com/docs/reference/engine/classes/ColorCorrectionEffect",
+        "https://create.roblox.com/docs/reference/engine/classes/Camera",
+        "https://create.roblox.com/docs/performance-optimization/improve"
+      ],
+      "media_links": [],
+      "source_url_scope": "document-level pointers; not verified support for each passage claim",
+      "related_notes": [
+        "01 Cutscenes/SMASH Production/Ultimates and cutscenes system.md",
+        "91 Shared References/Reference Collections/Wydkendrixk cinematic reference.md",
+        "99 Vault Administration/Rules/Owner preferences.md",
+        "02 R6 Animation/Production Guides/Animation quality workflow.md",
+        "14 Studio Production/Workflows/Helper agents.md",
+        "14 Studio Production/Workflows/INDEX.md"
+      ],
+      "score": 0.511639,
+      "query_coverage": 0.598
+    }
+  ],
+  "stale_results_excluded": [],
+  "seconds": 0.3033,
+  "limits": [
+    "Retrieval is not a claim that references were watched or implementation tested.",
+    "Search checks hashes of candidate files; new files require build/ask refresh.",
+    "Scores are ranking values, not probability of correctness."
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/DragDetector/properties/DragDetector.TrackballRadialPullFactor",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DragDetector.yaml",
+  "source_sha256": "92e6c2d5dbaadfdfd750fa1a420fee657804cccc39d4c2a7c1543f0126eb133a",
+  "member_sha256": "a79ec7d873757fcdc959e09fa5c0145df8afac449d5a43c60b82eb7c40d6a50c",
+  "source_ordinals": [
+    22
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "DragDetector.TrackballRadialPullFactor",
+      "summary": "If `Class.DragDetector.DragStyle|DragStyle` is\n`Enum.DragDetectorDragStyle.RotateTrackball`, multiplier for adding a\nradial pull rotation as a contribution to the total.\n",
+      "description": "When the cursor is outside the trackball, the `Class.DragDetector` can\napply a radial pull rotation that turns the ball as if it were trying to\nroll out toward the cursor. This property is a 0 to 1 multiplier for\nadding that rotation as a contribution to the total. Only relevant if\n`Class.DragDetector.DragStyle|DragStyle` is\n`Enum.DragDetectorDragStyle.RotateTrackball`.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics",
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "ClickDetector"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

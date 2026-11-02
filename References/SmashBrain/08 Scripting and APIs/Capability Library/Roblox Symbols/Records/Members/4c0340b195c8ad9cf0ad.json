@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/ContentProvider/events/ContentProvider.AssetFetchFailed",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ContentProvider.yaml",
+  "source_sha256": "e01c5c828f597c51ab6053589abf6668ea3e43f455770793297e3ea44740bf25",
+  "member_sha256": "06df905a85c13d2aa1600fb6b2da5eb89eaa5984f5733825f420f26f4ee6db79",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "ContentProvider.AssetFetchFailed",
+      "summary": "Fires when the `Class.ContentProvider` fails to fetch an asset, passing\nthe asset's ID.\n",
+      "description": "Fires when an asset requested through the `Class.ContentProvider` fails to\nbe fetched, passing the content ID of the asset that failed.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "assetId",
+          "type": "ContentId",
+          "default": null,
+          "summary": "The content ID of the asset that failed to load.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "AssetManagement"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

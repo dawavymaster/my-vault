@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/GuiObject/properties/GuiObject.BorderSizePixel",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GuiObject.yaml",
+  "source_sha256": "bb493687dabcb35792764c2fc47b825ef0920c9bcf45717fb6e25ff2028d4075",
+  "member_sha256": "ae4a0c9e5aae86bfd3bb432eeca3d99c4b237dc7d78d0cb276c97ed242fa9fd7",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "GuiObject.BorderSizePixel",
+      "summary": "Determines the pixel width of the `Class.GuiObject` border.\n",
+      "description": "This property determines how wide the `Class.GuiObject` border renders, in\npixels. Setting this to 0 disables the border altogether.\n\nNote that `Class.UIStroke` can override this property and allow for more\nadvanced border effects.\n",
+      "code_samples": [
+        "Button-Highlight"
+      ],
+      "type": "int",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiBase2d"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,39 @@
+{
+  "symbol_id": "classes/Instance/events/Instance.Destroying",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Instance.yaml",
+  "source_sha256": "c33d7492848cbfc84df6e94edae30c3dbe128ed8a3303fffb33cf6a05b22731e",
+  "member_sha256": "df6acce2444a1cd4c843884a58e0dad82cd7ed6e3ed11040692f5e06beeebb16",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Instance.Destroying",
+      "summary": "Fires immediately before (or is deferred until after) the instance is\ndestroyed via `Class.Instance:Destroy()`.\n",
+      "description": "The `Class.Instance` will never be deleted from memory while a connected\nfunction is still using it. However, if the function yields at any point,\nthe `Class.Instance` and its descendants will be parented to `nil`.\n\nIf the `Class.Workspace.SignalBehavior` property is set to\n`Enum.SignalBehavior.Immediate`, this event fires immediately before the\n`Class.Instance` or one of its ancestors is destroyed with\n`Class.Instance:Destroy()`.\n\nIf the `Class.Workspace.SignalBehavior` property is set to\n`Enum.SignalBehavior.Deferred`, this event fires at the next resumption\npoint, which will be after the `Class.Instance` or one of its ancestors is\ndestroyed with `Class.Instance:Destroy()`.\n\nWith `Enum.SignalBehavior.Deferred|Deferred` behavior, connecting a script\nto its own `Class.Instance.Destroying` event is problematic, as the script\nwill be destroyed before the callback can be called (meaning it will not\nexecute).\n\nWhen deleting an `Class.Instance` in Studio, such as manually deleting\nthrough the [Explorer](../../../studio/explorer.md) or through a plugin,\nthe `Class.Instance` isn't destroyed. Instead, the parent is set to `nil`\nwhich you can track with `Class.Instance.AncestryChanged`.\n",
+      "code_samples": [
+        "Instance-Destroying-Immediate",
+        "Instance-Destroying-Deferred"
+      ],
+      "parameters": [],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

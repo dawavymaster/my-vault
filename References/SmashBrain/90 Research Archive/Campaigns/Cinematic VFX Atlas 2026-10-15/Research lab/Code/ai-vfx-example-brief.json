@@ -1,0 +1,86 @@
+{
+  "schema": "smash-vfx-brief-0.1",
+  "scope": "cosmetic-only",
+  "units": {
+    "time": "seconds",
+    "distance": "studs"
+  },
+  "gameplayMutations": [],
+  "seed": 7341,
+  "cleanupSeconds": 1.5,
+  "declaredParticleBudget": 32,
+  "attachments": [
+    "PalmOrigin"
+  ],
+  "layers": [
+    {
+      "name": "commit-mark",
+      "kind": "particle-burst",
+      "attachment": "PalmOrigin",
+      "space": "attachment-local",
+      "emitSeconds": 0.0,
+      "lifetimeSeconds": 0.3,
+      "count": 1,
+      "opacity": [
+        [
+          0,
+          0
+        ],
+        [
+          0.2,
+          0.8
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "name": "release-accent",
+      "kind": "particle-burst",
+      "attachment": "PalmOrigin",
+      "space": "world",
+      "emitSeconds": 0.22,
+      "lifetimeSeconds": 0.18,
+      "count": 1,
+      "opacity": [
+        [
+          0,
+          1
+        ],
+        [
+          0.4,
+          0.6
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "name": "secondary-motes",
+      "kind": "particle-burst",
+      "attachment": "PalmOrigin",
+      "space": "world",
+      "emitSeconds": 0.25,
+      "lifetimeSeconds": 0.8,
+      "count": 12,
+      "opacity": [
+        [
+          0,
+          0.8
+        ],
+        [
+          0.5,
+          0.3
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    }
+  ]
+}

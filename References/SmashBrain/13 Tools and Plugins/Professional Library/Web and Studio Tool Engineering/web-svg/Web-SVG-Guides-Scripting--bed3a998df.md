@@ -1,0 +1,401 @@
+---
+title: MDN — Scripting SVG with JavaScript
+date: '2026-10-24'
+tags:
+- research
+- studio-knowledge
+- mdn
+type: imported-reference
+source_url: https://developer.mozilla.org/en-US/docs/Web/SVG/Guides/Scripting
+source_revision: c6a89971a820ca6b76479a7ffc1b32c09aae2415
+source_sha256: 70959e97a8eb9b274afc7c7fa760312e9657c5b62c29dab3ab6c4561c33dc216
+review_status: automatically-converted; not individually manually studied
+implementation_status: examples not executed
+license: CC-BY-SA-2.5 prose; code terms depend on original date
+platform: Web APIs and studio tooling; not Roblox APIs
+source_prose_words: 1566
+---
+
+# MDN — Scripting SVG with JavaScript
+
+Related: [Topic index](INDEX.md) · [Scope and conversion guide](../READ%20ME.md) · [Introduction to events](../learn_web_development/Learn_web_development-Core-Scripting-Events--1d17d0248d.md) · [CSSStyleDeclaration: setProperty() method](../web-api/Web-API-CSSStyleDeclaration-setProperty--a73b22047e.md) · [CSS Object Model (CSSOM)](../web-api/Web-API-CSS_Object_Model--bfdc281145.md) · [DOMPoint](../web-api/Web-API-DOMPoint--d32220380e.md) · [Document](../web-api/Web-API-Document--50ea3a2869.md) · [Document: createElement() method](../web-api/Web-API-Document-createElement--9564d3a467.md)
+
+> **Evidence:** licensed primary reference, automatically converted from a pinned source. Not a manual study or a tested SMASH implementation. Web-specific syntax must not be pasted into Luau.
+
+## Attribution and scope
+
+Original authors: **MDN contributors**. [Canonical page](https://developer.mozilla.org/en-US/docs/Web/SVG/Guides/Scripting) · [Pinned source](https://github.com/mdn/content/blob/c6a89971a820ca6b76479a7ffc1b32c09aae2415/files/en-us/web/svg/guides/scripting/index.md) · [Contributor history](https://github.com/mdn/content/commits/c6a89971a820ca6b76479a7ffc1b32c09aae2415/files/en-us/web/svg/guides/scripting/index.md).
+
+Prose and this converted prose derivative: [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/). Code examples have date-dependent CC0 or MIT terms; [complete upstream license](../Records/MDN-LICENSE.txt). Changes: local navigation, provenance metadata, template fallbacks and linked rather than copied media. Dynamic compatibility tables and executable samples are not bundled.
+
+- page-type: `guide`
+
+## Reference text
+
+SVG elements are part of the DOM, so the [DOM APIs](../web-api/Web-API-Document_Object_Model--aeb1a18583.md) you might already be using with HTML, such as [querySelector()](../web-api/Web-API-Document-querySelector--9e4e04059a.md), [addEventListener()](../web-api/Web-API-EventTarget-addEventListener--62919e8c7d.md), and [setAttribute()](../web-api/Web-API-Element-setAttribute--94bc409c95.md), work on SVG too. This guide covers the parts that are specific to SVG:
+
+- Where scripts in an SVG run, and where they don't.
+- Creating SVG elements from script, which needs the SVG namespace.
+- The SVG-specific parts of event handling and styling.
+- Scripting an SVG document that is embedded in an HTML page.
+- SVG DOM interfaces that have no HTML equivalent.
+
+## Where scripts run
+
+How you script an SVG depends on how it got onto the page:
+
+- **Inline SVG in an HTML document.** The SVG elements are nodes in the HTML document, so the page's own scripts can query and modify them directly. This is the simplest case and the one used throughout this guide.
+- **A standalone SVG document.** An SVG file can carry its own scripts in the SVG [script](Web-SVG-Reference-Element-script--eeef1447ab.md) element. Those scripts run when the file is loaded as a document: opened directly, or embedded with [object](../web-html/Web-HTML-Reference-Elements-object--5b33bf4c84.md), [iframe](../web-html/Web-HTML-Reference-Elements-iframe--10294105bd.md), or [embed](../web-html/Web-HTML-Reference-Elements-embed--65e5a5bb9b.md).
+- **SVG used as an image.** When an SVG is referenced by [img](../web-html/Web-HTML-Reference-Elements-img--54b84efd38.md), the SVG [image](Web-SVG-Reference-Element-image--eaee3ac2cb.md) element, or a CSS property such as [background-image](../web-css/Web-CSS-Reference-Properties-background-image--c0ca0e4545.md), it is rendered in a secure, non-interactive mode: its scripts never run and its links can't be activated. See [SVG as an image](Web-SVG-Guides-SVG_as_an_image--52f4d00795.md).
+
+Wherever the script lives, the same DOM APIs are available. Here an SVG `<script>` element finds a circle and adds a listener to it:
+
+```html
+<svg
+  viewBox="0 0 100 100"
+  width="100"
+  height="100"
+  xmlns="http://www.w3.org/2000/svg">
+  <circle id="dot" cx="50" cy="50" r="40" fill="steelblue" />
+  <script>
+    let colorIndex = 0;
+    document.getElementById("dot").addEventListener("click", (event) => {
+      colorIndex = (colorIndex + 1) % 2;
+      event.target.setAttribute(
+        "fill",
+        ["steelblue", "lightskyblue"][colorIndex],
+      );
+    });
+  </script>
+</svg>
+```
+
+Click the circle to run the script:
+
+[Interactive live sample — open upstream](https://developer.mozilla.org/en-US/docs/Web/SVG/Guides/Scripting)
+
+> [!NOTE]
+> The example above is inline in an HTML document. The same markup saved as a standalone `.svg` file is parsed as XML, where a `<` or `&` in script text ends up being parsed as markup. Escape those characters, or wrap the script in a `<![CDATA[ … ]]>` section.
+
+## Creating SVG elements
+
+SVG elements live in the SVG namespace, `http://www.w3.org/2000/svg`. The [Document.createElement()](../web-api/Web-API-Document-createElement--9564d3a467.md) method never creates elements in this namespace, so SVG elements must be created with [Document.createElementNS()](../web-api/Web-API-Document-createElementNS--231977e422.md).
+
+This example starts with an empty `<svg>` element, so everything it draws comes from the script:
+
+```html
+<svg
+  viewBox="0 0 100 100"
+  width="100"
+  height="100"
+  xmlns="http://www.w3.org/2000/svg"></svg>
+```
+
+The script creates a circle in the SVG namespace, sets its geometry, and appends it:
+
+```js
+const svgNS = "http://www.w3.org/2000/svg";
+const circle = document.createElementNS(svgNS, "circle");
+circle.setAttribute("cx", 50);
+circle.setAttribute("cy", 50);
+circle.setAttribute("r", 40);
+circle.setAttribute("fill", "steelblue");
+document.querySelector("svg").append(circle);
+```
+
+The result is a circle the markup never mentioned:
+
+[Interactive live sample — open upstream](https://developer.mozilla.org/en-US/docs/Web/SVG/Guides/Scripting)
+
+Using `document.createElement("circle")` here creates an unknown HTML element that happens to be named `circle`: it will be inserted into the tree but render nothing, leaving the graphic as empty as its markup.
+
+Attributes don't need the same treatment. Apart from a few legacy ones such as the deprecated `xlink:href`, SVG attributes are not namespaced, so plain [Element.setAttribute()](../web-api/Web-API-Element-setAttribute--94bc409c95.md) suffices. [Element.setAttributeNS()](../web-api/Web-API-Element-setAttributeNS--e37f453f4a.md) with a `null` namespace does the same thing more verbosely.
+
+Read the [XML namespaces](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/XML_namespaces) guide for a more in-depth analysis.
+
+## Handling events
+
+SVG and HTML elements share the same [event model](../web-api/Web-API-Document_Object_Model-Events--0f770d0111.md), so event handling in SVG is the same as in HTML. Attach listeners with `addEventListener()`. Events bubble up through the SVG tree, so you can put a single listener on the root `<svg>` element and identify the shape that was clicked from [event.target](https://developer.mozilla.org/en-US/docs/Web/API/Event/target).
+
+Call [Event.preventDefault()](../web-api/Web-API-Event-preventDefault--09dc14c50e.md) to suppress a browser default that gets in the way: for example, the text selection that happens while dragging a shape, or the navigation that follows a click on a shape wrapped in an [a](Web-SVG-Reference-Element-a--808a2fe716.md) element you want to handle in script.
+
+## Converting pointer coordinates to user units
+
+Pointer events report coordinates in CSS pixels relative to the viewport, but the shapes are positioned in the user coordinate system set up by [viewBox](Web-SVG-Reference-Attribute-viewBox--287a30fbd3.md). The two differ by the SVG's position on the page, and by a scale factor whenever the SVG isn't displayed at exactly the size of its `viewBox`.
+
+This example makes the scale factor visible. The `viewBox` is 100 by 50 user units displayed at 400 by 200 CSS pixels, so one user unit is four CSS pixels along both dimensions. The markup has a background rectangle, a marker for the script to move, and an [output](../web-html/Web-HTML-Reference-Elements-output--98bf6df187.md) for the numbers:
+
+```html
+<svg
+  id="grid"
+  viewBox="0 0 100 50"
+  width="400"
+  height="200"
+  xmlns="http://www.w3.org/2000/svg">
+  <rect width="100" height="50" fill="whitesmoke" />
+  <circle id="marker" cx="-10" cy="-10" r="3" fill="crimson" />
+</svg>
+<output id="readout">Move the pointer over the graphic.</output>
+```
+
+The marker starts outside the `viewBox`, so it isn't visible until the pointer moves.
+
+```css hidden
+svg {
+  border: 1px solid gray;
+}
+
+output {
+  display: block;
+  margin-top: 0.5rem;
+  font-family: monospace;
+}
+```
+
+The [SVGGraphicsElement.getScreenCTM()](https://developer.mozilla.org/en-US/docs/Web/API/SVGGraphicsElement/getScreenCTM) method returns a _screen coordinate transformation matrix_ (screen CTM), which, when applied to a [DOMPoint](../web-api/Web-API-DOMPoint--d32220380e.md) in the user coordinate space, gives the same point in client coordinate space (confusingly, not screen coordinate space). Here, we already have the event coordinates in the client coordinate space, so to do the reverse transformation, we apply the [_inverse_](https://developer.mozilla.org/en-US/docs/Web/API/DOMMatrixReadOnly/inverse) of the screen CTM to the point using [DOMPointReadOnly.matrixTransform()](https://developer.mozilla.org/en-US/docs/Web/API/DOMPointReadOnly/matrixTransform).
+
+```js
+const svg = document.getElementById("grid");
+const marker = document.getElementById("marker");
+const readout = document.getElementById("readout");
+
+function toUserSpace(svg, event) {
+  const point = new DOMPoint(event.clientX, event.clientY);
+  return point.matrixTransform(svg.getScreenCTM().inverse());
+}
+
+svg.addEventListener("pointermove", (event) => {
+  const { x, y } = toUserSpace(svg, event);
+  marker.setAttribute("cx", x);
+  marker.setAttribute("cy", y);
+  readout.textContent = `client: ${Math.round(event.clientX)}, ${Math.round(event.clientY)}; user: ${x.toFixed(1)}, ${y.toFixed(1)}`;
+});
+```
+
+Compare the two coordinate pairs as you move the pointer:
+
+[Interactive live sample — open upstream](https://developer.mozilla.org/en-US/docs/Web/SVG/Guides/Scripting)
+
+Using `getScreenCTM()` is much more robust than doing the same scaling and shifting yourself, because it automatically updates if the SVG element's size or position on the screen changes.
+
+## Adding and removing elements according to click position
+
+This example puts the pieces together: one listener on the root `<svg>` element adds a circle where you click, or removes the circle you clicked on.
+
+The markup is an empty SVG with a background rectangle, which gives the clicks something to land on:
+
+```html
+<svg
+  id="diagram"
+  viewBox="0 0 300 150"
+  width="300"
+  height="150"
+  xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="150" fill="whitesmoke" />
+</svg>
+```
+
+```css hidden
+circle {
+  cursor: pointer;
+}
+```
+
+The click listener checks what was clicked: a circle is removed, and a click anywhere else creates a new circle at the pointer position, converted to user units by the same `toUserSpace()` function:
+
+```js
+const svgNS = "http://www.w3.org/2000/svg";
+const diagram = document.getElementById("diagram");
+
+function toUserSpace(svg, event) {
+  const point = new DOMPoint(event.clientX, event.clientY);
+  return point.matrixTransform(svg.getScreenCTM().inverse());
+}
+
+diagram.addEventListener("click", (event) => {
+  if (event.target.localName === "circle") {
+    event.target.remove();
+    return;
+  }
+
+  const { x, y } = toUserSpace(diagram, event);
+  const circle = document.createElementNS(svgNS, "circle");
+  circle.setAttribute("cx", x);
+  circle.setAttribute("cy", y);
+  circle.setAttribute("r", 12);
+  circle.setAttribute("fill", "steelblue");
+  diagram.append(circle);
+});
+```
+
+Because the click listener is on the root `<svg>` element, it sees clicks on every shape inside it, and `event.target` says which one. The comparison uses [localName](https://developer.mozilla.org/en-US/docs/Web/API/Element/localName), which is the element's name without any namespace prefix, so it also matches in a standalone SVG file that writes its elements as `<svg:circle>`.
+
+Click the SVG to add a circle, or click a circle to remove it:
+
+[Interactive live sample — open upstream](https://developer.mozilla.org/en-US/docs/Web/SVG/Guides/Scripting)
+
+## Styling from script
+
+There are two ways to style SVG elements: with [presentation attributes](Web-SVG-Reference-Attribute--f1085f013b.md) and with CSS. Both can be scripted.
+
+To apply styles using presentation attributes, set the attribute using general DOM methods:
+
+```js
+circle.setAttribute("fill-opacity", 0.5);
+```
+
+To apply styles using CSS, use techniques you are already familiar with from HTML, such as using the [CSSOM](../web-api/Web-API-CSS_Object_Model--bfdc281145.md) like [SVGElement.style](../web-api/Web-API-SVGElement-style--22a561b6a9.md):
+
+```js
+circle.style.fillOpacity = 0.5;
+```
+
+Presentation attributes are treated as author-origin declarations with a specificity of zero, inserted at the start of the author style sheet, so any rule in a style sheet overrides them. On the other hand, inline styles set with `element.style` take precedence over normal style sheet declarations.
+
+This example starts with two identical circles:
+
+```html live-sample___script-styling
+<svg
+  viewBox="0 0 220 100"
+  width="220"
+  height="100"
+  xmlns="http://www.w3.org/2000/svg">
+  <circle id="left" cx="50" cy="50" r="40" fill="steelblue" />
+  <circle id="right" cx="160" cy="50" r="40" fill="steelblue" />
+</svg>
+<button id="apply">Apply styles</button>
+<button id="reset">Reset styles</button>
+```
+
+The style sheet defines a `selected` class for the script to apply:
+
+```css live-sample___script-styling
+.selected {
+  stroke: crimson;
+  stroke-width: 4;
+}
+```
+
+Both circles are made translucent through the [style](../web-api/Web-API-SVGElement-style--22a561b6a9.md) property, in two equivalent ways: the camel-cased property name, and [CSSStyleDeclaration.setProperty()](../web-api/Web-API-CSSStyleDeclaration-setProperty--a73b22047e.md) with the hyphenated name. `setProperty()` takes an optional third parameter for the `!important` priority, which you can leave out.
+
+The right-hand circle also gets a class added with [classList](https://developer.mozilla.org/en-US/docs/Web/API/Element/classList), which lets the style sheet do the rest:
+
+```js live-sample___script-styling
+const left = document.getElementById("left");
+const right = document.getElementById("right");
+
+document.getElementById("apply").addEventListener("click", () => {
+  left.style.fillOpacity = "0.5";
+  right.style.setProperty("fill-opacity", "0.5");
+  right.classList.add("selected");
+});
+document.getElementById("reset").addEventListener("click", () => {
+  left.style.removeProperty("fill-opacity");
+  right.style.removeProperty("fill-opacity");
+  right.classList.remove("selected");
+});
+```
+
+Both circles end up equally translucent, and only the right-hand one gets the outline:
+
+[Interactive live sample — open upstream](https://developer.mozilla.org/en-US/docs/Web/SVG/Guides/Scripting)
+
+## Scripting an embedded SVG document
+
+An SVG embedded with `<object>`, `<iframe>`, or `<embed>` is a separate document with its own DOM:
+
+```html
+<iframe id="chart" src="chart.svg" width="300" height="150"></iframe>
+```
+
+To script that document from the containing page, get its [Document](../web-api/Web-API-Document--50ea3a2869.md), either from `contentDocument` ([HTMLIFrameElement.contentDocument](https://developer.mozilla.org/en-US/docs/Web/API/HTMLIFrameElement/contentDocument) or [HTMLObjectElement.contentDocument](https://developer.mozilla.org/en-US/docs/Web/API/HTMLObjectElement/contentDocument)) or by calling [getSVGDocument()](https://developer.mozilla.org/en-US/docs/Web/API/HTMLIFrameElement/getSVGDocument). All three elements provide `getSVGDocument()`, which returns `null` if the element isn't displaying an SVG document. Wait for the frame's `load` event, or the document won't be there yet:
+
+```js
+const frame = document.getElementById("chart");
+
+frame.addEventListener("load", () => {
+  const svgDocument = frame.contentDocument;
+  const bar = svgDocument.getElementById("bar-1");
+  bar.setAttribute("fill", "steelblue");
+});
+```
+
+This only works if the SVG file is [same-origin](../web-security/Web-Security-Defenses-Same-origin_policy--4710be36ce.md) with the containing page; otherwise `contentDocument` is `null`.
+
+Going the other way, a script inside the embedded SVG can reach the containing page through [window.parent](https://developer.mozilla.org/en-US/docs/Web/API/Window/parent) (or [window.top](https://developer.mozilla.org/en-US/docs/Web/API/Window/top) for the outermost document), again subject to the same-origin restriction. [Window.postMessage()](../web-api/Web-API-Window-postMessage--9e3b12bb0e.md) is the more robust choice, and the only option across origins.
+
+> [!NOTE]
+> You may find documentation referring to an `SVGDocument` interface. Prior to SVG 2, SVG documents were represented using that interface. However, SVG documents are now represented using the [XMLDocument](https://developer.mozilla.org/en-US/docs/Web/API/XMLDocument) interface instead.
+
+## Geometry and animated values in the SVG DOM
+
+Some SVG interfaces expose geometry and animation values that have no HTML equivalent:
+
+- [SVGGraphicsElement.getBBox()](../web-api/Web-API-SVGGraphicsElement-getBBox--6c31050738.md) returns the tight bounding box of an element in user units, ignoring strokes, filters, and any transforms applied to the element. This differs from [Element.getBoundingClientRect()](../web-api/Web-API-Element-getBoundingClientRect--9a9c63429b.md), which reports rendered CSS pixels and does account for transforms.
+- [SVGGeometryElement.getTotalLength()](https://developer.mozilla.org/en-US/docs/Web/API/SVGGeometryElement/getTotalLength) and [SVGGeometryElement.getPointAtLength()](https://developer.mozilla.org/en-US/docs/Web/API/SVGGeometryElement/getPointAtLength) measure a path and find a point at a given distance along it, which is how line-drawing animations are built.
+- Geometric attributes are also reflected as animated values, so `circle.r.baseVal.value` reads the radius as a number from an [SVGAnimatedLength](https://developer.mozilla.org/en-US/docs/Web/API/SVGAnimatedLength) object, while `circle.getAttribute("r")` returns the attribute string.
+
+This example measures a curve with those APIs. The markup holds the path, plus an empty rectangle and circle for the script to position:
+
+```html
+<svg
+  viewBox="0 0 200 100"
+  width="400"
+  height="200"
+  xmlns="http://www.w3.org/2000/svg">
+  <path
+    id="track"
+    d="M 20 80 C 60 10, 140 10, 180 80"
+    fill="none"
+    stroke="steelblue"
+    stroke-width="4" />
+  <rect id="box" fill="none" stroke="crimson" stroke-dasharray="4 4" />
+  <circle id="dot" r="5" fill="crimson" />
+</svg>
+<output id="readout"></output>
+```
+
+```css hidden
+output {
+  display: block;
+  margin-top: 0.5rem;
+  font-family: monospace;
+}
+```
+
+The script draws the path's bounding box, puts the dot at the halfway point along the path, and reads the dot's radius as a number:
+
+```js
+const track = document.getElementById("track");
+const box = document.getElementById("box");
+const dot = document.getElementById("dot");
+
+const bbox = track.getBBox();
+box.setAttribute("x", bbox.x);
+box.setAttribute("y", bbox.y);
+box.setAttribute("width", bbox.width);
+box.setAttribute("height", bbox.height);
+
+const length = track.getTotalLength();
+const middle = track.getPointAtLength(length / 2);
+dot.setAttribute("cx", middle.x);
+dot.setAttribute("cy", middle.y);
+
+document.getElementById("readout").textContent =
+  `path length: ${length.toFixed(1)} user units, dot radius: ${dot.r.baseVal.value}`;
+```
+
+The box, the dot, and the numbers all come from the measurements:
+
+[Interactive live sample — open upstream](https://developer.mozilla.org/en-US/docs/Web/SVG/Guides/Scripting)
+
+The dashed box encloses the path itself rather than its stroke, because `getBBox()` ignores stroke width: you can see bits of the stroke protruding outside the rectangle wherever they intersect.
+
+## See also
+
+- [script](Web-SVG-Reference-Element-script--eeef1447ab.md)
+- [SVGElement](../web-api/Web-API-SVGElement--3f498e5b8b.md)
+- [SVG animation with SMIL](Web-SVG-Guides-SVG_animation_with_SMIL--5d93b3b8ff.md)
+- [SVG as an image](Web-SVG-Guides-SVG_as_an_image--52f4d00795.md)
+- [SVG in HTML introduction](Web-SVG-Guides-SVG_in_HTML--a0a9732ac4.md)
+- [Introduction to events](../learn_web_development/Learn_web_development-Core-Scripting-Events--1d17d0248d.md)

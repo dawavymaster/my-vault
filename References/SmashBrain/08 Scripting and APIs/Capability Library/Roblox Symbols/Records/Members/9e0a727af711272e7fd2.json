@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/DragDetector/properties/DragDetector.Responsiveness",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DragDetector.yaml",
+  "source_sha256": "92e6c2d5dbaadfdfd750fa1a420fee657804cccc39d4c2a7c1543f0126eb133a",
+  "member_sha256": "fbfbc0618485fa0f0138ad9d4565d46efebf508aac2e5fcf84bef1eec11c05b0",
+  "source_ordinals": [
+    19
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "DragDetector.Responsiveness",
+      "summary": "Higher values cause the object to reach its goal more rapidly.\n",
+      "description": "Higher values cause the object to reach its goal more rapidly. Only\nrelevant if `Class.DragDetector.ResponseStyle|ResponseStyle` is\n`Enum.DragDetectorResponseStyle.Physical` and the parent object is\nunanchored.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Physics Response",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics",
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "ClickDetector"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

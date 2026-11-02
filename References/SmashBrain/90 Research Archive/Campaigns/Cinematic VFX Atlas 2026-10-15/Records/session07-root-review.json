@@ -1,0 +1,789 @@
+{
+  "reviewedAtUTC": "2026-10-16T10:59:49.512302+00:00",
+  "reviewer": "verify_engineering_agents",
+  "scope": "Independent read-only claim, link and raw-byte artifact audit, plus fresh-background Blender saved-scene geometry evaluation recorded separately. No root files or saved scenes changed, no reviewer renders generated.",
+  "filesRead": [
+    "session07_intent_lab.py",
+    "session07_intent_revision.py",
+    "session07_intent_targeted.py",
+    "session07-root-manifest.json",
+    "session07-intent/experiment.json",
+    "session07-intent/revision.json",
+    "session07-intent/independent.json",
+    "session07-intent/targeted.json",
+    "Intent and performance lab/Artifacts/README.md",
+    "02 R6 Animation/Cinematic Atlas/Intent and performance lab/Direct three intentions before polishing the same reach.md",
+    "02 R6 Animation/Cinematic Atlas/Intent and performance lab/A hesitation needs a visible change in commitment.md",
+    "02 R6 Animation/Cinematic Atlas/Intent and performance lab/Separate authored gaze from audience attention.md",
+    "02 R6 Animation/Cinematic Atlas/Intent and performance lab/Contact validity does not prove an interaction performance.md",
+    "02 R6 Animation/Cinematic Atlas/Intent and performance lab/Preserve the body after a cinematic decision.md",
+    "02 R6 Animation/Cinematic Atlas/Intent and performance lab/Prompt an AI animator with causes and competing reads.md",
+    "02 R6 Animation/Cinematic Atlas/Intent and performance lab/Gate a cinematic handoff by evidence and control ownership.md",
+    "02 R6 Animation/Cinematic Atlas/Intent and performance lab/Inspect the saved performance between its authored poses.md"
+  ],
+  "visualReview": {
+    "sheets": [
+      "A-sheet.png",
+      "B-sheet.png",
+      "C-sheet.png",
+      "hesitation-revision-sheet.png",
+      "A2-sheet.png",
+      "targeted-sheet.png"
+    ],
+    "distinctRenderedPositionsInspected": 62,
+    "continuousViewing": false,
+    "audioReview": false,
+    "observations": [
+      "C visibly withdraws the torso and turns its head; A hesitation is subtler in these sampled views.",
+      "A2 places its hand closer to the body at the hesitation than A while preserving intended final contact.",
+      "Fixed crouched feet and largely hidden far hand limit the performance study. The prop remains passive.",
+      "The targeted pairs look broadly similar at their displayed native scale; measured endpoint projection is not a pixel difference, viewer detection result or quality score."
+    ]
+  },
+  "primarySourcesChecked": [
+    {
+      "url": "https://www.disneyanimation.com/process/layout/",
+      "scope": "Staging, cinematography, rough character animation and early iteration."
+    },
+    {
+      "url": "https://www.animationmentor.com/blog/facial-animation-101/",
+      "scope": "Dana Boadway-Masson attribution; camera-dependent apparent eye focus and facial/body sequencing as rules of thumb."
+    },
+    {
+      "url": "https://www.animationmentor.com/blog/blink-for-a-reason-acting-advice-from-ilm-lead-animator-shawn-kelly/",
+      "scope": "Shawn Kelly attribution; motivated blinks rather than a fixed recurring interval."
+    }
+  ],
+  "savedSceneEvaluation": {
+    "record": "session07-intent-independent.json",
+    "script": "session07_intent_independent.py",
+    "blender": "4.4.3",
+    "passed": 25,
+    "total": 29,
+    "retainedFailedChecks": [
+      {
+        "name": "A subframe rod endpoints share joint within1e-5",
+        "passed": false,
+        "evidence": {
+          "frame": 80.5,
+          "chain": "reach",
+          "gap": 0.012212854717567473
+        }
+      },
+      {
+        "name": "B subframe rod endpoints share joint within1e-5",
+        "passed": false,
+        "evidence": {
+          "frame": 14.5,
+          "chain": "reach",
+          "gap": 0.01659943890965548
+        }
+      },
+      {
+        "name": "C subframe rod endpoints share joint within1e-5",
+        "passed": false,
+        "evidence": {
+          "frame": 21.5,
+          "chain": "reach",
+          "gap": 0.008730017735002198
+        }
+      },
+      {
+        "name": "A2 subframe rod endpoints share joint within1e-5",
+        "passed": false,
+        "evidence": {
+          "frame": 80.5,
+          "chain": "reach",
+          "gap": 0.012212854717567473
+        }
+      }
+    ],
+    "limits": [
+      "The1e-5 bound tests geometric agreement in unmapped scene units, not a production acceptance standard.",
+      "Front-plane hand gap is a spherical proxy assumption, not full mesh collision.",
+      "Fixed foot geometry is not physical support, balance or natural performance.",
+      "Quarter-frame probes are finite coverage, not a continuous-time proof.",
+      "No continuous visual playback, runtime export or model execution."
+    ]
+  },
+  "checks": [
+    {
+      "name": "Eight canonical note hashes match root manifest",
+      "passed": true,
+      "evidence": [
+        {
+          "path": "02 R6 Animation/Cinematic Atlas/Intent and performance lab/Direct three intentions before polishing the same reach.md",
+          "sha256": "2298de46574ecdf5c67c81dbac162f882227f124ecc74a2e1882bb722624fedc",
+          "matches": true
+        },
+        {
+          "path": "02 R6 Animation/Cinematic Atlas/Intent and performance lab/A hesitation needs a visible change in commitment.md",
+          "sha256": "30f243aa8d0589a6d14f031b12320465866f83d52e4e23c967bc5812364cb902",
+          "matches": true
+        },
+        {
+          "path": "02 R6 Animation/Cinematic Atlas/Intent and performance lab/Separate authored gaze from audience attention.md",
+          "sha256": "977fad909aaa9843ccd84025c325e93c8b345977f1d8ea19cb1c411584b1caf5",
+          "matches": true
+        },
+        {
+          "path": "02 R6 Animation/Cinematic Atlas/Intent and performance lab/Contact validity does not prove an interaction performance.md",
+          "sha256": "00d7d398db87ec914280e0890984d954e03e4b83296ecb3f21f16b43f9d64aae",
+          "matches": true
+        },
+        {
+          "path": "02 R6 Animation/Cinematic Atlas/Intent and performance lab/Preserve the body after a cinematic decision.md",
+          "sha256": "ce6641bff44d8aa327eaf1838d3523282b324c7d89525428d85fede203e378c0",
+          "matches": true
+        },
+        {
+          "path": "02 R6 Animation/Cinematic Atlas/Intent and performance lab/Prompt an AI animator with causes and competing reads.md",
+          "sha256": "e92cf3f013c040b2ef942e15204862f3fe5c1435a4a669cf0e8486d0f13f0923",
+          "matches": true
+        },
+        {
+          "path": "02 R6 Animation/Cinematic Atlas/Intent and performance lab/Gate a cinematic handoff by evidence and control ownership.md",
+          "sha256": "7ba1ce2525e737fef43defe4c9f1f0421e171e61b24890c6f927bfd866f69ddb",
+          "matches": true
+        },
+        {
+          "path": "02 R6 Animation/Cinematic Atlas/Intent and performance lab/Inspect the saved performance between its authored poses.md",
+          "sha256": "3fec020175d0932bd5c4faa5a891b70475d3d07e1fd54dae182cf4f062d9b986",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "name": "Declared note body words agree with total",
+      "passed": true,
+      "evidence": 4262
+    },
+    {
+      "name": "All local Markdown targets resolve",
+      "passed": true,
+      "evidence": {
+        "count": 64,
+        "missing": []
+      }
+    },
+    {
+      "name": "All manifested canonical artifacts match bytes and hashes",
+      "passed": true,
+      "evidence": {
+        "count": 81,
+        "mismatches": []
+      }
+    },
+    {
+      "name": "Every available external/canonical artifact pair agrees",
+      "passed": true,
+      "evidence": {
+        "count": 80,
+        "mismatches": []
+      }
+    },
+    {
+      "name": "Four saved scene hashes match authored manifests",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "62 distinct native render files match hashes and dimensions",
+      "passed": true,
+      "evidence": [
+        {
+          "file": "A-001.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "A-008.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "A-016.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "A-022.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "A-028.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "A-032.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "A-036.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "A-042.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "A-046.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "A-052.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "A-058.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "A-064.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "A-070.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "A-080.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "A-088.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "A-096.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "B-001.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "B-008.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "B-016.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "B-022.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "B-028.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "B-032.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "B-036.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "B-042.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "B-046.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "B-052.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "B-058.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "B-064.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "B-070.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "B-080.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "B-088.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "B-096.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "C-001.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "C-008.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "C-016.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "C-022.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "C-028.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "C-032.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "C-036.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "C-042.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "C-046.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "C-052.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "C-058.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "C-064.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "C-070.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "C-080.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "C-088.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "C-096.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "A2-028.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "A2-032.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "A2-036.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "A2-042.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "A2-046.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "A2-052.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "A2-058.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "A2-064.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "A-80.5-direct.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "A-80.5-saved.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "B-14.5-direct.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "B-14.5-saved.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "C-21.5-direct.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        },
+        {
+          "file": "C-21.5-saved.png",
+          "hashMatches": true,
+          "pixels": [
+            640,
+            360
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Four test groups retain original failures",
+      "passed": true,
+      "evidence": [
+        [
+          8,
+          8
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          25,
+          29
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "Authored analytic length residual matches note magnitude",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "Independent fresh-process audit archived without alteration",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "Independent schedule is 96 integer and 285 noninteger quarter-step times per scene",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "Four reported join failures reproduce known numeric maxima",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "Foot geometry, finite contact proxy and fixed lengths retained across probes",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "Revision changes exactly the reach authoring channel",
+      "passed": true,
+      "evidence": [
+        "reach"
+      ]
+    },
+    {
+      "name": "A2 reach difference predicts the additional x withdrawal",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "Direct targeted joins and retained saved gaps are correctly separated",
+      "passed": true,
+      "evidence": null
+    }
+  ],
+  "findings": [
+    {
+      "severity": "low",
+      "title": "Sampled poses do not establish that the return is smooth",
+      "location": "A hesitation needs a visible change in commitment.md",
+      "originalEvidence": "The return is still smooth",
+      "recommendation": "State unchanged authored return timing and leave continuous smoothness unreviewed.",
+      "status": "addressed"
+    },
+    {
+      "severity": "low",
+      "title": "Archive the executable independent audit with its result",
+      "location": "Artifacts/independent.json and README.md",
+      "originalEvidence": "Initial package had independent.json but omitted session07_intent_independent.py.",
+      "recommendation": "Copy the existing independent script and document the reproduction order without rerunning measurements.",
+      "status": "addressed"
+    }
+  ],
+  "limits": [
+    "No continuous playback, emotion-recognition study, physical balance, production armature, game integration or final quality established.",
+    "Targeted root render generation was read and hash-checked; reviewer did not rerender those controls.",
+    "Finite integer and quarter-frame probes are not proof across all continuous time.",
+    "Geometric threshold1e-5 is a local diagnostic, not an established production tolerance."
+  ],
+  "summary": {
+    "checksPassed": 16,
+    "checksTotal": 16,
+    "localLinkCount": 64,
+    "artifactCount": 81,
+    "originalFindings": 2,
+    "remainingFindings": 0
+  }
+}

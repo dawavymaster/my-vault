@@ -1,0 +1,35 @@
+{
+  "symbol_id": "datatypes/Instance/constructors/Instance.fromExisting",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/Instance.yaml",
+  "source_sha256": "a4c200f309c439ba51b91bdf3a5bcb485a9a4d19d9eb7bc1c92b820550bdb51b",
+  "member_sha256": "ac6758f890bb196ce4e01609b2551ccc15b3b9fccb64a8426533f15c92dda4fe",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "constructors",
+  "source_members": [
+    {
+      "name": "Instance.fromExisting",
+      "summary": "Returns an `Class.Instance` which is a copy of an existing\n`Class.Instance`.\n",
+      "description": "Creates a new object with the same type and property values as an existing\nobject. In most cases using `Class.Instance:Clone()` is more appropriate,\nbut this constructor is useful when implementing low‑level libraries or\nsystems.\n\nThere are two behavioral differences between this constructor and the\n`Class.Instance:Clone()` method:\n\n- This constructor will not copy any of the descendant\n  `Class.Instance|Instances` parented to the existing object.\n\n- This constructor will return a new object even if the existing object\n  had `Class.Instance.Archivable` set to `false`.\n",
+      "parameters": [
+        {
+          "name": "existingInstance",
+          "type": "Instance",
+          "default": null,
+          "summary": "The existing `Class.Instance` to copy property values from.\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

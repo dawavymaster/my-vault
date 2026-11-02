@@ -1,0 +1,55 @@
+{
+  "symbol_id": "classes/Player/methods/Player:GetRoleInGroup",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "0def36ce878fdf3df4729161edd6566141b3a49e3c5fcbed5f9ba514d663613d",
+  "source_ordinals": [
+    13
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Player:GetRoleInGroup",
+      "summary": "Returns the player's role in the group as a string, or `Guest` if the\nplayer isn't part of the group.\n",
+      "description": "Only public roles are considered.\n",
+      "code_samples": [
+        "Player-GetRoleInGroup1"
+      ],
+      "parameters": [
+        {
+          "name": "groupId",
+          "type": "int64",
+          "default": null,
+          "summary": "The group ID of the specified group.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "string",
+          "summary": "The player's role in the specified group, or `Guest` if the player is\nnot a member.\n"
+        }
+      ],
+      "tags": [
+        "Yields",
+        "Deprecated"
+      ],
+      "deprecation_message": "This method has been superseded by\n`Class.Player.GetRoleInGroupAsync|GetRoleInGroup()`.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Players",
+        "Groups"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

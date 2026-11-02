@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/Actor/methods/Actor:BindToMessage",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Actor.yaml",
+  "source_sha256": "282b0ac8114bf01b9ddb268fb6bf98e6fc5819d6a7551bfd2565b37d0085a750",
+  "member_sha256": "ffdae8810c512cec4401e2d0b975e087ca23bf91170a01c920da1e17a806303e",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Actor:BindToMessage",
+      "summary": "Binds a Luau callback to a message with the specified topic.\n",
+      "description": "This method is used to bind a Luau callback to a message with the\nspecified topic. When a message is sent (using\n`Class.Actor:SendMessage()|SendMessage()`) to the topic specified the\nprovided callback will be called in a _serial_ execution context.\n\nMultiple Luau callbacks may be bound to a single actor and even to a\nsingle message topic.\n\nNote: Only the scripts which are descendants of an Actor may bind to its\nmessages.\n",
+      "code_samples": [
+        "Actor-BindToMessage"
+      ],
+      "parameters": [
+        {
+          "name": "topic",
+          "type": "string",
+          "default": null,
+          "summary": "The topic used to identify the type of message.\n"
+        },
+        {
+          "name": "function",
+          "type": "Function",
+          "default": null,
+          "summary": "The Luau callback to invoke when a message with the specified topic is\nreceived. The callback receives the message contents as its arguments.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "RBXScriptConnection",
+          "summary": "This connection object may be used to disconnect the Luau callback\nfrom receiving messages.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Model"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

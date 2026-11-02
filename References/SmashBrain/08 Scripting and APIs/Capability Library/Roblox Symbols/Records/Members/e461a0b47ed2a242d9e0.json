@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/AudioListener/methods/AudioListener:GetInteractingEmitters",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioListener.yaml",
+  "source_sha256": "32f3d8c20916c9f91c2487c3b677d95240282c59f7aeaa961c99fba0791ac538",
+  "member_sha256": "66912f5e5a9fb4f2168449c8799f378fd5bea6ebe3cbfbc88ac752b73560134a",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AudioListener:GetInteractingEmitters",
+      "summary": "Lists all `Class.AudioEmitter|AudioEmitters` that this listener is capable\nof hearing.\n",
+      "description": "Returns an array of `Class.AudioEmitter|AudioEmitters` that share an\n`Class.AudioListener.AudioInteractionGroup|AudioInteractionGroup` with the\nlistener.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "List<AudioEmitter>",
+          "summary": "An array of `Class.AudioEmitter|AudioEmitters` that share an\n`Class.AudioListener.AudioInteractionGroup|AudioInteractionGroup` with\nthis listener.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

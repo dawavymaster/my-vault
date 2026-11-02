@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Beam/properties/Beam.LocalTransparencyModifier",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Beam.yaml",
+  "source_sha256": "03ce2fcd3a4333a6cc0163551f9cfed3b4a4b51d66721d88c79e3416ce066296",
+  "member_sha256": "f26d2736e1a8fdfb1f4ad3a02499cb5d2a9d6f1504825e7bed08c7d3e699807e",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Beam.LocalTransparencyModifier",
+      "summary": "Determines a multiplier for `Class.Beam.Transparency` that is only visible\nto the local client.\n",
+      "description": "The `LocalTransparencyModifier` property is a multiplier applied to the\nbeam's `Class.Beam.Transparency|Transparency` that is only visible to the\nlocal client. It does not replicate from client to server and is useful\nfor when a beam should not render for a specific client.\n\nUses the same formula as `Class.BasePart.LocalTransparencyModifier`.\n\nA value of `0` (default) has no effect on the beam's transparency. A value\nof `1` makes the beam completely invisible to the local client regardless\nof its `Class.Beam.Transparency|Transparency` value.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [
+        "Hidden",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

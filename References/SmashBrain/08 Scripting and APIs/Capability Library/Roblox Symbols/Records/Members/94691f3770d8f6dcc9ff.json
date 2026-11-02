@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/VRService/properties/VRService.AvatarGestures",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VRService.yaml",
+  "source_sha256": "07629e92ba587e91f84d7d6aa6852bbd6077dc7d819c42ed5fd30ea1c396e948",
+  "member_sha256": "51f2938764e0d5cef3df6dc32b1d02279bca2fa117fe6c17d9ffcbb6e64909cd",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "VRService.AvatarGestures",
+      "summary": "When true, a VR player will be able to animate their hands and head using\ntheir controllers and headset.\n",
+      "description": "When set to true, a VR player will be able to animate their hands and head\nusing their controllers and headset. Set this to `false` for experiences\nwhere VR hand and head tracking conflicts with custom game mechanics, such\nas bespoke avatar rigs or weapon systems incompatible with IK-driven\ngestures.\n\nThis property must be set on the server.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,56 @@
+{
+  "symbol_id": "classes/TextChannel/callbacks/TextChannel.ShouldDeliverCallback",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextChannel.yaml",
+  "source_sha256": "e0f6a686ba1232e37dd5d6a9bef0560d0c58ebd8627b1a3ecff2132d031a0779",
+  "member_sha256": "f0c16ac3fa56c48908ea9300b2dd7a8d31236e9a88855927f12958b127ed0e81",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "callbacks",
+  "source_members": [
+    {
+      "name": "TextChannel.ShouldDeliverCallback",
+      "summary": "Called for each client when `Class.TextChannel` is receiving an incoming\nmessage to determine whether or not it should be delivered to that client.\n",
+      "description": "Called for each client when `Class.TextChannel` is receiving an incoming\nmessage to determine whether or not it should be delivered to that client.\nCan only be defined on the server.\n\nOnce defined, this callback needs to return a truthy value such as `true`,\n`1`, or `\"hello\"` to deliver the message to said client. If the callback\nreturns anything else (including `nil`), the message won't be delivered to\nthat client, although the sender will see the message regardless.\n\nThe sender can be referenced by `Class.TextChatMessage.TextSource`, while\nthe receiver is the `textSource` argument. Note that the sender and\nreceiver can be the same, as the callback iterates through all possible\nreceivers.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "message",
+          "type": "TextChatMessage",
+          "default": null,
+          "summary": "The message being sent, which also contains the sender of the message.\n"
+        },
+        {
+          "name": "textSource",
+          "type": "TextSource",
+          "default": null,
+          "summary": "The `Class.TextSource` of the user who will be receiving the message.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "A truthy value (such as `true`, `1`, or a non-empty string) to deliver\nthe message to the given client, or a falsy value (including `nil`) to\nwithhold it from that client.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Chat"
+      ],
+      "writeCapabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

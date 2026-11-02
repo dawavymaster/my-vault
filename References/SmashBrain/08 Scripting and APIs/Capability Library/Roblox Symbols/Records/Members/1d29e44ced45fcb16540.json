@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/StudioScreenshotCapture/properties/StudioScreenshotCapture.OriginalSize",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/StudioScreenshotCapture.yaml",
+  "source_sha256": "51c9bc7e6aea671f170c0a1be58a67d788267d2d9c668d5e0f99d3e7661c47da",
+  "member_sha256": "3dbad097a14414aeebe005f71bb49501107f780b4f207aec735791fe288cace2",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "StudioScreenshotCapture.OriginalSize",
+      "summary": "The size, in pixels, of the region available for capture from\n`Class.StudioScreenshotCapture.Position|Position` to the edge of the\nStudio view.\n",
+      "description": "The pixel size of the capturable region measured from\n`Class.StudioScreenshotCapture.Position|Position` to the bottom-right\ncorner of the Studio view, computed as the screen resolution minus the\ncapture position and clamped to be non-negative. It describes the source\narea before any cropping or scaling, as distinct from\n`Class.StudioScreenshotCapture.Resolution|Resolution`, which is the pixel\nsize of the encoded image. This property is read-only.\n",
+      "code_samples": [],
+      "type": "Vector2",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "PluginSecurity",
+        "write": "PluginSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

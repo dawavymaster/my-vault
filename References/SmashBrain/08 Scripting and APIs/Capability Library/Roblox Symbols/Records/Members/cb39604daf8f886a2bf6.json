@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/TerrainRegion/methods/TerrainRegion:ConvertToSmooth",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TerrainRegion.yaml",
+  "source_sha256": "b089fc7067150b1c66240b722e6146b98903cf8e9a819890db31c751e84638c5",
+  "member_sha256": "e371784c5faaf7a18e2706aaff7757b57d3d730f926dadd6bc5b189d43a4edae",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "TerrainRegion:ConvertToSmooth",
+      "summary": "Transforms the TerrainRegion so it can be used with smooth terrain.\n",
+      "description": "Calling this method transforms the TerrainRegion into a\n`Class.TerrainRegion` usable for `Class.Terrain`. This can only be done\nfrom a plugin, when in edit mode.\n\nThe game can't be running, nor can it have a `Class.NetworkServer`.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This item is a deprecated function of a legacy `Class.Terrain` engine that\nhas been removed. Do not use it for new work.\n",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Environment"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,63 @@
+{
+  "symbol_id": "classes/EditableImage/methods/EditableImage:DrawImage",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/EditableImage.yaml",
+  "source_sha256": "3b0b5c47634272300b9c4cf9e547706057b1189de8871af167ed381569c99067",
+  "member_sha256": "5579b77ececebad9b4c44e6f4c52dcf740a95f2e57c125c5941fc5f5a4deeb85",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "EditableImage:DrawImage",
+      "summary": "Draws another `EditableImage` into this `EditableImage` at the given\nposition.\n",
+      "description": "Draws another `EditableImage` into this `EditableImage` at the given\nposition. Positions outside the canvas bounds are allowed such that only\npart of the new image is drawn.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "position",
+          "type": "Vector2",
+          "default": null,
+          "summary": "Position at which the top-left corner of the source image will be\ndrawn.\n"
+        },
+        {
+          "name": "image",
+          "type": "EditableImage",
+          "default": null,
+          "summary": "The source `EditableImage` to draw into this `EditableImage`.\n"
+        },
+        {
+          "name": "combineType",
+          "type": "ImageCombineType",
+          "default": null,
+          "summary": "How the pixels of the source image are combined with the existing\npixels of this image (destination).\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

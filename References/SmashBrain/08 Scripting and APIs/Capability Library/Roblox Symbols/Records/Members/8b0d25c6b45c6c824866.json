@@ -1,0 +1,62 @@
+{
+  "symbol_id": "classes/PluginMenu/methods/PluginMenu:AddNewAction",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PluginMenu.yaml",
+  "source_sha256": "8242c8bdeccda0fac194c6ba18ecc192a73b93a25c525f5b7d71f18a24d4eb0c",
+  "member_sha256": "77d1631280fd4103559ba990ff01c8e0552561dc5d261b89c352c0f4a61de126",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "PluginMenu:AddNewAction",
+      "summary": "Creates a temporary action that is hidden from Studio's customize\nshortcuts window.\n",
+      "description": "Creates a temporary action that is hidden from Studio's **File**&nbsp;⟩\n**Customize Shortcuts** window.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "actionId",
+          "type": "string",
+          "default": null,
+          "summary": "Must be a unique string that identifies this `Class.PluginAction` from\nothers.\n"
+        },
+        {
+          "name": "text",
+          "type": "string",
+          "default": null,
+          "summary": "The text to be displayed.\n"
+        },
+        {
+          "name": "icon",
+          "type": "string",
+          "default": null,
+          "summary": "The icon to be displayed.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Instance",
+          "summary": "The created `Class.PluginAction`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/StyleQuery/methods/StyleQuery:SetCondition",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/StyleQuery.yaml",
+  "source_sha256": "256431d737ec75e44cce3f0b9d3007c35a389381cc17d066d34957fb07523967",
+  "member_sha256": "81e578190d30300f3fece718cfa3a503adad589adfe6bffa93286f3482c7b8ed",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "StyleQuery:SetCondition",
+      "summary": "",
+      "description": "Sets a new condition (or modifies an existing condition) for the\n`StyleQuery`. The `name` parameter should be a valid condition of\n`StyleQuery`, and the assigned value should match the condition's value\ntype, for example `Datatype.Vector2` for `MaxSize` or\n`Enum.PreferredInput` for `PreferredInput`.\n\nAttempts to assign invalid condition names such as `\"Size\"` or `\"Input\"`\nwill silently fail. Type mismatches such as `Datatype.UDim2` for `MaxSize`\nor `string` for `ReducedMotionEnabled` will also fail.\n\nTo set multiple conditions for a `StyleQuery` at once, see\n`Class.StyleQuery:SetConditions()|SetConditions()`.\n",
+      "code_samples": [
+        "StyleQuery-SetCondition"
+      ],
+      "parameters": [
+        {
+          "name": "name",
+          "type": "string",
+          "default": null,
+          "summary": "Condition name to set, for example `\"MinSize\"`.\n"
+        },
+        {
+          "name": "value",
+          "type": "Variant",
+          "default": null,
+          "summary": "Condition value to set, for example `Datatype.Vector2.new(100, 0)`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

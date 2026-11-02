@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/TextLabel/properties/TextLabel.OpenTypeFeaturesError",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextLabel.yaml",
+  "source_sha256": "2591bdc586ffd70b3792fa6705e26b5a64867446d9a155fed0c4b8e78d468991",
+  "member_sha256": "1d164cb6a5a0eef4e798541eeda3630864d05afb47825cb316c070c7ddce6b8d",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextLabel.OpenTypeFeaturesError",
+      "summary": "Read-only property that describes why the\n`Class.TextLabel.OpenTypeFeatures` string could not be applied.\n",
+      "description": "This read-only property reports the error, if any, encountered while\nparsing and applying the\n`Class.TextLabel.OpenTypeFeatures|OpenTypeFeatures` string. It defaults to\nan empty string, which indicates that the requested features were applied\nsuccessfully.\n\nWhen a feature can't be applied, this property is set to one of the\nfollowing messages:\n\n- `Failed to parse features.` when a feature string is malformed.\n- `Unsupported feature: <tag>` when a feature isn't part of the supported\n  set.\n- `Partial feature enabling not supported.` when the string uses the\n  bracketed range syntax.\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Text",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiLabel"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

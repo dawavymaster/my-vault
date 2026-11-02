@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/DraggerService/properties/DraggerService.DraggerMovementMode",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DraggerService.yaml",
+  "source_sha256": "9d4b43aac51e424ce3c4fb2b495782f14b2839d0b896d8d1bb261b27248a7238",
+  "member_sha256": "4678882d735091290c0913becdd9dc6daf02b62fcea0fee5b14644c4dafedcf8",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "DraggerService.DraggerMovementMode",
+      "summary": "Whether dragging moves objects geometrically or by respecting physical\nconstraints.\n",
+      "description": "Selects how draggers compute movement:\n`Enum.DraggerMovementMode.Geometric` applies transforms directly, while\n`Enum.DraggerMovementMode.Physical` respects physical constraints while\ndragging. Defaults to `Enum.DraggerMovementMode.Geometric`.\n",
+      "code_samples": [],
+      "type": "DraggerMovementMode",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

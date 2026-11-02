@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/TeleportService/events/TeleportService.LocalPlayerArrivedFromTeleport",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TeleportService.yaml",
+  "source_sha256": "fdacac99effcc96d2b524aa9a7773827b4bdc64caa3255dcfd380d004f44eb97",
+  "member_sha256": "1e3d0d5b886ba50c236b8897b83f5ec3373c2441bf3a14df15714fe896152d6a",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "TeleportService.LocalPlayerArrivedFromTeleport",
+      "summary": "Fires when the `Class.Players.LocalPlayer|LocalPlayer` enters the place\nfollowing a teleport.\n",
+      "description": "This function fires when the `Class.Players.LocalPlayer` enters the place\nfollowing a teleport. The `teleportData` and `customLoadingScreen` are\nprovided as arguments.\n\nWhen fetching _teleportData_ and the _customLoadingScreen_ you are advised\nto use `Class.TeleportService:GetLocalPlayerTeleportData()` and\n`Class.TeleportService:GetArrivingTeleportGui()` instead. This is because\nthese functions can be called immediately without having to wait for this\nevent to fire.\n\nThis event should be connected immediately in a `Class.LocalScript`\nparented to `Class.ReplicatedFirst`. Otherwise, when the connection is\nmade the event may have already fired.\n\n#### Loading Screen\n\nDuring a teleport, while the destination place is loading, the\n_customLoadingScreen_ is parented to the `Class.CoreGui`. Once the place\nhas loaded the `Class.ScreenGui|loading screen` is\n`Class.Instance.Parent|parented` to _nil_.\n\nIf you wish to preserve the _customLoadingScreen_ and perform your own\ntransitions, you will need to parent it to the local player's\n`Class.PlayerGui`. For example, using the following code inside a\n`Class.LocalScript` in `Class.ReplicatedFirst`:\n\n```lua\nlocal TeleportService = game:GetService(\"TeleportService\")\nlocal Players = game:GetService(\"Players\")\nlocal ReplicatedFirst = game:GetService(\"ReplicatedFirst\")\n\nTeleportService.LocalPlayerArrivedFromTeleport:Connect(function(customLoadingScreen, teleportData)\n\tlocal playerGui = Players.LocalPlayer:WaitForChild(\"PlayerGui\")\n\tReplicatedFirst:RemoveDefaultLoadingScreen()\n\n\tcustomLoadingScreen.Parent = playerGui\n\t-- animate screen here\n\twait(5)\n\t-- destroy screen\n\tcustomLoadingScreen:Destroy()\nend)\n```\n\nThe _customLoadingScreen_ will not be used if the destination place is in\na different game.\n\n#### Studio Limitation\n\nNote that this service does not work during playtesting in Roblox Studio;\nto test aspects of your experience using it, you must publish the\nexperience and play it in the Roblox application.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "loadingGui",
+          "type": "Instance",
+          "default": null,
+          "summary": "The _customLoadingScreen_ the `Class.Players.LocalPlayer|LocalPlayer`\narrived into the place with.\n"
+        },
+        {
+          "name": "dataTable",
+          "type": "Variant",
+          "default": null,
+          "summary": "The _teleportData_ the `Class.Players.LocalPlayer|LocalPlayer` arrived\ninto the place with.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Teleport"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

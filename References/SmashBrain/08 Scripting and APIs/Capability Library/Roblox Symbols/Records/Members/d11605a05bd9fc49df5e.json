@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/MaterialService/properties/MaterialService.IceName",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MaterialService.yaml",
+  "source_sha256": "d289690641bfa5b4bd06985f2dd3a8b9ef533bd45973b09c8b332698a43db9fe",
+  "member_sha256": "c6d593ae53e5d8b7ddf0b17592e2fe24dbec2b6de8908ffae28bd3b164e13e80",
+  "source_ordinals": [
+    18
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "MaterialService.IceName",
+      "summary": "Specify `Class.MaterialVariant` name to override built-in Ice.\n",
+      "description": "Specify `Class.MaterialVariant` name to override built-in Ice. The\nSpecified MaterialVariant must have `Class.MaterialVariant.BaseMaterial`\nset to Ice. This property is not scriptable; use\n`Class.MaterialService:GetBaseMaterialOverride()` and\n`Class.MaterialService:SetBaseMaterialOverride()` to access it from\nscripts.\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [
+        "NotScriptable"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "RobloxEngineSecurity",
+        "write": "RobloxEngineSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Material Overrides",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Material"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

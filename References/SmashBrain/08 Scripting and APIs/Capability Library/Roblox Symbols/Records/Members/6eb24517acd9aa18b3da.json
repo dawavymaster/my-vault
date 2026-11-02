@@ -1,0 +1,48 @@
+{
+  "symbol_id": "libraries/utf8/functions/utf8.codes",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/libraries/utf8.yaml",
+  "source_sha256": "11a244eabe27029423bc757e8e32ddb8e9e52d62181bc9abb914745a6f0a7ecd",
+  "member_sha256": "c140d66e1d66d4a69b846cafc5cde758e946d43a46ea98f27487fa6561fda1f7",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "utf8.codes",
+      "summary": "Returns an iterator function that iterates over all codepoints in a given\nstring.\n",
+      "description": "Returns an iterator function so that the construction:\n\n```lua\nlocal str = \"héllo\"\nfor position, codepoint in utf8.codes(str) do\n\tprint(position, codepoint)\nend\n```\n\nwill iterate over all codepoints in string `str`. It raises an error if it\nmeets any invalid byte sequence.\n",
+      "parameters": [
+        {
+          "name": "str",
+          "type": "string",
+          "default": null,
+          "summary": "The string to iterate over.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "function",
+          "summary": "The iterator function that, on each call, returns the byte position\nand codepoint of the next character.\n"
+        },
+        {
+          "type": "string",
+          "summary": "The input string (passed as the invariant state to the iterator).\n"
+        },
+        {
+          "type": "int",
+          "summary": "The initial control value (`0`) for the iterator.\n"
+        }
+      ],
+      "tags": [],
+      "code_samples": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "library",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/UIDragDetector/methods/UIDragDetector:GetReferenceRotation",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UIDragDetector.yaml",
+  "source_sha256": "63e9ff0dff42c110460a744693e3a765a2956315b8516c0a27a701b90ea8ffa1",
+  "member_sha256": "4391f3828192540a338e5ac6c646badf38ee3c4e5eba9939013845dccad05b85",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "UIDragDetector:GetReferenceRotation",
+      "summary": "Returns the reference rotation of the current drag's reference element.\n",
+      "description": "When no `Class.UIDragDetector.ReferenceUIInstance|ReferenceUIInstance` is\nset, this function returns the rotation of the dragged object's immediate\nparent `Class.GuiObject` (if one exists), or else the rotation of the\ndragged object.\n\nWhen a `Class.UIDragDetector.ReferenceUIInstance|ReferenceUIInstance` is\nset, this function returns the rotation of that reference instance.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "float",
+          "summary": "Rotation of the current drag's reference element.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "UIComponent"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

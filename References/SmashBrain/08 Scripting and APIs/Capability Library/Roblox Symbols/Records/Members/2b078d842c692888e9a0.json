@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/StarterPlayer/properties/StarterPlayer.LoadCharacterAppearance",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/StarterPlayer.yaml",
+  "source_sha256": "cf10175de35b815f3db69b18618dadc40e24d5ee8c4c7880dc7d6d06c043273a",
+  "member_sha256": "4dd73b7d05f36979cae0cf410beb89c2ff83b1994f8ce7c85cf1da548d7994e3",
+  "source_ordinals": [
+    22
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "StarterPlayer.LoadCharacterAppearance",
+      "summary": "Whether or not the appearance of a player's character should be loaded.\n",
+      "description": "This property sets whether or not the appearance of a player's character\nshould be loaded.\n\nSetting this to `false` results in the player having no clothes (including\nhats), body colors, body packages or anything else related to the\nappearance of the player's avatar. By default, this property is set to\n`true`.\n\nSetting this to `true` results in the player loading the appearance\ncorresponding to the player's `Class.Player.CharacterAppearanceId`.\n\nIf `Class.Player:LoadCharacterWithHumanoidDescriptionAsync()` is used, it\ncan be advantageous to set `Class.StarterPlayer.LoadCharacterAppearance`\nto false as the player's avatar is not required as all asset IDs to equip\non the character will come from the passed in `Class.HumanoidDescription`.\n",
+      "code_samples": [
+        "disabling-a-player-s-appearance"
+      ],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Character",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

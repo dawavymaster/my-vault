@@ -1,0 +1,43 @@
+{
+  "symbol_id": "classes/VideoFrame/events/VideoFrame.Ended",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VideoFrame.yaml",
+  "source_sha256": "0a1984d9b1148bddea21705f52789d59eeadbc381d9bb29b2f1b4486bd751c67",
+  "member_sha256": "ed5752871a5224e60675ea0572d791d700d2ba2e353db191a0be38148aff7608",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "VideoFrame.Ended",
+      "summary": "Fires when the `Class.VideoFrame.Video` has completed playback and\nstopped.\n",
+      "description": "This event fires when the `Class.VideoFrame.Video` has completed playback\nand stopped.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "video",
+          "type": "string",
+          "default": null,
+          "summary": "The content ID of the paused that ended.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Audio",
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,63 @@
+{
+  "symbol_id": "classes/ContentProvider/methods/ContentProvider:PreloadAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ContentProvider.yaml",
+  "source_sha256": "e01c5c828f597c51ab6053589abf6668ea3e43f455770793297e3ea44740bf25",
+  "member_sha256": "6ff3e0e31c8bc0e617473ea21b33c7dc43d621c634c02a3c850a4028b2102d6b",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ContentProvider:PreloadAsync",
+      "summary": "Yields until all of the assets associated with the given\n`Class.Instance|Instances` have loaded.\n",
+      "description": "Yields until all of the assets associated with the given\n`Class.Instance|Instances` have loaded. This can be used to pause a script\nand not use content until it is certain that the content has been loaded\ninto the experience.\n\nWhen called, the engine identifies links to content for each item in the\nlist. For any of the `Class.Instance|Instances` which have properties that\ndefine links to content, such as a `Class.Decal|Decal` or a\n`Class.Sound|Sound`, the engine attempts to load these assets from Roblox.\nFor each requested asset, the callback function runs, indicating the\nasset's final `Enum.AssetFetchStatus`.\n\nIf any of the assets fail to load, an error message appears in the output.\nThe method itself will not error and it will continue executing until it\nhas processed each requested instance.\n\n##### Limitations\n\n`Class.SurfaceAppearance` and `Class.MaterialVariant` are not supported by\n`Class.ContentProvider:PreloadAsync()|PreloadAsync()` because these\nobjects rely on processed texture pack assets rather than directly loading\nindividual textures. Calling it on a `Class.SurfaceAppearance` instance\nwill not do anything, but the associated textures will still be streamed\nin during runtime.\n\nIf PreloadAsync is called on `Class.Instance|Instances` that are not\ncurrently visible, such as a `Class.Decal` or an `Class.ImageLabel`, the\nEngine will download and store textures used by those Instances in its\ndisk cache. Because the `Class.Instance|Instances` are not visible in\nthese cases, the Engine may reduce memory consumption by unloading the\ntextures after preloading them.\n",
+      "code_samples": [
+        "ContentProvider-PreloadAsync1"
+      ],
+      "parameters": [
+        {
+          "name": "contentIdList",
+          "type": "Array",
+          "default": null,
+          "summary": "An array of instances to load.\n"
+        },
+        {
+          "name": "callbackFunction",
+          "type": "Function",
+          "default": "nil",
+          "summary": "The function called when each asset request completes. Returns the\n`Datatype.Content|content` string and the asset's final\n`Enum.AssetFetchStatus`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AssetManagement"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Beam/properties/Beam.Transparency",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Beam.yaml",
+  "source_sha256": "03ce2fcd3a4333a6cc0163551f9cfed3b4a4b51d66721d88c79e3416ce066296",
+  "member_sha256": "55a4ff9a92aa962618d1f516a0a162ecc0e0799aa797306f95db579cb6a7297b",
+  "source_ordinals": [
+    17
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Beam.Transparency",
+      "summary": "Determines the transparency of the beam across its segments.\n",
+      "description": "Determines the transparency of the beam across its segments. This property\nis a `Datatype.NumberSequence`, allowing the transparency to be configured\nto vary across the length of the beam.\n\nConsider the following `Datatype.NumberSequence` which, when applied to a\nbeam, would yield the pictured result.\n\n```lua\nlocal numberSequence = NumberSequence.new({\n\t\tNumberSequenceKeypoint.new(0, 0), -- Opaque\n\t\tNumberSequenceKeypoint.new(0.5, 1), -- Transparent\n\t\tNumberSequenceKeypoint.new(1, 0), -- Opaque\n\t}\n)\n```\n\n<img src=\"/assets/lighting-and-effects/beam/Transparency-Applied.png\" width=\"800\" />\n\nNote that the beam's transparency also depends on the number of\n`Class.Beam.Segments|Segments`. Each segment of the beam can only show a\ntransition between two transparencies. Therefore a beam will need to have\nat least `n-1` segments in order to display correctly, where `n` is the\nnumber of `Datatype.NumberSequenceKeypoint|NumberSequenceKeypoints` in the\n`Datatype.NumberSequence`.\n",
+      "code_samples": [],
+      "type": "NumberSequence",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

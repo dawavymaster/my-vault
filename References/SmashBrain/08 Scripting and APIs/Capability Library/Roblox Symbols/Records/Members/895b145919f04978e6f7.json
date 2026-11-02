@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/TorsionSpringConstraint/properties/TorsionSpringConstraint.LimitsEnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TorsionSpringConstraint.yaml",
+  "source_sha256": "b6c5f64d531e64e7452942b99afbb2be72a689cb0cb2b2434d08d9401ede55d7",
+  "member_sha256": "1590a18ed34c8f4adc17ec7abd720ca110859b3d62422c3f7f3d2517d5632d3a",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TorsionSpringConstraint.LimitsEnabled",
+      "summary": "Limits the relative angular motion of the secondary axes of attachments\nthrough a cone constraint.\n",
+      "description": "This property, when enabled, limits the relative angular motion of the\nsecondary axes of attachments through a cone constraint. The default value\nis false.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Spring",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/Logger/properties/Logger.FullPath",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Logger.yaml",
+  "source_sha256": "5d56135ad1324decf146e35b649168687fa893eba79b8339169486fd4d1beffb",
+  "member_sha256": "6368f3c7f3a4bb06f5a80ef1fd56ed85416153be34518a84ee59dcd3896a723f",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Logger.FullPath",
+      "summary": "The dot-joined path of this logger from the root logger.\n",
+      "description": "The full path of this logger, formed by joining the `Class.Logger.Name` of\neach logger from the root down to this one with `.` separators. For a\ntop-level logger the full path equals its name. Messages logged through\nthis logger are tagged with this full path in\n`Class.LogService:GetLogHistory()`.\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": [
+        "Logging"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

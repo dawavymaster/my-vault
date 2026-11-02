@@ -1,0 +1,42 @@
+{
+  "symbol_id": "globals/Luau globals/functions/tostring",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/globals/LuaGlobals.yaml",
+  "source_sha256": "8466a6059c989d8ebdbcfdfc15ee7737b53372af338866b7546f656f86e426ea",
+  "member_sha256": "836e8b88a1f2ac5c782fe1e7a0195585423fc88f01d89bfaa64e9e8917378a8f",
+  "source_ordinals": [
+    22
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "tostring",
+      "summary": "Returns the provided value converted to a string, or `nil` if impossible.\n",
+      "description": "Receives an argument of any type and converts it to a string in a\nreasonable format. For complete control of how numbers are converted, use\nstring.format. If the metatable of `e` has a `__tostring` metamethod, then\nit will be called with `e` as the only argument and will return the\nresult.\n",
+      "parameters": [
+        {
+          "name": "e",
+          "type": "Variant",
+          "default": null,
+          "summary": "The object to be converted into a string.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "string",
+          "summary": "A string representation of `e`, using the `__tostring` metamethod if\navailable.\n"
+        }
+      ],
+      "tags": [],
+      "code_samples": [
+        "LuaGlobals-tostring"
+      ],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "global",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

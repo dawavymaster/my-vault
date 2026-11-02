@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/CaptureService/events/CaptureService.CaptureEnded",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/CaptureService.yaml",
+  "source_sha256": "2de3ede844dee58542f0bb79049f4a3d815f21f9c771f8d9bffd70424de02461",
+  "member_sha256": "ed08b4fdcdc379f5036bdcd73903f2d347c57e2863473fe14d8246cfbdb14f93",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "CaptureService.CaptureEnded",
+      "summary": "Fires after a capture finishes.\n",
+      "description": "This event fires after a new capture completes. It can be used to restore\nany changes made when the `Class.CaptureService.CaptureBegan|CaptureBegan`\nevent fired.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "captureType",
+          "type": "CaptureType",
+          "default": null,
+          "summary": "An `Enum.CaptureType` indicating whether the capture was a screenshot\nor video.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Capture"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

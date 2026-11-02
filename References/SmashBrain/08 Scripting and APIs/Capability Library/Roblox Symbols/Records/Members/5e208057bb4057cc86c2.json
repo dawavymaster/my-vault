@@ -1,0 +1,46 @@
+{
+  "symbol_id": "libraries/math/functions/math.log",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/libraries/math.yaml",
+  "source_sha256": "c572ebb5479b204829bdbad0f3eb17f28c74ab0a8e47589fd8f22f52720dc9fb",
+  "member_sha256": "68fee359e455677f3f79c9567f2c1196242339177d68061e2a3207131a291565",
+  "source_ordinals": [
+    19
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "math.log",
+      "summary": "Returns the logarithm of `x` using the given base.\n",
+      "description": "Returns the logarithm of `x` using the given base, or the mathematical\nconstant `e` if no base is provided (natural logarithm).\n",
+      "parameters": [
+        {
+          "name": "x",
+          "type": "number",
+          "default": null,
+          "summary": "The number to compute the logarithm of.\n"
+        },
+        {
+          "name": "base",
+          "type": "number",
+          "default": 2.7182818,
+          "summary": "The base of the logarithm, the constant `e` by default.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "number",
+          "summary": "The logarithm of `x` in the given base.\n"
+        }
+      ],
+      "tags": [],
+      "code_samples": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "library",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

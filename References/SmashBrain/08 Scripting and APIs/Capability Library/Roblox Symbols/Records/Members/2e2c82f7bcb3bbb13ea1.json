@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/AudioPitchShifter/properties/AudioPitchShifter.WindowSize",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioPitchShifter.yaml",
+  "source_sha256": "6e55979171264dd2b1cc9f84b29f0a2b4c0febc5fa5d0b543565df22b8dea47f",
+  "member_sha256": "1702da4cbddf43e39333039d62347c08b2dfe5804f77a12c5c3f56d900238440",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AudioPitchShifter.WindowSize",
+      "summary": "Controls how much audio will be buffered and shifted at once.\n",
+      "description": "Controls how much audio will be buffered and shifted at once. Larger\nwindows result in higher-quality pitch shifting, but introduce more\nlatency.\n",
+      "code_samples": [],
+      "type": "AudioWindowSize",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Decal/properties/Decal.LocalTransparencyModifier",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Decal.yaml",
+  "source_sha256": "5a931ba7e9613256f6422df3e36e6de5643f7a13ac3312fa6a70a84b32c0f3aa",
+  "member_sha256": "3679cd1a909862f024829e0df64c66c2b9547e823a146b4227374e20e20b4ead",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Decal.LocalTransparencyModifier",
+      "summary": "Acts as a multiplier for the decal's\n`Class.Decal.Transparency|Transparency` property. The effects are only\nvisible to the local player.\n",
+      "description": "Acts as a multiplier for the decal's\n`Class.Decal.Transparency|Transparency` property. The effect is only\nvisible to the `Class.Players.LocalPlayer|LocalPlayer` and will not\nreplicate to the server.\n\nWhen this property is set to `1`, the `Class.Decal` will be completely\ninvisible regardless of its original transparency. When it is set to `0`,\nthe decal's rendered transparency will match the\n`Class.Decal.Transparency|Transparency` value.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [
+        "Hidden",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "FaceInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

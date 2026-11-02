@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/AudioPitchShifter/methods/AudioPitchShifter:GetInputPins",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioPitchShifter.yaml",
+  "source_sha256": "6e55979171264dd2b1cc9f84b29f0a2b4c0febc5fa5d0b543565df22b8dea47f",
+  "member_sha256": "7f451ef732b920f3e76fdacabf482be51f6af22cd0451a75fd24aabd1cf40d67",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AudioPitchShifter:GetInputPins",
+      "summary": "Gets the list of pins that `Class.Wire` can use in `Class.Wire.TargetName`\nto connect to this instance via its `Class.Wire.TargetInstance` property.\n",
+      "description": "Gets the list of pins that `Class.Wire` can use in `Class.Wire.TargetName`\nto connect to this instance via its `Class.Wire.TargetInstance` property.\n\nFor `Class.AudioPitchShifter`, this is `Input` only.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "An array of strings representing valid pin names.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

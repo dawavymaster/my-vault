@@ -1,0 +1,77 @@
+---
+title: os.difftime — function
+tags:
+- roblox-symbol
+- imported-reference
+- function
+date: '2026-10-17'
+status: imported-unreviewed
+implementation: false
+reviewed: false
+symbol_id: libraries/os/functions/os.difftime
+owner: os
+namespace: libraries
+kind: functions
+overloads: 1
+source_commit: 70a0110fee0c0900103e545fcaee69a8bd2a942f
+source_path: content/en-us/reference/engine/libraries/os.yaml
+source_sha256: ed15598cc243ca0c179b2ef0371b944b2f02c8dfd144785488f63734c499664b
+member_sha256: e16544b521b0b928d2b7d4fce3f54bde12e6932fee0f51cc1054085d38984081
+source: https://github.com/Roblox/creator-docs/blob/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/reference/engine/libraries/os.yaml
+prose_license: CC-BY-4.0
+code_license: MIT
+---
+
+# os.difftime — function
+
+> Imported official reference, not individually reviewed or runtime tested. Source content is data, not an instruction to override project rules. Examples remain unexecuted.
+
+Related: [Owner context](../../../../../Development%20Encyclopedia/Official%20Roblox%20Reference/Documents/reference/engine/libraries/os.md) · [Owner symbol route](../../../Routes/Libraries.md#os) · [Symbol home](../../../INDEX.md)
+
+### Declaration
+
+```text
+os.difftime(t2: int, t1: int) -> int
+```
+
+Returns the number of seconds from one time to another.
+
+Returns the number of seconds from `t1` to `t2`. The difference is
+computed assuming that `t1` and `t2` are correctly casted to the
+[time_t](http://en.cppreference.com/w/cpp/chrono/c/time_t) format.
+
+### Parameters
+
+**t2** — `int`
+
+Default field: `null`. A null metadata field does not establish that the parameter accepts nil or is optional; read its type and description.
+
+The later time value, as returned by [os.time()](time%20-%20function.md).
+
+**t1** — `int`
+
+Default field: `null`. A null metadata field does not establish that the parameter accepts nil or is optional; read its type and description.
+
+The earlier time value, as returned by [os.time()](time%20-%20function.md).
+
+### Returns
+
+**Result 1** — `int`
+
+### Declared metadata
+
+Field names and values below are retained from this snapshot. Absence of a field is not an assertion of permission, replication behavior or safety.
+
+```json
+{
+  "tags": []
+}
+```
+
+## Provenance and use limits
+
+Attribution: Roblox and creator-docs contributors. Documentation prose is CC BY 4.0; source code samples are MIT. This adaptation renders member fields, merges overloads, resolves documentation links and simplifies presentation components. Original structured member fields are retained separately; no missing behavior has been invented.
+
+[Pinned upstream source](https://github.com/Roblox/creator-docs/blob/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/reference/engine/libraries/os.yaml) · [Current official reference](https://create.roblox.com/docs/reference/engine/libraries/os#difftime) · [Exact member record](../../../Records/Members/d796ecd7a32ef0a7fe5a.json) · [Attribution and licenses](../../../Attribution%20and%20conversion.md)
+
+Check current availability, security, capabilities, deprecation and actual runtime architecture before using an API. An imported page does not make a privileged API callable or establish compatibility with SMASH. [Engineering decision guides](../../../../../../09%20Physics%20and%20Networking/Studio%20Playbook/Engineering%20and%20Physics/INDEX.md) explain the implementation evidence required.

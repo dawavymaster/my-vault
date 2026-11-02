@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/AudioListener/properties/AudioListener.AcousticSimulationEnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioListener.yaml",
+  "source_sha256": "32f3d8c20916c9f91c2487c3b677d95240282c59f7aeaa961c99fba0791ac538",
+  "member_sha256": "f1567436159f1f92ac4179af29bdef1f384dd669d53b63e99ff04622265c90ea",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AudioListener.AcousticSimulationEnabled",
+      "summary": "Determines whether acoustic simulation should be used for this\n`Class.AudioListener`.\n",
+      "description": "Determines whether sound being heard by this `Class.AudioListener` shoud\nautomatically implement features of acoustic simulation, such as occlusion\n(being muffled through walls), diffraction (bending around corners), and\nreverberation (echoing off of walls), when being sourced from an\n`Class.AudioEmitter|AudioEmitter`. Note that the `Class.AudioEmitter` also\nneeds its\n`Class.AudioEmitter.AcousticSimulationEnabled|AcousticSimulationEnabled`\nproperty set to `true` for the effects to occur.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Simulation",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

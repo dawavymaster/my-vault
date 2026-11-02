@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/EditableMesh/methods/EditableMesh:GetVerticesWithNormal",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/EditableMesh.yaml",
+  "source_sha256": "651ee351f71685090ff2cd1583c46a71bf7e7dc20bef423a7b9e349ff05b5576",
+  "member_sha256": "cd5d273c256c49b18f5c7dde6496eb70bd700a0d8fade8aa4d4e579c2c6d3fd8",
+  "source_ordinals": [
+    64
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "EditableMesh:GetVerticesWithNormal",
+      "summary": "Returns an array of vertex IDs that use the given normal ID.\n",
+      "description": "Returns an array of vertex IDs that use the given normal ID. Use together\nwith `Class.EditableMesh:GetFacesWithNormal()|GetFacesWithNormal()` to\nobtain all face/vertex pairs.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "normalId",
+          "type": "int64",
+          "default": null,
+          "summary": "Normal ID to find vertices for.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "List of vertex IDs that use the provided normal ID.\n"
+        }
+      ],
+      "tags": [
+        "CustomLuaState"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": [
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

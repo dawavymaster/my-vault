@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/InputContext/properties/InputContext.Sink",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/InputContext.yaml",
+  "source_sha256": "434bcf195efe71e1e53115d865e1eaaa40766258a80683cb5f968b9d70a02306",
+  "member_sha256": "6b75f23f5efdbdef24f8520c0f7a2256d2272483cd68a712aed72d1d5b444f44",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "InputContext.Sink",
+      "summary": "Determines whether input bindings of lower priority will be processed.\n",
+      "description": "When `Sink` is set to `true`, inputs will not be processed for connected\n`Class.InputAction` bindings within contexts of lower\n`Class.InputContext.Priority|Priority`. Contexts with the same priority\nwill receive the input.\n\nFor example, if multiple contexts contain an `Class.InputAction` with a\nbinding to `Enum.KeyCode.E` and a higher priority context has `Sink` set\nto `true`, the lower priority contexts will not receive the input signal\nfor `Enum.KeyCode.E` and will fire no events for it.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

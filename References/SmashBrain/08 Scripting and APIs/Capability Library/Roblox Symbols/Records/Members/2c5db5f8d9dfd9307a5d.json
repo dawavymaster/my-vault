@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ScreenGui/properties/ScreenGui.SafeAreaCompatibility",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ScreenGui.yaml",
+  "source_sha256": "279147c10ee8dd6ecd533ff224844307b71e1999f79910d12fddde14535b985f",
+  "member_sha256": "f2e1a72a5a6eaa788fc945de3d03c695bda3797dd2754ce93962cec7d222b38f",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ScreenGui.SafeAreaCompatibility",
+      "summary": "Specifies whether automatic UI compatibility transformations are applied\nto descendant \"fullscreen\" `Class.GuiObject|GuiObjects` on displays with\nscreen cutouts.\n",
+      "description": "This property specifies whether automatic UI compatibility transformations\nare applied to descendant \"fullscreen\" `Class.GuiObject|GuiObjects` of the\n`Class.ScreenGui` on displays with screen cutouts. Eligibility occurs if\nthe total area of the descendant `Class.GuiObject` (including any applied\nborder or `Class.UIStroke`) covers the device's safe area both\nhorizontally and vertically. See the `Enum.SafeAreaCompatibility` enum\nreference for details.\n\nThe default value is `Enum.SafeAreaCompatibility|FullscreenExtension` in\norder to automatically improve the appearance of UI that was authored for\nscreens without any cutouts. However, it's recommended that you avoid\nfullscreen extensions for new work; instead, use the\n`Class.ScreenGui.ScreenInsets|ScreenInsets` property to specify which\ninsets should be respected for different `Class.ScreenGui` containers.\n\nNote that descendant UI objects will continue to be clipped by the\ndevice's safe area if\n`Class.ScreenGui.ClipToDeviceSafeArea|ClipToDeviceSafeArea` is set to\n`true`.\n",
+      "code_samples": [],
+      "type": "SafeAreaCompatibility",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "LayerCollector"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,3 @@
+local RewardManager = {}
+
+return RewardManager

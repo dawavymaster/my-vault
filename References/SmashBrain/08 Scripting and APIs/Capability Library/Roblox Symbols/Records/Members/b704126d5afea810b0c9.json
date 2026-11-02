@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/PluginToolbarButton/methods/PluginToolbarButton:SetActive",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PluginToolbarButton.yaml",
+  "source_sha256": "8b7c6a9c8ea90ffae36eef550289bb4be0f36ec3038af85d87e86d7e0d868456",
+  "member_sha256": "385df073e73ce61862064f4d36990f844b399e134a4d1265c8d34817a8ef2d7c",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "PluginToolbarButton:SetActive",
+      "summary": "Sets the state of the plugin button.\n",
+      "description": "This method can be used to manually set the active state of the plugin\nbutton.\n\nWhen the `Class.PluginToolbarButton.Enabled|Enabled` property is toggled\nback on, the button will either revert to the last state set by this\nmethod or default to inactive if this method hasn't been used previously.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "active",
+          "type": "boolean",
+          "default": null,
+          "summary": "Whether to set the button to its active, pressed state (`true`) or its\ninactive state (`false`).\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

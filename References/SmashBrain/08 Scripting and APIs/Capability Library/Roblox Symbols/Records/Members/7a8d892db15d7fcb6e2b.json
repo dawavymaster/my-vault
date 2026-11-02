@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/TextButton/properties/TextButton.OpenTypeFeatures",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextButton.yaml",
+  "source_sha256": "78a835bd47cfc8726c7152d603bec802a1ad1621b295647917c3a221a1088328",
+  "member_sha256": "ce7c348c5c9951e5e8827f708bf96319cf66fbdc88cd44d694b772656d405b82",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextButton.OpenTypeFeatures",
+      "summary": "Applies OpenType font features, such as stylistic sets, to the text\nrendered by the `Class.TextButton`.\n",
+      "description": "A comma-separated list of\n[OpenType](https://learn.microsoft.com/typography/opentype/spec/featuretags)\nfeature tags applied to text rendered by the `Class.TextButton` (for\nexample, `zero` for slashed zeros). Whitespace around each tag is ignored.\nDefaults to an empty string, which applies no additional features.\n\nOnly a supported subset of tags is applied. If a tag can't be parsed,\nisn't supported, or uses unsupported partial enabling with brackets, all\ntags are discarded.\n`Class.TextButton.OpenTypeFeaturesError|OpenTypeFeaturesError`.\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Text",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiButton"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

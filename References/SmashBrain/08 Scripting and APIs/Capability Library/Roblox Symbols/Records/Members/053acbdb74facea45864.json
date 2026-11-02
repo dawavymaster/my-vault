@@ -1,0 +1,52 @@
+{
+  "symbol_id": "classes/UniqueIdLookupService/methods/UniqueIdLookupService:GetOrCreateUniqueIdRemoteCommand",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UniqueIdLookupService.yaml",
+  "source_sha256": "30e7f04ff1955807470235e622d1cbcd4b457b0353a1bdab9c63378048b9e4bd",
+  "member_sha256": "452467b9eeeaa35b1b9fd1f39c906c1a43a0c0e8c08f1ed479e9cbf63bbb9ded",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "UniqueIdLookupService:GetOrCreateUniqueIdRemoteCommand",
+      "summary": "Returns the RFC-4122 string form of the instance's\n`Class.Instance.UniqueId|UniqueId`, creating one if the instance does not\nalready have it.\n",
+      "description": "Returns the RFC-4122 string representation of the given `Class.Instance`'s\n`Class.Instance.UniqueId|UniqueId`. If the instance does not yet have one,\na `Class.Instance.UniqueId|UniqueId` is generated for it (and for any\ndescendants that lack one) before the string is returned.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "instance",
+          "type": "Instance",
+          "default": null,
+          "summary": "The instance whose `Class.Instance.UniqueId|UniqueId` to read or\ncreate.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "string",
+          "summary": "The instance's `Class.Instance.UniqueId|UniqueId` as an RFC-4122\nstring.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Unknown"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

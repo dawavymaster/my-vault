@@ -1,0 +1,43 @@
+{
+  "symbol_id": "classes/ScriptDocument/methods/ScriptDocument:GetSelection",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ScriptDocument.yaml",
+  "source_sha256": "e2348a62542209186365286c08383c14d724063432e78f6bd9b78922e2a8940b",
+  "member_sha256": "c1f53756d377bae40116671aedc3294fa56f793d55b6b5a1494f17c6b3365ef1",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ScriptDocument:GetSelection",
+      "summary": "Returns the last known selection of the Script Editor in the format:\n`CursorLine, CursorChar, AnchorLine, AnchorChar`. If the Script Editor has\nno selection, `CursorLine == AnchorLine` and `CursorChar == AnchorChar`.\n",
+      "description": "Returns the last known selection of the Script Editor in the format:\n`CursorLine, CursorChar, AnchorLine, AnchorChar`. If the Script Editor has\nno selection, `CursorLine == AnchorLine` and `CursorChar == AnchorChar`.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "CursorLine, CursorChar, AnchorLine, AnchorChar.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

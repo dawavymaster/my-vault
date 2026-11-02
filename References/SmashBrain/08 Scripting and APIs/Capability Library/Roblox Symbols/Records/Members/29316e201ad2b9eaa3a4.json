@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/Camera/properties/Camera.VRTiltAndRollEnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Camera.yaml",
+  "source_sha256": "2a0c038e5cb21dbc34610adc5be64bbe604e8222a83edf2cc2b2b08c779c0ee6",
+  "member_sha256": "92e430d54747ae5b5453bf6b7c3e738527e08d90e93e5b02239ee2cb5dc11f1a",
+  "source_ordinals": [
+    14
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Camera.VRTiltAndRollEnabled",
+      "summary": "Toggles whether to apply tilt and roll from the\n`Class.Camera.CFrame|CFrame` property while the player is using a VR\ndevice.\n",
+      "description": "This property toggles whether to apply tilt and roll from the\n`Class.Camera.CFrame|CFrame` property while the player is using a VR\ndevice.\n\nTo prevent motion sickness, the horizon should remain level. Tilting and\nrolling the player's view while using a VR device can cause a disconnect\nbetween the player's physical space and the virtual space they are\nviewing. Changing the apparent downwards direction can cause players to\nlose balance or experience dizziness.\n\nFor these reasons, it is generally advisable to leave this property\ndisabled, unless you have extensively tested your experience for these\neffects. Even with tilt and roll enabled, you may want to ensure the\nplayer always has a stable reference frame, such as the interior of a\nvehicle or a floor that can help the player ground themselves in their\nphysical space.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

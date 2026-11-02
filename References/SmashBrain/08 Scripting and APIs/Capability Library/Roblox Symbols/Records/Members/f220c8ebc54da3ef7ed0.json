@@ -1,0 +1,58 @@
+{
+  "symbol_id": "classes/SoundService/methods/SoundService:SetListener",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SoundService.yaml",
+  "source_sha256": "74139a1816b5901b0b2482b67e809a08c60563e474d579a6a4c6116f1d586355",
+  "member_sha256": "9e2c9de68b6d3d9356acd6f9bb3e87a27324b127dbc5c0a3a45dbcf5534cbfa3",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "SoundService:SetListener",
+      "summary": "Sets the listener used by `Class.Sound|Sounds`.\n",
+      "description": "Sets the listener type for any `Class.Sound|Sounds` in the experience,\nwhich defines the point from which `Class.Sound` audio in the experience\nis heard by the player. For `Class.Sound|Sounds` parented to a\n`Class.BasePart` or `Class.Attachment`, the listener influences the volume\nand left/right balance of a playing sound. By default, this listener is\nset to `Class.Workspace.CurrentCamera`.\n\nNote that this does not affect the listener location when using the\nadvanced audio system. See `Class.AudioListener` for a way to set the\nlistener location in that system.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "listenerType",
+          "type": "ListenerType",
+          "default": null,
+          "summary": "The `Enum.ListenerType` of the listener.\n"
+        },
+        {
+          "name": "listener",
+          "type": "Tuple",
+          "default": null,
+          "summary": "Dependent on the `Enum.ListenerType`. Use a `Class.BasePart` for\n`Enum.ListenerType.ObjectPosition` or\n`Enum.ListenerType.ObjectCFrame`, a `Datatype.CFrame` for\n`Enum.ListenerType.CFrame`, or `nil` for `Enum.ListenerType.Camera`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

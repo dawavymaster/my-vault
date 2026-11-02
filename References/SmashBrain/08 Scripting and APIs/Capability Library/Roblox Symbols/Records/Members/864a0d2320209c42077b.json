@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Dialog/properties/Dialog.TriggerOffset",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Dialog.yaml",
+  "source_sha256": "c1cd6f1cfc12613c802d3b6948a0bb4ccb57be061408efb1423ba9a69b201173",
+  "member_sha256": "572d720d925df975647a193f164110aa4c42d758e49d1d8fa088ac5a28d1eacc",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Dialog.TriggerOffset",
+      "summary": "Sets the offset of the dialog relative to the dialog's parent.\n",
+      "description": "A `Datatype.Vector3` offset in studs that shifts the position of the\ndialog's speech bubble indicator relative to the Dialog's parent\n`Class.BasePart`. Use this to position the indicator above or beside the\nNPC rather than at the part's center. This property participates in model\nscaling.\n\nDefault is (0, 0, 0).\n",
+      "code_samples": [],
+      "type": "Vector3",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

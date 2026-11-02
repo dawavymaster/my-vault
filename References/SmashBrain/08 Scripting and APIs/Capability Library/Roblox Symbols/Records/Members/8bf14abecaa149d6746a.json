@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/SocialService/methods/SocialService:PromptRsvpToEventAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SocialService.yaml",
+  "source_sha256": "574cd9b785d9d91e8688c0b7828cefe24475dc74083c43147d5b81b8284554a6",
+  "member_sha256": "c709e47d7c17b10d33b9bd3dca223577db1ae67da4241a9f272872c4cc14b2f9",
+  "source_ordinals": [
+    13
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "SocialService:PromptRsvpToEventAsync",
+      "summary": "Prompts the local `Class.Player` with a prompt to change their RSVP status\nto the given event.\n",
+      "description": "`PromptRsvpToEventAsync()` displays a prompt to the local player through\nwhich they may change their RSVP status to the given event.\n\nEvents must be in the current experience and must not have already\nstarted. If the event has already started, this method will return an\nerror.\n\nNote that you can use\n`Class.SocialService:GetEventRsvpStatusAsync()|GetEventRsvpStatusAsync()`\nto check the player's current RSVP status before calling this method.\n",
+      "code_samples": [
+        "SocialService-PromptRsvpToEventAsync"
+      ],
+      "parameters": [
+        {
+          "name": "eventId",
+          "type": "string",
+          "default": null,
+          "summary": "The event ID of the event to prompt the player to change their RSVP\nstatus for. This must be a valid event ID that exists in the current\nexperience, represented as a string (not a number).\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "RsvpStatus",
+          "summary": "Returns a `Enum.RsvpStatus` indicating the player's new RSVP status\nafter the prompt is closed. If the player closes the prompt without\nchanging their RSVP status, this will return `Enum.RsvpStatus.None` or\ntheir old `Enum.RsvpStatus` if they had already selected a status.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Social"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

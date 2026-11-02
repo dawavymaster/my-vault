@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/Chat/properties/Chat.BubbleChatEnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Chat.yaml",
+  "source_sha256": "70b615fb1893329c848d77a859dd7c597e713ec9df67fc335f9fd28c81ef72b9",
+  "member_sha256": "a537f31f367a8322fdc2d22ba84746eb9bacc9488ebc4958db05a80240f1d275",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Chat.BubbleChatEnabled",
+      "summary": "Determines whether player's chat messages will appear above their in-game\navatar.\n",
+      "description": "If true, entering a message in the chat will result in a chat bubble\npopping up above the player's `Class.Player.Character`. This behavior can\neither be enabled by directly ticking this checkbox in Studio, or by using\na `Class.LocalScript`:\n\n```lua\nlocal ChatService = game:GetService(\"Chat\")\nChatService.BubbleChatEnabled = true\n```\n\nThis must be done on the client, toggling this value in a server-side\n`Class.Script` will have no effect.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "This class is deprecated. Use `Class.TextChatService` instead.\n",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ImageLabel/properties/ImageLabel.ImageRectSize",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ImageLabel.yaml",
+  "source_sha256": "c6d304503c990788624a92f8a2f389e2133a1b573748bbb8fa4a894aa43f33c5",
+  "member_sha256": "792ae263e4357cd3e7a02bfbfd6fa291038bfcac6b77b84a09ad5cf089ea6397",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ImageLabel.ImageRectSize",
+      "summary": "Determines the size in pixels of the sub-area of an image to be displayed.\n",
+      "description": "Allows the partial display of an image in conjunction with\n`Class.ImageLabel.ImageRectOffset|ImageRectOffset`. This property\ndetermines the pixel size of the image area to be displayed. If either\ndimension is set to `0`, the entire image is displayed instead.\n",
+      "code_samples": [],
+      "type": "Vector2",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Image",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiLabel"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

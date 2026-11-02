@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/VRService/properties/VRService.ThirdPersonFollowCamEnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VRService.yaml",
+  "source_sha256": "07629e92ba587e91f84d7d6aa6852bbd6077dc7d819c42ed5fd30ea1c396e948",
+  "member_sha256": "864390b2ac7e528cc7697f258537af510518dd88f2cd299b0334e30cac076413",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "VRService.ThirdPersonFollowCamEnabled",
+      "summary": "Indicates whether the third-person follow camera is enabled for the VR\nuser.\n",
+      "description": "Read-only. Indicates whether the third-person follow camera is enabled for\nthe VR user. Its value mirrors the user's VR comfort setting and updates\nautomatically whenever the user changes that setting, firing a changed\nsignal so that scripts can respond. It cannot be set from a script.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

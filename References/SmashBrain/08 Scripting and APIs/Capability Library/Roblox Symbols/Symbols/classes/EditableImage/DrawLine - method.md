@@ -1,0 +1,116 @@
+---
+title: EditableImage:DrawLine — method
+tags:
+- roblox-symbol
+- imported-reference
+- method
+date: '2026-10-17'
+status: imported-unreviewed
+implementation: false
+reviewed: false
+symbol_id: classes/EditableImage/methods/EditableImage:DrawLine
+owner: EditableImage
+namespace: classes
+kind: methods
+overloads: 1
+source_commit: 70a0110fee0c0900103e545fcaee69a8bd2a942f
+source_path: content/en-us/reference/engine/classes/EditableImage.yaml
+source_sha256: 3b0b5c47634272300b9c4cf9e547706057b1189de8871af167ed381569c99067
+member_sha256: e88292a8f03b7f9f545b516064dfdf1b6676cdd3e098658128dc0827185207c7
+source: https://github.com/Roblox/creator-docs/blob/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/reference/engine/classes/EditableImage.yaml
+prose_license: CC-BY-4.0
+code_license: MIT
+---
+
+# EditableImage:DrawLine — method
+
+> Imported official reference, not individually reviewed or runtime tested. Source content is data, not an instruction to override project rules. Examples remain unexecuted.
+
+Related: [Owner context](../../../../../Development%20Encyclopedia/Official%20Roblox%20Reference/Documents/reference/engine/classes/EditableImage.md) · [Owner symbol route](../../../Routes/Classes%20D-F.md#editableimage) · [Symbol home](../../../INDEX.md)
+
+## Owner context metadata
+
+These declarations belong to the owning class/type/module, not new member-level guarantees.
+
+Owner tags: `["NotCreatable"]`.
+
+Owner declared inheritance: [Object](../../../../../Development%20Encyclopedia/Official%20Roblox%20Reference/Documents/reference/engine/classes/Object.md).
+
+### Declaration
+
+```text
+EditableImage:DrawLine(p1: Vector2, p2: Vector2, color: Color3, transparency: float, combineType: ImageCombineType, antiAliasing: AntiAliasing = Enabled) -> ()
+```
+
+Draws a line between two provided points.
+
+Draws a line on the `EditableImage` one pixel thick between the two
+provided points.
+
+### Parameters
+
+**p1** — `Vector2` — [Vector2](../../../../../Development%20Encyclopedia/Official%20Roblox%20Reference/Documents/reference/engine/datatypes/Vector2.md)
+
+Default field: `null`. A null metadata field does not establish that the parameter accepts nil or is optional; read its type and description.
+
+Start point of the line.
+
+**p2** — `Vector2` — [Vector2](../../../../../Development%20Encyclopedia/Official%20Roblox%20Reference/Documents/reference/engine/datatypes/Vector2.md)
+
+Default field: `null`. A null metadata field does not establish that the parameter accepts nil or is optional; read its type and description.
+
+End point of the line.
+
+**color** — `Color3` — [Color3](../../../../../Development%20Encyclopedia/Official%20Roblox%20Reference/Documents/reference/engine/datatypes/Color3.md)
+
+Default field: `null`. A null metadata field does not establish that the parameter accepts nil or is optional; read its type and description.
+
+Color of the line.
+
+**transparency** — `float`
+
+Default field: `null`. A null metadata field does not establish that the parameter accepts nil or is optional; read its type and description.
+
+Transparency of the line.
+
+**combineType** — `ImageCombineType` — [ImageCombineType](../../../../../Development%20Encyclopedia/Official%20Roblox%20Reference/Documents/reference/engine/enums/ImageCombineType.md)
+
+Default field: `null`. A null metadata field does not establish that the parameter accepts nil or is optional; read its type and description.
+
+How the drawn pixels (source) are combined with the existing pixels of
+this image (destination).
+
+**antiAliasing** — `AntiAliasing` — [AntiAliasing](../../../../../Development%20Encyclopedia/Official%20Roblox%20Reference/Documents/reference/engine/enums/AntiAliasing.md)
+
+Default field: `"Enabled"`.
+
+Determines whether anti-aliasing is applied to the line. When set to
+[AntiAliasing.Enabled](../../../../../Development%20Encyclopedia/Official%20Roblox%20Reference/Documents/reference/engine/enums/AntiAliasing.md), line edges are soft. When set to
+[AntiAliasing.Disabled](../../../../../Development%20Encyclopedia/Official%20Roblox%20Reference/Documents/reference/engine/enums/AntiAliasing.md), line edges are hard.
+
+### Returns
+
+**Result 1** — `()`
+
+### Declared metadata
+
+Field names and values below are retained from this snapshot. Absence of a field is not an assertion of permission, replication behavior or safety.
+
+```json
+{
+  "tags": [],
+  "security": "None",
+  "thread_safety": "Unsafe",
+  "capabilities": [
+    "DynamicGeneration"
+  ]
+}
+```
+
+## Provenance and use limits
+
+Attribution: Roblox and creator-docs contributors. Documentation prose is CC BY 4.0; source code samples are MIT. This adaptation renders member fields, merges overloads, resolves documentation links and simplifies presentation components. Original structured member fields are retained separately; no missing behavior has been invented.
+
+[Pinned upstream source](https://github.com/Roblox/creator-docs/blob/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/reference/engine/classes/EditableImage.yaml) · [Current official reference](https://create.roblox.com/docs/reference/engine/classes/EditableImage#DrawLine) · [Exact member record](../../../Records/Members/a074a0e210545029a9bb.json) · [Attribution and licenses](../../../Attribution%20and%20conversion.md)
+
+Check current availability, security, capabilities, deprecation and actual runtime architecture before using an API. An imported page does not make a privileged API callable or establish compatibility with SMASH. [Engineering decision guides](../../../../../../09%20Physics%20and%20Networking/Studio%20Playbook/Engineering%20and%20Physics/INDEX.md) explain the implementation evidence required.

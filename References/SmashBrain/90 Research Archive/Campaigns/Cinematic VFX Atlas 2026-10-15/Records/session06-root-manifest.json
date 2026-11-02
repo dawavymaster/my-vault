@@ -1,0 +1,177 @@
+{
+  "notes": [
+    {
+      "path": "02 R6 Animation/Cinematic Atlas/Dense motion bake lab/More animation keys can amplify a rotation discontinuity.md",
+      "bodyWords": 473,
+      "sha256": "12953e0c43deb74e3d113456df0cf6cc22c5593a5c12d54f53bfa494e887d2f8"
+    },
+    {
+      "path": "02 R6 Animation/Cinematic Atlas/Dense motion bake lab/Judge bake error in both scene space and the shot camera.md",
+      "bodyWords": 491,
+      "sha256": "bb87eae84b2962315214a18fcd28e8b7718980f2aa8eb0a9260e9c5d90ef13d2"
+    },
+    {
+      "path": "02 R6 Animation/Cinematic Atlas/Dense motion bake lab/Random animation probes can miss a known brief failure.md",
+      "bodyWords": 473,
+      "sha256": "34f2cb15a56917ddedb63147b95fd6384254235c14a8c369f2ffbb032097f2b0"
+    },
+    {
+      "path": "02 R6 Animation/Cinematic Atlas/Dense motion bake lab/A bake tolerance must state what it accepts and what it does not.md",
+      "bodyWords": 454,
+      "sha256": "d5fba9ee3b090fea1449971a968961522244046b27fa237699aabc7d8b429141"
+    },
+    {
+      "path": "02 R6 Animation/Cinematic Atlas/Dense motion bake lab/Give an AI animation assistant a failure case before a quality adjective.md",
+      "bodyWords": 475,
+      "sha256": "efce8ec184c147415add3c3623efee4e382425c49b6bceb14073f982e23f18d8"
+    },
+    {
+      "path": "02 R6 Animation/Cinematic Atlas/Dense motion bake lab/Plan an expressive reach after the contact math is stable.md",
+      "bodyWords": 501,
+      "sha256": "0fe897c438e195a77d0bfe74ab4dfbe9d604719e6259fb131e8c21771120aa01"
+    },
+    {
+      "path": "02 R6 Animation/Cinematic Atlas/Dense motion bake lab/MaskedMimic - inspect constrained motion without confusing it with directed acting.md",
+      "bodyWords": 838,
+      "sha256": "e076a57386c4bd63246aa66a858b4357a82d2617c7bd2b312a3465123318dd40"
+    }
+  ],
+  "bodyWords": 3705,
+  "media": [
+    {
+      "id": "maskedmimic-reach",
+      "title": "MaskedMimic official reach demonstration",
+      "url": "https://research.nvidia.com/labs/par/projects/maskedmimic/assets/tasks/reach/1.mp4",
+      "sourcePage": "https://research.nvidia.com/labs/par/projects/maskedmimic/",
+      "bytes": 6502757,
+      "sha256": "152f8afaeb895567ca02b5ed57cd9849472adeb890be9407661fd10eb9b262f4",
+      "path": "02 R6 Animation/Cinematic Atlas/Dense motion bake lab/MaskedMimic evidence/reach.mp4"
+    },
+    {
+      "id": "maskedmimic-sparse-cartwheel",
+      "title": "MaskedMimic official sparse cartwheel demonstration",
+      "url": "https://research.nvidia.com/labs/par/projects/maskedmimic/assets/sparse_tracking/vr_cartwheel.mp4",
+      "sourcePage": "https://research.nvidia.com/labs/par/projects/maskedmimic/",
+      "bytes": 1174021,
+      "sha256": "f65f20f6ac49d7c49bdef8af0cf6a7597793f6f58d0b08785fd5042311d242ec",
+      "path": "02 R6 Animation/Cinematic Atlas/Dense motion bake lab/MaskedMimic evidence/sparse-cartwheel.mp4"
+    },
+    {
+      "id": "maskedmimic-chair",
+      "title": "MaskedMimic official chair demonstration",
+      "url": "https://research.nvidia.com/labs/par/projects/maskedmimic/assets/tasks/objects/chair.mp4",
+      "sourcePage": "https://research.nvidia.com/labs/par/projects/maskedmimic/",
+      "bytes": 2471418,
+      "sha256": "a2fe6b25ef8eaab2fa25a81631a1bfa5c9e63cae003a08114180e18e949ab328",
+      "path": "02 R6 Animation/Cinematic Atlas/Dense motion bake lab/MaskedMimic evidence/chair.mp4"
+    }
+  ],
+  "samplingSets": [
+    {
+      "id": "maskedmimic-reach",
+      "times": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        10,
+        12,
+        15,
+        18,
+        21,
+        24,
+        27,
+        29
+      ]
+    },
+    {
+      "id": "maskedmimic-chair",
+      "times": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        10,
+        12,
+        15,
+        18,
+        21,
+        24,
+        27,
+        29
+      ]
+    },
+    {
+      "id": "maskedmimic-sparse-cartwheel",
+      "times": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0,
+        1.25,
+        1.5,
+        1.75,
+        2.0,
+        2.25,
+        2.5,
+        2.75,
+        3.0,
+        3.25,
+        3.5,
+        3.75,
+        4,
+        4.5,
+        5,
+        5.5,
+        6,
+        6.5,
+        7
+      ]
+    }
+  ],
+  "evidence": {
+    "nativePixels": [
+      640,
+      360
+    ],
+    "rawDensityRuns": 8,
+    "compatibleDensityRuns": 8,
+    "firstProbeTimesPerArtifact": 634,
+    "randomProbeTimesPerArtifact": 401,
+    "targetedFailureTimes": [
+      21.3125,
+      21.406
+    ],
+    "originalRenderOperations": 18,
+    "sourceVideoSampleCount": 0,
+    "referenceVideoDownloads": 0,
+    "rawAuthoringChecks": {
+      "passed": 2,
+      "total": 6
+    },
+    "compatibleAuthoringChecks": {
+      "passed": 6,
+      "total": 6
+    },
+    "randomValidationChecks": {
+      "passed": 8,
+      "total": 10
+    },
+    "targetedChecks": {
+      "passed": 2,
+      "total": 2
+    },
+    "importantFailure": "401 random times miss the narrow raw step0.125 discontinuity while finding raw step0.25 error. Retain both failed random expectations; targeted saved-scene probes reproduce the known step0.125 failure.",
+    "limits": "One source diagnostic, finite off-grid probes, no engine/export/skin/audio/continuous viewing. Scene-unit bounds are experimental choices, not production acceptance criteria."
+  },
+  "limits": "No continuous source viewing, audio review, AI-model execution or runtime implementation."
+}

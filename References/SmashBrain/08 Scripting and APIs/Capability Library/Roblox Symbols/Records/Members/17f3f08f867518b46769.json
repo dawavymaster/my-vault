@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Humanoid/properties/Humanoid.RigType",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "67b47079d90bacd2f210fe1b7e80a5643a6d5dd2629d4207cb23e910729a17a8",
+  "source_ordinals": [
+    27
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Humanoid.RigType",
+      "summary": "Describes whether this `Class.Humanoid` is utilizing the legacy R6\ncharacter rig, or the new R15 character rig.\n",
+      "description": "**RigType** describes whether a `Class.Humanoid` is utilizing the legacy\nR6 character rig, or the newer R15 character rig.\n\nThe R6 rig uses 6 visible `Class.Part|Parts` while the R15 rig uses 15\nvisible `Class.Part|Parts`. R15 rigs have more joints than R6 rigs, making\nthem much more versatile when being animated.\n\nNote that if this property is set incorrectly, the `Class.Humanoid` will\nnot function correctly. For example, if a R15 humanoid's **RigType** is\nset to R6, the `Class.Humanoid` will die as there is no `Class.BasePart`\ncalled **Torso** connected to a `Class.BasePart` called **Head**.\n",
+      "code_samples": [],
+      "type": "HumanoidRigType",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/ViewportFrame/properties/ViewportFrame.CurrentCamera",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ViewportFrame.yaml",
+  "source_sha256": "9fb0391e6720b9f1cfb0ee755f3f72f02d3d41418451d8e958f4f3a298148df4",
+  "member_sha256": "d8e39941fde0581b073244cd21efdc9437e382ef367385d12d31ff45a7cdc7f2",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ViewportFrame.CurrentCamera",
+      "summary": "`Class.Camera` that is used to render children objects.\n",
+      "description": "`Class.Camera` instance that is used to render children objects. Defaults\nto `nil`.\n\nThe `Class.Camera` object does not replicate so the\n`Class.ViewportFrame.CurrentCamera` won't replicate either. When you set\nthis property, `Class.Camera.CFrame` and `Class.Camera.FieldOfView` will\nbe saved and replicate with the `ViewportFrame` internally so the client\ncan render the frame without a `Class.Camera` object.\n",
+      "code_samples": [],
+      "type": "Camera",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": false
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/SoundGroup/properties/SoundGroup.Volume",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SoundGroup.yaml",
+  "source_sha256": "22895c5dbe47b5539f34673febfb61eafeb57b1ded96ab679c3f1c229717f14f",
+  "member_sha256": "d123e83404692f318c5cdea9bb1dd2b4d7ea3f1f1d9223e0fc48a7e88506f003",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "SoundGroup.Volume",
+      "summary": "The volume multiplier applied to `Class.Sound|Sounds` that are in the\n`Class.SoundGroup`.\n",
+      "description": "The volume multiplier applied to `Class.Sound|Sounds` which belong to the\n`Class.SoundGroup`. Value can range from `0` to `10`.\n",
+      "code_samples": [
+        "Sound-SoundGroup"
+      ],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "LegacySound"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/BasePart/properties/BasePart.LeftSurfaceInput",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BasePart.yaml",
+  "source_sha256": "f5d0f480c5d10d86fd1a197ce1594cc54e5f6308679975e1a28235704c4f4e1e",
+  "member_sha256": "3ae12c81d4691bbbe9c1484d85f886080d44deca6177a48a95488bf588c0ee24",
+  "source_ordinals": [
+    40
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BasePart.LeftSurfaceInput",
+      "summary": "Determines the kind of input for the Left face of a part.\n",
+      "description": "The `LeftSurfaceInput` property determines the kind of input provided to a\npart's `Class.BasePart.LeftSurface`. This is only relevant for Motor or\nSteppingMotor SurfaceTypes. This property determines how\n`Class.BasePart.LeftParamA` and `Class.BasePart.LeftParamB` are used. For\nbrevity, these properties will be referred to as ParamA and ParamB,\nrespectively.\n\n- By default, this is set to NoInput. This stops the motor altogether.\n- For Constant, the motor rotates at a constant velocity equal to\n  `ParamB`.\n- For Sin, the motor rotates at a velocity equal to\n  `ParamA * math.sin(workspace.DistributedGameTime * ParamB)`. See\n  `Class.Workspace.DistributedGameTime`.\n",
+      "code_samples": [
+        "Motor-Control"
+      ],
+      "type": "InputType",
+      "tags": [
+        "Hidden",
+        "Deprecated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Surface Inputs",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/TeleportOptions/methods/TeleportOptions:SetTeleportData",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TeleportOptions.yaml",
+  "source_sha256": "c90542ec624b997314b1cbae6a3a0e77780acbb596028e012b59f0241adc5d79",
+  "member_sha256": "83f71068134f9624468e7fae7bf4f51a45d328beaa517af9ff228b1915b08bf7",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "TeleportOptions:SetTeleportData",
+      "summary": "Setter function for data to be passed to the destination place.\n",
+      "description": "This is a setter function for data to be passed to the destination place.\nOn the destination place, this data can be retrieved using\n`Class.Player:GetJoinData()` or\n`Class.TeleportService:GetLocalPlayerTeleportData()`.\n\nFor example, the following snippet would send the\n`Class.DataModel.PlaceId` and `Class.DataModel.JobId` in a dictionary\npassing the teleport data in a `Class.TeleportOptions` instance using\n`Class.TeleportOptions:SetTeleportData()`:\n\n```lua\n-- Server\nlocal teleportOptions = Instance.new(\"TeleportOptions\")\nlocal teleportData = {\n    placeId = game.PlaceId,\n    jobId = game.JobId\n}\nteleportOptions:SetTeleportData(teleportData)\nTeleportService:TeleportAsync(game.PlaceId, {player}, teleportOptions)\n```\n\nThis data could then be retrieved upon arrival using the\nGetLocalPlayerTeleportData() function as follows:\n\n```lua\n-- Client\nlocal TeleportService = game:GetService(\"TeleportService\")\n\nlocal teleportData = TeleportService:GetLocalPlayerTeleportData()\nif teleportData then\n    local placeId = teleportData.placeId\n    local jobId = teleportData.JobId\nend\n```\n\nIf no `teleportData` was set in the teleportation function this\nGetLocalPlayerTeleportData() will return `nil`.\n\n#### Allowed data types\n\nTeleport data may only contain value types. It cannot contain\n`Class.Instance|Instances` or other types that reference engine state, as\nthese cannot safely cross the boundary between servers.\n\nAllowed:\n\n- Primitives: `bool`, `number`, and `string`\n- Value types such as `Datatype.Vector3`, `Datatype.CFrame`,\n  `Datatype.Color3`, `Datatype.UDim2`, `Datatype.NumberSequence`,\n  `Datatype.ColorSequence`, `Enum` items, and similar\n- Tables and arrays (without mixed keys) containing only the allowed types\n  above, nested up to a reasonable depth and size\n\nNot allowed (these will be removed from the data before the teleport\ncompletes):\n\n- `Class.Instance` and instance references\n- `Datatype.RBXScriptConnection|Connections`, `Datatype.RBXScriptSignal`,\n  and functions\n- `SharedTable`\n- Types that reference engine or `Class.DataModel` state, such as\n  `Class.InputObject`, `Datatype.RaycastParams`, and\n  `Datatype.RaycastResult`\n\nIf teleport data contains a disallowed type, that value is removed and an\nerror is written to the developer console. Convert instance references to\nplain values (for example, a numeric ID or a string path).\n\nFor more information on how to send and receive user data along with\nteleports, see, see\n[Teleporting Between Places](../../../projects/teleport.md#sending-user-data-along-with-teleports).\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "teleportData",
+          "type": "Variant",
+          "default": null,
+          "summary": "Data to be passed to the destination place.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Teleport"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

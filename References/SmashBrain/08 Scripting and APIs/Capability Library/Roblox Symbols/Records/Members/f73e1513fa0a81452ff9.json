@@ -1,0 +1,56 @@
+{
+  "symbol_id": "classes/RecommendationService/methods/RecommendationService:RemoveItemAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/RecommendationService.yaml",
+  "source_sha256": "f6481bd332aba4450fa8796cd4c5363b4433ca2bdd8fc8eae5734a5537cc56a5",
+  "member_sha256": "5cd6cb000a9ba2e6a623b6b7f37a2d5b06f500149a5a44e3c10b5d9cba09cd7f",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "RecommendationService:RemoveItemAsync",
+      "summary": "Removes a registered item from the recommendation system by its `ItemId`.\n",
+      "description": "This function removes an item from the recommendation system. It takes the\n`itemId` of the item to be deleted as a parameter.\n\nThis function can be called from both the **server** and the **client**,\nwith the following limitations:\n\n- When called from the server, it can only remove items registered under\n  the same `universeId`.\n- When called from the client, it can only remove items registered by the\n  current `player`.\n",
+      "code_samples": [
+        "RemoveItemAsync-example"
+      ],
+      "parameters": [
+        {
+          "name": "itemId",
+          "type": "string",
+          "default": null,
+          "summary": "The itemId to remove.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": "No return value.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

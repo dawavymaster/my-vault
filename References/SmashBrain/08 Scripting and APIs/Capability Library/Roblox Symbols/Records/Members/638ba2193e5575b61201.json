@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/Humanoid/events/Humanoid.StateEnabledChanged",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "cd235e2ebcd9e11423058f8bb93dcd6702a260d57e627731333b8c972c339afd",
+  "source_ordinals": [
+    17
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Humanoid.StateEnabledChanged",
+      "summary": "Fires when `Class.Humanoid:SetStateEnabled()` is called on the\n`Class.Humanoid`.\n",
+      "description": "The StateEnableChanged event fires when `Class.Humanoid:SetStateEnabled()`\nis called on the `Class.Humanoid`.\n\nParameters include the `Enum.HumanoidStateType` in question along with a\nbool indicating if this state is now enabled.\n\nSee also:\n\n- To find if a state is currently enabled, use\n  `Class.Humanoid:GetStateEnabled()`\n- To listen to `Class.Humanoid` state changes use\n  `Class.Humanoid.StateChanged`\n",
+      "code_samples": [
+        "humanoid-state-change-detector"
+      ],
+      "parameters": [
+        {
+          "name": "state",
+          "type": "HumanoidStateType",
+          "default": null,
+          "summary": "The `Enum.HumanoidStateType` for which the enabled state has been\nchanged.\n"
+        },
+        {
+          "name": "isEnabled",
+          "type": "boolean",
+          "default": null,
+          "summary": "True if the state is now enabled.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "AvatarBehavior"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

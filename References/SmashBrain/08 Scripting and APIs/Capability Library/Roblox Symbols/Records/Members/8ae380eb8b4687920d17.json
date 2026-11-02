@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/HumanoidDescription/properties/HumanoidDescription.ProportionScale",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/HumanoidDescription.yaml",
+  "source_sha256": "931298b3b1c184fdb779a64e5e7ffd98f9dd0b972033f6a35265867d30df0a4e",
+  "member_sha256": "c59bac45a8c5452f9eb7e7375fa07fc07d8fc8c254d53e87806f46a6c7d0952f",
+  "source_ordinals": [
+    25
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "HumanoidDescription.ProportionScale",
+      "summary": "Determines how wide (0) or narrow (1) a `Class.Humanoid` rig is.\n",
+      "description": "**ProportionScale** determines how wide (0) or narrow (1) a\n`Class.Humanoid` rig is. Values outside the range of 0 to 1 are clamped.\nWhen the description is applied through\n`Class.Humanoid:ApplyDescriptionAsync()`, this value maps to a\n**BodyProportionScale** `Class.NumberValue` within the `Class.Humanoid`.\n\nNote that when the value of\n`Class.HumanoidDescription.BodyTypeScale|BodyTypeScale` is 0, this\nproperty has no effect.\n\n#### See Also\n\n- [HumanoidDescription System](../../../characters/appearance.md#humanoiddescription),\n  for more information on `Class.HumanoidDescription`.\n- `Class.HumanoidDescription.BodyTypeScale|BodyTypeScale`, which also\n  affects rig proportions\n- `Class.HumanoidDescription.HeightScale|WidthScale`,\n  `Class.HumanoidDescription.DepthScale|HeightScale` and\n  `Class.HumanoidDescription.DepthScale|DepthScale`, which provide finer\n  control over the dimensions of a rig\n- `Class.HumanoidDescription.HeadScale|HeadScale`, which provides specific\n  control over the scale of the rig's head\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Scale",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

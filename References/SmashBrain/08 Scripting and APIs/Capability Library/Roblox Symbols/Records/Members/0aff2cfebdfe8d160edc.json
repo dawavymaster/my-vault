@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/GuiButton/events/GuiButton.Activated",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GuiButton.yaml",
+  "source_sha256": "1fae0c2cfe6022e3ee9481123ba03bc34f7136667f3b2a1890df7430deef89f7",
+  "member_sha256": "fba33fbaff27998aa7821c5147f8ada660d5af5359a894cb1d44dc6c90a793d4",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "GuiButton.Activated",
+      "summary": "Fires when the button is activated.\n",
+      "description": "Fires when a left click press-and-release is detected on desktop, touch\nrelease is detected on mobile, or **A**/cross is activated in UI\nnavigation mode on console. The first time this method is called,\n`clickCount` will start at `0`.\n\nAs this event doesn't fire on the server, it should only be used in a\n`Class.LocalScript`, or in a `Class.Script` with\n`Class.Script.RunContext|RunContext` of `Enum.RunContext.Client`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "inputObject",
+          "type": "InputObject",
+          "default": null,
+          "summary": "An `Class.InputObject` representing the user input that activated the\nbutton.\n"
+        },
+        {
+          "name": "clickCount",
+          "type": "int",
+          "default": null,
+          "summary": "The number of consecutive rapid activations, starting at 0 for the\nfirst activation and incrementing with each subsequent activation\nwithin quick succession of the previous one.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

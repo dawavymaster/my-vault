@@ -1,0 +1,61 @@
+{
+  "symbol_id": "classes/GuiService/methods/GuiService:AddSelectionParent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GuiService.yaml",
+  "source_sha256": "581011d8695bc9b8bc85908f82313432abd58504462bbe128b41b7efac77269e",
+  "member_sha256": "b0ac4992bee1f0c4fd0d2ea0250136a4bc86f8129ed8e6c77211710360716a8f",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "GuiService:AddSelectionParent",
+      "summary": "Creates a selection group where gamepad GUI navigation will only consider\nselectable objects that are within the group.\n",
+      "description": "Creates a selection group where gamepad GUI navigation will only consider\nselectable objects that are within the group (children of\n`selectionParent`). An example is when you have a menu pop open and there\nare other selectable objects on the screen, possibly from previous menus,\nbut you want the user to only be able to select GUI objects in the new\nmenu.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "selectionName",
+          "type": "string",
+          "default": null,
+          "summary": "A unique name identifying this selection group.\n"
+        },
+        {
+          "name": "selectionParent",
+          "type": "Instance",
+          "default": null,
+          "summary": "The `Class.GuiObject` whose selectable descendants form the navigation\ngroup.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

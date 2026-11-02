@@ -1,0 +1,29 @@
+{
+  "symbol_id": "datatypes/ValueCurveKey/properties/ValueCurveKey.LeftTangent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/ValueCurveKey.yaml",
+  "source_sha256": "135bb06dff5980fb1c0f48affe8d3ace64b40df3f0268485f2d7410d3f9904ab",
+  "member_sha256": "07cf47928d125db50ef9aab1168a414ee321b6f389cd4234c2915e64fc849b3d",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ValueCurveKey.LeftTangent",
+      "type": "number",
+      "summary": "The tangent to the left of this `Datatype.ValueCurveKey`.\n",
+      "description": "The incoming tangent (slope) at this key, used when the preceding segment\nuses `Enum.KeyInterpolationMode.Cubic` interpolation. Defaults to `nil`\n(unset); when unset, an effective tangent of `0` is used during curve\nevaluation. Unlike `Datatype.ValueCurveKey.RightTangent|RightTangent`,\nthis property can be set on any key regardless of its own interpolation\nmode, because it defines the slope at the endpoint of the preceding cubic\nsegment.\n",
+      "default": null,
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

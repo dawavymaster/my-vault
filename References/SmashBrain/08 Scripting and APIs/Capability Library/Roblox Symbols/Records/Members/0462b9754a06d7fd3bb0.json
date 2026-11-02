@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/GuiService/properties/GuiService.SelectedObject",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GuiService.yaml",
+  "source_sha256": "581011d8695bc9b8bc85908f82313432abd58504462bbe128b41b7efac77269e",
+  "member_sha256": "d166b4faaeef9496b5350a4cf6ccf5f6e5fc5643c9c8436f93ce585d99706a7b",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "GuiService.SelectedObject",
+      "summary": "Sets the `Class.GuiObject` currently being focused on by the GUI\nnavigator.\n",
+      "description": "Sets the `Class.GuiObject` currently being focused on by the GUI\nnavigator. This may reset to `nil` if the object is off screen.\n\nThis property is changed by the\n`Class.GuiObject.SelectionGained|SelectionGained` and\n`Class.GuiObject.SelectionLost|SelectionLost` events. If you would like to\ndetermine when this property changes without tracking these events for all\nGUI elements, you can use the `Class.Object.Changed|Changed` event.\n",
+      "code_samples": [
+        "printing-when-gamepad-selection-changes"
+      ],
+      "type": "GuiObject",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI",
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

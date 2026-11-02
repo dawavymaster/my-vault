@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/TextBox/properties/TextBox.Text",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextBox.yaml",
+  "source_sha256": "e6397a7a79a5c19b410e14132381523c7414d30522977899c982816ad457e842",
+  "member_sha256": "3039c14e06d94ef7722da5062985a8ae693dfc231bde09d32a6e0583d448266c",
+  "source_ordinals": [
+    16
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextBox.Text",
+      "summary": "Determines the string rendered by the `TextBox` element.\n",
+      "description": "This property determines the text content rendered by the `TextBox`\nelement. The visual properties of the string rendered to the screen is\ndetermined by `Class.TextBox.TextColor3|TextColor3`,\n`Class.TextBox.TextTransparency|TextTransparency`,\n`Class.TextBox.TextSize|TextSize`, `Class.TextBox.FontFace|FontFace`, and\nother properties.\n\nIt is possible to render emoji such as 👋 and other symbols. These special\nsymbols aren't affected by the `Class.TextBox.TextColor3|TextColor3`\nproperty.\n\nThis property may contain newline characters, but it is not possible to\ntype newline characters within the **Properties** window. Similarly, this\nproperty may contain a tab character, but it will render as a space\ninstead.\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Text",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

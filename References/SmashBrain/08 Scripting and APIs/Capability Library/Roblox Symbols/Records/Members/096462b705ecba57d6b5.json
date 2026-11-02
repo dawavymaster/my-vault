@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/Player/properties/Player.FollowUserId",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "83b18383d4a5148003731d2c0a9e5ffec582ccfea5552e2623a535dc1df51400",
+  "source_ordinals": [
+    19
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Player.FollowUserId",
+      "summary": "Describes the user ID of the player who was followed into an experience by\na player.\n",
+      "description": "This property contains the `Class.Player.UserId|UserId` of the user that a\nplayer followed into the experience, or `0` if the player did not follow\nanyone in. This property is useful for alerting players who have been\nfollowed by another player into the experience.\n\nYou can get the name of the player followed using this user ID and the\n`Class.Players:GetNameFromUserIdAsync()` method.\n",
+      "code_samples": [
+        "Followed-Alert"
+      ],
+      "type": "int64",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

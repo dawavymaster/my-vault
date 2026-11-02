@@ -1,0 +1,59 @@
+{
+  "symbol_id": "classes/EditableMesh/methods/EditableMesh:BatchSetFaceAttributes",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/EditableMesh.yaml",
+  "source_sha256": "651ee351f71685090ff2cd1583c46a71bf7e7dc20bef423a7b9e349ff05b5576",
+  "member_sha256": "b2a2b3529f184700071e1411fb8223a9d99ec096206202c89c2d84167b676352",
+  "source_ordinals": [
+    13
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "EditableMesh:BatchSetFaceAttributes",
+      "summary": "Sets the per-corner attribute IDs for each face in a batch.\n",
+      "description": "Sets the per-corner attribute IDs for each face.\n\n```lua\n-- Assign normal IDs to every corner of two faces\nmesh:BatchSetFaceAttributes(faceIds, {\n\t{n1, n2, n3},\n\t{n4, n5, n6},\n})\n```\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "faceIds",
+          "type": "Array",
+          "default": null,
+          "summary": "Face IDs to update. Must be the same length as `attrIdArrays`.\n"
+        },
+        {
+          "name": "attrIdArrays",
+          "type": "Array",
+          "default": null,
+          "summary": "2D array. `attrIdArrays[i]` is the list of attribute IDs for the\ncorners of `faceIds[i]`, in order. Each inner array must have one\nentry per corner of the face. All IDs must be of the same attribute\ntype — vertex, normal, color, or UV; mixing types (or passing another\nID type) throws an error.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "CustomLuaState"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

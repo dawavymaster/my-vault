@@ -1,0 +1,55 @@
+{
+  "symbol_id": "classes/SharedTableRegistry/methods/SharedTableRegistry:GetSharedTable",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SharedTableRegistry.yaml",
+  "source_sha256": "94fda31f8a5ebc6455b18d4e8caf55f2f285fdf4ba9e831f864810ab801b1c67",
+  "member_sha256": "023df54d57b4c9a26d45457a72d56dd1e43504ca3ef99ede86e0b1aebce1a0f2",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "SharedTableRegistry:GetSharedTable",
+      "summary": "Gets the registered `Datatype.SharedTable` with the specified name.\n",
+      "description": "Gets the registered `Datatype.SharedTable` with the specified name. If no\n`Datatype.SharedTable` with that name exists, a new `Datatype.SharedTable`\nis created with that name and is returned.\n",
+      "code_samples": [
+        "SharedTableRegistry-GetSharedTable"
+      ],
+      "parameters": [
+        {
+          "name": "name",
+          "type": "string",
+          "default": null,
+          "summary": "The name of the registered `Datatype.SharedTable`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "SharedTable",
+          "summary": "The registered `Datatype.SharedTable` with the specified name, or a\nnewly created and registered `Datatype.SharedTable` if no\n`Datatype.SharedTable` was previously registered under that name.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": [
+        "ScriptGlobals"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

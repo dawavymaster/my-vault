@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/BasePart/events/BasePart.LocalSimulationTouched",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BasePart.yaml",
+  "source_sha256": "f5d0f480c5d10d86fd1a197ce1594cc54e5f6308679975e1a28235704c4f4e1e",
+  "member_sha256": "f8ca11e32c35bec521e5d29e7e82a55600d6818a914b8892fc89d9b2f7e74217",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "BasePart.LocalSimulationTouched",
+      "summary": "Fires on the local client when another part comes in contact with this\npart.\n",
+      "description": "Fired when another part comes in contact with another object. This event\nonly sends data to the client notifying it that two parts have collided,\nwhereas `Class.BasePart.Touched` sends data to the server.\n",
+      "code_samples": [
+        "BasePart-LocalSimulationTouched1"
+      ],
+      "parameters": [
+        {
+          "name": "part",
+          "type": "BasePart",
+          "default": null,
+          "summary": "The other part that came in contact with this part.\n"
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This event is deprecated in favor of `Class.BasePart.Touched`.\n",
+      "security": "None",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

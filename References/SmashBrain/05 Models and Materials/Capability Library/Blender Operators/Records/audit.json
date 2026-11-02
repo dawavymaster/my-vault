@@ -1,0 +1,155 @@
+{
+  "checked_utc": "2026-10-18T01:25:21.991508+00:00",
+  "method": "Filesystem conversion checks and source-hash checks; no Blender operators executed",
+  "passed": true,
+  "errors": [],
+  "metadata_failures": [],
+  "representative_conversion_checks": [
+    {
+      "callname": "bpy.ops.action.bake_keys",
+      "checks": {
+        "description": true,
+        "all_parameter_headings": true,
+        "parameter_descriptions": true,
+        "explicit_context_limits": true,
+        "property_flag_distinction": true,
+        "unresolved_enums": true
+      },
+      "passed": true
+    },
+    {
+      "callname": "bpy.ops.object.delete",
+      "checks": {
+        "description": true,
+        "all_parameter_headings": true,
+        "parameter_descriptions": true,
+        "explicit_context_limits": true,
+        "property_flag_distinction": true,
+        "unresolved_enums": true
+      },
+      "passed": true
+    },
+    {
+      "callname": "bpy.ops.mesh.primitive_cube_add",
+      "checks": {
+        "description": true,
+        "all_parameter_headings": true,
+        "parameter_descriptions": true,
+        "explicit_context_limits": true,
+        "property_flag_distinction": true,
+        "unresolved_enums": true
+      },
+      "passed": true
+    },
+    {
+      "callname": "bpy.ops.transform.translate",
+      "checks": {
+        "description": true,
+        "all_parameter_headings": true,
+        "parameter_descriptions": true,
+        "explicit_context_limits": true,
+        "property_flag_distinction": true,
+        "unresolved_enums": true
+      },
+      "passed": true
+    },
+    {
+      "callname": "bpy.ops.mesh.extrude_region_move",
+      "checks": {
+        "description": true,
+        "all_parameter_headings": true,
+        "parameter_descriptions": true,
+        "explicit_context_limits": true,
+        "property_flag_distinction": true,
+        "unresolved_enums": true
+      },
+      "passed": true
+    },
+    {
+      "callname": "bpy.ops.export_scene.gltf",
+      "checks": {
+        "description": true,
+        "all_parameter_headings": true,
+        "parameter_descriptions": true,
+        "explicit_context_limits": true,
+        "property_flag_distinction": true,
+        "unresolved_enums": true
+      },
+      "passed": true
+    },
+    {
+      "callname": "bpy.ops.import_scene.fbx",
+      "checks": {
+        "description": true,
+        "all_parameter_headings": true,
+        "parameter_descriptions": true,
+        "explicit_context_limits": true,
+        "property_flag_distinction": true,
+        "unresolved_enums": true
+      },
+      "passed": true
+    },
+    {
+      "callname": "bpy.ops.wm.open_mainfile",
+      "checks": {
+        "description": true,
+        "all_parameter_headings": true,
+        "parameter_descriptions": true,
+        "explicit_context_limits": true,
+        "property_flag_distinction": true,
+        "unresolved_enums": true
+      },
+      "passed": true
+    }
+  ],
+  "counts": {
+    "registered_operator_callnames": 2345,
+    "eligible_operator_cards": 2153,
+    "excluded_sparse_or_undocumented": 192,
+    "namespaces": 76,
+    "snapshot_parameter_records": 5787,
+    "card_parameter_records": 5602,
+    "markdown_notes": 2233,
+    "local_link_occurrences": 15704,
+    "unique_local_edges": 15700,
+    "metadata_warnings": 125,
+    "native_warning_lines": 108,
+    "extraction_failures": 0,
+    "copied_python_sources": 45,
+    "source_files_bytes": 1018809,
+    "archive_bytes_excluding_self_and_audit": 17013820
+  },
+  "license_checks": {
+    "gltf_comparison": {
+      "normalized_text_equal": true,
+      "exact_bytes_equal": false,
+      "installed_sha256": "bab11349f82a79c8301ce79ffbe9591bc0838ce192e8efc8374b54d125a12312",
+      "upstream_sha256": "d260272ae6db6b03dd0617f0cf3bf3e99efdaae52bdc8e17b8e80aaea171d052",
+      "normalization": "CRLF to LF only",
+      "url": "https://raw.githubusercontent.com/blender/blender/802179c51ccc68b776e7a2fad23503b961577013/scripts/addons_core/io_scene_gltf2/__init__.py"
+    },
+    "copied_licenses": [
+      {
+        "file": "GPL3-license.txt",
+        "byte_identical_to_prior_preserved_copy": true
+      },
+      {
+        "file": "GPL-license.txt",
+        "byte_identical_to_prior_preserved_copy": true
+      },
+      {
+        "file": "AUTHORS",
+        "byte_identical_to_prior_preserved_copy": true
+      },
+      {
+        "file": "COPYING",
+        "byte_identical_to_prior_preserved_copy": true
+      },
+      {
+        "file": "README.md.txt",
+        "byte_identical_to_prior_preserved_copy": true
+      }
+    ],
+    "source_hashes_valid": true
+  }
+}

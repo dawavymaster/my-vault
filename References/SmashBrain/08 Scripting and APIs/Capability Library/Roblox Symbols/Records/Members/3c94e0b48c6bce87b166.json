@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Sparkles/properties/Sparkles.Enabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Sparkles.yaml",
+  "source_sha256": "d3e3160a778513bded323aaf3a83c2691caddc99659f587533e39cbf6b9a0ba1",
+  "member_sha256": "6826d326ae23cddad0119cd500864212b87de6b766b35fa70f768d6ce222bd8b",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Sparkles.Enabled",
+      "summary": "Determines whether sparkles are emit.\n",
+      "description": "The Enabled property, much like `Class.ParticleEmitter.Enabled`,\ndetermines whether sparkle particles are emit. Any particles already emit\nwill continue to render until their lifetime expires. This property is\nuseful for keeping pre-made sparkle effects off until they are needed\nlater. Since sparkle particles are destroyed when the `Sparkle` object's\n`Class.Instance.Parent` is set to `nil`, this property is useful in\nallowing existing particles the opportunity to expire before destroying\nthe Fire object altogether. See the function below.\n",
+      "code_samples": [
+        "Give-Sparkles",
+        "Sparkles-Enabled"
+      ],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

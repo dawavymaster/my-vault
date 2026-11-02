@@ -1,0 +1,64 @@
+{
+  "symbol_id": "datatypes/SecurityCapabilities/methods/SecurityCapabilities:Contains",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/SecurityCapabilities.yaml",
+  "source_sha256": "3803ba0c2505c81f146af9ba8510e0d619f2e2aa4614fb8022ad59e52bb8f23a",
+  "member_sha256": "8a69e1be8fd96c3cf8349a72b51fd607b1cc8cf8841c85b85fd17fde90b57007",
+  "source_ordinals": [
+    4,
+    5
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "SecurityCapabilities:Contains",
+      "summary": "Returns whether a set of capabilities contains the specified\n`Enum.SecurityCapability` items.\n",
+      "description": "Returns whether a set of capabilities contains the specified\n`Enum.SecurityCapability` items. The set must contain **all** provided\nitems to return true.\n",
+      "parameters": [
+        {
+          "name": "...",
+          "type": "SecurityCapability",
+          "default": null,
+          "summary": "Zero or more `Enum.SecurityCapability` values to check for membership\nin the set.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": ""
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    },
+    {
+      "name": "SecurityCapabilities:Contains",
+      "summary": "Returns whether a set of capabilities contains another set of\ncapabilities.\n",
+      "description": "Returns whether a set of capabilities contains another set of\ncapabilities. The set must contain **all** items in the provided set to\nreturn true.\n",
+      "parameters": [
+        {
+          "name": "capabilities",
+          "type": "SecurityCapabilities",
+          "default": null,
+          "summary": "A `SecurityCapabilities` set to check for membership in the original\nset.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": ""
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

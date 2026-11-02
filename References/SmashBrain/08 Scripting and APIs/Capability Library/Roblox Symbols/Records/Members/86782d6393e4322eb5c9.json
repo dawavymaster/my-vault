@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/Players/methods/Players:BanAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Players.yaml",
+  "source_sha256": "c7a3719b9687885cd322b592f941378d666b7dac7e6ffa475567b60820526362",
+  "member_sha256": "cf8f6b85597af4f88bdc4c04a77c0afdfa4b2e7442f951ac14918a428eb9a772",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Players:BanAsync",
+      "summary": "Bans users from your experience, with options to specify duration, reason,\nwhether the ban applies to the entire universe or just the current place,\nand more. This method is enabled and disabled by the\n`Class.Players.BanningEnabled` property, which you can toggle in Studio.\n",
+      "description": "The `Class.Players:BanAsync()` method allows you to easily ban users who\nviolate your experience's guidelines. You can specify the ban duration,\nenable the ban to propagate to suspected alternate accounts, enable the\nban to temporarily block the banned user's device from rejoining the\nexperience, and provide a message to the banned user in accordance with\nthe [Usage Guidelines](../../../players/index.md#ban-users). You should\nalso post your experience rules somewhere accessible to all users and\nprovide a way for them to appeal. This method is enabled and disabled by\nthe `Class.Players.BanningEnabled` property, which you can toggle in\nStudio.\n\n#### Banning and Messaging\n\nBanned users will be immediately evicted and prevented from rejoining your\nexperiences. They will be presented with an error modal displaying the\ntime left on their ban and your `DisplayReason`. Roblox's backend systems\nwill evict players across all servers from the place(s) that you specify.\n`DisplayReason` can have a maximum length of 400 characters and is subject\nto a text filter. For more information on acceptable modal text, see\n[ban messaging](../../../players/index.md#message-guidelines).\n\n#### Places and Universe\n\nBy default, bans extend to any place within that universe. To limit the\nban to only the place from which this API is called, configure\n`ApplyToUniverse` to `false`. However, if a user is banned in the start\nplace of the universe, it effectively results in the user being excluded\nfrom the entirety of the universe, irrespective of whether a universal ban\nis in place or not.\n\n#### Alternative Accounts\n\nUsers often play under multiple different accounts, known as alternate\naccounts, which are sometimes used to circumvent account bans. To help you\nkeep banned users out, the default behavior of this API will propagate all\nbans from the source account you banned to any of their suspected\nalternate accounts. You can turn off ban propagations to alternate\naccounts by configuring `ExcludeAltAccounts` to `true`.\n\n#### Device Blocks\n\nTo help address disruptive users who circumvent alternate account\ndetection, set `ApplyDeviceBlock` to `true`. This blocks the banned user's\ndevice from rejoining the experience for 24 hours after the ban is\napplied.\n\n#### Ban Duration\n\nNot all transgressions are the same, so not all bans should be the same\nlength. This API lets you configure the duration of the ban, in seconds,\nwith the `Duration` field. To specify a permanent ban, set the field to\n`-1`. You may also want to dynamically configure the ban duration based on\nthe user's ban history, which you can query for using\n`Class.Players:GetBanHistoryAsync()`. For example, you may want to\nconsider the number of bans, the duration of previous bans, or build logic\noff of the notes you save under `PrivateReason` which can be up to 1000\ncharacters and are not text filtered. `PrivateReason` notes are never\nshared with the client and can be considered safe from attackers.\n\n#### Errors and Throttling\n\nThis method invokes an HTTP call to backend services which are subject to\nthrottling and may fail. If you're calling this API with more than one\n`Class.Player.UserId|UserId`, this method will attempt to make the HTTP\ncall for each ID. It will then aggregate any error messages and join them\nas a comma separated list. For example, if this method is invoked for five\nusers and requests for those with `Class.Player.UserId|UserIds` 2 and 4\nfail, the following error message appears:\n\n`HTTP failure for UserId 2: Timedout, HTTP 504 (Service unavailable) failure for UserId 4: Service exception`\n\nThe message will always include `failure for UserId {}` if it is an HTTP\nerror.\n\n#### Client-Side Requirement\n\nBecause of the risks associated with banning users, this method may only\nbe called on the backend experience server (client-side calls will result\nin an error). You may test this API in Studio, during\n[collaborative](../../../projects/collaboration.md) creation, or in a\n[team test](../../../studio/testing-modes.md#collaborative-testing), but\nthe bans will not apply to production.\n\nThis API uses the\n[User Restrictions Open Cloud API](/cloud/reference/UserRestriction). You\nwill be able to utilize these APIs to manage your bans in third party\napplications.\n",
+      "code_samples": [
+        "Players-Ban"
+      ],
+      "parameters": [
+        {
+          "name": "config",
+          "type": "Dictionary",
+          "default": null,
+          "summary": "- `UserIds` (required; array) — Array of `Class.Player.UserId|UserIds`\n  of players to be banned. Max size is `50`.\n\n- `ApplyToUniverse` (optional; boolean) — Whether ban propagates to\n  all places within the experience universe. Default is `true`.\n\n- `Duration` (required; integer) — Duration of the ban, in seconds.\n  Permanent bans should have a value of `-1`. `0` and all other\n  negative values are invalid.\n\n- `DisplayReason` (required; string) — The message that will be\n  displayed to users when they attempt to and fail to join an\n  experience. Maximum string length is `400`.\n\n- `PrivateReason` (required; string) — Internal messaging that will be\n  returned when querying the user's ban history. Maximum string length\n  is `1000`.\n\n- `ExcludeAltAccounts` (optional; boolean) — When `true`, Roblox does\n  not attempt to ban alternate accounts. Default is `false`.\n\n- `ApplyDeviceBlock` (optional; boolean) — When `true`, Roblox will\n  block banned users' devices from rejoining the experience for 24\n  hours after the ban is applied. Default is `false`. The block can be\n  overridden by unbanning a user via a call to\n  `Class.Players:UnbanAsync()`. Note that unbanning a user through any\n  other method will not lift the device block.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Players",
+        "Consequences"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

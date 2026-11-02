@@ -1,0 +1,60 @@
+{
+  "symbol_id": "classes/AssetService/methods/AssetService:ComposeDecalAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AssetService.yaml",
+  "source_sha256": "44605093ec1bbabbb7eecf9ffe139040bf3e4a77011fd78fe989f16e2b93c2c1",
+  "member_sha256": "111cfb7582a85834ad726bb68e3c9fdd47ed7758c3b79c1e614cc0e22f68bd38",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AssetService:ComposeDecalAsync",
+      "summary": "Modifies an existing `Class.Decal` to contain a composite PBR textures\ncreated by layering the provided textures in the order they are provided\nin the `layers` array. Textures layer based on the alpha value of the\ncolor map.\n",
+      "description": "Modifies an existing `Class.Decal` to contain a composed texture derived\nfrom one or more layered texture sets. Each set can include color,\nroughness, metalness, and normal maps. Each layer in `layers` is\ncomposited in the order they are provided, with the color map alpha\nchannel used to determine blending.\n\n- There is a limit of 8 layers.\n- Layering order is bottom-to-top: the first layer in the list provides\n  the bottom-most textures.\n- Each dictionary table should contain the following key-value pairs:\n  - **ColorMap**: A `Datatype.Content` referencing a color (albedo)\n    texture by assetId.\n  - **RoughnessMap**: A `Datatype.Content` referencing a roughness texture\n    by assetId.\n  - **MetalnessMap**: A `Datatype.Content` referencing a metalness texture\n    by assetId.\n  - **NormalMap**: A `Datatype.Content` referencing a normal texture by\n    assetId.\n- `ColorMap` is mandatory in every layer. The ColorMap's alpha channel is\n  used to control blending of the entire layer.\n- `NormalMap`, `MetalnessMap`, `RoughnessMap` are optional. If omitted,\n  this layer doesn't perform any blending for those maps.\n\nCalling this method on a `Class.Decal` that already has a pending\n`ComposeDecalAsync` call in progress raises an error; wait for the first\ncall to resolve before issuing another on the same instance.\n",
+      "code_samples": [
+        "AssetService-ComposeDecalAsync"
+      ],
+      "parameters": [
+        {
+          "name": "decal",
+          "type": "Decal",
+          "default": null,
+          "summary": "A `Class.Decal` instance that will be modified to contain a\nrepresentation of the layers. Any existing maps on this instance will\nbe cleared.\n"
+        },
+        {
+          "name": "layers",
+          "type": "Array",
+          "default": null,
+          "summary": "An array of dictionary tables that maps PBR names to\n`Datatype.Content` IDs.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

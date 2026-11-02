@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/Workspace/methods/Workspace:GetPhysicsThrottling",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Workspace.yaml",
+  "source_sha256": "2b92adb3943e0ed523ad8df7289e83753da8421e71f469279cb8d0162197fc80",
+  "member_sha256": "79257c9f87bc1e6630e022510805e7933e8a2f37bbf463dbb2fdcdc04d92e6ed",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Workspace:GetPhysicsThrottling",
+      "summary": "Returns an integer, between 0 and 100, representing the percentage of real\ntime that physics simulation is currently being throttled to.\n",
+      "description": "Returns an integer, between `0` and `100`, representing the percentage of\nreal time that physics simulation is currently being throttled to. Physics\nthrottling occurs when the physics engine detects it cannot keep up with\nthe game in real time. When physics is being throttled, it will update\nless frequently causing `Class.BasePart|BaseParts` to appear to move\nslower.\n\nObjects associated with `Class.Humanoid|Humanoids` are exempt from physics\nthrottling.\n\n#### See also\n\n- `Class.Workspace:SetPhysicsThrottleEnabled()`.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "int",
+          "summary": "The percentage of real time that physics simulation is currently being\nthrottled to.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "WorldRoot"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,4 @@
+   local enemy = {
+   	Name = "Spike",
+   }
+   

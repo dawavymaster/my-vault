@@ -1,0 +1,503 @@
+{
+  "startedUtc": "2026-10-16T08:28:28.435037+00:00",
+  "endedUtc": "2026-10-16T08:28:29.424077+00:00",
+  "elapsedSeconds": 0.9850000000005821,
+  "software": {
+    "Pillow": "12.3.0",
+    "NumPy": "2.5.3"
+  },
+  "tests": [
+    {
+      "name": "same seed reproducible RGBA",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "different seed changes sparks image",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "insertion and order preserve existing named trajectories",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "24 and60 Hz common-time analytic state agreement",
+      "passed": true,
+      "details": {
+        "maximumCoordinateDelta": 0.0,
+        "commonTimes": 16
+      }
+    },
+    {
+      "name": "inactive before start and exact cleanup",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "no spark before birth or at lifetime end",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "all frame outer alpha borders are zero",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "active frames contain partially covered alpha edges",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "fully transparent pixels have zero RGB",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "atlas is1024 square with16 correctly ordered payloads",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "eight-pixel cell padding transparent",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "sampled final three frames contain no residual alpha",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "deliberate frame-order defect detected",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "deliberate padding defect detected",
+      "passed": true,
+      "details": null
+    }
+  ],
+  "passed": 14,
+  "total": 14,
+  "frames": [
+    {
+      "index": 0,
+      "timeSeconds": 0.0,
+      "path": "frames/000.png",
+      "cell": [
+        0,
+        0
+      ],
+      "payloadOriginPixels": [
+        8,
+        8
+      ],
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9",
+      "rawRgbaSha256": "2a589ae1f2fa2a6328223ff195a29c9244bec633dca49139f6f231e1d79c0eb2",
+      "alphaMax": 0,
+      "nonzeroAlphaPixels": 0,
+      "partialAlphaPixels": 0,
+      "activeSparkIds": []
+    },
+    {
+      "index": 1,
+      "timeSeconds": 0.078125,
+      "path": "frames/001.png",
+      "cell": [
+        1,
+        0
+      ],
+      "payloadOriginPixels": [
+        264,
+        8
+      ],
+      "sha256": "a8d13577e84777001ffd3f26497b3f80d3afa8e7570b2faf586b4d99282a448a",
+      "rawRgbaSha256": "86246e9cf39c63e9a25ed7392498634f59a2b36e91322ef1119b3aa1f8a6996f",
+      "alphaMax": 220,
+      "nonzeroAlphaPixels": 4072,
+      "partialAlphaPixels": 4072,
+      "activeSparkIds": []
+    },
+    {
+      "index": 2,
+      "timeSeconds": 0.15625,
+      "path": "frames/002.png",
+      "cell": [
+        2,
+        0
+      ],
+      "payloadOriginPixels": [
+        520,
+        8
+      ],
+      "sha256": "fd44191029b1313d4cb4e038d4c2f7602ef8450c2e2cbe43be6a695ceebfead7",
+      "rawRgbaSha256": "88c407c4f18af02002c9103645ec4a8b2d01b9ed441868f43fd444cbcea6b165",
+      "alphaMax": 243,
+      "nonzeroAlphaPixels": 6340,
+      "partialAlphaPixels": 6340,
+      "activeSparkIds": [
+        "spark-01",
+        "spark-02",
+        "spark-04",
+        "spark-05",
+        "spark-06",
+        "spark-07",
+        "spark-08"
+      ]
+    },
+    {
+      "index": 3,
+      "timeSeconds": 0.234375,
+      "path": "frames/003.png",
+      "cell": [
+        3,
+        0
+      ],
+      "payloadOriginPixels": [
+        776,
+        8
+      ],
+      "sha256": "270343c310e4da776be5c2068e2968f86679e69f75cbb04089b1755f06fb62b8",
+      "rawRgbaSha256": "83cf1d3ed50a18d3d63df02c0b85cf8d90e7d87131c46303b8ac0ac7f57f2761",
+      "alphaMax": 244,
+      "nonzeroAlphaPixels": 8378,
+      "partialAlphaPixels": 8378,
+      "activeSparkIds": [
+        "spark-00",
+        "spark-01",
+        "spark-02",
+        "spark-03",
+        "spark-04",
+        "spark-05",
+        "spark-06",
+        "spark-07",
+        "spark-08",
+        "spark-09",
+        "spark-10",
+        "spark-11",
+        "spark-12",
+        "spark-13"
+      ]
+    },
+    {
+      "index": 4,
+      "timeSeconds": 0.3125,
+      "path": "frames/004.png",
+      "cell": [
+        0,
+        1
+      ],
+      "payloadOriginPixels": [
+        8,
+        264
+      ],
+      "sha256": "32e2b2a92129eba19e83c98b0eb74be4290c202e205815102d08204ab2e06a68",
+      "rawRgbaSha256": "931b8d8cc95b1ad6dbea7f3ecee7d5a5f1e6663103e8db1d7e31c09819aebc3c",
+      "alphaMax": 222,
+      "nonzeroAlphaPixels": 10203,
+      "partialAlphaPixels": 10203,
+      "activeSparkIds": [
+        "spark-00",
+        "spark-01",
+        "spark-02",
+        "spark-03",
+        "spark-04",
+        "spark-05",
+        "spark-06",
+        "spark-07",
+        "spark-08",
+        "spark-09",
+        "spark-10",
+        "spark-11",
+        "spark-12",
+        "spark-13"
+      ]
+    },
+    {
+      "index": 5,
+      "timeSeconds": 0.390625,
+      "path": "frames/005.png",
+      "cell": [
+        1,
+        1
+      ],
+      "payloadOriginPixels": [
+        264,
+        264
+      ],
+      "sha256": "224919292e8d2347e3a5abfb7d792042a9dee5f75b0083197d8a7d43286ffbde",
+      "rawRgbaSha256": "351326fa6d7c95133aedc5702a5d6b15a23bcb2dcabc74463dcb277be7b75a89",
+      "alphaMax": 199,
+      "nonzeroAlphaPixels": 11817,
+      "partialAlphaPixels": 11817,
+      "activeSparkIds": [
+        "spark-00",
+        "spark-01",
+        "spark-02",
+        "spark-03",
+        "spark-04",
+        "spark-05",
+        "spark-06",
+        "spark-07",
+        "spark-08",
+        "spark-09",
+        "spark-10",
+        "spark-11",
+        "spark-12",
+        "spark-13"
+      ]
+    },
+    {
+      "index": 6,
+      "timeSeconds": 0.46875,
+      "path": "frames/006.png",
+      "cell": [
+        2,
+        1
+      ],
+      "payloadOriginPixels": [
+        520,
+        264
+      ],
+      "sha256": "c75339226091e6c441ead3805a97a7740fa070072d375508f466cd25dad788b9",
+      "rawRgbaSha256": "aecc9cec0fcafe38140407e70136bd1ada70943292549cfd65636762ffbf4c84",
+      "alphaMax": 185,
+      "nonzeroAlphaPixels": 13094,
+      "partialAlphaPixels": 13094,
+      "activeSparkIds": [
+        "spark-00",
+        "spark-01",
+        "spark-02",
+        "spark-03",
+        "spark-04",
+        "spark-05",
+        "spark-06",
+        "spark-07",
+        "spark-08",
+        "spark-09",
+        "spark-10",
+        "spark-11",
+        "spark-12",
+        "spark-13"
+      ]
+    },
+    {
+      "index": 7,
+      "timeSeconds": 0.546875,
+      "path": "frames/007.png",
+      "cell": [
+        3,
+        1
+      ],
+      "payloadOriginPixels": [
+        776,
+        264
+      ],
+      "sha256": "70a73ba6c5a848f5f4f9b8df302077f7dc0b77983a4330d5154eab80b2798a42",
+      "rawRgbaSha256": "a046a4d13961b47112ad6664c4c4bfc3619654477ed785ad6dc64e57c043133c",
+      "alphaMax": 171,
+      "nonzeroAlphaPixels": 14155,
+      "partialAlphaPixels": 14155,
+      "activeSparkIds": [
+        "spark-00",
+        "spark-01",
+        "spark-02",
+        "spark-03",
+        "spark-04",
+        "spark-05",
+        "spark-06",
+        "spark-07",
+        "spark-08",
+        "spark-09",
+        "spark-10",
+        "spark-11",
+        "spark-12",
+        "spark-13"
+      ]
+    },
+    {
+      "index": 8,
+      "timeSeconds": 0.625,
+      "path": "frames/008.png",
+      "cell": [
+        0,
+        2
+      ],
+      "payloadOriginPixels": [
+        8,
+        520
+      ],
+      "sha256": "95f188974b641d58035e5867b3ba78489a63f34d11bc6b6e0af564129d18e095",
+      "rawRgbaSha256": "40bfa238fa77a4d4dc6c6349d8db9face90e36711d2db3284d17566b5d3f629a",
+      "alphaMax": 154,
+      "nonzeroAlphaPixels": 14904,
+      "partialAlphaPixels": 14904,
+      "activeSparkIds": [
+        "spark-00",
+        "spark-03",
+        "spark-06",
+        "spark-07",
+        "spark-09",
+        "spark-10",
+        "spark-11",
+        "spark-12",
+        "spark-13"
+      ]
+    },
+    {
+      "index": 9,
+      "timeSeconds": 0.703125,
+      "path": "frames/009.png",
+      "cell": [
+        1,
+        2
+      ],
+      "payloadOriginPixels": [
+        264,
+        520
+      ],
+      "sha256": "53f8f082a215fbc3218011b033ddcc3d9872533a906978a97ea8961a91bb6fe3",
+      "rawRgbaSha256": "dbc8e90ac59e4023f866b92285568a3e6c527fc3acb14c3c16983cf607527058",
+      "alphaMax": 136,
+      "nonzeroAlphaPixels": 15303,
+      "partialAlphaPixels": 15303,
+      "activeSparkIds": [
+        "spark-00",
+        "spark-06",
+        "spark-07",
+        "spark-09",
+        "spark-10",
+        "spark-12"
+      ]
+    },
+    {
+      "index": 10,
+      "timeSeconds": 0.78125,
+      "path": "frames/010.png",
+      "cell": [
+        2,
+        2
+      ],
+      "payloadOriginPixels": [
+        520,
+        520
+      ],
+      "sha256": "896d965da96d0ed56f45e51561cab01e2e8417f16b9d8c71b689079bb8095db9",
+      "rawRgbaSha256": "1716043367e81daf20793bccaa6f652f608aca8c55bcd63a95d89caf7d7b4561",
+      "alphaMax": 115,
+      "nonzeroAlphaPixels": 15528,
+      "partialAlphaPixels": 15528,
+      "activeSparkIds": [
+        "spark-00"
+      ]
+    },
+    {
+      "index": 11,
+      "timeSeconds": 0.859375,
+      "path": "frames/011.png",
+      "cell": [
+        3,
+        2
+      ],
+      "payloadOriginPixels": [
+        776,
+        520
+      ],
+      "sha256": "9625ab958921c0745aa85d6d34ccb520f8eed06aa46abab9a4f91a015ab08b3c",
+      "rawRgbaSha256": "35daec105b684869ed0d1c186b4f273fc830157811f0ae2c6ea879591eeff232",
+      "alphaMax": 89,
+      "nonzeroAlphaPixels": 15468,
+      "partialAlphaPixels": 15468,
+      "activeSparkIds": []
+    },
+    {
+      "index": 12,
+      "timeSeconds": 0.9375,
+      "path": "frames/012.png",
+      "cell": [
+        0,
+        3
+      ],
+      "payloadOriginPixels": [
+        8,
+        776
+      ],
+      "sha256": "316c84effc82c4d31ebe4f13016e45da610008f4222d90ec096704fb2ffb7e24",
+      "rawRgbaSha256": "a33d2651cf055214aedee26b031910939223a3a4eed382258ed824a25e813d85",
+      "alphaMax": 56,
+      "nonzeroAlphaPixels": 15088,
+      "partialAlphaPixels": 15088,
+      "activeSparkIds": []
+    },
+    {
+      "index": 13,
+      "timeSeconds": 1.015625,
+      "path": "frames/013.png",
+      "cell": [
+        1,
+        3
+      ],
+      "payloadOriginPixels": [
+        264,
+        776
+      ],
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9",
+      "rawRgbaSha256": "2a589ae1f2fa2a6328223ff195a29c9244bec633dca49139f6f231e1d79c0eb2",
+      "alphaMax": 0,
+      "nonzeroAlphaPixels": 0,
+      "partialAlphaPixels": 0,
+      "activeSparkIds": []
+    },
+    {
+      "index": 14,
+      "timeSeconds": 1.09375,
+      "path": "frames/014.png",
+      "cell": [
+        2,
+        3
+      ],
+      "payloadOriginPixels": [
+        520,
+        776
+      ],
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9",
+      "rawRgbaSha256": "2a589ae1f2fa2a6328223ff195a29c9244bec633dca49139f6f231e1d79c0eb2",
+      "alphaMax": 0,
+      "nonzeroAlphaPixels": 0,
+      "partialAlphaPixels": 0,
+      "activeSparkIds": []
+    },
+    {
+      "index": 15,
+      "timeSeconds": 1.171875,
+      "path": "frames/015.png",
+      "cell": [
+        3,
+        3
+      ],
+      "payloadOriginPixels": [
+        776,
+        776
+      ],
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9",
+      "rawRgbaSha256": "2a589ae1f2fa2a6328223ff195a29c9244bec633dca49139f6f231e1d79c0eb2",
+      "alphaMax": 0,
+      "nonzeroAlphaPixels": 0,
+      "partialAlphaPixels": 0,
+      "activeSparkIds": []
+    }
+  ],
+  "scope": "native-resolution offline analytic RGBA authoring and diagnostics; no Roblox execution",
+  "limits": [
+    "Standard linear-light source-over diagnostic, not Roblox additive blending",
+    "No device mip/filter/flipbook test",
+    "No scene orientation or target visibility test",
+    "Frame order recorded and reconstructed offline, not confirmed in engine",
+    "No guarantee8px padding suffices at all mip levels",
+    "Seed controls authored trajectories, not Roblox emitter randomness"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Workspace/properties/Workspace.SandboxedInstanceMode",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Workspace.yaml",
+  "source_sha256": "2b92adb3943e0ed523ad8df7289e83753da8421e71f469279cb8d0162197fc80",
+  "member_sha256": "8d209bbf110ce3042836068f4007d75889822e3492c6e6d55e72f2f5ee786d3f",
+  "source_ordinals": [
+    38
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Workspace.SandboxedInstanceMode",
+      "summary": "Controls whether sandboxed instance mode (script capabilities) is enabled.\n",
+      "description": "When set to `Enum.SandboxedInstanceMode|Experimental`, the engine enables\nsandboxed instance mode, which lets you use script capabilities.\n",
+      "code_samples": [],
+      "type": "SandboxedInstanceMode",
+      "tags": [
+        "NotScriptable"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Permissions",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "WorldRoot"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/SurfaceAppearance/properties/SurfaceAppearance.NormalMap",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SurfaceAppearance.yaml",
+  "source_sha256": "053467db3143e34239a1d8bca8c6dd2755eefc875d58685ffefa4bce9a796837",
+  "member_sha256": "f30dbb8d8ae763c6c018121784d25ce213f2170ab8be6cbfb0577945058ebcc4",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "SurfaceAppearance.NormalMap",
+      "summary": "Modifies the lighting of the surface by adding bumps, dents, cracks, and\ncurves.\n",
+      "description": "This property modifies the lighting of the surface by adding bumps, dents,\ncracks, and curves, without adding more polygons. The normal map is an RGB\nimage that modifies the surface's normal vector used for lighting\ncalculations. Its **R**, **G**, and **B** channels correspond to the\n**X**, **Y**, and **Z** components of the local surface vector\nrespectively, and byte values of 0 and 255 for each channel correspond\nlinearly to normal vector components of -1 and 1.016 respectively. This\nrange is stretched slightly from -1 to 1 so that a byte value of 127 maps\nto exactly 0.\n\nThe normal vector's **Z** axis is always defined as the direction of the\nunderlying mesh's normal. A uniform `(127, 127, 255)` image translates to\na completely flat normal map where the normal is everywhere perpendicular\nto the mesh surface; this format is referred to as a \"tangent space\"\nnormal map. Note that Roblox does not support world space or object space\nnormal maps.\n\nIncorrectly flipped normal components can make bumps appear like indents.\nIf you import a normal map and notice the lighting looks off, you may need\nto invert the **G** channel of the image. The **X** and **Y** axes of the\ntangent space frame correspond to the **X** and **Y** directions in the\nimage after it's transformed by the mesh UVs. If you view your normal map\nin an image editor as if it were displayed on a surface, normals pointing\ntowards the right side of the screen should appear more red, and normals\npointing towards the top side of your screen should appear more green. The\nterms \"DirectX format\" and \"OpenGL format\" are sometimes used to describe\nwhether the **G** channel of the normal map is inverted or not (Roblox\nexpects the OpenGL format).\n\nRoblox also expects imported meshes to include tangents. Modeling software\nmay also refer to this as \"tangent space\" information. If you apply a\nnormal map and it does not seem to make any visual difference, you may\nneed to re-export your mesh along with its tangent information from the\nmodeling software.\n\nSee [here](../../../art/modeling/surface-appearance.md#normal) for more\ninformation.\n",
+      "code_samples": [],
+      "type": "ContentId",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "PluginSecurity",
+        "write": "PluginSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

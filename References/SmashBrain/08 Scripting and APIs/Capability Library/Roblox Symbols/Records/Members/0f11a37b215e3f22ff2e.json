@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/Trail/methods/Trail:Clear",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Trail.yaml",
+  "source_sha256": "ab793ac5eec5ddb20b1a08e4cdbd599e1a7d30146794c3064d2a37542ef161d9",
+  "member_sha256": "91a8787d13e0711f6451502bcb7cc5b8de2784c958692470e151b25dbb1c764a",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Trail:Clear",
+      "summary": "Clears the segments of the trail.\n",
+      "description": "This method immediately clears all segments of the trail and is useful for\ncleaning up trails with longer lifetimes or for cases where the trail\nshould be removed because of a specific action.\n\nCalling this method only affects existing segments. To clear existing\ntrail segments **and** temporarily prevent new segments from being drawn,\ntoggle the trail's `Class.Trail.Enabled|Enabled` property to `false` at\nthe same time.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/AudioTextToSpeech/properties/AudioTextToSpeech.IsPlaying",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioTextToSpeech.yaml",
+  "source_sha256": "60bcb0d9c3ec3fc048d96b47318d410a9b668e27ca4d8d601714c2c63b6bd4f4",
+  "member_sha256": "afa49a456e68c12e40ff335086976b649ebd1704b1f8846cebc271c2bd9cfd66",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AudioTextToSpeech.IsPlaying",
+      "summary": "Denotes whether the `Class.AudioTextToSpeech` object is currently playing.\n",
+      "description": "Denotes whether the `Class.AudioTextToSpeech` object is currently playing.\nThis property is read-only, but replicates. To play and stop an\n`Class.AudioTextToSpeech` object at runtime, use the\n`Class.AudioTextToSpeech:Play()|Play()` and\n`Class.AudioTextToSpeech:Pause()|Pause()` methods.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "RobloxEngineSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Playback",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

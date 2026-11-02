@@ -1,0 +1,67 @@
+{
+  "symbol_id": "classes/TweenService/methods/TweenService:Create",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TweenService.yaml",
+  "source_sha256": "99d1b66a5527ca1e8c8538294a5b591c68f1e353f56662f442a757bc0ab609e9",
+  "member_sha256": "074dd9ad4d09a11f28b7034a5e748580536cd90172fe6bd37ecd8b76ae3df3a0",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "TweenService:Create",
+      "summary": "Creates a new `Class.Tween` given the object whose properties are to be\ntweened, a `Datatype.TweenInfo`, and a dictionary of goal property values.\n",
+      "description": "This constructor creates a new `Class.Tween` from three arguments: the\nobject to tween, the `Datatype.TweenInfo` specifications, and a table\ncontaining the properties to tween and values to tween to.\n\nThe `propertyTable` parameter needs to be a dictionary where the keys are\nthe string names of the property (for example `Position`, `Transparency`,\nor `Color`), and the values are the property targets at the end of the\ntween.\n\nThe `Class.Tween` created using this function is unique to the object\ngiven as the `instance` parameter. To apply the same tween to another\nobject, call this function again with the new object.\n",
+      "code_samples": [
+        "Tween-Creation",
+        "Looped-Tween"
+      ],
+      "parameters": [
+        {
+          "name": "instance",
+          "type": "Instance",
+          "default": null,
+          "summary": "The `Class.Instance` whose properties are to be tweened.\n"
+        },
+        {
+          "name": "tweenInfo",
+          "type": "TweenInfo",
+          "default": null,
+          "summary": "The `Datatype.TweenInfo` to be used.\n"
+        },
+        {
+          "name": "propertyTable",
+          "type": "Dictionary",
+          "default": null,
+          "summary": "A dictionary of properties, and their target values, to be tweened.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Tween",
+          "summary": "The newly created `Class.Tween` configured to interpolate the given\nproperties toward their target values. Call `Class.TweenBase:Play()`\non the returned object to start the tween.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

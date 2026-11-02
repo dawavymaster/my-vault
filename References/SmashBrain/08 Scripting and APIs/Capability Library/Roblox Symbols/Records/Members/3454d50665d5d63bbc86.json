@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/UIPageLayout/properties/UIPageLayout.TouchInputEnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UIPageLayout.yaml",
+  "source_sha256": "e56a0c574c6c8519c3a8527ef8de18e5aef0c1224d6ea214ab0f63421f489034",
+  "member_sha256": "bab867a93f49ae70cbb2adaa59cf4418afb885c416448c310ceaf9e200168688",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UIPageLayout.TouchInputEnabled",
+      "summary": "Controls touch scrolling, in case this is a non-interactive layout.\nDefaults to true.\n",
+      "description": "When set to true, touch-based swipe gestures navigate between pages. Set\nthis to false for layouts where touch input should not trigger page\ntransitions, such as non-interactive displays. Defaults to `true`.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Input",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "UIGridStyleLayout"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

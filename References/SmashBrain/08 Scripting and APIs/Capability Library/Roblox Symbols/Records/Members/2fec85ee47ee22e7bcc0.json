@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Tool/properties/Tool.RequiresHandle",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Tool.yaml",
+  "source_sha256": "bc4b46bc647727b287b890a88a59937dded4091f574ab82b3337c6f2392bd3e0",
+  "member_sha256": "e64de493277c1cbb8ce4cd014fae524af32739f80178a63b4abe976a550ae82b",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Tool.RequiresHandle",
+      "summary": "Determines whether a `Class.Tool` functions without a handle.\n",
+      "description": "This property determines whether a `Class.Tool` functions without a\nhandle.\n\nA tool has a handle when it contains a child part named **Handle**. Tools\nwith handles typically require the player equipping them to hold an object\nto use them, for instance weapons. Tools without handles typically don't\nrequire the player equipping them to hold anything to use them, for\ninstance \"fly\" or \"summon\" tools.\n\nWhen set to `true`, the tool will function only with a handle. When set to\n`false`, the tool will function even without a handle.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "BackpackItem"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

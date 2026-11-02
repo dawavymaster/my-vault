@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/UIStroke/properties/UIStroke.LineJoinMode",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UIStroke.yaml",
+  "source_sha256": "d005a1fe415e053d991d27e1034f4a31f9fe0f703434ba1c6bab775019c2856f",
+  "member_sha256": "b50b2be8890c6e52f1f6cc6f1b1f46a1a62adf7e4b32ab4998cf69befd801c20",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UIStroke.LineJoinMode",
+      "summary": "Determines how corners are interpreted.\n",
+      "description": "This property determines how corners are interpreted. It accepts an\n`Enum.LineJoinMode` value of either `Enum.LineJoinMode.Round|Round`\n(default), `Enum.LineJoinMode.Bevel|Bevel`, or\n`Enum.LineJoinMode.Miter|Miter`.\n\n<figure>\n<img src=\"../../../assets/ui/ui-objects/UIStroke-LineJoinMode-Round.png\" width=\"376\" />\n<figcaption><code>LineJoinMode</code> = <code>Enum.LineJoinMode.Round|Round</code></figcaption>\n</figure>\n<figure>\n<img src=\"../../../assets/ui/ui-objects/UIStroke-LineJoinMode-Bevel.png\" width=\"376\" />\n<figcaption><code>LineJoinMode</code> = <code>Enum.LineJoinMode.Bevel|Bevel</code></figcaption>\n</figure>\n<figure>\n<img src=\"../../../assets/ui/ui-objects/UIStroke-LineJoinMode-Miter.png\" width=\"376\" />\n<figcaption><code>LineJoinMode</code> = <code>Enum.LineJoinMode.Miter|Miter</code></figcaption>\n</figure>\n",
+      "code_samples": [],
+      "type": "LineJoinMode",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "UIComponent"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

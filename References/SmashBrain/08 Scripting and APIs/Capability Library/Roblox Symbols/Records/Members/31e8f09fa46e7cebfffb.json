@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/MaterialVariant/properties/MaterialVariant.CustomPhysicalProperties",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MaterialVariant.yaml",
+  "source_sha256": "c266db2c2517353f91e8f130a450b36eb3373fba4010dddae3be63ce4b98aae8",
+  "member_sha256": "1e5d7c532726355f82168cfa5dfdbfdb7f85008a29202433da7671845f2db88c",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "MaterialVariant.CustomPhysicalProperties",
+      "summary": "Determines the physical properties of parts whose material resolves to\nthis variant.\n",
+      "description": "Determines the physical properties, such as density, friction, and\nelasticity, of parts whose material resolves to this variant.\n\nThe assigned `Datatype.PhysicalProperties` apply only when that value was\nconstructed with explicit values. Otherwise the physical properties are\ninherited, falling back first to the base-material override configured on\nthe parent `Class.MaterialService`, and if none is set, to the default\nphysical properties of the variant's\n`Class.MaterialVariant.BaseMaterial|BaseMaterial` category.\n\nThe default value is a `Datatype.PhysicalProperties` constructed without\nexplicit values, so an unmodified variant inherits its base material's\nphysical properties.\n",
+      "code_samples": [],
+      "type": "PhysicalProperties",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Material",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Material"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

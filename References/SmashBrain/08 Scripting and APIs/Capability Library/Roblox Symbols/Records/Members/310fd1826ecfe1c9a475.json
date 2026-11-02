@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/TextLabel/properties/TextLabel.TextWrapped",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextLabel.yaml",
+  "source_sha256": "2591bdc586ffd70b3792fa6705e26b5a64867446d9a155fed0c4b8e78d468991",
+  "member_sha256": "9e7e1619179b0117436eccca1342a4c7739585a6f05a56df2124fbedaefd9920",
+  "source_ordinals": [
+    23
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextLabel.TextWrapped",
+      "summary": "Determines if text wraps to multiple lines within the `Class.TextLabel`\n",
+      "description": "When enabled, this property will render text on multiple lines within a\n`Class.TextLabel` element's space so that\n`Class.TextLabel.TextBounds|TextBounds` will never exceed the\n`Class.GuiBase2d.AbsoluteSize` of the element. This is achieved by\nbreaking long lines of text into multiple lines.\n\nLine breaks will prefer whitespace; should a long unbroken word exceed the\nwidth of the element, that word will be broken into multiple lines.\n\nIf further line breaks would cause the vertical height of the text (the\n**Y** component of `Class.TextLabel.TextBounds|TextBounds`) to exceed the\nvertical height of the element (the **Y** component of\n`Class.GuiBase2d.AbsoluteSize`), then that line will not be rendered at\nall.\n",
+      "code_samples": [
+        "Long-Text-Wrapping"
+      ],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Text",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiLabel"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

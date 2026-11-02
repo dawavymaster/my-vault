@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Humanoid/properties/Humanoid.TargetPoint",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "d3444dc6a5edde8668e696d6e806f17ab2d1a076f281e42ecf69c7c224505333",
+  "source_ordinals": [
+    31
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Humanoid.TargetPoint",
+      "summary": "Describes the 3D position where the `Class.Player` controlling the\n`Class.Humanoid` last clicked in the world while using a `Class.Tool`.\n",
+      "description": "**Do not use** This property only works with Experimental Mode enabled,\nwhich has been entirely discontinued.\n\nThis property describes a 3D position in space where the `Class.Player`\ncontrolling this `Class.Humanoid` last clicked with a `Class.Tool`\nequipped.\n\nThis property is primarily used by classic tools to determine what a\nhumanoid is targeting when they activate a tool. If you give an NPC a\nclassic rocket launcher, set their **TargetPoint**, and then call the\ntool's `Class.Tool:Activate()` function, you can make the NPC fire a\nrocket at the target point.\n",
+      "code_samples": [],
+      "type": "Vector3",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Control",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "AvatarBehavior"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

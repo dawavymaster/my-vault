@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/GuiBase2d/properties/GuiBase2d.AbsolutePosition",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GuiBase2d.yaml",
+  "source_sha256": "5da436ca6688fe84c75b8858c08252049e0bff4a96f0c23b5c0bf60add711b28",
+  "member_sha256": "add6b3039099c4c8fa85d87add10cb397b0e3844012021be56986eaf263897c3",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "GuiBase2d.AbsolutePosition",
+      "summary": "Describes the actual screen position of a `Class.GuiBase2d` element, in\npixels.\n",
+      "description": "`Class.GuiBase2d.AbsolutePosition|AbsolutePosition` is a read-only\nproperty that provides the screen position of a `Class.GuiBase2d` element\nin pixels. This represents the actual pixel position at which an element\nrenders as a result of its ancestors' sizes and positions. Note that\n`Class.GuiBase2d.AbsolutePosition|AbsolutePosition` always represents the\ntop-left corner of the `Class.GuiBase2d` element.\n\nIf the `Class.GuiBase2d` is in a `Class.ScreenGui`, the\n`Class.GuiBase2d.AbsolutePosition|AbsolutePosition` property uses the\n`Enum.ScreenInsets|CoreUISafeInsets` viewport coordinate system. The\norigin of this coordinate system is located at the bottom-left corner of\nthe Roblox top bar. Note that this is the same coordinate system used by\nthe `Class.InputObject.Position` property.\n\n<img src=\"/assets/engine-api/classes/GuiBase2d/AbsolutePositionCoordinateSystem.png\" width=\"840\" alt=\"Diagram showing the origin of the AbsolutePosition coordinate system.\" />\n\nSee also `Class.GuiBase2d.AbsoluteRotation|AbsoluteRotation` and\n`Class.GuiBase2d.AbsoluteSize|AbsoluteSize`.\n",
+      "code_samples": [],
+      "type": "Vector2",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "Unsafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

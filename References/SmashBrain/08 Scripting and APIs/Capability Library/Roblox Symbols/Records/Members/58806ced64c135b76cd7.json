@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Workspace/properties/Workspace.StreamingIntegrityMode",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Workspace.yaml",
+  "source_sha256": "2b92adb3943e0ed523ad8df7289e83753da8421e71f469279cb8d0162197fc80",
+  "member_sha256": "4cdc8a11c0725f0f8fdff639a88cb73e63732cc69344524dbafc406e2b5cf06e",
+  "source_ordinals": [
+    43
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Workspace.StreamingIntegrityMode",
+      "summary": "Determines whether streaming integrity mode is active.\n",
+      "description": "If instance [streaming](../../../workspace/streaming/index.md) is enabled,\nan experience may behave in unintended ways if a player's character moves\ninto a region of the world that has not been streamed to their client. The\nstreaming integrity feature offers a way to avoid those potentially\nproblematic situations.\n",
+      "code_samples": [],
+      "type": "StreamingIntegrityMode",
+      "tags": [
+        "NotScriptable"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Streaming",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "WorldRoot"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

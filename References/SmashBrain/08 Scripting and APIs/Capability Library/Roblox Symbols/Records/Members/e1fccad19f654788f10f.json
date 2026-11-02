@@ -1,0 +1,55 @@
+{
+  "symbol_id": "classes/TeleportService/methods/TeleportService:SetTeleportGui",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TeleportService.yaml",
+  "source_sha256": "fdacac99effcc96d2b524aa9a7773827b4bdc64caa3255dcfd380d004f44eb97",
+  "member_sha256": "72db10f31ad88a40abcc147dd6b336721d47751e8e879600d42ec10db205c562",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "TeleportService:SetTeleportGui",
+      "summary": "Sets the custom `Class.ScreenGui|teleport GUI` that will be shown to the\nlocal user during teleportation, prior to the teleport being invoked.\n",
+      "description": "This function sets the custom `Class.ScreenGui|teleport GUI` that will be\nshown to the local user during teleportation, prior to the teleport being\ninvoked.\n\nNote, the `Class.ScreenGui|teleport GUI` will not be used if the\ndestination place is in a different game. It will also not persist across\nmultiple teleports and will need to be set prior to each one.\n\nThis function should only be used on the client. If the teleportation\nfunction is called from the server (as is the case with\n`Class.TeleportService:TeleportAsync()`) then this function should be\ncalled on the client prior to this. One way of doing this is listening to\na `Class.RemoteEvent` that fires several seconds before teleportation.\n\n#### Loading screen\n\nDuring a teleport, while the destination place is loading, the\n_customLoadingScreen_ is parented to the `Class.CoreGui`. Once the place\nhas loaded the `Class.ScreenGui|loading screen` is\n`Class.Instance.Parent|parented` to _nil_.\n\nThis `Class.ScreenGui` can be fetched at the destination place using\n`Class.TeleportService:GetArrivingTeleportGui()`, allowing you to parent\nit to the `Class.PlayerGui` and perform your own transitions.\n\nYou are advised to also `Class.Instance.Parent|parent` the\n`Class.ScreenGui` to the `Class.PlayerGui` in the start place while the\nteleport is initiating.\n\n#### External references\n\nThe teleport GUI and all of its descendants are carried to the destination\nplace, but any property that references an `Class.Instance` **outside**\nthe GUI's own tree is cleared during the teleport. For example, a\n`Class.Sound` inside the GUI whose `Class.Sound.SoundGroup|SoundGroup`\npoints to a `Class.SoundGroup` under `Class.SoundService` will arrive with\nthat reference set to `nil`, because the target lives outside the GUI and\ncannot safely cross the boundary between servers.\n\nReferences that point to other instances **within** the GUI tree are\npreserved. If your loading screen depends on an external instance,\nrecreate that instance inside the GUI tree.\n\n#### Studio Limitation\n\nNote that this service does not work during playtesting in Roblox Studio;\nto test aspects of your experience using it, you must publish the\nexperience and play it in the Roblox application.\n",
+      "code_samples": [
+        "teleporting-the-local-player"
+      ],
+      "parameters": [
+        {
+          "name": "gui",
+          "type": "Instance",
+          "default": null,
+          "summary": "The loading `Class.ScreenGui` that is to be displayed during\nteleportation.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "UI",
+        "Teleport"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,4 @@
+   local GameSettings = {}
+
+   return GameSettings
+   

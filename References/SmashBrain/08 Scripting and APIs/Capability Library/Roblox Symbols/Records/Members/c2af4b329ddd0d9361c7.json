@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/EditableMesh/methods/EditableMesh:GetVerticesWithUV",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/EditableMesh.yaml",
+  "source_sha256": "651ee351f71685090ff2cd1583c46a71bf7e7dc20bef423a7b9e349ff05b5576",
+  "member_sha256": "d12e1fd30889d0b7db23216bb9729d0d6ef9c5aa548bf83d62d8a7f6a461f49c",
+  "source_ordinals": [
+    65
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "EditableMesh:GetVerticesWithUV",
+      "summary": "Returns an array of vertex IDs that use the given UV ID.\n",
+      "description": "Returns an array of vertex IDs that use the given UV ID. Use together with\n`Class.EditableMesh:GetFacesWithUV()|GetFacesWithUV()` to obtain all\nface/vertex pairs.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "uvId",
+          "type": "int64",
+          "default": null,
+          "summary": "UV ID to find vertices for.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "List of vertex IDs that use the provided UV ID.\n"
+        }
+      ],
+      "tags": [
+        "CustomLuaState"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": [
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

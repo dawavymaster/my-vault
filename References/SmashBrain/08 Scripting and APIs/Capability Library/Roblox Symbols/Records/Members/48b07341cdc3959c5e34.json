@@ -1,0 +1,29 @@
+{
+  "symbol_id": "datatypes/NumberSequenceKeypoint/properties/NumberSequenceKeypoint.Envelope",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/NumberSequenceKeypoint.yaml",
+  "source_sha256": "0b4792ea564079bbfd9694e7d2d21bcc08c5538130cdcb587a4cf5d67b305137",
+  "member_sha256": "2d0c539dbb8c3d833bf64fd70fe4907e9e4772095d398178b91a5d25dcf4dced",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "NumberSequenceKeypoint.Envelope",
+      "type": "number",
+      "summary": "The amount of variance allowed from the value.\n",
+      "description": "The amount of variance allowed from the value. For example, a value of 0.5\nwith an envelope of 0.1 could compute to between 0.4 and 0.6 at runtime.\nThe most common use case for this property is to randomize the size of\nparticles (within the envelope) from a\n`Class.ParticleEmitter|ParticleEmitter`.\n",
+      "default": null,
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

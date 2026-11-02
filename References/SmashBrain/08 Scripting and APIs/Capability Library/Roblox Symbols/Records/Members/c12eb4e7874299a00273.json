@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/GuiObject/properties/GuiObject.NextSelectionRight",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GuiObject.yaml",
+  "source_sha256": "bb493687dabcb35792764c2fc47b825ef0920c9bcf45717fb6e25ff2028d4075",
+  "member_sha256": "5601192d6305815b8f334ebd36e2daa943b5c6efab18c79d6ea4fb1d330afd5e",
+  "source_ordinals": [
+    18
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "GuiObject.NextSelectionRight",
+      "summary": "Sets the `Class.GuiObject` which will be selected when the gamepad\nselector is moved to the right.\n",
+      "description": "This property sets the `Class.GuiObject` selected when the user moves the\n[gamepad](../../../input/gamepad.md) selector to the right. If this\nproperty is empty, moving the gamepad to the right will not change the\nselected GUI.\n\nMoving the gamepad selector to the right sets the\n`Class.GuiService.SelectedObject` to this object unless the GUI is not\n`Class.GuiObject.Selectable|Selectable`. Note that this property can be\nset to a GUI element even if it is not\n`Class.GuiObject.Selectable|Selectable`, so you should ensure that the\nvalue of a GUI's selectable property matches your expected behavior.\n\nSee also `Class.GuiObject.NextSelectionUp|NextSelectionUp`,\n`Class.GuiObject.NextSelectionDown|NextSelectionDown`, and\n`Class.GuiObject.NextSelectionLeft|NextSelectionLeft`.\n",
+      "code_samples": [
+        "creating-a-gamepad-selection-grid"
+      ],
+      "type": "GuiObject",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Selection",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiBase2d"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

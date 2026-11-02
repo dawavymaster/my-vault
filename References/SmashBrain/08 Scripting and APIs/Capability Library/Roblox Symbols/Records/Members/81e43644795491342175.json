@@ -1,0 +1,63 @@
+{
+  "symbol_id": "classes/EditableMesh/methods/EditableMesh:SetFacsBonePose",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/EditableMesh.yaml",
+  "source_sha256": "651ee351f71685090ff2cd1583c46a71bf7e7dc20bef423a7b9e349ff05b5576",
+  "member_sha256": "0d47c9acf3bebd8b8b576939b6962ebb13eb0366402dbdc5ae09c59a7a38372a",
+  "source_ordinals": [
+    83
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "EditableMesh:SetFacsBonePose",
+      "summary": "Set `Datatype.CFrame` for an individual bone in a specific FACS action\nunit.\n",
+      "description": "Sets the `Datatype.CFrame` for a single bone within a specific FACS action\nunit pose, without modifying the other bones in that pose. The bone must\nbe virtual. The `Datatype.CFrame` transforms the bone from its initial\nbind-pose position to the target pose position, in the mesh's local space.\nUse this for incremental edits to a FACS pose; use\n`Class.EditableMesh:SetFacsPose()|SetFacsPose()` to set all bones in a\npose at once.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "action",
+          "type": "FacsActionUnit",
+          "default": null,
+          "summary": "FACS action unit for which to set the pose.\n"
+        },
+        {
+          "name": "boneId",
+          "type": "int64",
+          "default": null,
+          "summary": "Bone to set a `Datatype.CFrame` for this pose.\n"
+        },
+        {
+          "name": "cframe",
+          "type": "CFrame",
+          "default": null,
+          "summary": "`Datatype.CFrame` which transforms the bone from the initial bone\n`Datatype.CFrame` in the bind pose of the mesh to the combined bone\n`Datatype.CFrame` for this pose. All `Datatype.CFrame|CFrames` are in\nthe mesh's local space.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

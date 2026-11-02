@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Atmosphere/properties/Atmosphere.Density",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Atmosphere.yaml",
+  "source_sha256": "09fb081c7babf97b4fc43b7bb09b8d31bc8e884a24ebd8919ee5883ee41841bf",
+  "member_sha256": "29ae4969f137ba1db1f6601a7d535ed82fc4b3483d3edde9999ffb1897f0ed0f",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Atmosphere.Density",
+      "summary": "Defines the amount of particles in the `Class.Atmosphere` and essentially\ncontrols how much in-game objects/terrain will be obscured by them.\n",
+      "description": "Defines the amount of particles in the air. The higher the density, the\nmore particles and the more in-game objects/terrain will be obscured by\nthem. Note that density does not **directly** affect the skybox &mdash; it\nmerely affects in-game objects/terrain and visibility of the skybox\nthrough them.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Environment"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

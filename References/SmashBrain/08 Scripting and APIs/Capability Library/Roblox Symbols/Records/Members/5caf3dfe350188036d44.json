@@ -1,0 +1,52 @@
+{
+  "symbol_id": "libraries/string/functions/string.byte",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/libraries/string.yaml",
+  "source_sha256": "38fa6717571966c688736e54bbb9fd5a60a95348cc7d361ce3f34cb313a41554",
+  "member_sha256": "008df6496fd873171ec2f3dd215dfb79c5aef244159384ce90fe33f9766a23b5",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "string.byte",
+      "summary": "Returns the internal numerical codes of the characters\n`s[i], s[i+1], ..., s[j]`. The default value for `i` is `1`; the default\nvalue for `j` is `i`. These indices are corrected following the same rules\nof function string.sub.\n",
+      "description": "Returns the internal numerical codes of the characters\n`s[i], s[i+1], ..., s[j]`. The default value for `i` is 1; the default\nvalue for `j` is `i`. These indices are corrected following the same rules\nof function `Library.string.sub()`.\n\nNumerical codes correspond to single-byte character values (`0`-`255`).\nThe function returns one number per character in the specified range, so\ncalling it on a multi-character slice yields multiple return values. If\nthe resolved range is empty (start index greater than end index after\nadjustment), no values are returned.\n\n```lua\n-- Single character\nprint(string.byte(\"A\")) -- 65\n\n-- Range of characters\nprint(string.byte(\"hello\", 1, 3)) -- 104 101 108\n\n-- Negative indices (counts from end)\nprint(string.byte(\"abc\", -1)) -- 99 (the byte value of 'c')\n\n-- Roundtrip with string.char\nlocal a, b, c = string.byte(\"ABC\", 1, 3)\nprint(string.char(a, b, c)) -- ABC\n```\n",
+      "parameters": [
+        {
+          "name": "s",
+          "type": "string",
+          "default": null,
+          "summary": "The string to extract byte values from.\n"
+        },
+        {
+          "name": "i",
+          "type": "number",
+          "default": 1,
+          "summary": "The starting index of the range of characters to convert.\n"
+        },
+        {
+          "name": "j",
+          "type": "number",
+          "default": "i",
+          "summary": "The ending index of the range of characters to convert.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "int",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "code_samples": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "library",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

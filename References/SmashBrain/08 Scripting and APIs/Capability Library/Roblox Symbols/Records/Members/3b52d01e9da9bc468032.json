@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/Tool/properties/Tool.GripPos",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Tool.yaml",
+  "source_sha256": "bc4b46bc647727b287b890a88a59937dded4091f574ab82b3337c6f2392bd3e0",
+  "member_sha256": "98066ef69d82c99c7acd555f5a9b1a3544857832a168ffd86adcf3e6adceb942",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Tool.GripPos",
+      "summary": "The positional offset of the tool's weld matrix.\n",
+      "description": "This property controls the positional offset of the tool's weld matrix. It\nis one of several properties used to position how the player character\nholds the tool.\n\nOther properties that control how a character holds a tool include\n`Class.Tool.GripUp`, `Class.Tool.GripRight`, and `Class.Tool.GripForward`.\nAll of these properties are stored in a single `Datatype.CFrame` in the\n`Class.Tool.Grip` property.\n",
+      "code_samples": [
+        "grip-stick"
+      ],
+      "type": "Vector3",
+      "tags": [
+        "Hidden",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Transform",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "BackpackItem"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

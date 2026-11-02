@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/EncodingService/methods/EncodingService:ComputeBufferHash",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/EncodingService.yaml",
+  "source_sha256": "bbb05059a7a441cdd255b4e3f7cb0f25978c2b5f9297f1208662446110ff5ae3",
+  "member_sha256": "1b877329674333287eee56aaddcfc528f63c2412ad921b39b688d49739013229",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "EncodingService:ComputeBufferHash",
+      "summary": "Computes a cryptographic hash of a buffer's binary data using the\nspecified algorithm.\n",
+      "description": "Uses a\n[cryptographic hash function](https://en.wikipedia.org/wiki/Cryptographic_hash_function)\nto compute a hash of the input `Library.buffer`. Returns a new\n`Library.buffer` with the binary data.\n\nSee descriptions of `Enum.HashAlgorithm` to learn of the supported digest\nsize for each hash.\n\n#### Do not use this for passwords\n\nNone of these hashes are password hashing algorithms. They were designed\nto be fast to execute, whereas password hashing should never be fast. You\nshouldn't use this function for computing password hashes that will be\nstored, or for deriving keys from passwords.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "input",
+          "type": "buffer",
+          "default": null,
+          "summary": "`Library.buffer` with binary data to compute hash for\n"
+        },
+        {
+          "name": "algorithm",
+          "type": "HashAlgorithm",
+          "default": null,
+          "summary": "`Enum.HashAlgorithm` cryptographic hash function\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "buffer",
+          "summary": "`Library.buffer` with the binary data of the hash\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

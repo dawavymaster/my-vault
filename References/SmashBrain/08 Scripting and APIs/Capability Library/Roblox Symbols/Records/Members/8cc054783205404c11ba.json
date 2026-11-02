@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/PhysicsService/methods/PhysicsService:IsCollisionGroupRegistered",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PhysicsService.yaml",
+  "source_sha256": "b33b07b5136d3a764072c679a39892208ae24de27cbf9d5493aa78cde30c3a8b",
+  "member_sha256": "59e422d2d5f4d68e5e9760c5ae07b684409493aeeed0174cc7d4b9e7a75dd560",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "PhysicsService:IsCollisionGroupRegistered",
+      "summary": "Checks if a collision group is registered.\n",
+      "description": "Checks if a collision group is registered. It's recommended that you call\nthis method before calling methods that throw errors for unregistered\ncollision groups, such as\n`Class.PhysicsService:CollisionGroupSetCollidable()`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "name",
+          "type": "string",
+          "default": null,
+          "summary": "The name of the collision group to check.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": "`true` if a collision group with the given name is registered, `false`\notherwise.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "This method has been superseded by\n`Class.WorldRoot:IsCollisionGroupRegistered()` which should be used for\nall new work.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "This service has been deprecated in favor of per-world collision group\nconfiguration through `Class.WorldRoot` which should be used for collision\ngroup management. Existing `Class.PhysicsService` calls will forward to\n`Class.Workspace`.\n",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

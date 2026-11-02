@@ -1,0 +1,34 @@
+{
+  "symbol_id": "datatypes/DateTime/methods/DateTime:ToLocalTime",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/DateTime.yaml",
+  "source_sha256": "10c5543141c52c17a0b46ad001f0c9e8c73ae84281fa3e59938debde8a5e056c",
+  "member_sha256": "c6ba17bad168fd4dcf1eef37890a95ecdbd71f70d53402c12634927ea8b2f1ea",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "DateTime:ToLocalTime",
+      "summary": "Returns the components of the `Datatype.DateTime` in local time.\n",
+      "description": "Converts the value of this `Datatype.DateTime` object to local time. The\nreturned table contains the following keys: `Year`, `Month`, `Day`,\n`Hour`, `Minute`, `Second`, `Millisecond`. For more details, see the time\nvalue table in this data type's description. The values within this table\ncould be passed to `Datatype.DateTime.fromLocalTime()|fromLocalTime()` to\nproduce the original `Datatype.DateTime` object.\n",
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Dictionary",
+          "summary": ""
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

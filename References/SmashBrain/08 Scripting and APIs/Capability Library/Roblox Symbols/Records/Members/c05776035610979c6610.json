@@ -1,0 +1,35 @@
+{
+  "symbol_id": "classes/AudioPlayer/events/AudioPlayer.Looped",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioPlayer.yaml",
+  "source_sha256": "7bc31f6fb728b48e6e12b02b7fb1937f497f37fb6ecb408cea723dc6d79c56dc",
+  "member_sha256": "46b4125c7f1d17ab3a15d17e54cd18c0151eefa7cba9206ac4b8723ff3943416",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "AudioPlayer.Looped",
+      "summary": "Fires when the `Class.AudioPlayer` loops.\n",
+      "description": "Event that fires after the `Class.AudioPlayer` loops. This happens when\nthe audio reaches the end of its content (or the end of the\n`Class.AudioPlayer.LoopRegion|LoopRegion` if it is active) and\n`Class.AudioPlayer.Looping|Looping` is `true`.\n\nThis event does **not** fire if the audio is looped manually by changing\nits `Class.AudioPlayer.TimePosition|TimePosition`.\n",
+      "code_samples": [],
+      "parameters": [],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

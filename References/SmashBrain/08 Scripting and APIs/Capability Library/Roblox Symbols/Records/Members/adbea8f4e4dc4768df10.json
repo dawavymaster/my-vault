@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/StudioTestService/methods/StudioTestService:GetTestArgs",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/StudioTestService.yaml",
+  "source_sha256": "f9ab56113a4e1bb820891a5d9740ba8635f7a15e4d4cb0b2ef575e70962a911e",
+  "member_sha256": "eb783889313b7c2a2fee8bbe6717543d2c7f330efff58b6e035dffc7cc8a020f",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "StudioTestService:GetTestArgs",
+      "summary": "Returns the argument passed to the method that started the current test\nsession.\n",
+      "description": "Returns the argument passed to\n`Class.StudioTestService:ExecutePlayModeAsync()` or\n`Class.StudioTestService:ExecuteRunModeAsync()` for the current test\nsession, or `nil` if the session was not started by those methods.\n\n`GetTestArgs` returns the value as-is, preserving its type. For example,\nif the plugin passed a Color3, `GetTestArgs` returns a Color3.\n\nNote that if you call `GetTestArgs` a client `LocalScript`, it may fail.\nServer-side calls work as expected.\n",
+      "code_samples": [
+        "StudioTestService-GetTestArgs"
+      ],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Variant",
+          "summary": "Arguments passed to the test, or `nil`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

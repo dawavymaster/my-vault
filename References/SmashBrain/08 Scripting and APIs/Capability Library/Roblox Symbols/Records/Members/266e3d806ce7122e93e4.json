@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/Players/properties/Players.NumPlayers",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Players.yaml",
+  "source_sha256": "c7a3719b9687885cd322b592f941378d666b7dac7e6ffa475567b60820526362",
+  "member_sha256": "88fa1673151e910caf35304e4752069e39c67b01577e10c1335586940c2846c6",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Players.NumPlayers",
+      "summary": "Returns the number of people in the server at the current time.\n",
+      "description": "This property indicates the number of people in the server at the current\ntime. It is read only. Meaning it cannot be written to, only read.\n",
+      "code_samples": [],
+      "type": "int",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated",
+        "Deprecated"
+      ],
+      "deprecation_message": "This item is deprecated. Instead, of using this item, you should count the\nnumber of players returned by `Class.Players:GetPlayers()`.\n",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

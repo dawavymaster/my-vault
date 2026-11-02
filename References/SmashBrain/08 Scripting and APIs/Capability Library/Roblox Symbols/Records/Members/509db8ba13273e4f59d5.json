@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/Humanoid/events/Humanoid.Touched",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "299a870fb098ae919e24de153dacbfa35e2768ae754f28035600dc0c066d8cab",
+  "source_ordinals": [
+    22
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Humanoid.Touched",
+      "summary": "Fires when one of the humanoid's limbs come in contact with another\n`Class.BasePart`.\n",
+      "description": "This event fires when one of the humanoid's limbs comes in contact with\nanother `Class.BasePart`. The `Class.BasePart` which the limb is touching,\nalong with the limb itself, is given.\n\nThis event will not fire when limbs belonging to the `Class.Humanoid` come\ninto contact with themselves.\n\n#### Alternatives\n\nAlthough the `Class.Humanoid.Touched` event is useful, you should consider\nif there are alternatives that better suit your needs.\n\n- In most cases, it's advised to connect a `Class.BasePart.Touched` event\n  for `Class.BasePart|BaseParts` of interest instead, as the\n  `Class.Humanoid.Touched` event will constantly fire when the humanoid is\n  moving. For example, in a dodgeball game, it would be more practical to\n  connect a `Class.BasePart.Touched|Touched` event for the balls rather\n  than use `Class.Humanoid.Touched`.\n- When trying to work out when the `Class.Humanoid` has landed on the\n  ground, the `Class.Humanoid.StateChanged` event is more suitable.\n  Alternatively, you can check `Class.Humanoid.FloorMaterial` to see if\n  the humanoid is standing on any non-air material.\n\n#### Notes\n\n- Connecting to this event will cause a `Class.TouchTransmitter` to be\n  created in every limb.\n- There is currently no equivalent of `Class.BasePart.TouchEnded` for\n  `Class.Humanoid|Humanoids`.\n",
+      "code_samples": [
+        "midas-touch-2"
+      ],
+      "parameters": [
+        {
+          "name": "touchingPart",
+          "type": "BasePart",
+          "default": null,
+          "summary": "The `Class.BasePart` the `Class.Humanoid` has come in contact with.\n"
+        },
+        {
+          "name": "humanoidPart",
+          "type": "BasePart",
+          "default": null,
+          "summary": "The limb of the `Class.Humanoid` that has been touched.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "AvatarBehavior"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

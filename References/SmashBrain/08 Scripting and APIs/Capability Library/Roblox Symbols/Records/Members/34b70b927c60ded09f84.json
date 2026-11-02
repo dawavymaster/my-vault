@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Decal/properties/Decal.AutoLocalize",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Decal.yaml",
+  "source_sha256": "5a931ba7e9613256f6422df3e36e6de5643f7a13ac3312fa6a70a84b32c0f3aa",
+  "member_sha256": "eca102417887af08b5e1fb7c2fdb65879d58724bdf96e8d63aae442d208539d9",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Decal.AutoLocalize",
+      "summary": "When set to `true`, the decal's image asset is eligible for automatic\nlocalization capture.\n",
+      "description": "When set to `true`, the decal's image asset is eligible for automatic\nlocalization through the Automatic Asset Capture system. The\n`Class.LocalizationService` uses this property to determine whether the\ndecal's `Class.Decal.ColorMapContent|ColorMapContent` should be captured\nand potentially replaced with a localized version.\n\nThis property only applies to non-PBR decals. If any PBR maps\n(`Class.Decal.NormalMapContent|NormalMapContent`,\n`Class.Decal.RoughnessMapContent|RoughnessMapContent`, or\n`Class.Decal.MetalnessMapContent|MetalnessMapContent`) are set, automatic\nlocalization capture is suppressed to avoid inconsistent rendering.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Localization",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "FaceInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

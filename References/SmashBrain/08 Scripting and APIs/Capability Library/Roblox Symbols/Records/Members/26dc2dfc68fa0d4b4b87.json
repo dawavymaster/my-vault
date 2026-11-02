@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/AnimationController/methods/AnimationController:LoadAnimation",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AnimationController.yaml",
+  "source_sha256": "c62b4fe7b959444463e0a3f01dde8f8b5a734e3d11939b288340550ecd05e31b",
+  "member_sha256": "f0d89c4d48777ad9fa7b798a8e150b3b6e6e82ea96982bb6c3c2dc06e5464ae5",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AnimationController:LoadAnimation",
+      "summary": "Loads an `Class.Animation` onto an `Class.AnimationController`, returning\nan `Class.AnimationTrack` that can be used for playback.\n",
+      "description": "This function loads an `Class.Animation` onto an\n`Class.AnimationController`, returning an `Class.AnimationTrack` that can\nbe used for playback.\n",
+      "code_samples": [
+        "AnimationController"
+      ],
+      "parameters": [
+        {
+          "name": "animation",
+          "type": "Animation",
+          "default": null,
+          "summary": "The `Class.Animation` to be used.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "AnimationTrack",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This function is deprecated in favor of using\n`Class.Animator:LoadAnimation()` directly (the `Class.Animator` may be\ncreated while editing or at runtime).\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Animation"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

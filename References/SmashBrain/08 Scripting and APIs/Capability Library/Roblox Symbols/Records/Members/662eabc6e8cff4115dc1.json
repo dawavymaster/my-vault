@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/AudioPlayer/methods/AudioPlayer:Cancel",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioPlayer.yaml",
+  "source_sha256": "7bc31f6fb728b48e6e12b02b7fb1937f497f37fb6ecb408cea723dc6d79c56dc",
+  "member_sha256": "118a9bbc38c6778d293602bd819813e289f971bb298c2780d50f3e0d8a06f600",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AudioPlayer:Cancel",
+      "summary": "Attempts to cancel a pre-planned future `Play` or `Stop` command.\n",
+      "description": "Attempts to cancel a `Class.AudioPlayer:Play()|Play()` or\n`Class.AudioPlayer:Stop()|Stop()` command that was scheduled to occur at a\nfuture time. When `Class.AudioPlayer:Play()|Play()` or\n`Class.AudioPlayer:Stop()|Stop()` is called with an `atTime` argument, the\naction is scheduled against\n`Class.SoundService:GetMixerTime()|GetMixerTime()` and the call returns a\nunique `actionId`. Passing that `actionId` to this method prevents the\nscheduled action from taking effect.\n\nReturns `true` if the pending action was found and successfully cancelled.\nReturns `false` if the action has already occurred, was never scheduled,\nor the supplied `actionId` does not correspond to a pending action.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "actionId",
+          "type": "int64?",
+          "default": null,
+          "summary": "The unique-ID of a pre-planned `Play` or `Stop` command.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": "Whether the cancellation was successful. Returns false if the action\nhas already occurred, or otherwise does not exist.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

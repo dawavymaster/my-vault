@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/ScriptEditorService/methods/ScriptEditorService:GetScriptDocuments",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ScriptEditorService.yaml",
+  "source_sha256": "4e75d7381c94ecd73d41a2ae65055f13daaecf982b30b0c926b193248363f55e",
+  "member_sha256": "f841958f4fc6b20e3d7646a4f2dbf5d71db960378938b35c8d16fd5d76dcc198",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ScriptEditorService:GetScriptDocuments",
+      "summary": "Returns an array of the currently open script documents, including the\ncommand bar.\n",
+      "description": "Returns an array of the currently open script documents, including the\ncommand bar. Each entry is a `Class.ScriptDocument` representing one open\neditor tab. The command bar's document can be identified with\n`Class.ScriptDocument:IsCommandBar()` if you need to exclude it.\n",
+      "code_samples": [
+        "ScriptEditorService-GetScriptDocuments"
+      ],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "List<ScriptDocument>",
+          "summary": "An array of `Class.ScriptDocument` objects representing all currently\nopen editor tabs, including the command bar.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

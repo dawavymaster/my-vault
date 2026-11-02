@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/AlignPosition/properties/AlignPosition.RigidityEnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AlignPosition.yaml",
+  "source_sha256": "383d1b2073cb2b6d13cdc3678c33077c0c0f4335aa86e8b8c4818b7dd3242770",
+  "member_sha256": "812ade695623678a158df1b3c015f5dd06ae8b1d184436d6b5966ba5c0ec2a19",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AlignPosition.RigidityEnabled",
+      "summary": "Whether force is dependent on other properties, or if the physics solver\nreacts as quickly as possible to complete the alignment.\n",
+      "description": "Whether force is dependent on other properties, or if the physics solver\nreacts as quickly as possible to complete the alignment. If `false`\n(default), the force is determined by\n`Class.AlignPosition.MaxForce|MaxForce`,\n`Class.AlignPosition.MaxVelocity|MaxVelocity`, and\n`Class.AlignPosition.Responsiveness|Responsiveness`. If `true`, the\nphysics solver reacts as quickly as possible to complete the alignment.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "AlignPosition",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

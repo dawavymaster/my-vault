@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/Model/methods/Model:GetExtentsSize",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Model.yaml",
+  "source_sha256": "6ea8ce0636606aae5a5e8f11f0f746d5d2f9e5fce3c932fce63469f8ce601dee",
+  "member_sha256": "d8484234a900262b4cd8d8c94d094b7c54ecdec6a803c0961f3b0ea7f8be8658",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Model:GetExtentsSize",
+      "summary": "Returns the size of the smallest bounding box that contains all of the\n`Class.BasePart|BaseParts` in the `Class.Model`, aligned with the\n`Class.Model.PrimaryPart` if it is set.\n",
+      "description": "Returns the size of the smallest bounding box that contains all of the\n`Class.BasePart|BaseParts` in the `Class.Model`. The orientation matches\nthe orientation of the `Class.PVInstance.GetPivot|Pivot` - either the\npivot of the `Class.Model.PrimaryPart|PrimaryPart` (if present) or the\n`Class.Model.WorldPivot|WorldPivot` of the model.\n\nNote this function only returns the size of the smallest bounding box, and\nthe developer must employ their own method to obtain the position of the\nbounding box.\n",
+      "code_samples": [
+        "Model-GetExtentsSize2"
+      ],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Vector3",
+          "summary": "The `Datatype.Vector3` extents size of the `Class.Model`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

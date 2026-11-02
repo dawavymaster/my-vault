@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/MaterialVariant/properties/MaterialVariant.RoughnessMapContent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MaterialVariant.yaml",
+  "source_sha256": "c266db2c2517353f91e8f130a450b36eb3373fba4010dddae3be63ce4b98aae8",
+  "member_sha256": "5551928dad94f8acf91ba6b76008c54377e5e61433fcd1165f1037c11cfda777",
+  "source_ordinals": [
+    14
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "MaterialVariant.RoughnessMapContent",
+      "summary": "Determines the apparent roughness across the surface. Only supports asset\nURIs as textures.\n",
+      "description": "This property determines the apparent roughness across the surface. A\nroughness map is a grayscale image where black pixels correspond to a\nmaximally smooth surface, and white pixels correspond to a maximally rough\nsurface.\n\nRoughness refers to how much variation the surface has on a very small\nscale. Reflections on smooth surfaces are sharp and concentrated.\nReflections on rough surfaces are more blurry and dispersed.\n",
+      "code_samples": [],
+      "type": "Content",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "PluginSecurity",
+        "write": "PluginSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Material"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

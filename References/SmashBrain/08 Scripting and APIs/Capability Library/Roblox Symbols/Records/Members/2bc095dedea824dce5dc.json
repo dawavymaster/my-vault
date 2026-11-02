@@ -1,0 +1,43 @@
+{
+  "symbol_id": "classes/Humanoid/methods/Humanoid:GetRelativeVelocityAtFloor",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "13753f8711d129132f0081349acbf4d135216ac8a661c1e5093e327dc01aa4a7",
+  "source_ordinals": [
+    16
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Humanoid:GetRelativeVelocityAtFloor",
+      "summary": "Returns the humanoid's actual physical velocity relative to the surface it\nis standing on as a `Datatype.Vector3` in world-space orientation.\n",
+      "description": "Returns the humanoid's actual physical velocity relative to the surface it\nis standing on as a `Datatype.Vector3` in world-space orientation. This\naccounts for moving platforms by subtracting floor velocity from the\nhumanoid's body velocity. Unlike `Class.Humanoid:GetMoveVelocity()`, which\nreturns the intended input-driven velocity, this reflects the humanoid's\ntrue physics-based motion — useful for animation speed scaling or\ndetecting whether a character is actually moving versus pushing against a\nwall. When the humanoid is airborne, the floor velocity component uses the\nlast cached value from when it was grounded.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Vector3",
+          "summary": "The humanoid's velocity relative to the floor surface, as a\n`Datatype.Vector3` in world-space orientation. Returns `(0, 0, 0)` if\nthe humanoid has no root part.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AvatarBehavior"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/AnimationTrack/properties/AnimationTrack.Priority",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AnimationTrack.yaml",
+  "source_sha256": "ec10cd0f8e13fc44e65dc673b504744493f8047b4c422f833f143931f7e5e899",
+  "member_sha256": "b97521f92cb4a56ce163f2de91eab2152e4331e723a4950e207727c91127e9e6",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AnimationTrack.Priority",
+      "summary": "Sets the priority of an `Class.AnimationTrack`. Depending on what this is\nset to, playing multiple animations at once will look to this property to\nfigure out which `Class.Keyframe` `Class.Pose|Poses` should be played over\none another.\n",
+      "description": "This property sets the priority of an `Class.AnimationTrack`. Depending on\nwhat this is set to, playing multiple animations at once will look to this\nproperty to figure out which `Class.Keyframe` poses should be played over\none another. It uses `Enum.AnimationPriority` which has 7 priority levels:\n\n1. `Enum.AnimationPriority|Action4` (highest priority)\n2. `Enum.AnimationPriority|Action3`\n3. `Enum.AnimationPriority|Action2`\n4. `Enum.AnimationPriority|Action`\n5. `Enum.AnimationPriority|Movement`\n6. `Enum.AnimationPriority|Idle`\n7. `Enum.AnimationPriority|Core` (lowest priority)\n\nProperly set animation priorities, either through the\n[Animation Editor](../../../animation/editor.md) or through this property,\nallow multiple animations to be played without them clashing. Where two\nplaying animations direct the target to move the same limb in different\nways, the `Class.AnimationTrack` with the highest priority will show. If\nboth animations have the same priority, the weights of the tracks will be\nused to combine the animations.\n",
+      "code_samples": [],
+      "type": "AnimationPriority",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Animation"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

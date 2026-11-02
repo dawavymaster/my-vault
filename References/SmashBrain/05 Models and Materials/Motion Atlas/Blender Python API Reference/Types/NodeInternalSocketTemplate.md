@@ -1,0 +1,1111 @@
+---
+title: "bpy.types.NodeInternalSocketTemplate"
+tags: [blender-api, official-reference, imported-unreviewed]
+source_version: "4.4.3"
+source_commit: "802179c51ccc68b776e7a2fad23503b961577013"
+source_url: "https://docs.blender.org/api/4.4/bpy.types.NodeInternalSocketTemplate.html"
+evidence: "installed-rna-metadata-extracted-unreviewed"
+license: "GPL-3.0-or-later"
+tested_implementation: false
+---
+
+# bpy.types.NodeInternalSocketTemplate
+
+[Archive index](../INDEX.md) · [Subject route](../Subjects/Node%20Infrastructure.md) · [License and attribution](../LICENSE-AND-PROVENANCE.md)
+
+**Version:** Blender 4.4.3, build `802179c51ccc`. **Status:** imported, unreviewed API metadata; no behavior or example execution certification. This is an RNA extraction, not a copy of the published HTML page.
+
+**Official class route:** [NodeInternalSocketTemplate](https://docs.blender.org/api/4.4/bpy.types.NodeInternalSocketTemplate.html). The published 4.4 site was inaccessible during acquisition; this link is a reference route, not a claimed page read.
+
+## Type identity
+
+- RNA identifier: `NodeInternalSocketTemplate`
+- Python name exposed in `bpy.types`: `NodeInternalSocketTemplate`
+- RNA display name: Socket Template
+
+Type and default value of a node socket
+
+## Structural relationships
+
+RNA exposes no base for this type. This does not imply absence of Python-level `bpy_struct` behavior; that layer is outside this extractor.
+
+Exact literal RNA declaration found in the pinned source (other supporting definitions may be elsewhere):
+
+- [source/blender/makesrna/intern/rna_nodetree.cc:11048](https://github.com/blender/blender/blob/802179c51ccc68b776e7a2fad23503b961577013/source/blender/makesrna/intern/rna_nodetree.cc#L11048) · [preserved source](../Sources/source/blender/makesrna/intern/rna_nodetree.cc).
+
+## Properties defined at this RNA level
+
+Selection compares member identifiers with the immediate RNA base. Same-name inherited overrides are not expanded by this extractor.
+
+### property name
+
+Name of the socket
+
+- `type`: `"STRING"`
+- `subtype`: `"NONE"`
+- `unit`: `"NONE"`
+- `is_readonly`: `true`
+- `is_required`: `false`
+- `is_never_none`: `true`
+- `is_output`: `false`
+- `is_enum_flag`: `false`
+- `is_animatable`: `false`
+- `default`: `""`
+
+### property identifier
+
+Identifier of the socket
+
+- `type`: `"STRING"`
+- `subtype`: `"NONE"`
+- `unit`: `"NONE"`
+- `is_readonly`: `true`
+- `is_required`: `false`
+- `is_never_none`: `true`
+- `is_output`: `false`
+- `is_enum_flag`: `false`
+- `is_animatable`: `false`
+- `default`: `""`
+
+### property type
+
+Data type of the socket
+
+- `type`: `"ENUM"`
+- `subtype`: `"NONE"`
+- `unit`: `"NONE"`
+- `is_readonly`: `true`
+- `is_required`: `false`
+- `is_never_none`: `false`
+- `is_output`: `false`
+- `is_enum_flag`: `false`
+- `is_animatable`: `true`
+- `default`: `"VALUE"`
+
+Static enum items exposed in this process:
+
+| Identifier | Label | Description | Numeric value |
+|---|---|---|---|
+| `CUSTOM` | Custom |  | -1 |
+| `VALUE` | Value |  | 0 |
+| `INT` | Integer |  | 6 |
+| `BOOLEAN` | Boolean |  | 4 |
+| `VECTOR` | Vector |  | 1 |
+| `ROTATION` | Rotation |  | 14 |
+| `MATRIX` | Matrix |  | 16 |
+| `STRING` | String |  | 7 |
+| `RGBA` | RGBA |  | 2 |
+| `SHADER` | Shader |  | 3 |
+| `OBJECT` | Object |  | 8 |
+| `IMAGE` | Image |  | 9 |
+| `GEOMETRY` | Geometry |  | 10 |
+| `COLLECTION` | Collection |  | 11 |
+| `TEXTURE` | Texture |  | 12 |
+| `MATERIAL` | Material |  | 13 |
+| `MENU` | Menu |  | 15 |
+
+Static items exposed by RNA; dynamic context-dependent items may be absent.
+
+## Functions defined at this RNA level
+
+No additional functions are defined at this RNA level. See inherited members below.
+
+## Inherited member routes
+
+No inherited properties are exposed in this snapshot.
+No inherited functions are exposed in this snapshot.
+
+## Typed usage links
+
+These are actual RNA pointer/collection or function-parameter relationships, not inferred conceptual associations.
+
+- [CompositorNodeAlphaOver](CompositorNodeAlphaOver.md) — function `input_template`.
+- [CompositorNodeAlphaOver](CompositorNodeAlphaOver.md) — function `output_template`.
+- [CompositorNodeAntiAliasing](CompositorNodeAntiAliasing.md) — function `input_template`.
+- [CompositorNodeAntiAliasing](CompositorNodeAntiAliasing.md) — function `output_template`.
+- [CompositorNodeBilateralblur](CompositorNodeBilateralblur.md) — function `input_template`.
+- [CompositorNodeBilateralblur](CompositorNodeBilateralblur.md) — function `output_template`.
+- [CompositorNodeBlur](CompositorNodeBlur.md) — function `input_template`.
+- [CompositorNodeBlur](CompositorNodeBlur.md) — function `output_template`.
+- [CompositorNodeBokehBlur](CompositorNodeBokehBlur.md) — function `input_template`.
+- [CompositorNodeBokehBlur](CompositorNodeBokehBlur.md) — function `output_template`.
+- [CompositorNodeBokehImage](CompositorNodeBokehImage.md) — function `input_template`.
+- [CompositorNodeBokehImage](CompositorNodeBokehImage.md) — function `output_template`.
+- [CompositorNodeBoxMask](CompositorNodeBoxMask.md) — function `input_template`.
+- [CompositorNodeBoxMask](CompositorNodeBoxMask.md) — function `output_template`.
+- [CompositorNodeBrightContrast](CompositorNodeBrightContrast.md) — function `input_template`.
+- [CompositorNodeBrightContrast](CompositorNodeBrightContrast.md) — function `output_template`.
+- [CompositorNodeChannelMatte](CompositorNodeChannelMatte.md) — function `input_template`.
+- [CompositorNodeChannelMatte](CompositorNodeChannelMatte.md) — function `output_template`.
+- [CompositorNodeChromaMatte](CompositorNodeChromaMatte.md) — function `input_template`.
+- [CompositorNodeChromaMatte](CompositorNodeChromaMatte.md) — function `output_template`.
+- [CompositorNodeColorBalance](CompositorNodeColorBalance.md) — function `input_template`.
+- [CompositorNodeColorBalance](CompositorNodeColorBalance.md) — function `output_template`.
+- [CompositorNodeColorCorrection](CompositorNodeColorCorrection.md) — function `input_template`.
+- [CompositorNodeColorCorrection](CompositorNodeColorCorrection.md) — function `output_template`.
+- [CompositorNodeColorMatte](CompositorNodeColorMatte.md) — function `input_template`.
+- [CompositorNodeColorMatte](CompositorNodeColorMatte.md) — function `output_template`.
+- [CompositorNodeColorSpill](CompositorNodeColorSpill.md) — function `input_template`.
+- [CompositorNodeColorSpill](CompositorNodeColorSpill.md) — function `output_template`.
+- [CompositorNodeCombHSVA](CompositorNodeCombHSVA.md) — function `input_template`.
+- [CompositorNodeCombHSVA](CompositorNodeCombHSVA.md) — function `output_template`.
+- [CompositorNodeCombRGBA](CompositorNodeCombRGBA.md) — function `input_template`.
+- [CompositorNodeCombRGBA](CompositorNodeCombRGBA.md) — function `output_template`.
+- [CompositorNodeCombYCCA](CompositorNodeCombYCCA.md) — function `input_template`.
+- [CompositorNodeCombYCCA](CompositorNodeCombYCCA.md) — function `output_template`.
+- [CompositorNodeCombYUVA](CompositorNodeCombYUVA.md) — function `input_template`.
+- [CompositorNodeCombYUVA](CompositorNodeCombYUVA.md) — function `output_template`.
+- [CompositorNodeCombineColor](CompositorNodeCombineColor.md) — function `input_template`.
+- [CompositorNodeCombineColor](CompositorNodeCombineColor.md) — function `output_template`.
+- [CompositorNodeCombineXYZ](CompositorNodeCombineXYZ.md) — function `input_template`.
+- [CompositorNodeCombineXYZ](CompositorNodeCombineXYZ.md) — function `output_template`.
+- [CompositorNodeComposite](CompositorNodeComposite.md) — function `input_template`.
+- [CompositorNodeComposite](CompositorNodeComposite.md) — function `output_template`.
+- [CompositorNodeConvertColorSpace](CompositorNodeConvertColorSpace.md) — function `input_template`.
+- [CompositorNodeConvertColorSpace](CompositorNodeConvertColorSpace.md) — function `output_template`.
+- [CompositorNodeCornerPin](CompositorNodeCornerPin.md) — function `input_template`.
+- [CompositorNodeCornerPin](CompositorNodeCornerPin.md) — function `output_template`.
+- [CompositorNodeCrop](CompositorNodeCrop.md) — function `input_template`.
+- [CompositorNodeCrop](CompositorNodeCrop.md) — function `output_template`.
+- [CompositorNodeCryptomatte](CompositorNodeCryptomatte.md) — function `input_template`.
+- [CompositorNodeCryptomatte](CompositorNodeCryptomatte.md) — function `output_template`.
+- [CompositorNodeCryptomatteV2](CompositorNodeCryptomatteV2.md) — function `input_template`.
+- [CompositorNodeCryptomatteV2](CompositorNodeCryptomatteV2.md) — function `output_template`.
+- [CompositorNodeCurveRGB](CompositorNodeCurveRGB.md) — function `input_template`.
+- [CompositorNodeCurveRGB](CompositorNodeCurveRGB.md) — function `output_template`.
+- [CompositorNodeCurveVec](CompositorNodeCurveVec.md) — function `input_template`.
+- [CompositorNodeCurveVec](CompositorNodeCurveVec.md) — function `output_template`.
+- [CompositorNodeDBlur](CompositorNodeDBlur.md) — function `input_template`.
+- [CompositorNodeDBlur](CompositorNodeDBlur.md) — function `output_template`.
+- [CompositorNodeDefocus](CompositorNodeDefocus.md) — function `input_template`.
+- [CompositorNodeDefocus](CompositorNodeDefocus.md) — function `output_template`.
+- [CompositorNodeDenoise](CompositorNodeDenoise.md) — function `input_template`.
+- [CompositorNodeDenoise](CompositorNodeDenoise.md) — function `output_template`.
+- [CompositorNodeDespeckle](CompositorNodeDespeckle.md) — function `input_template`.
+- [CompositorNodeDespeckle](CompositorNodeDespeckle.md) — function `output_template`.
+- [CompositorNodeDiffMatte](CompositorNodeDiffMatte.md) — function `input_template`.
+- [CompositorNodeDiffMatte](CompositorNodeDiffMatte.md) — function `output_template`.
+- [CompositorNodeDilateErode](CompositorNodeDilateErode.md) — function `input_template`.
+- [CompositorNodeDilateErode](CompositorNodeDilateErode.md) — function `output_template`.
+- [CompositorNodeDisplace](CompositorNodeDisplace.md) — function `input_template`.
+- [CompositorNodeDisplace](CompositorNodeDisplace.md) — function `output_template`.
+- [CompositorNodeDistanceMatte](CompositorNodeDistanceMatte.md) — function `input_template`.
+- [CompositorNodeDistanceMatte](CompositorNodeDistanceMatte.md) — function `output_template`.
+- [CompositorNodeDoubleEdgeMask](CompositorNodeDoubleEdgeMask.md) — function `input_template`.
+- [CompositorNodeDoubleEdgeMask](CompositorNodeDoubleEdgeMask.md) — function `output_template`.
+- [CompositorNodeEllipseMask](CompositorNodeEllipseMask.md) — function `input_template`.
+- [CompositorNodeEllipseMask](CompositorNodeEllipseMask.md) — function `output_template`.
+- [CompositorNodeExposure](CompositorNodeExposure.md) — function `input_template`.
+- [CompositorNodeExposure](CompositorNodeExposure.md) — function `output_template`.
+- [CompositorNodeFilter](CompositorNodeFilter.md) — function `input_template`.
+- [CompositorNodeFilter](CompositorNodeFilter.md) — function `output_template`.
+- [CompositorNodeFlip](CompositorNodeFlip.md) — function `input_template`.
+- [CompositorNodeFlip](CompositorNodeFlip.md) — function `output_template`.
+- [CompositorNodeGamma](CompositorNodeGamma.md) — function `input_template`.
+- [CompositorNodeGamma](CompositorNodeGamma.md) — function `output_template`.
+- [CompositorNodeGlare](CompositorNodeGlare.md) — function `input_template`.
+- [CompositorNodeGlare](CompositorNodeGlare.md) — function `output_template`.
+- [CompositorNodeGroup](CompositorNodeGroup.md) — function `input_template`.
+- [CompositorNodeGroup](CompositorNodeGroup.md) — function `output_template`.
+- [CompositorNodeHueCorrect](CompositorNodeHueCorrect.md) — function `input_template`.
+- [CompositorNodeHueCorrect](CompositorNodeHueCorrect.md) — function `output_template`.
+- [CompositorNodeHueSat](CompositorNodeHueSat.md) — function `input_template`.
+- [CompositorNodeHueSat](CompositorNodeHueSat.md) — function `output_template`.
+- [CompositorNodeIDMask](CompositorNodeIDMask.md) — function `input_template`.
+- [CompositorNodeIDMask](CompositorNodeIDMask.md) — function `output_template`.
+- [CompositorNodeImage](CompositorNodeImage.md) — function `input_template`.
+- [CompositorNodeImage](CompositorNodeImage.md) — function `output_template`.
+- [CompositorNodeInpaint](CompositorNodeInpaint.md) — function `input_template`.
+- [CompositorNodeInpaint](CompositorNodeInpaint.md) — function `output_template`.
+- [CompositorNodeInvert](CompositorNodeInvert.md) — function `input_template`.
+- [CompositorNodeInvert](CompositorNodeInvert.md) — function `output_template`.
+- [CompositorNodeKeying](CompositorNodeKeying.md) — function `input_template`.
+- [CompositorNodeKeying](CompositorNodeKeying.md) — function `output_template`.
+- [CompositorNodeKeyingScreen](CompositorNodeKeyingScreen.md) — function `input_template`.
+- [CompositorNodeKeyingScreen](CompositorNodeKeyingScreen.md) — function `output_template`.
+- [CompositorNodeKuwahara](CompositorNodeKuwahara.md) — function `input_template`.
+- [CompositorNodeKuwahara](CompositorNodeKuwahara.md) — function `output_template`.
+- [CompositorNodeLensdist](CompositorNodeLensdist.md) — function `input_template`.
+- [CompositorNodeLensdist](CompositorNodeLensdist.md) — function `output_template`.
+- [CompositorNodeLevels](CompositorNodeLevels.md) — function `input_template`.
+- [CompositorNodeLevels](CompositorNodeLevels.md) — function `output_template`.
+- [CompositorNodeLumaMatte](CompositorNodeLumaMatte.md) — function `input_template`.
+- [CompositorNodeLumaMatte](CompositorNodeLumaMatte.md) — function `output_template`.
+- [CompositorNodeMapRange](CompositorNodeMapRange.md) — function `input_template`.
+- [CompositorNodeMapRange](CompositorNodeMapRange.md) — function `output_template`.
+- [CompositorNodeMapUV](CompositorNodeMapUV.md) — function `input_template`.
+- [CompositorNodeMapUV](CompositorNodeMapUV.md) — function `output_template`.
+- [CompositorNodeMapValue](CompositorNodeMapValue.md) — function `input_template`.
+- [CompositorNodeMapValue](CompositorNodeMapValue.md) — function `output_template`.
+- [CompositorNodeMask](CompositorNodeMask.md) — function `input_template`.
+- [CompositorNodeMask](CompositorNodeMask.md) — function `output_template`.
+- [CompositorNodeMath](CompositorNodeMath.md) — function `input_template`.
+- [CompositorNodeMath](CompositorNodeMath.md) — function `output_template`.
+- [CompositorNodeMixRGB](CompositorNodeMixRGB.md) — function `input_template`.
+- [CompositorNodeMixRGB](CompositorNodeMixRGB.md) — function `output_template`.
+- [CompositorNodeMovieClip](CompositorNodeMovieClip.md) — function `input_template`.
+- [CompositorNodeMovieClip](CompositorNodeMovieClip.md) — function `output_template`.
+- [CompositorNodeMovieDistortion](CompositorNodeMovieDistortion.md) — function `input_template`.
+- [CompositorNodeMovieDistortion](CompositorNodeMovieDistortion.md) — function `output_template`.
+- [CompositorNodeNormal](CompositorNodeNormal.md) — function `input_template`.
+- [CompositorNodeNormal](CompositorNodeNormal.md) — function `output_template`.
+- [CompositorNodeNormalize](CompositorNodeNormalize.md) — function `input_template`.
+- [CompositorNodeNormalize](CompositorNodeNormalize.md) — function `output_template`.
+- [CompositorNodeOutputFile](CompositorNodeOutputFile.md) — function `input_template`.
+- [CompositorNodeOutputFile](CompositorNodeOutputFile.md) — function `output_template`.
+- [CompositorNodePixelate](CompositorNodePixelate.md) — function `input_template`.
+- [CompositorNodePixelate](CompositorNodePixelate.md) — function `output_template`.
+- [CompositorNodePlaneTrackDeform](CompositorNodePlaneTrackDeform.md) — function `input_template`.
+- [CompositorNodePlaneTrackDeform](CompositorNodePlaneTrackDeform.md) — function `output_template`.
+- [CompositorNodePosterize](CompositorNodePosterize.md) — function `input_template`.
+- [CompositorNodePosterize](CompositorNodePosterize.md) — function `output_template`.
+- [CompositorNodePremulKey](CompositorNodePremulKey.md) — function `input_template`.
+- [CompositorNodePremulKey](CompositorNodePremulKey.md) — function `output_template`.
+- [CompositorNodeRGB](CompositorNodeRGB.md) — function `input_template`.
+- [CompositorNodeRGB](CompositorNodeRGB.md) — function `output_template`.
+- [CompositorNodeRGBToBW](CompositorNodeRGBToBW.md) — function `input_template`.
+- [CompositorNodeRGBToBW](CompositorNodeRGBToBW.md) — function `output_template`.
+- [CompositorNodeRLayers](CompositorNodeRLayers.md) — function `input_template`.
+- [CompositorNodeRLayers](CompositorNodeRLayers.md) — function `output_template`.
+- [CompositorNodeRotate](CompositorNodeRotate.md) — function `input_template`.
+- [CompositorNodeRotate](CompositorNodeRotate.md) — function `output_template`.
+- [CompositorNodeScale](CompositorNodeScale.md) — function `input_template`.
+- [CompositorNodeScale](CompositorNodeScale.md) — function `output_template`.
+- [CompositorNodeSceneTime](CompositorNodeSceneTime.md) — function `input_template`.
+- [CompositorNodeSceneTime](CompositorNodeSceneTime.md) — function `output_template`.
+- [CompositorNodeSepHSVA](CompositorNodeSepHSVA.md) — function `input_template`.
+- [CompositorNodeSepHSVA](CompositorNodeSepHSVA.md) — function `output_template`.
+- [CompositorNodeSepRGBA](CompositorNodeSepRGBA.md) — function `input_template`.
+- [CompositorNodeSepRGBA](CompositorNodeSepRGBA.md) — function `output_template`.
+- [CompositorNodeSepYCCA](CompositorNodeSepYCCA.md) — function `input_template`.
+- [CompositorNodeSepYCCA](CompositorNodeSepYCCA.md) — function `output_template`.
+- [CompositorNodeSepYUVA](CompositorNodeSepYUVA.md) — function `input_template`.
+- [CompositorNodeSepYUVA](CompositorNodeSepYUVA.md) — function `output_template`.
+- [CompositorNodeSeparateColor](CompositorNodeSeparateColor.md) — function `input_template`.
+- [CompositorNodeSeparateColor](CompositorNodeSeparateColor.md) — function `output_template`.
+- [CompositorNodeSeparateXYZ](CompositorNodeSeparateXYZ.md) — function `input_template`.
+- [CompositorNodeSeparateXYZ](CompositorNodeSeparateXYZ.md) — function `output_template`.
+- [CompositorNodeSetAlpha](CompositorNodeSetAlpha.md) — function `input_template`.
+- [CompositorNodeSetAlpha](CompositorNodeSetAlpha.md) — function `output_template`.
+- [CompositorNodeSplit](CompositorNodeSplit.md) — function `input_template`.
+- [CompositorNodeSplit](CompositorNodeSplit.md) — function `output_template`.
+- [CompositorNodeStabilize](CompositorNodeStabilize.md) — function `input_template`.
+- [CompositorNodeStabilize](CompositorNodeStabilize.md) — function `output_template`.
+- [CompositorNodeSunBeams](CompositorNodeSunBeams.md) — function `input_template`.
+- [CompositorNodeSunBeams](CompositorNodeSunBeams.md) — function `output_template`.
+- [CompositorNodeSwitch](CompositorNodeSwitch.md) — function `input_template`.
+- [CompositorNodeSwitch](CompositorNodeSwitch.md) — function `output_template`.
+- [CompositorNodeSwitchView](CompositorNodeSwitchView.md) — function `input_template`.
+- [CompositorNodeSwitchView](CompositorNodeSwitchView.md) — function `output_template`.
+- [CompositorNodeTexture](CompositorNodeTexture.md) — function `input_template`.
+- [CompositorNodeTexture](CompositorNodeTexture.md) — function `output_template`.
+- [CompositorNodeTime](CompositorNodeTime.md) — function `input_template`.
+- [CompositorNodeTime](CompositorNodeTime.md) — function `output_template`.
+- [CompositorNodeTonemap](CompositorNodeTonemap.md) — function `input_template`.
+- [CompositorNodeTonemap](CompositorNodeTonemap.md) — function `output_template`.
+- [CompositorNodeTrackPos](CompositorNodeTrackPos.md) — function `input_template`.
+- [CompositorNodeTrackPos](CompositorNodeTrackPos.md) — function `output_template`.
+- [CompositorNodeTransform](CompositorNodeTransform.md) — function `input_template`.
+- [CompositorNodeTransform](CompositorNodeTransform.md) — function `output_template`.
+- [CompositorNodeTranslate](CompositorNodeTranslate.md) — function `input_template`.
+- [CompositorNodeTranslate](CompositorNodeTranslate.md) — function `output_template`.
+- [CompositorNodeValToRGB](CompositorNodeValToRGB.md) — function `input_template`.
+- [CompositorNodeValToRGB](CompositorNodeValToRGB.md) — function `output_template`.
+- [CompositorNodeValue](CompositorNodeValue.md) — function `input_template`.
+- [CompositorNodeValue](CompositorNodeValue.md) — function `output_template`.
+- [CompositorNodeVecBlur](CompositorNodeVecBlur.md) — function `input_template`.
+- [CompositorNodeVecBlur](CompositorNodeVecBlur.md) — function `output_template`.
+- [CompositorNodeViewer](CompositorNodeViewer.md) — function `input_template`.
+- [CompositorNodeViewer](CompositorNodeViewer.md) — function `output_template`.
+- [CompositorNodeZcombine](CompositorNodeZcombine.md) — function `input_template`.
+- [CompositorNodeZcombine](CompositorNodeZcombine.md) — function `output_template`.
+- [FunctionNodeAlignEulerToVector](FunctionNodeAlignEulerToVector.md) — function `input_template`.
+- [FunctionNodeAlignEulerToVector](FunctionNodeAlignEulerToVector.md) — function `output_template`.
+- [FunctionNodeAlignRotationToVector](FunctionNodeAlignRotationToVector.md) — function `input_template`.
+- [FunctionNodeAlignRotationToVector](FunctionNodeAlignRotationToVector.md) — function `output_template`.
+- [FunctionNodeAxesToRotation](FunctionNodeAxesToRotation.md) — function `input_template`.
+- [FunctionNodeAxesToRotation](FunctionNodeAxesToRotation.md) — function `output_template`.
+- [FunctionNodeAxisAngleToRotation](FunctionNodeAxisAngleToRotation.md) — function `input_template`.
+- [FunctionNodeAxisAngleToRotation](FunctionNodeAxisAngleToRotation.md) — function `output_template`.
+- [FunctionNodeBooleanMath](FunctionNodeBooleanMath.md) — function `input_template`.
+- [FunctionNodeBooleanMath](FunctionNodeBooleanMath.md) — function `output_template`.
+- [FunctionNodeCombineColor](FunctionNodeCombineColor.md) — function `input_template`.
+- [FunctionNodeCombineColor](FunctionNodeCombineColor.md) — function `output_template`.
+- [FunctionNodeCombineMatrix](FunctionNodeCombineMatrix.md) — function `input_template`.
+- [FunctionNodeCombineMatrix](FunctionNodeCombineMatrix.md) — function `output_template`.
+- [FunctionNodeCombineTransform](FunctionNodeCombineTransform.md) — function `input_template`.
+- [FunctionNodeCombineTransform](FunctionNodeCombineTransform.md) — function `output_template`.
+- [FunctionNodeCompare](FunctionNodeCompare.md) — function `input_template`.
+- [FunctionNodeCompare](FunctionNodeCompare.md) — function `output_template`.
+- [FunctionNodeEulerToRotation](FunctionNodeEulerToRotation.md) — function `input_template`.
+- [FunctionNodeEulerToRotation](FunctionNodeEulerToRotation.md) — function `output_template`.
+- [FunctionNodeFindInString](FunctionNodeFindInString.md) — function `input_template`.
+- [FunctionNodeFindInString](FunctionNodeFindInString.md) — function `output_template`.
+- [FunctionNodeFloatToInt](FunctionNodeFloatToInt.md) — function `input_template`.
+- [FunctionNodeFloatToInt](FunctionNodeFloatToInt.md) — function `output_template`.
+- [FunctionNodeHashValue](FunctionNodeHashValue.md) — function `input_template`.
+- [FunctionNodeHashValue](FunctionNodeHashValue.md) — function `output_template`.
+- [FunctionNodeInputBool](FunctionNodeInputBool.md) — function `input_template`.
+- [FunctionNodeInputBool](FunctionNodeInputBool.md) — function `output_template`.
+- [FunctionNodeInputColor](FunctionNodeInputColor.md) — function `input_template`.
+- [FunctionNodeInputColor](FunctionNodeInputColor.md) — function `output_template`.
+- [FunctionNodeInputInt](FunctionNodeInputInt.md) — function `input_template`.
+- [FunctionNodeInputInt](FunctionNodeInputInt.md) — function `output_template`.
+- [FunctionNodeInputRotation](FunctionNodeInputRotation.md) — function `input_template`.
+- [FunctionNodeInputRotation](FunctionNodeInputRotation.md) — function `output_template`.
+- [FunctionNodeInputSpecialCharacters](FunctionNodeInputSpecialCharacters.md) — function `input_template`.
+- [FunctionNodeInputSpecialCharacters](FunctionNodeInputSpecialCharacters.md) — function `output_template`.
+- [FunctionNodeInputString](FunctionNodeInputString.md) — function `input_template`.
+- [FunctionNodeInputString](FunctionNodeInputString.md) — function `output_template`.
+- [FunctionNodeInputVector](FunctionNodeInputVector.md) — function `input_template`.
+- [FunctionNodeInputVector](FunctionNodeInputVector.md) — function `output_template`.
+- [FunctionNodeIntegerMath](FunctionNodeIntegerMath.md) — function `input_template`.
+- [FunctionNodeIntegerMath](FunctionNodeIntegerMath.md) — function `output_template`.
+- [FunctionNodeInvertMatrix](FunctionNodeInvertMatrix.md) — function `input_template`.
+- [FunctionNodeInvertMatrix](FunctionNodeInvertMatrix.md) — function `output_template`.
+- [FunctionNodeInvertRotation](FunctionNodeInvertRotation.md) — function `input_template`.
+- [FunctionNodeInvertRotation](FunctionNodeInvertRotation.md) — function `output_template`.
+- [FunctionNodeMatrixDeterminant](FunctionNodeMatrixDeterminant.md) — function `input_template`.
+- [FunctionNodeMatrixDeterminant](FunctionNodeMatrixDeterminant.md) — function `output_template`.
+- [FunctionNodeMatrixMultiply](FunctionNodeMatrixMultiply.md) — function `input_template`.
+- [FunctionNodeMatrixMultiply](FunctionNodeMatrixMultiply.md) — function `output_template`.
+- [FunctionNodeProjectPoint](FunctionNodeProjectPoint.md) — function `input_template`.
+- [FunctionNodeProjectPoint](FunctionNodeProjectPoint.md) — function `output_template`.
+- [FunctionNodeQuaternionToRotation](FunctionNodeQuaternionToRotation.md) — function `input_template`.
+- [FunctionNodeQuaternionToRotation](FunctionNodeQuaternionToRotation.md) — function `output_template`.
+- [FunctionNodeRandomValue](FunctionNodeRandomValue.md) — function `input_template`.
+- [FunctionNodeRandomValue](FunctionNodeRandomValue.md) — function `output_template`.
+- [FunctionNodeReplaceString](FunctionNodeReplaceString.md) — function `input_template`.
+- [FunctionNodeReplaceString](FunctionNodeReplaceString.md) — function `output_template`.
+- [FunctionNodeRotateEuler](FunctionNodeRotateEuler.md) — function `input_template`.
+- [FunctionNodeRotateEuler](FunctionNodeRotateEuler.md) — function `output_template`.
+- [FunctionNodeRotateRotation](FunctionNodeRotateRotation.md) — function `input_template`.
+- [FunctionNodeRotateRotation](FunctionNodeRotateRotation.md) — function `output_template`.
+- [FunctionNodeRotateVector](FunctionNodeRotateVector.md) — function `input_template`.
+- [FunctionNodeRotateVector](FunctionNodeRotateVector.md) — function `output_template`.
+- [FunctionNodeRotationToAxisAngle](FunctionNodeRotationToAxisAngle.md) — function `input_template`.
+- [FunctionNodeRotationToAxisAngle](FunctionNodeRotationToAxisAngle.md) — function `output_template`.
+- [FunctionNodeRotationToEuler](FunctionNodeRotationToEuler.md) — function `input_template`.
+- [FunctionNodeRotationToEuler](FunctionNodeRotationToEuler.md) — function `output_template`.
+- [FunctionNodeRotationToQuaternion](FunctionNodeRotationToQuaternion.md) — function `input_template`.
+- [FunctionNodeRotationToQuaternion](FunctionNodeRotationToQuaternion.md) — function `output_template`.
+- [FunctionNodeSeparateColor](FunctionNodeSeparateColor.md) — function `input_template`.
+- [FunctionNodeSeparateColor](FunctionNodeSeparateColor.md) — function `output_template`.
+- [FunctionNodeSeparateMatrix](FunctionNodeSeparateMatrix.md) — function `input_template`.
+- [FunctionNodeSeparateMatrix](FunctionNodeSeparateMatrix.md) — function `output_template`.
+- [FunctionNodeSeparateTransform](FunctionNodeSeparateTransform.md) — function `input_template`.
+- [FunctionNodeSeparateTransform](FunctionNodeSeparateTransform.md) — function `output_template`.
+- [FunctionNodeSliceString](FunctionNodeSliceString.md) — function `input_template`.
+- [FunctionNodeSliceString](FunctionNodeSliceString.md) — function `output_template`.
+- [FunctionNodeStringLength](FunctionNodeStringLength.md) — function `input_template`.
+- [FunctionNodeStringLength](FunctionNodeStringLength.md) — function `output_template`.
+- [FunctionNodeTransformDirection](FunctionNodeTransformDirection.md) — function `input_template`.
+- [FunctionNodeTransformDirection](FunctionNodeTransformDirection.md) — function `output_template`.
+- [FunctionNodeTransformPoint](FunctionNodeTransformPoint.md) — function `input_template`.
+- [FunctionNodeTransformPoint](FunctionNodeTransformPoint.md) — function `output_template`.
+- [FunctionNodeTransposeMatrix](FunctionNodeTransposeMatrix.md) — function `input_template`.
+- [FunctionNodeTransposeMatrix](FunctionNodeTransposeMatrix.md) — function `output_template`.
+- [FunctionNodeValueToString](FunctionNodeValueToString.md) — function `input_template`.
+- [FunctionNodeValueToString](FunctionNodeValueToString.md) — function `output_template`.
+- [GeometryNodeAccumulateField](GeometryNodeAccumulateField.md) — function `input_template`.
+- [GeometryNodeAccumulateField](GeometryNodeAccumulateField.md) — function `output_template`.
+- [GeometryNodeAttributeDomainSize](GeometryNodeAttributeDomainSize.md) — function `input_template`.
+- [GeometryNodeAttributeDomainSize](GeometryNodeAttributeDomainSize.md) — function `output_template`.
+- [GeometryNodeAttributeStatistic](GeometryNodeAttributeStatistic.md) — function `input_template`.
+- [GeometryNodeAttributeStatistic](GeometryNodeAttributeStatistic.md) — function `output_template`.
+- [GeometryNodeBake](GeometryNodeBake.md) — function `input_template`.
+- [GeometryNodeBake](GeometryNodeBake.md) — function `output_template`.
+- [GeometryNodeBlurAttribute](GeometryNodeBlurAttribute.md) — function `input_template`.
+- [GeometryNodeBlurAttribute](GeometryNodeBlurAttribute.md) — function `output_template`.
+- [GeometryNodeBoundBox](GeometryNodeBoundBox.md) — function `input_template`.
+- [GeometryNodeBoundBox](GeometryNodeBoundBox.md) — function `output_template`.
+- [GeometryNodeCaptureAttribute](GeometryNodeCaptureAttribute.md) — function `input_template`.
+- [GeometryNodeCaptureAttribute](GeometryNodeCaptureAttribute.md) — function `output_template`.
+- [GeometryNodeCollectionInfo](GeometryNodeCollectionInfo.md) — function `input_template`.
+- [GeometryNodeCollectionInfo](GeometryNodeCollectionInfo.md) — function `output_template`.
+- [GeometryNodeConvexHull](GeometryNodeConvexHull.md) — function `input_template`.
+- [GeometryNodeConvexHull](GeometryNodeConvexHull.md) — function `output_template`.
+- [GeometryNodeCornersOfEdge](GeometryNodeCornersOfEdge.md) — function `input_template`.
+- [GeometryNodeCornersOfEdge](GeometryNodeCornersOfEdge.md) — function `output_template`.
+- [GeometryNodeCornersOfFace](GeometryNodeCornersOfFace.md) — function `input_template`.
+- [GeometryNodeCornersOfFace](GeometryNodeCornersOfFace.md) — function `output_template`.
+- [GeometryNodeCornersOfVertex](GeometryNodeCornersOfVertex.md) — function `input_template`.
+- [GeometryNodeCornersOfVertex](GeometryNodeCornersOfVertex.md) — function `output_template`.
+- [GeometryNodeCurveArc](GeometryNodeCurveArc.md) — function `input_template`.
+- [GeometryNodeCurveArc](GeometryNodeCurveArc.md) — function `output_template`.
+- [GeometryNodeCurveEndpointSelection](GeometryNodeCurveEndpointSelection.md) — function `input_template`.
+- [GeometryNodeCurveEndpointSelection](GeometryNodeCurveEndpointSelection.md) — function `output_template`.
+- [GeometryNodeCurveHandleTypeSelection](GeometryNodeCurveHandleTypeSelection.md) — function `input_template`.
+- [GeometryNodeCurveHandleTypeSelection](GeometryNodeCurveHandleTypeSelection.md) — function `output_template`.
+- [GeometryNodeCurveLength](GeometryNodeCurveLength.md) — function `input_template`.
+- [GeometryNodeCurveLength](GeometryNodeCurveLength.md) — function `output_template`.
+- [GeometryNodeCurveOfPoint](GeometryNodeCurveOfPoint.md) — function `input_template`.
+- [GeometryNodeCurveOfPoint](GeometryNodeCurveOfPoint.md) — function `output_template`.
+- [GeometryNodeCurvePrimitiveBezierSegment](GeometryNodeCurvePrimitiveBezierSegment.md) — function `input_template`.
+- [GeometryNodeCurvePrimitiveBezierSegment](GeometryNodeCurvePrimitiveBezierSegment.md) — function `output_template`.
+- [GeometryNodeCurvePrimitiveCircle](GeometryNodeCurvePrimitiveCircle.md) — function `input_template`.
+- [GeometryNodeCurvePrimitiveCircle](GeometryNodeCurvePrimitiveCircle.md) — function `output_template`.
+- [GeometryNodeCurvePrimitiveLine](GeometryNodeCurvePrimitiveLine.md) — function `input_template`.
+- [GeometryNodeCurvePrimitiveLine](GeometryNodeCurvePrimitiveLine.md) — function `output_template`.
+- [GeometryNodeCurvePrimitiveQuadrilateral](GeometryNodeCurvePrimitiveQuadrilateral.md) — function `input_template`.
+- [GeometryNodeCurvePrimitiveQuadrilateral](GeometryNodeCurvePrimitiveQuadrilateral.md) — function `output_template`.
+- [GeometryNodeCurveQuadraticBezier](GeometryNodeCurveQuadraticBezier.md) — function `input_template`.
+- [GeometryNodeCurveQuadraticBezier](GeometryNodeCurveQuadraticBezier.md) — function `output_template`.
+- [GeometryNodeCurveSetHandles](GeometryNodeCurveSetHandles.md) — function `input_template`.
+- [GeometryNodeCurveSetHandles](GeometryNodeCurveSetHandles.md) — function `output_template`.
+- [GeometryNodeCurveSpiral](GeometryNodeCurveSpiral.md) — function `input_template`.
+- [GeometryNodeCurveSpiral](GeometryNodeCurveSpiral.md) — function `output_template`.
+- [GeometryNodeCurveSplineType](GeometryNodeCurveSplineType.md) — function `input_template`.
+- [GeometryNodeCurveSplineType](GeometryNodeCurveSplineType.md) — function `output_template`.
+- [GeometryNodeCurveStar](GeometryNodeCurveStar.md) — function `input_template`.
+- [GeometryNodeCurveStar](GeometryNodeCurveStar.md) — function `output_template`.
+- [GeometryNodeCurveToMesh](GeometryNodeCurveToMesh.md) — function `input_template`.
+- [GeometryNodeCurveToMesh](GeometryNodeCurveToMesh.md) — function `output_template`.
+- [GeometryNodeCurveToPoints](GeometryNodeCurveToPoints.md) — function `input_template`.
+- [GeometryNodeCurveToPoints](GeometryNodeCurveToPoints.md) — function `output_template`.
+- [GeometryNodeCurvesToGreasePencil](GeometryNodeCurvesToGreasePencil.md) — function `input_template`.
+- [GeometryNodeCurvesToGreasePencil](GeometryNodeCurvesToGreasePencil.md) — function `output_template`.
+- [GeometryNodeDeformCurvesOnSurface](GeometryNodeDeformCurvesOnSurface.md) — function `input_template`.
+- [GeometryNodeDeformCurvesOnSurface](GeometryNodeDeformCurvesOnSurface.md) — function `output_template`.
+- [GeometryNodeDeleteGeometry](GeometryNodeDeleteGeometry.md) — function `input_template`.
+- [GeometryNodeDeleteGeometry](GeometryNodeDeleteGeometry.md) — function `output_template`.
+- [GeometryNodeDistributePointsInGrid](GeometryNodeDistributePointsInGrid.md) — function `input_template`.
+- [GeometryNodeDistributePointsInGrid](GeometryNodeDistributePointsInGrid.md) — function `output_template`.
+- [GeometryNodeDistributePointsInVolume](GeometryNodeDistributePointsInVolume.md) — function `input_template`.
+- [GeometryNodeDistributePointsInVolume](GeometryNodeDistributePointsInVolume.md) — function `output_template`.
+- [GeometryNodeDistributePointsOnFaces](GeometryNodeDistributePointsOnFaces.md) — function `input_template`.
+- [GeometryNodeDistributePointsOnFaces](GeometryNodeDistributePointsOnFaces.md) — function `output_template`.
+- [GeometryNodeDualMesh](GeometryNodeDualMesh.md) — function `input_template`.
+- [GeometryNodeDualMesh](GeometryNodeDualMesh.md) — function `output_template`.
+- [GeometryNodeDuplicateElements](GeometryNodeDuplicateElements.md) — function `input_template`.
+- [GeometryNodeDuplicateElements](GeometryNodeDuplicateElements.md) — function `output_template`.
+- [GeometryNodeEdgePathsToCurves](GeometryNodeEdgePathsToCurves.md) — function `input_template`.
+- [GeometryNodeEdgePathsToCurves](GeometryNodeEdgePathsToCurves.md) — function `output_template`.
+- [GeometryNodeEdgePathsToSelection](GeometryNodeEdgePathsToSelection.md) — function `input_template`.
+- [GeometryNodeEdgePathsToSelection](GeometryNodeEdgePathsToSelection.md) — function `output_template`.
+- [GeometryNodeEdgesOfCorner](GeometryNodeEdgesOfCorner.md) — function `input_template`.
+- [GeometryNodeEdgesOfCorner](GeometryNodeEdgesOfCorner.md) — function `output_template`.
+- [GeometryNodeEdgesOfVertex](GeometryNodeEdgesOfVertex.md) — function `input_template`.
+- [GeometryNodeEdgesOfVertex](GeometryNodeEdgesOfVertex.md) — function `output_template`.
+- [GeometryNodeEdgesToFaceGroups](GeometryNodeEdgesToFaceGroups.md) — function `input_template`.
+- [GeometryNodeEdgesToFaceGroups](GeometryNodeEdgesToFaceGroups.md) — function `output_template`.
+- [GeometryNodeExtrudeMesh](GeometryNodeExtrudeMesh.md) — function `input_template`.
+- [GeometryNodeExtrudeMesh](GeometryNodeExtrudeMesh.md) — function `output_template`.
+- [GeometryNodeFaceOfCorner](GeometryNodeFaceOfCorner.md) — function `input_template`.
+- [GeometryNodeFaceOfCorner](GeometryNodeFaceOfCorner.md) — function `output_template`.
+- [GeometryNodeFieldAtIndex](GeometryNodeFieldAtIndex.md) — function `input_template`.
+- [GeometryNodeFieldAtIndex](GeometryNodeFieldAtIndex.md) — function `output_template`.
+- [GeometryNodeFieldOnDomain](GeometryNodeFieldOnDomain.md) — function `input_template`.
+- [GeometryNodeFieldOnDomain](GeometryNodeFieldOnDomain.md) — function `output_template`.
+- [GeometryNodeFillCurve](GeometryNodeFillCurve.md) — function `input_template`.
+- [GeometryNodeFillCurve](GeometryNodeFillCurve.md) — function `output_template`.
+- [GeometryNodeFilletCurve](GeometryNodeFilletCurve.md) — function `input_template`.
+- [GeometryNodeFilletCurve](GeometryNodeFilletCurve.md) — function `output_template`.
+- [GeometryNodeFlipFaces](GeometryNodeFlipFaces.md) — function `input_template`.
+- [GeometryNodeFlipFaces](GeometryNodeFlipFaces.md) — function `output_template`.
+- [GeometryNodeForeachGeometryElementInput](GeometryNodeForeachGeometryElementInput.md) — function `input_template`.
+- [GeometryNodeForeachGeometryElementInput](GeometryNodeForeachGeometryElementInput.md) — function `output_template`.
+- [GeometryNodeForeachGeometryElementOutput](GeometryNodeForeachGeometryElementOutput.md) — function `input_template`.
+- [GeometryNodeForeachGeometryElementOutput](GeometryNodeForeachGeometryElementOutput.md) — function `output_template`.
+- [GeometryNodeGeometryToInstance](GeometryNodeGeometryToInstance.md) — function `input_template`.
+- [GeometryNodeGeometryToInstance](GeometryNodeGeometryToInstance.md) — function `output_template`.
+- [GeometryNodeGetNamedGrid](GeometryNodeGetNamedGrid.md) — function `input_template`.
+- [GeometryNodeGetNamedGrid](GeometryNodeGetNamedGrid.md) — function `output_template`.
+- [GeometryNodeGizmoDial](GeometryNodeGizmoDial.md) — function `input_template`.
+- [GeometryNodeGizmoDial](GeometryNodeGizmoDial.md) — function `output_template`.
+- [GeometryNodeGizmoLinear](GeometryNodeGizmoLinear.md) — function `input_template`.
+- [GeometryNodeGizmoLinear](GeometryNodeGizmoLinear.md) — function `output_template`.
+- [GeometryNodeGizmoTransform](GeometryNodeGizmoTransform.md) — function `input_template`.
+- [GeometryNodeGizmoTransform](GeometryNodeGizmoTransform.md) — function `output_template`.
+- [GeometryNodeGreasePencilToCurves](GeometryNodeGreasePencilToCurves.md) — function `input_template`.
+- [GeometryNodeGreasePencilToCurves](GeometryNodeGreasePencilToCurves.md) — function `output_template`.
+- [GeometryNodeGridToMesh](GeometryNodeGridToMesh.md) — function `input_template`.
+- [GeometryNodeGridToMesh](GeometryNodeGridToMesh.md) — function `output_template`.
+- [GeometryNodeGroup](GeometryNodeGroup.md) — function `input_template`.
+- [GeometryNodeGroup](GeometryNodeGroup.md) — function `output_template`.
+- [GeometryNodeImageInfo](GeometryNodeImageInfo.md) — function `input_template`.
+- [GeometryNodeImageInfo](GeometryNodeImageInfo.md) — function `output_template`.
+- [GeometryNodeImageTexture](GeometryNodeImageTexture.md) — function `input_template`.
+- [GeometryNodeImageTexture](GeometryNodeImageTexture.md) — function `output_template`.
+- [GeometryNodeImportOBJ](GeometryNodeImportOBJ.md) — function `input_template`.
+- [GeometryNodeImportOBJ](GeometryNodeImportOBJ.md) — function `output_template`.
+- [GeometryNodeImportPLY](GeometryNodeImportPLY.md) — function `input_template`.
+- [GeometryNodeImportPLY](GeometryNodeImportPLY.md) — function `output_template`.
+- [GeometryNodeImportSTL](GeometryNodeImportSTL.md) — function `input_template`.
+- [GeometryNodeImportSTL](GeometryNodeImportSTL.md) — function `output_template`.
+- [GeometryNodeIndexOfNearest](GeometryNodeIndexOfNearest.md) — function `input_template`.
+- [GeometryNodeIndexOfNearest](GeometryNodeIndexOfNearest.md) — function `output_template`.
+- [GeometryNodeIndexSwitch](GeometryNodeIndexSwitch.md) — function `input_template`.
+- [GeometryNodeIndexSwitch](GeometryNodeIndexSwitch.md) — function `output_template`.
+- [GeometryNodeInputActiveCamera](GeometryNodeInputActiveCamera.md) — function `input_template`.
+- [GeometryNodeInputActiveCamera](GeometryNodeInputActiveCamera.md) — function `output_template`.
+- [GeometryNodeInputCollection](GeometryNodeInputCollection.md) — function `input_template`.
+- [GeometryNodeInputCollection](GeometryNodeInputCollection.md) — function `output_template`.
+- [GeometryNodeInputCurveHandlePositions](GeometryNodeInputCurveHandlePositions.md) — function `input_template`.
+- [GeometryNodeInputCurveHandlePositions](GeometryNodeInputCurveHandlePositions.md) — function `output_template`.
+- [GeometryNodeInputCurveTilt](GeometryNodeInputCurveTilt.md) — function `input_template`.
+- [GeometryNodeInputCurveTilt](GeometryNodeInputCurveTilt.md) — function `output_template`.
+- [GeometryNodeInputEdgeSmooth](GeometryNodeInputEdgeSmooth.md) — function `input_template`.
+- [GeometryNodeInputEdgeSmooth](GeometryNodeInputEdgeSmooth.md) — function `output_template`.
+- [GeometryNodeInputID](GeometryNodeInputID.md) — function `input_template`.
+- [GeometryNodeInputID](GeometryNodeInputID.md) — function `output_template`.
+- [GeometryNodeInputImage](GeometryNodeInputImage.md) — function `input_template`.
+- [GeometryNodeInputImage](GeometryNodeInputImage.md) — function `output_template`.
+- [GeometryNodeInputIndex](GeometryNodeInputIndex.md) — function `input_template`.
+- [GeometryNodeInputIndex](GeometryNodeInputIndex.md) — function `output_template`.
+- [GeometryNodeInputInstanceRotation](GeometryNodeInputInstanceRotation.md) — function `input_template`.
+- [GeometryNodeInputInstanceRotation](GeometryNodeInputInstanceRotation.md) — function `output_template`.
+- [GeometryNodeInputInstanceScale](GeometryNodeInputInstanceScale.md) — function `input_template`.
+- [GeometryNodeInputInstanceScale](GeometryNodeInputInstanceScale.md) — function `output_template`.
+- [GeometryNodeInputMaterial](GeometryNodeInputMaterial.md) — function `input_template`.
+- [GeometryNodeInputMaterial](GeometryNodeInputMaterial.md) — function `output_template`.
+- [GeometryNodeInputMaterialIndex](GeometryNodeInputMaterialIndex.md) — function `input_template`.
+- [GeometryNodeInputMaterialIndex](GeometryNodeInputMaterialIndex.md) — function `output_template`.
+- [GeometryNodeInputMeshEdgeAngle](GeometryNodeInputMeshEdgeAngle.md) — function `input_template`.
+- [GeometryNodeInputMeshEdgeAngle](GeometryNodeInputMeshEdgeAngle.md) — function `output_template`.
+- [GeometryNodeInputMeshEdgeNeighbors](GeometryNodeInputMeshEdgeNeighbors.md) — function `input_template`.
+- [GeometryNodeInputMeshEdgeNeighbors](GeometryNodeInputMeshEdgeNeighbors.md) — function `output_template`.
+- [GeometryNodeInputMeshEdgeVertices](GeometryNodeInputMeshEdgeVertices.md) — function `input_template`.
+- [GeometryNodeInputMeshEdgeVertices](GeometryNodeInputMeshEdgeVertices.md) — function `output_template`.
+- [GeometryNodeInputMeshFaceArea](GeometryNodeInputMeshFaceArea.md) — function `input_template`.
+- [GeometryNodeInputMeshFaceArea](GeometryNodeInputMeshFaceArea.md) — function `output_template`.
+- [GeometryNodeInputMeshFaceIsPlanar](GeometryNodeInputMeshFaceIsPlanar.md) — function `input_template`.
+- [GeometryNodeInputMeshFaceIsPlanar](GeometryNodeInputMeshFaceIsPlanar.md) — function `output_template`.
+- [GeometryNodeInputMeshFaceNeighbors](GeometryNodeInputMeshFaceNeighbors.md) — function `input_template`.
+- [GeometryNodeInputMeshFaceNeighbors](GeometryNodeInputMeshFaceNeighbors.md) — function `output_template`.
+- [GeometryNodeInputMeshIsland](GeometryNodeInputMeshIsland.md) — function `input_template`.
+- [GeometryNodeInputMeshIsland](GeometryNodeInputMeshIsland.md) — function `output_template`.
+- [GeometryNodeInputMeshVertexNeighbors](GeometryNodeInputMeshVertexNeighbors.md) — function `input_template`.
+- [GeometryNodeInputMeshVertexNeighbors](GeometryNodeInputMeshVertexNeighbors.md) — function `output_template`.
+- [GeometryNodeInputNamedAttribute](GeometryNodeInputNamedAttribute.md) — function `input_template`.
+- [GeometryNodeInputNamedAttribute](GeometryNodeInputNamedAttribute.md) — function `output_template`.
+- [GeometryNodeInputNamedLayerSelection](GeometryNodeInputNamedLayerSelection.md) — function `input_template`.
+- [GeometryNodeInputNamedLayerSelection](GeometryNodeInputNamedLayerSelection.md) — function `output_template`.
+- [GeometryNodeInputNormal](GeometryNodeInputNormal.md) — function `input_template`.
+- [GeometryNodeInputNormal](GeometryNodeInputNormal.md) — function `output_template`.
+- [GeometryNodeInputObject](GeometryNodeInputObject.md) — function `input_template`.
+- [GeometryNodeInputObject](GeometryNodeInputObject.md) — function `output_template`.
+- [GeometryNodeInputPosition](GeometryNodeInputPosition.md) — function `input_template`.
+- [GeometryNodeInputPosition](GeometryNodeInputPosition.md) — function `output_template`.
+- [GeometryNodeInputRadius](GeometryNodeInputRadius.md) — function `input_template`.
+- [GeometryNodeInputRadius](GeometryNodeInputRadius.md) — function `output_template`.
+- [GeometryNodeInputSceneTime](GeometryNodeInputSceneTime.md) — function `input_template`.
+- [GeometryNodeInputSceneTime](GeometryNodeInputSceneTime.md) — function `output_template`.
+- [GeometryNodeInputShadeSmooth](GeometryNodeInputShadeSmooth.md) — function `input_template`.
+- [GeometryNodeInputShadeSmooth](GeometryNodeInputShadeSmooth.md) — function `output_template`.
+- [GeometryNodeInputShortestEdgePaths](GeometryNodeInputShortestEdgePaths.md) — function `input_template`.
+- [GeometryNodeInputShortestEdgePaths](GeometryNodeInputShortestEdgePaths.md) — function `output_template`.
+- [GeometryNodeInputSplineCyclic](GeometryNodeInputSplineCyclic.md) — function `input_template`.
+- [GeometryNodeInputSplineCyclic](GeometryNodeInputSplineCyclic.md) — function `output_template`.
+- [GeometryNodeInputSplineResolution](GeometryNodeInputSplineResolution.md) — function `input_template`.
+- [GeometryNodeInputSplineResolution](GeometryNodeInputSplineResolution.md) — function `output_template`.
+- [GeometryNodeInputTangent](GeometryNodeInputTangent.md) — function `input_template`.
+- [GeometryNodeInputTangent](GeometryNodeInputTangent.md) — function `output_template`.
+- [GeometryNodeInstanceOnPoints](GeometryNodeInstanceOnPoints.md) — function `input_template`.
+- [GeometryNodeInstanceOnPoints](GeometryNodeInstanceOnPoints.md) — function `output_template`.
+- [GeometryNodeInstanceTransform](GeometryNodeInstanceTransform.md) — function `input_template`.
+- [GeometryNodeInstanceTransform](GeometryNodeInstanceTransform.md) — function `output_template`.
+- [GeometryNodeInstancesToPoints](GeometryNodeInstancesToPoints.md) — function `input_template`.
+- [GeometryNodeInstancesToPoints](GeometryNodeInstancesToPoints.md) — function `output_template`.
+- [GeometryNodeInterpolateCurves](GeometryNodeInterpolateCurves.md) — function `input_template`.
+- [GeometryNodeInterpolateCurves](GeometryNodeInterpolateCurves.md) — function `output_template`.
+- [GeometryNodeIsViewport](GeometryNodeIsViewport.md) — function `input_template`.
+- [GeometryNodeIsViewport](GeometryNodeIsViewport.md) — function `output_template`.
+- [GeometryNodeJoinGeometry](GeometryNodeJoinGeometry.md) — function `input_template`.
+- [GeometryNodeJoinGeometry](GeometryNodeJoinGeometry.md) — function `output_template`.
+- [GeometryNodeMaterialSelection](GeometryNodeMaterialSelection.md) — function `input_template`.
+- [GeometryNodeMaterialSelection](GeometryNodeMaterialSelection.md) — function `output_template`.
+- [GeometryNodeMenuSwitch](GeometryNodeMenuSwitch.md) — function `input_template`.
+- [GeometryNodeMenuSwitch](GeometryNodeMenuSwitch.md) — function `output_template`.
+- [GeometryNodeMergeByDistance](GeometryNodeMergeByDistance.md) — function `input_template`.
+- [GeometryNodeMergeByDistance](GeometryNodeMergeByDistance.md) — function `output_template`.
+- [GeometryNodeMergeLayers](GeometryNodeMergeLayers.md) — function `input_template`.
+- [GeometryNodeMergeLayers](GeometryNodeMergeLayers.md) — function `output_template`.
+- [GeometryNodeMeshBoolean](GeometryNodeMeshBoolean.md) — function `input_template`.
+- [GeometryNodeMeshBoolean](GeometryNodeMeshBoolean.md) — function `output_template`.
+- [GeometryNodeMeshCircle](GeometryNodeMeshCircle.md) — function `input_template`.
+- [GeometryNodeMeshCircle](GeometryNodeMeshCircle.md) — function `output_template`.
+- [GeometryNodeMeshCone](GeometryNodeMeshCone.md) — function `input_template`.
+- [GeometryNodeMeshCone](GeometryNodeMeshCone.md) — function `output_template`.
+- [GeometryNodeMeshCube](GeometryNodeMeshCube.md) — function `input_template`.
+- [GeometryNodeMeshCube](GeometryNodeMeshCube.md) — function `output_template`.
+- [GeometryNodeMeshCylinder](GeometryNodeMeshCylinder.md) — function `input_template`.
+- [GeometryNodeMeshCylinder](GeometryNodeMeshCylinder.md) — function `output_template`.
+- [GeometryNodeMeshFaceSetBoundaries](GeometryNodeMeshFaceSetBoundaries.md) — function `input_template`.
+- [GeometryNodeMeshFaceSetBoundaries](GeometryNodeMeshFaceSetBoundaries.md) — function `output_template`.
+- [GeometryNodeMeshGrid](GeometryNodeMeshGrid.md) — function `input_template`.
+- [GeometryNodeMeshGrid](GeometryNodeMeshGrid.md) — function `output_template`.
+- [GeometryNodeMeshIcoSphere](GeometryNodeMeshIcoSphere.md) — function `input_template`.
+- [GeometryNodeMeshIcoSphere](GeometryNodeMeshIcoSphere.md) — function `output_template`.
+- [GeometryNodeMeshLine](GeometryNodeMeshLine.md) — function `input_template`.
+- [GeometryNodeMeshLine](GeometryNodeMeshLine.md) — function `output_template`.
+- [GeometryNodeMeshToCurve](GeometryNodeMeshToCurve.md) — function `input_template`.
+- [GeometryNodeMeshToCurve](GeometryNodeMeshToCurve.md) — function `output_template`.
+- [GeometryNodeMeshToDensityGrid](GeometryNodeMeshToDensityGrid.md) — function `input_template`.
+- [GeometryNodeMeshToDensityGrid](GeometryNodeMeshToDensityGrid.md) — function `output_template`.
+- [GeometryNodeMeshToPoints](GeometryNodeMeshToPoints.md) — function `input_template`.
+- [GeometryNodeMeshToPoints](GeometryNodeMeshToPoints.md) — function `output_template`.
+- [GeometryNodeMeshToSDFGrid](GeometryNodeMeshToSDFGrid.md) — function `input_template`.
+- [GeometryNodeMeshToSDFGrid](GeometryNodeMeshToSDFGrid.md) — function `output_template`.
+- [GeometryNodeMeshToVolume](GeometryNodeMeshToVolume.md) — function `input_template`.
+- [GeometryNodeMeshToVolume](GeometryNodeMeshToVolume.md) — function `output_template`.
+- [GeometryNodeMeshUVSphere](GeometryNodeMeshUVSphere.md) — function `input_template`.
+- [GeometryNodeMeshUVSphere](GeometryNodeMeshUVSphere.md) — function `output_template`.
+- [GeometryNodeObjectInfo](GeometryNodeObjectInfo.md) — function `input_template`.
+- [GeometryNodeObjectInfo](GeometryNodeObjectInfo.md) — function `output_template`.
+- [GeometryNodeOffsetCornerInFace](GeometryNodeOffsetCornerInFace.md) — function `input_template`.
+- [GeometryNodeOffsetCornerInFace](GeometryNodeOffsetCornerInFace.md) — function `output_template`.
+- [GeometryNodeOffsetPointInCurve](GeometryNodeOffsetPointInCurve.md) — function `input_template`.
+- [GeometryNodeOffsetPointInCurve](GeometryNodeOffsetPointInCurve.md) — function `output_template`.
+- [GeometryNodePoints](GeometryNodePoints.md) — function `input_template`.
+- [GeometryNodePoints](GeometryNodePoints.md) — function `output_template`.
+- [GeometryNodePointsOfCurve](GeometryNodePointsOfCurve.md) — function `input_template`.
+- [GeometryNodePointsOfCurve](GeometryNodePointsOfCurve.md) — function `output_template`.
+- [GeometryNodePointsToCurves](GeometryNodePointsToCurves.md) — function `input_template`.
+- [GeometryNodePointsToCurves](GeometryNodePointsToCurves.md) — function `output_template`.
+- [GeometryNodePointsToSDFGrid](GeometryNodePointsToSDFGrid.md) — function `input_template`.
+- [GeometryNodePointsToSDFGrid](GeometryNodePointsToSDFGrid.md) — function `output_template`.
+- [GeometryNodePointsToVertices](GeometryNodePointsToVertices.md) — function `input_template`.
+- [GeometryNodePointsToVertices](GeometryNodePointsToVertices.md) — function `output_template`.
+- [GeometryNodePointsToVolume](GeometryNodePointsToVolume.md) — function `input_template`.
+- [GeometryNodePointsToVolume](GeometryNodePointsToVolume.md) — function `output_template`.
+- [GeometryNodeProximity](GeometryNodeProximity.md) — function `input_template`.
+- [GeometryNodeProximity](GeometryNodeProximity.md) — function `output_template`.
+- [GeometryNodeRaycast](GeometryNodeRaycast.md) — function `input_template`.
+- [GeometryNodeRaycast](GeometryNodeRaycast.md) — function `output_template`.
+- [GeometryNodeRealizeInstances](GeometryNodeRealizeInstances.md) — function `input_template`.
+- [GeometryNodeRealizeInstances](GeometryNodeRealizeInstances.md) — function `output_template`.
+- [GeometryNodeRemoveAttribute](GeometryNodeRemoveAttribute.md) — function `input_template`.
+- [GeometryNodeRemoveAttribute](GeometryNodeRemoveAttribute.md) — function `output_template`.
+- [GeometryNodeRepeatInput](GeometryNodeRepeatInput.md) — function `input_template`.
+- [GeometryNodeRepeatInput](GeometryNodeRepeatInput.md) — function `output_template`.
+- [GeometryNodeRepeatOutput](GeometryNodeRepeatOutput.md) — function `input_template`.
+- [GeometryNodeRepeatOutput](GeometryNodeRepeatOutput.md) — function `output_template`.
+- [GeometryNodeReplaceMaterial](GeometryNodeReplaceMaterial.md) — function `input_template`.
+- [GeometryNodeReplaceMaterial](GeometryNodeReplaceMaterial.md) — function `output_template`.
+- [GeometryNodeResampleCurve](GeometryNodeResampleCurve.md) — function `input_template`.
+- [GeometryNodeResampleCurve](GeometryNodeResampleCurve.md) — function `output_template`.
+- [GeometryNodeReverseCurve](GeometryNodeReverseCurve.md) — function `input_template`.
+- [GeometryNodeReverseCurve](GeometryNodeReverseCurve.md) — function `output_template`.
+- [GeometryNodeRotateInstances](GeometryNodeRotateInstances.md) — function `input_template`.
+- [GeometryNodeRotateInstances](GeometryNodeRotateInstances.md) — function `output_template`.
+- [GeometryNodeSDFGridBoolean](GeometryNodeSDFGridBoolean.md) — function `input_template`.
+- [GeometryNodeSDFGridBoolean](GeometryNodeSDFGridBoolean.md) — function `output_template`.
+- [GeometryNodeSampleCurve](GeometryNodeSampleCurve.md) — function `input_template`.
+- [GeometryNodeSampleCurve](GeometryNodeSampleCurve.md) — function `output_template`.
+- [GeometryNodeSampleGrid](GeometryNodeSampleGrid.md) — function `input_template`.
+- [GeometryNodeSampleGrid](GeometryNodeSampleGrid.md) — function `output_template`.
+- [GeometryNodeSampleGridIndex](GeometryNodeSampleGridIndex.md) — function `input_template`.
+- [GeometryNodeSampleGridIndex](GeometryNodeSampleGridIndex.md) — function `output_template`.
+- [GeometryNodeSampleIndex](GeometryNodeSampleIndex.md) — function `input_template`.
+- [GeometryNodeSampleIndex](GeometryNodeSampleIndex.md) — function `output_template`.
+- [GeometryNodeSampleNearest](GeometryNodeSampleNearest.md) — function `input_template`.
+- [GeometryNodeSampleNearest](GeometryNodeSampleNearest.md) — function `output_template`.
+- [GeometryNodeSampleNearestSurface](GeometryNodeSampleNearestSurface.md) — function `input_template`.
+- [GeometryNodeSampleNearestSurface](GeometryNodeSampleNearestSurface.md) — function `output_template`.
+- [GeometryNodeSampleUVSurface](GeometryNodeSampleUVSurface.md) — function `input_template`.
+- [GeometryNodeSampleUVSurface](GeometryNodeSampleUVSurface.md) — function `output_template`.
+- [GeometryNodeScaleElements](GeometryNodeScaleElements.md) — function `input_template`.
+- [GeometryNodeScaleElements](GeometryNodeScaleElements.md) — function `output_template`.
+- [GeometryNodeScaleInstances](GeometryNodeScaleInstances.md) — function `input_template`.
+- [GeometryNodeScaleInstances](GeometryNodeScaleInstances.md) — function `output_template`.
+- [GeometryNodeSelfObject](GeometryNodeSelfObject.md) — function `input_template`.
+- [GeometryNodeSelfObject](GeometryNodeSelfObject.md) — function `output_template`.
+- [GeometryNodeSeparateComponents](GeometryNodeSeparateComponents.md) — function `input_template`.
+- [GeometryNodeSeparateComponents](GeometryNodeSeparateComponents.md) — function `output_template`.
+- [GeometryNodeSeparateGeometry](GeometryNodeSeparateGeometry.md) — function `input_template`.
+- [GeometryNodeSeparateGeometry](GeometryNodeSeparateGeometry.md) — function `output_template`.
+- [GeometryNodeSetCurveHandlePositions](GeometryNodeSetCurveHandlePositions.md) — function `input_template`.
+- [GeometryNodeSetCurveHandlePositions](GeometryNodeSetCurveHandlePositions.md) — function `output_template`.
+- [GeometryNodeSetCurveNormal](GeometryNodeSetCurveNormal.md) — function `input_template`.
+- [GeometryNodeSetCurveNormal](GeometryNodeSetCurveNormal.md) — function `output_template`.
+- [GeometryNodeSetCurveRadius](GeometryNodeSetCurveRadius.md) — function `input_template`.
+- [GeometryNodeSetCurveRadius](GeometryNodeSetCurveRadius.md) — function `output_template`.
+- [GeometryNodeSetCurveTilt](GeometryNodeSetCurveTilt.md) — function `input_template`.
+- [GeometryNodeSetCurveTilt](GeometryNodeSetCurveTilt.md) — function `output_template`.
+- [GeometryNodeSetGeometryName](GeometryNodeSetGeometryName.md) — function `input_template`.
+- [GeometryNodeSetGeometryName](GeometryNodeSetGeometryName.md) — function `output_template`.
+- [GeometryNodeSetID](GeometryNodeSetID.md) — function `input_template`.
+- [GeometryNodeSetID](GeometryNodeSetID.md) — function `output_template`.
+- [GeometryNodeSetInstanceTransform](GeometryNodeSetInstanceTransform.md) — function `input_template`.
+- [GeometryNodeSetInstanceTransform](GeometryNodeSetInstanceTransform.md) — function `output_template`.
+- [GeometryNodeSetMaterial](GeometryNodeSetMaterial.md) — function `input_template`.
+- [GeometryNodeSetMaterial](GeometryNodeSetMaterial.md) — function `output_template`.
+- [GeometryNodeSetMaterialIndex](GeometryNodeSetMaterialIndex.md) — function `input_template`.
+- [GeometryNodeSetMaterialIndex](GeometryNodeSetMaterialIndex.md) — function `output_template`.
+- [GeometryNodeSetPointRadius](GeometryNodeSetPointRadius.md) — function `input_template`.
+- [GeometryNodeSetPointRadius](GeometryNodeSetPointRadius.md) — function `output_template`.
+- [GeometryNodeSetPosition](GeometryNodeSetPosition.md) — function `input_template`.
+- [GeometryNodeSetPosition](GeometryNodeSetPosition.md) — function `output_template`.
+- [GeometryNodeSetShadeSmooth](GeometryNodeSetShadeSmooth.md) — function `input_template`.
+- [GeometryNodeSetShadeSmooth](GeometryNodeSetShadeSmooth.md) — function `output_template`.
+- [GeometryNodeSetSplineCyclic](GeometryNodeSetSplineCyclic.md) — function `input_template`.
+- [GeometryNodeSetSplineCyclic](GeometryNodeSetSplineCyclic.md) — function `output_template`.
+- [GeometryNodeSetSplineResolution](GeometryNodeSetSplineResolution.md) — function `input_template`.
+- [GeometryNodeSetSplineResolution](GeometryNodeSetSplineResolution.md) — function `output_template`.
+- [GeometryNodeSimulationInput](GeometryNodeSimulationInput.md) — function `input_template`.
+- [GeometryNodeSimulationInput](GeometryNodeSimulationInput.md) — function `output_template`.
+- [GeometryNodeSimulationOutput](GeometryNodeSimulationOutput.md) — function `input_template`.
+- [GeometryNodeSimulationOutput](GeometryNodeSimulationOutput.md) — function `output_template`.
+- [GeometryNodeSortElements](GeometryNodeSortElements.md) — function `input_template`.
+- [GeometryNodeSortElements](GeometryNodeSortElements.md) — function `output_template`.
+- [GeometryNodeSplineLength](GeometryNodeSplineLength.md) — function `input_template`.
+- [GeometryNodeSplineLength](GeometryNodeSplineLength.md) — function `output_template`.
+- [GeometryNodeSplineParameter](GeometryNodeSplineParameter.md) — function `input_template`.
+- [GeometryNodeSplineParameter](GeometryNodeSplineParameter.md) — function `output_template`.
+- [GeometryNodeSplitEdges](GeometryNodeSplitEdges.md) — function `input_template`.
+- [GeometryNodeSplitEdges](GeometryNodeSplitEdges.md) — function `output_template`.
+- [GeometryNodeSplitToInstances](GeometryNodeSplitToInstances.md) — function `input_template`.
+- [GeometryNodeSplitToInstances](GeometryNodeSplitToInstances.md) — function `output_template`.
+- [GeometryNodeStoreNamedAttribute](GeometryNodeStoreNamedAttribute.md) — function `input_template`.
+- [GeometryNodeStoreNamedAttribute](GeometryNodeStoreNamedAttribute.md) — function `output_template`.
+- [GeometryNodeStoreNamedGrid](GeometryNodeStoreNamedGrid.md) — function `input_template`.
+- [GeometryNodeStoreNamedGrid](GeometryNodeStoreNamedGrid.md) — function `output_template`.
+- [GeometryNodeStringJoin](GeometryNodeStringJoin.md) — function `input_template`.
+- [GeometryNodeStringJoin](GeometryNodeStringJoin.md) — function `output_template`.
+- [GeometryNodeStringToCurves](GeometryNodeStringToCurves.md) — function `input_template`.
+- [GeometryNodeStringToCurves](GeometryNodeStringToCurves.md) — function `output_template`.
+- [GeometryNodeSubdivideCurve](GeometryNodeSubdivideCurve.md) — function `input_template`.
+- [GeometryNodeSubdivideCurve](GeometryNodeSubdivideCurve.md) — function `output_template`.
+- [GeometryNodeSubdivideMesh](GeometryNodeSubdivideMesh.md) — function `input_template`.
+- [GeometryNodeSubdivideMesh](GeometryNodeSubdivideMesh.md) — function `output_template`.
+- [GeometryNodeSubdivisionSurface](GeometryNodeSubdivisionSurface.md) — function `input_template`.
+- [GeometryNodeSubdivisionSurface](GeometryNodeSubdivisionSurface.md) — function `output_template`.
+- [GeometryNodeSwitch](GeometryNodeSwitch.md) — function `input_template`.
+- [GeometryNodeSwitch](GeometryNodeSwitch.md) — function `output_template`.
+- [GeometryNodeTool3DCursor](GeometryNodeTool3DCursor.md) — function `input_template`.
+- [GeometryNodeTool3DCursor](GeometryNodeTool3DCursor.md) — function `output_template`.
+- [GeometryNodeToolActiveElement](GeometryNodeToolActiveElement.md) — function `input_template`.
+- [GeometryNodeToolActiveElement](GeometryNodeToolActiveElement.md) — function `output_template`.
+- [GeometryNodeToolFaceSet](GeometryNodeToolFaceSet.md) — function `input_template`.
+- [GeometryNodeToolFaceSet](GeometryNodeToolFaceSet.md) — function `output_template`.
+- [GeometryNodeToolMousePosition](GeometryNodeToolMousePosition.md) — function `input_template`.
+- [GeometryNodeToolMousePosition](GeometryNodeToolMousePosition.md) — function `output_template`.
+- [GeometryNodeToolSelection](GeometryNodeToolSelection.md) — function `input_template`.
+- [GeometryNodeToolSelection](GeometryNodeToolSelection.md) — function `output_template`.
+- [GeometryNodeToolSetFaceSet](GeometryNodeToolSetFaceSet.md) — function `input_template`.
+- [GeometryNodeToolSetFaceSet](GeometryNodeToolSetFaceSet.md) — function `output_template`.
+- [GeometryNodeToolSetSelection](GeometryNodeToolSetSelection.md) — function `input_template`.
+- [GeometryNodeToolSetSelection](GeometryNodeToolSetSelection.md) — function `output_template`.
+- [GeometryNodeTransform](GeometryNodeTransform.md) — function `input_template`.
+- [GeometryNodeTransform](GeometryNodeTransform.md) — function `output_template`.
+- [GeometryNodeTranslateInstances](GeometryNodeTranslateInstances.md) — function `input_template`.
+- [GeometryNodeTranslateInstances](GeometryNodeTranslateInstances.md) — function `output_template`.
+- [GeometryNodeTriangulate](GeometryNodeTriangulate.md) — function `input_template`.
+- [GeometryNodeTriangulate](GeometryNodeTriangulate.md) — function `output_template`.
+- [GeometryNodeTrimCurve](GeometryNodeTrimCurve.md) — function `input_template`.
+- [GeometryNodeTrimCurve](GeometryNodeTrimCurve.md) — function `output_template`.
+- [GeometryNodeUVPackIslands](GeometryNodeUVPackIslands.md) — function `input_template`.
+- [GeometryNodeUVPackIslands](GeometryNodeUVPackIslands.md) — function `output_template`.
+- [GeometryNodeUVUnwrap](GeometryNodeUVUnwrap.md) — function `input_template`.
+- [GeometryNodeUVUnwrap](GeometryNodeUVUnwrap.md) — function `output_template`.
+- [GeometryNodeVertexOfCorner](GeometryNodeVertexOfCorner.md) — function `input_template`.
+- [GeometryNodeVertexOfCorner](GeometryNodeVertexOfCorner.md) — function `output_template`.
+- [GeometryNodeViewer](GeometryNodeViewer.md) — function `input_template`.
+- [GeometryNodeViewer](GeometryNodeViewer.md) — function `output_template`.
+- [GeometryNodeViewportTransform](GeometryNodeViewportTransform.md) — function `input_template`.
+- [GeometryNodeViewportTransform](GeometryNodeViewportTransform.md) — function `output_template`.
+- [GeometryNodeVolumeCube](GeometryNodeVolumeCube.md) — function `input_template`.
+- [GeometryNodeVolumeCube](GeometryNodeVolumeCube.md) — function `output_template`.
+- [GeometryNodeVolumeToMesh](GeometryNodeVolumeToMesh.md) — function `input_template`.
+- [GeometryNodeVolumeToMesh](GeometryNodeVolumeToMesh.md) — function `output_template`.
+- [GeometryNodeWarning](GeometryNodeWarning.md) — function `input_template`.
+- [GeometryNodeWarning](GeometryNodeWarning.md) — function `output_template`.
+- [NodeFrame](NodeFrame.md) — function `input_template`.
+- [NodeFrame](NodeFrame.md) — function `output_template`.
+- [NodeGroup](NodeGroup.md) — function `input_template`.
+- [NodeGroup](NodeGroup.md) — function `output_template`.
+- [NodeGroupInput](NodeGroupInput.md) — function `input_template`.
+- [NodeGroupInput](NodeGroupInput.md) — function `output_template`.
+- [NodeGroupOutput](NodeGroupOutput.md) — function `input_template`.
+- [NodeGroupOutput](NodeGroupOutput.md) — function `output_template`.
+- [NodeReroute](NodeReroute.md) — function `input_template`.
+- [NodeReroute](NodeReroute.md) — function `output_template`.
+- [ShaderNodeAddShader](ShaderNodeAddShader.md) — function `input_template`.
+- [ShaderNodeAddShader](ShaderNodeAddShader.md) — function `output_template`.
+- [ShaderNodeAmbientOcclusion](ShaderNodeAmbientOcclusion.md) — function `input_template`.
+- [ShaderNodeAmbientOcclusion](ShaderNodeAmbientOcclusion.md) — function `output_template`.
+- [ShaderNodeAttribute](ShaderNodeAttribute.md) — function `input_template`.
+- [ShaderNodeAttribute](ShaderNodeAttribute.md) — function `output_template`.
+- [ShaderNodeBackground](ShaderNodeBackground.md) — function `input_template`.
+- [ShaderNodeBackground](ShaderNodeBackground.md) — function `output_template`.
+- [ShaderNodeBevel](ShaderNodeBevel.md) — function `input_template`.
+- [ShaderNodeBevel](ShaderNodeBevel.md) — function `output_template`.
+- [ShaderNodeBlackbody](ShaderNodeBlackbody.md) — function `input_template`.
+- [ShaderNodeBlackbody](ShaderNodeBlackbody.md) — function `output_template`.
+- [ShaderNodeBrightContrast](ShaderNodeBrightContrast.md) — function `input_template`.
+- [ShaderNodeBrightContrast](ShaderNodeBrightContrast.md) — function `output_template`.
+- [ShaderNodeBsdfAnisotropic](ShaderNodeBsdfAnisotropic.md) — function `input_template`.
+- [ShaderNodeBsdfAnisotropic](ShaderNodeBsdfAnisotropic.md) — function `output_template`.
+- [ShaderNodeBsdfDiffuse](ShaderNodeBsdfDiffuse.md) — function `input_template`.
+- [ShaderNodeBsdfDiffuse](ShaderNodeBsdfDiffuse.md) — function `output_template`.
+- [ShaderNodeBsdfGlass](ShaderNodeBsdfGlass.md) — function `input_template`.
+- [ShaderNodeBsdfGlass](ShaderNodeBsdfGlass.md) — function `output_template`.
+- [ShaderNodeBsdfHair](ShaderNodeBsdfHair.md) — function `input_template`.
+- [ShaderNodeBsdfHair](ShaderNodeBsdfHair.md) — function `output_template`.
+- [ShaderNodeBsdfHairPrincipled](ShaderNodeBsdfHairPrincipled.md) — function `input_template`.
+- [ShaderNodeBsdfHairPrincipled](ShaderNodeBsdfHairPrincipled.md) — function `output_template`.
+- [ShaderNodeBsdfMetallic](ShaderNodeBsdfMetallic.md) — function `input_template`.
+- [ShaderNodeBsdfMetallic](ShaderNodeBsdfMetallic.md) — function `output_template`.
+- [ShaderNodeBsdfPrincipled](ShaderNodeBsdfPrincipled.md) — function `input_template`.
+- [ShaderNodeBsdfPrincipled](ShaderNodeBsdfPrincipled.md) — function `output_template`.
+- [ShaderNodeBsdfRayPortal](ShaderNodeBsdfRayPortal.md) — function `input_template`.
+- [ShaderNodeBsdfRayPortal](ShaderNodeBsdfRayPortal.md) — function `output_template`.
+- [ShaderNodeBsdfRefraction](ShaderNodeBsdfRefraction.md) — function `input_template`.
+- [ShaderNodeBsdfRefraction](ShaderNodeBsdfRefraction.md) — function `output_template`.
+- [ShaderNodeBsdfSheen](ShaderNodeBsdfSheen.md) — function `input_template`.
+- [ShaderNodeBsdfSheen](ShaderNodeBsdfSheen.md) — function `output_template`.
+- [ShaderNodeBsdfToon](ShaderNodeBsdfToon.md) — function `input_template`.
+- [ShaderNodeBsdfToon](ShaderNodeBsdfToon.md) — function `output_template`.
+- [ShaderNodeBsdfTranslucent](ShaderNodeBsdfTranslucent.md) — function `input_template`.
+- [ShaderNodeBsdfTranslucent](ShaderNodeBsdfTranslucent.md) — function `output_template`.
+- [ShaderNodeBsdfTransparent](ShaderNodeBsdfTransparent.md) — function `input_template`.
+- [ShaderNodeBsdfTransparent](ShaderNodeBsdfTransparent.md) — function `output_template`.
+- [ShaderNodeBump](ShaderNodeBump.md) — function `input_template`.
+- [ShaderNodeBump](ShaderNodeBump.md) — function `output_template`.
+- [ShaderNodeCameraData](ShaderNodeCameraData.md) — function `input_template`.
+- [ShaderNodeCameraData](ShaderNodeCameraData.md) — function `output_template`.
+- [ShaderNodeClamp](ShaderNodeClamp.md) — function `input_template`.
+- [ShaderNodeClamp](ShaderNodeClamp.md) — function `output_template`.
+- [ShaderNodeCombineColor](ShaderNodeCombineColor.md) — function `input_template`.
+- [ShaderNodeCombineColor](ShaderNodeCombineColor.md) — function `output_template`.
+- [ShaderNodeCombineHSV](ShaderNodeCombineHSV.md) — function `input_template`.
+- [ShaderNodeCombineHSV](ShaderNodeCombineHSV.md) — function `output_template`.
+- [ShaderNodeCombineRGB](ShaderNodeCombineRGB.md) — function `input_template`.
+- [ShaderNodeCombineRGB](ShaderNodeCombineRGB.md) — function `output_template`.
+- [ShaderNodeCombineXYZ](ShaderNodeCombineXYZ.md) — function `input_template`.
+- [ShaderNodeCombineXYZ](ShaderNodeCombineXYZ.md) — function `output_template`.
+- [ShaderNodeDisplacement](ShaderNodeDisplacement.md) — function `input_template`.
+- [ShaderNodeDisplacement](ShaderNodeDisplacement.md) — function `output_template`.
+- [ShaderNodeEeveeSpecular](ShaderNodeEeveeSpecular.md) — function `input_template`.
+- [ShaderNodeEeveeSpecular](ShaderNodeEeveeSpecular.md) — function `output_template`.
+- [ShaderNodeEmission](ShaderNodeEmission.md) — function `input_template`.
+- [ShaderNodeEmission](ShaderNodeEmission.md) — function `output_template`.
+- [ShaderNodeFloatCurve](ShaderNodeFloatCurve.md) — function `input_template`.
+- [ShaderNodeFloatCurve](ShaderNodeFloatCurve.md) — function `output_template`.
+- [ShaderNodeFresnel](ShaderNodeFresnel.md) — function `input_template`.
+- [ShaderNodeFresnel](ShaderNodeFresnel.md) — function `output_template`.
+- [ShaderNodeGamma](ShaderNodeGamma.md) — function `input_template`.
+- [ShaderNodeGamma](ShaderNodeGamma.md) — function `output_template`.
+- [ShaderNodeGroup](ShaderNodeGroup.md) — function `input_template`.
+- [ShaderNodeGroup](ShaderNodeGroup.md) — function `output_template`.
+- [ShaderNodeHairInfo](ShaderNodeHairInfo.md) — function `input_template`.
+- [ShaderNodeHairInfo](ShaderNodeHairInfo.md) — function `output_template`.
+- [ShaderNodeHoldout](ShaderNodeHoldout.md) — function `input_template`.
+- [ShaderNodeHoldout](ShaderNodeHoldout.md) — function `output_template`.
+- [ShaderNodeHueSaturation](ShaderNodeHueSaturation.md) — function `input_template`.
+- [ShaderNodeHueSaturation](ShaderNodeHueSaturation.md) — function `output_template`.
+- [ShaderNodeInvert](ShaderNodeInvert.md) — function `input_template`.
+- [ShaderNodeInvert](ShaderNodeInvert.md) — function `output_template`.
+- [ShaderNodeLayerWeight](ShaderNodeLayerWeight.md) — function `input_template`.
+- [ShaderNodeLayerWeight](ShaderNodeLayerWeight.md) — function `output_template`.
+- [ShaderNodeLightFalloff](ShaderNodeLightFalloff.md) — function `input_template`.
+- [ShaderNodeLightFalloff](ShaderNodeLightFalloff.md) — function `output_template`.
+- [ShaderNodeLightPath](ShaderNodeLightPath.md) — function `input_template`.
+- [ShaderNodeLightPath](ShaderNodeLightPath.md) — function `output_template`.
+- [ShaderNodeMapRange](ShaderNodeMapRange.md) — function `input_template`.
+- [ShaderNodeMapRange](ShaderNodeMapRange.md) — function `output_template`.
+- [ShaderNodeMapping](ShaderNodeMapping.md) — function `input_template`.
+- [ShaderNodeMapping](ShaderNodeMapping.md) — function `output_template`.
+- [ShaderNodeMath](ShaderNodeMath.md) — function `input_template`.
+- [ShaderNodeMath](ShaderNodeMath.md) — function `output_template`.
+- [ShaderNodeMix](ShaderNodeMix.md) — function `input_template`.
+- [ShaderNodeMix](ShaderNodeMix.md) — function `output_template`.
+- [ShaderNodeMixRGB](ShaderNodeMixRGB.md) — function `input_template`.
+- [ShaderNodeMixRGB](ShaderNodeMixRGB.md) — function `output_template`.
+- [ShaderNodeMixShader](ShaderNodeMixShader.md) — function `input_template`.
+- [ShaderNodeMixShader](ShaderNodeMixShader.md) — function `output_template`.
+- [ShaderNodeNewGeometry](ShaderNodeNewGeometry.md) — function `input_template`.
+- [ShaderNodeNewGeometry](ShaderNodeNewGeometry.md) — function `output_template`.
+- [ShaderNodeNormal](ShaderNodeNormal.md) — function `input_template`.
+- [ShaderNodeNormal](ShaderNodeNormal.md) — function `output_template`.
+- [ShaderNodeNormalMap](ShaderNodeNormalMap.md) — function `input_template`.
+- [ShaderNodeNormalMap](ShaderNodeNormalMap.md) — function `output_template`.
+- [ShaderNodeObjectInfo](ShaderNodeObjectInfo.md) — function `input_template`.
+- [ShaderNodeObjectInfo](ShaderNodeObjectInfo.md) — function `output_template`.
+- [ShaderNodeOutputAOV](ShaderNodeOutputAOV.md) — function `input_template`.
+- [ShaderNodeOutputAOV](ShaderNodeOutputAOV.md) — function `output_template`.
+- [ShaderNodeOutputLight](ShaderNodeOutputLight.md) — function `input_template`.
+- [ShaderNodeOutputLight](ShaderNodeOutputLight.md) — function `output_template`.
+- [ShaderNodeOutputLineStyle](ShaderNodeOutputLineStyle.md) — function `input_template`.
+- [ShaderNodeOutputLineStyle](ShaderNodeOutputLineStyle.md) — function `output_template`.
+- [ShaderNodeOutputMaterial](ShaderNodeOutputMaterial.md) — function `input_template`.
+- [ShaderNodeOutputMaterial](ShaderNodeOutputMaterial.md) — function `output_template`.
+- [ShaderNodeOutputWorld](ShaderNodeOutputWorld.md) — function `input_template`.
+- [ShaderNodeOutputWorld](ShaderNodeOutputWorld.md) — function `output_template`.
+- [ShaderNodeParticleInfo](ShaderNodeParticleInfo.md) — function `input_template`.
+- [ShaderNodeParticleInfo](ShaderNodeParticleInfo.md) — function `output_template`.
+- [ShaderNodePointInfo](ShaderNodePointInfo.md) — function `input_template`.
+- [ShaderNodePointInfo](ShaderNodePointInfo.md) — function `output_template`.
+- [ShaderNodeRGB](ShaderNodeRGB.md) — function `input_template`.
+- [ShaderNodeRGB](ShaderNodeRGB.md) — function `output_template`.
+- [ShaderNodeRGBCurve](ShaderNodeRGBCurve.md) — function `input_template`.
+- [ShaderNodeRGBCurve](ShaderNodeRGBCurve.md) — function `output_template`.
+- [ShaderNodeRGBToBW](ShaderNodeRGBToBW.md) — function `input_template`.
+- [ShaderNodeRGBToBW](ShaderNodeRGBToBW.md) — function `output_template`.
+- [ShaderNodeScript](ShaderNodeScript.md) — function `input_template`.
+- [ShaderNodeScript](ShaderNodeScript.md) — function `output_template`.
+- [ShaderNodeSeparateColor](ShaderNodeSeparateColor.md) — function `input_template`.
+- [ShaderNodeSeparateColor](ShaderNodeSeparateColor.md) — function `output_template`.
+- [ShaderNodeSeparateHSV](ShaderNodeSeparateHSV.md) — function `input_template`.
+- [ShaderNodeSeparateHSV](ShaderNodeSeparateHSV.md) — function `output_template`.
+- [ShaderNodeSeparateRGB](ShaderNodeSeparateRGB.md) — function `input_template`.
+- [ShaderNodeSeparateRGB](ShaderNodeSeparateRGB.md) — function `output_template`.
+- [ShaderNodeSeparateXYZ](ShaderNodeSeparateXYZ.md) — function `input_template`.
+- [ShaderNodeSeparateXYZ](ShaderNodeSeparateXYZ.md) — function `output_template`.
+- [ShaderNodeShaderToRGB](ShaderNodeShaderToRGB.md) — function `input_template`.
+- [ShaderNodeShaderToRGB](ShaderNodeShaderToRGB.md) — function `output_template`.
+- [ShaderNodeSqueeze](ShaderNodeSqueeze.md) — function `input_template`.
+- [ShaderNodeSqueeze](ShaderNodeSqueeze.md) — function `output_template`.
+- [ShaderNodeSubsurfaceScattering](ShaderNodeSubsurfaceScattering.md) — function `input_template`.
+- [ShaderNodeSubsurfaceScattering](ShaderNodeSubsurfaceScattering.md) — function `output_template`.
+- [ShaderNodeTangent](ShaderNodeTangent.md) — function `input_template`.
+- [ShaderNodeTangent](ShaderNodeTangent.md) — function `output_template`.
+- [ShaderNodeTexBrick](ShaderNodeTexBrick.md) — function `input_template`.
+- [ShaderNodeTexBrick](ShaderNodeTexBrick.md) — function `output_template`.
+- [ShaderNodeTexChecker](ShaderNodeTexChecker.md) — function `input_template`.
+- [ShaderNodeTexChecker](ShaderNodeTexChecker.md) — function `output_template`.
+- [ShaderNodeTexCoord](ShaderNodeTexCoord.md) — function `input_template`.
+- [ShaderNodeTexCoord](ShaderNodeTexCoord.md) — function `output_template`.
+- [ShaderNodeTexEnvironment](ShaderNodeTexEnvironment.md) — function `input_template`.
+- [ShaderNodeTexEnvironment](ShaderNodeTexEnvironment.md) — function `output_template`.
+- [ShaderNodeTexGabor](ShaderNodeTexGabor.md) — function `input_template`.
+- [ShaderNodeTexGabor](ShaderNodeTexGabor.md) — function `output_template`.
+- [ShaderNodeTexGradient](ShaderNodeTexGradient.md) — function `input_template`.
+- [ShaderNodeTexGradient](ShaderNodeTexGradient.md) — function `output_template`.
+- [ShaderNodeTexIES](ShaderNodeTexIES.md) — function `input_template`.
+- [ShaderNodeTexIES](ShaderNodeTexIES.md) — function `output_template`.
+- [ShaderNodeTexImage](ShaderNodeTexImage.md) — function `input_template`.
+- [ShaderNodeTexImage](ShaderNodeTexImage.md) — function `output_template`.
+- [ShaderNodeTexMagic](ShaderNodeTexMagic.md) — function `input_template`.
+- [ShaderNodeTexMagic](ShaderNodeTexMagic.md) — function `output_template`.
+- [ShaderNodeTexNoise](ShaderNodeTexNoise.md) — function `input_template`.
+- [ShaderNodeTexNoise](ShaderNodeTexNoise.md) — function `output_template`.
+- [ShaderNodeTexPointDensity](ShaderNodeTexPointDensity.md) — function `input_template`.
+- [ShaderNodeTexPointDensity](ShaderNodeTexPointDensity.md) — function `output_template`.
+- [ShaderNodeTexSky](ShaderNodeTexSky.md) — function `input_template`.
+- [ShaderNodeTexSky](ShaderNodeTexSky.md) — function `output_template`.
+- [ShaderNodeTexVoronoi](ShaderNodeTexVoronoi.md) — function `input_template`.
+- [ShaderNodeTexVoronoi](ShaderNodeTexVoronoi.md) — function `output_template`.
+- [ShaderNodeTexWave](ShaderNodeTexWave.md) — function `input_template`.
+- [ShaderNodeTexWave](ShaderNodeTexWave.md) — function `output_template`.
+- [ShaderNodeTexWhiteNoise](ShaderNodeTexWhiteNoise.md) — function `input_template`.
+- [ShaderNodeTexWhiteNoise](ShaderNodeTexWhiteNoise.md) — function `output_template`.
+- [ShaderNodeUVAlongStroke](ShaderNodeUVAlongStroke.md) — function `input_template`.
+- [ShaderNodeUVAlongStroke](ShaderNodeUVAlongStroke.md) — function `output_template`.
+- [ShaderNodeUVMap](ShaderNodeUVMap.md) — function `input_template`.
+- [ShaderNodeUVMap](ShaderNodeUVMap.md) — function `output_template`.
+- [ShaderNodeValToRGB](ShaderNodeValToRGB.md) — function `input_template`.
+- [ShaderNodeValToRGB](ShaderNodeValToRGB.md) — function `output_template`.
+- [ShaderNodeValue](ShaderNodeValue.md) — function `input_template`.
+- [ShaderNodeValue](ShaderNodeValue.md) — function `output_template`.
+- [ShaderNodeVectorCurve](ShaderNodeVectorCurve.md) — function `input_template`.
+- [ShaderNodeVectorCurve](ShaderNodeVectorCurve.md) — function `output_template`.
+- [ShaderNodeVectorDisplacement](ShaderNodeVectorDisplacement.md) — function `input_template`.
+- [ShaderNodeVectorDisplacement](ShaderNodeVectorDisplacement.md) — function `output_template`.
+- [ShaderNodeVectorMath](ShaderNodeVectorMath.md) — function `input_template`.
+- [ShaderNodeVectorMath](ShaderNodeVectorMath.md) — function `output_template`.
+- [ShaderNodeVectorRotate](ShaderNodeVectorRotate.md) — function `input_template`.
+- [ShaderNodeVectorRotate](ShaderNodeVectorRotate.md) — function `output_template`.
+- [ShaderNodeVectorTransform](ShaderNodeVectorTransform.md) — function `input_template`.
+- [ShaderNodeVectorTransform](ShaderNodeVectorTransform.md) — function `output_template`.
+- [ShaderNodeVertexColor](ShaderNodeVertexColor.md) — function `input_template`.
+- [ShaderNodeVertexColor](ShaderNodeVertexColor.md) — function `output_template`.
+- [ShaderNodeVolumeAbsorption](ShaderNodeVolumeAbsorption.md) — function `input_template`.
+- [ShaderNodeVolumeAbsorption](ShaderNodeVolumeAbsorption.md) — function `output_template`.
+- [ShaderNodeVolumeInfo](ShaderNodeVolumeInfo.md) — function `input_template`.
+- [ShaderNodeVolumeInfo](ShaderNodeVolumeInfo.md) — function `output_template`.
+- [ShaderNodeVolumePrincipled](ShaderNodeVolumePrincipled.md) — function `input_template`.
+- [ShaderNodeVolumePrincipled](ShaderNodeVolumePrincipled.md) — function `output_template`.
+- [ShaderNodeVolumeScatter](ShaderNodeVolumeScatter.md) — function `input_template`.
+- [ShaderNodeVolumeScatter](ShaderNodeVolumeScatter.md) — function `output_template`.
+- [ShaderNodeWavelength](ShaderNodeWavelength.md) — function `input_template`.
+- [ShaderNodeWavelength](ShaderNodeWavelength.md) — function `output_template`.
+- [ShaderNodeWireframe](ShaderNodeWireframe.md) — function `input_template`.
+- [ShaderNodeWireframe](ShaderNodeWireframe.md) — function `output_template`.
+- [TextureNodeAt](TextureNodeAt.md) — function `input_template`.
+- [TextureNodeAt](TextureNodeAt.md) — function `output_template`.
+- [TextureNodeBricks](TextureNodeBricks.md) — function `input_template`.
+- [TextureNodeBricks](TextureNodeBricks.md) — function `output_template`.
+- [TextureNodeChecker](TextureNodeChecker.md) — function `input_template`.
+- [TextureNodeChecker](TextureNodeChecker.md) — function `output_template`.
+- [TextureNodeCombineColor](TextureNodeCombineColor.md) — function `input_template`.
+- [TextureNodeCombineColor](TextureNodeCombineColor.md) — function `output_template`.
+- [TextureNodeCompose](TextureNodeCompose.md) — function `input_template`.
+- [TextureNodeCompose](TextureNodeCompose.md) — function `output_template`.
+- [TextureNodeCoordinates](TextureNodeCoordinates.md) — function `input_template`.
+- [TextureNodeCoordinates](TextureNodeCoordinates.md) — function `output_template`.
+- [TextureNodeCurveRGB](TextureNodeCurveRGB.md) — function `input_template`.
+- [TextureNodeCurveRGB](TextureNodeCurveRGB.md) — function `output_template`.
+- [TextureNodeCurveTime](TextureNodeCurveTime.md) — function `input_template`.
+- [TextureNodeCurveTime](TextureNodeCurveTime.md) — function `output_template`.
+- [TextureNodeDecompose](TextureNodeDecompose.md) — function `input_template`.
+- [TextureNodeDecompose](TextureNodeDecompose.md) — function `output_template`.
+- [TextureNodeDistance](TextureNodeDistance.md) — function `input_template`.
+- [TextureNodeDistance](TextureNodeDistance.md) — function `output_template`.
+- [TextureNodeGroup](TextureNodeGroup.md) — function `input_template`.
+- [TextureNodeGroup](TextureNodeGroup.md) — function `output_template`.
+- [TextureNodeHueSaturation](TextureNodeHueSaturation.md) — function `input_template`.
+- [TextureNodeHueSaturation](TextureNodeHueSaturation.md) — function `output_template`.
+- [TextureNodeImage](TextureNodeImage.md) — function `input_template`.
+- [TextureNodeImage](TextureNodeImage.md) — function `output_template`.
+- [TextureNodeInvert](TextureNodeInvert.md) — function `input_template`.
+- [TextureNodeInvert](TextureNodeInvert.md) — function `output_template`.
+- [TextureNodeMath](TextureNodeMath.md) — function `input_template`.
+- [TextureNodeMath](TextureNodeMath.md) — function `output_template`.
+- [TextureNodeMixRGB](TextureNodeMixRGB.md) — function `input_template`.
+- [TextureNodeMixRGB](TextureNodeMixRGB.md) — function `output_template`.
+- [TextureNodeOutput](TextureNodeOutput.md) — function `input_template`.
+- [TextureNodeOutput](TextureNodeOutput.md) — function `output_template`.
+- [TextureNodeRGBToBW](TextureNodeRGBToBW.md) — function `input_template`.
+- [TextureNodeRGBToBW](TextureNodeRGBToBW.md) — function `output_template`.
+- [TextureNodeRotate](TextureNodeRotate.md) — function `input_template`.
+- [TextureNodeRotate](TextureNodeRotate.md) — function `output_template`.
+- [TextureNodeScale](TextureNodeScale.md) — function `input_template`.
+- [TextureNodeScale](TextureNodeScale.md) — function `output_template`.
+- [TextureNodeSeparateColor](TextureNodeSeparateColor.md) — function `input_template`.
+- [TextureNodeSeparateColor](TextureNodeSeparateColor.md) — function `output_template`.
+- [TextureNodeTexBlend](TextureNodeTexBlend.md) — function `input_template`.
+- [TextureNodeTexBlend](TextureNodeTexBlend.md) — function `output_template`.
+- [TextureNodeTexClouds](TextureNodeTexClouds.md) — function `input_template`.
+- [TextureNodeTexClouds](TextureNodeTexClouds.md) — function `output_template`.
+- [TextureNodeTexDistNoise](TextureNodeTexDistNoise.md) — function `input_template`.
+- [TextureNodeTexDistNoise](TextureNodeTexDistNoise.md) — function `output_template`.
+- [TextureNodeTexMagic](TextureNodeTexMagic.md) — function `input_template`.
+- [TextureNodeTexMagic](TextureNodeTexMagic.md) — function `output_template`.
+- [TextureNodeTexMarble](TextureNodeTexMarble.md) — function `input_template`.
+- [TextureNodeTexMarble](TextureNodeTexMarble.md) — function `output_template`.
+- [TextureNodeTexMusgrave](TextureNodeTexMusgrave.md) — function `input_template`.
+- [TextureNodeTexMusgrave](TextureNodeTexMusgrave.md) — function `output_template`.
+- [TextureNodeTexNoise](TextureNodeTexNoise.md) — function `input_template`.
+- [TextureNodeTexNoise](TextureNodeTexNoise.md) — function `output_template`.
+- [TextureNodeTexStucci](TextureNodeTexStucci.md) — function `input_template`.
+- [TextureNodeTexStucci](TextureNodeTexStucci.md) — function `output_template`.
+- [TextureNodeTexVoronoi](TextureNodeTexVoronoi.md) — function `input_template`.
+- [TextureNodeTexVoronoi](TextureNodeTexVoronoi.md) — function `output_template`.
+- [TextureNodeTexWood](TextureNodeTexWood.md) — function `input_template`.
+- [TextureNodeTexWood](TextureNodeTexWood.md) — function `output_template`.
+- [TextureNodeTexture](TextureNodeTexture.md) — function `input_template`.
+- [TextureNodeTexture](TextureNodeTexture.md) — function `output_template`.
+- [TextureNodeTranslate](TextureNodeTranslate.md) — function `input_template`.
+- [TextureNodeTranslate](TextureNodeTranslate.md) — function `output_template`.
+- [TextureNodeValToNor](TextureNodeValToNor.md) — function `input_template`.
+- [TextureNodeValToNor](TextureNodeValToNor.md) — function `output_template`.
+- [TextureNodeValToRGB](TextureNodeValToRGB.md) — function `input_template`.
+- [TextureNodeValToRGB](TextureNodeValToRGB.md) — function `output_template`.
+- [TextureNodeViewer](TextureNodeViewer.md) — function `input_template`.
+- [TextureNodeViewer](TextureNodeViewer.md) — function `output_template`.
+
+## Evidence and use limits
+
+Attribution: Blender Authors and the source contributors named in the preserved upstream files. This rearranged metadata reference is offered under GPL-3.0-or-later; original source files retain their individual license notices. See [license and provenance](../LICENSE-AND-PROVENANCE.md).
+
+Descriptions, flags, ranges and static enums are extracted documentation, not proof of runtime success. Dynamic enum items, context-sensitive behavior, Python-defined convenience methods, operator polling, evaluated-data lifetime and third-party add-ons are not fully represented. Use [reading and validation guidance](../READING-AND-VALIDATION.md) before authoring automation.
+
+The raw record for this identifier is retained in [the complete RNA snapshot](../Records/rna-snapshot.json); source/output hashes and exclusions are in [the manifest](../Records/manifest.json).
+
+<!-- studio-capability-member-route -->
+## Individually addressable member references
+
+[Documented own members of NodeInternalSocketTemplate](../../../Capability%20Library/Blender%20Members/Types/NodeInternalSocketTemplate/INDEX.md) provides symbol-level lookup from the same Blender 4.4.3 RNA snapshot. It does not add tested behavior; sparse entries remain documented on this full type page.
+<!-- /studio-capability-member-route -->

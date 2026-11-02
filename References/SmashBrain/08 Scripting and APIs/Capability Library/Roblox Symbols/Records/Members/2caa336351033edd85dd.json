@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Humanoid/properties/Humanoid.DisplayName",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "1f424d7758935e8cb1ab9dace636a0d092ee09c0f940ed04286a8b51875050e0",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Humanoid.DisplayName",
+      "summary": "Sets the text of a Humanoid, displayed above their head.\n",
+      "description": "`DisplayName` is a property that determines the Humanoid's name display\nwhen visible. By default, a new Humanoid will have the value of an empty\nstring. If `DisplayName` is an empty string, the humanoid's name display\nwill default to the humanoid's parent's name property.\n\n#### Player Character Loading\n\nWhen players load their character, either automatically or through the use\nof `Class.Player:LoadCharacterAsync()|LoadCharacterAsync()`, the Humanoid\nthat is created by the engine will have its `DisplayName` property set to\nthe player's `DisplayName` property.\n\n#### StarterCharacter and StarterHumanoid\n\nWhen a `Class.Humanoid` named `StarterHumanoid` is parented to\n`Class.StarterPlayer`, or when a Humanoid is present in a Model named\n`StarterCharacter`, the DisplayName property will be respected when\nCharacters are loaded by Players in the game. The engine will only\noverride the `DisplayName` property of the Humanoid with the `DisplayName`\nproperty of the player if the `Class.Humanoid.DisplayName` of\n`StarterHumanoid` is an empty string.\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

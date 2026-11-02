@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/BasePart/properties/BasePart.BrickColor",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BasePart.yaml",
+  "source_sha256": "f5d0f480c5d10d86fd1a197ce1594cc54e5f6308679975e1a28235704c4f4e1e",
+  "member_sha256": "df06bbcf7323acc38eb2e9198b8342ce04a579b1b1dde77e3f222f7803b1dee9",
+  "source_ordinals": [
+    15
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BasePart.BrickColor",
+      "summary": "Determines the color of a part.\n",
+      "description": "This property determines the color of a part. If the part has a\n`Class.BasePart.Material|Material`, this also determines the color used\nwhen rendering the material texture. For more control over the color, the\n`Class.BasePart.Color|Color` property can be used and this property will\nuse the closest `BrickColor`.\n\nOther visual properties of a part are determined by\n`Class.BasePart.Transparency|Transparency` and\n`Class.BasePart.Reflectance|Reflectance`.\n",
+      "code_samples": [],
+      "type": "BrickColor",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": false
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

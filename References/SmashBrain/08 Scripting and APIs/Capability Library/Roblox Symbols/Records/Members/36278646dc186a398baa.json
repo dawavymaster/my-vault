@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/VRService/properties/VRService.AutomaticScaling",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VRService.yaml",
+  "source_sha256": "07629e92ba587e91f84d7d6aa6852bbd6077dc7d819c42ed5fd30ea1c396e948",
+  "member_sha256": "0d0aa2d5eea087a4ad595939f0155a1dd85597e3989f012c69e37db85c1c4a70",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "VRService.AutomaticScaling",
+      "summary": "Automatically adjusts scaling in VR to align the player with their avatar.\n",
+      "description": "When set to `Enum.VRScaling.World`, `Class.Camera.HeadScale` adjusts so\nthat the scale of the world is seen from the avatar's perspective. A\nplayer with a small avatar will perceive the objects around them as larger\nthan a player with a large avatar will.\n",
+      "code_samples": [],
+      "type": "VRScaling",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

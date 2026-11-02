@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/WrapLayer/properties/WrapLayer.BindOffset",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/WrapLayer.yaml",
+  "source_sha256": "e66fcfd6fbac17ffe2d0af4569f230cc2552e991ea1c2443b38785e60f9504e2",
+  "member_sha256": "7b823a342091faab79183944e29bf438dd5cd186b98aa39339b0d814e2c12e9e",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "WrapLayer.BindOffset",
+      "summary": "`Datatype.CFrame` is used to adjust a binding point for clothing item\nmesh. Could be used to move and rotate clothing items. This property is\nintended for fine-tuning only and it is heavily optional.\n",
+      "description": "This property is intended for fine-tuning purposes and is highly optional.\n\n`Datatype.CFrame` to adjust a binding point for a clothing item mesh.\nAllows for fine-tuning of clothing items (slight adjustment of\nposition/rotation to get a unique look) in contexts such as community-made\navatar editors.\n",
+      "code_samples": [],
+      "type": "CFrame",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "PluginSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Tuning",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "BaseWrap"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

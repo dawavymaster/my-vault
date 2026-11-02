@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/ScreenGui/properties/ScreenGui.IgnoreGuiInset",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ScreenGui.yaml",
+  "source_sha256": "279147c10ee8dd6ecd533ff224844307b71e1999f79910d12fddde14535b985f",
+  "member_sha256": "136a09e7bdbcfb77e2614d4ee667aeb3d31faeb857041f680b24b9c0d3fbbe1e",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ScreenGui.IgnoreGuiInset",
+      "summary": "Determines whether the `Class.ScreenGui` overflows into the range of\nRoblox's core UI elements.\n",
+      "description": "If this property is `false` (default),\n`Class.ScreenGui.ScreenInsets|ScreenInsets` is set to\n`Enum.ScreenInsets|CoreUISafeInsets`, effectively keeping its bounds below\nthe Roblox top bar core UI.\n\nIf this property is changed to `true` and\n`Class.ScreenGui.ScreenInsets|ScreenInsets` is currently set to\n`Enum.ScreenInsets|CoreUISafeInsets`,\n`Class.ScreenGui.ScreenInsets|ScreenInsets` will be set to\n`Enum.ScreenInsets|DeviceSafeInsets`.\n\nSee `Class.ScreenGui.ScreenInsets|ScreenInsets` for details on how screen\ninsets affect the contents of a `Class.ScreenGui`.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": false
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "LayerCollector"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,47 @@
+{
+  "symbol_id": "datatypes/RotationCurveKey/constructors/RotationCurveKey.new",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/RotationCurveKey.yaml",
+  "source_sha256": "b35ec62eeef3aec69c4e3419663093b404233c53dbe6f3e53f777135e500ceec",
+  "member_sha256": "e0557af8dfd717f207755da1f75c07e2ed10ea8bbfd6b85a2b6a32207dfce7c0",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "constructors",
+  "source_members": [
+    {
+      "name": "RotationCurveKey.new",
+      "summary": "Returns a new `Datatype.RotationCurveKey` at a given time with a given\n`Datatype.CFrame`.\n",
+      "description": "Creates a new `Datatype.RotationCurveKey` at a given time with a given\n`Datatype.CFrame`. `Datatype.RotationCurveKey.LeftTangent|LeftTangent` and\n`Datatype.RotationCurveKey.RightTangent|RightTangent` are left\nuninitialized and, if not initialized, tangent values of 0 will be used\nwhen evaluating the curve.\n",
+      "parameters": [
+        {
+          "name": "time",
+          "type": "number",
+          "default": null,
+          "summary": "Time at which to create the new `Datatype.RotationCurveKey`.\n"
+        },
+        {
+          "name": "cframe",
+          "type": "CFrame",
+          "default": null,
+          "summary": "`Datatype.CFrame` of the new `Datatype.RotationCurveKey`.\n"
+        },
+        {
+          "name": "Interpolation",
+          "type": "KeyInterpolationMode",
+          "default": null,
+          "summary": "The interpolation mode for the segment started by this key. Defaults\nto `Enum.KeyInterpolationMode.Cubic`.\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

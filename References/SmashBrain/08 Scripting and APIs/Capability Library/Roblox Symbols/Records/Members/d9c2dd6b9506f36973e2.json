@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/ProximityPrompt/properties/ProximityPrompt.RequiresLineOfSight",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ProximityPrompt.yaml",
+  "source_sha256": "09c62ad4ba5cb22a8e8bbf23d6bc4e632a0a4221652e52d1a025788c46208fe0",
+  "member_sha256": "925fe1f8a9cfeec16c1a0c8b264b8ad65708773caffb0d62417b5a76f08c910c",
+  "source_ordinals": [
+    11
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ProximityPrompt.RequiresLineOfSight",
+      "summary": "Whether the prompt is hidden if the path between the player's\n`Class.Camera` and object parented to the `Class.ProximityPrompt` is\nobstructed.\n",
+      "description": "This property indicates whether the prompt is hidden if the path between\nthe player's `Class.Camera` and object parented to the\n`Class.ProximityPrompt` is obstructed. If true, this prompt will only be\nshown if there is a clear path from the camera to the object.\n\nThe parent `Class.Part` or `Class.Model` of the prompt will be excluded\nfrom this check.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI",
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

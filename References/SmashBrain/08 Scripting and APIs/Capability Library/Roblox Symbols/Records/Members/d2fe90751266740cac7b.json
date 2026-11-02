@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/Instance/methods/Instance:GetAttributeChangedSignal",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Instance.yaml",
+  "source_sha256": "c33d7492848cbfc84df6e94edae30c3dbe128ed8a3303fffb33cf6a05b22731e",
+  "member_sha256": "e9dcd71940dd40cc072c3b49fbe42cf0233a9d373d4600ddd7987951e1d4a187",
+  "source_ordinals": [
+    17
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Instance:GetAttributeChangedSignal",
+      "summary": "Returns an event that fires when the given attribute changes.\n",
+      "description": "This method returns an event that behaves exactly like the\n`Class.Object.Changed|Changed` event, except that it only fires when the\nspecific given attribute changes; effectively it is similar to\n`Class.Object:GetPropertyChangedSignal()|GetPropertyChangedSignal()` but\nfor attributes.\n\nIt's generally a good idea to use this method instead of a connection to\n`Class.Object.Changed|Changed` with a function that checks the attribute\nname. Subsequent calls to this method on the same object with the same\nattribute name return the same event.\n\nThe following code example returns a signal that fires the function\n`attributeChanged()` when the part's `InitialPosition` attribute changes:\n\n```lua\nlocal Workspace = game:GetService(\"Workspace\")\n\nlocal part = Workspace.Part\npart:SetAttribute(\"InitialPosition\", part.Position)\n\nlocal function attributeChanged()\n\tprint(\"Attribute changed\")\nend\n\npart:GetAttributeChangedSignal(\"InitialPosition\"):Connect(attributeChanged)\n```\n\nSee also `Class.Instance.AttributeChanged` which fires whenever any\nattribute is changed on the instance.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "attribute",
+          "type": "string",
+          "default": null,
+          "summary": "The name of the specified attribute for which the change signal is\nbeing returned.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "RBXScriptSignal",
+          "summary": "An event that fires when the given attribute changes.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

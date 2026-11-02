@@ -1,0 +1,43 @@
+{
+  "symbol_id": "classes/ChangeHistoryService/methods/ChangeHistoryService:Undo",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ChangeHistoryService.yaml",
+  "source_sha256": "95fe52effe8142a5d802bd8855da4d1046b0742b2e8bbe4a0366c78fe0567520",
+  "member_sha256": "e10500a621f3b306b40fde5c4d242b1b445112a2f30646b93df31248c4239804",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ChangeHistoryService:Undo",
+      "summary": "Reverts the most recent action, stepping backward through the undo/redo\nhistory.\n",
+      "description": "Unplays the waypoint at the current position in the undo/redo history,\nreverting the most recent recorded action, and steps the undo pointer back\nby one waypoint. After the waypoint is reverted, it fires\n`Class.ChangeHistoryService.OnUndo|OnUndo` with the name of the undone\nwaypoint.\n\nThis method raises an error if a play is already in progress, if the\nservice is disabled (which is always the case at runtime), or if there is\nnothing left to undo. Call\n`Class.ChangeHistoryService:GetCanUndo()|GetCanUndo()` first to confirm an\nundo is available.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

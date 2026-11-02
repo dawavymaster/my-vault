@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/GroundController/properties/GroundController.BalanceSpeed",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GroundController.yaml",
+  "source_sha256": "826414fd66c305d6d0b98466d514f9ae14f5cfb887cb52780207ac643f82a27c",
+  "member_sha256": "6d100f852c13a042f5b9139be437c00580a67410c95294d8f35db866daf8eeee",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "GroundController.BalanceSpeed",
+      "summary": "The maximum angular speed used to align the\n`Class.ControllerManager.RootPart` upright.\n",
+      "description": "The maximum angular speed used to align the\n`Class.ControllerManager.RootPart` upright. A lower value means it takes\nlonger for the root part to recover to the upright position when\nmisaligned. A higher value results in a quicker recovery.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Balance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "ControllerBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

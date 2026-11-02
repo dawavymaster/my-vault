@@ -1,0 +1,34 @@
+{
+  "symbol_id": "datatypes/InstanceHandle/methods/InstanceHandle:Get",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/InstanceHandle.yaml",
+  "source_sha256": "001fc6cf8ad79a863fe4a5826d775d6ffbc3af9a84967135312fb5cb60924596",
+  "member_sha256": "6807c99341c078602e49b7184e003d8aeaeba9f621aaac1d5ebd7fbc5ed552cd",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "InstanceHandle:Get",
+      "summary": "Returns the referenced `Class.Instance` if it's available locally,\notherwise `nil`.\n",
+      "description": "This method doesn't yield.\n\n`Get()` returns `nil` when the handle is empty, when the target hasn't\narrived on the client or server running the script, when the target is no\nlonger available after streaming out, when the target has been garbage\ncollected, and when the target isn't accessible to the calling script. Use\n`Datatype.InstanceHandle:Wait()` to yield until the target arrives instead\nof checking once.\n",
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Instance?",
+          "summary": "The referenced instance, or `nil` if it isn't available locally.\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

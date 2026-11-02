@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/ConeHandleAdornment/properties/ConeHandleAdornment.Shading",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ConeHandleAdornment.yaml",
+  "source_sha256": "11143a528ba79f221f77d3b92bcff7171714672dd830510019d99a58edf2a748",
+  "member_sha256": "45036ff6bbfcb59ac29f98eeb398a442c397ccebda112485d7667a9099d82e83",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ConeHandleAdornment.Shading",
+      "summary": "Determines how the cone adornment is shaded and whether it draws through\ngeometry that would otherwise occlude it.\n",
+      "description": "Selects the material and render pass used to draw the cone via\n`Enum.AdornShading`. Defaults to `Enum.AdornShading|Default`, which draws\nthe cone unlit and occluded by scene geometry.\n\n`Enum.AdornShading|Shaded` and `Enum.AdornShading|XRayShaded` light the\ncone with the scene's lighting. `Enum.AdornShading|XRay` and\n`Enum.AdornShading|XRayShaded` draw through occluding geometry.\n`Enum.AdornShading|AlwaysOnTop` draws on top of everything with no depth\ntesting.\n\nThe legacy `Class.HandleAdornment.AlwaysOnTop` property only applies while\n`Shading` is `Enum.AdornShading|Default`; any other value controls the\nrender pass on its own.\n",
+      "code_samples": [],
+      "type": "AdornShading",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic",
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "HandleAdornment"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

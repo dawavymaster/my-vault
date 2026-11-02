@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Decal/properties/Decal.ZIndex",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Decal.yaml",
+  "source_sha256": "5a931ba7e9613256f6422df3e36e6de5643f7a13ac3312fa6a70a84b32c0f3aa",
+  "member_sha256": "be241afa1f4738164046d1c7d1431395274f4bc5647b9a4fab0ed95f6470c6ca",
+  "source_ordinals": [
+    20
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Decal.ZIndex",
+      "summary": "Determines the rendering order when multiple decals are assigned the same\nface.\n",
+      "description": "This property determines the order in which decals on the same\n`Class.Decal.Face|Face` of a `Class.BasePart` are rendered. Lower values\nare rendered first, so a decal with a higher `ZIndex` renders on top of\nthose with a lower `ZIndex`.\n\nIf you're unsure whether you'll need to layer a decal between two\nalready-existing decals in the future, use larger separations between\n`ZIndex` values such as `10` or `100` to ensure space for future decals\nbetween.\n",
+      "code_samples": [],
+      "type": "int",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "FaceInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/LocalizationTable/methods/LocalizationTable:RemoveKey",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/LocalizationTable.yaml",
+  "source_sha256": "9741b04e4211ff4f0e66f33bed85a80eb000fb56075efa9312234999c6d3be78",
+  "member_sha256": "7681e6d56842f1804d2803e8f7f2533ac5945b608058b39c089b3a59a2baa1cb",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "LocalizationTable:RemoveKey",
+      "summary": "Deprecated in favor of `Class.LocalizationTable:RemoveEntry()`.\n",
+      "description": "Deprecated in favor of `Class.LocalizationTable:RemoveEntry()`. Calling\nRemoveKey is the same as making the following call to RemoveEntry:\n",
+      "code_samples": [
+        "LocalizationTable-RemoveKey"
+      ],
+      "parameters": [
+        {
+          "name": "key",
+          "type": "string",
+          "default": null,
+          "summary": "The unique key of the entry to remove.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This item has been superseded by `Class.LocalizationTable:RemoveEntry()`\nwhich should be used in all new work\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/BillboardGui/properties/BillboardGui.Active",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BillboardGui.yaml",
+  "source_sha256": "290164a76e3434042cf921e23f1f54b7b0a82de4a085dee7734408e363e33d16",
+  "member_sha256": "a9b9f95e53ce2000f50dec6f4fe4cdd2a4318b84e724dc68a4551e6577b6a54d",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BillboardGui.Active",
+      "summary": "Controls whether the descendants will receive input events.\n",
+      "description": "Controls whether the descendants will receive input events. If the\n`Class.BillboardGui` contains a `Class.GuiButton`, that button will become\nclickable only if `Class.BillboardGui.Active|Active` is set to `true` on\nboth the `Class.BillboardGui` **and** the button.\n\nNote that interactive UI elements like `Class.ImageButton|ImageButtons`\nand `Class.TextButton|TextButtons` inside a `Class.BillboardGui` will only\nreceive user input if they are parented to the `Class.PlayerGui`,\ntypically via placing the `Class.BillboardGui` inside `Class.StarterGui`.\nThe `Class.BillboardGui.Adornee|Adornee` property can be used to target a\npart or attachment in the 3D world while the `Class.BillboardGui` itself\nremains in the `Class.PlayerGui`.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "LayerCollector"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

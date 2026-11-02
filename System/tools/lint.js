@@ -9,7 +9,7 @@ const fs = require('fs'), path = require('path'), { execSync } = require('child_
 const ROOT = path.resolve(__dirname, '..', '..');
 const SKIP_DIRS = new Set(['Archive', 'graphify-out', 'node_modules', 'Packages', 'DevPackages']);
 // Imported third-party notes: valid link targets, but not schema- or link-linted.
-const NO_SCHEMA = [/^References\/LihFolk\//, /^References\/Discord\/.*\/attachments\//, /^copilot\//];
+const NO_SCHEMA = [/^References\/LihFolk\//, /^References\/SmashBrain\//,/^References\/Discord\/.*\/attachments\//, /^copilot\//];
 // Link prefixes that resolve only after install (wally) or live in excluded folders.
 const EXTERNAL_LINK = /^(Archive|DevPackages|Packages)\//;
 const TYPES = new Set(['config', 'system', 'state', 'mechanic', 'design', 'lore', 'reference', 'template']); // keep in sync with Workflow-Rules §8

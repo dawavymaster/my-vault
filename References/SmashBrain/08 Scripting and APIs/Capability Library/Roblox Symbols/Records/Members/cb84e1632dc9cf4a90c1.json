@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/SkateboardController/properties/SkateboardController.Steer",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SkateboardController.yaml",
+  "source_sha256": "91b69834065dc7ab6c9da9eb25a8faef89f1cd6112d10f3084bfd18dfcfd4b40",
+  "member_sha256": "50c0437d1c9662b6ace289a574cf6961cbf74acce285b1fce61ded15189dec71",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "SkateboardController.Steer",
+      "summary": "The direction of movement, tied to the keys A and D. Must be 1 (right), 0\n(straight), or -1 (left). Will refresh back to 0 unless constantly set.\n",
+      "description": "The direction of movement, tied to the keys A and D. Must be 1 (right), 0\n(straight), or -1 (left). Will refresh back to 0 unless constantly set.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Axes",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Controller"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

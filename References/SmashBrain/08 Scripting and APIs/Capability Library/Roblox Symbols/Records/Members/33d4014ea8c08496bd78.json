@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/StudioService/methods/StudioService:GetClassIcon",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/StudioService.yaml",
+  "source_sha256": "f7e9a5ad6bd697851650fe11cda310cbfe105b6ad02acec1e2107a618260da2a",
+  "member_sha256": "816ef83b3a4e680aee784908733808003c3e659f5360b453d635f2971c10f600",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "StudioService:GetClassIcon",
+      "summary": "Provides a dictionary that allows the display of a class' Explorer window\nicon.\n",
+      "description": "**GetClassIcon** provides a dictionary that allows the display of a class'\nExplorer window icon, e.g. calling this function with \"Part\" returns\nproperty values that display the part icon from the Explorer window.\n\nBelow is a literal table representation of the value returned when this\nfunction is called with `\"Part\"`.\n\n```\n{\n\tImage = \"rbxasset://textures/ClassImages.png\",\n\tImageRectOffset = Vector2.new(16, 0),\n\tImageRectSize = Vector2.new(16, 16)\n}\n```\n\nThe utility function below may prove useful when displaying class icons:\n\n```lua\nlocal StudioService = game:GetService(\"StudioService\")\nlocal imageLabel = script.Parent\nlocal function displayClassIcon(image, className)\n\tfor k, v in StudioService:GetClassIcon(className) do\n\t\timage[k] = v -- Set property\n\tend\nend\ndisplayClassIcon(imageLabel, \"Part\")\n```\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "className",
+          "type": "string",
+          "default": null,
+          "summary": "The name of the Roblox class to retrieve the Explorer window icon for.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Dictionary",
+          "summary": "A dictionary containing `Image`, `ImageRectOffset`, and\n`ImageRectSize` fields that can be applied to an `Class.ImageLabel` to\ndisplay the class icon.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

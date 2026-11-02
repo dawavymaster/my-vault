@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/Player/methods/Player:RemoveReplicationFocus",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "4d1dde5c5c815eba456831f001266a12be5448ac82b98558be4534014f3b1587",
+  "source_ordinals": [
+    39
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Player:RemoveReplicationFocus",
+      "summary": "Removes a previously added replication focus.\n",
+      "description": "This method removes a replication focus previously added by\n`Class.Player:AddReplicationFocus()|AddReplicationFocus()`. Has no effect\nin experiences that are not streaming enabled.\n\nThis method should only be called on the server. It has no effect when\ncalled from a `Class.LocalScript`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "part",
+          "type": "BasePart",
+          "default": null,
+          "summary": "The `Class.BasePart` to remove as a replication focus.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,2 @@
+   local pointPart = script.Parent
+   

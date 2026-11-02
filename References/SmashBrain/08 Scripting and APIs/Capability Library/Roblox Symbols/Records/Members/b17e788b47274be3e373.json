@@ -1,0 +1,62 @@
+{
+  "symbol_id": "classes/MarketplaceService/methods/MarketplaceService:GetUserSubscriptionStatusAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MarketplaceService.yaml",
+  "source_sha256": "c90a421df354f891085850ea4e96c8d489b34276bf221578179efe0bb074b86f",
+  "member_sha256": "f95e663ce9cbb70b08502ce1bd4d58e47ef0094b8a672679c29e5d5c4258b4fd",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "MarketplaceService:GetUserSubscriptionStatusAsync",
+      "summary": "Returns a `Library.table` that contains the subscription status of the\nuser for the given `subscriptionId`.\n",
+      "description": "Returns a `Library.table` that contains the subscription status of the\nuser for the given `subscriptionId`. The table contains the following\nkeys:\n\n<table size=\"small\">\n\t<thead>\n\t  <tr>\n\t    <th>Key</th>\n\t    <th>Type</th>\n\t    <th>Description</th>\n\t  </tr>\n\t</thead>\n  <tbody>\n\t<tr>\n\t  <td><code>IsSubscribed</code></td>\n\t  <td>boolean</td>\n\t  <td>True if the user's subscription is active.</td>\n  </tr>\n\t<tr>\n\t  <td><code>IsRenewing</code></td>\n\t  <td>boolean</td>\n\t  <td>True if the user is set to renew this subscription after the current subscription period ends.</td>\n  </tr>\n  </tbody>\n</table>\n\nNote that `IsSubscribed` will be `true` only when a user has purchased the\nsubscription and the payment has been successfully processed. If the\npayment for a user's initial subscription purchase is still processing or\nhas failed, `IsSubscribed` returns `false`. To understand when a user's\nsubscription status has changed, see the\n`Class.Players.UserSubscriptionStatusChanged` event.\n",
+      "code_samples": [
+        "MarketplaceService-GetUserSubscriptionStatusAsync1"
+      ],
+      "parameters": [
+        {
+          "name": "user",
+          "type": "Player",
+          "default": null,
+          "summary": "The `Class.Player` object whose subscription status you want to check.\n"
+        },
+        {
+          "name": "subscriptionId",
+          "type": "string",
+          "default": null,
+          "summary": "The ID of the subscription to check for.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Dictionary",
+          "summary": "A dictionary containing the user's subscription status described in\nthe following table.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Monetization"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

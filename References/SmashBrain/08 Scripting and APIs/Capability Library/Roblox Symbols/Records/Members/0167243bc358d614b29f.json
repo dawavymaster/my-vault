@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/Workspace/properties/Workspace.FilteringEnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Workspace.yaml",
+  "source_sha256": "2b92adb3943e0ed523ad8df7289e83753da8421e71f469279cb8d0162197fc80",
+  "member_sha256": "997288dc36cd6677b56d577460df2da2c5829dcebfa934108adafd02f84c304c",
+  "source_ordinals": [
+    11
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Workspace.FilteringEnabled",
+      "summary": "Determines whether changes made from the client will replicate to the\nserver or not.\n",
+      "description": "This property is discontinued and no longer takes effect.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [
+        "Hidden",
+        "NotReplicated",
+        "Deprecated"
+      ],
+      "deprecation_message": "This property is discontinued.\n",
+      "security": {
+        "read": "None",
+        "write": "PluginSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "WorldRoot"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

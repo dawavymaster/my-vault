@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/CompositeValueCurve/methods/CompositeValueCurve:GetComponentCurves",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/CompositeValueCurve.yaml",
+  "source_sha256": "85f3b4d70ed19c3415b5c034ef0b802c63880ac834a636a004a014e55a929af2",
+  "member_sha256": "a45946644a2027d25e9488847875cf00ea98c8fbfe8ca7caa15350b127f32ed5",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "CompositeValueCurve:GetComponentCurves",
+      "summary": "Returns the child curves with the given names for the\n`Class.CompositeValueCurve.CurveType|CurveType` of this\n`Class.CompositeValueCurve`.\n",
+      "description": "This method returns the child curves with the given names for the\n`Class.CompositeValueCurve.CurveType|CurveType` of this\n`Class.CompositeValueCurve`, in the order given by the list of child\ncurves outlined at the top of this page. Any curve that does not exist\nprior to calling this method will be created and added as a child with the\nappropriate name. That new curve will be an empty `Class.FloatCurve`.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "List<FloatCurve>",
+          "summary": "An array of the child `Class.FloatCurve` instances that drive the\ncomponents of the animated value, in the order listed at the top of\nthis page. Any expected child curve that does not yet exist is created\nas an empty `Class.FloatCurve` and included in the result.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

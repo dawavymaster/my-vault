@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/Mouse/properties/Mouse.ViewSizeX",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Mouse.yaml",
+  "source_sha256": "2dfbc823e52dd6c65f1c81a3051eaef895627098ad45d971ddd6f081210c1da4",
+  "member_sha256": "47534827c626e2e917ce8dacaa9191e024b2d4a5c5a7789de16f85adb773c29f",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Mouse.ViewSizeX",
+      "summary": "Describes the width of the game window in pixels.\n",
+      "description": "The ViewSizeX property describes the horizontal component of the game\nwindow's size in pixels.\n",
+      "code_samples": [
+        "normalized-mouse-position"
+      ],
+      "type": "int",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

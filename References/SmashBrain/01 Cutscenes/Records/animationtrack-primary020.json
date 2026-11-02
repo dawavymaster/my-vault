@@ -1,0 +1,31 @@
+{
+  "url": "https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/AnimationTrack.yaml",
+  "read_scope": "Selected properties/methods only; no code execution",
+  "members": [
+    {
+      "name": "AnimationTrack.Priority",
+      "summary": "Sets the priority of an `Class.AnimationTrack`. Depending on what this is\nset to, playing multiple animations at once will look to this property to\nfigure out which `Class.Keyframe` `Class.Pose|Poses` should be played over\none another.\n",
+      "description": "This property sets the priority of an `Class.AnimationTrack`. Depending on\nwhat this is set to, playing multiple animations at once will look to this\nproperty to figure out which `Class.Keyframe` poses should be played over\none another. It uses `Enum.AnimationPriority` which has 7 priority levels:\n\n1. `Enum.AnimationPriority|Action4` (highest priority)\n2. `Enum.AnimationPriority|Action3`\n3. `Enum.AnimationPriority|Action2`\n4. `Enum.AnimationPriority|Action`\n5. `Enum.AnimationPriority|Movement`\n6. `Enum.AnimationPriority|Idle`\n7. `Enum.AnimationPriority|Core` (lowest priority)\n\nProperly set animation priorities, either through the\n[Animation Editor](../../../animation/editor.md) or through this property,\nallow multiple animations to be played without them clashing. Where two\nplaying animations direct the target to move the same limb in different\nways, the `Class.AnimationTrack` with the highest priority will show. If\nboth animations have the same priority, the weights of the tracks will be\nused to combine the animations.\n"
+    },
+    {
+      "name": "AnimationTrack.WeightCurrent",
+      "summary": "Read-only property that gives the current weight of the\n`Class.AnimationTrack`.\n",
+      "description": "When weight is set in an `Class.AnimationTrack` it does not change\ninstantaneously but moves from `Class.AnimationTrack.WeightCurrent` to\n`Class.AnimationTrack.WeightTarget`. The time it takes to do this is\ndetermined by the `fadeTime` parameter given when the animation is played,\nor the weight is adjusted.\n\n`Class.AnimationTrack.WeightCurrent` can be checked against\n`Class.AnimationTrack.WeightTarget` to see if the desired weight has been\nreached. Note that these values should not be checked for equality with\nthe `==` operator, as both of these values are floats. To see if\n`Class.AnimationTrack.WeightCurrent` has reached the target weight, it is\nrecommended to see if the distance between those values is sufficiently\nsmall.\n"
+    },
+    {
+      "name": "AnimationTrack.WeightTarget",
+      "summary": "Read-only property that gives the current weight of the\n`Class.AnimationTrack`.\n",
+      "description": "This read-only property gives the current weight of the\n`Class.AnimationTrack`. It has a default value of `1` and is set when\n`Class.AnimationTrack:Play()`, `Class.AnimationTrack:Stop()` or\n`Class.AnimationTrack:AdjustWeight()` is called. When weight is set in an\n`Class.AnimationTrack` it does not change instantaneously but moves from\n`Class.AnimationTrack.WeightCurrent` to\n`Class.AnimationTrack.WeightTarget`. The time it takes to do this is\ndetermined by the `fadeTime` parameter given when the animation is played,\nor the weight is adjusted.\n\n`Class.AnimationTrack.WeightCurrent` can be checked against\n`Class.AnimationTrack.WeightTarget` to see if the desired weight has been\nreached. Note that these values should not be checked for equality with\nthe `==` operator, as both of these values are floats. To see if\n`Class.AnimationTrack.WeightCurrent` has reached the target weight, it is\nrecommended to see if the distance between those values is sufficiently\nsmall.\n"
+    },
+    {
+      "name": "AnimationTrack:AdjustSpeed",
+      "summary": "Changes the `Class.AnimationTrack.Speed` of an animation. A positive value\nfor speed plays the animation forward, a negative one plays it backwards,\nand `0` pauses it.\n",
+      "description": "This method changes the `Class.AnimationTrack.Speed` of an animation. A\npositive value for speed plays the animation forward, a negative one plays\nit backwards, and `0` pauses it.\n\nA track's initial speed is set as a parameter in\n`Class.AnimationTrack:Play()`. However a track's\n`Class.AnimationTrack.Speed` can be changed during playback using this\nmethod. When speed is equal to `1`, the amount of time an animation takes\nto complete is equal to `Class.AnimationTrack.Length` (in seconds).\n\nWhen is adjusted, then the actual time it will take a track to play can be\ncomputed by dividing the length by the speed. `Class.AnimationTrack.Speed`\nis a unitless quantity.\n"
+    },
+    {
+      "name": "AnimationTrack:AdjustWeight",
+      "summary": "Changes the weight of an animation, with the optional `fadeTime` parameter\ndetermining how long it takes for `Class.AnimationTrack.WeightCurrent` to\nreach `Class.AnimationTrack.WeightTarget`.\n",
+      "description": "Changes the weight of an animation, with the optional `fadeTime` parameter\ndetermining how long it takes for `Class.AnimationTrack.WeightCurrent` to\nreach `Class.AnimationTrack.WeightTarget`.\n\nWhen weight is set in an `Class.AnimationTrack` it does not change\ninstantaneously but moves from `Class.AnimationTrack.WeightCurrent` to\n`Class.AnimationTrack.WeightTarget`. The time it takes to do this is\ndetermined by the `fadeTime` parameter given when the animation is played,\nor the weight is adjusted.\n\nThe animation weighting system is used to determine how\n`Class.AnimationTrack|AnimationTracks` playing at the same priority are\nblended together. The default weight is `1`, and no movement will be\nvisible on an `Class.AnimationTrack` with a weight of `0`. The pose that\nis shown at any point in time is determined by the weighted average of all\nthe `Class.Pose|Poses` and the `Class.AnimationTrack.WeightCurrent` of\neach `Class.AnimationTrack`. See below for an example of animation\nblending in practice. In most cases blending animations is not required\nand using `Class.AnimationTrack.Priority` is more suitable.\n"
+    }
+  ]
+}

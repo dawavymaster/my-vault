@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/LinearVelocity/properties/LinearVelocity.MaxForce",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/LinearVelocity.yaml",
+  "source_sha256": "29886288cf5ba8f66027e5a783675e0c0e8e7b5a4f83cea57589fabbf3f647ab",
+  "member_sha256": "bc6df685df50897025b5f6c34123914b2ec3b6b9f72bad4330e0feb12a738ead",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "LinearVelocity.MaxForce",
+      "summary": "Maximum magnitude of the force vector the constraint can apply.\n",
+      "description": "Maximum magnitude of the force vector the constraint can apply. Only used\nif `Class.LinearVelocity.ForceLimitsEnabled|ForceLimitsEnabled` is `true`\nand `Class.LinearVelocity.ForceLimitMode|ForceLimitMode` is\n`Enum.ForceLimitMode|Magnitude`.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Limits",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

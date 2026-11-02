@@ -1,0 +1,47 @@
+{
+  "symbol_id": "datatypes/Color3/constructors/Color3.fromHSV",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/Color3.yaml",
+  "source_sha256": "25c8e2c640732091ae21dc7aaec46c2e15a1b8b351c0d92eeb0c8b21ed4b1291",
+  "member_sha256": "15d37bc35bbea19440006ec4396289177f872380598884812163176ebaaf2160",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "constructors",
+  "source_members": [
+    {
+      "name": "Color3.fromHSV",
+      "summary": "Returns a `Datatype.Color3` from the given hue, saturation, and value\ncomponents.\n",
+      "description": "Creates a `Datatype.Color3` with the given hue, saturation, and value. The\nparameters should be within the range of 0 to 1.\n\n```lua\nlocal red = Color3.fromHSV(1, 1, 1)\nlocal green = Color3.fromHSV(0.3333333, 1, 1)\nlocal white = Color3.fromHSV(0, 0, 1)\n```\n",
+      "parameters": [
+        {
+          "name": "hue",
+          "type": "number",
+          "default": null,
+          "summary": "The hue of the color, from 0 to 1.\n"
+        },
+        {
+          "name": "saturation",
+          "type": "number",
+          "default": null,
+          "summary": "The saturation of the color, from 0 to 1.\n"
+        },
+        {
+          "name": "value",
+          "type": "number",
+          "default": null,
+          "summary": "The value (brightness) of the color, from 0 to 1.\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

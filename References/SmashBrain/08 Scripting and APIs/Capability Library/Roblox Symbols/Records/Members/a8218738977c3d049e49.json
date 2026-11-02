@@ -1,0 +1,43 @@
+{
+  "symbol_id": "classes/Model/methods/Model:GetScale",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Model.yaml",
+  "source_sha256": "6ea8ce0636606aae5a5e8f11f0f746d5d2f9e5fce3c932fce63469f8ce601dee",
+  "member_sha256": "0fa3d0655d54232e73bdf9ea3991dee5166dcf69104007a681171263c7a4efdb",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Model:GetScale",
+      "summary": "Returns the canonical scale of the model, which defaults to 1 for newly\ncreated models and will change as it is scaled via\n`Class.Model:ScaleTo()`.\n",
+      "description": "Models contain a persistent canonical scale factor, which starts out at 1\nfor newly created models and changes as the model is scaled by calling\n`Class.Model:ScaleTo()`. This function returns the current canonical scale\nfactor of the model.\n\nThe current scale factor does not _directly_ impact the size of Instances\nunder the model. It is used for content authoring and scripting purposes\nto remember how the model has been scaled relative to its original size.\n\nWithin a given session, the model will cache the precise original size\ninformation of the descendant Instances after the first\n`Class.Model:ScaleTo()` call. This means that calling\n`Class.Model:ScaleTo()|ScaleTo(x)` followed by\n`Class.Model:ScaleTo()|ScaleTo(1)` will get you back _exactly_ the\noriginal configuration of the model with no floating point drift. Avoiding\nfloating point drift is the motivation for having a Scale**To** function\ninstead of a Scale**By** function.\n\nThe scale factor does impact engine behavior in one way: The scale factor\nof a model will be applied to joint offsets of\n`Class.Animation|Animations` played on an `Class.AnimationController`\nunder that model, so that animated rigs will correctly play back\nanimations even when scaled.\n",
+      "code_samples": [
+        "Model-Substitute-Using-GetScale"
+      ],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "float",
+          "summary": "The current canonical scale factor of the model.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

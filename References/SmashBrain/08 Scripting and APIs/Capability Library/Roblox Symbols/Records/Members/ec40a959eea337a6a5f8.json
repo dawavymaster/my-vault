@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/Humanoid/events/Humanoid.AnimationPlayed",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "52abbac7b5086da571fefffaadfddcdc0f3f0d541f5bb4fbd33fbcea24e8a442",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Humanoid.AnimationPlayed",
+      "summary": "Fires when an `Class.AnimationTrack` begins playing on the\n`Class.Humanoid`.\n",
+      "description": "The AnimationPlayed event fires when an `Class.AnimationTrack` begins\nplaying on the `Class.Humanoid`.\n\nA common use for this function is to connect the\n`Class.AnimationTrack.KeyframeReached` event for the playing\nAnimationTrack, so additional effects can be added to the animation (for\nexample `Class.Sound|Sounds` and\n`Class.ParticleEmitter|ParticleEmitters`).\n\nThis event can be used for any `Class.Humanoid` regardless if it belongs\nto the local player's client or not.\n\nSee also:\n\n- For the `Class.AnimationController` equivalent of this event, please see\n  `Class.AnimationController.AnimationPlayed`\n",
+      "code_samples": [
+        "pausing-an-animation-when-a-keyframe-is-reached"
+      ],
+      "parameters": [
+        {
+          "name": "animationTrack",
+          "type": "AnimationTrack",
+          "default": null,
+          "summary": "The `Class.AnimationTrack` that has begun playing.\n"
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Animation"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,29 @@
+{
+  "symbol_id": "datatypes/OverlapParams/properties/OverlapParams.RespectCanCollide",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/OverlapParams.yaml",
+  "source_sha256": "6a0597ea526724fd65c285bcecaa38446b35c51f80670a33fbbd4182a8b0cfa3",
+  "member_sha256": "7b5f9e93879d4d9a201578a961b0f1d8c3014a410aec1ab17564d249280dc762",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "OverlapParams.RespectCanCollide",
+      "type": "bool",
+      "summary": "Determines whether the boundary-querying operation considers a part's\n`Class.BasePart.CanCollide` property value over its\n`Class.BasePart.CanQuery` value.\n",
+      "description": "This property, if `true`, makes the boundary-querying operation use an\nintersected part's `Class.BasePart.CanCollide` value in favor of its\n`Class.BasePart.CanQuery` value when determining whether that part is\nincluded in the array of spatial query results.\n",
+      "default": null,
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

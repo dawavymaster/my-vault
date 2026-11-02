@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/ProceduralModel/properties/ProceduralModel.Generator",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ProceduralModel.yaml",
+  "source_sha256": "6adc3c89e3e483c92b269c57144e8e6afd6924f349671d1e892bcd405b7233f1",
+  "member_sha256": "49a5d573c0adbcba33ab4437a21cf943d989e9dc6a221e1baba28b171fad9d01",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ProceduralModel.Generator",
+      "summary": "A reference to a `Class.ModuleScript` that contains code which defines how\nthe `ProceduralModel` generates its contents in response to parameter\nchanges.\n",
+      "description": "A reference to a `Class.ModuleScript` containing code that defines how the\n`ProceduralModel` generates its contents in response to parameter changes.\n\nSetting `Generator` triggers generation using the new generator module.\nThe `Attributes` table exported by the module is automatically applied as\ndefault attribute values on the `ProceduralModel`.\n\nClearing `Generator` preserves the current contents of the\n`ProceduralModel`, and prevents further generation until a new generator\nis assigned.\n\nGuidelines for writing the generator module's `OnGenerate` function:\n\n- Only write results into the provided `targetContainer`. `OnGenerate`\n  should not modify the `Class.DataModel` directly; writes elsewhere may\n  not interact correctly with engine systems.\n- `OnGenerate` is allowed to yield and call yielding methods (for example,\n  `Class.GeometryService` CSG APIs). Generation is considered complete\n  whenever `OnGenerate` returns.\n- Calling `parameters:Pause()` inside long-running loops lets the engine\n  break up work. It only yields when needed to avoid dropping frames, so\n  calls are low-cost when the frame budget is not exceeded.\n",
+      "code_samples": [
+        "ProceduralModel-Generator-Default",
+        "ProceduralModel-Generator-Ladder"
+      ],
+      "type": "ModuleScript",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Model"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

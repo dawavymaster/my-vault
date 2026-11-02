@@ -1,0 +1,55 @@
+{
+  "symbol_id": "classes/TextChannel/methods/TextChannel:DisplaySystemMessage",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextChannel.yaml",
+  "source_sha256": "e0f6a686ba1232e37dd5d6a9bef0560d0c58ebd8627b1a3ecff2132d031a0779",
+  "member_sha256": "b62bec8b619778d352031b9c171c2cd0aa5ae931865f98064f1d0b6cf88bee19",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "TextChannel:DisplaySystemMessage",
+      "summary": "Displays a system message to the user.\n",
+      "description": "Displays a system message to user. Can only be used in a\n`Class.LocalScript`, or in a `Class.Script` with\n`Class.Script.RunContext|RunContext` of `Enum.RunContext.Client`. Messages\nare only visible to that user and aren't automatically filtered or\nlocalized.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "systemMessage",
+          "type": "string",
+          "default": null,
+          "summary": "The system message sent to the `Class.TextChannel`.\n"
+        },
+        {
+          "name": "metadata",
+          "type": "string",
+          "default": null,
+          "summary": "Use to identify system message types, such as the default system\nmessages.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "TextChatMessage",
+          "summary": "A `Class.TextChatMessage` with `Class.TextChatMessage.Status` property\nthat indicates the condition of the message.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

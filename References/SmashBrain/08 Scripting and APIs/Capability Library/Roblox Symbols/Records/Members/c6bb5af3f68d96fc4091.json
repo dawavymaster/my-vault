@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Tool/events/Tool.Equipped",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Tool.yaml",
+  "source_sha256": "bc4b46bc647727b287b890a88a59937dded4091f574ab82b3337c6f2392bd3e0",
+  "member_sha256": "f7b587263b46f127a163c831594b9e3ae283780e97d1a769e3c07a296bfb1fca",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Tool.Equipped",
+      "summary": "Fires when the tool is equipped.\n",
+      "description": "This event fires when a player equips the `Class.Tool` (takes it out of\ntheir `Class.Backpack`).\n\nThe opposite of this event, `Class.Tool.Unequipped`, can be used to\ndetermine when the player unequips the tool by putting it in their\nbackpack.\n\nNote that this event does **not** fire when `Class.Tool.RequiresHandle` is\nenabled and no handle is present.\n",
+      "code_samples": [
+        "Tool-Equipped1"
+      ],
+      "parameters": [
+        {
+          "name": "mouse",
+          "type": "Mouse",
+          "default": null,
+          "summary": "The player's mouse.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "BackpackItem"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

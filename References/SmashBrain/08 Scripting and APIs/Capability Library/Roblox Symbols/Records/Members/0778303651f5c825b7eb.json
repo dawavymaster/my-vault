@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/Stats/properties/Stats.InstanceCount",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Stats.yaml",
+  "source_sha256": "8a22b1eec1f9859a7ed1bca1216c63ba001e2bdf2d7f01c64c71a4f77176a156",
+  "member_sha256": "c530b7f1fbda6cd77aefd8bcc128075be36ecc30ecf061a77270ee2d821943bf",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Stats.InstanceCount",
+      "summary": "A measurement of how many `Class.Instance` are currently in memory.\n",
+      "description": "`InstanceCount` is a read-only measurement of how many `Class.Instance`\nare currently in memory. This includes the `Class.DataModel`, its\ndescendants, as well as any object created with `Datatype.Instance.new()`\nwhich is still present in memory.\n",
+      "code_samples": [],
+      "type": "int",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,36 @@
+{
+  "symbol_id": "classes/ProximityPrompt/events/ProximityPrompt.IndicatorHidden",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ProximityPrompt.yaml",
+  "source_sha256": "09c62ad4ba5cb22a8e8bbf23d6bc4e632a0a4221652e52d1a025788c46208fe0",
+  "member_sha256": "f7ffd9d35b0df20e41bdc66dc2dea1450b7d290af9b4ef19191451d1b958f3ae",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "ProximityPrompt.IndicatorHidden",
+      "summary": "Fires on the client when a lightweight indicator for the prompt is no\nlonger shown.\n",
+      "description": "Fires client-side when a lightweight indicator for this\n`Class.ProximityPrompt` is hidden, which occurs when the player's\n`Class.Player.Character|character` moves farther than\n`Class.ProximityPrompt.MaxIndicatorDistance` from the prompt or the prompt\nitself becomes active. Use this event to tear down a custom indicator UI.\n\nAs with `Class.ProximityPrompt.IndicatorShown`, indicators only appear\nwhen `Class.ProximityPrompt.MaxIndicatorDistance` is set to a value\ngreater than `0`; it defaults to `0`.\n",
+      "code_samples": [],
+      "parameters": [],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "UI",
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

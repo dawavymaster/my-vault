@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/DragDetector/properties/DragDetector.Orientation",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DragDetector.yaml",
+  "source_sha256": "92e6c2d5dbaadfdfd750fa1a420fee657804cccc39d4c2a7c1543f0126eb133a",
+  "member_sha256": "5c5b7f6e1acfae06638c8fb7700663fa605aba24e4630302e74b584f0f0e3cbd",
+  "source_ordinals": [
+    15
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "DragDetector.Orientation",
+      "summary": "Specifies the **YXZ** rotation of axes of motion relative to the reference\nframe.\n",
+      "description": "Specifies the **YXZ** rotation of axes of motion relative to the reference\nframe (does not change the orientation of the reference frame itself).\nLinear translation and axial rotation will be on this reoriented **Y**\naxis, and planar translation in the **XZ** plane. Changing this value\nautomatically updates `Class.DragDetector.Axis|Axis` and vice versa.\n",
+      "code_samples": [],
+      "type": "Vector3",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Drag Directions",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics",
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "ClickDetector"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

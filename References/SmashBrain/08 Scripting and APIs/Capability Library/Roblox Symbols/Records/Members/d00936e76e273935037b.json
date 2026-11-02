@@ -1,0 +1,29 @@
+{
+  "symbol_id": "datatypes/PhysicalProperties/properties/PhysicalProperties.Density",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/PhysicalProperties.yaml",
+  "source_sha256": "dc07e98bc18e6d7e1e279ca32242304d30f62b4bcf4b2d09e484fa5836e51a18",
+  "member_sha256": "bc141767d02d3cb98ee9457399a03ddeddc0b1eb8fc2b2af103b9218c956d2e3",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "PhysicalProperties.Density",
+      "type": "number",
+      "summary": "The mass per unit volume of the part.\n",
+      "description": "Density is defined as the amount of mass per unit volume. The more dense a\npart is, the more force it takes to accelerate it. Acceptable range is\n`0.0001` to `100.0` and values outside this range will be clamped.\n\nWhen using acoustic simulation, parts with higher density will muffle\noccluded `Class.AudioEmitter|AudioEmitters` more.\n",
+      "default": null,
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

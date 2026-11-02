@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ParticleEmitter/properties/ParticleEmitter.LightInfluence",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ParticleEmitter.yaml",
+  "source_sha256": "d4c41ec398774118b8cf309ada64f4bf3b86525b03ec67edc577d205439ffefc",
+  "member_sha256": "2f087ae41c5bc3f880465e92ea073fe8e20a3460700ecb054ea1a1dfc810fe86",
+  "source_ordinals": [
+    16
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ParticleEmitter.LightInfluence",
+      "summary": "Determines how much particles are influenced by the environmental light.\n",
+      "description": "The **LightInfluence** property determines how much environmental light\naffects the color of individual particles when they render. It must be in\nthe range of 0–1; behavior of values outside of this range are not\ndefined. At 0, particles are not influenced by light at all (they retain\nfull brightness); at 1, particles are fully influenced by light (in\ncomplete darkness, particles will be black).\n\nBy default, this value is 1 if inserted with Studio tools. If inserted\nusing `Datatype.Instance.new()`, it is 0.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

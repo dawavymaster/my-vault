@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/UserInputService/methods/UserInputService:GetLastInputType",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UserInputService.yaml",
+  "source_sha256": "f0485ef80d6f5b5201b64a2d38a4c9e02a012a26a219068a0569c7b42bf81895",
+  "member_sha256": "0e44a4e6b87bc6a1368b3f78d1a7760f823938da1e106eda76fb113d57d43829",
+  "source_ordinals": [
+    11
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "UserInputService:GetLastInputType",
+      "summary": "Returns the `Enum.UserInputType` associated with the user's most recent\ninput.\n",
+      "description": "This method returns the `Enum.UserInputType` associated with the user's\nmost recent input. For example, if the user's previous input had been\npressing the <kbd>A</kbd> key, the returned `Enum.UserInputType` value\nwould be `Enum.UserInputType|Keyboard`.\n\nFor seamless cross-platform compatibility on mixed-input devices, see\n`Class.UserInputService.PreferredInput|PreferredInput` which more\naccurately reflects which input (mouse/keyboard, touch, gamepad, etc.) the\nplayer is likely using as the **primary** input. `GetLastInputType()`\nremains for advanced workflows or control schemes that rely on detecting\nand responding to the player's specific most recent `Enum.UserInputType`.\n",
+      "code_samples": [
+        "UserInputService-GetLastInputType"
+      ],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "UserInputType",
+          "summary": "The `Enum.UserInputType` associated with the user's most recent input.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

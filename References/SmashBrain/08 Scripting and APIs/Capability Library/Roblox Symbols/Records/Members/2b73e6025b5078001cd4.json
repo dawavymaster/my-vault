@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/ProximityPromptService/events/ProximityPromptService.IndicatorShown",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ProximityPromptService.yaml",
+  "source_sha256": "43eb99b9d0786a44c80c150af58b95480aab3dc6eb8d8fd8993065177528cfb0",
+  "member_sha256": "12dd754a3251602ee180ad829b7c4ede89cbf6df1986e415698b74424268f893",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "ProximityPromptService.IndicatorShown",
+      "summary": "Triggers client-side when a prompt's indicator becomes visible.\n",
+      "description": "This event triggers client-side in connected local scripts when the\nindicator for a `Class.ProximityPrompt` becomes visible, which happens\nwhen the player moves within the prompt's\n`Class.ProximityPrompt.MaxIndicatorDistance|MaxIndicatorDistance` but\nremains outside its\n`Class.ProximityPrompt.MaxActivationDistance|MaxActivationDistance`.\nIndicators are opt-in: a prompt only shows one when its\n`Class.ProximityPrompt.MaxIndicatorDistance|MaxIndicatorDistance` is set\ngreater than `0` (the default of `0` disables the indicator). Listening on\nthe service rather than on each `Class.ProximityPrompt` is convenient when\nimplementing custom indicator UI globally.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "prompt",
+          "type": "ProximityPrompt",
+          "default": null,
+          "summary": "The prompt whose indicator becomes visible.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "Service",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/ChatWindowConfiguration/properties/ChatWindowConfiguration.AbsolutePosition",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ChatWindowConfiguration.yaml",
+  "source_sha256": "24cc272ba7e6957b324aa8dca45986061c36b3f247b5becfb85147157548f153",
+  "member_sha256": "9e9cbcdf515effba493463fbb03530275e25a21226673039b9f55225c9179fe8",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ChatWindowConfiguration.AbsolutePosition",
+      "summary": "Actual screen position of the default chat window, in pixels.\n",
+      "description": "Read-only property that provides the screen position of the default chat\nwindow (message list) in pixels. Behaves similarly to\n`Class.GuiBase2d.AbsolutePosition`.\n\nThis value represents only the message list portion of the chat UI, not\nthe entire chat interface. To get the total bounds including the input\nbar, see `Class.ChatInputBarConfiguration.AbsolutePosition` and combine\nboth regions. See the code example in the class description above.\n",
+      "code_samples": [],
+      "type": "Vector2",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "Unsafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "TextChatConfigurations"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

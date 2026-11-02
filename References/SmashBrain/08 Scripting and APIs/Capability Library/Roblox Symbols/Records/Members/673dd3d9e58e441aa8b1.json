@@ -1,0 +1,52 @@
+{
+  "symbol_id": "classes/AdService/methods/AdService:CreateAdRewardFromDevProductId",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AdService.yaml",
+  "source_sha256": "eebcb9e2bbd330e58daadfe5e8288cec40b73d8c0520272541c9e740be44da81",
+  "member_sha256": "f5655c56307a883c3e5e8014b9a33e16f474810a5e91b0f3d85efb914b1fc9a8",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AdService:CreateAdRewardFromDevProductId",
+      "summary": "Creates an `Datatype.AdReward` to give users who watch a video ad.\n",
+      "description": "Constructs an `Datatype.AdReward` that wraps the given developer product\nso it can be passed to\n`Class.AdService:ShowRewardedVideoAdAsync()|ShowRewardedVideoAdAsync`.\nWhen the user watches the entire rewarded video ad, the developer product\nidentified by `devProductId` is granted through the\n`Class.MarketplaceService.ProcessReceipt|ProcessReceipt` callback with a\n`ProductPurchaseChannel` of `Enum.ProductPurchaseChannel.AdReward`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "devProductId",
+          "type": "int64",
+          "default": null,
+          "summary": "The ID of the developer product you want to grant as a reward.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "AdReward",
+          "summary": "An `Datatype.AdReward` configured as a developer product reward for\nthe specified product.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Monetization"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

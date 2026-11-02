@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/AvatarCreationService/events/AvatarCreationService.AvatarAssetModerationCompleted",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AvatarCreationService.yaml",
+  "source_sha256": "8be8fc6c7812191145926b99f1b1db6f7a87ba558ee23fdfd3079287156ce863",
+  "member_sha256": "a032c530356288637fe38033df46231ee872c8e1a32aff4bbccfd246bf52d0a4",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "AvatarCreationService.AvatarAssetModerationCompleted",
+      "summary": "Fires when an in-experience-created avatar asset's moderation status has\nbeen updated from pending.\n",
+      "description": "Fires when an in-experience-created avatar asset's moderation status has\nbeen updated from pending. This event provides a streamlined way to know\nwhen an avatar asset created through\n`Class.AvatarCreationService:PromptCreateAvatarAssetAsync()|PromptCreateAvatarAssetAsync()`\nhas completed the moderation process and is ready for use in-experience.\n\nNote that this event only fires for avatar assets created within the\ncurrent experience and will trigger when the `Enum.ModerationStatus`\nchanges from `Enum.ModerationStatus.NotReviewed|NotReviewed` to any other\nstatus. The event fires on the client only.\n",
+      "code_samples": [
+        "AvatarCreationService-AvatarAssetModerationCompleted"
+      ],
+      "parameters": [
+        {
+          "name": "assetId",
+          "type": "int64",
+          "default": null,
+          "summary": "The asset ID of the asset that has completed moderation.\n"
+        },
+        {
+          "name": "moderationStatus",
+          "type": "ModerationStatus",
+          "default": null,
+          "summary": "The final `Enum.ModerationStatus` result after moderation completed.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

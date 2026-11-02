@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/SphereHandleAdornment/properties/SphereHandleAdornment.Shading",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SphereHandleAdornment.yaml",
+  "source_sha256": "9cdb1a8248069a77acf7ecc02f1774d0127c37b18fac0582880eaa777e0ac4c6",
+  "member_sha256": "e53bba4ed1649fe8c13966e2a459de4f433eefa80bb24c1ffaa1293561a32479",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "SphereHandleAdornment.Shading",
+      "summary": "Determines how the sphere adornment is shaded and whether it draws through\ngeometry that would otherwise occlude it.\n",
+      "description": "`Shading` selects the material and render pass used to draw the sphere,\nvia `Enum.AdornShading`. It defaults to `Enum.AdornShading.Default`, which\ndraws the sphere unlit and occluded by scene geometry like an ordinary\nworld object.\n\n`Enum.AdornShading.Shaded` and `Enum.AdornShading.XRayShaded` light the\nsphere with the scene's lighting instead of drawing it unlit, while\n`Enum.AdornShading.XRay` and `Enum.AdornShading.XRayShaded` draw the\nsphere through geometry that would otherwise occlude it.\n`Enum.AdornShading.AlwaysOnTop` draws the sphere on top of everything else\nwith no depth testing.\n\nThe legacy `Class.HandleAdornment.AlwaysOnTop` property only takes effect\nwhile `Shading` is `Enum.AdornShading.Default`; any other `Shading` value\ndetermines the render pass on its own.\n",
+      "code_samples": [],
+      "type": "AdornShading",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic",
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "HandleAdornment"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

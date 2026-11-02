@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Model/properties/Model.LevelOfDetail",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Model.yaml",
+  "source_sha256": "6ea8ce0636606aae5a5e8f11f0f746d5d2f9e5fce3c932fce63469f8ce601dee",
+  "member_sha256": "de6d800e6334499baff69f74b7aa2d8fa09666e7aba5dd140b33bf75d796153f",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Model.LevelOfDetail",
+      "summary": "Sets the level of detail on the model for experiences with instance\nstreaming enabled.\n",
+      "description": "Sets the level of detail on the model for experiences with instance\n[streaming](../../../workspace/streaming/index.md) enabled. Composite or\nimposter meshes do not support physics, collision detection, or\nraycasting.\n\nWhen set to `Enum.ModelLevelOfDetail|StreamingMesh`, a lower resolution\n\"imposter\" mesh (colored, coarse mesh that wraps around all child parts of\nthe model) renders outside the streaming radius. Does not support\ntextures.\n\nWhen set to `Enum.ModelLevelOfDetail|SLIM`, a **SLIM** model (Scalable\nLightweight Interactive Model) renders a composite of all child parts at\nprogressively lower resolutions at distances based on the streaming\nradius. This greatly improves visual quality over\n`Enum.ModelLevelOfDetail|StreamingMesh`.\n\nWhen set to `Enum.ModelLevelOfDetail|Disabled` or\n`Enum.ModelLevelOfDetail|Automatic`, lower resolution meshes will not be\ndisplayed.\n",
+      "code_samples": [],
+      "type": "ModelLevelOfDetail",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "PluginOrOpenCloud"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

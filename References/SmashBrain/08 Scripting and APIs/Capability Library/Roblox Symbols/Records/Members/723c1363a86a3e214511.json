@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/LocalizationTable/methods/LocalizationTable:GetContents",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/LocalizationTable.yaml",
+  "source_sha256": "9741b04e4211ff4f0e66f33bed85a80eb000fb56075efa9312234999c6d3be78",
+  "member_sha256": "5bd90aadf7827adba191a5652e870dbd3a45ec247eec889855da5f6beb0c3db7",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "LocalizationTable:GetContents",
+      "summary": "Returns the contents of the `Class.LocalizationTable` serialized as a JSON\nstring.\n",
+      "description": "Deprecated. Prefer `Class.LocalizationTable:GetEntries()`, which returns\nthe same data as a structured array of dictionaries. Returns all entries\nin the `Class.LocalizationTable` encoded as a JSON-formatted string, the\nlegacy serialized representation of the table's contents. Each entry is an\nobject containing its `key`, `context`, `examples`, and `source` fields\n(each omitted when empty) along with a `values` map of locale IDs to\ntranslated strings.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "string",
+          "summary": "The table's entries encoded as a JSON-formatted string.\n"
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This item has been superseded by `Class.LocalizationTable:GetEntries()`\nwhich should be used in all new work.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

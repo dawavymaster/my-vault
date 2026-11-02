@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/AnimationTrack/events/AnimationTrack.KeyframeReached",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AnimationTrack.yaml",
+  "source_sha256": "ec10cd0f8e13fc44e65dc673b504744493f8047b4c422f833f143931f7e5e899",
+  "member_sha256": "ea70e74481e1c461ec11ad2b4da4d5025f01750d639c79ecee644650dc178331",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "AnimationTrack.KeyframeReached",
+      "summary": "Fires every time playback of an `Class.AnimationTrack` reaches a\n`Class.Keyframe` that does not have the default name of `Keyframe`.\n",
+      "description": "Fires every time playback of an `Class.AnimationTrack` reaches a\n`Class.Keyframe` that does not have the default name of `Keyframe`. This\nevent lets you run code at predefined points in an animation (set by\n`Class.Keyframe` names).\n\n`Class.Keyframe` names do not need to be unique. For example, if an\nanimation has three keyframes named `Particles`, this event will fire each\ntime one of these keyframes is reached.\n\n`Class.Keyframe` names can be set in the\n[Animation Editor](../../../animation/editor.md) when creating or editing\nan animation. They cannot however be set by a `Class.Script` on an\nexisting animation prior to playing it.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "keyframeName",
+          "type": "string",
+          "default": null,
+          "summary": "The name of the `Class.Keyframe` reached.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "This event has been superseded by the\n`Class.AnimationTrack:GetMarkerReachedSignal()` method.\n",
+      "security": "None",
+      "capabilities": [
+        "Animation"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

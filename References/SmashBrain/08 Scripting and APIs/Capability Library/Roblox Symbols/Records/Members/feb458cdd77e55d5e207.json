@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/UICorner/properties/UICorner.BottomRightRadius",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UICorner.yaml",
+  "source_sha256": "6307cd6b2c06c2e54e4b5306338d52e26d8bea3c4b6f7520e8a30625a4bdaa23",
+  "member_sha256": "d42477ccbcf75cc39e2e3477489944731a8de01cd0d76bfad97b0b1f0681ebf0",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UICorner.BottomRightRadius",
+      "summary": "Determines the radius of the bottom-right corner.\n",
+      "description": "This property is currently in beta. To use it, enable **New UI\nCapabilities** in Studio's beta features window.\n\nA `Datatype.UDim` property that determines the radius of the bottom-right\ncorner independently. Setting `Class.UICorner.CornerRadius|CornerRadius`\noverwrites all four individual corner radii to the same value.\n",
+      "code_samples": [],
+      "type": "UDim",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Individual Corners",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "UIComponent"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

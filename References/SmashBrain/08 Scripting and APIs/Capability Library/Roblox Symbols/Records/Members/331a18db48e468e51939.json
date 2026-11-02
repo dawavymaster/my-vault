@@ -1,0 +1,59 @@
+{
+  "symbol_id": "classes/ContentProvider/methods/ContentProvider:RegisterEncryptedAsset",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ContentProvider.yaml",
+  "source_sha256": "e01c5c828f597c51ab6053589abf6668ea3e43f455770793297e3ea44740bf25",
+  "member_sha256": "79dcd2be8b8dc4bccd327c4a9d464f73e8b4383a18f69948191fc9f8765c5a0f",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ContentProvider:RegisterEncryptedAsset",
+      "summary": "Registers an encryption key used to decrypt a specific encrypted asset.\n",
+      "description": "Associates `encryptionKey` with the given `assetId` so that, when the\n`Class.ContentProvider` fetches that asset, it uses the key to decrypt the\ndownloaded file. A key registered for a specific asset takes precedence\nover the default key set through\n`Class.ContentProvider:RegisterDefaultEncryptionKey()|RegisterDefaultEncryptionKey()`.\nThe method throws an error if `assetId` isn't a valid asset ID.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "assetId",
+          "type": "ContentId",
+          "default": null,
+          "summary": "The asset to associate the encryption key with.\n"
+        },
+        {
+          "name": "encryptionKey",
+          "type": "string",
+          "default": null,
+          "summary": "The key used to decrypt the specified asset.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AssetManagement"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/BodyPartDescription/properties/BodyPartDescription.Instance",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BodyPartDescription.yaml",
+  "source_sha256": "7ee1d1a1f46bba869adeb6d6a6b8760bdef5985db7232218dca15dd51a57c2c1",
+  "member_sha256": "c73bf313600ebe34cb85fa876a6f2375c27bbc683036054cc314921cfd7f2655",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BodyPartDescription.Instance",
+      "summary": "A reference to the `Class.Instance` that should be applied when applying\nthis `Class.BodyPartDescription`.\n",
+      "description": "A reference to the `Class.Instance` that should be applied when applying\nthis `Class.BodyPartDescription`. This property can be used instead of\n`Class.BodyPartDescription.AssetId|AssetId` to apply accessories without\nuploading them to the platform. This can reference either a body part with\nR15, **R15ArtistIntent** and **R6** folders, or only reference a single\nsubfolder.\n",
+      "code_samples": [],
+      "type": "Instance",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

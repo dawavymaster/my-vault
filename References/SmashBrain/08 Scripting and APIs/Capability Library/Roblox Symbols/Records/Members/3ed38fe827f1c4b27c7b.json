@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/GuiService/properties/GuiService.PreferredTextSize",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GuiService.yaml",
+  "source_sha256": "581011d8695bc9b8bc85908f82313432abd58504462bbe128b41b7efac77269e",
+  "member_sha256": "93e704be82e3bc1f66d3e288d2d1b75d9015ced3e1c2c5dabbe9f5151336cfcf",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "GuiService.PreferredTextSize",
+      "summary": "Gets the player's preferred text size as an `Enum.PreferredTextSize`\nvalue.\n",
+      "description": "Gets the player's preferred text size as an `Enum.PreferredTextSize` value\nof `Enum.PreferredTextSize.Medium|Medium` (default),\n`Enum.PreferredTextSize.Large|Large`,\n`Enum.PreferredTextSize.Larger|Larger`, or\n`Enum.PreferredTextSize.Largest|Largest`. This property maps to the\n**Text&nbsp;Size** setting available to players from the Roblox and\nin‑game **Settings** menus, and it can be combined with\n`Class.Object.GetPropertyChangedSignal()` to detect text size setting\nchanges for purposes of adjusting UI.\n\nWhen working with UI elements, note the following behaviors:\n\n- Text that is constrained to a minimum and/or maximum size through a\n  `Class.UITextSizeConstraint` will **not** shrink below or expand above\n  the set\n  `Class.UITextSizeConstraint.MinTextSize|MinTextSize`/`Class.UITextSizeConstraint.MaxTextSize|MaxTextSize`,\n  regardless of the player's text size setting.\n\n- When `Class.TextLabel.TextScaled|TextScaled` is enabled for a\n  `Class.TextLabel.TextScaled|TextLabel` or\n  `Class.TextButton.TextScaled|TextButton`, the element's text will\n  **not** be scaled by the\n  `Class.GuiService.PreferredTextSize|PreferredTextSize` value.\n\n- UI elements with `Class.GuiObject.AutomaticSize|AutomaticSize` enabled\n  will shrink/grow as\n  `Class.GuiService.PreferredTextSize|PreferredTextSize`\n  decreases/increases (element bounds will resize to fit the resized\n  text).\n\n- When `Class.TextLabel.TextWrapped|TextWrapped` is enabled for a\n  `Class.TextLabel.TextWrapped|TextLabel` or\n  `Class.TextButton.TextWrapped|TextButton`, the element's text will wrap\n  to additional lines as\n  `Class.GuiService.PreferredTextSize|PreferredTextSize` increases, within\n  limits of the element's absolute size.\n\n- The results returned by `Class.TextService:GetTextSize()` and\n  `Class.TextService:GetTextBoundsAsync()` honor changes related to\n  `Class.GuiService.PreferredTextSize|PreferredTextSize`.\n",
+      "code_samples": [
+        "GuiService-PreferredTextSize"
+      ],
+      "type": "PreferredTextSize",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

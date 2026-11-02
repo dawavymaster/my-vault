@@ -1,0 +1,35 @@
+{
+  "symbol_id": "datatypes/BrickColor/constructors/BrickColor.palette",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/BrickColor.yaml",
+  "source_sha256": "484973eaf9b9f51b9854d94c03db0185a6fd4e884ceecc60a89d5e7b579e9d8c",
+  "member_sha256": "2e6e5cb79032a23d2e5db9867a45fd862ee35a9c9fc98b84dec9478ef8b5f2dc",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "constructors",
+  "source_members": [
+    {
+      "name": "BrickColor.palette",
+      "summary": "Constructs a `Datatype.BrickColor` from its palette index.\n",
+      "description": "Constructs a `Datatype.BrickColor` from its zero-based 128-color palette\nindex (**Palette Index** in color reference table). This is the same\npalette shown in the Studio color picker. An error is thrown if the index\nis out of bounds.\n",
+      "parameters": [
+        {
+          "name": "paletteValue",
+          "type": "number",
+          "default": null,
+          "summary": "A zero-based index into the 128-color palette (`0` through `127`).\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

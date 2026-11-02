@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/BallSocketConstraint/properties/BallSocketConstraint.LimitsEnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BallSocketConstraint.yaml",
+  "source_sha256": "eae2d5f44a4bdd19eed2b1d8e12ebce3e43581e19d8457dca7a6cc1e9154209e",
+  "member_sha256": "d3e8a4c4ba6d2a635884dba0e4afc53161d4bb159ce852434d1d4d81ab5b2d18",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BallSocketConstraint.LimitsEnabled",
+      "summary": "Sets whether the `BallSocketConstraint` sets a limit on rotation based on\n`Class.BallSocketConstraint.UpperAngle|UpperAngle`.\n",
+      "description": "Sets whether the `BallSocketConstraint` has a limit on rotation based on\n`Class.BallSocketConstraint.UpperAngle|UpperAngle`. When `true`, it\nenforces that its `Class.Constraint.Attachment1|Attachment1` isn't rotated\nmore than a set angle from its `Class.Constraint.Attachment0|Attachment0`.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "BallSocket",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

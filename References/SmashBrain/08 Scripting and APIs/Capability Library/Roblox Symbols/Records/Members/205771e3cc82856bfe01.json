@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Humanoid/properties/Humanoid.AutomaticScalingEnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "8090f52d46777489815ad22cce1efb2e631997b5f1f47371eb1abc394e974a39",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Humanoid.AutomaticScalingEnabled",
+      "summary": "When Enabled, AutomaticScalingEnabled causes the size of the character to\nchange in response to the values in the humanoid's child scale values\nchanging.\n",
+      "description": "The Humanoid has six child scale values including `BodyDepthScale`,\n`BodyHeightScale`, `BodyProportionScale`, `BodyTypeScale`,\n`BodyWidthScale`, `HeadScale`. Changing the value of any of these causes\nthe character's body parts and accessories to change size, but only if\n`AutomaticScalingEnabled` is true.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Game",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/UIPageLayout/events/UIPageLayout.Stopped",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UIPageLayout.yaml",
+  "source_sha256": "e56a0c574c6c8519c3a8527ef8de18e5aef0c1224d6ea214ab0f63421f489034",
+  "member_sha256": "112b3d76ce1fe74a772ba46a4981fae3bf22d62f607c72c54de945b794583158",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "UIPageLayout.Stopped",
+      "summary": "Fires when an animation to `Class.UIPageLayout.CurrentPage` is completed\nwithout being canceled, and the view stops scrolling.\n",
+      "description": "Fires when a page-navigation animation reaches its target without being\ninterrupted by new input, and the view comes to rest. The `currentPage`\nparameter is the `Class.GuiObject` now displayed. This event does not fire\nfor programmatic transitions made while `Class.UIPageLayout.Animated` is\nfalse, since those snap to the target page instantly.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "currentPage",
+          "type": "Instance",
+          "default": null,
+          "summary": "The `Class.GuiObject` now displayed after the transition completed.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "UIGridStyleLayout"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

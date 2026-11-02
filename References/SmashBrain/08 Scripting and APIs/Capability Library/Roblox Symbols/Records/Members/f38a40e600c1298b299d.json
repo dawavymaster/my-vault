@@ -1,0 +1,52 @@
+{
+  "symbol_id": "classes/ConfigSnapshot/methods/ConfigSnapshot:GetValueChangedSignal",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ConfigSnapshot.yaml",
+  "source_sha256": "c044b9b1124739f6e4ab2510fc10bcb7431354a3af9ab72c80c96d3e8a1de6e4",
+  "member_sha256": "637f0c2dae4e4b174f4e62241ec50cd903821059a259a7a52c3478b9b3f0deca",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ConfigSnapshot:GetValueChangedSignal",
+      "summary": "Returns a signal that fires when the value for the given key changes due\nto a refresh.\n",
+      "description": "Returns a signal that fires when the value for the provided key changes\nafter calling `Class.ConfigSnapshot:Refresh()`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "key",
+          "type": "string",
+          "default": null,
+          "summary": "Key of the configuration to get the change signal for.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "RBXScriptSignal",
+          "summary": "A `DataType.RBXScriptSignal` that fires when the value for the given\nkey changes upon refresh.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

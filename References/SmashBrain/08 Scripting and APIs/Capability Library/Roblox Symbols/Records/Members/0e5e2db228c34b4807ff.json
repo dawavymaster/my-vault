@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/Camera/properties/Camera.HeadScale",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Camera.yaml",
+  "source_sha256": "2a0c038e5cb21dbc34610adc5be64bbe604e8222a83edf2cc2b2b08c779c0ee6",
+  "member_sha256": "b5a367031f01b84936a0fb0e6fbbefbfc1a7eb952ef6a0316dfc8eb1149b0bdf",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Camera.HeadScale",
+      "summary": "Sets the scale of the user's perspective of the world when using VR.\n",
+      "description": "`HeadScale` is the scale of the user's perspective of the world when using\nVR.\n\nThe size of 1 stud in VR is `0.3 meters / HeadScale`, meaning that larger\n`HeadScale` values equate to the world looking smaller from the user's\nperspective when using VR devices. For example, a part that's 1 stud tall\nappears to be 0.6 meters tall to a VR player with a `HeadScale` of `0.5`.\n\nThis property is automatically controlled by\n`Class.VRService.AutomaticScaling` to align the player's perspective with\nthe size of their avatar. If you intend to control `HeadScale` yourself or\nuse custom characters, toggle `Class.VRService.AutomaticScaling` to\n`Enum.VRScaling.Off`.\n\nThis property should not be confused with `Class.Humanoid.HeadScale` which\nis a `Class.NumberValue` parented to a `Class.Humanoid` to control its\nscaling.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

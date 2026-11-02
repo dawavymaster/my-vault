@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/AvatarEditorService/methods/AvatarEditorService:GetAvatarRules",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AvatarEditorService.yaml",
+  "source_sha256": "16c9a7d3db295aee1822953bee2d5d516a2cb42e7c6e65e697c0fdbd72913064",
+  "member_sha256": "01c9c9b111526ec77b1b2214a81307a2458152e99c5f95fe67369c423d46017f",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AvatarEditorService:GetAvatarRules",
+      "summary": "Returns the platform Avatar rules for things such as scaling, default\nshirts and pants, number of wearable assets.\n",
+      "description": "Deprecated in favor of `Class.AvatarEditorService:GetAvatarRulesAsync()`.\nThis method has the same behavior: it returns a dictionary containing the\nplatform Avatar rules. See\n`Class.AvatarEditorService:GetAvatarRulesAsync()` for the response format.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Dictionary",
+          "summary": "A dictionary containing the platform Avatar rules for things like\nscaling, default shirts and pants, number of wearable assets, ect. See\nthe example return in the main description above.\n"
+        }
+      ],
+      "tags": [
+        "Yields",
+        "Deprecated"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

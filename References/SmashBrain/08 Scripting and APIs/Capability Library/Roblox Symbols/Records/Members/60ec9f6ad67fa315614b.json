@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/BodyAngularVelocity/properties/BodyAngularVelocity.MaxTorque",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BodyAngularVelocity.yaml",
+  "source_sha256": "dec5c9d75d2cdd88b9f2c21e911f6591de6d91ecbc759b6a9b51e25eab93f44a",
+  "member_sha256": "8a9ca7ad3fdac04d983b0884f982cc2a01bd8f20b0201cb126a62bac8c22f6a0",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BodyAngularVelocity.MaxTorque",
+      "summary": "Determines the limit of torque that may be exerted on each world axis.\n",
+      "description": "This property determines the limit of the torque that may be exerted on\neach world axis. If an assembly isn't moving, consider raising this value\nand also check that it is not `Class.BasePart.Anchored|Anchored` or\nattached to another anchored assembly). See also\n`Class.BodyAngularVelocity.P|P` (power).\n",
+      "code_samples": [],
+      "type": "Vector3",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Goals",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "Deprecated"
+    ],
+    "deprecation_message": "This object is deprecated and should not be used for new work. Use\n`Class.AngularVelocity` instead, and see the\n[legacy conversion notes](../../../physics/mover-constraints.md#legacy-mover-conversion).\n",
+    "inherits": [
+      "BodyMover"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

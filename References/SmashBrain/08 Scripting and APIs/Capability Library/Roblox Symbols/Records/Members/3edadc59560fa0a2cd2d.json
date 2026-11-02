@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ParticleEmitter/properties/ParticleEmitter.FlipbookMode",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ParticleEmitter.yaml",
+  "source_sha256": "d4c41ec398774118b8cf309ada64f4bf3b86525b03ec67edc577d205439ffefc",
+  "member_sha256": "a5dc461fff7c6fdca4634541834bb95aa45b5f01665b2d5ee0aedadc6068fec8",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ParticleEmitter.FlipbookMode",
+      "summary": "Determines the type of the flipbook animation. Must be Loop, OneShot,\nPingPong, or Random.\n",
+      "description": "The **FlipbookMode** property determines the type of the flipbook\nanimation. It can be any value of the `Enum.ParticleFlipbookMode` enum:\n\n- **Loop** &ndash; Continuously play through all frames, starting back at\n  the first frame after playing the last.\n- **OneShot** &ndash; Play through the animation only once across the\n  particle's lifetime. With this setting, the\n  `Class.ParticleEmitter.FlipbookFramerate|FlipbookFramerate` property\n  doesn't apply; instead, the framerate is determined by the particle's\n  `Class.ParticleEmitter.Lifetime|Lifetime` divided evenly by the number\n  of frames in the animation. **OneShot** animations are useful for clear\n  non-repeating animations, such as an explosion that creates a puff of\n  smoke and then fades out.\n- **PingPong** &ndash; Play from the first to the last frame, then in\n  reverse from the last to the first, repeating throughout the\n  `Class.ParticleEmitter.Lifetime|Lifetime` of the particle.\n- **Random** &ndash; Play the frames in a random order,\n  blending/crossfading from one frame to the next. This can be useful for\n  organic particle textures at low framerates, such as stars slowly\n  twinkling between subtly different shapes.\n",
+      "code_samples": [],
+      "type": "ParticleFlipbookMode",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Flipbook",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

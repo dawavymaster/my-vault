@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/SelfViewConfiguration/properties/SelfViewConfiguration.Open",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SelfViewConfiguration.yaml",
+  "source_sha256": "480f93a287bb65429291d77720d7fddbcefed7170fc34819b44e31c0186f9690",
+  "member_sha256": "61048d34da64296012f8c9a72b8e2319e969126c1eb8835b421d6f40612763e1",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "SelfViewConfiguration.Open",
+      "summary": "Determines whether the built-in self view is currently open.\n",
+      "description": "When `true`, the self view is open; when `false`, it is closed. Defaults\nto `false`. This property does not update when the view is shown or hidden\nthrough `Class.SocialService:ShowSelfView()` or\n`Class.SocialService:HideSelfView()`.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "BaseCoreGuiConfiguration"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

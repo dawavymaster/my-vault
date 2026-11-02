@@ -1,0 +1,54 @@
+{
+  "symbol_id": "classes/ScriptEditorService/methods/ScriptEditorService:FindScriptDocument",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ScriptEditorService.yaml",
+  "source_sha256": "4e75d7381c94ecd73d41a2ae65055f13daaecf982b30b0c926b193248363f55e",
+  "member_sha256": "1c03477026b182830284826951b432c7a9f1bfccd0dc7dcf6ed9f8a2f36068bb",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ScriptEditorService:FindScriptDocument",
+      "summary": "Returns the open `Class.ScriptDocument` corresponding to the given\n`Class.LuaSourceContainer`, or `nil` if the given script is not open.\n",
+      "description": "Returns the open `Class.ScriptDocument` corresponding to the given\n`Class.LuaSourceContainer`, or `nil` if the given script is not open.\n\nA `Class.ScriptDocument` only exists while the script has an open tab in\nthe Script Editor. If the script's editor tab is closed, this method\nreturns `nil` even if the script instance still exists in the DataModel.\n",
+      "code_samples": [
+        "ScriptDocument-CloseAsync",
+        "ScriptDocument-ViewportChanged"
+      ],
+      "parameters": [
+        {
+          "name": "script",
+          "type": "LuaSourceContainer",
+          "default": null,
+          "summary": "The `Class.LuaSourceContainer` (such as a `Class.Script`,\n`Class.LocalScript`, or `Class.ModuleScript`) to find the open\ndocument for.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "ScriptDocument",
+          "summary": "The open `Class.ScriptDocument` corresponding to the given script, or\nnil if the script is not currently open in the Script Editor.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

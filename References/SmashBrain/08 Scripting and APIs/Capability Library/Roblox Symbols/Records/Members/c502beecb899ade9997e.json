@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/MarketplaceService/events/MarketplaceService.PromptProductPurchaseFinished",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MarketplaceService.yaml",
+  "source_sha256": "c90a421df354f891085850ea4e96c8d489b34276bf221578179efe0bb074b86f",
+  "member_sha256": "74df7dce80d2be46e52e00d6f263f5e717443bde80819ec66690719c6b30d127",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "MarketplaceService.PromptProductPurchaseFinished",
+      "summary": "Fires when a purchase prompt for a developer product is closed. Do not use\nthis event to process purchases.\n",
+      "description": "**IMPORTANT:** Do **not** use the `PromptProductPurchaseFinished` event to\nprocess purchases; instead, use the\n`Class.MarketplaceService.ProcessReceipt|ProcessReceipt` callback. The\nfiring of `PromptProductPurchaseFinished` does **not** mean that a user\nhas successfully purchased an item.\n\nThis event fires when a purchase prompt for a\n[developer product](../../../production/monetization/developer-products.md)\ncloses. For example, when a user receives the purchase prompt and clicks\n**Cancel**, or when they receive a success or error message and click\n**OK**. The firing of this event does **not** mean that a user has\nsuccessfully purchased an item.\n\nWhile you can use the `PromptProductPurchaseFinished` event to detect when\na user closes a purchase prompt, you should **not** use it to process\npurchases because those purchases might still fail in the backend for\nseveral reasons. For example, if a Roblox system is offline, or if the\nproduct price has changed and the user now doesn't have enough Robux to\nmake the purchase. To process purchases, you must use\n`Class.MarketplaceService.ProcessReceipt()|ProcessReceipt`. Using\n`ProcessReceipt` allows you to confirm that the purchase has succeeded\nbefore you grant the user the item they have purchased.\n\nThe `PromptProductPurchaseFinished` event fires with a `Player.UserId`\ninstead of a reference to the `Player` object.\n\n#### See Also\n\n- `Class.MarketplaceService.PromptGamePassPurchaseFinished|PromptGamePassPurchaseFinished`\n  to prompt a user to purchase a pass.\n- `Class.MarketplaceService.PromptPurchaseFinished|PromptPurchaseFinished`\n  to prompt a user to purchase affiliate gear or other assets.\n- For more information on saving and replicating user data like purchases\n  and progress, see\n  [Implementing player data and purchases](https://devforum.roblox.com/t/implementing-player-data-and-purchasing-systems/2839941).\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "userId",
+          "type": "int64",
+          "default": null,
+          "summary": "The `Class.Player.UserId|UserId` of the user who received the\ndeveloper product prompt.\n"
+        },
+        {
+          "name": "productId",
+          "type": "int64",
+          "default": null,
+          "summary": "The ID number of the developer product shown in the prompt. Not to be\nconfused with an asset ID.\n"
+        },
+        {
+          "name": "isPurchased",
+          "type": "boolean",
+          "default": null,
+          "summary": "Indicates if the user pressed **OK** (true), **Cancel** (false) on the\npurchase prompt, or if the purchase prompt errored (false).\n\nDo not use this parameter to process developer product purchases.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "PromptExternalPurchase"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

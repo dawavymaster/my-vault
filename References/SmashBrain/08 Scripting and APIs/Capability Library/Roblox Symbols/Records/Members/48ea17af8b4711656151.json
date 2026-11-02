@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/PluginDragEvent/properties/PluginDragEvent.Position",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PluginDragEvent.yaml",
+  "source_sha256": "1d6381c9c49d682d3e9ea3cc0e4541392063faa6bcaf7e5444138bb70357a763",
+  "member_sha256": "e7b3edcf10594d12482704518988dfe7480c2727be4374f04dd07ccf0e84d801",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "PluginDragEvent.Position",
+      "summary": "The position of the drag relative to the widget receiving it.\n",
+      "description": "The position, in pixels, of the mouse cursor relative to the\n`Class.PluginGui` widget receiving the drag, updated as the drag moves.\nThis property is read-only and defaults to `(0, 0)`.\n",
+      "code_samples": [],
+      "type": "Vector2",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

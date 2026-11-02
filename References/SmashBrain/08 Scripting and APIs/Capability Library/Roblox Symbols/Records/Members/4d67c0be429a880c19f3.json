@@ -1,0 +1,35 @@
+{
+  "symbol_id": "classes/SensorBase/events/SensorBase.OnSensorOutputChanged",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SensorBase.yaml",
+  "source_sha256": "9d48bd8aaed40013f0e8343ad67ef2945efddafe23fd16df089e5a87da83460d",
+  "member_sha256": "2f580080129e17b8d24f8ae2f66d15e6e48f5945b9516291df2fa81b0d31e54e",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "SensorBase.OnSensorOutputChanged",
+      "summary": "Fires when one of the sensor's output properties changes value.\n",
+      "description": "Fires when one of the sensor's output properties changes value. The event\ncarries no arguments; read the relevant output property to get its new\nvalue.\n\nA sensor only recomputes its outputs while\n`Class.SensorBase.UpdateType|UpdateType` is `Enum.SensorUpdateType.OnRead`\n(the default), so with the default update type this event fires as the\noutputs are recalculated on read. When\n`Class.SensorBase.UpdateType|UpdateType` is\n`Enum.SensorUpdateType.Manual`, the outputs — and therefore this event —\nchange only when you set the output properties yourself.\n",
+      "code_samples": [],
+      "parameters": [],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

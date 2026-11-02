@@ -1,0 +1,56 @@
+{
+  "symbol_id": "classes/AssetService/methods/AssetService:CreateSurfaceAppearanceAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AssetService.yaml",
+  "source_sha256": "44605093ec1bbabbb7eecf9ffe139040bf3e4a77011fd78fe989f16e2b93c2c1",
+  "member_sha256": "1daf9c5bc020bf4f7d36cbf6c041f1240d49ead5eeadeb02631e02ab9fb00d33",
+  "source_ordinals": [
+    12
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AssetService:CreateSurfaceAppearanceAsync",
+      "summary": "Creates a new `Class.SurfaceAppearance` object using the provided content\nmaps.\n",
+      "description": "Creates a new `Class.SurfaceAppearance` object using the provided content\nmaps.\n\nCurrently, content only supports `Class.EditableImage` and only content\nmaps can be specified, but functionality will expand to include asset IDs\nas input. If you need to achieve this today, you can create an\n`Class.EditableImage` from an asset ID using the following:\n\n`Class.AssetService:CreateEditableImageAsync(Content.fromUri(uri))`\n\nDefault values will be used for all other `Class.SurfaceAppearance`\nproperties. Note that the `Class.EditableImage` assigned to each map\ncannot be reassigned or swapped after the `Class.SurfaceAppearance` is\ncreated.\n",
+      "code_samples": [
+        "AssetService-CreateSurfaceAppearanceAsync"
+      ],
+      "parameters": [
+        {
+          "name": "content",
+          "type": "Dictionary",
+          "default": null,
+          "summary": "Dictionary containing the following key-value pairs:\n\n- `ColorMap` — A `Datatype.Content` object that contains the color\n  map. Default is `nil`.\n- `MetalnessMap` — A `Datatype.Content` object that contains the\n  metalness map. If more than one channel is present, only the red\n  channel is used. Default is `nil`.\n- `NormalMap` — A `Datatype.Content` object that contains the normal\n  map. Default is `nil`.\n- `RoughnessMap` — A `Datatype.Content` object that contains the\n  roughness map. If more than one channel is present, only the red\n  channel is used. Default is `nil`.\n- `EmissiveMask` — A `Datatype.Content` object that contains the\n  emissive mask. If more than one channel is present, only the red\n  channel is used. Default is `nil`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "SurfaceAppearance",
+          "summary": "A new `Class.SurfaceAppearance` instance with the given maps from the\n`content` parameter.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

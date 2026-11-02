@@ -1,0 +1,61 @@
+{
+  "symbol_id": "classes/HttpService/methods/HttpService:CreateWebStreamClient",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/HttpService.yaml",
+  "source_sha256": "ad954b84482e5a4f7af6fbd112a17cf3b497dd97c8430756b97e05382d483ee6",
+  "member_sha256": "4d7565cba2f6e8023205dc99b687ef4e91fd042cff7bdd6e905ccb3ab7a003b9",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "HttpService:CreateWebStreamClient",
+      "summary": "Creates a client that opens a persistent connection to stream data.\n",
+      "description": "This method creates a client that establishes a long-lived connection to\nservers utilizing various streaming technologies, such as\n[Server-Sent Events (SSE)](https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events).\nAfter the connection is established, the client fires signals that you can\nconnect callback functions to with `Datatype.RBXScriptConnection`. Use\nthese callbacks to process messages as soon as they arrive, as well as\nrespond to open, close, and error events.\n\nThere is a limit of four total clients allowed at one time. Close streams\nthat you no longer need with `Class.WebStreamClient:Close()`. When the\nstream is no longer needed, you should disconnect any associated\n`Datatype.RBXScriptConnection|RBXScriptConnections` to avoid memory leaks.\n\nThis method is available in Studio only. If you use it inside scripts,\nmake sure to remove any references before publishing the experience. We\nencourage you to create plugins with this feature for reusability and ease\nof use.\n",
+      "code_samples": [
+        "HttpService-CreateSSEWebStreamClient",
+        "HttpService-CreateRawStreamWebStreamClient"
+      ],
+      "parameters": [
+        {
+          "name": "streamClientType",
+          "type": "WebStreamClientType",
+          "default": null,
+          "summary": "The type of streaming connection to intiialize the client with.\n"
+        },
+        {
+          "name": "requestOptions",
+          "type": "Dictionary",
+          "default": null,
+          "summary": "A dictionary containing information to be requested from the server.\nIt is identical to `requestOptions` in\n`Class.HttpService:RequestAsync()`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "WebStreamClient",
+          "summary": "A stateful client that emits events in the stream lifecycle.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Network"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

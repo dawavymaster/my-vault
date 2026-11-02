@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/Sound/properties/Sound.EmitterSize",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Sound.yaml",
+  "source_sha256": "fe7c51430f13386bb6cdeffddfcc4f910748f5f90e22cf7a1c75f8ab96698112",
+  "member_sha256": "6b9cf91222f61a6ea50344724afd53af0b5060865aee6cf8fc5815ba6f42e5c5",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Sound.EmitterSize",
+      "summary": "The minimum distance, in studs, at which a 3D `Class.Sound` (direct child\nof a `Class.BasePart` or `Class.Attachment`) will begin to attenuate\n(decrease in volume).\n",
+      "description": "The minimum distance, in studs, at which a 3D `Class.Sound` (direct child\nof a `Class.BasePart` or `Class.Attachment`) will begin to attenuate\n(decrease in volume).\n\nSounds parented to a `Class.BasePart` or `Class.Attachment` that are\ndescendants of the `Class.Workspace` are considered 3D sounds and their\nvolume while playing is dependent on the distance between the client's\nsound listener (`Class.Camera` position by default) and the Sound's\nparent. Two properties influence this behavior EmitterSize and\n`Class.Sound.RollOffMode`.\n\nThe way the `Class.Sound` attenuates (fades out) after the distance\nbetween the listener and the sound exceeds the EmitterSize is determined\nby RollOffMode.\n",
+      "code_samples": [
+        "Sound-3D-Parent"
+      ],
+      "type": "float",
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This property has deprecated in favor of `Class.Sound.RollOffMinDistance`\nand `Class.Sound.RollOffMaxDistance` which should be used instead in new\nwork.\n",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": false
+      },
+      "capabilities": [
+        "LegacySound"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

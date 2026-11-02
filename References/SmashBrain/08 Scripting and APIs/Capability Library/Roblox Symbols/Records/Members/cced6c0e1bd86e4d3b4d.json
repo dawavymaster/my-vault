@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/UIStroke/properties/UIStroke.BorderOffset",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UIStroke.yaml",
+  "source_sha256": "d005a1fe415e053d991d27e1034f4a31f9fe0f703434ba1c6bab775019c2856f",
+  "member_sha256": "dc6dfacb1c19cec829bf4570d6f19e3818224994c48f60ec73249632514668a8",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UIStroke.BorderOffset",
+      "summary": "Specifies an additional offset to the stroke's position, relative to the\nparent's minimum height or width.\n",
+      "description": "This property specifies an additional offset (`Datatype.UDim`) to the\nstroke's position, relative to the parent's minimum height or width.\n\n<figure>\n<img src=\"../../../assets/ui/ui-objects/UIStroke-BorderOffset-Out.png\" width=\"312\" />\n<figcaption><code>BorderOffset</code> = <code>(0.15, 0)</code></figcaption>\n</figure>\n<figure>\n<img src=\"../../../assets/ui/ui-objects/UIStroke-BorderOffset-In.png\" width=\"312\" />\n<figcaption><code>BorderOffset</code> = <code>(0, -16)</code></figcaption>\n</figure>\n",
+      "code_samples": [],
+      "type": "UDim",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "UIComponent"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

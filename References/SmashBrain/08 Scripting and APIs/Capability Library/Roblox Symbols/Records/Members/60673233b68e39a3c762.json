@@ -1,0 +1,38 @@
+{
+  "symbol_id": "classes/ConfigSnapshot/events/ConfigSnapshot.UpdateAvailable",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ConfigSnapshot.yaml",
+  "source_sha256": "c044b9b1124739f6e4ab2510fc10bcb7431354a3af9ab72c80c96d3e8a1de6e4",
+  "member_sha256": "2fb28e54cb3e1298627bc03a96c37d9c8273fc80210f87c1b0c73e0c12678c40",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "ConfigSnapshot.UpdateAvailable",
+      "summary": "Fires when a newer version of the configuration is available.\n",
+      "description": "Fires when a newer version of the configuration is available than the\ncurrent snapshot. You can perform validation and/or call\n`Class.ConfigSnapshot:Refresh()` to update to the latest values.\n",
+      "code_samples": [],
+      "parameters": [],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

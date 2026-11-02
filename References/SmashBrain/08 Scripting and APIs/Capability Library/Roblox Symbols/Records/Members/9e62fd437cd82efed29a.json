@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/CaptureService/events/CaptureService.CaptureSaved",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/CaptureService.yaml",
+  "source_sha256": "2de3ede844dee58542f0bb79049f4a3d815f21f9c771f8d9bffd70424de02461",
+  "member_sha256": "917d7eda070f1ba43b007a611466b6f1109c8708b37cffd270d6984323bfd2bb",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "CaptureService.CaptureSaved",
+      "summary": "Fires when a screenshot capture is saved to the user's gallery.\n",
+      "description": "Fires when a screenshot capture is saved to the user's gallery. Provides a\n`captureInfo` dictionary with `contentId`, `filePath`, and `type`. Fires\nonly for screenshot captures, not video captures.\n\nDeprecated; use `Class.CaptureService.UserCaptureSaved|UserCaptureSaved`\ninstead, which fires with the saved capture's `contentId` directly.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "captureInfo",
+          "type": "Dictionary",
+          "default": null,
+          "summary": "A dictionary containing `contentId`, `filePath`, and `type` fields\ndescribing the saved capture.\n"
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This event has been superseded by the\n`Class.CaptureService.UserCaptureSaved|UserCaptureSaved` event.\n",
+      "security": "None",
+      "capabilities": [
+        "Capture"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,158 @@
+{
+  "executed_utc": "2026-10-20T05:10:26.078122+00:00",
+  "blender": "4.4.3",
+  "source_commit": "7a55be9f5cd29d6279c1fd65e05ae5777ee18c41",
+  "scope": "isolated source-function and formula checks, no UI/network/plugin registration/Studio export",
+  "checks": [
+    {
+      "name": "axis-unit-roundtrip-0.1",
+      "passed": true,
+      "max_matrix_error": 0.0
+    },
+    {
+      "name": "axis-unit-roundtrip-1",
+      "passed": true,
+      "max_matrix_error": 0.0
+    },
+    {
+      "name": "axis-unit-roundtrip-3.5",
+      "passed": true,
+      "max_matrix_error": 2.384185791015625e-07
+    },
+    {
+      "name": "rigid-pack-roundtrip",
+      "passed": true,
+      "max_matrix_error": 4.842877388000488e-07
+    },
+    {
+      "name": "pack-is-rigid-scale-separate",
+      "passed": true,
+      "decoded_scale": [
+        1.0,
+        1.000000238418579,
+        1.0000001192092896
+      ]
+    },
+    {
+      "name": "translation-axis-X",
+      "passed": true,
+      "output": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "translation-axis-Y",
+      "passed": true,
+      "output": [
+        0.0,
+        0.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "translation-axis-Z",
+      "passed": true,
+      "output": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "name": "reject-short-transform",
+      "passed": true,
+      "message": "invalid camera or bone transform"
+    },
+    {
+      "name": "reject-nonfinite-transform",
+      "passed": true,
+      "message": "invalid camera or bone transform"
+    },
+    {
+      "name": "vertical-fov-1",
+      "passed": false,
+      "raw_degrees": 0.9999999700234796,
+      "error": "camera vertical FOV must be between 1 and 120 degrees for Studio",
+      "finding": "boundary validation mismatch; source function not patched"
+    },
+    {
+      "name": "vertical-fov-1.01",
+      "passed": true,
+      "actual_degrees": 1.0100000266338478
+    },
+    {
+      "name": "vertical-fov-35",
+      "passed": true,
+      "actual_degrees": 34.99999942174447
+    },
+    {
+      "name": "vertical-fov-70",
+      "passed": true,
+      "actual_degrees": 70.00000357076803
+    },
+    {
+      "name": "vertical-fov-119.99",
+      "passed": true,
+      "actual_degrees": 119.98999687519621
+    },
+    {
+      "name": "vertical-fov-120",
+      "passed": false,
+      "raw_degrees": 120.00000089058408,
+      "error": "camera vertical FOV must be between 1 and 120 degrees for Studio",
+      "finding": "boundary validation mismatch; source function not patched"
+    },
+    {
+      "name": "reject-lens-shift",
+      "passed": true,
+      "message": "camera lens shift cannot be represented by a Studio camera"
+    },
+    {
+      "name": "reject-orthographic",
+      "passed": true,
+      "message": "Eclipse cameras require perspective projection"
+    },
+    {
+      "name": "reject-out-of-range-fov",
+      "passed": true,
+      "message": "invalid camera FOV"
+    },
+    {
+      "name": "60fps-to-23.976-time-math",
+      "passed": true,
+      "blender_frame": 23.976022856742713,
+      "seconds": 1,
+      "note": "formula test, receiver transport not invoked"
+    },
+    {
+      "name": "reject-ambiguous-normalized-bones",
+      "passed": true,
+      "message": "map these output bones first: LeftArm"
+    },
+    {
+      "name": "explicit-map-resolves-ambiguity",
+      "passed": true,
+      "mapped": "Left Arm"
+    },
+    {
+      "name": "track-id-precedes-normalized-name",
+      "passed": true,
+      "mapped": "Left_Arm"
+    },
+    {
+      "name": "fit-reports-scale-without-applying-scale",
+      "passed": true,
+      "reported_scale": 2.0,
+      "residual": 0.6666666467984514,
+      "matrix_scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "passed": 22,
+  "total": 24
+}

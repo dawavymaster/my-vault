@@ -67,4 +67,4 @@ Protocol rules for every external HTTP call (`HttpService`). Applies alongside [
 
 ## LihFolk References
 - [[HttpService and External APIs]]
-- [[Open Cloud APIs]]
+- [[References/LihFolk/04 Data and Persistence/Open Cloud APIs|Open Cloud APIs]]

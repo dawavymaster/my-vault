@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/SoundService/properties/SoundService.ListenerType",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SoundService.yaml",
+  "source_sha256": "74139a1816b5901b0b2482b67e809a08c60563e474d579a6a4c6116f1d586355",
+  "member_sha256": "4087c164823c4da595915b5aa2fcfeef35d3c5ef7b29faaa5b39421e754e1217",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "SoundService.ListenerType",
+      "summary": "The current listener type used by 3D `Class.Sound|Sounds` to determine\nwhere they will be heard from.\n",
+      "description": "The listener type for any 3D `Class.Sound|Sounds` in the experience,\neffectively the point from which 3D `Class.Sound` audio in the experience\nis heard by the player. For `Class.Sound|Sounds` parented to a\n`Class.BasePart` or `Class.Attachment`, the listener influences the volume\nand left/right balance of a playing sound. By default, this listener is\nset to `Class.Workspace.CurrentCamera`.\n\nNote that this does not affect the listener location when using the\nadvanced audio system; see `Class.AudioListener` for a way to set the\nlistener location within that system.\n\nThis property may not yet be enabled for all creators. Until full rollout,\nuse `Class.SoundService:GetListener()` and\n`Class.SoundService:SetListener()` instead.\n",
+      "code_samples": [],
+      "type": "ListenerType",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Listening",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

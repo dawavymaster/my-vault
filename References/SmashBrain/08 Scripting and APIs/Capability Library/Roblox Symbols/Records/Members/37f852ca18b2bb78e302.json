@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Workspace/properties/Workspace.TouchesUseCollisionGroups",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Workspace.yaml",
+  "source_sha256": "2b92adb3943e0ed523ad8df7289e83753da8421e71f469279cb8d0162197fc80",
+  "member_sha256": "e305df3581f31303a03616e083a9bfadccda0d5d8032d32de9027f5463f6f074",
+  "source_ordinals": [
+    48
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Workspace.TouchesUseCollisionGroups",
+      "summary": "Determines whether `Class.BasePart|parts` in different groups set to not\ncollide will ignore collisions and touch events.\n",
+      "description": "This property determines whether `Class.BasePart|parts` in different\ngroups set to not collide will ignore collisions and touch events. By\ndefault, the value of this property is set to `false`.\n\nWhen this property is enabled, parts in different groups set to not\ncollide will also ignore the `Class.BasePart.CanTouch|CanTouch` property,\nsimilar to how `Class.BasePart.CanCollide` is ignored. For more\ninformation on the behavior of CanTouch, please visit its property page.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [
+        "NotScriptable"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "WorldRoot"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

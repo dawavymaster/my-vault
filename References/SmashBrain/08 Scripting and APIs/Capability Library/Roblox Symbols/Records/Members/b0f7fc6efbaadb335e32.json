@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/Camera/methods/Camera:WorldToViewportPoint",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Camera.yaml",
+  "source_sha256": "2a0c038e5cb21dbc34610adc5be64bbe604e8222a83edf2cc2b2b08c779c0ee6",
+  "member_sha256": "77e3eaa979a4de005e680090bc56ec21124cd16267b09f0262a22af59cbc741e",
+  "source_ordinals": [
+    14
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Camera:WorldToViewportPoint",
+      "summary": "Returns the screen location and depth of a `Datatype.Vector3` `worldPoint`\nand whether this point is within the bounds of the screen. Does not\naccount for the GUI inset.\n",
+      "description": "This method returns the screen location and depth of a `Datatype.Vector3`\n`worldPoint` and whether this point is within the bounds of the screen.\n\nThis method does not take in account the current GUI inset, such as the\nspace occupied by the top bar, meaning that the 2D position returned is\ntaken from the top left corner of the viewport. Unless you are using\n`Class.ScreenGui.IgnoreGuiInset`, this position is not appropriate for\nplacing GUI elements.\n\nFor an otherwise identical method that accounts for the GUI inset, see\n`Class.Camera:WorldToScreenPoint()|WorldToScreenPoint()`.\n\n```lua\nlocal camera = workspace.CurrentCamera\n\nlocal worldPoint = Vector3.new(0, 10, 0)\nlocal vector, onScreen = camera:WorldToViewportPoint(worldPoint)\n\nlocal viewportPoint = Vector2.new(vector.X, vector.Y)\nlocal depth = vector.Z\n```\n\nNote this method does not perform any raycasting and the boolean\nindicating whether `worldPoint` is within the bounds of the screen will be\n`true` regardless of whether the point is obscured by\n`Class.BasePart|BaseParts` or `Class.Terrain`.\n\n##### ViewportFrame Cameras\n\nOnly `Class.Workspace.CurrentCamera` has its internal viewport dimensions\nupdated by the engine each frame. Cameras used inside a\n`Class.ViewportFrame` do not receive viewport updates, so the X and Y\ncomponents returned by this method will be in the range [0, 1] rather than\nin pixels. In practice, this means the returned values can be used as\nscale coordinates (for example,\n`Datatype.UDim2|UDim2.fromScale(vector.X, vector.Y)`) to position GUI\nelements relative to the ViewportFrame.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "worldPoint",
+          "type": "Vector3",
+          "default": null,
+          "summary": "The `Datatype.Vector3` world position.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "A tuple containing, in order:\n\n- A `Datatype.Vector3` whose **X** and **Y** components represent the\n  offset of the `worldPoint` from the top left corner of the viewport,\n  in pixels for `Class.Workspace.CurrentCamera`. For cameras inside a\n  `Class.ViewportFrame`, the values are normalized to [0, 1]. The\n  `Datatype.Vector3` **Z** component represents the depth of the\n  `worldPoint` from the screen (in studs).\n\n- A boolean indicating if the `worldPoint` is within the bounds of the\n  screen.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

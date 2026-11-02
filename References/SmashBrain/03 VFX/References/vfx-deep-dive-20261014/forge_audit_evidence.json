@@ -1,0 +1,37 @@
+{
+  "checked_date": "2026-10-14",
+  "scope": "read-only file, source, documentation and transcript research; no execution of inspected modules",
+  "product": {"name": "VFX Forge", "creator": "zilibobi", "creator_store_asset": 133927382668067, "official_site": "https://zili.dev/forge"},
+  "local_plugin": {"path": "C:/Users/hayks/AppData/Local/Roblox/Plugins/forge-v2.4.0-rc1.rbxm", "bytes": 1309462, "version_evidence": "filename only", "active_plugin_verified": false, "fingerprint_file": "forge_local_plugin_fingerprint.json"},
+  "studio": {"id": "a9637b6b-39bb-4f21-8ab3-99e6373d15da", "name": "Smash Universe", "place_id": 123183928199368},
+  "live_runtime": {
+    "path": "ReplicatedStorage.EmitModule", "lines": 903, "characters": 24583,
+    "semantic_version": null, "license_string_version": "VFX-DL 1.0",
+    "public_methods_found": ["init", "deinit", "emit"],
+    "emit_result_fields_found": ["Finished"],
+    "effect_modules": ["beam", "bezier", "camera_shake", "mesh", "particle", "screen", "shockwave_debris", "shockwave_line", "shockwave_ring", "spin", "tween_property"],
+    "evidence": [
+      {"path": "ReplicatedStorage.EmitModule", "line": 678, "finding": "Trail branch sets actual Enabled property true with no timed disable in branch"},
+      {"path": "ReplicatedStorage.EmitModule", "line": 895, "finding": "emit result contains Finished only"},
+      {"path": "ReplicatedStorage.EmitModule.effects.particle", "line": 11, "finding": "Reads EmitDelay, EmitCount, EmitDuration; duration enables emission then disables after interval"},
+      {"path": "ReplicatedStorage.SpiderCombat.VFX181", "line": 13, "finding": "UseForge owns require/init path"},
+      {"path": "ReplicatedStorage.SpiderCombat.VFX181", "line": 40, "finding": "Native ParticleEmitter factory has Enabled false and Rate zero"},
+      {"path": "ReplicatedStorage.SpiderCombat.VFX181", "line": 47, "finding": "Supports native particle flipbook fields"},
+      {"path": "ReplicatedStorage.SpiderCombat.VFX181", "line": 48, "finding": "Factory writes EmitCount and optional EmitDelay, not EmitDuration"}
+    ]
+  },
+  "upstream_runtime": {
+    "repository": "https://github.com/zilibobi/forge-vfx",
+    "commit": "f3faf4f42ce4e87d9748c3ac4763e2cc039a0512",
+    "commit_date_utc": "2026-07-26T18:44:29Z",
+    "readme_package_version": "2.4.0",
+    "new_versus_live": ["emitWithDepth", "enable", "disable", "retime", "resize", "recolor", "cacheAttributes", "restoreAttributes", "Clear result field", "lightning module", "sound module", "randomizer module"],
+    "source_derived_cautions_not_runtime_tested": [
+      {"file": "src/init.luau", "line": 209, "finding": "fullEmit accepts scale argument but does not forward it to effects.emit"},
+      {"file": "src/init.luau", "line": 265, "finding": "setEnabled uses real Enabled property for ParticleEmitter and Beam only; other classes get attribute path"},
+      {"file": "src/emitters.luau", "line": 133, "finding": "Trail emitter only sets actual Enabled true"}
+    ]
+  },
+  "tutorial": {"url": "https://www.youtube.com/watch?v=mz9wyhawm_c", "evidence": "English auto-caption transcript reviewed", "summary_words_target": "under 200 including demo anchoring caution", "not_copied": "demonstration anchoring of gameplay player"},
+  "not_done": ["plugin activation", "plugin update", "runtime replacement", "effect emission", "gameplay test", "performance measurement", "asset upload", "game save or publish"]
+}

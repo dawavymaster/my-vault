@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Workspace/properties/Workspace.PlayerCharacterDestroyBehavior",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Workspace.yaml",
+  "source_sha256": "2b92adb3943e0ed523ad8df7289e83753da8421e71f469279cb8d0162197fc80",
+  "member_sha256": "3148723393777d32e7b7c38f976142088483e7c4c7ec9a48faa8d25b6d7a6ce1",
+  "source_ordinals": [
+    29
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Workspace.PlayerCharacterDestroyBehavior",
+      "summary": "Controls whether the engine automatically calls `Destroy()` on a player's\ncharacter when it is replaced and on the `Player` object when the player\nleaves.\n",
+      "description": "When enabled, the engine automatically calls `Destroy()` on a player's old\ncharacter when it is replaced (for example, on respawn) and on the\n`Class.Player` object itself when the player leaves the server.\n",
+      "code_samples": [],
+      "type": "PlayerCharacterDestroyBehavior",
+      "tags": [
+        "NotScriptable"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "WorldRoot"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

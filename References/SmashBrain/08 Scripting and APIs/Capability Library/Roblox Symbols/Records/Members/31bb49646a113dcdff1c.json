@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/PluginDragEvent/properties/PluginDragEvent.Data",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PluginDragEvent.yaml",
+  "source_sha256": "1d6381c9c49d682d3e9ea3cc0e4541392063faa6bcaf7e5444138bb70357a763",
+  "member_sha256": "c913508a8b4860100c8e30303b2d47b70c41b580cdc6127d107e0115702aad31",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "PluginDragEvent.Data",
+      "summary": "The data payload being transferred by the drag.\n",
+      "description": "The data being transferred by the drag, corresponding to the `Data` value\npassed to `Class.Plugin:StartDrag()` when the drag began. This property is\nread-only and defaults to an empty string.\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

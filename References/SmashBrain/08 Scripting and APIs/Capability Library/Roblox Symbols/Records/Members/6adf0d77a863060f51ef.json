@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/AudioEmitter/properties/AudioEmitter.DistanceAttenuationMode",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioEmitter.yaml",
+  "source_sha256": "2acb50f8c17352436b2da58488ef4652200904c6df4dee68d3e01a2494e4db5c",
+  "member_sha256": "85539e3d7bafaab3e290fe16b0a108499e8dfd94bfd213840717d3cc7ec8df82",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AudioEmitter.DistanceAttenuationMode",
+      "summary": "Determines how the volume of this `Class.AudioEmitter` attenuates over\ndistance.\n",
+      "description": "Determines which formula is used to roll off the perceived volume of this\n`Class.AudioEmitter` as the distance from a `Class.AudioListener`\nincreases, via `Enum.DistanceAttenuationMode`.\n\nWhen set to any value other than `Enum.DistanceAttenuationMode.Custom`,\n`Class.AudioEmitter.DistanceAttenuationBounds|DistanceAttenuationBounds`\ndefines the minimum and maximum distances for the rolloff, and the custom\ncurve set by\n`Class.AudioEmitter:SetDistanceAttenuation()|SetDistanceAttenuation()` is\nignored. Defaults to `Enum.DistanceAttenuationMode.Custom`.\n",
+      "code_samples": [],
+      "type": "DistanceAttenuationMode",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Emission",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

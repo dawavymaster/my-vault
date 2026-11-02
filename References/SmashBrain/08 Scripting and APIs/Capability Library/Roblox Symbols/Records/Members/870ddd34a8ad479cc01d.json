@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/AlignPosition/properties/AlignPosition.MaxForce",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AlignPosition.yaml",
+  "source_sha256": "383d1b2073cb2b6d13cdc3678c33077c0c0f4335aa86e8b8c4818b7dd3242770",
+  "member_sha256": "77ee4909bf8811a482af928d8ce9867971ea8c8005c217c2750a612f9842c915",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AlignPosition.MaxForce",
+      "summary": "Maximum force magnitude the constraint can apply to achieve its goal.\n",
+      "description": "Maximum force magnitude the constraint can apply to achieve its goal. Only\nused if `Class.AlignPosition.RigidityEnabled|RigidityEnabled` is `false`\nand `Class.AlignPosition.ForceLimitMode|ForceLimitMode` is\n`Enum.ForceLimitMode|Magnitude`.\n\nNote that `Class.AlignPosition.MaxForce|MaxForce`, as well as\n`Class.AlignPosition.MaxVelocity|MaxVelocity`, are **caps** to the force\nand velocity respectively. The actual scale is determined by\n`Class.AlignPosition.Responsiveness|Responsiveness`.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Compliance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

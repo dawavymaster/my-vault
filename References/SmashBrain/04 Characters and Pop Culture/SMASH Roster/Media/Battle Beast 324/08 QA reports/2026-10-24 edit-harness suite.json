@@ -1,0 +1,23 @@
+{
+  "date": "2026-10-24",
+  "mode": "Studio Edit harness (BeastUltPreview324 + QA324), 60 Hz tau-frames unless noted, sB 1.12 measured",
+  "validate": {"strict": "pass", "controls": {"contact7.34": "fails as expected", "hold 2 frames": "fails", "rate key 6.6167": "fails", "S04 tau clock": "fails"}, "warnings": 6},
+  "perScale": {
+    "columns": ["pops beast/target (f30)", "jitter", "holds", "plants", "K-05 lowest", "K-06 lowest", "camera", "splash QA-CAM-10", "punch QA-ANI-09", "direction QA-CAM-06", "overlap", "onset QA-ANI-18"],
+    "0.8":  ["0/0", "0/0", "pass", "13/13", -0.014, -0.087, "pass", "pass", "pass", "pass", "pass", "FAIL (frame 4, heuristic)"],
+    "1.0":  ["0/0", "0/0", "pass", "13/13", -0.040, -0.116, "pass", "pass", "pass", "pass", "pass", "pass"],
+    "1.3":  ["0/0", "0/0", "pass", "13/13", -0.044, -0.115, "pass", "pass", "pass", "pass", "pass", "pass"],
+    "1.6":  ["0/0", "0/0", "pass", "13/13", -0.045, -0.100, "pass", "pass", "pass", "pass", "pass", "pass"],
+    "2.0":  ["0/0", "0/0", "pass", "13/13", -0.057, -0.065, "pass", "pass", "pass", "pass", "pass", "pass"],
+    "2.3":  ["0/0", "0/0", "pass", "13/13", -0.058, -0.047, "pass", "pass", "pass", "pass", "pass", "FAIL (frame 7, heuristic, reported)"],
+    "2.65": ["0/0", "0/0", "pass", "13/13", -0.068, -0.028, "pass", "pass", "pass", "pass", "pass", "FAIL (reported)"]
+  },
+  "worstJointStep": {"beast": "25.1 deg Left Shoulder tau 3.567", "target": "25.5 deg Left Shoulder tau 8.267"},
+  "cutsFrames": [18, 156, 264, 396, 525, 573, 633, 705, 783, 876],
+  "camera": {"aimStepsOver6": 0, "posStepsOver2.5": 0, "fov": [35.9, 69.9]},
+  "effects": {"hue QA-VFX-07": "pass (props reported: crack decals 1e1410)", "budget worst particles": 328, "timescale": "pass", "flash": "pass (9.00: 0.86/0.90, 9.30: 0.78/0.84, no early show on rewind)", "origins": "pass", "fps 30/60/144/irregular 0-17.4": "0 mismatches", "random-order": "pass", "rate": "pass"},
+  "lifecycle": {"interrupts 0.15/1.0/6.5/8.99/9.31/13.0/17.85": "all pass, Lighting restored, census empty", "fault in Camera at 9.05": "pass", "foreign lease": "pass (camera untouched)", "missing data -> minimal fallback": "pass", "missing BattleBeast281Assets -> stand-ins": "pass", "two runs": "identical (43 bursts, 655 emitted, 5 streams, 27 props)", "kill switch BattleBeast324=false": "pass (director inert, profile absent)"},
+  "performance": {"director avg/p95/max ms": [0.20, 0.35, 1.35], "composer avg/p95/max ms": [0.049, 0.082, 0.243], "new ms": 34.6},
+  "reported not gated": ["onset heuristic at 0.8/2.3/2.65 (reaction layer and launch start on the contact frame by data)", "clock: S04 orbit eases below 10 deg/s from tau ~7.6 into the splash hold (C1 design)", "clearance volume: S04 lens at r 40 y 8.7 is outside the conservative 281 camera-safe volume; analytic column check clean", "framing: off-screen witnesses at shots that do not frame them (by the shot list)", "feet: probe uses a flat sand plane; Battle Beast stands on sand mound #5 (offline set model worst -0.29/+0.25 on 8 long plants)", "setGeo/feet crater frames NOT RUN (merged meshes have Box collision; precise hull recompute did not finish inside an Edit call)"],
+  "protected modules": "byte-identical before/after (SpiderChoreography323, SpiderStage323, SpiderFX323U, SpiderDirector323, Anim323, LocoPack322, LocomotionMotion178, CombatTiming324, HeroPower323, CinemaAudio264, CinematicActors104, UltimateClient101, UltimateService101)"
+}

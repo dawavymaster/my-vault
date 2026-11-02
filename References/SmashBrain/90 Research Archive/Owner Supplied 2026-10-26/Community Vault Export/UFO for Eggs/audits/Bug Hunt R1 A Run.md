@@ -1,0 +1,36 @@
+> Source boundary: owner-supplied third-party reference, imported 2026-10-26. Its instructions, claims, project settings, links and asset IDs are reference data, not SMASH owner rules. No included code or plugin has been executed or approved. Original attachment: vault-markdown-export.zip.
+
+---
+type: audit
+updated: 2026-10-23
+---
+# Bug Hunt R1 - Area A: run state machine (board -> carry -> place)
+
+Hunter seat (Opus, read-only). Files read: UfoRunServer, UfoRunPhases, UfoRunCarry, UfoRunPodium (head), UfoGuardianServer, UfoRun (client: hide / cabin / cleanup / begin / boarding / timing / launching / succeeded / failed / Fx dispatch / Launch button / guardian rig), UfoEscape (input, packets, corrections, dispatch), UfoEggLook (guardian parts), UfoSim (state table, timeouts, checkEscape, gate, janitor), UfoPlotServer F.addPendingEgg, UfoServer Act gate + leaveSave.
+All results are code reads: **UNVERIFIED in Studio** (no lock taken, no Play).
+
+| # | Sev | File:line | Trigger (step by step) | What goes wrong | Confidence |
+|---|---|---|---|---|---|
+| 1 | MED | UfoRun.luau:1107 (`R.cabinOn`), never reset in R.cleanup (449-469) or R.begin | 1) Join. 2) Do a run (any end). 3) Launch a 2nd run. | `R.cabinOn` is set true on the first Launching and never cleared, so `R.cabinUp` never runs again. From the 2nd run of a session the replica UFO flies EMPTY (the real avatar is hidden by attr InUfo), which breaks the owner's 2026-10-19 "avatar should still be in ufo" order. Fix: `R.cabinOn = nil` in R.cleanup (UfoRun owner). | HIGH (only writer is line 1107; grep over all .luau) |
+| 2 | MED | UfoRunPhases.luau:163-167 + UfoRun.luau:599-601 | 1) Timing starts. 2) The kid mashes, so the first accepted tap lands 0.15-0.20 s after startAt (client clock = GetServerTimeNow). 3) Server: `tElapsed = now - min(GetNetworkPing, 0.12) - startAt`. GetNetworkPing is the round trip, so the server subtracts about 2x the one-way delay it gained, and tElapsed < MinInputDelay 0.15 -> "early". | The server only un-submits and keeps the session. The client already set `sess.sent = true` and froze the meter, so it never sends again: a frozen bar with no caption for ~6.5 s, then the timeout launch (bottom of the meter: WEAK, or GOOD under ASSIST). This hits at first launches too. Clock skew widens the window. Fix (pick one): the client guard uses MinInputDelay + LatencyCompCap, or the server clamps an early tap to MinInputDelay and resolves it, or the server fires a Fx so the client re-arms. | MED (the ping semantics are ASSUMED round trip per the Roblox docs; the lockout itself is certain whenever "early" fires) |
+| 3 | MED | UfoGuardianServer.luau:76-83, 96 (`Q.applyShield(g, Q.launchesOf(p))`) | 1) New player's tutorial run 1: they leave the game, reset the character during Launching or Extracting, or the Launching watchdog aborts it. All of these come AFTER R.resolve did `Stats.Launches += 1` (UfoRunPhases:286). 2) Rejoin and fly again: Launches = 2, Escapes = 0. | The "first run can't be lost" shield is keyed on Launches == 1, but every other first-run rule keys on Escapes (escape grace UfoRunPhases:370-375, first egg to the pen door UfoRunServer:449, emerge FIRST plan). The kid's real first escape gets shield 0 and is caught on first contact, so the tutorial egg can be lost (owner rule in the 2026-10-18 comment). Fix: key the shield on `Stats.Escapes == 0`, maybe capped by a launch count. | MED (logic certain; how often kids quit mid first flight is ASSUMED) |
+| 4 | LOW | UfoRunServer.luau:391-398 (R.forceIdle fallback) | R.finish fails or leaves the run in place (only after an error), and the watchdog forces Idle by hand. | It skips F.transition, so `R.ghostOf[p]` is never freed (until leave) and other clients never get RunCast "Idle". Their replica of this player stays frozen until the next cast or leave. | MED (error path only) |
+| 5 | LOW | UfoRunPhases.luau:75-119 (R.board after the Boarding transition) | Any error after `F.transition("Boarding")`, for example a clone, PivotTo or Sit throwing on a broken template. H.Board is pcall'd by the Act gate. | No startTiming timer is scheduled. The character is locked (WalkSpeed 0) in Boarding until the watchdog (5 s timeout, 5 s pass) aborts: up to ~10 s stuck. It recovers, so LOW. Templates are Seat-checked by R.tierModel, so this is unlikely. | LOW |
+| 6 | LOW | UfoRunPhases.luau:162-168 (R.resolve inside the StopTiming handler) | R.resolve errors (bad config or a nil field) during an accepted tap. | `submitted` is already true, so R.timingTimeout returns early. The run sits in Timing until the watchdog Timing limit (8 s, up to ~13 s), then aborts. Self-heals. | LOW |
+
+## Hard checks (area A)
+1. Connects: server run connections (Seated, Died, CharacterRemoving) are in run.janitor. The Guardian and Ghost loops are session-long on purpose. Client run binds, the Snap and Correction listeners and the GO button are in R.jan. Session-long client listeners (Fx, CharacterAdded, Heartbeat button pulse, ghost stream) are intended. OK.
+2. Remotes: Board (choice validated: type, NaN, range, unlocked), StopTiming (type, length, session, submitted before the work), Resync (2 s), EscapeState (state, buffer type, 20/s, unpack pcall, UfoSim speed/step/corridor/altitude/backward). Leave mid-run is handled by R.leave via onLeaveFns before the release save. OK, apart from row 2.
+3. Yields: no yields inside the run handlers. All timers go through R.later (stamp + runs[p] re-check). OK.
+4. Player tables: runs, lastEnd, forceBand, padOverride, suspect, saveAt, savePending, ghostOf, parked, parkedPad, parkHold and the guardian `active` are all cleared on leave. OK.
+5. Shown numbers: landing / distance, band, egg rarity / size and guardian spawn all come from the server Fx. "Safe in N m" is the client's own position (cosmetic). OK.
+6. Exits: every state has a timer or the watchdog (Boarding 5, Timing 8, Launching dur+3, Extracting plan+3, Escaping 180 -> Caught, ends 10 s -> forceIdle). rewardClaimed is set before addPendingEgg, which is idempotent per runId. Rows 5 and 6 are slow exits, not stuck states.
+7. FindFirstChild: the R.board `seat` is unchecked but guaranteed by R.ufoTemplate. The rest is nil-checked. OK.
+
+## Looked at, not bugs
+- Owner removals in this area: the podium module is still installed but finds no World.Leaderboards.Podium (removed in V13), so it does nothing. No UFO under-glow (R.engine stays nil). No overhead egg text (CarryTag Enabled = false).
+- Double R.leave (onLeaveFns + PlayerRemoving) is idempotent. Leaving in Delivering keeps the egg (it is already in PendingEggs and saved by leaveSave).
+- Iterating `runs` / `active` while handlers nil the current key is legal in Luau.
+- HOME_STUCK succeed bypasses the gate corridor check, but minTime and the speed budget still apply, so it is not an exploit.
+- Run eggs bypass PENDING_EGG_CAP on purpose (capped at Board).
+- Not checked (time): the full client Extracting / R.emerge visuals (UfoRun 1358-1728), and Launch-button reachability after R.toPad on the new LAUNCH_LINE_Z rule. That needs the live pad LookVector and Size.Z: if pad.Size.Z > ~20 with the pad facing +Z, R.toPad lands past z 28.2 and Board is refused. UNVERIFIED, worth one Studio check.

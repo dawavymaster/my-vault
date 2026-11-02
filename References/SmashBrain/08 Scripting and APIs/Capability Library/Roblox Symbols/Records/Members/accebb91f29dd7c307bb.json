@@ -1,0 +1,59 @@
+{
+  "symbol_id": "classes/Player/methods/Player:SaveBoolean",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "9771a30349c7cd8bfd39088a070b4ed7bf722e91838fdbb927367389ce6a70d1",
+  "source_ordinals": [
+    41
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Player:SaveBoolean",
+      "summary": "Used to save a boolean value that can be loaded again at a later time\nusing `Class.Player:LoadBoolean()`.\n",
+      "description": "This function is used to save a boolean value that can be loaded again at\na later time using `Class.Player:LoadBoolean()`.\n",
+      "code_samples": [
+        "Player-SaveBoolean1"
+      ],
+      "parameters": [
+        {
+          "name": "key",
+          "type": "string",
+          "default": null,
+          "summary": "The string key to associate with the saved boolean value.\n"
+        },
+        {
+          "name": "value",
+          "type": "boolean",
+          "default": null,
+          "summary": "The boolean value to save.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This item is deprecated, as it may have been used for a now obsolete data\npersistence method. Please save and load player data using\n`Class.DataStoreService` for new work.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/AudioFilter/properties/AudioFilter.Q",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioFilter.yaml",
+  "source_sha256": "e4ce512846e961acfeef9df2d27b447a7366811f2b3cbd2873a25f7d4b3e19eb",
+  "member_sha256": "7ecc172e5b9bbbd931404816405dfa016e891ace4cc506ff77c3814ecc33196b",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AudioFilter.Q",
+      "summary": "For peaking, lowpass, highpass, bandpass, and notch filters, controls the\nselectiveness or resonance.\n",
+      "description": "The quality value used to determine the slope or resonance of the curve\nrepresented by the filter. Only applies when the\n`Class.AudioFilter|FilterType` is `Peak`, `Lowpass[x]dB`, `Highpass[x]dB`,\n`Bandpass`, or `Notch`. Ranges from 0.1 to 10.\n\nFor `Class.AudioFilter|FilterType` values of\n`Enum.AudioFilterType.Lowpass12dB|Lowpass12dB` and\n`Enum.AudioFilterType.Highpass12dB|Highpass12dB`, a **Q** value of\n`sqrt(2) / 2`, or `0.707`, corresponds to a flat filter at a 12dB/octave\nslope.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/InputBinding/properties/InputBinding.Up",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/InputBinding.yaml",
+  "source_sha256": "d236f5bc710ba4009ca15c4f2bc23ceb01da59ec491deb0b0df064fa9461fdee",
+  "member_sha256": "c526197ded236b6bf8b0451d2b3a2b5245fd5b8f5023d146c93cd0dd088d2319",
+  "source_ordinals": [
+    19
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "InputBinding.Up",
+      "summary": "Specifies an alternate `Enum.KeyCode` for dispatching directionally \"up\"\ninputs to the parent `Class.InputAction`.\n",
+      "description": "Specifies an alternate `Enum.KeyCode` for dispatching directionally \"up\"\ninputs to `Class.InputAction:GetState()|GetState()` and the\n`Class.InputAction.StateChanged|StateChanged` event of the parent\n`Class.InputAction`.\n\nWhen the parent action's `Class.InputAction.Type|Type` is\n`Enum.InputActionType|Direction1D`, the dispatched value will be a number\nbetween `0` and `1`.\n\nWhen the parent action's `Class.InputAction.Type|Type` is\n`Enum.InputActionType|Direction2D`, the dispatched value will be a\n`Datatype.Vector2` with its `Datatype.Vector2.Y|Y` component between `0`\nand `1`.\n\nWhen the parent action's `Class.InputAction.Type|Type` is\n`Enum.InputActionType|Direction3D`, the dispatched value will be a\n`Datatype.Vector3` with its `Datatype.Vector3.Y|Y` component between `0`\nand `1`.\n\nNot applicable when the parent action's `Class.InputAction.Type|Type` is\n`Enum.InputActionType|Bool`.\n",
+      "code_samples": [],
+      "type": "KeyCode",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Composite Directions",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,55 @@
+{
+  "symbol_id": "classes/Chat/methods/Chat:CanUserChatAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Chat.yaml",
+  "source_sha256": "70b615fb1893329c848d77a859dd7c597e713ec9df67fc335f9fd28c81ef72b9",
+  "member_sha256": "5dcce8d850fd49adefc6cd56009fdfc2773126ea060c2d849bc0d3c71cd3294c",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Chat:CanUserChatAsync",
+      "summary": "Will return false if the player with the specified `Class.Player.UserId`\nis not allowed to chat because of their account settings.\n",
+      "description": "Returns whether the player identified by `userId` is permitted to use\nin-game text chat. The check evaluates the player's chat privacy mode,\nthird-party platform restrictions, and any active moderation timeouts.\n\nOn the server, the specified player must be connected to the current\nserver; otherwise the call errors. On the client, the method must be\ncalled only for the local player's `Class.Player.UserId`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "userId",
+          "type": "int64",
+          "default": null,
+          "summary": ""
+        }
+      ],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "This class is deprecated. Use `Class.TextChatService` instead.\n",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

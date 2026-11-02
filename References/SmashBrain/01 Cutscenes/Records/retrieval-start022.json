@@ -1,0 +1,223 @@
+{
+  "query": "cutscene animation prop interaction anticipation camera continuity anime R6",
+  "engine": "FTS5 BM25 multi-query fusion + vocabulary expansion + bounded link expansion + evidence-aware reranking",
+  "embeddings": false,
+  "indexed_utc": "2026-10-26T14:12:57.149616+00:00",
+  "plan": {
+    "original_terms": [
+      "cutscene",
+      "animation",
+      "prop",
+      "interaction",
+      "anticipation",
+      "camera",
+      "continuity",
+      "anime",
+      "r6"
+    ],
+    "terms": [
+      "cutscene",
+      "animation",
+      "prop",
+      "interaction",
+      "anticipation",
+      "camera",
+      "continuity",
+      "anime",
+      "r6"
+    ],
+    "expanded_terms": [
+      "cutscen",
+      "animation4",
+      "internation"
+    ],
+    "corrections": {},
+    "routes": [
+      "r6-animation",
+      "cinematics"
+    ],
+    "route_paths": [
+      "02 R6 Animation",
+      "/Animation",
+      "Cinematics and R6 Combat",
+      "Eclipse and Animation",
+      "01 Cutscenes",
+      "Cinematics",
+      "Directed Production",
+      "Visual Evidence"
+    ]
+  },
+  "results": [
+    {
+      "id": 351670,
+      "doc_id": 41830,
+      "ordinal": 8,
+      "start_line": 66,
+      "end_line": 71,
+      "heading": "Rules C: R6 animation, spatial non-mesh VFX, engine contracts (cutscene audit) > Active rules > ANIM: twitch diagnosis and transform ownership",
+      "body": "39. **C-039 · ANIM** · Build a per-joint, per-phase coverage matrix (absent / neutral key / animated / procedural) for entry, anticipation, strike, follow-through, recovery and return. An identity key is authored data. · Check: data: matrix matches the imported clip's actual channel coverage. · EA/04\n40. **C-040 · ANIM** · Blends between incompatible support states get a short authored transfer. A longer fade only lengthens the slide. · Check: frame: entry from left-foot-forward, right-foot-forward, a turn and a stop shows no foot slide. · EA/04, R6/M06, EA/12\n41. **C-041 · ANIM** · A shoulder that pops at a near-periodic rate points to track replay or reload. Check the play/load calls before editing keys. · Check: code: LoadAnimation/Play is not called repeatedly per input or state tick. · R6/M03, EA/11\n42. **C-042 · ANIM** · Keep anything that is not a defect: deliberate snaps, stepped poses, smears and holds. Remove only accidental reversals, flips and pops. Never \"fix\" by smoothing every curve, adding random motion or slowing the whole sequence. · Check: data: smoothing is local to the defect interval; total clip duration and contact times unchanged after the repair. · R6/M03, R6/M04, R6/DV:Diagnose twitching, R6/DV:Anime rhythm, EA/07, ES/11\n43. **C-043 · ANIM** · A repair is narrow and compared under matched conditions (same camera, floor grid, lighting, speed, input). Keep the before capture. Re-check only the changed interval and its directly affected transitions. · Check: notes: before/after captures of the same interval. · R6/PD stage 6, R6/M07, R6/DV:Claude prompt pack\n44. **C-044 · ANIM** · Cutscene timeline coordinate frames stay stable: camera, actors, contact markers and effect anchors all derive from one authoritative stage transform. A late-streaming building never moves the origin. · Check: code: one stage CFrame feeds actors, camera and VFX anchors. · EE/03",
+      "body_sha256": "0c087b90543dbf6cd9b8381fc825501712de3450476432cb01a2e86c089e2980",
+      "title": "rules_C_r6_nonmesh",
+      "authority": "project-note",
+      "domain": "studio",
+      "evidence": "unspecified; inspect source",
+      "sha256": "46afa98f77575f5443b4b7a9e90ed34ffb5363a109d963437104c85f74580855",
+      "relative_path": "14 Studio Production/Workflows/Compliance/rules_C_r6_nonmesh.md",
+      "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Workflows\\Compliance\\rules_C_r6_nonmesh.md",
+      "citation": "14 Studio Production/Workflows/Compliance/rules_C_r6_nonmesh.md:L66-L71",
+      "retrieval_reason": [
+        "any-terms",
+        "title-heading",
+        "vocabulary-expansion"
+      ],
+      "index_matches_current_file": true,
+      "freshness_basis": "indexed file SHA256 verified against disk",
+      "source_urls": [],
+      "media_links": [],
+      "source_url_scope": "document-level pointers; not verified support for each passage claim",
+      "related_notes": [],
+      "score": 0.543021,
+      "query_coverage": 0.518
+    },
+    {
+      "id": 18385,
+      "doc_id": 1409,
+      "ordinal": 5,
+      "start_line": 50,
+      "end_line": 59,
+      "heading": "Master prompt pack > 2. Animation (R6 move or cutscene beat)",
+      "body": "## 2. Animation (R6 move or cutscene beat)\n\n```text\n<objective>{what the move must feel like; owner words verbatim}</objective>\n<reference>{clip path + excerpt}; run the Reference study protocol: normal-speed viewing, WIDE pass with floor and shadow, tight pass, beat sheet with support/facing/root travel, read-back against the owner's words.</reference>\n<constraints>Rigid R6 (no invented joints). Preserve approved locomotion. G-only control denial except the dated M1/parry and X/C/V exceptions. Eclipse Animator for authoring per the owner tool choice.</constraints>\nProcess: beat sheet -> key poses (golden poses) on rigid R6 -> support/contact ledger -> timing with anticipation, apex hang and settle -> overlap/successive breaking -> export.\nAcceptance: normal-speed exported clip or GIF; side-by-side with the reference at matched beats; airborne beats confirmed by shadow separation; known failure intervals re-checked; effects-off body review.\nDiagnose twitches before adding smoothing or keys.\n```",
+      "body_sha256": "a0dd6c920c542ccbbd0ca6c50283372e4664edfa2f949ac09bbf16752757c30b",
+      "title": "Master prompt pack (code, animation, VFX, modeling, UI, maps, audio)",
+      "authority": "research-or-guidance",
+      "domain": "studio",
+      "evidence": "unspecified; inspect source",
+      "sha256": "f2c24ce0b020f94dad09ab584f0595f4d8dbba1bf2cd6b35bfee3730089ddc0e",
+      "relative_path": "14 Studio Production/Claude Research/Prompting Review Studio Production/34 Master prompt pack.md",
+      "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Claude Research\\Prompting Review Studio Production\\34 Master prompt pack.md",
+      "citation": "14 Studio Production/Claude Research/Prompting Review Studio Production/34 Master prompt pack.md:L50-L59",
+      "retrieval_reason": [
+        "any-terms",
+        "title-heading",
+        "vocabulary-expansion"
+      ],
+      "index_matches_current_file": true,
+      "freshness_basis": "indexed file SHA256 verified against disk",
+      "source_urls": [
+        "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices.",
+        "https://code.claude.com/docs/en/best-practices.",
+        "https://www.vfxapprentice.com/blog/10-league-of-legends-vfx-design-tips.",
+        "https://create.roblox.com/docs/scripting/security/security-tactics."
+      ],
+      "media_links": [],
+      "source_url_scope": "document-level pointers; not verified support for each passage claim",
+      "related_notes": [
+        "14 Studio Production/Claude Research/Prompting Review Studio Production/01 Clear direct prompts and motivation.md",
+        "14 Studio Production/Claude Research/Prompting Review Studio Production/09 Art direction prompt patterns.md",
+        "14 Studio Production/Claude Research/Prompting Review Studio Production/10 Code prompt patterns.md",
+        "14 Studio Production/Claude Research/Prompting Review Studio Production/30 Pre-ship visual acceptance checklist.md",
+        "14 Studio Production/Claude Research/Prompting Review Studio Production/33 Helper brief template for visual tasks.md",
+        "14 Studio Production/Claude Research/Prompting Review Studio Production/INDEX.md",
+        "99 Vault Administration/Rules/Owner preferences.md"
+      ],
+      "score": 0.521348,
+      "query_coverage": 0.479
+    },
+    {
+      "id": 217572,
+      "doc_id": 19306,
+      "ordinal": 1,
+      "start_line": 22,
+      "end_line": 31,
+      "heading": "R6 Animation video reference route",
+      "body": "| [Pursuer Combo (Roblox Animation)](https://www.youtube.com/watch?v=kfVlvG9PmeQ) — Buapepo | 0:30 | Pursuer combo offers a separately named choreography pattern for comparison with other finished sequences. | downloaded; content not visually reviewed; [local video](../Media/kfVlvG9PmeQ/reference.mp4) |\n| [‎  פרחים COMBO (Roblox Animation)](https://www.youtube.com/watch?v=l-DALqCl5LA) — Buapepo | 0:56 | Distinct creator combo supplies an authored attack phrase for rhythm and spacing comparison. | downloaded; content not visually reviewed; [local video](../Media/l-DALqCl5LA/reference.mp4) |\n| [⚔️ ANIMATE TOOLS EASILY in Roblox + Blender (R6 IK/FK)](https://www.youtube.com/watch?v=sZE-Ztn8opY) — CarmFX | 11:28 | Explicit R6 IK/FK tool-animation workflow targets prop coordination and rigid-rig posing. | downloaded; content not visually reviewed; [local video](../Media/sZE-Ztn8opY/reference.mp4) |\n| [How to animate Roblox in blender with 2 Rigs 2025 (Tutorial) (READ DESC)](https://www.youtube.com/watch?v=Q0JeNJn7WOo) — Color Dummy | 6:26 | Two-rig choreography is relevant to paired interactions; uploader explicitly limits this pipeline to Moon Animator. | metadata candidate; unavailable locally |\n| [how to animate ANYTHING - Motor6D Tutorial](https://www.youtube.com/watch?v=FlZ1s5ZjQ_0) — Crusherfire | 13:22 | Extended Motor6D teaching supports joint/animation ownership and diagnosing competing transforms. | downloaded; content not visually reviewed; [local video](../Media/FlZ1s5ZjQ_0/reference.mp4) |\n| [How to DYNAMIC PARENT weapons to YOUR ROBLOX rigs (2026)](https://www.youtube.com/watch?v=x_tbQ-hzJ4Q) — DameDev | 8:01 | Dynamic parenting targets weapon handoffs and attachment-space transitions beyond static parented posing. | downloaded; content not visually reviewed; [local video](../Media/x_tbQ-hzJ4Q/reference.mp4) |\n| [Roblox Right 2 Fight animation R6](https://www.youtube.com/watch?v=f0WALEDrXcg) — Destoyer523H | 0:08 | Explicit R6 Right 2 Fight candidate offers a short move-scale reference; provenance and quality require inspection. | downloaded; content not visually reviewed; [local video](../Media/f0WALEDrXcg/reference.mp4) |\n| [Make Your Roblox Animations Feel REAL / Roblox Animation Tips 2026](https://www.youtube.com/watch?v=AH30avEEC9A) — Devgrams | 8:53 | Roblox animation-feel teaching targets grounded weight and timing, with realism claims left unverified. | downloaded; content not visually reviewed; [local video](../Media/AH30avEEC9A/reference.mp4) |\n| [\"Parented\" How to Animate Weapons in Blender (Roblox Blender Tutorial)](https://www.youtube.com/watch?v=k4boUPIdah8) — Draco | 4:48 | Parented weapon lesson supplies the contrasting fixed-attachment contract needed before dynamic handoffs. | downloaded; content not visually reviewed; [local video](../Media/k4boUPIdah8/reference.mp4) |\n| [Cutscene Test 2](https://www.youtube.com/watch?v=X6rvOsunQG4) — Falco Blockland | 0:43 | Creator cutscene test offers finished-shot staging and camera continuity for the cinematic priority. | downloaded; content not visually reviewed; [local video](../Media/X6rvOsunQG4/reference.mp4) |",
+      "body_sha256": "e4272acf5207b6147f6ce001be33dd6c2131a75ea8edb885376897907307b2b6",
+      "title": "R6 Animation video reference route",
+      "authority": "research-or-guidance",
+      "domain": "studio",
+      "evidence": "mixed-evidence-catalog",
+      "sha256": "6aed1d9afebce5b8fe62f3caf28034ee660ff9183b9f36c7298dd302ad5a4eda",
+      "relative_path": "90 Research Archive/Campaigns/Roblox Development Encyclopedia 2026-10-17/Reference Video Library/R6 Animation.md",
+      "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\90 Research Archive\\Campaigns\\Roblox Development Encyclopedia 2026-10-17\\Reference Video Library\\R6 Animation.md",
+      "citation": "90 Research Archive/Campaigns/Roblox Development Encyclopedia 2026-10-17/Reference Video Library/R6 Animation.md:L22-L31",
+      "retrieval_reason": [
+        "any-terms",
+        "vocabulary-expansion"
+      ],
+      "index_matches_current_file": true,
+      "freshness_basis": "indexed file SHA256 verified against disk",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=kfVlvG9PmeQ",
+        "https://www.youtube.com/watch?v=l-DALqCl5LA",
+        "https://www.youtube.com/watch?v=sZE-Ztn8opY",
+        "https://www.youtube.com/watch?v=Q0JeNJn7WOo",
+        "https://www.youtube.com/watch?v=FlZ1s5ZjQ_0",
+        "https://www.youtube.com/watch?v=x_tbQ-hzJ4Q",
+        "https://www.youtube.com/watch?v=f0WALEDrXcg",
+        "https://www.youtube.com/watch?v=AH30avEEC9A",
+        "https://www.youtube.com/watch?v=k4boUPIdah8",
+        "https://www.youtube.com/watch?v=X6rvOsunQG4"
+      ],
+      "media_links": [
+        "https://www.youtube.com/watch?v=kfVlvG9PmeQ) — Buapepo | 0:30 | Pursuer combo offers a separately named choreography pattern for comparison with other finished sequences. | downloaded; content not visually reviewed; [local video](../Media/kfVlvG9PmeQ/reference.mp4",
+        "https://www.youtube.com/watch?v=l-DALqCl5LA) — Buapepo | 0:56 | Distinct creator combo supplies an authored attack phrase for rhythm and spacing comparison. | downloaded; content not visually reviewed; [local video](../Media/l-DALqCl5LA/reference.mp4",
+        "https://www.youtube.com/watch?v=sZE-Ztn8opY) — CarmFX | 11:28 | Explicit R6 IK/FK tool-animation workflow targets prop coordination and rigid-rig posing. | downloaded; content not visually reviewed; [local video](../Media/sZE-Ztn8opY/reference.mp4",
+        "https://www.youtube.com/watch?v=FlZ1s5ZjQ_0) — Crusherfire | 13:22 | Extended Motor6D teaching supports joint/animation ownership and diagnosing competing transforms. | downloaded; content not visually reviewed; [local video](../Media/FlZ1s5ZjQ_0/reference.mp4",
+        "https://www.youtube.com/watch?v=x_tbQ-hzJ4Q) — DameDev | 8:01 | Dynamic parenting targets weapon handoffs and attachment-space transitions beyond static parented posing. | downloaded; content not visually reviewed; [local video](../Media/x_tbQ-hzJ4Q/reference.mp4",
+        "https://www.youtube.com/watch?v=f0WALEDrXcg) — Destoyer523H | 0:08 | Explicit R6 Right 2 Fight candidate offers a short move-scale reference; provenance and quality require inspection. | downloaded; content not visually reviewed; [local video](../Media/f0WALEDrXcg/reference.mp4",
+        "https://www.youtube.com/watch?v=AH30avEEC9A) — Devgrams | 8:53 | Roblox animation-feel teaching targets grounded weight and timing, with realism claims left unverified. | downloaded; content not visually reviewed; [local video](../Media/AH30avEEC9A/reference.mp4",
+        "https://www.youtube.com/watch?v=k4boUPIdah8) — Draco | 4:48 | Parented weapon lesson supplies the contrasting fixed-attachment contract needed before dynamic handoffs. | downloaded; content not visually reviewed; [local video](../Media/k4boUPIdah8/reference.mp4",
+        "https://www.youtube.com/watch?v=X6rvOsunQG4) — Falco Blockland | 0:43 | Creator cutscene test offers finished-shot staging and camera continuity for the cinematic priority. | downloaded; content not visually reviewed; [local video](../Media/X6rvOsunQG4/reference.mp4"
+      ],
+      "source_url_scope": "URLs present in the selected passage; external content not fetched by retrieval",
+      "related_notes": [
+        "02 R6 Animation/Development Encyclopedia/Combat Animation Studies/INDEX.md",
+        "02 R6 Animation/Development Encyclopedia/Combat Animation Studies/Roblox Combat/01 Janxt - staged counters and a rigid-limb kick.md",
+        "90 Research Archive/Campaigns/Roblox Development Encyclopedia 2026-10-17/Development skill routes.md",
+        "90 Research Archive/Campaigns/Roblox Development Encyclopedia 2026-10-17/Reference Video Library/IMPACT  FRAMES.md",
+        "90 Research Archive/Campaigns/Roblox Development Encyclopedia 2026-10-17/Reference Video Library/INDEX.md",
+        "90 Research Archive/Campaigns/Roblox Development Encyclopedia 2026-10-17/Sampled Showcase Studies/distovi - R6 attack pose planning.md",
+        "90 Research Archive/Campaigns/Roblox Development Encyclopedia 2026-10-17/Using the API and code archive.md"
+      ],
+      "score": 0.469761,
+      "query_coverage": 0.714
+    },
+    {
+      "id": 351661,
+      "doc_id": 41829,
+      "ordinal": 24,
+      "start_line": 426,
+      "end_line": 432,
+      "heading": "Rules B: Knowledge slice (VFX production, Animation and rigging, Cinematography, Concepts, Topics, Agent profiles) > Files read",
+      "body": "14 Studio Production/Knowledge/Concepts/ (all 26 matched the grep for VFX/effect/animation/motion/camera/cutscene): Anticipation within responsive combat.md; Arena landmarks routes and visual noise.md; Beam endpoints and power paths.md; Camera ownership and safe return.md; Character identity and version boundaries.md; Choosing sprites beams trails or meshes.md; Confirmed outcomes and visual feedback.md; Controlled comparisons and useful conclusions.md; Effect phases and primary shapes.md; Evidence levels for reference studies.md; Export contracts and round trip checks.md; Hand and weapon ownership.md; Interface state before motion polish.md; Modular kits and playable clearances.md; Performance budgets from repeatable scenes.md; Project constraints and evidence freshness.md; Responsive HUD and input continuity.md; Screen occupancy and combat readability.md; Shot purpose and spatial continuity.md; Signature motion and power shape.md; Silhouette detail and viewing distance.md; Startup threat and recovery as promises.md; Support contacts and root motion.md; Temporary objects and interruption cleanup.md; Texel density and material responsibilities.md; Weapon arcs and motion spacing.md\n\nKnowledge/Topics/ (all 12 matched; these are navigation hubs with no standalone rules beyond their one-line summaries): Animation and body mechanics.md; Arena combat and counterplay.md; Character identity and roster research.md; Cutscenes and cinematography.md; Maps and environmental composition.md; Modeling and materials.md; Performance and reliability.md; Production pipeline and constraints.md; Reference study navigator.md; Research evidence and experiments.md; UI and interaction design.md; VFX and readable spectacle.md\n\nKnowledge/Agents/ (3): VFX Production Specialist.md; Animation and Rigging Specialist.md; Cinematography Specialist.md\n\nFor supersession only, grepped and read the dated lines in 99 Vault Administration/Rules/Owner preferences.md (lines 17-21, 211-215, 241, 251, 336-350).",
+      "body_sha256": "cc4db4a04cf76568e36cb82a3f6ed63a9176a13494f9c3033b2f1f0f716b4309",
+      "title": "rules_B_knowledge",
+      "authority": "project-note",
+      "domain": "studio",
+      "evidence": "unspecified; inspect source",
+      "sha256": "7c47cdfe1c6d8033f3173628e332c9ad57458ef927e7218ac4f9188c7c7274c0",
+      "relative_path": "14 Studio Production/Workflows/Compliance/rules_B_knowledge.md",
+      "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Workflows\\Compliance\\rules_B_knowledge.md",
+      "citation": "14 Studio Production/Workflows/Compliance/rules_B_knowledge.md:L426-L432",
+      "retrieval_reason": [
+        "any-terms",
+        "vocabulary-expansion"
+      ],
+      "index_matches_current_file": true,
+      "freshness_basis": "indexed file SHA256 verified against disk",
+      "source_urls": [],
+      "media_links": [],
+      "source_url_scope": "document-level pointers; not verified support for each passage claim",
+      "related_notes": [],
+      "score": 0.459392,
+      "query_coverage": 0.754
+    }
+  ],
+  "stale_results_excluded": [],
+  "seconds": 0.3575,
+  "limits": [
+    "Retrieval is not a claim that references were watched or implementation tested.",
+    "Search checks hashes of candidate files; new files require build/ask refresh.",
+    "Scores are ranking values, not probability of correctness."
+  ]
+}

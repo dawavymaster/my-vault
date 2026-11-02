@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/Trail/properties/Trail.Color",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Trail.yaml",
+  "source_sha256": "ab793ac5eec5ddb20b1a08e4cdbd599e1a7d30146794c3064d2a37542ef161d9",
+  "member_sha256": "fab9796d53e9db681df547cbe1829e6948fce8d14d06320a08593195b83158d2",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Trail.Color",
+      "summary": "The color of the trail throughout its lifetime.\n",
+      "description": "Determines the color of the trail throughout its lifetime. If\n`Class.Trail.Texture|Texture` is set, this color will tint the texture.\n\nThis property is a `Datatype.ColorSequence`, allowing the color to be\nconfigured to vary across the length of the trail. If the color changes\nafter some of the trail segments have been drawn, all of the old segments\nwill be updated to match the new colors.\n",
+      "code_samples": [
+        "creating-a-trail-with-a-color-gradient"
+      ],
+      "type": "ColorSequence",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,31 @@
+{
+  "symbol_id": "datatypes/UDim/math_operations/+",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/UDim.yaml",
+  "source_sha256": "fd549a1e59da10cfc9759ea61bdb34a10166ff29e68f82ee5803e4ca633e08bf",
+  "member_sha256": "a8336ce9dc9f1b3c228c67b73aede1238c5f126f5b0ff2d44066bfa8d58b342b",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "math_operations",
+  "source_members": [
+    {
+      "name": "+",
+      "operation": "+",
+      "summary": "Produces a `Datatype.UDim` representing the sum of the two `Datatype.UDim`\nvalues.\n",
+      "description": "Produces a `Datatype.UDim` whose `Scale` is the sum of the two operands'\nscales and whose `Offset` is the sum of their offsets. Each component is\nadded independently: `UDim.new(a.Scale + b.Scale, a.Offset + b.Offset)`.\n",
+      "type_a": "UDim",
+      "type_b": "UDim",
+      "return_type": "UDim",
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

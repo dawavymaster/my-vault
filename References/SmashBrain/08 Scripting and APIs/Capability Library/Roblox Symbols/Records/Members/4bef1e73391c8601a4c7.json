@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/DataModel/properties/DataModel.GearGenreSetting",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DataModel.yaml",
+  "source_sha256": "6ccd3a610059f42a9384fddbb5fb2daa45fc687c813f83d168b5e0343d5503a5",
+  "member_sha256": "8bf180fd6901796093db5f7daae12c644b549510e63239e58ca8f3db40c33bc7",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "DataModel.GearGenreSetting",
+      "summary": "Not functional. Historically described the gear permissions of the place\nas set on the Roblox website.\n",
+      "description": "This property, along with `Class.DataModel.Genre`, no longer functions\ncorrectly and attempting to read it may throw an error.\n",
+      "code_samples": [],
+      "type": "GearGenreSetting",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated",
+        "Deprecated"
+      ],
+      "deprecation_message": "This property is deprecated and is no longer functional. It should not be\nused.\n",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "ServiceProvider"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

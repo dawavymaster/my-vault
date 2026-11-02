@@ -1,0 +1,60 @@
+{
+  "symbol_id": "classes/GlobalDataStore/methods/GlobalDataStore:UpdateAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GlobalDataStore.yaml",
+  "source_sha256": "4f28b79752c064460478df8c3a8256b8da22dee605b78e8a0b697f95225cecf7",
+  "member_sha256": "a2b07ffcd0b1f2c9a53b05e73ed8b58af74a8488469fa598d346802157a66055",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "GlobalDataStore:UpdateAsync",
+      "summary": "Updates a key's value with a new value from the specified callback\nfunction.\n",
+      "description": "This function retrieves the value and metadata of a key from the data\nstore and updates it with a new value determined by the callback function\nspecified through the second parameter. If the callback returns `nil`, the\nwrite operation is cancelled and the value remains unchanged.\n\nValues in `Class.GlobalDataStore|GlobalDataStores` are **versioned** as\noutlined in\n[versioning](../../../cloud-services/data-stores/versioning-listing-and-caching.md#versioning).\n`Class.OrderedDataStore|OrderedDataStores` do not support versioning, so\ncalling this method on an ordered data store key will overwrite the\ncurrent value and make previous versions inaccessible.\n\nIn cases where another game server updated the key in the short timespan\nbetween retrieving the key's current value and setting the key's value,\n`Class.GlobalDataStore:UpdateAsync()` will call the function again,\ndiscarding the result of the previous call. The function will be called as\nmany times as needed until the data is saved **or** until the callback\nfunction returns `nil`. This can be used to ensure that no data is\noverwritten.\n\nAny string being stored in a data store must be valid\n`Library.utf8|UTF-8`. In UTF-8, values greater than 127 are used\nexclusively for encoding multi-byte codepoints, so a single byte greater\nthan 127 will not be valid UTF-8 and the\n`Class.GlobalDataStore:UpdateAsync()` attempt will fail.\n\n#### Set vs. Update\n\n`Class.GlobalDataStore:SetAsync()` is best for a quick update of a\nspecific key, and it only counts against the write limit. However, it may\ncause data inconsistency if two servers attempt to set the same key at the\nsame time. `Class.GlobalDataStore:UpdateAsync()` is safer for handling\nmulti-server attempts because it reads the current key value (from\nwhatever server last updated it) before making any changes. However, it's\nsomewhat slower because it reads before it writes, and it also counts\nagainst both the read and write limit.\n\n#### Callback Function\n\nThe callback function accepts two arguments:\n\n- Current value of the key prior to the update.\n- `Class.DataStoreKeyInfo` instance that contains the latest version\n  information (this argument can be ignored if metadata is not being\n  used).\n\nIn turn, the callback function returns up to three values:\n\n- The new value to set for the key.\n- An array of `Class.Player.UserId|UserIds` to associate with the key.\n  `Class.DataStoreKeyInfo:GetUserIds()` should be returned unless the\n  existing IDs are being changed; otherwise all existing IDs will be\n  cleared.\n- A Luau table containing metadata to associate with the key.\n  `Class.DataStoreKeyInfo:GetMetadata()` should be returned unless the\n  existing metadata is being changed; otherwise all existing metadata will\n  be cleared.\n\nIf the callback returns `nil` instead, the current server will stop\nattempting to update the key.\n\nThe callback function cannot yield, so do **not** include calls like\n`Library.task.wait()`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "key",
+          "type": "string",
+          "default": null,
+          "summary": "Key name for which the value should be updated. If\n`Class.DataStoreOptions.AllScopes` was set to true when accessing the\ndata store through `Class.DataStoreService:GetDataStore()`, this key\nname must be prepended with the original scope as in \"scope/key\".\n"
+        },
+        {
+          "name": "transformFunction",
+          "type": "Function",
+          "default": null,
+          "summary": "Transform function that takes the current value and\n`Class.DataStoreKeyInfo` as parameters and returns the new value along\nwith optional `Class.Player.UserId|UserIds` and metadata.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "The updated value of the entry in the data store with the given key\nand a `Class.DataStoreKeyInfo` instance that includes the version\nnumber, date and time the version was created, and functions to\nretrieve `Class.Player.UserId|UserIds` and metadata.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DataStore"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

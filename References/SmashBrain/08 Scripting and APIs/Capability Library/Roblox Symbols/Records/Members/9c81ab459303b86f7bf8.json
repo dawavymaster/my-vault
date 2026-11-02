@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/LinearVelocity/properties/LinearVelocity.ForceLimitMode",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/LinearVelocity.yaml",
+  "source_sha256": "29886288cf5ba8f66027e5a783675e0c0e8e7b5a4f83cea57589fabbf3f647ab",
+  "member_sha256": "c115018fbdc1bbf820dfe8ace8af7b821bc68563bb4bf0f64fc25f90ab9b94ac",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "LinearVelocity.ForceLimitMode",
+      "summary": "Determines how the constraint force will be limited.\n",
+      "description": "Determines how the constraint force will be limited. When set to\n`Enum.ForceLimitMode|Magnitude`, the constraint force will have a\nmagnitude less than `Class.LinearVelocity.MaxForce|MaxForce`. When set to\n`Enum.ForceLimitMode|PerAxis`, the force along each axis will be less than\nthe corresponding value in\n`Class.LinearVelocity.MaxAxesForce|MaxAxesForce` when\n`Class.LinearVelocity.VelocityConstraintMode|VelocityConstraintMode` is\n`Enum.VelocityConstraintMode|Vector` or the corresponding value in\n`Class.LinearVelocity.MaxPlanarAxesForce|MaxPlanarAxesForce` when\n`Class.LinearVelocity.VelocityConstraintMode|VelocityConstraintMode` is\n`Enum.VelocityConstraintMode|Plane`. Only used when\n`Class.LinearVelocity.ForceLimitsEnabled|ForceLimitsEnabled` is `true`.\n",
+      "code_samples": [],
+      "type": "ForceLimitMode",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Limits",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

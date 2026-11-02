@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/Debris/properties/Debris.MaxItems",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Debris.yaml",
+  "source_sha256": "bca16536dd332f2b93cb6c887b40e428d1038d2058673ebfdf75118ae22a91c5",
+  "member_sha256": "e76cb6c600a8ad60a0ca13d234701008ef8e1c1b942b92ad6d1882080396c98b",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Debris.MaxItems",
+      "summary": "The maximum number of items that can be assigned to the `Class.Debris`\nservice at one time.\n",
+      "description": "The maximum number of items that can be assigned to the Debris service at\none time.\n\nIf this number is exceeded, objects are automatically destroyed in order\nfrom oldest to newest until the amount is less than or equal to MaxItems.\n\nThis property is currently restricted and will error if set. The value is\nhardcoded to 1,000 items.\n",
+      "code_samples": [],
+      "type": "int",
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This property is deprecated and should not be used in new work.\n",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

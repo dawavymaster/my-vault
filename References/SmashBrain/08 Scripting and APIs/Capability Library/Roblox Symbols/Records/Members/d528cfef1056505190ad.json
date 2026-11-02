@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/AudioTextToSpeech/properties/AudioTextToSpeech.AutoLocalize",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioTextToSpeech.yaml",
+  "source_sha256": "60bcb0d9c3ec3fc048d96b47318d410a9b668e27ca4d8d601714c2c63b6bd4f4",
+  "member_sha256": "660509bd852d2c3c8c573ac09ecc2dd18e10a9ef77214b67934ced77c807e3e9",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AudioTextToSpeech.AutoLocalize",
+      "summary": "Controls whether `Class.AudioTextToSpeech.Text` is automatically\ntranslated into the player's language and routed to an appropriate voice.\n",
+      "description": "When set to `true`, `Class.AudioTextToSpeech.Text` is automatically\ntranslated into the player's language and routed to the most appropriate\n`Class.AudioTextToSpeech.VoiceId`. For example, if a female voice ID is\nused in English, Roblox routes to a female voice for other languages.\n\nText-to-speech currently supports automatic translation between the\nfollowing languages:\n\n- Arabic\n- Chinese (Mandarin)\n- English\n- French\n- German\n- Hindi\n- Italian\n- Japanese\n- Korean\n- Portuguese\n- Spanish\n\nDefaults to `true`.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Asset",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

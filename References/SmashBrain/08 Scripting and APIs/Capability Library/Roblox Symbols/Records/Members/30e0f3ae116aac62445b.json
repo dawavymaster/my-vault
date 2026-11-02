@@ -1,0 +1,33 @@
+{
+  "symbol_id": "libraries/coroutine/functions/coroutine.isyieldable",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/libraries/coroutine.yaml",
+  "source_sha256": "2bc211391a3c2202f2f559889849265267548e4359b94301af9688d55fce7e36",
+  "member_sha256": "14b89d7b9b24de2e3fcfee2b0665be41e727dc8c02c2b90dff54808adc21c285",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "coroutine.isyieldable",
+      "summary": "Returns `true` if the coroutine this function is called within can safely\nyield.\n",
+      "description": "Returns `true` if the coroutine this function is called within can safely\nyield. Yielding a coroutine inside metamethods or C functions is\nprohibited, with the exception of `pcall` and `xpcall`.\n",
+      "parameters": [],
+      "returns": [
+        {
+          "type": "bool",
+          "summary": "Whether or not the coroutine can safely yield at this point.\n"
+        }
+      ],
+      "tags": [],
+      "code_samples": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "library",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

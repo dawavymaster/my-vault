@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/SurfaceGui/properties/SurfaceGui.Brightness",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SurfaceGui.yaml",
+  "source_sha256": "f81867f935a2f332b8688372ff6e6217ba85bd025c5b0868bd4072e7de2a7d6e",
+  "member_sha256": "e94d6529011dc1434f662f2c9b66c818cec4833c365bb3a506d294891c2786ab",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "SurfaceGui.Brightness",
+      "summary": "Determines the factor by which the `Class.SurfaceGui` container's light is\nscaled when `Class.SurfaceGui.LightInfluence|LightInfluence` is `0`.\n",
+      "description": "This property determines the factor by which the `Class.SurfaceGui`\ncontainer's light is scaled when\n`Class.SurfaceGui.LightInfluence|LightInfluence` is `0`. By default, this\nproperty is `1` and can be set to any number between `0` and `1000`. By\nmodifying this property, the apparent brightness of a `Class.SurfaceGui`\ncan be better matched to its environment. For instance, a video billboard\ncan be brightened inside a dark room by increasing\n`Class.SurfaceGui.Brightness|Brightness` to `10`.\n\nNote that `Class.SurfaceGui.Brightness|Brightness` is inaccessible in\nStudio and has no effect when either\n`Class.SurfaceGui.LightInfluence|LightInfluence` is `1` or\n`Class.SurfaceGui.AlwaysOnTop|AlwaysOnTop` is `true`.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "SurfaceGuiBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

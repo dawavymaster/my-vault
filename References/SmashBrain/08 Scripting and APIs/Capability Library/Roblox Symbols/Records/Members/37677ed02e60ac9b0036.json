@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/InputActionLabel/properties/InputActionLabel.ResolvedText",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/InputActionLabel.yaml",
+  "source_sha256": "1fddd86f36b3355759084bed02ea36803972f28b4fc82dc43928897d49b9632e",
+  "member_sha256": "e6e898d58d1bd9ea2148b5b48209c942d44ce4cc3abbfd8864233932131c017f",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "InputActionLabel.ResolvedText",
+      "summary": "The resolved key name string currently being displayed.\n",
+      "description": "Contains the composed key name string such as `Ctrl + Shift + Space` when\nthe label renders in text mode. Empty when the label renders in image or\nplaceholder mode. This is a read-only property set by the engine when the\nbinding resolves.\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

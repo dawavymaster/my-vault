@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/DragDetector/properties/DragDetector.ReferenceInstance",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DragDetector.yaml",
+  "source_sha256": "92e6c2d5dbaadfdfd750fa1a420fee657804cccc39d4c2a7c1543f0126eb133a",
+  "member_sha256": "37fef135028c28bb2fcc8d318f71dce12e4674eae16791472f7a87c418768e8d",
+  "source_ordinals": [
+    17
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "DragDetector.ReferenceInstance",
+      "summary": "An instance whose `Datatype.CFrame` is the reference frame for the drag\ndetector.\n",
+      "description": "An instance whose `Datatype.CFrame` is the reference frame for the drag\ndetector. The `Class.DragDetector.DragFrame|DragFrame` is expressed\nrelative to this `Datatype.CFrame` which may be retrieved via the\n`Class.DragDetector:GetReferenceFrame()|GetReferenceFrame()` method.\n\nIf this instance is a `Class.PVInstance`, the reference frame will be its\npivot; if an `Class.Attachment`, then its world `Datatype.CFrame`. If it\nis `nil` or neither of the former, the reference frame will be based on\nthe pivot of the drag detector's parent `Class.BasePart` or `Class.Model`.\n",
+      "code_samples": [],
+      "type": "Instance",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics",
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "ClickDetector"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

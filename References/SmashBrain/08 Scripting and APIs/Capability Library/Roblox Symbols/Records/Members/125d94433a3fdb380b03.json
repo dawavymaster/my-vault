@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/BasePart/properties/BasePart.AudioCanCollide",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BasePart.yaml",
+  "source_sha256": "f5d0f480c5d10d86fd1a197ce1594cc54e5f6308679975e1a28235704c4f4e1e",
+  "member_sha256": "ccb9f26d1c863ffec192cbe2c22837cd810dca7253b0ce8cbe9746f28c772c32",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BasePart.AudioCanCollide",
+      "summary": "Determines whether the part will physically interact with audio\nsimulation, similar to `Class.BasePart.CastShadow|CastShadow` for\nlighting.\n",
+      "description": "`AudioCanCollide` determines whether the part will physically interact\nwith audio simulation, similar to `Class.BasePart.CastShadow|CastShadow`\nfor lighting.\n\nWhen disabled, audio passes through the part; it is not occluded or\nreflected.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Collision",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

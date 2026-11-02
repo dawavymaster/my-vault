@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/CaptureService/events/CaptureService.UserCaptureSaved",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/CaptureService.yaml",
+  "source_sha256": "2de3ede844dee58542f0bb79049f4a3d815f21f9c771f8d9bffd70424de02461",
+  "member_sha256": "add0df63ece72d5cd0c1ed116a1811cdbbe1d442f20e78250d576c1c1cc6b14e",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "CaptureService.UserCaptureSaved",
+      "summary": "Fires when the user saves a capture.\n",
+      "description": "This event fires when the user saves a screenshot using the Roblox\nscreenshot capture UI. It can be used for analytics or to prompt the user\nto share their capture.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "captureContentId",
+          "type": "ContentId",
+          "default": null,
+          "summary": "The `contentId` identifying the screenshot that the user saved.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Capture"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

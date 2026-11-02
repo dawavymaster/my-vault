@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/UserInputService/events/UserInputService.WindowFocusReleased",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UserInputService.yaml",
+  "source_sha256": "f0485ef80d6f5b5201b64a2d38a4c9e02a012a26a219068a0569c7b42bf81895",
+  "member_sha256": "d8dcc3296dabd238e83f97a579ee6ee9b7044e4e717e986f0d7c05a6906a95ad",
+  "source_ordinals": [
+    26
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "UserInputService.WindowFocusReleased",
+      "summary": "Fires when the window of the Roblox client loses focus on the user's\nscreen.\n",
+      "description": "This event fires when the window of the Roblox client loses focus,\ntypically when it is minimized by the user. Can be used alongside\n`Class.UserInputService.WindowFocused|WindowFocused` to track when the\nclient gains focus on a user's screen.\n",
+      "code_samples": [
+        "UserInputService-Window-Focus-Client",
+        "UserInputService-Window-Focus-Server"
+      ],
+      "parameters": [],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

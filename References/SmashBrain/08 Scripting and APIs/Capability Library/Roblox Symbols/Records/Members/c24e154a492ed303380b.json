@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/UIDragDetector/properties/UIDragDetector.DragRelativity",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UIDragDetector.yaml",
+  "source_sha256": "63e9ff0dff42c110460a744693e3a765a2956315b8516c0a27a701b90ea8ffa1",
+  "member_sha256": "01a070e330d5e09a4347a8f75fc20ee2a8377d77f3329e39af8d3e27f1885b6a",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UIDragDetector.DragRelativity",
+      "summary": "Sets the paradigm which defines the relativity of inputs/outputs from a\ncustom drag function.\n",
+      "description": "Only applies if a custom drag function is registered through\n`Class.UIDragDetector:SetDragStyleFunction()|SetDragStyleFunction()` or\n`Class.UIDragDetector:AddConstraintFunction()|AddConstraintFunction()`.\nSets the paradigm which defines the relativity of the registered\nfunction's inputs/outputs.\n\nFor example, returning a `Datatype.UDim2.fromOffset(1, 0)` from a\nregistered function with this property set to\n`Enum.UIDragDetectorDragRelativity.Absolute` will move the detector's\nparent **to** `(1, 0)` in the designated\n`Class.UIDragDetector.DragSpace|DragSpace`, while returning the same\n`Datatype.UDim2` with this property set to\n`Enum.UIDragDetectorDragRelativity.Relative` will move the detector's\nparent **by** `(1, 0)` in the designated\n`Class.UIDragDetector.DragSpace|DragSpace`.\n",
+      "code_samples": [],
+      "type": "UIDragDetectorDragRelativity",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "UIComponent"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

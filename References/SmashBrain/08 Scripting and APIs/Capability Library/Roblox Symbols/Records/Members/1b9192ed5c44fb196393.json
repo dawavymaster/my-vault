@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/SceneAnalysisService/methods/SceneAnalysisService:GetTriangleCompositionAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SceneAnalysisService.yaml",
+  "source_sha256": "c2a115d111ca95f50b6541cd9f63f66ce690a8dd6c046157d14f017e97a26edb",
+  "member_sha256": "5b2debf8faa26e453178d069230ecdfe6dd763396413872173e7ff111343444c",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "SceneAnalysisService:GetTriangleCompositionAsync",
+      "summary": "",
+      "description": "Returns triangle and draw call counts by render pass, sourced from\n`StatsService` performance data. Unlike other queries, this uses a `Sizes`\ndictionary (with `Triangles` and `Drawcalls` keys) instead of a single\n`Size` field. Render pass entries with zero triangles and zero draw calls\nare omitted.\n\n#### Root dictionary\n\n| Key        | Type       | Description                                                            |\n| ---------- | ---------- | ---------------------------------------------------------------------- |\n| `Name`     | string     | Always `\"TriangleComposition\"`.                                        |\n| `Sizes`    | dictionary | `{ Triangles: number, Drawcalls: number }` — totals across all passes. |\n| `Children` | array      | Array of render pass entries.                                          |\n\n#### Render pass entry (leaf)\n\n| Key     | Type       | Description                                               |\n| ------- | ---------- | --------------------------------------------------------- |\n| `Name`  | string     | Render pass type (see table below).                       |\n| `Sizes` | dictionary | `{ Triangles: number, Drawcalls: number }` for this pass. |\n\n#### Render pass types\n\n| Name               | Description                    |\n| ------------------ | ------------------------------ |\n| Opaque             | Opaque geometry                |\n| Transparent        | Transparent geometry           |\n| Terrain            | Voxel/smooth terrain           |\n| Grass              | Terrain grass decoration       |\n| UI                 | Screen-space UI                |\n| Decal              | Decal rendering                |\n| Cloud              | Volumetric clouds              |\n| GenericPostProcess | Generic post-processing        |\n| SSAO               | Screen-space ambient occlusion |\n| DOF                | Depth of field                 |\n| Particles          | Particle systems               |\n| Sky                | Skybox                         |\n| Shadows            | Shadow map rendering           |\n| Undefined          | Uncategorized                  |\n\n#### Example\n\n```lua\n{\n  Name = \"TriangleComposition\",\n  Sizes = { Triangles = 245000, Drawcalls = 1200 },\n  Children = {\n    { Name = \"Opaque\",      Sizes = { Triangles = 180000, Drawcalls = 800 } },\n    { Name = \"Transparent\", Sizes = { Triangles = 25000,  Drawcalls = 150 } },\n    { Name = \"Shadows\",     Sizes = { Triangles = 30000,  Drawcalls = 200 } },\n    { Name = \"11 UI and UX\SMASH UI\",          Sizes = { Triangles = 10000,  Drawcalls = 50  } },\n  }\n}\n```\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "TriangleCompositionResult",
+          "summary": "A dictionary tree of triangle and draw call counts broken down by\nrender pass type.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

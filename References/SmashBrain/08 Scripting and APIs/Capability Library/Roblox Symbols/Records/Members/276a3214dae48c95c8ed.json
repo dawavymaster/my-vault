@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/MeshPart/methods/MeshPart:ApplyMesh",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MeshPart.yaml",
+  "source_sha256": "b8d4dabea775a6de8916eed16d88304fdf4c3bb3225f7548b45eab18d7c71052",
+  "member_sha256": "5c4f7b2b249fcd1bf625e954948495000408d1ac6554e1d4927de039e126600f",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "MeshPart:ApplyMesh",
+      "summary": "Overwrites the `Class.MeshPart.MeshContent|MeshContent`,\n`Class.MeshPart.TextureContent|TextureContent`, and collision geometry\nproperties of this `Class.MeshPart` from the given source `meshPart`.\n",
+      "description": "Overwrites the `Class.MeshPart.MeshContent|MeshContent`,\n`Class.MeshPart.TextureContent|TextureContent`, and collision geometry\nproperties of this `Class.MeshPart` from the given source `meshPart`.\n\nMost of these properties are read-only and cannot be changed during\nruntime on their own directly. To keep\n`Class.MeshPart.MeshContent|MeshContent` and physics data in sync, they\nmust be updated together.\n\nCopies the following properties:\n\n- `Class.MeshPart.MeshContent` (implicitly updates\n  `Class.MeshPart.MeshId|MeshId`)\n- `Class.MeshPart.TextureContent` (implicitly updates\n  `Class.MeshPart.TextureID|TextureID`)\n- `Class.MeshPart.RenderFidelity`\n- `Class.MeshPart.CollisionFidelity` (with any internal collision\n  geometry)\n- `Class.MeshPart.FluidFidelity` (with any internal aero geometry)\n- `Class.MeshPart.MeshSize`\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "meshPart",
+          "type": "Instance",
+          "default": null,
+          "summary": "The source `Class.MeshPart` whose\n`Class.MeshPart.MeshContent|MeshContent`,\n`Class.MeshPart.TextureContent|TextureContent`, and collision geometry\n(along with `Class.MeshPart.RenderFidelity|RenderFidelity`,\n`Class.MeshPart.CollisionFidelity|CollisionFidelity`,\n`Class.MeshPart.FluidFidelity|FluidFidelity`, and\n`Class.MeshPart.MeshSize|MeshSize`) are copied onto this part. The\nobject must be a `Class.MeshPart`, otherwise the call throws an error.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "TriangleMeshPart"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

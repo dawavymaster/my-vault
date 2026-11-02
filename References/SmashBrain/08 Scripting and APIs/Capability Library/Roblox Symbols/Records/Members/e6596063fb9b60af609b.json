@@ -1,0 +1,42 @@
+{
+  "symbol_id": "datatypes/Color3/methods/Color3:ToHSV",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/Color3.yaml",
+  "source_sha256": "25c8e2c640732091ae21dc7aaec46c2e15a1b8b351c0d92eeb0c8b21ed4b1291",
+  "member_sha256": "2f70981fe5c4a7de60b40a27752b6f1ce14813519fd27734f7ee2e1ea377c848",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Color3:ToHSV",
+      "summary": "Returns the hue, saturation, and value of a `Datatype.Color3`.\n",
+      "description": "Returns the hue, saturation, and value of a `Datatype.Color3`. This\nfunction is the inverse operation of the `Datatype.Color3.fromHSV()`\nconstructor.\n\n```lua\nlocal red = Color3.fromRGB(255, 0, 0)\nlocal green = Color3.fromRGB(0, 255, 0)\n\nlocal redH, redS, redV = red:ToHSV()\nprint(redH, redS, redV)  --> 1 1 1\n\nlocal greenH, greenS, greenV = green:ToHSV()\nprint(greenH, greenS, greenV)  --> 0.3333333 1 1\n```\n",
+      "parameters": [],
+      "returns": [
+        {
+          "type": "number",
+          "summary": ""
+        },
+        {
+          "type": "number",
+          "summary": ""
+        },
+        {
+          "type": "number",
+          "summary": ""
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,60 @@
+{
+  "symbol_id": "classes/ContextActionService/methods/ContextActionService:SetDescription",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ContextActionService.yaml",
+  "source_sha256": "38278733faeb7c90400e8832a3c9533fc150b7c6d886de1ae35d80b8efe1f215",
+  "member_sha256": "d89d35ab667a5357ab97848e958d87502d54c743fb550fddfa5f002e1743a0f0",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ContextActionService:SetDescription",
+      "summary": "Given the name of a bound action with a touch button, sets the description\nof the action.\n",
+      "description": "SetDescription will set the description of an action bound by\n`Class.ContextActionService:BindAction()|BindAction`. In a list of\navailable actions, this would be text that describes the given action.\n\nAlthough the name may suggest that this method is related to the family of\nfunctions that customize a touch button for actions that create them\n(`Class.ContextActionService:SetTitle()|SetTitle`,\n`Class.ContextActionService:SetImage()|SetImage` and\n`Class.ContextActionService:SetPosition()|SetPosition`), this method does\nnot affect such a button. This method merely sets a text description of an\naction, and nothing more.\n",
+      "code_samples": [
+        "contextactionservice-touch-button"
+      ],
+      "parameters": [
+        {
+          "name": "actionName",
+          "type": "string",
+          "default": null,
+          "summary": "The name of the action originally passed to BindAction.\n"
+        },
+        {
+          "name": "description",
+          "type": "string",
+          "default": null,
+          "summary": "A text description of the action, such as \"Honk the car's horn\" or\n\"Open the inventory\".\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

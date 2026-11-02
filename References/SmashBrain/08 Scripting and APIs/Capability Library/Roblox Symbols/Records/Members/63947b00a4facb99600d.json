@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/TextGenerator/properties/TextGenerator.Seed",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextGenerator.yaml",
+  "source_sha256": "2a3b33761b7b208a8c430a8f42ce539d652e609f408003d07f1661a46dca5909",
+  "member_sha256": "135cf5c4ecbc8cbd890038606167a839c9ae3a8ca8dcbada27cf644420fa44b1",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextGenerator.Seed",
+      "summary": "Sets a fixed seed for the random number generator, allowing reproducible\nresponses in cases where the same input parameters are used across\nmultiple requests.\n",
+      "description": "Sets a fixed seed for the random number generator, allowing reproducible\nresponses in cases where the same input parameters are used across\nmultiple requests. By setting the same seed value, you can obtain\nidentical results for debugging, testing, or evaluation purposes. The\nvalue of `Seed` should be an integer. Non-integral values will be\ntruncated. Default is `0`.\n",
+      "code_samples": [],
+      "type": "int",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

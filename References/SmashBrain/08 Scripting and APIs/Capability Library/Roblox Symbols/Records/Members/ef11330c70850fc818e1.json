@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/PluginGui/events/PluginGui.PluginDragMoved",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PluginGui.yaml",
+  "source_sha256": "815948b74a97079822edb1f6d386c60363a18913b6c39d8bdcbdc69e883cc9d3",
+  "member_sha256": "094a4b68be1c7cbc0835b9cc8322d6972e5f67071cdc559cacb1c5075520a054",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "PluginGui.PluginDragMoved",
+      "summary": "Fires when the user's mouse moves within a PluginGui during a drag\noperation started by `Class.Plugin:StartDrag()`.\n",
+      "description": "**PluginDragMoved** fires when the user's mouse moves within a\n`Class.PluginGui` during a drag operation started by\n`Class.Plugin:StartDrag()`.\n\nSee also:\n\n- `Class.PluginGui.PluginDragEntered`\n- `Class.PluginGui.PluginDragLeft`\n- `Class.PluginGui.PluginDragDropped`\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "dragData",
+          "type": "Dictionary",
+          "default": null,
+          "summary": "A copy of the data originally passed to `Class.Plugin:StartDrag()`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "LayerCollector"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

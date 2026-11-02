@@ -1,0 +1,56 @@
+{
+  "symbol_id": "classes/BadgeService/methods/BadgeService:GetBadgeInfoAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BadgeService.yaml",
+  "source_sha256": "33591430f4cbf91fd86f66552cf386ea8533f22183502aa4ed26a4cd1bc32f0a",
+  "member_sha256": "788c1de1df6ca58c4eecd80c83c648c824aea4d8ca1284fbed8564766a310e99",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "BadgeService:GetBadgeInfoAsync",
+      "summary": "Fetch information about a badge given its ID.\n",
+      "description": "This method fetches information about a badge given its ID and returns a\ndictionary with the following fields:\n\n<table>\n\t<thead>\n\t\t<tr>\n\t\t\t<th>Key</th>\n\t\t\t<th>Type</th>\n\t\t\t<th>Description</th>\n\t\t</tr>\n\t</thead>\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><code>Name</code></td>\n\t\t\t<td>string</td>\n\t\t\t<td>The name of the badge.</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><code>Description</code></td>\n\t\t\t<td>string</td>\n\t\t\t<td>The description of the badge.</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><code>IconImageId</code></td>\n\t\t\t<td>int64</td>\n\t\t\t<td>The asset ID of the image for the badge.</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><code>IsEnabled</code></td>\n\t\t\t<td>boolean</td>\n\t\t\t<td>Indicates whether the badge is available to be awarded.</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><code>AwardCount</code></td>\n\t\t\t<td>int64</td>\n\t\t\t<td>The total number of times the badge has been awarded.</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><code>PastDayAwardCount</code></td>\n\t\t\t<td>int64</td>\n\t\t\t<td>The number of times the badge was awarded in the past day.</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><code>Rarity</code></td>\n\t\t\t<td>number</td>\n\t\t\t<td>The rarity of the badge as a value from 0.0 (0%) to 1.0 (100%), representing the percentage of players who earned the badge in the past day.</td>\n\t\t</tr>\n\t</tbody>\n</table>\n\nThis method takes a brief moment to load the information from Roblox;\nrepeated calls will cache for a short duration.\n",
+      "code_samples": [
+        "getbadgeinfoasync"
+      ],
+      "parameters": [
+        {
+          "name": "badgeId",
+          "type": "int64",
+          "default": null,
+          "summary": "The badge ID of the badge whose information should be fetched.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Dictionary",
+          "summary": "A dictionary of information about the specified badge.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AssetManagement"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

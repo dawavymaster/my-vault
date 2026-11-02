@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/TextButton/properties/TextButton.MaxVisibleGraphemes",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextButton.yaml",
+  "source_sha256": "78a835bd47cfc8726c7152d603bec802a1ad1621b295647917c3a221a1088328",
+  "member_sha256": "77cd00b159f6c74db14c9d32418fe33e143effd193f900e97d123aa8087419da",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextButton.MaxVisibleGraphemes",
+      "summary": "The maximum number of graphemes the `Class.TextButton` can show.\n",
+      "description": "This property controls the maximum number of graphemes (or units of text)\nthat are shown on the `Class.TextButton`. It is primarily provided as an\neasy way to create a\n[typewriter effect](../../../ui/animation.md#typewriter-effect) where the\ncharacters appear one at a time.\n\nChanging the property does not change the position or size of the visible\ngraphemes; the layout will be calculated as if all graphemes are visible.\n\nSetting the property to `-1` disables the limit and shows the entirety of\nthe `Class.TextButton.Text|Text`.\n",
+      "code_samples": [],
+      "type": "int",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Text",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiButton"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

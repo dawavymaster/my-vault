@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/ImageButton/properties/ImageButton.ImageRectSize",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ImageButton.yaml",
+  "source_sha256": "a759144ea458d57ceacd82724571b2370e299c670c8123af1031b8e82e5f40c9",
+  "member_sha256": "988ef8c7f1c9b6d9d5b8103c32161c3b905b7fd82530b1d567dec3467727de8b",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ImageButton.ImageRectSize",
+      "summary": "Determines the size in pixels of the sub-area of an image to be displayed.\n",
+      "description": "This property determines the pixel size of the image area to be displayed,\nallowing for the partial display of an image in conjunction with\n`Class.ImageButton.ImageRectOffset|ImageRectOffset`. If either dimension\nis set to `0`, the entire image is displayed instead.\n",
+      "code_samples": [
+        "Image-Animation-using-Spritesheet"
+      ],
+      "type": "Vector2",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Image",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiButton"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

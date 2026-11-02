@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/MaterialService/properties/MaterialService.DiamondPlateName",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MaterialService.yaml",
+  "source_sha256": "d289690641bfa5b4bd06985f2dd3a8b9ef533bd45973b09c8b332698a43db9fe",
+  "member_sha256": "f44e4f7abe2b674294feaf9041c9bce10dc804059491aeed82d21ff1da6a28d3",
+  "source_ordinals": [
+    11
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "MaterialService.DiamondPlateName",
+      "summary": "Specify `Class.MaterialVariant` name to override built-in DiamondPlate.\n",
+      "description": "Specify `Class.MaterialVariant` name to override built-in DiamondPlate.\nThe Specified MaterialVariant must have\n`Class.MaterialVariant.BaseMaterial` set to DiamondPlate. This property is\nnot scriptable; use `Class.MaterialService:GetBaseMaterialOverride()` and\n`Class.MaterialService:SetBaseMaterialOverride()` to access it from\nscripts.\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [
+        "NotScriptable"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "RobloxEngineSecurity",
+        "write": "RobloxEngineSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Material Overrides",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Material"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

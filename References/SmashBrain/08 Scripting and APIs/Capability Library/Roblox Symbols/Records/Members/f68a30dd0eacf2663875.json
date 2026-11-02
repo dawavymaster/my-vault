@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/VehicleSeat/properties/VehicleSeat.SteerFloat",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VehicleSeat.yaml",
+  "source_sha256": "43ebe604d8a6e296a5522d144418aee2ae9722f4ed829ecb361d52691de58396",
+  "member_sha256": "fd153de78c0322183fa50240b75f3671c3d0ed38580833ffea0d5cc81e8e8aa1",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "VehicleSeat.SteerFloat",
+      "summary": "The left-to-right movement float, tied to left and right movement inputs.\n",
+      "description": "The left-to-right movement float, tied to left and right movement inputs.\nCan range between `1` (right) and `-1` (left). Will refresh back to `0`\n(straight) unless constantly set.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Control",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic",
+        "AvatarBehavior"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "BasePart"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

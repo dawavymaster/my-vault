@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/TorsionSpringConstraint/properties/TorsionSpringConstraint.CurrentAngle",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TorsionSpringConstraint.yaml",
+  "source_sha256": "b6c5f64d531e64e7452942b99afbb2be72a689cb0cb2b2434d08d9401ede55d7",
+  "member_sha256": "2774da184498933d230f693048c341d0cfe941c15d834a8bf23c2add2914aa5c",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TorsionSpringConstraint.CurrentAngle",
+      "summary": "The current angle, in degrees, of the limiting cone.\n",
+      "description": "The current angle, in degrees, of the torsion spring's limiting cone. The\nlimiting cone is formed at the position of the constraint's\n`Class.Constraint.Attachment0|Attachment0` around its secondary axis with\nan angle equal to `Class.TorsionSpringConstraint.MaxAngle|MaxAngle`.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Derived",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

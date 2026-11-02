@@ -1,0 +1,52 @@
+{
+  "symbol_id": "classes/Workspace/methods/Workspace:MakeJoints",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Workspace.yaml",
+  "source_sha256": "2b92adb3943e0ed523ad8df7289e83753da8421e71f469279cb8d0162197fc80",
+  "member_sha256": "2afb50a04760648eeebd80d0370156cab5e8269fded33745bd89ce87508df908",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Workspace:MakeJoints",
+      "summary": "Goes through all `Class.BasePart|BaseParts` given. If any part's side has\na `Enum.SurfaceType` that can make a joint it will create a joint with any\nadjacent parts.\n",
+      "description": "**Deprecated**\n\nSurfaceType based joining is deprecated, do not use MakeJoints for new\nprojects. `Class.WeldConstraint|WeldConstraints` and\n`Class.HingeConstraint|HingeConstraints` should be used instead.\n\nGoes through all `Class.BasePart|Parts` given. If any part's side has a\n`Enum.SurfaceType` that can make a joint it will create a joint with any\nadjacent parts.\n\nJoints will be created between the specified Parts and any planar touching\nsurfaces, depending on the parts' surfaces.\n\n- Smooth surfaces will not create joints\n- Glue surfaces will create a `Class.Glue` joint\n- Weld will create a `Class.Weld` joint with any surface except for\n  Unjoinable\n- Studs, Inlet, or Universal will each create a `Class.Snap` joint with\n  either of other the other two surfaces (e.g. Studs with Inlet and\n  Universal)\n- Hinge and Motor surfaces create `Class.Rotate` and `Class.RotateV` joint\n  instances\n\nUnlike `Class.Model:MakeJoints()`, this function requires an array of\nparts as a parameter. This array is given as follows:\n\n```\nlocal Workspace = game:GetService(\"Workspace\")\n\nWorkspace:MakeJoints({part1, part2, part3})\n```\n\nJoints are broken if enough force is applied to them due to an\n`Class.Explosion`, unless a `Class.ForceField` object is parented to the\n`Class.BasePart` or ancestor `Class.Model`. For this reason, they are\noften used to make simple destructible buildings and other models.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "objects",
+          "type": "Instances",
+          "default": null,
+          "summary": "An array of `Class.BasePart|parts` for whom joints are to be made.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This method is deprecated. Do not use it for new work.\n",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "WorldRoot"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

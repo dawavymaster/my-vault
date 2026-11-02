@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/TextFilterTranslatedResult/properties/TextFilterTranslatedResult.SourceText",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextFilterTranslatedResult.yaml",
+  "source_sha256": "fc429e5462baabc2b5854a046c979553531d9ebb68ff3aa33c2b8d003e0b2ffd",
+  "member_sha256": "d7010662fe9956424e78be88f7a2e9cda8c21e4128b43b43042ba845f177a80c",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextFilterTranslatedResult.SourceText",
+      "summary": "The filtered form of the original, untranslated text.\n",
+      "description": "A `Class.TextFilterResult` representing the filtered form of the original\ntext that was submitted to\n`Class.TextService:FilterAndTranslateStringAsync()`, in its\n`Class.TextFilterTranslatedResult.SourceLanguage`. Use the returned\n`Class.TextFilterResult` to obtain the correctly filtered string for each\nrecipient before displaying the untranslated text. This property is\nread-only.\n",
+      "code_samples": [],
+      "type": "TextFilterResult",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

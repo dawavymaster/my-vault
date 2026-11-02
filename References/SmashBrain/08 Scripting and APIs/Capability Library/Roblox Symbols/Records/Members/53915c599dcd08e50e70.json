@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Player/properties/Player.DevEnableMouseLock",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "f6ab042467970e76318c2a889361cae6d1ce4f45151a04edd7e444793a92d11c",
+  "source_ordinals": [
+    15
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Player.DevEnableMouseLock",
+      "summary": "Determines if the player can toggle mouse lock.\n",
+      "description": "This property determines if a player is able to toggle mouse lock by\npressing <kbd>Shift</kbd>. A player can disable the mouse lock switch in\nthe experience's settings during play. By default, this property is set to\nthe value of `Class.StarterPlayer.EnableMouseLockOption`. This can be set\nserver-side during runtime by using a `Class.Script`. It can not be set\nclient-side.\n\nWhen mouse lock is enabled, the player's cursor is locked to the center of\nthe screen. Moving the mouse will orbit the camera around the player's\n`Class.Player.Character|Character`, and the character will face the same\ndirection as the `Class.Camera`. It also offsets the camera view just over\nthe right shoulder of the player's character.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Camera",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

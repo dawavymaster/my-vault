@@ -1,0 +1,95 @@
+{
+  "utc": "2026-10-26T18:02:40.349193+00:00",
+  "definitions": [
+    {
+      "url": "https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/AnimationTrack.yaml",
+      "sha256": "ec10cd0f8e13fc44e65dc673b504744493f8047b4c422f833f143931f7e5e899",
+      "name": "AnimationTrack.Priority",
+      "description": "This property sets the priority of an `Class.AnimationTrack`. Depending on\nwhat this is set to, playing multiple animations at once will look to this\nproperty to figure out which `Class.Keyframe` poses should be played over\none another. It uses `Enum.AnimationPriority` which has 7 priority levels:\n\n1. `Enum.AnimationPriority|Action4` (highest priority)\n2. `Enum.AnimationPriority|Action3`\n3. `Enum.AnimationPriority|Action2`\n4. `Enum.AnimationPriority|Action`\n5. `Enum.AnimationPriority|Movement`\n6. `Enum.AnimationPriority|Idle`\n7. `Enum.AnimationPriority|Core` (lowest priority)\n\nProperly set animation priorities, either through the\n[Animation Editor](../../../animation/editor.md) or through this property,\nallow multiple animations to be played without them clashing. Where two\nplaying animations direct the target to move the same limb in different\nways, the `Class.AnimationTrack` with the highest priority will show. If\nboth animations have the same priority, the weights of the tracks will be\nused to combine the animations.\n",
+      "summary": "Sets the priority of an `Class.AnimationTrack`. Depending on what this is\nset to, playing multiple animations at once will look to this property to\nfigure out which `Class.Keyframe` `Class.Pose|Poses` should be played over\none another.\n",
+      "parameters": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/AnimationTrack.yaml",
+      "sha256": "ec10cd0f8e13fc44e65dc673b504744493f8047b4c422f833f143931f7e5e899",
+      "name": "AnimationTrack.WeightCurrent",
+      "description": "When weight is set in an `Class.AnimationTrack` it does not change\ninstantaneously but moves from `Class.AnimationTrack.WeightCurrent` to\n`Class.AnimationTrack.WeightTarget`. The time it takes to do this is\ndetermined by the `fadeTime` parameter given when the animation is played,\nor the weight is adjusted.\n\n`Class.AnimationTrack.WeightCurrent` can be checked against\n`Class.AnimationTrack.WeightTarget` to see if the desired weight has been\nreached. Note that these values should not be checked for equality with\nthe `==` operator, as both of these values are floats. To see if\n`Class.AnimationTrack.WeightCurrent` has reached the target weight, it is\nrecommended to see if the distance between those values is sufficiently\nsmall.\n",
+      "summary": "Read-only property that gives the current weight of the\n`Class.AnimationTrack`.\n",
+      "parameters": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/AnimationTrack.yaml",
+      "sha256": "ec10cd0f8e13fc44e65dc673b504744493f8047b4c422f833f143931f7e5e899",
+      "name": "AnimationTrack:Stop",
+      "description": "Stops the `Class.AnimationTrack`. Once called, the weight of the animation\nwill move towards zero over a length of time specified by the optional\n`fadeTime` parameter. For example, if `Stop()` is called with a `fadeTime`\nof `2`, it will take two seconds for the weight of the track to reach zero\nand its effects completely end. Please note this will be the case\nregardless of the initial weight of the animation.\n\n#### Usage Notes\n\nAfter calling `Stop()`, subsequent calls to `Stop()` and\n`Class.AnimationTrack:AdjustWeight()|AdjustWeight()` will not work as\nexpected. To adjust a track that's fading out, you must first call\n`Class.AnimationTrack:Play()|Play()` to reset the\n`Class.AnimationTrack.IsPlaying|IsPlaying` property to `true`.\n\nIt is not recommended to use a `fadeTime` of `0` in an attempt to override\nthis effect and end the animation immediately for `Class.Motor6D|Motor6Ds`\nthat have their `Class.Motor.MaxVelocity` set to zero, as this causes the\njoints to freeze in place. If it must end immediately, ensure the\n`Class.Motor.MaxVelocity` of `Class.Motor6D|Motor6Ds` in your rig are high\nenough for them to snap properly.\n",
+      "summary": "Stops the `Class.AnimationTrack`.\n",
+      "parameters": [
+        {
+          "name": "fadeTime",
+          "type": "float",
+          "default": 0.100000001,
+          "summary": "The time, in seconds, for which animation weight is to be faded out\nover.\n"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/AnimationTrack.yaml",
+      "sha256": "ec10cd0f8e13fc44e65dc673b504744493f8047b4c422f833f143931f7e5e899",
+      "name": "AnimationTrack.Ended",
+      "description": "Fires when the `Class.AnimationTrack` is completely done moving anything\nin the world, meaning the animation has finished playing, the \"fade out\"\nis finished, and the subject is in a neutral pose.\n\nYou can use this to take action when the animation track's subject is back\nin a neutral pose that's unaffected by the `Class.AnimationTrack` or to\nclean up the `Class.AnimationTrack`.\n",
+      "summary": "Fires when the `Class.AnimationTrack` is completely done moving anything\nin the world.\n",
+      "parameters": []
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/AnimationTrack.yaml",
+      "sha256": "ec10cd0f8e13fc44e65dc673b504744493f8047b4c422f833f143931f7e5e899",
+      "name": "AnimationTrack.Stopped",
+      "description": "Fires whenever the `Class.AnimationTrack` finishes playing.\n\nThis event has a number of uses. It can be used to wait until an\n`Class.AnimationTrack` has stopped before continuing (for example, if\nchaining a series of animations to play after each other). It can also be\nused to clean up any `Class.Instance|Instances` created during the\nanimation playback.\n",
+      "summary": "Fires when the `Class.AnimationTrack` finishes playing. The AnimationTrack\nmight still animate the subject while the animation \"fades out\". To catch\nwhen the AnimationTrack is completely done moving anything in the world,\nuse the `Class.AnimationTrack.Ended` event.\n",
+      "parameters": []
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/AnimationPriority.yaml",
+      "sha256": "ea8bc54634f4d85a82c88e4105650af2d26afe955185982c21e8377fecd879d7",
+      "name": "AnimationPriority",
+      "description": "When multiple `Class.AnimationTrack|AnimationTracks` are played concurrently\nby the same `Class.Animator` and affect the same animated joints, the tracks\nare evaluated in order from high to low priority, per joint, while the total\ntrack weight sum remains less than 1.0. When the track weight sum reaches or\nexceeds 1.0 for a joint, evaluation stops and no lower-priority tracks will be\nevaluated for that joint. `Class.AnimationTrack|AnimationTracks` with the same\npriority that are playing concurrently will blend proportional to their track\nweights (normalized if the sum exceeds 1).\n\nHigher priority animation will override lower priority ones per joint. The\npriority order is:\n\n1. **Action4**\n2. **Action3**\n3. **Action2**\n4. **Action**\n5. **Movement**\n6. **Idle**\n7. **Core**\n\nRoblox's default character animations, including catalog animation bundles,\nplay at **Core** priority. **Idle** through **Action4** priority are for\ndeveloper use.\n",
+      "items": [
+        {
+          "name": "Idle",
+          "value": 0,
+          "summary": "(6) - Recommended priority for character idle animations.\n"
+        },
+        {
+          "name": "Movement",
+          "value": 1,
+          "summary": "(5) - Recommended priority for walk, run, swim, climb, and other\nlocomotion animations.\n"
+        },
+        {
+          "name": "Action",
+          "value": 2,
+          "summary": "(4) - Recommended priority for character actions that must override idle\nand locomotion animations.\n"
+        },
+        {
+          "name": "Action2",
+          "value": 3,
+          "summary": "(3) - Action2 will override Action.\n"
+        },
+        {
+          "name": "Action3",
+          "value": 4,
+          "summary": "(2) - Action3 will override Action2.\n"
+        },
+        {
+          "name": "Action4",
+          "value": 5,
+          "summary": "(1) - Action4 is the highest priority available, overriding all other\npriority values.\n"
+        },
+        {
+          "name": "Core",
+          "value": 1000,
+          "summary": "(7) - Lowest priority, intended for use by Roblox default animations and\ncatalog animation bundles.\n"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/SocialService/methods/SocialService:GetUpcomingExperienceEventsAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SocialService.yaml",
+  "source_sha256": "574cd9b785d9d91e8688c0b7828cefe24475dc74083c43147d5b81b8284554a6",
+  "member_sha256": "2e0fe8990be15c472e3d6a5193e6f663585e1ddcd068863e631db9204931f884",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "SocialService:GetUpcomingExperienceEventsAsync",
+      "summary": "Returns active and upcoming experience events for the current experience.\n",
+      "description": "`GetUpcomingExperienceEventsAsync()` yields while the client requests data\nfor the current experience and then returns an array of dictionaries, each\nwith the same structure described in\n`Class.SocialService:GetExperienceEventAsync()|GetExperienceEventAsync()`.\nThe array includes only events that are currently active or have not yet\nended, excluding cancelled, moderated, or unpublished events. Results are\nsorted so the soonest start time appears first.\n\nUse this method to discover valid event IDs at runtime rather than\nhardcoding them; hardcoded IDs become stale when events end and cause RSVP\nprompts to fail until the experience is republished.\n\nIf the service indicates there are no matching events, this method returns\nan empty array. Requests may raise a `HttpError <status>` message if the\nservice returns an unexpected error code.\n",
+      "code_samples": [
+        "SocialService-GetUpcomingExperienceEventsAsync"
+      ],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "List<ExperienceEvent>",
+          "summary": "An array of dictionaries describing each active or upcoming event in\nthe current experience, ordered by soonest start time first.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Social"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

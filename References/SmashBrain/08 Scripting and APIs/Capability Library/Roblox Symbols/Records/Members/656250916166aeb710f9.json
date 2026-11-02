@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/SceneAnalysisService/methods/SceneAnalysisService:GetAudioMemoryAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SceneAnalysisService.yaml",
+  "source_sha256": "c2a115d111ca95f50b6541cd9f63f66ce690a8dd6c046157d14f017e97a26edb",
+  "member_sha256": "0d3b2d18911c0722be43877fee7530ba3f802de70b6b22c38ff2400021411e32",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "SceneAnalysisService:GetAudioMemoryAsync",
+      "summary": "",
+      "description": "Returns loaded audio asset memory, deduplicated by asset ID. Assets whose\nowners share the same parent are organized under that parent path —\nflattened when there is one child, nested when there are several. Assets\nwhose owners span different parents appear as shared entries with an\n`Owners` array.\n\n#### Root dictionary\n\n| Key        | Type   | Description                                             |\n| ---------- | ------ | ------------------------------------------------------- |\n| `Name`     | string | Always `\"AudioMemory\"`.                                 |\n| `Size`     | number | Total loaded audio memory in bytes.                     |\n| `Children` | array  | Mix of flat entries, parent groups, and shared entries. |\n\n#### Flat asset entry\n\nEmitted when a parent has exactly one audio child.\n\n| Key       | Type   | Description                                          |\n| --------- | ------ | ---------------------------------------------------- |\n| `Name`    | string | Full instance path (e.g. `\"Workspace.Map.BGMusic\"`). |\n| `Size`    | number | Asset memory in bytes.                               |\n| `AssetId` | string | The audio asset ID.                                  |\n\n#### Parent group\n\nEmitted when a parent has multiple audio children.\n\n| Key        | Type   | Description                                                        |\n| ---------- | ------ | ------------------------------------------------------------------ |\n| `Name`     | string | Parent path (e.g. `\"Workspace.Map.SFX\"`).                          |\n| `Size`     | number | Sum of child asset bytes.                                          |\n| `Children` | array  | Array of flat asset entries (each with `Name`, `Size`, `AssetId`). |\n\n#### Shared asset entry\n\nEmitted when an asset's owners are under different parents.\n\n| Key       | Type   | Description                                 |\n| --------- | ------ | ------------------------------------------- |\n| `Name`    | string | The asset ID.                               |\n| `Size`    | number | Asset memory in bytes.                      |\n| `AssetId` | string | The asset ID string (same value as `Name`). |\n| `Owners`  | array  | Array of owner entries.                     |\n\n#### Owner entry\n\n| Key         | Type   | Description                                            |\n| ----------- | ------ | ------------------------------------------------------ |\n| `Name`      | string | Full instance path (e.g. `\"Workspace.Zone1.Ambient\"`). |\n| `ClassName` | string | `\"Sound\"` or `\"AudioPlayer\"`.                          |\n\n#### Example\n\n```lua\n{\n  Name = \"AudioMemory\",\n  Size = 5242880,\n  Children = {\n    -- Single audio under unique parent (flat)\n    { Name = \"Workspace.Map.BGMusic\", Size = 2097152,\n      AssetId = \"rbxassetid://111\" },\n\n    -- Multiple audio under same parent (grouped)\n    { Name = \"Workspace.Map.SFX\", Size = 1048576, Children = {\n        { Name = \"Workspace.Map.SFX.Explosion\", Size = 524288, AssetId = \"rbxassetid://222\" },\n        { Name = \"Workspace.Map.SFX.Gunshot\",   Size = 524288, AssetId = \"rbxassetid://333\" },\n    }},\n\n    -- Shared asset (owners in different locations)\n    { Name = \"rbxassetid://444\", Size = 2097152, AssetId = \"rbxassetid://444\",\n      Owners = {\n        { Name = \"Workspace.Zone1.Ambient\", ClassName = \"Sound\" },\n        { Name = \"Workspace.Zone2.Ambient\", ClassName = \"Sound\" },\n    }},\n  }\n}\n```\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "AudioMemoryResult",
+          "summary": "A dictionary tree of loaded audio asset memory, deduplicated by asset\nID.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

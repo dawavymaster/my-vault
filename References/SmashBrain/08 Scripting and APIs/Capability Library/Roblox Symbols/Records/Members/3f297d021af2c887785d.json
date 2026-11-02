@@ -1,0 +1,55 @@
+{
+  "symbol_id": "classes/UIDragDetector/methods/UIDragDetector:AddConstraintFunction",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UIDragDetector.yaml",
+  "source_sha256": "63e9ff0dff42c110460a744693e3a765a2956315b8516c0a27a701b90ea8ffa1",
+  "member_sha256": "a27c128c80619c7ad72a17a670202acf411e41391fc0806b514d1ac4971c3caf",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "UIDragDetector:AddConstraintFunction",
+      "summary": "Adds a function to modify or constrain proposed motion.\n",
+      "description": "Adds a function to modify or constrain proposed motion. The function takes\nan input `Datatype.UDim2` (position) and float (rotation) of **proposed**\nmotion and returns a `Datatype.UDim2` and float of **modified** or\nunmodified motion. You can add multiple functions which will be called in\norder by `priority`, passing the results along in a chain.\n\nThe input is expressed in the space defined by the\n`Class.UIDragDetector.DragSpace|DragSpace` property, either as a delta or\nthe final desired position/rotation based on the\n`Class.UIDragDetector.DragRelativity|DragRelativity` property. The output\nshould be expressed in the same space and relativity, unless overridden by\nreturning a specified `Enum.UIDragDetectorDragRelativity` and\n`Enum.UIDragDetectorDragSpace` as the third and fourth return values.\n\nTo remove an added constraint function, call\n`Datatype.RBXScriptConnection:Disconnect()|Disconnect()` on the returned\nconnection object.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "priority",
+          "type": "int",
+          "default": null,
+          "summary": "The order of priority for functions added via this method. Higher\nvalues take precedence over lower values.\n"
+        },
+        {
+          "name": "function",
+          "type": "Function",
+          "default": null,
+          "summary": "Function for modifying or constraining proposed motion. This function\ntakes in input `Datatype.UDim2` and float of **proposed** motion and\nreturns a `Datatype.UDim2` and float of **modified** or unmodified\nmotion. It can optionally return an\n`Enum.UIDragDetectorDragRelativity` and `Enum.UIDragDetectorDragSpace`\nas the third and fourth return values as output overrides.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "RBXScriptConnection",
+          "summary": "Use this connection object to remove the constraint function.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "UIComponent"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

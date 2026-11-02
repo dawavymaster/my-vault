@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "purpose": "Original empty review form for a bounded genre or completion decision; not an evaluation result.",
+  "task": {
+    "id": null,
+    "player_facing_promise": null,
+    "one_decision_to_resolve": null,
+    "genre_and_mode": null,
+    "artifact_revision": null,
+    "current_rule_sources": [],
+    "accepted_features_to_preserve": [],
+    "out_of_scope_changes": []
+  },
+  "evidence": [],
+  "evidence_row_shape": {
+    "id": null,
+    "source_or_local_path": null,
+    "revision_or_hash": null,
+    "actual_inspection_mode": null,
+    "actual_scope": null,
+    "supports": [],
+    "does_not_support": [],
+    "source_type": null
+  },
+  "observations": [],
+  "observation_row_shape": {
+    "claim": null,
+    "evidence_ids": [],
+    "is_direct_observation": null,
+    "is_hypothesis": null,
+    "competing_explanations": [],
+    "missing_discriminating_evidence": []
+  },
+  "decision_contract": {
+    "available_actions": [],
+    "unavailable_or_unknown_actions": [],
+    "affected_other_participants": [],
+    "entry_and_exit_boundaries": [],
+    "configuration_and_continuation_assumptions": [],
+    "persistence_evidence": null,
+    "voluntary_continuation_or_departure": null
+  },
+  "review": {
+    "reference_fidelity": "not_evaluated",
+    "motion_continuity": "not_evaluated",
+    "player_comprehension": "not_evaluated",
+    "rule_correctness": "not_evaluated",
+    "delivery_and_cost": "not_evaluated",
+    "first_established_failure": null,
+    "unresolved_questions": [],
+    "smallest_supported_revision": null,
+    "gates_to_repeat_after_revision": [],
+    "next_evidence_request": null
+  },
+  "reporting_limits": [
+    "Empty fields mean unknown; they do not establish a pass or a defect.",
+    "Downloaded, read, sampled, continuously viewed, heard and runtime-tested are different inspection modes.",
+    "A proposed experiment is not an executed experiment.",
+    "A configuration screenshot does not verify defaults or implementation probabilities.",
+    "A source describes its own game and time; adaptation to another genre needs a separate argument.",
+    "Do not infer learning, enjoyment or retention from a single completion or session-length metric.",
+    "Do not change approved mechanics to make a paper fixture pass.",
+    "Record actual usage only when available and compare equivalent acceptance obligations."
+  ]
+}

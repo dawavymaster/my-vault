@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/CylinderHandleAdornment/properties/CylinderHandleAdornment.InnerRadius",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/CylinderHandleAdornment.yaml",
+  "source_sha256": "c7611ab768a10342660b7f7a00d5807d9d5724c0662cfa62f476b2e99adba5b7",
+  "member_sha256": "43300380a167994ec2a5f2c6813e1e27e1ef77247bf6f152859c436c33f54e1a",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "CylinderHandleAdornment.InnerRadius",
+      "summary": "Inner radius with which to render a hollow cylinder.\n",
+      "description": "The inner radius with which to render a hollow cylinder, in studs. For\nexample, if `Class.CylinderHandleAdornment.Radius|Radius` is `2` and\n`InnerRadius` is `1`, the adornment will be a hollow cylinder with a \"wall\nthickness\" of 1 stud. This property can be combined with\n`Class.CylinderHandleAdornment.Angle|Angle` to render a sector of a hollow\ncylinder.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic",
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "HandleAdornment"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/AccessoryDescription/properties/AccessoryDescription.IsLayered",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AccessoryDescription.yaml",
+  "source_sha256": "caae73baf2c795e8ce6d0a0418efbe78ef097e1cab639051c7e4678907c776c7",
+  "member_sha256": "3183a80f52cb37fa486e2180d827e4b79629117a7cc2491d7b15edd56d875266",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AccessoryDescription.IsLayered",
+      "summary": "Whether the `Class.Accessory` is layered or rigid.\n",
+      "description": "Whether the `Class.Accessory` is layered or rigid. This is intended to be\nread-only. It will be corrected after calling\n`Class.Humanoid:ApplyDescriptionAsync()` if this property doesn't match\nthe actual `Class.Accessory` contents.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

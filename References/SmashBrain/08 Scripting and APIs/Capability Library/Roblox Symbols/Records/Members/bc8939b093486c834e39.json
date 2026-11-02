@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/NetworkSettings/properties/NetworkSettings.IncomingReplicationLag",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/NetworkSettings.yaml",
+  "source_sha256": "41a5b876eb98a89b43d731cc23215440b0a7669bf5a89fcfde008e14e593291f",
+  "member_sha256": "7085b94b997758e2c2b41b3562d62cfae626bd1b5e89adfeaf1df6cc060b518d",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "NetworkSettings.IncomingReplicationLag",
+      "summary": "Simulates additional network latency in the network receiving path.\n",
+      "description": "This property instructs the engine to simulate additional replication lag\nby delaying all incoming messages. Units are seconds.\n",
+      "code_samples": [],
+      "type": "double",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Diagnostics",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Network"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

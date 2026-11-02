@@ -19,9 +19,9 @@ tags:
 ## Notes
 - [[Declarative UI - React-Lua and Fusion|Fusion]]: Declarative reactive UI: state objects (`Value`, `Computed`, `ForPairs`) drive Instances.
 - [[UI-Labs]] *(new)*: Studio plugin for storybooks: render UI components in isolation with controls.
-- [[ViewportFrame|ViewportFrames]]: Renders 3D objects inside 2D UI via its own `CurrentCamera`.
-- [[CanvasGroup|CanvasGroup]]: Composites descendants to one texture → `GroupTransparency`, `GroupColor3` apply to the whole tree.
-- [[TweenService|TweenService]]: `TweenService:Create(inst, TweenInfo.new(t, style, dir), goals):Play()`.
+- [[References/LihFolk/57 API and Concept Atlas/ViewportFrame|ViewportFrames]]: Renders 3D objects inside 2D UI via its own `CurrentCamera`.
+- [[References/LihFolk/57 API and Concept Atlas/CanvasGroup|CanvasGroup]]: Composites descendants to one texture → `GroupTransparency`, `GroupColor3` apply to the whole tree.
+- [[References/LihFolk/57 API and Concept Atlas/TweenService|TweenService]]: `TweenService:Create(inst, TweenInfo.new(t, style, dir), goals):Play()`.
 - [[Layout - Scale Offset and Constraints|UI Scaling and Layout]]: Prefer Scale over Offset; lock shapes with `UIAspectRatioConstraint`.
 
 ## Adjacent Hubs

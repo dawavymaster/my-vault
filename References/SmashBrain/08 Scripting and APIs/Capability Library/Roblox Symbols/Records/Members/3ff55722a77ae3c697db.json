@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Model/properties/Model.PrimaryPart",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Model.yaml",
+  "source_sha256": "6ea8ce0636606aae5a5e8f11f0f746d5d2f9e5fce3c932fce63469f8ce601dee",
+  "member_sha256": "b34353aa927c7d2e762cf2fc6e033646eae2669ffb0e33555205d9926df33948",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Model.PrimaryPart",
+      "summary": "The primary part of the `Class.Model`, or `nil` if not explicitly set.\n",
+      "description": "Points to the primary part of the `Class.Model`. The primary part is the\n`Class.BasePart` that acts as the physical reference for the pivot of the\nmodel. That is, when parts within the model are moved due to physical\nsimulation or other means, the pivot will move in sync with the primary\npart.\n\nNote that `Class.Model|Models` do not have `PrimaryPart` set by default.\nIf you are creating a model that needs to be acted upon by physics, you\nshould manually set this property in Studio or within a script. If the\nprimary part is **not** set, the pivot will remain at the same location in\nworld space, even if parts within the model are moved.\n\nAlso note that when setting this property, it must be a `Class.BasePart`\nthat is a descendant of the model. If you try to set\n`Class.Model.PrimaryPart` to a `Class.BasePart` that is **not** a\ndescendant of the model, it will be set to that part but reset to `nil`\nduring the next simulation step &mdash; this is legacy behavior to support\nscripts which assume they can temporarily set the primary part to a\n`Class.BasePart` which isn't a descendant of the model.\n\nThe general rule for models is that:\n\n- Models whose parts are joined together via physical joints such as\n  `Class.WeldConstraint|WeldConstraints` or `Class.Motor6D|Motor6Ds`\n  should have a primary part assigned. For example, Roblox character\n  models have their `Class.Model.PrimaryPart` set to the\n  **HumanoidRootPart** by default.\n- Static (usually `Class.BasePart.Anchored|Anchored`) models which stay in\n  one place unless a script explicitly moves them don't require a\n  `Class.Model.PrimaryPart` and tend not to benefit from having one set.\n",
+      "code_samples": [
+        "throwing-dice"
+      ],
+      "type": "BasePart",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Pivot",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

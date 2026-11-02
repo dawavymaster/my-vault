@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/Stats/properties/Stats.UI2DDrawcallCount",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Stats.yaml",
+  "source_sha256": "8a22b1eec1f9859a7ed1bca1216c63ba001e2bdf2d7f01c64c71a4f77176a156",
+  "member_sha256": "ee0534ed92ebe51940386add9cfc932f1b333f4650125cd17f5315772462a56e",
+  "source_ordinals": [
+    20
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Stats.UI2DDrawcallCount",
+      "summary": "A measurement of the number of 2D draw calls made for UI elements in the\ngame's current scene.\n",
+      "description": "This property is a measurement of the number of 2D draw calls made for UI\nelements in the game's current scene. A high count can mean there are a\nlot of 2D UI elements being used.\n",
+      "code_samples": [],
+      "type": "int",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,58 @@
+{
+  "scope": "synthetic standard-library rigid-transform and pinhole math only",
+  "runtime_tested": false,
+  "world_position": [
+    9.0,
+    5.0,
+    -2.0
+  ],
+  "expected_world_position": [
+    9.0,
+    5.0,
+    -2.0
+  ],
+  "reparent_position_error": 0.0,
+  "projected_source": {
+    "u": 0.580333325379244,
+    "v": 0.42859259966289426,
+    "depth": 10.0
+  },
+  "projected_destination": {
+    "u": 0.580333325379244,
+    "v": 0.42859259966289426,
+    "depth": 5.0
+  },
+  "normalized_image_error": 0.0,
+  "negative_controls": {
+    "wrong_conjugation_orientation_roundtrip_error": 0.0,
+    "wrong_conjugation_image_error": 7.248296317544282,
+    "frozen_parent_samples": [
+      {
+        "frame": 0,
+        "normalized_image_error": 0.0
+      },
+      {
+        "frame": 15,
+        "normalized_image_error": 0.10041665672405492
+      },
+      {
+        "frame": 30,
+        "normalized_image_error": 0.20083331344810984
+      }
+    ],
+    "two_turn_rotation_error_against_static_identity": {
+      "0.0": 0.0,
+      "0.25": 2.0,
+      "0.5": 2.4492935982947064e-16,
+      "0.75": 2.0,
+      "1.0": 4.898587196589413e-16
+    }
+  },
+  "limits": [
+    "No installed Eclipse/Forge/Blender/Studio execution.",
+    "No lens shift, distortion, non-square pixels, occlusion, clipping or skinning simulation.",
+    "World-basis conversion retains camera-local convention; it is not universal conjugation.",
+    "A round-trip alone can pass a mutually consistent wrong conversion; use asymmetric projected landmarks.",
+    "Winding counterexample critiques sparse sampling, not the actual companion algorithm."
+  ]
+}

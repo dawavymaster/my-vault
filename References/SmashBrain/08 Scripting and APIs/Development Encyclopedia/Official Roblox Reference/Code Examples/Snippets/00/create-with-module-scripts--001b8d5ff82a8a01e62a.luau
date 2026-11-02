@@ -1,0 +1,4 @@
+   local TreasureManager = {}
+
+   return TreasureManager
+   

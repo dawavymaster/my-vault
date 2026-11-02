@@ -1,0 +1,52 @@
+{
+  "symbol_id": "classes/Workspace/methods/Workspace:UnjoinFromOutsiders",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Workspace.yaml",
+  "source_sha256": "2b92adb3943e0ed523ad8df7289e83753da8421e71f469279cb8d0162197fc80",
+  "member_sha256": "28ffcbf8e69e2379d728783b3c999410d08bc99248331a81a4ec943807ac1722",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Workspace:UnjoinFromOutsiders",
+      "summary": "Breaks all joints between the specified `Class.BasePart|BaseParts` and\nother `Class.BasePart|BaseParts`.\n",
+      "description": "Breaks all joints between the specified `Class.BasePart|BaseParts` and\nother `Class.BasePart|BaseParts`.\n\nThis function requires an array of `Class.BasePart|BaseParts`. Note,\njoints will not be broken between these `Class.BasePart|BaseParts` (each\nother), only between these `Class.BasePart|BaseParts` and other\n`Class.BasePart|BaseParts` not in the array.\n\nThis function is used by the Roblox Studio **Move** tool when the user\nstarts moving a selection. In conjunction with\n`Class.Plugin:GetJoinMode()` and `Class.Workspace:JoinToOutsiders()` it\ncan be used to retain join functionality when developing custom Studio\nbuild tools. See the snippets below for an example.\n\n```\nlocal Workspace = game:GetService(\"Workspace\")\n\n-- Finished moving a selection; make joints\nlocal function finishedMovingParts(parts)\n\tlocal joinMode = Plugin:GetJoinMode()\n\tWorkspace:JoinToOutsiders(parts, joinMode)\nend\n```\n\n```\nlocal Workspace = game:GetService(\"Workspace\")\n\n-- Started moving a selection; break joints\nlocal function startMovingParts(parts)\n\tWorkspace:UnjoinFromOutsiders(parts)\nend\n```\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "objects",
+          "type": "Instances",
+          "default": null,
+          "summary": "An array of `Class.BasePart|BaseParts` for whom joints are to be\nbroken.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Physics"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "WorldRoot"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

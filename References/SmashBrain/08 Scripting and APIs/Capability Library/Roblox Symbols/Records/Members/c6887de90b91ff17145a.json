@@ -1,0 +1,54 @@
+{
+  "symbol_id": "classes/InsertService/methods/InsertService:GetLatestAssetVersionAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/InsertService.yaml",
+  "source_sha256": "4ca7ae2837769a8331a1f46bd9139470775fab88705a57c258e9c2fcdb1ded29",
+  "member_sha256": "0c8167cc112aa0c14c751036e6aac6dd6e303bb4db5a3e141731a69bb309f09f",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "InsertService:GetLatestAssetVersionAsync",
+      "summary": "Returns the latest AssetVersionId of an asset for assets created by the\nplace creator. Can be used in combination with\n`Class.InsertService:LoadAssetVersion()` to load the latest version of a\nmodel, even if it gets updated while the game is running.\n",
+      "description": "Returns the latest AssetVersionId of an asset for assets created by the\nplace creator. Can be used in combination with\n`Class.InsertService:LoadAssetVersion()` to load the latest version of a\nmodel, even if it gets updated while the game is running.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "assetId",
+          "type": "int64",
+          "default": null,
+          "summary": "The ID of the asset to retrieve the latest version for.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "int64",
+          "summary": "The latest asset version ID for the specified asset.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AssetRead"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

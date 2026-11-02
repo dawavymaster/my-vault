@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/BaseScript/properties/BaseScript.RunContext",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BaseScript.yaml",
+  "source_sha256": "a719d42e0a848de8a7766aef52d1de3e1929abe10c96e87b822c06915e7af59a",
+  "member_sha256": "1571f1126463bf4b1039463920f9cd3d8ff001d94bb2a231237fc08c160a32e4",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BaseScript.RunContext",
+      "summary": "Determines the context under which the script runs.\n",
+      "description": "Determines the context under which the script runs. Only available for\n`Class.Script|Scripts`, not `Class.LocalScript|LocalScripts`.\n\nWhen set to `Legacy`, `Class.Script|Scripts` only run when parented to\ncertain containers. See\n[Script types and locations](/scripting/locations.md).\n\nIf `RunContext` is assigned while the script is running, the engine drops\nits references to that thread, and a fresh run of the script is started\nunder the new context (if possible). A thread that is actively executing\ncontinues to run until it next yields or returns.\n",
+      "code_samples": [],
+      "type": "RunContext",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "LuaSourceContainer"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

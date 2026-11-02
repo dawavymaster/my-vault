@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/StudioScreenshotCapture/properties/StudioScreenshotCapture.UICaptureMode",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/StudioScreenshotCapture.yaml",
+  "source_sha256": "51c9bc7e6aea671f170c0a1be58a67d788267d2d9c668d5e0f99d3e7661c47da",
+  "member_sha256": "ccdd0ac3ceecc4b8e0a623eba61d65c722c85e3d7078d786688070a97dc39072",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "StudioScreenshotCapture.UICaptureMode",
+      "summary": "Indicates which user-interface layers were included in the capture.\n",
+      "description": "The `Enum.UICaptureMode` that determines which user interface is\ncomposited into the captured image. Defaults to `Enum.UICaptureMode.All`,\nmeaning all UI is included, and reflects the `UICaptureMode` requested\nwhen the capture was created. This property is read-only.\n",
+      "code_samples": [],
+      "type": "UICaptureMode",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "PluginSecurity",
+        "write": "PluginSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,29 @@
+{
+  "symbol_id": "datatypes/RaycastParams/properties/RaycastParams.SizeGradient",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/RaycastParams.yaml",
+  "source_sha256": "a4a683b8851e167877972d29ffcc1a662d0175ed2bad3edbc87efd82261a18a0",
+  "member_sha256": "9e612886cb26b320f6eca0fa31dde2662962108bcccc7910d9d176d5323d5cde",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "RaycastParams.SizeGradient",
+      "type": "number",
+      "summary": "Scales the cast shape over the length of the cast, tapering the swept\nvolume.\n",
+      "description": "Scales the cast shape over the length of the cast. Must be finite and\ngreater than or equal to `-1`. Defaults to `0`, which casts the shape at a\nconstant size.\n\nThe shape starts at its original size and is scaled by `1 + SizeGradient`\nby the end of the cast, interpolating in between. A `SizeGradient` of\n`0.5` finishes the cast 50% larger, `-0.5` finishes it at half size, and\n`-1` shrinks it away entirely.\n\n`SizeGradient` scales the shape's own size, not\n`Datatype.RaycastParams.Margin|Margin`, so a cast with both keeps its\nmargin at a constant width along the way. `Class.WorldRoot:Spherecast()`\nis the exception: radius and margin are one and the same for a sphere, so\nboth scale together.\n",
+      "default": null,
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

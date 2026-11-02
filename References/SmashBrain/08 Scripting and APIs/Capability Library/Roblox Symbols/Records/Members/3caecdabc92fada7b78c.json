@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Trail/properties/Trail.MinLength",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Trail.yaml",
+  "source_sha256": "ab793ac5eec5ddb20b1a08e4cdbd599e1a7d30146794c3064d2a37542ef161d9",
+  "member_sha256": "54c1e7125c39ae94a2c9149c36903f6f1116f2ab767e458f3f51ecea7f92d44e",
+  "source_ordinals": [
+    11
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Trail.MinLength",
+      "summary": "Sets the minimum length of the trail.\n",
+      "description": "This property determines the minimum length of the trail, in studs. If\nneither of the trail's attachments have moved at least this value, no new\nsegments will be created and the endpoints of the current segment will be\nmoved to the current position of the attachments.\n\nNote that changing this property will only affect **new** segments that\nare drawn; any old segments that have already been drawn will maintain\ntheir current length.\n\nThis property can be used alongside the `Class.Trail.MaxLength|MaxLength`\nproperty which determines the maximum trail length before its oldest\nsegments are erased.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Emission",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

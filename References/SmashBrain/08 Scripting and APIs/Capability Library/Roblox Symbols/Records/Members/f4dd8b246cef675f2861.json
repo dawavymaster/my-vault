@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/GuiObject/properties/GuiObject.ZIndex",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GuiObject.yaml",
+  "source_sha256": "bb493687dabcb35792764c2fc47b825ef0920c9bcf45717fb6e25ff2028d4075",
+  "member_sha256": "3af116d80db5c22dae3f3f5bc4643f91e448a31d7362ab4f67d22519b35c1a40",
+  "source_ordinals": [
+    29
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "GuiObject.ZIndex",
+      "summary": "Determines the order in which a `Class.GuiObject` renders relative to\nothers.\n",
+      "description": "This property determines the order in which a `Class.GuiObject` renders\nrelative to others.\n\nBy default, `Class.GuiObject|GuiObjects` render in ascending priority\norder where those with lower `Class.GuiObject.ZIndex|ZIndex` values are\nrendered under those with higher values. You can change the render order\nwithin a `Class.ScreenGui`, `Class.SurfaceGui`, or `Class.BillboardGui` by\nchanging the value of its\n`Class.LayerCollector.ZIndexBehavior|ZIndexBehavior`.\n\nIf you are unsure if you'll need to add an element between two existing\nelements in the future, it's a good practice to use multiples of `100`\n(`0`, `100`, `200`, etc.). This ensures a large gap of render order values\nwhich you can use for elements layered in-between other elements.\n\nSee also `Class.GuiObject.LayoutOrder|LayoutOrder` which controls the\n**sorting** order of a `Class.GuiObject` when used with a layout structure\nsuch as `Class.UIListLayout` or `Class.UIGridLayout`.\n",
+      "code_samples": [],
+      "type": "int",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiBase2d"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/VRService/events/VRService.TouchpadModeChanged",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VRService.yaml",
+  "source_sha256": "07629e92ba587e91f84d7d6aa6852bbd6077dc7d819c42ed5fd30ea1c396e948",
+  "member_sha256": "e787a9d691dee631babab7f3f9aa681d5ed4db277002ef0e26a0a86f642e33d0",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "VRService.TouchpadModeChanged",
+      "summary": "Fires if the `Enum.VRTouchpadMode` of a `Enum.VRTouchpad` is changed.\n",
+      "description": "This event fires if the `Enum.VRTouchpadMode` of a `Enum.VRTouchpad` is\nchanged. You can use this event to track the states of VR touchpads\nconnected via the user's client.\n\nThis event can be used alongside `Class.UserInputService` service events\nand methods.\n\nSince this event fires locally, it can only be used in a\n`Class.LocalScript`.\n",
+      "code_samples": [
+        "VRService-TouchpadModeChanged"
+      ],
+      "parameters": [
+        {
+          "name": "pad",
+          "type": "VRTouchpad",
+          "default": null,
+          "summary": "The touchpad that changed mode.\n"
+        },
+        {
+          "name": "mode",
+          "type": "VRTouchpadMode",
+          "default": null,
+          "summary": "The new mode.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

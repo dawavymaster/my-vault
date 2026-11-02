@@ -1,0 +1,64 @@
+{
+  "symbol_id": "libraries/table/functions/table.move",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/libraries/table.yaml",
+  "source_sha256": "bee24fdfe2789c10c9eda1c551ac4c75b2b9609d8e157a01f483660454c1b22a",
+  "member_sha256": "766665bdfe2f7217a38d44648308d5a8cd4ba2dc74795b6c49e3db8926565169",
+  "source_ordinals": [
+    13
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "table.move",
+      "summary": "Copies the specified range of elements from one table to another.\n",
+      "description": "Copies elements in table `src` from `src[a]` up to `src[b]` into table\n`dst` starting at index `t`. Equivalent to the assignment statement\n`dst[t], ..., dst[t + (b - a)] = src[a], ..., src[b]`.\n\nThe default for `dst` is `src`. The destination range may overlap with the\nsource range. Returns `dst` for convenience.\n\n```lua\nlocal sourceTable = {4, 5} -- Table of data to copy from\nlocal destTable = {1, 2, 3} -- Table to add copied data to\n\ntable.move(\n\tsourceTable, -- Source table\n\t1, -- Index to start from in source table\n\t#sourceTable, -- Index up to (and including) from source table\n\t#destTable + 1, -- Index within destination table to move data into\n\tdestTable -- Destination table\n)\nprint(destTable) --> {1, 2, 3, 4, 5}\n```\n",
+      "parameters": [
+        {
+          "name": "src",
+          "type": "table",
+          "default": null,
+          "summary": "Source table.\n"
+        },
+        {
+          "name": "a",
+          "type": "number",
+          "default": null,
+          "summary": "Start copying at `src[a]`.\n"
+        },
+        {
+          "name": "b",
+          "type": "number",
+          "default": null,
+          "summary": "Copy up to and including `src[b]`.\n"
+        },
+        {
+          "name": "t",
+          "type": "number",
+          "default": null,
+          "summary": "Copy into `dst[t], ...`.\n"
+        },
+        {
+          "name": "dst",
+          "type": "table",
+          "default": "src",
+          "summary": "Destination table.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "table",
+          "summary": "`dst` for convenience.\n"
+        }
+      ],
+      "tags": [],
+      "code_samples": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "library",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

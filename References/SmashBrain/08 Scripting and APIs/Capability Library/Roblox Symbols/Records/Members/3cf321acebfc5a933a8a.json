@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/AirController/properties/AirController.MaintainLinearMomentum",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AirController.yaml",
+  "source_sha256": "05f6807e6928df29255c0e1bf52ddde9872f4e13a172e5cb6378eda61c3d116a",
+  "member_sha256": "946f1ca3b672461983e2f425bb2f8dee3d3eff79eeee1a7e038fe42839d5dc3a",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AirController.MaintainLinearMomentum",
+      "summary": "Determines whether linear momentum is preserved when input has stopped.\n",
+      "description": "Determines whether linear momentum is preserved when input has stopped. If\nfalse, the character will apply\n`Class.AirController.MoveMaxForce|MoveMaxForce` to bring the linear\nvelocity towards 0 when there is no input.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Movement",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "ControllerBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/ProceduralModel/methods/ProceduralModel:ForceGeneration",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ProceduralModel.yaml",
+  "source_sha256": "6adc3c89e3e483c92b269c57144e8e6afd6924f349671d1e892bcd405b7233f1",
+  "member_sha256": "0a3e197679fce028c3772f7ee1bdf81b7dca8521041ce73773a38ba05e7ca9f9",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ProceduralModel:ForceGeneration",
+      "summary": "Immediately runs any pending generation instead of waiting for the\nscheduled regeneration.\n",
+      "description": "Generation is normally scheduled soon after a parameter changes so work\ncan be deferred for performance. `ForceGeneration()` instead runs any\npending generation synchronously and returns whether the\n`Class.ProceduralModel` is up to date.\n\nIf nothing is pending, returns `true` without regenerating. Otherwise runs\nthe generator to completion under a hard timeout, then returns `true` only\nif the model is no longer waiting to regenerate and produced no\n`Class.ProceduralModel.GenerationError|GenerationError`. On failure or\ntimeout, returns `false` and re-queues normal scheduled generation. Unlike\nscheduled generation, a forced generation doesn't yield to preserve the\nframe budget, so `parameters:Pause()` inside the generator returns without\npausing.\n\nThrows if called from within a generator's `OnGenerate` function.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": "Whether the `ProceduralModel` is up to date after the call: `true` if\ngeneration completed successfully or nothing needed to be regenerated,\n`false` otherwise.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Model"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

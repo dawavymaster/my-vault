@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/Humanoid/events/Humanoid.Jumping",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "f3ccb53a2733861408872281a36b8c82ae24b38bc965a0fd4bf0cb06a3d0a316",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Humanoid.Jumping",
+      "summary": "Fires when the `Class.Humanoid` enters and leaves the `Jumping`\n`Enum.HumanoidStateType`.\n",
+      "description": "This event fires when the `Class.Humanoid` enters and leaves the `Jumping`\n`Enum.HumanoidStateType`.\n\nWhen a `Class.Humanoid` jumps, this event fires with an `active` parameter\nof `true` before shortly afterwards firing again with an `active`\nparameter of `false`. This second firing does not correspond with a\n`Class.Humanoid` landing; for that, listen for the `Landed`\n`Enum.HumanoidStateType` using `Class.Humanoid.StateChanged`.\n\nYou can disable jumping using the `Class.Humanoid:SetStateEnabled()`\nfunction.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "active",
+          "type": "boolean",
+          "default": null,
+          "summary": "Whether the `Class.Humanoid` is entering or leaving the `Jumping`\n`Enum.HumanoidStateType`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "AvatarBehavior"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

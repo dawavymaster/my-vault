@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/ParticleEmitter/properties/ParticleEmitter.VelocitySpread",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ParticleEmitter.yaml",
+  "source_sha256": "d4c41ec398774118b8cf309ada64f4bf3b86525b03ec67edc577d205439ffefc",
+  "member_sha256": "8bade2ad0c3cb7f28d9e2e3468b040ed2b35fa639efead95966784eac296947c",
+  "source_ordinals": [
+    36
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ParticleEmitter.VelocitySpread",
+      "summary": "Determines how offset a particle can be fired from the local emitter\ndirection of its parent.\n",
+      "description": "This property determines how offset a particle can be fired from the local\nemitter direction of its parent. When a particle is created its offset is\npicked randomly between 0 and VelocitySpread. This value is measured in\ndegrees.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [
+        "NotReplicated",
+        "Deprecated"
+      ],
+      "deprecation_message": "This property has been superseded by `Class.ParticleEmitter.SpreadAngle`\nwhich should be used in all new work.\n",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Emission",
+      "serialization": {
+        "can_load": true,
+        "can_save": false
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

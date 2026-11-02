@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/AvatarEditorService/methods/AvatarEditorService:GetInventoryAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AvatarEditorService.yaml",
+  "source_sha256": "16c9a7d3db295aee1822953bee2d5d516a2cb42e7c6e65e697c0fdbd72913064",
+  "member_sha256": "cf9d64513c47edbc58a2ce257675c4bb831a4ae27bc5a2799d702fb4072acc52",
+  "source_ordinals": [
+    14
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AvatarEditorService:GetInventoryAsync",
+      "summary": "Returns an `Class.InventoryPages` object with information about owned\nitems in the users inventory with the given AvatarAssetTypes.\n",
+      "description": "Returns an `Class.InventoryPages` object with information about owned\nitems in the users inventory with the given\n`Enum.AvatarAssetType|AvatarAssetTypes`.\n\nThe returned table includes the following fields:\n\n```lua\n[\n    {\n      \"AssetId\": 0,\n      \"AssetType\": \"string\",\n      \"Created\": \"string\",\n      \"Name\": \"string\",\n      \"CreatedTime\": DateTime,\n      \"ExpirationTime\": DateTime,\n    }\n]\n```\n\n<table>\n  <thead>\n    <tr>\n      <th>Field</th>\n      <th>Type</th>\n      <th>Description</th>\n    </tr>\n  </thead>\n  <tbody>\n  <tr>\n    <td><code>AssetId</code></td>\n    <td>number</td>\n    <td>The asset ID.</td>\n  </tr>\n  <tr>\n    <td><code>AssetType</code></td>\n    <td>string</td>\n    <td>The asset type as a string.</td>\n  </tr>\n  <tr>\n    <td><code>Created</code></td>\n    <td>string</td>\n    <td>ISO 8601 timestamp of when the item was acquired.</td>\n  </tr>\n  <tr>\n    <td><code>Name</code></td>\n    <td>string</td>\n    <td>The display name of the item.</td>\n  </tr>\n  <tr>\n    <td><code>CreatedTime</code></td>\n    <td>DateTime</td>\n    <td>When the item was acquired, as a <code>Datatype.DateTime</code> value.</td>\n  </tr>\n  <tr>\n    <td><code>ExpirationTime</code></td>\n    <td>DateTime</td>\n    <td>Optional. The absolute time when the item's timed ownership expires. Only present for items acquired via a timed option. Absent for permanently owned items.</td>\n  </tr>\n  </tbody>\n</table>\n",
+      "code_samples": [
+        "AvatarEditorService-GetInventoryAsync-TimedOptions"
+      ],
+      "parameters": [
+        {
+          "name": "assetTypes",
+          "type": "Array",
+          "default": null,
+          "summary": "The `Enum.AvatarAssetType` that can will be checked for in the\nplayer's inventory.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "InventoryPages",
+          "summary": "An `Class.InventoryPages` object containing information about owned\nitems matching the given asset types.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Players",
+        "AssetRead"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

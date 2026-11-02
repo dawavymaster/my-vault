@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/AudioAnalyzer/methods/AudioAnalyzer:GetConnectedWires",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioAnalyzer.yaml",
+  "source_sha256": "4caeadb809a5a83dd5a54d8860378521d5fcdf8d2822f71854a3e9a774aa9915",
+  "member_sha256": "d0f770964ca5e39e2ad003e49c16e7151f525deca0b226710b1acbed9625810d",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AudioAnalyzer:GetConnectedWires",
+      "summary": "Returns an array of `Class.Wire|Wires` that are connected to the specified\npin.\n",
+      "description": "Returns an array of `Class.Wire|Wires` that are connected to the specified\npin. `Class.AudioAnalyzer` has one \"Input\" pin.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "pin",
+          "type": "string",
+          "default": null,
+          "summary": "An input or output pin on this instance\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "List<Wire>",
+          "summary": "An array of `Class.Wire|Wires`\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

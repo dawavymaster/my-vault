@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ReverbSoundEffect/properties/ReverbSoundEffect.Diffusion",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ReverbSoundEffect.yaml",
+  "source_sha256": "fa1494fbca88022aca6b6452180eb5066ebbc8d2a0c0c63082623d5fec0fcbae",
+  "member_sha256": "4882d374e63cfe2431b335f88e6d675d2f61d0683223876bcfed3d0367364b18",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ReverbSoundEffect.Diffusion",
+      "summary": "Controls how smooth and reflective the simulated surfaces are.\n",
+      "description": "Range: 0 to 1 (default 1) Controls how smooth and reflective the simulated\nsurfaces are. The lower this value, the more discrete the echoes are. At\nhigher levels the echos will blend more.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "LegacySound"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "SoundEffect"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

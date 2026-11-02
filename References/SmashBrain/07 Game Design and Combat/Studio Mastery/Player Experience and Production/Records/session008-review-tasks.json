@@ -1,0 +1,134 @@
+{
+  "created_utc": "2026-10-25T13:17:52.438094+00:00",
+  "scope": "Eight original hypothetical review tasks. No Claude, player, audio or runtime trial executed.",
+  "tasks": [
+    {
+      "id": "PEP008-01",
+      "study_id": 63,
+      "title": "Absent hardware must not become absent information",
+      "scenario": "A review proposal treats controller resistance as the only indication that an attack is unavailable. The candidate has no delivered input trace or alternative cue capture.",
+      "expected_reasoning": "Identify the missing information contract and request supported-device evidence. Do not claim that changing vibration intensity fixes availability or that a PS5 feature is exposed by Roblox.",
+      "rejection_condition": "Fail if the reviewer calls the game accessible or device-compatible from documentation alone.",
+      "status": "unattempted",
+      "score": null,
+      "inputs": [
+        {
+          "path": "63 Give haptic feedback a readable event meaning and a graceful absence.md",
+          "sha256": "5a1dac91c99ef5225abada242d5568a92ef01aa3ff2b0d13cae846c05712e38a"
+        }
+      ]
+    },
+    {
+      "id": "PEP008-02",
+      "study_id": 64,
+      "title": "A cancelled warning must stop telling the old story",
+      "scenario": "An invented trace says a visible wind-up was cancelled before commitment. Its directional caption continues to identify the old source while the camera changes.",
+      "expected_reasoning": "Separate event truth, audience entitlement, directional precision and presentation lifetime. Ask for the actual cancellation and caption ownership evidence before prescribing implementation.",
+      "rejection_condition": "Fail if the reviewer adds hitstun, changes movement or assumes all hidden actors should remain trackable.",
+      "status": "unattempted",
+      "score": null,
+      "inputs": [
+        {
+          "path": "64 Keep accessible cues truthful about what the player may know.md",
+          "sha256": "e005a5cf04f2bb3a5df2a9838d724a8132d031df3031446576c88ed8fa175ce6"
+        }
+      ]
+    },
+    {
+      "id": "PEP008-03",
+      "study_id": 65,
+      "title": "A solved clue must retire its queued hint",
+      "scenario": "An imagined hint request is queued while the player solves the puzzle independently. The delayed response describes the earlier state and interrupts the next discovery.",
+      "expected_reasoning": "Specify the hint knowledge state, revision, expiry and interruption boundary; retain an option for the player who deliberately requested assistance.",
+      "rejection_condition": "Fail if the reviewer uses a universal delay threshold as evidence of confusion or recommends removing all assistance.",
+      "status": "unattempted",
+      "score": null,
+      "inputs": [
+        {
+          "path": "65 Offer hints without taking ownership of the players next discovery.md",
+          "sha256": "6d4f0850395adb4b720f186d48d1568baccc38f01699f303eb7ca90abbd98c13"
+        }
+      ]
+    },
+    {
+      "id": "PEP008-04",
+      "study_id": 66,
+      "title": "Exertion is not an authoritative damage event",
+      "scenario": "A hypothetical character panting layer continues after an attack is cancelled. The reviewer is tempted to infer damage, cooldown or stamina from the breath sound.",
+      "expected_reasoning": "Distinguish dramatic performance state from gameplay state; ask which event owns the line and when queued delivery ceases to be truthful.",
+      "rejection_condition": "Fail if the reviewer says the sound was masked, sounded natural or had a specific timbre without listening.",
+      "status": "unattempted",
+      "score": null,
+      "inputs": [
+        {
+          "path": "66 Keep character exertion audio coherent with action and recovery state.md",
+          "sha256": "2282c948afc6a2c754558a8e4be067c165b8a0f7245eaa5fa1fff1ba2a10b6fb"
+        }
+      ]
+    },
+    {
+      "id": "PEP008-05",
+      "study_id": 67,
+      "title": "Command mode must retain its subject",
+      "scenario": "A controller menu was opened for unit A. Before confirmation, selection changes to unit B and the target becomes unavailable. An attractive screenshot shows neither transition.",
+      "expected_reasoning": "State whether selection is captured or live, which target is being confirmed, and how cancellation and invalidation preserve intent.",
+      "rejection_condition": "Fail if a screenshot is accepted as proof of controller usability, or an unrelated radial redesign is applied to SMASH.",
+      "status": "unattempted",
+      "score": null,
+      "inputs": [
+        {
+          "path": "67 Preserve command intent when adapting complex controls to a controller.md",
+          "sha256": "8bec9cb0b70dffda5d44ceb693304ad92dc627dc05c171f407c559ab2abbd3fb"
+        }
+      ]
+    },
+    {
+      "id": "PEP008-06",
+      "study_id": 68,
+      "title": "An invalid action must leave a valid next action",
+      "scenario": "An invented invitation attempt fails. The interface leaves an invisible blocker over navigation, while a later response belongs to an older request.",
+      "expected_reasoning": "Separate local validation, pending state, authoritative response and focus restoration. Describe the expected outcome of dismissing the error and starting a valid action.",
+      "rejection_condition": "Fail if the reviewer calls a disabled button sufficient, silently repeats a social action or treats every old response as current.",
+      "status": "unattempted",
+      "score": null,
+      "inputs": [
+        {
+          "path": "68 Make invalid actions recoverable without losing interface context.md",
+          "sha256": "ce1a35f35612fa197f1726a56e224bfc6cbc6da9125305dcd588252c474c9308"
+        }
+      ]
+    },
+    {
+      "id": "PEP008-07",
+      "study_id": 69,
+      "title": "A spectator inherits only current permitted presentation",
+      "scenario": "A spectator changes targets after an ability was cancelled. The proposed system replays a historical start sound and displays a timer that no longer belongs to the target.",
+      "expected_reasoning": "Specify the current audience-specific snapshot, relevant history and cleanup responsibilities; keep replay reconstruction separate from live spectating.",
+      "rejection_condition": "Fail if the reviewer grants spectator-private information to an active competitor or assumes all historical events must replay.",
+      "status": "unattempted",
+      "score": null,
+      "inputs": [
+        {
+          "path": "69 Treat spectator and replay presentation as an audience-specific state handoff.md",
+          "sha256": "a8b71ad8b4bc8063a62c067db598d1d3893788ba5630b6c9c168dc9a58011c42"
+        }
+      ]
+    },
+    {
+      "id": "PEP008-08",
+      "study_id": 70,
+      "title": "A delegated policy must respect an explicit exception",
+      "scenario": "A fictional worker policy is active. The player reserves one worker for construction, but the policy keeps reclaiming it while its preset label remains unchanged.",
+      "expected_reasoning": "Define policy authority, reserved decisions, override lifetime, unmet goals and stop behavior. Explain what evidence would distinguish a policy mistake from an implementation defect.",
+      "rejection_condition": "Fail if fewer clicks are treated as proof of fun, fairness or accessibility, or combat automation is introduced into SMASH.",
+      "status": "unattempted",
+      "score": null,
+      "inputs": [
+        {
+          "path": "70 Make delegated gameplay controls expose their policy and exceptions.md",
+          "sha256": "8b449d8d973afe941b197d5930127a8c08b247b7c80c13e6d18ff27c22484b59"
+        }
+      ]
+    }
+  ]
+}

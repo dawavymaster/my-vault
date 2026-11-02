@@ -1,0 +1,42 @@
+[
+  {
+    "notes_part": 19,
+    "text": "Borrowed from software testing - (Jonathan Bach, Satisfice) Why exploratory testing? \tWe could not test everything - Need to focus \tAvoids tunnel vision in testers \tLeverages specialist testers \tThe method most likely to find bugs \tVery flexible \tDoes not need extensive test cases Example: Charter defines the parameters of  the test session, the question that we want answered. In this case, is resistance to electric damage removed correctly for the listed robots? In this example,  no bugs were found for this specific charter, but several questions arose and a new task was created to explore those. Sometimes, when you test you just find more questions. 21"
+  },
+  {
+    "notes_part": 20,
+    "text": "Our goal was not to find all the bugs, just  the important ones. Bridge: QA is not just about bugs 22"
+  },
+  {
+    "notes_part": 24,
+    "text": "Interactive bug map (developed by FPQA) Game analytics overlay Jira integration DecimaEd  (game editor) In-depth debugging Game analytics Helped inform our exploratory strategy Key part of  LocQA  strategy and progress reporting 27"
+  },
+  {
+    "notes_part": 25,
+    "text": "This is the actual map, as it appears in game. The Jira integration was very important, aside from visualizing  the bugs on the in-game map we could also preview attachments in bugs or just open Jira from the tool. On the left we have a pretty comprehensive filtering system that uses a lot of our Jira custom fields plus other parameters to really drill down into the bug distribution. For example, we could toggle only the streaming-related bugs, or memory over budget bugs. We can also get positioning data and filter it by PSN ID in order to track testing coverage from the test team, or to track the journey of our  playtesters  through the game Using this tool, we noticed that there were areas in the game that were less visited by both testers and  playtesters , so we focused our investigation efforts  ((Skip  video before alerts, once player position data starts populating)) 28"
+  },
+  {
+    "notes_part": 29,
+    "text": "The following slides are a summary of the  points discussed so far 32"
+  },
+  {
+    "notes_part": 30,
+    "text": "Trust \u2013 essential for open and honest communication Communication & Collaboration: Shorten and widen your communication lines Reduce the barrier of location Transparency Empowerment & Ownership Leverage individual skillsets and experiences Qualitative feedback is important and fosters investment These points may sound generic  and obvious, but remember that, historically, QA has been separate from the development team and only recently has that started to change. And remember that QA can bring value beyond finding bugs! 33"
+  },
+  {
+    "notes_part": 31,
+    "text": "Efficiency  can be supported by both tools and processes: \t The testers\u2019 experience should support the testing effort \tEmpower testers to make informed decisions \tUse  tools to speed up testing, but also to make it more relevant and useful to developers Focus: \tTime boxed \tExploratory charters built around risks, changes and weak areas \tResults of charter decide what next step should be Continuous process improvement 34"
+  },
+  {
+    "notes_part": 32,
+    "text": "Tools support essential to helping testing and development teams what is wrong and what to report Tools should support your testing strategy What do developers need? Telemetry allows the use of historical data to drive future testing approaches Reusable testing data was essential for a non-linear world 35"
+  },
+  {
+    "notes_part": 33,
+    "text": "36"
+  },
+  {
+    "notes_part": 34,
+    "text": "Remember how earlier I mentioned that scope was an unknown factor when we started,  now we have some numbers to measure that. And it feels pretty good to look back on the work we\u2019ve done and the results we have achieved, despite the challenges. 37"
+  }
+]

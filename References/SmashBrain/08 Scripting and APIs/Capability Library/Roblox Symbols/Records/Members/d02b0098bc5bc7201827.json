@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/HingeConstraint/properties/HingeConstraint.LimitsEnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/HingeConstraint.yaml",
+  "source_sha256": "1609f94884e9c4468e3cf05911fb215369158ef998725d4057d6c285865a1251",
+  "member_sha256": "78278d9fc7b4d99331d2ba85f3393e3c8ad2ad7123e22991d748ddf5a32fb47b",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "HingeConstraint.LimitsEnabled",
+      "summary": "Sets whether the `Class.HingeConstraint` will limit the range of rotation.\n",
+      "description": "Sets whether the `Class.HingeConstraint` will limit the range of rotation.\nIf enabled, the constraint will only allow the\n`Class.HingeConstraint.CurrentAngle|CurrentAngle` to be between\n`Class.HingeConstraint.LowerAngle|LowerAngle` and\n`Class.HingeConstraint.UpperAngle|UpperAngle`. If the `Class.Attachment`\nreach the end of the limited range of rotation then they will stop\nrotating. If `Class.HingeConstraint.Restitution|Restitution` is greater\nthan 0 then the attachments will bounce when they hit the ends of the\nlimited range.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Hinge",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

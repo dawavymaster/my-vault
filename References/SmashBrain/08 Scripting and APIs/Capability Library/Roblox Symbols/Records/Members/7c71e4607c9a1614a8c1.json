@@ -1,0 +1,40 @@
+{
+  "symbol_id": "libraries/table/functions/table.pack",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/libraries/table.yaml",
+  "source_sha256": "bee24fdfe2789c10c9eda1c551ac4c75b2b9609d8e157a01f483660454c1b22a",
+  "member_sha256": "d3a8ae247fd9f1d682963a8970247b9eca4bb778d68c2e81cd9074e9dae131f2",
+  "source_ordinals": [
+    14
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "table.pack",
+      "summary": "Returns a new table containing the provided values.\n",
+      "description": "Returns a new table with all arguments stored into keys 1, 2, etc. and\nwith a field \"n\" with the total number of arguments. Note that the\nresulting table may not be a sequence.\n\n```lua\nlocal t = table.pack(1, 2, 3)\nprint(table.concat(t, \", \")) --> 1, 2, 3\n```\n",
+      "parameters": [
+        {
+          "name": "values...",
+          "type": "Variant",
+          "default": null,
+          "summary": "The values to store sequentially in the new table.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Variant",
+          "summary": "A new table with arguments at keys `1` through `n`, plus an `n` field\nstoring the total argument count.\n"
+        }
+      ],
+      "tags": [],
+      "code_samples": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "library",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

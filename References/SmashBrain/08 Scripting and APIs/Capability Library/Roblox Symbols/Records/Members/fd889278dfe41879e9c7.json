@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/Capture/properties/Capture.CaptureType",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Capture.yaml",
+  "source_sha256": "a345a5b422216b706f3e41f24b3e2b84f56f89723e63f60071b6c60f6c8f76c1",
+  "member_sha256": "dc0f5f1f2934cb72710e4679f6e33a253696a53f97b9698d084d66fbd1e3b77b",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Capture.CaptureType",
+      "summary": "Indicates whether the capture is a screenshot or a video.\n",
+      "description": "Indicates the kind of content the capture holds, as an `Enum.CaptureType`\nvalue. Defaults to `Enum.CaptureType.Screenshot`. This property is\nread-only.\n",
+      "code_samples": [],
+      "type": "CaptureType",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": [
+        "Capture"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

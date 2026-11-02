@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Instance/properties/Instance.RobloxLocked",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Instance.yaml",
+  "source_sha256": "c33d7492848cbfc84df6e94edae30c3dbe128ed8a3303fffb33cf6a05b22731e",
+  "member_sha256": "543a37d181574bda0d34fa4dda1c609ffc9b3d2b0a9af3aa63a5bb240d6cada0",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Instance.RobloxLocked",
+      "summary": "A deprecated property that used to protect `Class.CoreGui` objects.\n",
+      "description": "This property used to protect objects in the `Class.CoreGui` service from\nbeing altered by users in an unauthorized manner. It has been deprecated\nand does not do anything.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [
+        "Hidden"
+      ],
+      "deprecation_message": "This property is deprecated and does not do anything.\n",
+      "security": {
+        "read": "PluginSecurity",
+        "write": "PluginSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

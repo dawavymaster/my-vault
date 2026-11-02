@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/PluginCapabilities/properties/PluginCapabilities.Manifest",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PluginCapabilities.yaml",
+  "source_sha256": "cf8ba964a3cc4b464df498bf369b2bb0a03e0502312224027944ad6b9317177d",
+  "member_sha256": "43d5b717cd6132badf7388db35d35cb295bb3dcf62d8b7ef2746ccac1678155d",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "PluginCapabilities.Manifest",
+      "summary": "A JSON string declaring the plugin's target data models and requested\npermissions.\n",
+      "description": "A JSON-encoded string describing the plugin's declared capabilities. It\ncontains a `Metadata` object whose `TargetDataModels` array names the data\nmodels the plugin runs against (`Edit`, `Server`, and `Client`), and a\n`Permissions` object listing the permissions the plugin requests. Defaults\nto\n`{\"Metadata\":{\"TargetDataModels\": [\"Edit\", \"Server\", \"Client\"]},\"Permissions\":{}}`,\nwhich targets all three data models and requests no additional\npermissions.\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "RobloxScriptSecurity",
+        "write": "RobloxScriptSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

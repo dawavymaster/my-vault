@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/MeshPart/properties/MeshPart.HasJointOffset",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MeshPart.yaml",
+  "source_sha256": "b8d4dabea775a6de8916eed16d88304fdf4c3bb3225f7548b45eab18d7c71052",
+  "member_sha256": "11c331a5d90960d4a4deab41fdb772da2a79755734b22ed6a0377ccad2637347",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "MeshPart.HasJointOffset",
+      "summary": "Deprecated legacy flag associated with the part's\n`Class.MeshPart.JointOffset|JointOffset`.\n",
+      "description": "Deprecated legacy property associated with a `Class.MeshPart`'s internal\n`Class.MeshPart.JointOffset|JointOffset`. It is managed by the engine and\ncannot be set by scripts. Do not use it in new work.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [
+        "Hidden",
+        "Deprecated"
+      ],
+      "deprecation_message": "This property is deprecated and should not be used in new work.\n",
+      "security": {
+        "read": "None",
+        "write": "NotAccessibleSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "TriangleMeshPart"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

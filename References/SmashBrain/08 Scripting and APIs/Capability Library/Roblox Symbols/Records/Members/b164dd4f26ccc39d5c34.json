@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Plugin/methods/Plugin:GetMouse",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Plugin.yaml",
+  "source_sha256": "89a91bfee8b616b48648789c5cf32f4902d227d674ae37d1a1a1b1c20cc8d876",
+  "member_sha256": "591b125caf2581b95a26d5cedec0be96881838287b93dc1d6c4eeaf199911c01",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Plugin:GetMouse",
+      "summary": "Returns a `Class.Mouse` that can be used while the plugin is active.\n",
+      "description": "This method returns a `Class.PluginMouse` that can be used while the\nplugin is active through `Class.Plugin:Activate()|Activate()`.\n",
+      "code_samples": [
+        "Plugin-GetMouse1"
+      ],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "PluginMouse",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

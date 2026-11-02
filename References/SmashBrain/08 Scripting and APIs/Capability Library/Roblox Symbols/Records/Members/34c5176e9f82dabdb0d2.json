@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/PVInstance/methods/PVInstance:PivotTo",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PVInstance.yaml",
+  "source_sha256": "b185af51e4554fd56cd25968c160248123330fed488d4a602901d78d9de30687",
+  "member_sha256": "fb72fc11a172c7d586f9004c1beadacfba3e7864af175f0bea027f9063bcd0a1",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "PVInstance:PivotTo",
+      "summary": "Transforms the `Class.PVInstance` along with all of its descendant\n`Class.PVInstance|PVInstances` such that the pivot is now located at the\nspecified `Datatype.CFrame`.\n",
+      "description": "Transforms the `Class.PVInstance` along with all of its descendant\n`Class.PVInstance|PVInstances` such that the pivot is now located at the\nspecified `Datatype.CFrame`. This is the primary function that should be\nused to move `Class.Model|Models` via scripting.\n\n`Class.BasePart|BaseParts` are moved in this way by having their\n`Datatype.CFrame` transformed by the necessary offset.\n`Class.Model|Models` are moved in this way by having their\n`Class.Model.WorldPivot` transformed by the necessary offset.\n\nNote that for efficiency purposes, `Class.Object.Changed` events are not\nfired for `Class.BasePart.Position|Position` and\n`Class.BasePart.Orientation|Orientation` of `Class.BasePart|BaseParts`\nmoved in this way; they are only fired for `Datatype.CFrame`.\n\nWhen calling `Class.PVInstance:PivotTo()|PivotTo` on `Class.Model|Models`,\nthe offsets of the descendant parts and models are cached, such that\nsubsequent calls to `Class.PVInstance:PivotTo()|PivotTo` on the same model\ndo not accumulate floating point drift between the parts making up the\nmodel.\n\n`Class.Model|Models` and `Class.BasePart|BaseParts` are both\n`Class.PVInstance|PVInstances` (\"Position Velocity Instances\") and so both\nhave this function.\n",
+      "code_samples": [
+        "simple-character-teleportation"
+      ],
+      "parameters": [
+        {
+          "name": "targetCFrame",
+          "type": "CFrame",
+          "default": null,
+          "summary": "The `Datatype.CFrame` that the `Class.PVInstance` pivot should equal\nafter moving it.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/ScriptContext/methods/ScriptContext:GetCoverageStats",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ScriptContext.yaml",
+  "source_sha256": "782d4dfaaf89b7ae2eba67e4d020456fe0f26a96701ae6edb8c8614ad6ecb9a9",
+  "member_sha256": "d0b1e318457076b3b70bbe4624eddef1a2bc3ea2956260da8ef504527b1fa607",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ScriptContext:GetCoverageStats",
+      "summary": "Returns code-coverage statistics for scripts marked by\n`Class.ScriptContext:EnableCoverage()|EnableCoverage()`. Requires\n`PluginOrOpenCloud` security.\n",
+      "description": "Requires `PluginOrOpenCloud` security; not callable from experience\nscripts. Returns an array of coverage results, one entry per tracked\nscript. Each entry is a table with a `Script` field (the script\n`Class.Instance`) and a `GetHits()` function. Calling `GetHits()` returns\ntwo arrays: per-line hit counts, where `-1` marks a line that was never\nexecuted or was excluded, and per-function records containing each\nfunction's `Name`, `Line`, and `Hits`.\n\nLike `Class.ScriptContext:EnableCoverage()`, this method raises an error\nif coverage collection is not enabled.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "An array of per-script coverage tables, each with a `Script` field and\na `GetHits` function for retrieving line and function hit counts.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "PluginOrOpenCloud"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

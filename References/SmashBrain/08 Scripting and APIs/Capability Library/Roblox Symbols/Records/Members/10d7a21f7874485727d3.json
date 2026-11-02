@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/AudioSpeechToText/methods/AudioSpeechToText:GetConnectedWires",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioSpeechToText.yaml",
+  "source_sha256": "0e80c695ad13acda1312b4ff71e6420aa69673c0e1b638ebc1331e22a0bd9bcc",
+  "member_sha256": "8953b99fa8c262e06ef3004e5ebbe650d8c96ade223190cbb4bb5eb1c7c88491",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AudioSpeechToText:GetConnectedWires",
+      "summary": "Returns an array of `Class.Wire|Wires` that are connected to the specified\npin.\n",
+      "description": "Returns an array of `Class.Wire|Wires` that are connected to the specified\npin. `Class.AudioSpeechToText` has one \"Input\" pin.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "pin",
+          "type": "string",
+          "default": null,
+          "summary": "An input or output pin on this instance\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "List<Wire>",
+          "summary": "An array of `Class.Wire|Wires`\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,62 @@
+{
+  "symbol_id": "classes/WorldRoot/methods/WorldRoot:BulkMoveTo",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/WorldRoot.yaml",
+  "source_sha256": "6f49529f617f2c423fc5d5c71028e68d8c181f3ef31ad6fb26a6a05e7c262f2b",
+  "member_sha256": "30d57afec30b9ed71b3e291f908a409f3ffa14a297135cf52111b49fdfb621c4",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "WorldRoot:BulkMoveTo",
+      "summary": "Moves an array of `Class.BasePart|BaseParts` to an array of\n`Datatype.CFrame|CFrames`.\n",
+      "description": "This function moves an array of `Class.BasePart|BaseParts` to an array of\n`Datatype.CFrame|CFrames` without necessarily firing the default property\n`Class.Object.Changed|Changed` events. This provides a very fast way to\nmove large numbers of parts, as you don't have to pay the cost of separate\nproperty sets for each individual part.\n\nBoth `partList` and `cframeList` are sequential arrays (Luau tables with\ninteger indices starting at 1), not dictionaries. Each part at index `i`\nin `partList` is moved to the `Datatype.CFrame|CFrame` at index `i` in\n`cframeList`. The arrays must contain the same number of entries.\n\n```lua\nlocal Workspace = game:GetService(\"Workspace\")\n\nlocal partList = { Workspace.Part1, Workspace.Part2 }\nlocal cframeList = { CFrame.new(0, 5, 0), CFrame.new(10, 5, 0) }\nWorkspace:BulkMoveTo(partList, cframeList, Enum.BulkMoveMode.FireCFrameChanged)\n```\n\nThe third argument allows you to further optimize the movement operation.\nBy default, the `Class.Object.Changed|Changed` event of each part fires\nfor `Class.BasePart.Position|Position`,\n`Class.BasePart.Orientation|Orientation`, and\n`Class.BasePart.CFrame|CFrame`. However, if you specify\n`Enum.BulkMoveMode|FireCFrameChanged` as the third argument, only the\n`Class.Object.Changed|Changed` event for the\n`Class.BasePart.CFrame|CFrame` property will fire.\n\nNote that you should only use this function if you're sure that part\nmovement is a bottleneck in your code. Simply setting the\n`Class.BasePart.CFrame|CFrame` property of individual parts and welded\nmodels is fast enough in the majority of cases.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "partList",
+          "type": "Instances",
+          "default": null,
+          "summary": "An array of `Class.BasePart|BaseParts` to be moved. Each entry is\nmatched by index to the corresponding entry in `cframeList`.\n"
+        },
+        {
+          "name": "cframeList",
+          "type": "Array",
+          "default": null,
+          "summary": "An array of `Datatype.CFrame|CFrames` that the parts will be moved to,\nmatched by index to `partList`. Both arrays must be the same length.\n"
+        },
+        {
+          "name": "eventMode",
+          "type": "BulkMoveMode",
+          "default": "FireAllEvents",
+          "summary": "An `Enum.BulkMoveMode` enum specifying which\n`Class.Object.Changed|Changed` events fire during the move. Default is\n`Enum.BulkMoveMode|FireAllEvents`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Model"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

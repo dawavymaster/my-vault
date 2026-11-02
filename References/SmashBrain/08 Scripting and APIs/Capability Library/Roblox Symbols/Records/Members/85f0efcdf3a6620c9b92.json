@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/RocketPropulsion/properties/RocketPropulsion.TurnP",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/RocketPropulsion.yaml",
+  "source_sha256": "b7fd741d8c22cda5ac712b8b2a2c8cd87bc26a7935f7a34b3e29142319e7aa36",
+  "member_sha256": "218d683454c97a5e3420773561c84a00a94b51ad7957c64f6ec5b2bf51411836",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "RocketPropulsion.TurnP",
+      "summary": "Determines how aggressive of a torque is applied in facing the\n`Class.RocketPropulsion.Target|Target`.\n",
+      "description": "This property determines how much power is used while applying torque in\norder to face the `Class.RocketPropulsion.Target|Target`. The higher this\nvalue, the more power will be used and the faster it will be used.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Turn",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "Deprecated"
+    ],
+    "deprecation_message": "This object is deprecated and should not be used for new work. Use\n`Class.LineForce` instead, and see the\n[legacy conversion notes](../../../physics/mover-constraints.md#legacy-mover-conversion).\n",
+    "inherits": [
+      "BodyMover"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

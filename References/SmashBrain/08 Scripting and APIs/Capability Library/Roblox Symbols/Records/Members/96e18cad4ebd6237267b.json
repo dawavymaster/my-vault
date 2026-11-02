@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/AudioCompressor/properties/AudioCompressor.Attack",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioCompressor.yaml",
+  "source_sha256": "2d66d2af0428248a7b79e1880667769532ddc40d1a27153b7ec4fe8a4bbd1645",
+  "member_sha256": "717918511525435be13ff8dd7ad16fc326f7c48b4142aa3466724a33e46d0cd6",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AudioCompressor.Attack",
+      "summary": "Controls how quickly the compressor will clamp down on volume after it\nsurpasses `Class.AudioCompressor.Threshold|Threshold`.\n",
+      "description": "Time, in seconds, denoting how quickly the compressor will clamp down on\nvolume after it surpasses `Class.AudioCompressor.Threshold|Threshold`.\nRanges from 0.0001 to 0.5.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

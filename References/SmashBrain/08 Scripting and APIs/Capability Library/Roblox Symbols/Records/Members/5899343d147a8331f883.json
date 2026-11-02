@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/UserGameSettings/events/UserGameSettings.StudioModeChanged",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UserGameSettings.yaml",
+  "source_sha256": "0c686f4545fdc9227f517647cf511eedde7414fe72317db2ef56213058757f39",
+  "member_sha256": "93c6210ca3e55b7b81a3d284e0c4937b938b65da3f60ce5c69898c475d5485ba",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "UserGameSettings.StudioModeChanged",
+      "summary": "Fired when the user's client switches between Studio mode and in-game\nmode. This gets fired periodically in Roblox Studio when a session starts.\n",
+      "description": "Fired when the user's client switches between Studio mode and in-game\nmode. This gets fired periodically in Roblox Studio when a session starts.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "isStudioMode",
+          "type": "boolean",
+          "default": null,
+          "summary": "Whether the client session is now running in Roblox Studio.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/BasePart/properties/BasePart.LocalTransparencyModifier",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BasePart.yaml",
+  "source_sha256": "f5d0f480c5d10d86fd1a197ce1594cc54e5f6308679975e1a28235704c4f4e1e",
+  "member_sha256": "c9620d5d756a9487b64fc049d4c3897d9bf7e4ed9f00c673ff0d9288a2d3fb2e",
+  "source_ordinals": [
+    41
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BasePart.LocalTransparencyModifier",
+      "summary": "Determines a multiplier for `Class.BasePart.Transparency` that is only\nvisible to the local client.\n",
+      "description": "The `LocalTransparencyModifier` property is a multiplier to\n`Class.BasePart.Transparency|Transparency` that is only visible to the\nlocal client. It does not replicate from client to server and is useful\nfor when a part should not render for a specific client, such as how the\nplayer does not see their character's body parts when they zoom into first\nperson mode.\n\nThis property modifies the local part's transparency through the following\nformula, with resulting values clamped between `0` and `1`.\n\n`1` - ((`1` - `Class.BasePart.Transparency|Transparency`) &times; (`1` -\n`LocalTransparencyModifier`))\n\n<table size=\"small\">\n<thead>\n<tr>\n  <th><code>Class.BasePart.Transparency|Transparency</code></th>\n  <th><code>LocalTransparencyModifier</code></th>\n  <th>Server-Side</th>\n  <th>Client-Side</th>\n</tr>\n</thead>\n<tbody>\n  <tr>\n    <td><code>0.5</code></td>\n    <td><code>0</code></td>\n    <td><code>0.5</code></td>\n    <td><code>0.5</code></td>\n  </tr>\n  <tr>\n    <td><code>0.5</code></td>\n    <td><code>0.25</code></td>\n    <td><code>0.5</code></td>\n    <td><code>0.625</code></td>\n  </tr>\n  <tr>\n    <td><code>0.5</code></td>\n    <td><code>0.5</code></td>\n    <td><code>0.5</code></td>\n    <td><code>0.75</code></td>\n  </tr>\n  <tr>\n    <td><code>0.5</code></td>\n    <td><code>0.75</code></td>\n    <td><code>0.5</code></td>\n    <td><code>0.875</code></td>\n  </tr>\n  <tr>\n    <td><code>0.5</code></td>\n    <td><code>1</code></td>\n    <td><code>0.5</code></td>\n    <td><code>1</code></td>\n  </tr>\n</tbody>\n</table>\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [
+        "Hidden",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

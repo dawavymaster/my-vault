@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/RocketPropulsion/properties/RocketPropulsion.TargetRadius",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/RocketPropulsion.yaml",
+  "source_sha256": "b7fd741d8c22cda5ac712b8b2a2c8cd87bc26a7935f7a34b3e29142319e7aa36",
+  "member_sha256": "daf3e678791eb314f285b5f4a0bf23ba29f9552c16e92df3ad7d581ce8b67e1f",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "RocketPropulsion.TargetRadius",
+      "summary": "Determines the maximum distance from the\n`Class.RocketPropulsion.Target|Target` at which the assembly must be in\norder for `Class.RocketPropulsion.ReachedTarget|ReachedTarget` to be\nfired.\n",
+      "description": "This property determines the maximum distance from the\n`Class.RocketPropulsion.Target|Target` at which the assembly must be in\norder for `Class.RocketPropulsion.ReachedTarget|ReachedTarget` to be\nfired. It does not affect the exerted forces in any way.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Goals",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "Deprecated"
+    ],
+    "deprecation_message": "This object is deprecated and should not be used for new work. Use\n`Class.LineForce` instead, and see the\n[legacy conversion notes](../../../physics/mover-constraints.md#legacy-mover-conversion).\n",
+    "inherits": [
+      "BodyMover"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

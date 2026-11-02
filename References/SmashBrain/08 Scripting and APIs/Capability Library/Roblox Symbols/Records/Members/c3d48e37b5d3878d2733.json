@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/StyleRule/methods/StyleRule:GetDefaultPropertyTransition",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/StyleRule.yaml",
+  "source_sha256": "d344792bdc508bb370ac1cc1aea63c47ed0886ae3871c01ccb434eb7d22b29cc",
+  "member_sha256": "364d5839c16e800513ed1479537fb8777eea05a5f021cb2f09d655b47cfe8556",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "StyleRule:GetDefaultPropertyTransition",
+      "summary": "Returns the default transition applied to all properties of the\n`StyleRule` that don't have an explicit transition set.\n",
+      "description": "Returns the default transition applied to all properties of the\n`StyleRule` that don't have an explicit transition set. This is equivalent\nto calling\n`Class.StyleRule:GetPropertyTransitions()|GetPropertyTransitions()` and\nreading the value at key `\"*\"`.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Variant",
+          "summary": "The default transition as a `Datatype.TweenInfo` or string token, or\n`nil` if no default transition is set.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "StyleBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

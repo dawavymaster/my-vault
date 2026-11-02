@@ -1,0 +1,59 @@
+{
+  "symbol_id": "classes/EditableMesh/methods/EditableMesh:SetFaceNormals",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/EditableMesh.yaml",
+  "source_sha256": "651ee351f71685090ff2cd1583c46a71bf7e7dc20bef423a7b9e349ff05b5576",
+  "member_sha256": "756b4906d9fd9664f5d64fde512cb8209df953a31cb4a6aad540582d0cdf10a4",
+  "source_ordinals": [
+    80
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "EditableMesh:SetFaceNormals",
+      "summary": "Sets the face's vertex normals to new normal IDs.\n",
+      "description": "Assigns new normal IDs to the corners of a face, replacing whatever normal\nIDs were previously set. The array must contain one normal ID per vertex\nof the face, in the same winding order as\n`Class.EditableMesh:GetFaceVertices()|GetFaceVertices()`. Use this to\ncreate a hard/sharp edge by giving adjacent faces different normals at the\nsame vertex.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "faceId",
+          "type": "int64",
+          "default": null,
+          "summary": "Face ID for which to update the vertex normals.\n"
+        },
+        {
+          "name": "ids",
+          "type": "Array",
+          "default": null,
+          "summary": "List of new normal IDs to use for the given face's vertices.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "CustomLuaState"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

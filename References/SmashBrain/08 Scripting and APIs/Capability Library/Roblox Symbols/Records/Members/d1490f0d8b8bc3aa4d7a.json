@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/VoiceChatService/properties/VoiceChatService.DefaultDistanceAttenuation",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VoiceChatService.yaml",
+  "source_sha256": "2663db4c7b90876b637ea0f740a9987084c7e8f17b8e8048d48c18bf0941dae8",
+  "member_sha256": "b8718285bb1d003acef0ad9e3c381e3f229b4eed1f0c1f37e0714137df8d9eeb",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "VoiceChatService.DefaultDistanceAttenuation",
+      "summary": "Determines which distance attenuation curve the default voice chat setup\nuses when `Class.AudioDeviceInput` and `Class.AudioEmitter` objects are\ngenerated.\n",
+      "description": "This property controls the default distance attenuation curve assigned to\nany generated `Class.AudioEmitter` instances in the default voice chat\nsetup.\n\nThis property only has an effect if\n`Class.VoiceChatService.EnableDefaultVoice|EnableDefaultVoice` and\n`Class.VoiceChatService.UseAudioApi|UseAudioApi` are both enabled, since\nno `Class.AudioEmitter|AudioEmitters` are otherwise generated.\n",
+      "code_samples": [],
+      "type": "VoiceChatDistanceAttenuationType",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "PluginSecurity",
+        "write": "PluginSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio",
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

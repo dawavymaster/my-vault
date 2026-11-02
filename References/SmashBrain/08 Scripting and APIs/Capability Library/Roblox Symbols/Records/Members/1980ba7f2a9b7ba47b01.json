@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Tool/properties/Tool.ToolTip",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Tool.yaml",
+  "source_sha256": "bc4b46bc647727b287b890a88a59937dded4091f574ab82b3337c6f2392bd3e0",
+  "member_sha256": "922d7da2a1f010d097c0441939a51ca015c68e3d9ae2be005faff8fe250c2bb9",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Tool.ToolTip",
+      "summary": "Controls the message displayed when the player's mouse hovers over the\ntool in their backpack.\n",
+      "description": "The ToolTip property controls the message that will be displayed when the\nplayer's `Class.Mouse` hovers over the `Class.Tool` in their\n`Class.Backpack`.\n\nGenerally, the value of this property should describe the what the tool is\nor its use. For instance, for a shovel tool, you may choose to set the\nToolTip to:\n\n```lua\ntool.ToolTip = \"Shovel\"\n```\n\nor\n\n```lua\ntool.ToolTip = \"Use to dig\"\n```\n\nor\n\n```lua\ntool.ToolTip = \"Shovel - Use to dig\"\n```\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "BackpackItem"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

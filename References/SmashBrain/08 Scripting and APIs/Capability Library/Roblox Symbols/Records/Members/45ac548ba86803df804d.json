@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/IKControl/properties/IKControl.Weight",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/IKControl.yaml",
+  "source_sha256": "8f691362d0960b58e6c1b481a13d1f419ce602e40a6695236794a3d23e06a9ab",
+  "member_sha256": "3224a2e9187fc0724365d3ceb75866ca3b8bfa8875c444a49fad280f318f93a8",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "IKControl.Weight",
+      "summary": "Specifies the weight of the IK control target. Should be in the [0, 1]\nrange.\n",
+      "description": "You can control how much a given control affects the character pose by\nusing this property. Values should be in the [0, 1] range. 0 means no\neffect, and 1 means full effect of the IK control. Values outside this\nrange are truncated. Smoothly varying this value allows you to blend in or\nout a specific control to avoid jarring motion. It is 1 by default.\n\nThe weight determines the interpolation factor between the End-Effector\nand the IK target. Setting the weight to 0 doesn't disable the IK Control\nbecause other factors, including the SmoothTime smoothing factor and Pole,\ncan still change the pose. To truly disable the IK Control, turn the\n`Class.IKControl.Enabled|Enabled` property to false.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Animation"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

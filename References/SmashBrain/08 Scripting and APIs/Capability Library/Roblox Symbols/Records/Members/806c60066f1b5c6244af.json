@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Beam/properties/Beam.Color",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Beam.yaml",
+  "source_sha256": "03ce2fcd3a4333a6cc0163551f9cfed3b4a4b51d66721d88c79e3416ce066296",
+  "member_sha256": "1d23afc9d99f4a1b750d98f647edbb4b9bcc8b9b5eb99b509a26f8ac9ad2e8c0",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Beam.Color",
+      "summary": "Determines the color of the beam across its\n`Class.Beam.Segments|Segments`.\n",
+      "description": "Determines the color of the beam across its\n`Class.Beam.Segments|Segments`. If `Class.Beam.Texture|Texture` is set,\nthis color will be applied to the beam's texture. If no\n`Class.Beam.Texture|Texture` is set, the `Class.Beam` will appear as a\nsolid line colored in accordance with this property.\n\nThis property is a `Datatype.ColorSequence`, allowing the color to be\nconfigured to vary across the length of the beam. Consider the following\n`Datatype.ColorSequence` which, when applied to a beam, would yield the\npictured result.\n\n```lua\nlocal colorSequence = ColorSequence.new({\n\t\tColorSequenceKeypoint.new(0, Color3.fromRGB(255, 0, 0)), -- Red\n\t\tColorSequenceKeypoint.new(0.5, Color3.fromRGB(0, 188, 203)), -- Cyan\n\t\tColorSequenceKeypoint.new(1, Color3.fromRGB(196, 0, 255)), -- Purple\n\t}\n)\n```\n\n<img src=\"/assets/lighting-and-effects/beam/ColorSequence-Applied.png\" width=\"800\" />\n\nNote the beam's coloration also depends on the number of\n`Class.Beam.Segments|Segments` the `Class.Beam` has. Each segment of the\nbeam can only show a transition between two colors. Therefore a\n`Class.Beam` will need to have at least `n-1` segments in order for the\ncolor to display correctly, where `n` is the number of\n`Datatype.ColorSequenceKeypoint|ColorSequenceKeypoints` in the\n`Datatype.ColorSequence`.\n",
+      "code_samples": [],
+      "type": "ColorSequence",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

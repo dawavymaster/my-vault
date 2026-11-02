@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/GroundController/properties/GroundController.AccelerationTime",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GroundController.yaml",
+  "source_sha256": "826414fd66c305d6d0b98466d514f9ae14f5cfb887cb52780207ac643f82a27c",
+  "member_sha256": "23802cb2c33f481c5ea8b36c48ca9248521409c790a3122831b59147b224ec61",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "GroundController.AccelerationTime",
+      "summary": "Estimated time taken to reach the desired speed.\n",
+      "description": "Estimated time (in seconds) taken to reach the desired speed after walking\ninput begins. The character will accelerate linearly at the computed rate,\nimpacted by friction, so a given time may be less accurate with lower\nfriction.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Movement",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "ControllerBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

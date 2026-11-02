@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/HapticEffect/properties/HapticEffect.Position",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/HapticEffect.yaml",
+  "source_sha256": "938baca025f000b5b40206030055f1fc8a512496d9b63a8a9406f4a8a65d009c",
+  "member_sha256": "c1fbae9c8c0354ae3d039887c85263319fe6faa19efebb87d293818be044dced",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "HapticEffect.Position",
+      "summary": "Along with `Class.HapticEffect.Radius|Radius`, specifies the impact\nposition relative to the input device and, effectively, how broadly that\nimpact effects nearby motors.\n",
+      "description": "Along with `Class.HapticEffect.Radius|Radius`, specifies the impact\nposition relative to the input device and, effectively, how broadly that\nimpact effects nearby motors. Note that some gamepads do not have both\n\"small\" and \"large\" motors, and that \"gamepad large left/right\" is not\nsupported on PC.\n\n<img src=\"/assets/engine-api/classes/HapticEffect/Position-Radius.png\" width=\"780\" />\n",
+      "code_samples": [
+        "HapticEffect-Position"
+      ],
+      "type": "Vector3",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ImageLabel/properties/ImageLabel.ResampleMode",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ImageLabel.yaml",
+  "source_sha256": "c6d304503c990788624a92f8a2f389e2133a1b573748bbb8fa4a894aa43f33c5",
+  "member_sha256": "7004c76454c822cc3f7a81db005b3fdfc9a8c55248406ce2d32cfc7f437d95d2",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ImageLabel.ResampleMode",
+      "summary": "Selects the image resampling mode for the label.\n",
+      "description": "Determines how the image looks when it is scaled. By default, the image\nsmooths out texturing when displayed on the screen larger or smaller than\nits size in texture memory. When set to\n`Enum.ResamplerMode.Pixelated|Enum.ResamplerMode.Pixelated`, the image\npreserves the sharp edges of pixels.\n",
+      "code_samples": [],
+      "type": "ResamplerMode",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Image",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiLabel"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,29 @@
+{
+  "symbol_id": "datatypes/PhysicalProperties/properties/PhysicalProperties.Friction",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/PhysicalProperties.yaml",
+  "source_sha256": "dc07e98bc18e6d7e1e279ca32242304d30f62b4bcf4b2d09e484fa5836e51a18",
+  "member_sha256": "143a64735a6b8e92a35c933a1d4f75f820ec13a9ac36060f819e052032db4a01",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "PhysicalProperties.Friction",
+      "type": "number",
+      "summary": "The deceleration of the part when rubbing against another part.\n",
+      "description": "Friction is defined as the force that opposes the relative lateral motion\nof two solid surfaces in contact. The greater the friction on a part, the\nquicker it will decelerate when it rubs against another part with\nfriction. Acceptable range is `0.0` to `2.0` and values outside this range\nwill be clamped.\n",
+      "default": null,
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

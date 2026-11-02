@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/TextFilterResult/methods/TextFilterResult:GetNonChatStringForBroadcastAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextFilterResult.yaml",
+  "source_sha256": "d178e0be18ced69d7ae77660912fc5531afd9ffb9d51a8878ed1e693e90836cc",
+  "member_sha256": "66285c710b9c718f48a8f0f3f9291fabc09f7b589207eb1450863956e7799de9",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "TextFilterResult:GetNonChatStringForBroadcastAsync",
+      "summary": "Returns the text in a properly filtered manner for all users.\n",
+      "description": "Returns the text in a properly filtered manner for all users. This should\nbe used in the context of non-chat text that every user can see, such as\nfor a dialog that lets a user write a message on a sign, visible to all\nusers on the server even after the author has left.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "string",
+          "summary": "Filtered text string.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

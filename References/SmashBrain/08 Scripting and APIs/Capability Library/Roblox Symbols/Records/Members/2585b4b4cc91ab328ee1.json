@@ -1,0 +1,55 @@
+{
+  "symbol_id": "classes/AvatarEditorService/methods/AvatarEditorService:GetRecommendedBundles",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AvatarEditorService.yaml",
+  "source_sha256": "16c9a7d3db295aee1822953bee2d5d516a2cb42e7c6e65e697c0fdbd72913064",
+  "member_sha256": "329e21b94843db1d73031188420f5d8861859f43dfa627028b5b70b7f10f178f",
+  "source_ordinals": [
+    23
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AvatarEditorService:GetRecommendedBundles",
+      "summary": "Returns a list of recommended bundles for a given bundle id.\n",
+      "description": "Deprecated in favor of\n`Class.AvatarEditorService:GetRecommendedBundlesAsync()`. This method has\nthe same behavior: it returns a list of recommended bundles for a given\nbundle ID. See `Class.AvatarEditorService:GetRecommendedBundlesAsync()`\nfor the response format.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "bundleId",
+          "type": "int64",
+          "default": null,
+          "summary": "A list of recommended bundles.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "The bundle ID that the recommended bundles will be returned for.\n"
+        }
+      ],
+      "tags": [
+        "Yields",
+        "Deprecated"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AssetRead"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

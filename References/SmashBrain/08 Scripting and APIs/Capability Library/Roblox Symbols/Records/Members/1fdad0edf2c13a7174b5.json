@@ -1,0 +1,35 @@
+{
+  "symbol_id": "classes/DataModel/events/DataModel.Loaded",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DataModel.yaml",
+  "source_sha256": "6ccd3a610059f42a9384fddbb5fb2daa45fc687c813f83d168b5e0343d5503a5",
+  "member_sha256": "a0214dda4ca640b17babf16cdb3c40bd05c0c2984655683ce8e126f77e6e9b29",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "DataModel.Loaded",
+      "summary": "Fires on the client when the game finishes loading for the first time.\n",
+      "description": "This event fires on the client when all initial `Class.Instance|Instances`\nin the game have finished replicating to the client.\n\nUnless they are parented to `Class.ReplicatedFirst`,\n`Class.LocalScript|LocalScripts` do not run until the game has loaded. The\nfollowing snippet, run from a `Class.LocalScript` in\n`Class.ReplicatedFirst` yields until the game has loaded:\n\n```lua\nif not game:IsLoaded() then\n    game.Loaded:Wait()\nend\n```\n\nSee also:\n\n- [Replication order](../../../scripting/attributes.md#replication-order)\n  for a more detailed summary of the loading process.\n- `Class.DataModel.Loaded`, an event that fires when the game has loaded\n- `Class.Instance:WaitForChild()`, a function which can be used to wait\n  for an individual `Class.Instance` to replicate without having to wait\n  for the whole game to finish loading.\n",
+      "code_samples": [],
+      "parameters": [],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "ServiceProvider"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ParticleEmitter/properties/ParticleEmitter.Rotation",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ParticleEmitter.yaml",
+  "source_sha256": "d4c41ec398774118b8cf309ada64f4bf3b86525b03ec67edc577d205439ffefc",
+  "member_sha256": "78d7804b5f128b98c68532473d604adf8ebec019b336d442117fefdc157696aa",
+  "source_ordinals": [
+    21
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ParticleEmitter.Rotation",
+      "summary": "Determines the range of rotations in degrees for newly emitted particles.\n",
+      "description": "The **Rotation** property determines the range of rotations in degrees for\nnewly emitted particles, measured in degrees. Positive values are in the\nclockwise direction. This property is commonly set to `[0, 360]` to\nprovide a completely random rotation to new particles.\n`Class.ParticleEmitter.RotSpeed|RotSpeed` also influences the rotation of\na particle over its lifetime.\n\nChanges to this value only affect new particles; existing particles\nmaintain the rotation at which they were originally emitted.\n",
+      "code_samples": [],
+      "type": "NumberRange",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Emission",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

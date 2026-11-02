@@ -1,0 +1,55 @@
+{
+  "symbol_id": "classes/Players/methods/Players:GetProfileConfigurationFromUserIdAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Players.yaml",
+  "source_sha256": "c7a3719b9687885cd322b592f941378d666b7dac7e6ffa475567b60820526362",
+  "member_sha256": "12ba67965cf026f168f51189f98400d16ea1ae1612f37991fea6b7d9657a8f6a",
+  "source_ordinals": [
+    19
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Players:GetProfileConfigurationFromUserIdAsync",
+      "summary": "Returns the profile configuration of a user as a dictionary.\n",
+      "description": "Returns the profile configuration of the user specified by the given\n`Class.Player.UserId` as a dictionary. The dictionary can include a\n`BackgroundAssetId` field for the user's profile background asset ID and a\n`FrameAssetId` field for the user's profile frame image asset ID.\n\nCan only be called from the server and is throttled to a limited number of\nrequests per minute.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "userId",
+          "type": "User",
+          "default": null,
+          "summary": "The `Class.Player.UserId` of the user whose profile configuration to\nretrieve.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "ProfileConfiguration",
+          "summary": "A dictionary containing the user's profile configuration, such as the\nbackground asset ID.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AvatarAppearance",
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

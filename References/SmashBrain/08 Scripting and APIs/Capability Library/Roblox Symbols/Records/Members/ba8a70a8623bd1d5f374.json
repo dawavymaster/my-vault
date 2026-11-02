@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/NetworkReplicator/methods/NetworkReplicator:GetPlayer",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/NetworkReplicator.yaml",
+  "source_sha256": "358210953d45f03c9f9979285d9056d675815af0a490f9b8c90a9a005f0278b6",
+  "member_sha256": "b72dd152b058d1bda67609bdee3b53cd5b7a19700ceea467e05a2f9ead55a462",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "NetworkReplicator:GetPlayer",
+      "summary": "Returns the player that is connected to the NetworkReplicator.\n",
+      "description": "Returns the `Class.Player` associated with the connection that this\n`NetworkReplicator` serves. On a `Class.ServerReplicator`, this is the\nremote client's player; on a `Class.ClientReplicator` it is the local\nplayer. Returns `nil` if the replicator has no target player, such as\nbefore the connection has been assigned a player or after it has been torn\ndown.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Instance",
+          "summary": "The `Class.Player` associated with this `NetworkReplicator`\nconnection, or `nil` if the replicator has no target player.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Network",
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

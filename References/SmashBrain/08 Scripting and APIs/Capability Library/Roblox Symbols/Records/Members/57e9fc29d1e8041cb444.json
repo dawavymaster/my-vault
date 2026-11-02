@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/Decal/properties/Decal.Color3",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Decal.yaml",
+  "source_sha256": "5a931ba7e9613256f6422df3e36e6de5643f7a13ac3312fa6a70a84b32c0f3aa",
+  "member_sha256": "eebdee925069f83770e1eddba6a8f7cc892489e02f502b213dd0f8f8e99a57bd",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Decal.Color3",
+      "summary": "The `Datatype.Color3` tint of the `Class.Decal`.\n",
+      "description": "The `Datatype.Color3` tint of the `Class.Decal`. Note that this property\nonly sets the **tint** of the decal rather than the color; unless the\nimage associated with the `Class.Decal` was originally pure white, then\nthe color cannot be freely changed using this property.\n",
+      "code_samples": [
+        "Decal-Color3"
+      ],
+      "type": "Color3",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "FaceInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

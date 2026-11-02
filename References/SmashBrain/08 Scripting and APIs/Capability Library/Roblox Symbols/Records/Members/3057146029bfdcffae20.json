@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/MakeupDescription/properties/MakeupDescription.Instance",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MakeupDescription.yaml",
+  "source_sha256": "f40602aac9b4f438b56f64dbb04f7aa4b214758a4cccfe8e5ed4afeb289d8184",
+  "member_sha256": "4112c01d73c0951df7e28ca31a43e69c0e0530971e0fb9ea9350e5731620f70d",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "MakeupDescription.Instance",
+      "summary": "A reference to the `Class.Instance` that should be used when applying this\n`Class.MakeupDescription`.\n",
+      "description": "A reference to the `Class.Instance` that should be used when applying this\n`Class.MakeupDescription`. This property can be used instead of\n`Class.MakeupDescription.AssetId|AssetId` to apply makeup without\nuploading it to the platform.\n",
+      "code_samples": [],
+      "type": "Instance",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

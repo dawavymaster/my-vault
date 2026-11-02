@@ -1,0 +1,47 @@
+{
+  "symbol_id": "datatypes/CFrame/constructors/CFrame.lookAt",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/CFrame.yaml",
+  "source_sha256": "42e0818ffb5475328f8b91d624100cfb8edea75840648bf272bb4000c449c1fb",
+  "member_sha256": "e403902049beaca3b2b6fce07f8f6e18056113fe8f9573c6e7b954e2771905ff",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "constructors",
+  "source_members": [
+    {
+      "name": "CFrame.lookAt",
+      "summary": "Returns a `Datatype.CFrame` with the position of the first\n`Datatype.Vector3` and an orientation pointed toward the second.\n",
+      "description": "Returns a new `Datatype.CFrame` with the position of `at` and facing\ntowards `lookAt`, optionally specifying the upward direction (`up`) with a\ndefault of `(0, 1, 0)`.\n",
+      "parameters": [
+        {
+          "name": "at",
+          "type": "Vector3",
+          "default": null,
+          "summary": "The world-space position of the CFrame.\n"
+        },
+        {
+          "name": "lookAt",
+          "type": "Vector3",
+          "default": null,
+          "summary": "The world-space point the CFrame should face toward.\n"
+        },
+        {
+          "name": "up",
+          "type": "Vector3",
+          "default": "Vector3.yAxis",
+          "summary": "The unit vector specifying the upward direction. Defaults to\n`(0, 1, 0)`.\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

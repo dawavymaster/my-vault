@@ -1,0 +1,52 @@
+{
+  "symbol_id": "libraries/buffer/functions/buffer.writef32",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/libraries/buffer.yaml",
+  "source_sha256": "bb6ec48b6068c30d5876d2efacbe6318ac676521ae186c602f6658045084db8a",
+  "member_sha256": "75fd009a0f27e484035d454b7586845b7775623063145467a2099fd7c1525e5a",
+  "source_ordinals": [
+    20
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "buffer.writef32",
+      "summary": "Writes a 32-bit floating-point value to the buffer.\n",
+      "description": "Writes data to the buffer by converting the number into a 32-bit\nfloating-point value and reinterpreting it as individual bytes.\n",
+      "parameters": [
+        {
+          "name": "b",
+          "type": "buffer",
+          "default": null,
+          "summary": "The buffer to write to.\n"
+        },
+        {
+          "name": "offset",
+          "type": "number",
+          "default": null,
+          "summary": "Offset from the beginning of the buffer memory, starting from `0`.\n"
+        },
+        {
+          "name": "value",
+          "type": "number",
+          "default": null,
+          "summary": "A single-precision floating-point number.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "code_samples": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "library",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

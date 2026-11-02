@@ -1,0 +1,41 @@
+{
+  "symbol_id": "datatypes/Vector2/constructors/Vector2.new",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/Vector2.yaml",
+  "source_sha256": "978d6231da7ec1f0a27e61f700d25b29d1d2bda6d21ec133ee200006c95bb00e",
+  "member_sha256": "c074ba6fad0dff2925a10842cdf98fd65c292f5739d00d78e8e9206aabb023b2",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "constructors",
+  "source_members": [
+    {
+      "name": "Vector2.new",
+      "summary": "Returns a `Datatype.Vector2` from the given x and y components.\n",
+      "description": "Returns a `Datatype.Vector2` from the given x and y components. Both\nparameters default to `0` if not provided.\n\n```lua\nlocal a = Vector2.new(3, 4)\nprint(a.X, a.Y)  --> 3  4\n\n-- Omitted arguments default to 0\nlocal b = Vector2.new()\nprint(b.X, b.Y)  --> 0  0\n```\n",
+      "parameters": [
+        {
+          "name": "x",
+          "type": "number",
+          "default": null,
+          "summary": "The x-coordinate of the new vector (defaults to 0).\n"
+        },
+        {
+          "name": "y",
+          "type": "number",
+          "default": null,
+          "summary": "The y-coordinate of the new vector (defaults to 0).\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

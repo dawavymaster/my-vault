@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/FlangeSoundEffect/properties/FlangeSoundEffect.Depth",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/FlangeSoundEffect.yaml",
+  "source_sha256": "b5d24774bc736b372d67d7bccf3620714f0f254d72e605cae7b89b079e6b4470",
+  "member_sha256": "6d7ab2d8fd30aae2624e5412b91e764e6f5e3ceb0da2dbd2733cf1184f1f8878",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "FlangeSoundEffect.Depth",
+      "summary": "The intensity of the effect.\n",
+      "description": "Range: 0.01 to 1 (default 0.45) The intensity of the effect. This value\ndetermines how offset the duplicated signal will be from the original.\nThis value is the percentage of the max offset (40ms).\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "LegacySound"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "SoundEffect"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

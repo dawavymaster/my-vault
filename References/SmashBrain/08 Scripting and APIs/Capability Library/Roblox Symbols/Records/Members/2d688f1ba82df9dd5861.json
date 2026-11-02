@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Dialog/properties/Dialog.InUse",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Dialog.yaml",
+  "source_sha256": "c1cd6f1cfc12613c802d3b6948a0bb4ccb57be061408efb1423ba9a69b201173",
+  "member_sha256": "acc476264c2169627d819ce420a8ea825cd0256ca5f94c21141535d56ec7ce93",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Dialog.InUse",
+      "summary": "If true, this dialog is being used by at least one player.\n",
+      "description": "A read-only runtime indicator that is true whenever at least one player is\ncurrently engaged in this dialog conversation. The engine sets this to\ntrue when a player begins talking and resets it to false when all\nparticipants leave. This property is not serialized and always starts as\nfalse when the place loads. Scripts can read this property but cannot set\nit directly.\n\nDefault is false.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

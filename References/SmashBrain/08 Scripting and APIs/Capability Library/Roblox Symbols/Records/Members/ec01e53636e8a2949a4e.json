@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Trail/properties/Trail.TextureContent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Trail.yaml",
+  "source_sha256": "ab793ac5eec5ddb20b1a08e4cdbd599e1a7d30146794c3064d2a37542ef161d9",
+  "member_sha256": "aea1cb38d1df6a1d2cd3ff16e4b5143c39febf30e7d411fa2f71f365450f3e52",
+  "source_ordinals": [
+    13
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Trail.TextureContent",
+      "summary": "The texture displayed on the trail. Supports\n[asset URIs](../../../projects/assets/index.md#asset-uris).\n",
+      "description": "The texture displayed on the trail. Supports\n[asset URIs](../../../projects/assets/index.md#asset-uris).\n\nThis property is the `Datatype.Content` equivalent of\n`Class.Trail.Texture|Texture`. Assigning `TextureContent` updates\n`Texture`.\n\nIf this property is set to `Datatype.Content.none`, the trail displays as\na solid plane colored by its `Class.Trail.Color|Color` property. The\nappearance of the texture can be further modified by\n`Class.Trail.Color|Color` and `Class.Trail.Transparency|Transparency`.\nScaling of the texture is determined by the distance between\n`Class.Trail.Attachment0|Attachment0` and\n`Class.Trail.Attachment1|Attachment1`, as well as\n`Class.Trail.TextureMode|TextureMode`,\n`Class.Trail.TextureLength|TextureLength`, and\n`Class.Trail.WidthScale|WidthScale`.\n",
+      "code_samples": [],
+      "type": "Content",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,64 @@
+{
+  "symbol_id": "classes/PolicyService/methods/PolicyService:CanViewBrandProjectAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PolicyService.yaml",
+  "source_sha256": "cf00a64b120e7ee6dc4de4caf1bfce75e696986c52cd3b4e74c5e63057f8e870",
+  "member_sha256": "6025a9eaa2881d62f83790e8dcc8976aa3324484558944acd280f75453be8aed",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "PolicyService:CanViewBrandProjectAsync",
+      "summary": "Determines if a user can see brand project assets inside your experience.\n",
+      "description": "Determines if a user can see brand project assets inside your experience.\nThis method lets you work with brands to only show commercial assets to\nbrand-compliant audiences.\n\nTo use `CanViewBrandProjectAsync`, you must use a brand project ID\nprovided by Roblox. To request a brand project ID,\n<a href=\"https://docs.google.com/forms/d/e/1FAIpQLSfGTRQwATB2wUg0P4HUSTtyXrhptFahJifo1ew84SyqtfSBfg/viewform\">contact\nus</a>.\n\nYou must call this method on a server-side Script and wrap it in a\n`Global.LuaGlobals.pcall()`.\n",
+      "code_samples": [
+        "PolicyService-BrandProjectIntegrationServer",
+        "PolicyService-BrandProjectIntegrationClient"
+      ],
+      "parameters": [
+        {
+          "name": "player",
+          "type": "Player",
+          "default": null,
+          "summary": "The `Player` object you're trying to show the brand project to.\n"
+        },
+        {
+          "name": "brandProjectId",
+          "type": "string",
+          "default": null,
+          "summary": "The brand project ID provided by Roblox. Represents all assets\nassociated with a brand project.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": "Whether or not the brand project can be shown to the specific user.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

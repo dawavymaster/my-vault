@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/AudioCompressor/properties/AudioCompressor.MakeupGain",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioCompressor.yaml",
+  "source_sha256": "2d66d2af0428248a7b79e1880667769532ddc40d1a27153b7ec4fe8a4bbd1645",
+  "member_sha256": "b5104d116055a0079414258a56eb4ce0bf0e858c3eda6c206b8bcc384bcf76b5",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AudioCompressor.MakeupGain",
+      "summary": "A gain value to be applied after compression.\n",
+      "description": "Gain value to be applied after compression, in decibels. After limiting\nthe dynamic range, the resulting stream may be very quiet and this\nproperty can be used to compensate. Ranges from -30 to 30.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

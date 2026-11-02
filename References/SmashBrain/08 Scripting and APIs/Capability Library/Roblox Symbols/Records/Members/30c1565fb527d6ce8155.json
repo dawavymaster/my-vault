@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/WorldModel/properties/WorldModel.UseWorkspaceCollisionGroups",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/WorldModel.yaml",
+  "source_sha256": "5d065cf56bc36c8ec66202fbcfc9f3802f0d941e6d970704e45847f37a264a50",
+  "member_sha256": "de9bcc877550fbbd37d1dbdd0e36a257015a8c70d119d1b1a7609da28cdcac99",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "WorldModel.UseWorkspaceCollisionGroups",
+      "summary": "Determines whether this `WorldModel` uses `Class.Workspace` collision\ngroups or its own independent collision groups for queries.\n",
+      "description": "When `false` (default), this `WorldModel` uses its own collision groups\nfor all collision-related behavior.\n\nWhen `true`, this `WorldModel` uses `Class.Workspace` collision groups.\nAdditionally, the collision group state of this `WorldModel` can continue\nto be modified.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "WorldRoot"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

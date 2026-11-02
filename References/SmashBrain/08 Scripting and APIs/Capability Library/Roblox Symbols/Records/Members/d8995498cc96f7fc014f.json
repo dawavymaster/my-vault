@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/IKControl/properties/IKControl.Type",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/IKControl.yaml",
+  "source_sha256": "8f691362d0960b58e6c1b481a13d1f419ce602e40a6695236794a3d23e06a9ab",
+  "member_sha256": "74fed90f5a536b3c9ddf0a2b296ca85ff9e529540f1e597eb29d62b827886ee1",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "IKControl.Type",
+      "summary": "Specifies how the solver satisfies this control.\n",
+      "description": "By changing the `Class.IKControl.Type|Type`, you can change the behavior\nof the control. These are the available options:\n\n- Transform: it's a full 6-DoF constraint. Aligns the\n  `Class.IKControl.EndEffector|EndEffector` `Datatype.CFrame` to that of\n  the `Class.IKControl.Target|Target`.\n- Position: aligns the `Class.IKControl.EndEffector|EndEffector` position\n  to that of the `Class.IKControl.Target|Target`.\n- Rotation: aligns the `Class.IKControl.EndEffector|EndEffector` rotation\n  to that of the `Class.IKControl.Target|Target`.\n- LookAt: moves and orients the whole chain to make an axis (by default\n  the forward axis) on the `Class.IKControl.EndEffector|EndEffector` point\n  at a position in the world specified by `Class.IKControl.Target|Target`.\n",
+      "code_samples": [],
+      "type": "IKControlType",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Animation"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/CylindricalConstraint/properties/CylindricalConstraint.MotorMaxTorque",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/CylindricalConstraint.yaml",
+  "source_sha256": "3ec78c8c985476f1e87848f058574cf5a7b58f9eeec6ccf4713834ad15096f10",
+  "member_sha256": "4a9b39158e352b6780039741355cd03b2c6c3393a19c3a76b2936b5066175564",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "CylindricalConstraint.MotorMaxTorque",
+      "summary": "The maximum torque the motor can apply to achieve the target angular\nvelocity.\n",
+      "description": "The maximum torque the motor can apply to achieve the target angular\nvelocity. Units are mass&nbsp;&times;&nbsp;studs&sup2;/second&sup2;.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "AngularMotor",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "SlidingBallConstraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

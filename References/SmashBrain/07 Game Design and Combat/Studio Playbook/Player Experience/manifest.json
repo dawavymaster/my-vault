@@ -1,0 +1,270 @@
+{
+  "title": "Player Experience and Sustainability decision guides",
+  "date_local": "2026-10-17",
+  "completed_utc": "2026-10-18T01:15:36.916238+00:00",
+  "scope": "Five original decision guides and own index only; no live game edits or global index changes.",
+  "files": [
+    {
+      "file": "01 Prove the ordinary fight is worth repeating.md",
+      "strict_body_words": 1307,
+      "conservative_original_guidance_words": 1176,
+      "local_link_count": 12,
+      "external_source_links": [
+        "https://create.roblox.com/docs/production/game-design/core-loops",
+        "https://media.gdcvault.com/gdc2013/slides/822829%20Cadwell_Thomas_Counterplay%20and%20Teamplay.pdf",
+        "https://www.leagueoflegends.com/en-us/news/dev/clarity-in-league/"
+      ],
+      "sha256": "3500bc279aca938038bdb25c49e8747cbfe808d3908ba2912c6656aebd698ff3"
+    },
+    {
+      "file": "02 Preserve character identity with explicit ability tradeoffs.md",
+      "strict_body_words": 1238,
+      "conservative_original_guidance_words": 1176,
+      "local_link_count": 13,
+      "external_source_links": [
+        "https://media.gdcvault.com/gdc2017/Presentations/Street_Greg_BalancingLeagueOf.pdf"
+      ],
+      "sha256": "0dd204b00b9d0c9b2d5a512aa5de4eb44a024be7de08eb33930f6db8fc41a89c"
+    },
+    {
+      "file": "03 Make the first session understandable on every input.md",
+      "strict_body_words": 1340,
+      "conservative_original_guidance_words": 1142,
+      "local_link_count": 13,
+      "external_source_links": [
+        "https://create.roblox.com/docs/input",
+        "https://create.roblox.com/docs/production/analytics/funnel-events",
+        "https://create.roblox.com/docs/production/game-design/onboarding",
+        "https://create.roblox.com/docs/production/publishing/accessibility"
+      ],
+      "sha256": "f013160a01fa9d0200de2990ee962444c3b6d590bbea14915d2e8570af124e4b"
+    },
+    {
+      "file": "04 Measure enjoyment without confusing it with retention.md",
+      "strict_body_words": 1198,
+      "conservative_original_guidance_words": 1055,
+      "local_link_count": 11,
+      "external_source_links": [
+        "https://create.roblox.com/docs/production/analytics/funnel-events",
+        "https://create.roblox.com/docs/production/analytics/retention",
+        "https://create.roblox.com/docs/production/experiments"
+      ],
+      "sha256": "65cc7b5e89d1ff7a61467f954471c13b26d19bf0e1e51781b3cf6e229742a796"
+    },
+    {
+      "file": "05 Run a content cadence the team and players can trust.md",
+      "strict_body_words": 1300,
+      "conservative_original_guidance_words": 1128,
+      "local_link_count": 12,
+      "external_source_links": [
+        "https://create.roblox.com/docs/production/analytics/performance",
+        "https://create.roblox.com/docs/production/configs",
+        "https://create.roblox.com/docs/production/game-design/liveops-essentials"
+      ],
+      "sha256": "b2754a00e630290c0ec6d93cc06812902f877af3d1907039ff85586375026da2"
+    },
+    {
+      "file": "INDEX.md",
+      "strict_body_words": 586,
+      "conservative_original_guidance_words": 586,
+      "local_link_count": 17,
+      "external_source_links": [],
+      "sha256": "21c7c9f78a8516f429f7ee0f772e0b49bd4644f02a2d476a32ed22f3a4e89283"
+    }
+  ],
+  "totals": {
+    "guides": 5,
+    "strict_body_words": 6383,
+    "conservative_original_guidance_words": 5677,
+    "local_links_all_markdown": 78,
+    "primary_urls_opened": 13,
+    "new_media_downloads": 0,
+    "human_playtests_performed": 0,
+    "live_integrations_tested": 0
+  },
+  "word_count_method": "Exclude YAML, headings, Related lines and final Related sections; Markdown labels retained but link destinations excluded. Conservative original guidance additionally excludes every paragraph containing an external source link. Index excluded from guide totals.",
+  "evidence_levels": [
+    "Current official documentation opened and evaluated",
+    "Dated primary production articles / extracted GDC presentation text",
+    "Existing vault rules and historical game notes",
+    "Original proposed design/playtest/instrumentation protocols",
+    "Completed filesystem metadata and local-link checks only"
+  ],
+  "sources": [
+    {
+      "id": "core-loops",
+      "publisher": "Roblox",
+      "url": "https://create.roblox.com/docs/production/game-design/core-loops",
+      "used_in_guides": "01",
+      "evidence": "Immediate interactions, repetition and progression; not a universal recipe.",
+      "accessed_utc_date": "2026-10-18",
+      "conservative_source_paraphrase_budget_words": 60,
+      "opened": true
+    },
+    {
+      "id": "counterplay",
+      "publisher": "Tom Cadwell / Riot / GDC 2013",
+      "url": "https://media.gdcvault.com/gdc2013/slides/822829%20Cadwell_Thomas_Counterplay%20and%20Teamplay.pdf",
+      "used_in_guides": "01",
+      "evidence": "Presentation text evaluated; possible, clear and interesting responses. No talk playback.",
+      "accessed_utc_date": "2026-10-18",
+      "conservative_source_paraphrase_budget_words": 65,
+      "opened": true
+    },
+    {
+      "id": "clarity",
+      "publisher": "Riot Games, 2021-03-12",
+      "url": "https://www.leagueoflegends.com/en-us/news/dev/clarity-in-league/",
+      "used_in_guides": "01",
+      "evidence": "Production perspective on hierarchy, recognition and noise, not a Roblox measurement.",
+      "accessed_utc_date": "2026-10-18",
+      "conservative_source_paraphrase_budget_words": 80,
+      "opened": true
+    },
+    {
+      "id": "balance",
+      "publisher": "Greg Street / Riot / GDC 2017",
+      "url": "https://media.gdcvault.com/gdc2017/Presentations/Street_Greg_BalancingLeagueOf.pdf",
+      "used_in_guides": "02",
+      "evidence": "Presentation text evaluated; player skill, feedback and balance versus frustration. No talk playback.",
+      "accessed_utc_date": "2026-10-18",
+      "conservative_source_paraphrase_budget_words": 85,
+      "opened": true
+    },
+    {
+      "id": "onboarding",
+      "publisher": "Roblox",
+      "url": "https://create.roblox.com/docs/production/game-design/onboarding",
+      "used_in_guides": "03",
+      "evidence": "Essential actions and meaningful introduction, no adopted universal duration.",
+      "accessed_utc_date": "2026-10-18",
+      "conservative_source_paraphrase_budget_words": 60,
+      "opened": true
+    },
+    {
+      "id": "input",
+      "publisher": "Roblox",
+      "url": "https://create.roblox.com/docs/input",
+      "used_in_guides": "03",
+      "evidence": "PreferredInput changes, multiple input families and reserved platform input.",
+      "accessed_utc_date": "2026-10-18",
+      "conservative_source_paraphrase_budget_words": 70,
+      "opened": true
+    },
+    {
+      "id": "accessibility",
+      "publisher": "Roblox",
+      "url": "https://create.roblox.com/docs/production/publishing/accessibility",
+      "used_in_guides": "03",
+      "evidence": "Text preferences, TextScaled caveat, reduced UI motion and redundant information.",
+      "accessed_utc_date": "2026-10-18",
+      "conservative_source_paraphrase_budget_words": 110,
+      "opened": true
+    },
+    {
+      "id": "funnel",
+      "publisher": "Roblox",
+      "url": "https://create.roblox.com/docs/production/analytics/funnel-events",
+      "used_in_guides": "03,04",
+      "evidence": "Server/published delivery, skipped-step backfill, rate-limit and entry attribution semantics.",
+      "accessed_utc_date": "2026-10-18",
+      "conservative_source_paraphrase_budget_words": 150,
+      "opened": true
+    },
+    {
+      "id": "retention",
+      "publisher": "Roblox",
+      "url": "https://create.roblox.com/docs/production/analytics/retention",
+      "used_in_guides": "04",
+      "evidence": "First-play cohorts and mature return windows, not comprehension or emotion.",
+      "accessed_utc_date": "2026-10-18",
+      "conservative_source_paraphrase_budget_words": 70,
+      "opened": true
+    },
+    {
+      "id": "experiments",
+      "publisher": "Roblox",
+      "url": "https://create.roblox.com/docs/production/experiments",
+      "used_in_guides": "04",
+      "evidence": "Config/matchmaking experiment types, assignment and detectable-effect considerations.",
+      "accessed_utc_date": "2026-10-18",
+      "conservative_source_paraphrase_budget_words": 80,
+      "opened": true
+    },
+    {
+      "id": "liveops",
+      "publisher": "Roblox",
+      "url": "https://create.roblox.com/docs/production/game-design/liveops-essentials",
+      "used_in_guides": "05",
+      "evidence": "Work types, existing-system reuse and realistic team capacity.",
+      "accessed_utc_date": "2026-10-18",
+      "conservative_source_paraphrase_budget_words": 85,
+      "opened": true
+    },
+    {
+      "id": "configs",
+      "publisher": "Roblox",
+      "url": "https://create.roblox.com/docs/production/configs",
+      "used_in_guides": "05",
+      "evidence": "Server snapshots, explicit refresh, staged values, missing values and initial failure.",
+      "accessed_utc_date": "2026-10-18",
+      "conservative_source_paraphrase_budget_words": 100,
+      "opened": true
+    },
+    {
+      "id": "performance",
+      "publisher": "Roblox",
+      "url": "https://create.roblox.com/docs/production/analytics/performance",
+      "used_in_guides": "05",
+      "evidence": "Dashboard scope, access/population requirements, version/device breakdown and sparse crash rates.",
+      "accessed_utc_date": "2026-10-18",
+      "conservative_source_paraphrase_budget_words": 90,
+      "opened": true
+    }
+  ],
+  "context_read": [
+    "INDEX.md",
+    "99 Vault Administration/Rules/INDEX.md",
+    "99 Vault Administration/Rules/Owner preferences.md",
+    "07 Game Design and Combat/SMASH Systems/INDEX.md",
+    "07 Game Design and Combat/SMASH Systems/Public release.md",
+    "07 Game Design and Combat/SMASH Systems/Match flow.md",
+    "07 Game Design and Combat/SMASH Systems/Economy shop and skins.md",
+    "07 Game Design and Combat/SMASH Systems/Camera and controls.md (focused terms)",
+    "04 Characters and Pop Culture/SMASH Roster/INDEX.md",
+    "04 Characters and Pop Culture/SMASH Roster/Batman.md (focused)",
+    "04 Characters and Pop Culture/SMASH Roster/Captain America.md (focused)",
+    "04 Characters and Pop Culture/SMASH Roster/Spider-Man.md (focused)",
+    "14 Studio Production/Agents/Game Design Specialist.md",
+    "14 Studio Production/Agents/Combat Design Specialist.md",
+    "14 Studio Production/Agents/Player Onboarding Specialist.md",
+    "14 Studio Production/Agents/Economy and Progression Specialist.md",
+    "14 Studio Production/Agents/Analytics and Live Operations Specialist.md",
+    "14 Studio Production/Agents/Production and Release Specialist.md",
+    "07 Game Design and Combat/Development Studies/Game design/The repeatable fight decision loop.md",
+    "07 Game Design and Combat/Development Studies/Analytics and live operations/Decision first instrumentation.md",
+    "07 Game Design and Combat/Development Studies/Player onboarding/The first actionable moment.md",
+    "14 Studio Production/Development Studies/Production and release/Rollback across code config and data.md",
+    "07 Game Design and Combat/Development Studies/Economy and progression/Cosmetic value without competitive pressure.md"
+  ],
+  "historical_conflicts": [
+    "Old geometry-only VFX wording superseded by Oct17 non-mesh rule except Green Lantern constructs; solid props remain mesh.",
+    "Captain America old RMB tumble and V launch require current-code comparison; no authorization to restore.",
+    "Spider-Man historical C/V drag/yank/lift conflicts with current G-only forced opponent movement.",
+    "Match flow contains older timings and removed test-spawn routes; current build must be verified.",
+    "Specific approved short-tail punch slowdown preserved; not broad permission for sustained denial."
+  ],
+  "limits": [
+    "Public sixty taken from dated vault snapshot, not a fresh live release audit.",
+    "No player behavior, retention values or revenue results measured.",
+    "No current live scripts inspected or changed during this task.",
+    "No continuous video or audio viewing performed for this packet.",
+    "No claim of permanent model training, perfect output, universal targets or guaranteed commercial success."
+  ],
+  "validation": {
+    "metadata_errors": [],
+    "broken_local_links": [],
+    "all_local_links_valid": true,
+    "metadata_valid": true
+  }
+}

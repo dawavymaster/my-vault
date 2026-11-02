@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/VideoPlayer/methods/VideoPlayer:LoadAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VideoPlayer.yaml",
+  "source_sha256": "1a55c7438f7faf773f9f2727cea9a7643435e77100bd5e731be195b9a1de67a7",
+  "member_sha256": "59efea5cbc1714c853c0e1f9e585ee5395eaebceb7b519a6e930d34aecdfd1b1",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "VideoPlayer:LoadAsync",
+      "summary": "Loads the `Class.VideoPlayer.VideoContent|VideoContent` before it is\nplayed.\n",
+      "description": "`Class.VideoPlayer.VideoContent|VideoContent` is typically only loaded\nwhen `Class.VideoPlayer:Play()|Play()` is called, causing some buffering\ndelay. This function can preload\n`Class.VideoPlayer.VideoContent|VideoContent` so that it can be\nimmediately played when `Class.VideoPlayer:Play()|Play()` is called.\nLoading videos can consume a significant amount of device memory.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "AssetFetchStatus",
+          "summary": "An `Enum.AssetFetchStatus` describing the outcome of the load —\n`Enum.AssetFetchStatus.Success` once the\n`Class.VideoPlayer.VideoContent|VideoContent` has loaded, or a failure\nstatus such as `Enum.AssetFetchStatus.Failure` or\n`Enum.AssetFetchStatus.TimedOut` if it could not be fetched.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Audio",
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

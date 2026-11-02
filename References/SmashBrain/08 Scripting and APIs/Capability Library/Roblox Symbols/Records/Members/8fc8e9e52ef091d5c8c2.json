@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Object/events/Object.Changed",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Object.yaml",
+  "source_sha256": "836593bfb256ef43c70d393a421042c9312def115dbcad422ac652780b779536",
+  "member_sha256": "868a6ce54b48e474fa6a7641c4d0244fba91474d4399c07d1a77113733a38af8",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Object.Changed",
+      "summary": "Fires immediately after a property of the object changes, with some\nlimitations.\n",
+      "description": "This event fires immediately after an object property is changed, with\nsome exceptions (see below). The new value of a changed property is\n**not** passed as a parameter. Instead, you can access it using\n`object[property]`:\n\n```\nobject.Changed:Connect(function(property)\n\tprint(\"The new property's value is\", object[property])\nend)\n```\n\n- If you are only interested in listening for changes to one specific\n  property, consider using the\n  `Class.Object:GetPropertyChangedSignal()|GetPropertyChangedSignal()`\n  method instead.\n- To listen for changes in attributes, see\n  `Class.Instance:GetAttributeChangedSignal()` and\n  `Class.Instance.AttributeChanged`.\n- To detect when children are added or removed, see\n  `Class.Instance.ChildAdded` and `Class.Instance.ChildRemoved`.\n\nFor `Class.ValueBase` objects such as `Class.IntValue` and\n`Class.StringValue`, this event only fires when the object's `Value`\nproperty changes. To detect other changes in `Class.ValueBase` objects,\nuse `Class.Object:GetPropertyChangedSignal()|GetPropertyChangedSignal()`.\n\n#### Limitations\n\nThis event does **not** fire for physics-related changes, such as when the\n`Class.BasePart.CFrame|CFrame`,\n`Class.BasePart.AssemblyLinearVelocity|AssemblyLinearVelocity`,\n`Class.BasePart.AssemblyAngularVelocity|AssemblyAngularVelocity`,\n`Class.BasePart.Position|Position`, or\n`Class.BasePart.Orientation|Orientation` properties of a `Class.BasePart`\nchange due to gravity. To detect changes in these properties, consider\nusing a physics-based event like `Class.RunService.PreSimulation`.\nSimilarly, the `Changed` event does not fire when\n`Class.BasePart.AssemblyMass|AssemblyMass` updates due to a change in\nmaterial, size, or density for a welded part (but the event does fire for\n`Class.BasePart.Mass|Mass` if you modify a part's size).\n\nFor properties that change frequently, the `Changed` event might not fire\nfor every modification, or it might not fire at all. **If a property\nchange impacts your game logic, test carefully** to ensure the event is\nfiring as you expect.\n",
+      "code_samples": [
+        "Changed-Event",
+        "Change-Detector"
+      ],
+      "parameters": [
+        {
+          "name": "property",
+          "type": "string",
+          "default": null,
+          "summary": "The name of the property that changed.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

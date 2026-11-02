@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/WireframeHandleAdornment/properties/WireframeHandleAdornment.Scale",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/WireframeHandleAdornment.yaml",
+  "source_sha256": "e2310908bf1bb1b0eae9a3c2961890b73e4baee2cc28d12c21d8748847546e44",
+  "member_sha256": "c0fe7b082d95e053b33bd7457e072f183c1d79107de846e0e010dd2ca7f39d8c",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "WireframeHandleAdornment.Scale",
+      "summary": "The **XYZ** scale of the wireframe adornment.\n",
+      "description": "This property specifies the **XYZ** scale of the wireframe adornment as a\n`Datatype.Vector3`. For example, a scale of\n`Datatype.Vector3.new(1, 2, 1)` will scale the adornment twice its normal\nsize on the **Y** axis while keeping the **X** and **Z** axes unchanged.\n",
+      "code_samples": [],
+      "type": "Vector3",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic",
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "HandleAdornment"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

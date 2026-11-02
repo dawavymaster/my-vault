@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/GuiObject/properties/GuiObject.Rotation",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GuiObject.yaml",
+  "source_sha256": "bb493687dabcb35792764c2fc47b825ef0920c9bcf45717fb6e25ff2028d4075",
+  "member_sha256": "91c734ba1e6c3da5e3a382a9b3b10ad473ee531cf743975fa4bc332c1ab1f7ec",
+  "source_ordinals": [
+    21
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "GuiObject.Rotation",
+      "summary": "Determines the number of degrees by which the `Class.GuiObject` is\nrotated.\n",
+      "description": "This property determines the number of degrees by which the\n`Class.GuiObject` is rotated. Rotation is relative to the **center** of\nthe object, **not** the `Class.GuiObject.AnchorPoint|AnchorPoint`, meaning\nyou cannot change the point of rotation. Additionally, this property is\nnot compatible with `Class.GuiObject.ClipsDescendants|ClipsDescendants`.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiBase2d"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

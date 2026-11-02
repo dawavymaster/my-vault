@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/Path/events/Path.Blocked",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Path.yaml",
+  "source_sha256": "9d860b74df3312f41bb44e8fa6f30feeb7796f9146a0a1ac830ba1ce0a1abb8c",
+  "member_sha256": "403ce8e672cb2172481ba07dea708a8c58e31f62810ec0e71c58b7a545b2a0da",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Path.Blocked",
+      "summary": "Fires when the computed path becomes blocked.\n",
+      "description": "Fires when the computed path becomes blocked. Note that paths may become\nblocked somewhere **behind** the agent, such as a pile of rubble falling\non a path as the agent runs away. See\n[blocked paths](../../../characters/pathfinding.md#blocked-paths) for\ndetails on checking the forward waypoint progress of an agent along a\npath.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "blockedWaypointIdx",
+          "type": "int",
+          "default": null,
+          "summary": "The 1-based index of the waypoint at which the path became blocked.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

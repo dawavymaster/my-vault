@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/ClickDetector/events/ClickDetector.MouseClick",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ClickDetector.yaml",
+  "source_sha256": "5772aadd5c821e728ad174765591e5e18d01425d303ea11c42c9e2467aafb9b7",
+  "member_sha256": "276e7272d671cbc1854d6419d8d02a1d3d25a804cf4988241216ec15f1f00102",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "ClickDetector.MouseClick",
+      "summary": "Fires when a player interacts with the parent of a `Class.ClickDetector`\nor `Class.DragDetector`.\n",
+      "description": "This event fires from either a `Class.Script` or `Class.LocalScript` when\na player interacts with a `Class.ClickDetector` or `Class.DragDetector`\nvia the following inputs:\n\n- On platforms with a mouse, when the player left mouse clicks.\n- On `Class.UserInputService.TouchEnabled|TouchEnabled` platforms, when\n  the player taps.\n- On `Class.UserInputService.GamepadEnabled|GamepadEnabled` platforms,\n  when the center dot is over the same model and the **A** button is\n  pressed and released.\n\nNote that the player's `Class.Player.Character|Character` must be within\nthe `Class.ClickDetector.MaxActivationDistance|MaxActivationDistance` of\nthe detector.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "playerWhoClicked",
+          "type": "Player",
+          "default": null,
+          "summary": "The `Class.Player` who clicked on the parent of a\n`Class.ClickDetector` or `Class.DragDetector`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

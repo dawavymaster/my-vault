@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/AudioPlayer/properties/AudioPlayer.PlaybackRegion",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioPlayer.yaml",
+  "source_sha256": "7bc31f6fb728b48e6e12b02b7fb1937f497f37fb6ecb408cea723dc6d79c56dc",
+  "member_sha256": "cd20215ef6148ea058c9ac5d1268866062fe3fc37572eb540e8895e24fe19dfb",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AudioPlayer.PlaybackRegion",
+      "summary": "Range in seconds denoting a desired start time (minimum) and stop time\n(maximum) within the `Class.AudioPlayer.TimeLength|TimeLength`.\n",
+      "description": "Range in seconds denoting a desired start time (minimum) and stop time\n(maximum) within the `Class.AudioPlayer.TimeLength|TimeLength`.\n\nIf the `Class.AudioPlayer.PlaybackRegion|PlaybackRegion` minimum is\n**greater** than 0, the sound begins playing from the\n`Class.AudioPlayer.PlaybackRegion|PlaybackRegion` minimum time.\n\nIf the `Class.AudioPlayer.PlaybackRegion|PlaybackRegion` minimum is\n**less** than 0, the sound begins playing from 0.\n\nIf the `Class.AudioPlayer.PlaybackRegion|PlaybackRegion` maximum is\n**greater** than the `Class.AudioPlayer.TimeLength|TimeLength`, the sound\nstops at `Class.AudioPlayer.TimeLength|TimeLength`.\n\nIf the `Class.AudioPlayer.PlaybackRegion|PlaybackRegion` maximum is\n**less** than the `Class.AudioPlayer.TimeLength|TimeLength`, the sound\nstops at exactly the `Class.AudioPlayer.PlaybackRegion|PlaybackRegion`\nmaximum.\n\nIf the `Class.AudioPlayer.PlaybackRegion|PlaybackRegion` minimum\n**equals** the `Class.AudioPlayer.PlaybackRegion|PlaybackRegion` maximum,\nthe sound plays in its entirety.\n",
+      "code_samples": [],
+      "type": "NumberRange",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Regions",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

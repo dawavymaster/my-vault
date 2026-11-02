@@ -1,0 +1,58 @@
+{
+  "symbol_id": "classes/PolicyService/methods/PolicyService:GetPolicyInfoForPlayerAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PolicyService.yaml",
+  "source_sha256": "cf00a64b120e7ee6dc4de4caf1bfce75e696986c52cd3b4e74c5e63057f8e870",
+  "member_sha256": "d982e441671b1de1797f2a63143bd29156dd383414ab81c5450a37272fd9f586",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "PolicyService:GetPolicyInfoForPlayerAsync",
+      "summary": "Returns policy information about a player based on geolocation, age group,\nand platform.\n",
+      "description": "Returns policy information about a player based on geolocation, age group,\nand platform. The structure of the returned dictionary is as follows:\n\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Type</th>\n<th>Required for</th>\n<th>Description</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><code>AreAdsAllowed</code></td>\n<td>Boolean</td>\n<td>Any experience that includes <a href=\"../../../production/monetization/immersive-ads.md\">immersive ads</a>.</td>\n<td>When <code>true</code>, the player might see immersive ads within an experience.</td>\n</tr>\n<tr>\n<td><code>ArePaidRandomItemsRestricted</code></td>\n<td>Boolean</td>\n<td>Any experience that has paid random items.</td>\n<td>When <code>true</code>, the player can <b>not</b> interact with paid random item generators, either via in‑experience currency bought with Robux or Robux directly.</td>\n</tr>\n<tr>\n<td><code>IsContentSharingAllowed</code></td>\n<td>Boolean</td>\n<td>Any feature in the experience that enables users to create content (e.g. text, images, video, audio) that other users can see in the experience or allows user to share content within experiences.</td>\n<td>When <code>true</code>, the player can use features related to sharing UGC within an experience, such as uploading a screen capture, sharing a video, or posting an image to a content feed that other users can see.</td>\n</tr>\n<tr>\n<td><code>IsEligibleToPurchaseCommerceProduct</code></td>\n<td>Boolean</td>\n<td>Any experience that wants to sell <a href=\"../../../production/monetization/commerce-products.md\">commerce products</a>.</td>\n<td>When <code>true</code>, the player is eligible to purchase commerce products within an experience.</td>\n</tr>\n<tr>\n<td><code>IsEligibleToPurchaseSubscription</code></td>\n<td>Boolean</td>\n<td>Any experience that wants to sell subscriptions.</td>\n<td>When <code>true</code>, the player is eligible to purchase subscriptions within an experience.</td>\n</tr>\n<tr>\n<td><code>IsPaidItemTradingAllowed</code></td>\n<td>Boolean</td>\n<td>Any experience that allows users to purchase virtual items that they can trade with other players.</td>\n<td>When <code>true</code>, the player can trade virtual items that they purchased with in-experience currency or Robux.</td>\n</tr>\n<tr>\n<td><code>IsPhotoToAvatarAllowed</code></td>\n<td>Boolean</td>\n<td>Any experience that uses the Photo-to-Avatar APIs.</td>\n<td>When <code>true</code>, the player is permitted by policy to use the Photo-to-Avatar API `Class.AvatarCreationService:PromptSelectAvatarGenerationImageAsync()`. This flag reflects age (for example, users under 13) and regional restrictions, which are evaluated server-side. Check it before calling Photo-to-Avatar APIs to avoid policy-related errors. Note that a <code>true</code> value does not by itself guarantee the prompt will succeed: camera and photo-library availability is checked separately on the player's device, so calls can still fail on platforms where camera access is unavailable.</td>\n</tr>\n<tr>\n<td><code>IsSubjectToChinaPolicies</code></td>\n<td>Boolean</td>\n<td>Any experience that is available in China.</td>\n<td>When <code>true</code>, an experience should enforce compliance changes. See <a href=\"https://devforum.roblox.com/t/new-programs-available-roblox-china-licensed-to-operate/1023361\">this forum post</a> for more information.</td>\n</tr>\n<tr>\n<td><code>AllowedExternalLinkReferences</code></td>\n<td>Array</td>\n<td>Not required.</td>\n<td>This is a legacy field. It always returns an empty array.</td>\n</tr>\n<tr>\n<td><code>IsEndlessContentLoadAllowed</code></td>\n<td>Boolean</td>\n<td>Any experience that includes a feature where content loads automatically and endlessly as the user scrolls, such as a feed, providing an endless flow of media content without requiring the user to engage in any specific interaction such as manual \"load more\" actions or separate pagination.</td>\n<td>When <code>true</code>, the player can use features with endless content loading within an experience.</td>\n</tr>\n<tr>\n<td><code>IsEndlessContentAutoplayAllowed</code></td>\n<td>Boolean</td>\n<td>Any experience that contains media content (video or audio) that automatically and endlessly plays without requiring user interaction or initiation, for example clicking a play button.</td>\n<td>When <code>true</code>, the player can use features within an experience that automatically and endlessly play media content.</td>\n</tr>\n</tbody>\n</table>\n\n##### Exceptions\n\nLike any async call, this method needs to be wrapped in\n`Global.LuaGlobals.pcall()` and error-handled properly. A full list of\npossible error messages and their reasons is:\n\n<table>\n<thead>\n<tr>\n<th>Message</th>\n<th>Reason</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Instance was not a player</td>\n<td>The <code>player</code> parameter is not a <code>Class.Player</code> instance.</td>\n</tr>\n<tr>\n<td>Players not found</td>\n<td>Internal error that the <code>Class.Players</code> object is missing.</td>\n</tr>\n <tr>\n<td>This method cannot be called on the client for a non-local player</td>\n<td>This method cannot be called on the client for a non-local <code>Class.Player</code>.</td>\n</tr>\n<tr>\n<td>GetPolicyInfoForPlayerAsync is called too many times</td>\n<td>Internal error that <code>GetPolicyInfoForPlayerAsync()</code> is called more than 100 (current setting) times before an HTTP response comes back.</td>\n</tr>\n</tbody>\n</table>\n\nSee also `Class.LocalizationService:GetCountryRegionForPlayerAsync()`\nwhich returns a country/region code string according to the player's\nclient IP geolocation.\n",
+      "code_samples": [
+        "getting-policy-information-for-a-player",
+        "getting-policy-for-a-player-for-commerce-products"
+      ],
+      "parameters": [
+        {
+          "name": "player",
+          "type": "Instance",
+          "default": null,
+          "summary": "The `Class.Player` to get policy information for.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Dictionary",
+          "summary": "A dictionary containing information about the policy information of\nthe requested player; see above for the dictionary structure.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

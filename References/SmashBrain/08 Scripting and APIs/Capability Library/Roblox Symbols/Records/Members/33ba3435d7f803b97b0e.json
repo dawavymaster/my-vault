@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/AnimationTrack/properties/AnimationTrack.Looped",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AnimationTrack.yaml",
+  "source_sha256": "ec10cd0f8e13fc44e65dc673b504744493f8047b4c422f833f143931f7e5e899",
+  "member_sha256": "b4ca03edcb333c43736c28dc23e523438a1058d4be6bf0ace58445a484b51b72",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AnimationTrack.Looped",
+      "summary": "Sets whether the animation will repeat after finishing. If it is changed\nwhile playing the result will take effect after the animation finishes.\n",
+      "description": "This property sets whether the animation will repeat after finishing. If\nit is changed while playing the result will take effect after the\nanimation finishes.\n\nThis property defaults to how it was set in the\n[Animation Editor](../../../animation/editor.md). However, this property\ncan be changed, allowing control over the `Class.AnimationTrack` while it\nis running. This property also correctly handles animations played in\nreverse (negative `Class.AnimationTrack.Speed`). After the first keyframe\nis reached, it will restart at the last keyframe.\n",
+      "code_samples": [
+        "Animation-Looping",
+        "AnimationTrack-DidLoop"
+      ],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Animation"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Lighting/properties/Lighting.OutdoorAmbient",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Lighting.yaml",
+  "source_sha256": "cfb69e7518308d9da487d301f44decff24024501a16e5517006248df6a6a3378",
+  "member_sha256": "0d94e4d63fa331f626f7d86846a658c1089f80626c10624716fc62e9a6ae7671",
+  "source_ordinals": [
+    15
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Lighting.OutdoorAmbient",
+      "summary": "The lighting hue applied to outdoor areas.\n",
+      "description": "`OutdoorAmbient` is the lighting hue applied to outdoor areas.\n\n`OutdoorAmbient` defaults to `[127, 127, 127]`. As long as the red, green,\nand blue channels of `Class.Lighting.Ambient|Ambient` do not exceed the\ncorresponding channels in `OutdoorAmbient`, the hue of the lighting in\noutdoor areas will be determined by this property.\n\nThe effective `OutdoorAmbient` value is clamped to be greater than or\nequal to `Class.Lighting.Ambient|Ambient` in all channels, meaning that if\na channel of `Class.Lighting.Ambient|Ambient` exceeds its corresponding\n`OutdoorAmbient` channel, the hue of `Class.Lighting.Ambient|Ambient` will\nbegin to apply to outdoor areas.\n\nNote that when `Class.Lighting.GlobalShadows|GlobalShadows` is disabled,\nthere is no distinction between areas occluded from the sky and\nnon‑occluded areas. In this case, `OutdoorAmbient` will be ignored and the\nhue from the `Class.Lighting.Ambient|Ambient` property will be applied\neverywhere.\n",
+      "code_samples": [],
+      "type": "Color3",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Environment"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

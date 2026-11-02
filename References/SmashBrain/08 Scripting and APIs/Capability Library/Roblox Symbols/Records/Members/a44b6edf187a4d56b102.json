@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/DataModel/properties/DataModel.PrivateServerOwnerId",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DataModel.yaml",
+  "source_sha256": "6ccd3a610059f42a9384fddbb5fb2daa45fc687c813f83d168b5e0343d5503a5",
+  "member_sha256": "49ef72f1b3f7979b3893b2a51d2d4e581a1d9501358e5f5f9e7ae5973e6bb430",
+  "source_ordinals": [
+    11
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "DataModel.PrivateServerOwnerId",
+      "summary": "Describes the `Class.Player.UserId|UserId` of the `Class.Player` that owns\nthe private server if the server is private.\n",
+      "description": "This property describes the `Class.Player.UserId|UserId` of the\n`Class.Player` that owns the\n[private server](../../../production/monetization/private-servers.md) if\nthe server is private.\n\nIf the server is a standard or reserved server then this property will be\nset to `0`.\n\nThis property could be used to identify if a `Class.Player` is the owner\nof the private server, for example:\n\n```lua\nlocal Players = game:GetService(\"Players\")\n\n-- is this a private server?\nif game.PrivateServerId ~= \"\" and game.PrivateServerOwnerId ~= 0 then\n\n    -- listen for new players being added\n    Players.PlayerAdded:Connect(function(player)\n\n        -- check if the player is the server owner\n        if player.UserId == game.PrivateServerOwnerId then\n            print(\"The private server owner has joined the game\")\n        end\n    end)\nend\n```\n\nSee also:\n\n- `Class.DataModel.PrivateServerId`, a property describing the unique ID\n  of private and\n  `Class.TeleportService:ReserveServerAsync()|reserved servers`\n",
+      "code_samples": [
+        "detecting-private-servers"
+      ],
+      "type": "int64",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "ServiceProvider"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

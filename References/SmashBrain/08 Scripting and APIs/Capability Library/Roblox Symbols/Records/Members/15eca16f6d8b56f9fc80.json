@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/TorsionSpringConstraint/properties/TorsionSpringConstraint.MaxAngle",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TorsionSpringConstraint.yaml",
+  "source_sha256": "b6c5f64d531e64e7452942b99afbb2be72a689cb0cb2b2434d08d9401ede55d7",
+  "member_sha256": "607934e6155a292ec00a3a3df76862dc706c10302fac76c3733b9afabdd17e99",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TorsionSpringConstraint.MaxAngle",
+      "summary": "The maximum angle of the constraint's limiting cone.\n",
+      "description": "This property determines the maximum angle (in degrees) of the torsion\nspring's limiting cone. The limiting cone is formed at the position of the\nconstraint's `Class.Constraint.Attachment0|Attachment0` around its\nsecondary axis with an angle equal to\n`Class.TorsionSpringConstraint.MaxAngle|MaxAngle`. Default value is 45\ndegrees.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Limits",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

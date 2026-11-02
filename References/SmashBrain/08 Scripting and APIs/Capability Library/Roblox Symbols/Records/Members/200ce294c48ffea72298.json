@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/Camera/properties/Camera.MaxAxisFieldOfView",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Camera.yaml",
+  "source_sha256": "2a0c038e5cb21dbc34610adc5be64bbe604e8222a83edf2cc2b2b08c779c0ee6",
+  "member_sha256": "7a82043d2e977076fabf58172c4f26cfca7ee6bc93c3233f536ccdee1eaffff8",
+  "source_ordinals": [
+    11
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Camera.MaxAxisFieldOfView",
+      "summary": "Sets the angle of the camera's field of view along the longest viewport\naxis.\n",
+      "description": "The `MaxAxisFieldOfView` property sets how many degrees along the longest\nviewport axis the camera can view.\n\nWhen the longest axis is the vertical axis, this property will behave\nsimilar to the `Class.Camera.FieldOfView|FieldOfView` property. This is\ngenerally the case when a device is in a portrait orientation. In a\nlandscape orientation, the longest axis will be the horizontal axis; in\nthis case, the property describes the horizontal field of view of the\n`Class.Camera`.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Camera",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

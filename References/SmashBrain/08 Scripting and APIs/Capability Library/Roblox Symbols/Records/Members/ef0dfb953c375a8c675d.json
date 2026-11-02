@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Player/properties/Player.DevTouchMovementMode",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "03174eafc99f2903b6b9ecfe96aeb60e7acb09fe426bbe2abb1e60c13a94d719",
+  "source_ordinals": [
+    17
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Player.DevTouchMovementMode",
+      "summary": "Determines player's character movement mode when using a touch-enabled\ndevice.\n",
+      "description": "This property determines the manner in which a player moves their\ncharacter when using a `Class.UserInputService.TouchEnabled|TouchEnabled`\ndevice. This property cannot be set using a `Class.LocalScript` (it must\nbe set on the server using a `Class.Script`).\n\nThe default value of this property is determined by\n`Class.StarterPlayer.DevTouchMovementMode`.\n\nThis property doesn't affect players who aren't using a\n`Class.UserInputService.TouchEnabled|TouchEnabled` device. See\n`Class.Player.DevComputerMovementMode|DevComputerMovementMode` instead.\n",
+      "code_samples": [],
+      "type": "DevTouchMovementMode",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Control",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

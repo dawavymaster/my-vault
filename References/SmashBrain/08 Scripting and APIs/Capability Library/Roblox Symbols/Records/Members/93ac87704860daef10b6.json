@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ScrollingFrame/properties/ScrollingFrame.MidImage",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ScrollingFrame.yaml",
+  "source_sha256": "e08dcfb8d9de984ff41e7dca14e4972958cc9a3d48c04b3c3c8b75774b674e1a",
+  "member_sha256": "052eca53eea1c3b7f187b2ff601e8336a6c544d11f336ab05ac971a25d4cbee4",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ScrollingFrame.MidImage",
+      "summary": "Image which spans the area between\n`Class.ScrollingFrame.TopImage|TopImage` and\n`Class.ScrollingFrame.BottomImage|BottomImage` (rotated 90&deg;\ncounterclockwise for a horizontal scroll bar).\n",
+      "description": "Image which spans the area between\n`Class.ScrollingFrame.TopImage|TopImage` and\n`Class.ScrollingFrame.BottomImage|BottomImage` (rotated 90&deg;\ncounterclockwise for a horizontal scroll bar). This image automatically\nscales to fill the space between the cap segments.\n\n<img src=\"/assets/ui/ui-objects/ScrollingFrame-Scroll-Bar-Elements.png\" width=\"600\" alt=\"Diagram showing the three image asset elements which construct a scrolling frame's scroll bar.\" />\n",
+      "code_samples": [],
+      "type": "ContentId",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Scrolling",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

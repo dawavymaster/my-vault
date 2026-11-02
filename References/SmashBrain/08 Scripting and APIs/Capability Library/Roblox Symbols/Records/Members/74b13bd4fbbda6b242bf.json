@@ -1,0 +1,58 @@
+{
+  "symbol_id": "classes/ContextActionService/methods/ContextActionService:BindActivate",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ContextActionService.yaml",
+  "source_sha256": "38278733faeb7c90400e8832a3c9533fc150b7c6d886de1ae35d80b8efe1f215",
+  "member_sha256": "c80ba440b175890b36d6b87a462effecd60c861e735b9b7854574b85ecbda47b",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ContextActionService:BindActivate",
+      "summary": "Bind a `Enum.KeyCode` with a specific `Enum.UserInputType` to trigger\n`Class.Tool.Activation` and `Class.ClickDetector` events.\n",
+      "description": "Bind a `Enum.KeyCode` that can be used with a `Enum.UserInputType` to\nactivate `Class.ClickDetector` events, `Class.Tool|Tools`, and\n`Class.GuiButton|GuiButtons`. When the given key/button is pressed, it\nfires the `Class.Mouse.Button1Down` event on the mouse sent to\n`Class.Tool.Equipped`. This in turn fires the `Class.Tool.Activated` event\nif `Class.Tool.ManualActivationOnly` is not set to true. For gamepad\ninput, this function is called by the default control scripts in order to\nbind the ButtonR2 `Enum.KeyCode`.\n\nNote that the `Enum.UserInputType` specified must be `Keyboard` or\n`Gamepad1` through `Gamepad8` in order to be valid.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "userInputTypeForActivation",
+          "type": "UserInputType",
+          "default": null,
+          "summary": "Must be Keyboard or Gamepad1 through Gamepad8.\n"
+        },
+        {
+          "name": "keyCodesForActivation",
+          "type": "Tuple",
+          "default": null,
+          "summary": "Any number of `Enum.KeyCode` values that trigger `Class.Tool`\nactivation for the specified `Enum.UserInputType`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

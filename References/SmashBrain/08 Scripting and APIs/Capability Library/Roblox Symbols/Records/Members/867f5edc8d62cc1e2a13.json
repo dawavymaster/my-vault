@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/LocalizationService/methods/LocalizationService:GetTableEntries",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/LocalizationService.yaml",
+  "source_sha256": "0a6345bbac7dce888699c811feb34741540be53b826de61a8ea23ed10b18bc49",
+  "member_sha256": "4fb84458e4c68366ee7f5ace9ac37e75efce9ba953275ba1ce4b7df871492db7",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "LocalizationService:GetTableEntries",
+      "summary": "Gets all entries used for automated localization.\n",
+      "description": "Returns an `Array`, where each element of the returned `Array` is itself\nan `Array` of entries in the same format as described in\n`Class.LocalizationTable:GetEntries()`. The order of the elements in the\nreturned `Array` is the same order that the\n`Class.LocalizationTable|LocalizationTables` will be searched through to\nattempt automated localization for the provided `Class.Instance`. The\nentry elements within a particular `Class.LocalizationTable` are returned\nin an unspecified order.\n\nThis function returns entries regardless of whether the object is a\n`Class.GuiBase2d` with `Class.GuiBase2d.AutoLocalize` enabled. An object\nthat is a `Class.GuiBase2d` will not actually be automatically localized\nunless `Class.GuiBase2d.AutoLocalize` is enabled.\n\nThe ordering of the tables is as follows:\n\n- First, it looks for the earliest `Class.GuiBase2d` ancestor of the\n  object (including the provided object) that has a\n  `Class.GuiBase2d.RootLocalizationTable`. Tables then append in the same\n  order as described in `Class.GuiBase2d.RootLocalizationTable` by going\n  up through the `Class.LocalizationTable` ancestors of that\n  `Class.GuiBase2d.RootLocalizationTable`. If no such\n  `Class.GuiBase2d.RootLocalizationTable` is found, no tables append in\n  this step. If `instance` is `nil`, no tables append in this step.\n- Next, tables from the `Class.LocalizationTable` hierarchy under\n  `Class.LocalizationService` append. For each child\n  `Class.LocalizationTable` of `Class.LocalizationService`, it appends\n  tables going up from the lowest descendant `Class.LocalizationTable` of\n  the tables parented to the service, all the way up to the children of\n  the service. If there are no children of `Class.LocalizationService`\n  that are `Class.LocalizationTable|LocalizationTables`, then no tables\n  append in this step.\n- Finally, the cloud `Class.LocalizationTable` appends to the array. If\n  there is no cloud `Class.LocalizationTable`, or the cloud\n  `Class.LocalizationTable` has not yet loaded, then no table appends in\n  this step.\n\nThis function does not yield. It will not wait until the cloud\n`Class.LocalizationTable` has loaded.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "instance",
+          "type": "Instance",
+          "default": "nil",
+          "summary": "The `Class.Instance` for which to retrieve the ordered localization\ntable entries. If nil, only entries from the\n`Class.LocalizationService` hierarchy and the cloud\n`Class.LocalizationTable` are returned.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "An array of arrays, where each array is in the same format as\ndescribed in `Class.LocalizationTable:GetEntries()`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

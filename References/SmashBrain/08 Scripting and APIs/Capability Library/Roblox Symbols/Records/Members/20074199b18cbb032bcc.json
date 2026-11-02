@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/BodyPosition/properties/BodyPosition.D",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BodyPosition.yaml",
+  "source_sha256": "84747b30a65a8b77746d3b590006eb81b3643651ed84dc9576eb05c095462a87",
+  "member_sha256": "154be092d9ddbde1cc2fd455cf7c9ad928023705006248c71e04be70e50c0412",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BodyPosition.D",
+      "summary": "Determines the amount of dampening to use in reaching the goal\n`Class.BodyPosition.Position|Position`.\n",
+      "description": "This property determines how much dampening will be applied to the force\nused toward reaching the goal `Class.BodyPosition.Position|Position`. When\nthe assembly approaches the goal position it needs to decelerate,\notherwise it will move past the goal and have to stop and re-accelerate\nback toward the goal. This is often creates an undesirable\n\"rubber‑banding\" effect, avoided by applying dampening. The higher this\nvalue is set, the greater the dampening curve becomes, or the slower the\nassembly will approach the goal position.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Goals",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "Deprecated"
+    ],
+    "deprecation_message": "This object is deprecated and should not be used for new work. Use\n`Class.AlignPosition` instead, and see the\n[legacy conversion notes](../../../physics/mover-constraints.md#legacy-mover-conversion).\n",
+    "inherits": [
+      "BodyMover"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/ProximityPrompt/properties/ProximityPrompt.RootLocalizationTable",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ProximityPrompt.yaml",
+  "source_sha256": "09c62ad4ba5cb22a8e8bbf23d6bc4e632a0a4221652e52d1a025788c46208fe0",
+  "member_sha256": "bd0a58894d64abe1e8f1d6932f175d7c83cef298450edcb7faa000a17952b733",
+  "source_ordinals": [
+    12
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ProximityPrompt.RootLocalizationTable",
+      "summary": "A reference to a `Class.LocalizationTable` to be used to apply automated\nlocalization to this prompt's `Class.ProximityPrompt.ActionText` and\n`Class.ProximityPrompt.ObjectText`.\n",
+      "description": "This property serves as a reference to the `Class.LocalizationTable` used\nto apply automated localization to the prompt's\n`Class.ProximityPrompt.ActionText` and `Class.ProximityPrompt.ObjectText`.\nIn order for this to apply, `Class.ProximityPrompt.AutoLocalize` must be\nset.\n\nDevelopers can set this to reference a LocalizationTable anywhere in the\n`Class.DataModel`. It is not required to be a child of\n`Class.LocalizationService`. If there is no translation available in the\nreferenced table it will look for a translation in the parent of that\ntable, if it is also a LocalizationTable, and so on.\n",
+      "code_samples": [],
+      "type": "LocalizationTable",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Localization",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI",
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

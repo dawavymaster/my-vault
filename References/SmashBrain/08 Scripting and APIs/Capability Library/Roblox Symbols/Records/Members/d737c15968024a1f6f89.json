@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/VirtualInput/methods/VirtualInput:SendTextInput",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VirtualInput.yaml",
+  "source_sha256": "c6186a47dc3a63bd1a5ad06933df5abebf51a4ca4db68986b7bf14f0d95d206e",
+  "member_sha256": "d1ae56a255fec2574d2e7c9b2d6d0daa2326ff7b3fb361fafd4e56650eb05a93",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "VirtualInput:SendTextInput",
+      "summary": "Injects a text input event as if the specified string was typed on a\nkeyboard.\n",
+      "description": "This method injects a text input event, routing the given string directly\nto the focused `Class.TextBox` or the experience's text input handler as\nif the player typed it on a physical keyboard. This is useful for\npopulating text fields without needing to simulate individual key presses.\n\nThis method throws a runtime error if `Class.CoreGui` has keyboard focus,\nwhich includes a `Class.TextBox` inside `Class.CoreGui` being focused, a\n`Class.CoreGui` element selected for keyboard or gamepad navigation, or\nthe in-game escape menu being open.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "text",
+          "type": "string",
+          "default": null,
+          "summary": "The string to inject as text input.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

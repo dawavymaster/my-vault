@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/TextChannel/methods/TextChannel:AddUserAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextChannel.yaml",
+  "source_sha256": "e0f6a686ba1232e37dd5d6a9bef0560d0c58ebd8627b1a3ecff2132d031a0779",
+  "member_sha256": "67ec1e23273ec2c258cb9e75594ccec2e43e5599f7a5368b6815dff76994fc56",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "TextChannel:AddUserAsync",
+      "summary": "Adds a `Class.TextSource` to the `Class.TextChannel` given userId of a\n`Class.Player`.\n",
+      "description": "Adds a `Class.TextSource` to the `Class.TextChannel` given userId of the\nuser (with `Class.Player.UserId`). Can only be used in a `Class.Script`.\n\nIf a `Class.TextSource` representing the user does not exist, this adds a\n`Class.TextSource`.\n\nIf a `Class.TextSource` representing the user does exist, this returns the\n`Class.TextSource`.\n\nIf the user has chat off or isn't in the server, this returns a tuple\n`nil`, `false`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "userId",
+          "type": "User",
+          "default": null,
+          "summary": "The userId of the `Class.Player`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "Returns `Class.TextSource` and `true` if a new `Class.TextSource` is\ncreated for the user, `Class.TextSource` and `false` if there is an\nexisting `Class.TextSource`, or `nil` and `false` if the user has chat\noff or is not in this server.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

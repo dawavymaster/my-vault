@@ -1,0 +1,29 @@
+{
+  "symbol_id": "datatypes/Region3/properties/Region3.CFrame",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/Region3.yaml",
+  "source_sha256": "043aa7d9f82308af8dcae17a898e5b53fb02fac11cc192a4b9ce8250cdd8c4a4",
+  "member_sha256": "f374fcdae44f0ee92b89308d423a676144f83acc50a3f37a0d8515c24331b423",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Region3.CFrame",
+      "type": "CFrame",
+      "summary": "The center location and rotation of the `Datatype.Region3`.\n",
+      "description": "The `Datatype.CFrame` representing the center position and orientation of\nthe `Datatype.Region3`. The position component is the midpoint of the\n`min` and `max` vectors passed to `Datatype.Region3.new()`, computed as\n`(min + max) / 2`. Because a `Datatype.Region3` is always axis-aligned,\nthe rotation component of the returned `Datatype.CFrame` is always the\nidentity (no rotation). This property is read-only.\n",
+      "default": null,
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

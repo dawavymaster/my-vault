@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/WrapLayer/properties/WrapLayer.Puffiness",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/WrapLayer.yaml",
+  "source_sha256": "e66fcfd6fbac17ffe2d0af4569f230cc2552e991ea1c2443b38785e60f9504e2",
+  "member_sha256": "072993030b1e49044db975f41158477070e893f85880cdc00b910e09c902dd40",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "WrapLayer.Puffiness",
+      "summary": "Controls how much underlying clothing items inflate the current clothing\nitem.\n",
+      "description": "Controls how much underlying clothing items inflate the current clothing\nitem.\n\nValid range is -1 to 1. A value of -1 compresses the clothing, body, and\nall underlying layers such that the clothing itself takes the shape of the\nbody. A value of 0 makes the clothing item fit as if it was the only piece\nof clothing being worn, compressing all underlying layers. A value of 1\n(default) never compresses anything and infinitely inflates over\nunderlying clothing items.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "BaseWrap"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

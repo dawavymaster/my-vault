@@ -1,0 +1,58 @@
+{
+  "symbol_id": "classes/Humanoid/methods/Humanoid:Move",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "3b1e12a4dfc273471fc1971929d71106fa7fd5ea195ee0f8647a40470af33831",
+  "source_ordinals": [
+    24
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Humanoid:Move",
+      "summary": "Causes the `Class.Humanoid` to walk in the given direction.\n",
+      "description": "This method causes the `Class.Humanoid` to walk in the given\n`Datatype.Vector3` direction.\n\nBy default, the direction is in world terms, but if the `relativeToCamera`\nparameter is `true`, the direction is relative to the `Datatype.CFrame` of\nthe `Class.Workspace.CurrentCamera|CurrentCamera`. As the negative **Z**\ndirection is considered \"forwards\" in Roblox, the following code will make\nthe humanoid walk in the direction of the\n`Class.Workspace.CurrentCamera|CurrentCamera`.\n\n```lua\nhumanoid:Move(Vector3.new(0, 0, -1), true)\n```\n\nWhen this method is called, the `Class.Humanoid` will move until the\nmethod is called again. However, this method will be overwritten in the\nnext frame by Roblox's default character control script. This can be\navoided by either calling this function every frame using\n`Class.RunService:BindToRenderStep()` (see example), or overwriting the\ncontrol scripts in `Class.StarterPlayerScripts`.\n\nThis method can be called on the server, but this should only be done when\nthe server has [network ownership](../../../physics/network-ownership.md)\nof the humanoid's assembly.\n\nSee also `Class.Humanoid:MoveTo()` which makes a`Class.Humanoid` walk to a\npoint, and `Class.Player:Move()` which effectively calls this function.\n",
+      "code_samples": [
+        "moving-a-humanoid-forwards"
+      ],
+      "parameters": [
+        {
+          "name": "moveDirection",
+          "type": "Vector3",
+          "default": null,
+          "summary": "The direction to walk in.\n"
+        },
+        {
+          "name": "relativeToCamera",
+          "type": "boolean",
+          "default": false,
+          "summary": "Set to `true` if the `moveDirection` parameter should be taken as\nrelative to the `Class.Workspace.CurrentCamera|CurrentCamera`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AvatarBehavior"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

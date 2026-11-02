@@ -1,0 +1,40 @@
+{
+  "symbol_id": "libraries/utf8/functions/utf8.char",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/libraries/utf8.yaml",
+  "source_sha256": "11a244eabe27029423bc757e8e32ddb8e9e52d62181bc9abb914745a6f0a7ecd",
+  "member_sha256": "e706e3dc984b50ec7f025e6bc73c5e6cc753b564b3e236a938916435c42c7801",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "utf8.char",
+      "summary": "Converts zero or more codepoints to UTF-8 byte sequences.\n",
+      "description": "Receives zero or more codepoints as integers, converts each one to its\ncorresponding UTF-8 byte sequence and returns a string with the\nconcatenation of all these sequences.\n",
+      "parameters": [
+        {
+          "name": "codepoints",
+          "type": "Tuple<int>",
+          "default": null,
+          "summary": "Zero or more integer codepoints in the range `[0, 0x10ffff]` to\nencode.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "string",
+          "summary": "A string containing the concatenated UTF-8 byte sequences for each\ncodepoint.\n"
+        }
+      ],
+      "tags": [],
+      "code_samples": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "library",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

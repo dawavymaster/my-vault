@@ -1,0 +1,145 @@
+{
+  "reviewed_utc": "2026-10-18T00:28:11.165403+00:00",
+  "status": "representative-text-comparison-complete",
+  "source_commit": "e5c0c74ac812dbc0b3975a00b461c0ef6d953d74",
+  "method": "Direct filesystem reading of pinned RST source and converted Markdown; focused or full scope listed separately. No source figures, native UI render or Blender implementation tested.",
+  "cases": [
+    {
+      "source_path": "copyright.rst",
+      "output_path": "Manual/copyright.md",
+      "scope": "Full source and full conversion",
+      "result": "representative text conversion passed within stated scope",
+      "findings": "Verified software GPL remains separate from manual CC BY-SA; exclusions, required attribution, source/license links and conservative parsed-literal omission are visible.",
+      "source_sha256": "db0d5c16b991aa53a2c0f9c39de3168d4e28dbef93938e55c86fe4e14686a1e4",
+      "output_sha256": "6b7fa2e85d127f0b3a19500906ea72741ca6a3865a6d1cea47466ddc3c6c89ee",
+      "source_url": "https://projects.blender.org/blender/blender-manual/src/commit/e5c0c74ac812dbc0b3975a00b461c0ef6d953d74/manual/copyright.rst"
+    },
+    {
+      "source_path": "animation/armatures/bones/properties/deform.rst",
+      "output_path": "Manual/animation/armatures/bones/properties/deform.md",
+      "scope": "Full source and full conversion",
+      "result": "representative text conversion passed within stated scope",
+      "findings": "Deform, Envelope, envelope distance/weight/multiply and head/tail radii prose, headings, UI reference and links remain associated; source figure references are external.",
+      "source_sha256": "524a94539cd6bc995b8fb226495362aa94e8b5d004593a6f895d1e00698768a6",
+      "output_sha256": "1a23f8db21bfa67396c68ce367cc6ed1ddf3e46659d76b344016d8b8813113e8",
+      "source_url": "https://projects.blender.org/blender/blender-manual/src/commit/e5c0c74ac812dbc0b3975a00b461c0ef6d953d74/manual/animation/armatures/bones/properties/deform.rst"
+    },
+    {
+      "source_path": "compositing/types/filter/filter.rst",
+      "output_path": "Manual/compositing/types/filter/filter.md",
+      "scope": "Full source and full conversion",
+      "result": "representative text conversion passed within stated scope",
+      "findings": "Inputs, outputs, nine source figure cells and the empty final cell remain in a five-row two-column structure with options/captions; no image inspection is claimed.",
+      "source_sha256": "7aaff570753104bc0cf709b4e8701410a4dc357eb76c6bd458d2c8ae2000c6f0",
+      "output_sha256": "7795826fb3f5a93b918c730c64dd4b6881fd11beb660116506b01ab76deaafa6",
+      "source_url": "https://projects.blender.org/blender/blender-manual/src/commit/e5c0c74ac812dbc0b3975a00b461c0ef6d953d74/manual/compositing/types/filter/filter.rst"
+    },
+    {
+      "source_path": "compositing/types/color/mix_color.rst",
+      "output_path": "Manual/compositing/types/color/mix_color.md",
+      "scope": "Full source and full conversion",
+      "result": "representative text conversion passed within stated scope",
+      "findings": "Include-only source maps to the local shared shader mix page; start-after boundary is shown, and content is explicitly linked rather than falsely represented as expanded.",
+      "source_sha256": "25e116a8a63c44476943819e80ce7bc8ef887e0f6a4cd7df7d45d1baaadd58fc",
+      "output_sha256": "9a4443c9d13f0f26dcb1a270048eb3eb757ff3628aa91f766e5aa0e8ead49b99",
+      "source_url": "https://projects.blender.org/blender/blender-manual/src/commit/e5c0c74ac812dbc0b3975a00b461c0ef6d953d74/manual/compositing/types/color/mix_color.rst"
+    },
+    {
+      "source_path": "glossary/index.rst",
+      "output_path": "Manual/glossary/index.md",
+      "scope": "Focused opening terms: Active, Action, Alpha Channel and nested alpha definitions, Ambient Light/Occlusion",
+      "result": "representative text conversion passed within stated scope",
+      "findings": "Verified glossary term anchors, local document/term links and nested definition associations. Grouped glossary parsing repaired a nested-formatting problem. This is not a review of the full glossary.",
+      "source_sha256": "d519bd37745c623652fb6e88a58d07a273214caaedc2ad484a773513ce8e0116",
+      "output_sha256": "64aa9bf04b455568e4f433907048c18cbb0cdad7bc294ffd6bb217b7769bc352",
+      "source_url": "https://projects.blender.org/blender/blender-manual/src/commit/e5c0c74ac812dbc0b3975a00b461c0ef6d953d74/manual/glossary/index.rst"
+    },
+    {
+      "source_path": "animation/drivers/drivers_panel.rst",
+      "output_path": "Manual/animation/drivers/drivers_panel.md",
+      "scope": "Focused variables/rotation/expression sections plus corresponding converted sections",
+      "result": "representative text conversion passed within stated scope",
+      "findings": "Math notation and identifiers remain while executable-shaped examples link upstream; Simple Expressions cross-reference resolves locally; use-self dependency warning retained. Corrected field-role list prefix artifacts and a missed dotted executable example.",
+      "source_sha256": "dd8c58e835ded22dc01dc803c844fcd7a6d3b997df1e428467a90613e4ba8c88",
+      "output_sha256": "33611e9593274f559b5c3b42c6295fb07ae3e95d2d5c6f4554f4d125ecbdb1c7",
+      "source_url": "https://projects.blender.org/blender/blender-manual/src/commit/e5c0c74ac812dbc0b3975a00b461c0ef6d953d74/manual/animation/drivers/drivers_panel.rst"
+    },
+    {
+      "source_path": "modeling/geometry_nodes/utilities/math/float_to_integer.rst",
+      "output_path": "Manual/modeling/geometry_nodes/utilities/math/float_to_integer.md",
+      "scope": "Full source and full conversion",
+      "result": "representative text conversion passed within stated scope",
+      "findings": "Converted the simple grid to a five-column Markdown table. All six numeric rows retained; duplicate border line removed as table syntax. Rounding mode field labels retain associated prose.",
+      "source_sha256": "b845ff517879fd05a868590b1dd75669fd24570f71865cde2ef8e3c474827006",
+      "output_sha256": "eace8789ea274533f0b0f4e3093bfc8d69d1fc3630f7e61c8ac057ddd2a938da",
+      "source_url": "https://projects.blender.org/blender/blender-manual/src/commit/e5c0c74ac812dbc0b3975a00b461c0ef6d953d74/manual/modeling/geometry_nodes/utilities/math/float_to_integer.rst"
+    },
+    {
+      "source_path": "compositing/compositor_system.rst",
+      "output_path": "Manual/compositing/compositor_system.md",
+      "scope": "Focused implicit-conversion grid and adjacent prose",
+      "result": "representative text conversion passed within stated scope",
+      "findings": "Source/target columns and six rows retained; expression-shaped conversion cells conservatively omitted with exact pinned line links. No claim these expressions were tested.",
+      "source_sha256": "40d87fac6318b281acade9ca3c0743d943bdf3e06955c46baa3d6a668b764ee2",
+      "output_sha256": "48210c4ff20e979ab02fd095efd42c7c74cd073a519d8f2a611b86c47d4e3390",
+      "source_url": "https://projects.blender.org/blender/blender-manual/src/commit/e5c0c74ac812dbc0b3975a00b461c0ef6d953d74/manual/compositing/compositor_system.rst"
+    },
+    {
+      "source_path": "animation/drivers/workflow_examples.rst",
+      "output_path": "Manual/animation/drivers/workflow_examples.md",
+      "scope": "First 100 and last 100 source lines, corresponding first 135 and last 110 converted lines plus final verification excerpts",
+      "result": "representative text conversion passed within stated scope",
+      "findings": "Nested automatic numbering now becomes nested Markdown numbering; literal Python bodies and inline arithmetic snippets omitted, prose warnings and math retained, figures linked. Found and fixed enumeration-as-definition and unmarked inline arithmetic cases.",
+      "source_sha256": "79149a8526986c78be9bf062b2a41afa4a0d7111b1bd934ab71f499f0015703c",
+      "output_sha256": "d68c3ccca7ee04998b2cc6311c328e79906602cc9ebdf448f08e61e93db48827",
+      "source_url": "https://projects.blender.org/blender/blender-manual/src/commit/e5c0c74ac812dbc0b3975a00b461c0ef6d953d74/manual/animation/drivers/workflow_examples.rst"
+    },
+    {
+      "source_path": "index.rst",
+      "output_path": "Manual/index.md",
+      "scope": "Opening source navigation and first 95 converted lines",
+      "result": "representative text conversion passed within stated scope",
+      "findings": "Verified development-version substitution, original main sections, local document links, conditional-layout notices, toctree captions/options and external figure placeholders; not a complete visual rendering review.",
+      "source_sha256": "1f308706a2546cd7da2751ec27979048ee7cf72760dab69b4e785597d61b40ba",
+      "output_sha256": "301936382d08cfbf1093479d1a9f0a36025b839c41e8a2704cba74ba24d78289",
+      "source_url": "https://projects.blender.org/blender/blender-manual/src/commit/e5c0c74ac812dbc0b3975a00b461c0ef6d953d74/manual/index.rst"
+    }
+  ],
+  "automatic_checks": {
+    "validated_utc": "2026-10-18T00:27:34.288426+00:00",
+    "imported_pages": 2424,
+    "route_indexes": 12,
+    "markdown_files_including_routes": 2439,
+    "local_links_checked": 19861,
+    "broken_local_targets": [],
+    "missing_block_anchors": [],
+    "duplicate_block_ids": [],
+    "unreachable_imported_pages": [],
+    "metadata_errors": [],
+    "source_hashes_match": true,
+    "output_hashes_match": true,
+    "unclassified_source_lines": 0,
+    "missing_route_candidates_omitted": [],
+    "native_ui_render_test": false,
+    "external_source_urls_live_checked_exhaustively": false
+  },
+  "additional_checks": {
+    "license_text_identical_to_source_repository": true,
+    "obvious_executable_line_prefix_scan": "Only one prose false positive: video_editing/interchange/opentimelineio.md line101, import and export operations. This heuristic is not a licensing certification.",
+    "simple_grid_tables_converted": 3,
+    "review_page_hashes_current": true
+  },
+  "known_limits": [
+    "Imported-unreviewed status remains on all source pages; representative format checks are not full technical review.",
+    "No exhaustive external URL availability check and no native Obsidian rendering test.",
+    "Includes link to the retained source-shaped page or pinned .rst.frag source, not repeated prose; boundary options remain visible.",
+    "Conditional layouts are retained without Sphinx evaluation; some unusual inline markup/substitutions remain visibly source-like.",
+    "Conservative code/literal removal also omits some non-code examples and isolated operator strings; consult pinned originals.",
+    "Line classification and link validation do not prove perfect semantic conversion of all 2424 pages.",
+    "The retained source prose token estimate excludes all inline literals and raw URLs but can include RST role/target tokens; it is not a new authored-research word count."
+  ],
+  "native_ui_render_test": false,
+  "native_blender_test": false,
+  "source_images_visually_reviewed_for_import": false,
+  "authored_studies_created": 0
+}

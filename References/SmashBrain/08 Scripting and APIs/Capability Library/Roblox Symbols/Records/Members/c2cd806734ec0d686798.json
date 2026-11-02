@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/BodyAngularVelocity/properties/BodyAngularVelocity.AngularVelocity",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BodyAngularVelocity.yaml",
+  "source_sha256": "dec5c9d75d2cdd88b9f2c21e911f6591de6d91ecbc759b6a9b51e25eab93f44a",
+  "member_sha256": "1ff9ac057ab23a995566d1f8da0727d4b0ba4026ce167c6d827f160a7cf269f9",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BodyAngularVelocity.AngularVelocity",
+      "summary": "Determines the axis of rotation (direction) and the rotational velocity\n(magnitude) in radians/s.\n",
+      "description": "This property is a `Datatype.Vector3` which determines the goal angular\nvelocity a `Class.BodyAngularVelocity` should maintain through the\nexertion of torque. For this property, the direction of the vector is the\naxis of rotation. The magnitude is the angular velocity in **radians per\nsecond**.\n\nYou can multiply a `Datatype.Vector3` by `Library.math.rad(360)`, or `2π`,\nin order to convert angular frequency (rotations per second) into the\ndesired angular velocity (radians per second).\n",
+      "code_samples": [],
+      "type": "Vector3",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Goals",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "Deprecated"
+    ],
+    "deprecation_message": "This object is deprecated and should not be used for new work. Use\n`Class.AngularVelocity` instead, and see the\n[legacy conversion notes](../../../physics/mover-constraints.md#legacy-mover-conversion).\n",
+    "inherits": [
+      "BodyMover"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

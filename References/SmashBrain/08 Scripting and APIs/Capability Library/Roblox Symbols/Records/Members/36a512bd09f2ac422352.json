@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/RunService/events/RunService.PostSimulation",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/RunService.yaml",
+  "source_sha256": "b522390159a1a4f16b748fd5db7c7d0d14973256d08ab3e26a4134f3d6d54adb",
+  "member_sha256": "5bf35ce8345c15696501b46ecad195e51e0c8ba80ee268ee69a8d580828ac2f4",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "RunService.PostSimulation",
+      "summary": "Fires every frame, after the physics simulation has completed.\n",
+      "description": "The `PostSimulation` event fires every frame, after the physics simulation\nhas completed. The `deltaTimeSim` argument indicates the time that the\ncurrent frame has stepped the physics simulation, not accounting for\nphysics throttling. This may deviate from the actual time between frames\nin Studio edit mode or when framerate is very low.\n\nThis event is useful for making final adjustments to the outcome of the\nsimulation. Following this phase, the engine triggers the\n`Class.RunService.Heartbeat|Heartbeat` event.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "deltaTimeSim",
+          "type": "double",
+          "default": null,
+          "summary": "The time (in seconds) that the current frame has stepped the physics\nsimulation, not accounting for physics throttling.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

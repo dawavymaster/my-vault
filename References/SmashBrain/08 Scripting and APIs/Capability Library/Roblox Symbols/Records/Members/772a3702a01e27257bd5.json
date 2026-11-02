@@ -1,0 +1,56 @@
+{
+  "symbol_id": "classes/ArcHandles/events/ArcHandles.MouseDrag",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ArcHandles.yaml",
+  "source_sha256": "486733bcdddc9ee17a42715b3d1437429703a62ae3b1d44c784e18460d35c463",
+  "member_sha256": "af3d3821e2c650480b58e78bfd99ae1fbeae875519108a2e4411bbc1e8f934d1",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "ArcHandles.MouseDrag",
+      "summary": "Fired when the mouse moves while the MouseButton1Down event has fired, but\nthe left mouse button has not been released yet.\n",
+      "description": "Fired when the mouse moves while the MouseButton1Down event has fired, but\nthe left mouse button has not been released yet.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "axis",
+          "type": "Axis",
+          "default": null,
+          "summary": "The `Enum.Axis` (`X`, `Y`, or `Z`) of the arc handle being dragged.\n"
+        },
+        {
+          "name": "relativeAngle",
+          "type": "float",
+          "default": null,
+          "summary": "The angle, in radians, that the handle has rotated around its axis\nrelative to the start of the drag.\n"
+        },
+        {
+          "name": "deltaRadius",
+          "type": "float",
+          "default": null,
+          "summary": "The change in radius (the cursor's distance from the handle's center)\nrelative to the start of the drag.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Basic",
+        "UI",
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "HandlesBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

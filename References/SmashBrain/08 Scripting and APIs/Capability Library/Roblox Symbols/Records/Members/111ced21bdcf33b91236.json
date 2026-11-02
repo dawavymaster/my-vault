@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/ScriptDebuggerService/methods/ScriptDebuggerService:Evaluate",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ScriptDebuggerService.yaml",
+  "source_sha256": "e5f331e7e5ff5311f43326b6220346a312bad423c96d8e0345c708fc823d73d5",
+  "member_sha256": "8a7ab69b337d82280d7ad1d00df6be494c410574eb8f857a7fe5e5180314c621",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ScriptDebuggerService:Evaluate",
+      "summary": "Evaluates a Luau expression in a stack frame's context.\n",
+      "description": "Evaluates a Luau expression in the context of the specified stack frame,\nor globally if no `frameId` is provided.\n\nErrors if the expression has a syntax error or `frameId` is invalid.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "expression",
+          "type": "string",
+          "default": null,
+          "summary": "The Luau expression to evaluate.\n"
+        },
+        {
+          "name": "frameId",
+          "type": "int?",
+          "default": "nil",
+          "summary": "Optional frame identifier. If omitted, evaluates globally.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "ScriptEvaluateResult",
+          "summary": "Dictionary with the following key-value pairs:\n\n- `Result` — String representation of the evaluated result.\n- `Type` — String indicating the Luau type of the result (`\"number\"`,\n  `\"string\"`, `\"table\"`, `\"Instance\"`, etc.).\n- `VariablesReference` — If greater than `0`, drill into with\n  `Class.ScriptDebuggerService:GetVariables()|GetVariables()`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

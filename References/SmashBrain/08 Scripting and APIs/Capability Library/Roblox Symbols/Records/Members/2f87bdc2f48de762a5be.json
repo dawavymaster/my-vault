@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/AdGui/properties/AdGui.AdShape",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AdGui.yaml",
+  "source_sha256": "5596a996faf81c8268aaf4e18bbfadd1e805e147ef7aee2b2819ced59598a514",
+  "member_sha256": "2d9ceabccefee65a0259eb778a2fd09558a85cf2be62a8d0111838c78971e273",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AdGui.AdShape",
+      "summary": "Determines the shape of the ad displayed by the `Class.AdGui`.\n",
+      "description": "Determines the shape of the ad rendered by the `Class.AdGui`, including\nthe creative's aspect ratio on the part surface. Defaults to\n`Enum.AdShape|HorizontalRectangle`, which is the only served shape aside\nfrom the sentinel `Enum.AdShape|Undefined`.\n",
+      "code_samples": [],
+      "type": "AdShape",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "SurfaceGuiBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

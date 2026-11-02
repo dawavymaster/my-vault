@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ImageButton/properties/ImageButton.ResampleMode",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ImageButton.yaml",
+  "source_sha256": "a759144ea458d57ceacd82724571b2370e299c670c8123af1031b8e82e5f40c9",
+  "member_sha256": "9a627fefb6e8ddf6ad46f90a12ea1033f8d81f970b37872d1bd179d2992fc673",
+  "source_ordinals": [
+    11
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ImageButton.ResampleMode",
+      "summary": "Selects the image resampling mode for the button.\n",
+      "description": "Determines how the image looks when it is scaled. By default, the image\nsmooths out the texture when displayed either larger or smaller than its\nsize in texture memory. In contrast,\n`Enum.ResamplerMode.Pixelated|Enum.ResamplerMode.Pixelated` preserves the\nsharp edges of the image pixels.\n",
+      "code_samples": [],
+      "type": "ResamplerMode",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Image",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiButton"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,62 @@
+{
+  "symbol_id": "classes/WireframeHandleAdornment/methods/WireframeHandleAdornment:AddText",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/WireframeHandleAdornment.yaml",
+  "source_sha256": "e2310908bf1bb1b0eae9a3c2961890b73e4baee2cc28d12c21d8748847546e44",
+  "member_sha256": "4561b3f08704ef11b49f67be01bd9533be8eb8299b7830e5a4d236e4ce797cb5",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "WireframeHandleAdornment:AddText",
+      "summary": "Adds a text label to the wireframe adornment.\n",
+      "description": "Adds a text label to the wireframe adornment at a `Datatype.Vector3` point\nrelative to the center of the\n`Class.WireframeHandleAdornment.Adornee|Adornee`. You can adjust the size\nof the text through the `size` parameter, and the label renders in the\ncurrent `Class.WireframeHandleAdornment.Color3|Color3` color.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "point",
+          "type": "Vector3",
+          "default": null,
+          "summary": "Position of the text in the adornment.\n"
+        },
+        {
+          "name": "text",
+          "type": "string",
+          "default": null,
+          "summary": "String to display.\n"
+        },
+        {
+          "name": "size",
+          "type": "int",
+          "default": 12,
+          "summary": "Size of the text.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic",
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "HandleAdornment"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -21,7 +21,7 @@ tags:
 - [[Frame Order and RunService Timing|Task Scheduler]]: Frame order: input → PreRender (client) → PreAnimation → PreSimulation → physics → PostSimulation (Heartbeat) → replication.
 - [[Task Library Coroutines and Yielding|Task Library]]: `task.wait` / `task.spawn` / `task.defer` / `task.delay` / `task.cancel`. Never legacy `wait`/`spawn`/`delay`.
 - [[Replication Rules|Replication Model]]: Server→client: Workspace, ReplicatedStorage, Players/PlayerGui. ServerStorage/ServerScriptService never replicate.
-- [[Network Ownership|Network Ownership]]: Unanchored parts are simulated by an owner: server or one client. Auto-assigned by proximity by default.
+- [[References/LihFolk/03 Architecture and Networking/Network Ownership|Network Ownership]]: Unanchored parts are simulated by an owner: server or one client. Auto-assigned by proximity by default.
 - [[Physics Assemblies and Constraints|Physics and Constraints]]: Mover constraints (LinearVelocity, AlignPosition, AlignOrientation, VectorForce) replace deprecated BodyMovers.
 - [[Rendering Performance|Rendering Pipeline]]: Lighting tech: Voxel, ShadowMap, Future (Lighting.Technology).
 

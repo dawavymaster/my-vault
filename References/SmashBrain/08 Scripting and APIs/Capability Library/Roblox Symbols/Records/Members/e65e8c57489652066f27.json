@@ -1,0 +1,29 @@
+{
+  "symbol_id": "datatypes/UDim/properties/UDim.Offset",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/UDim.yaml",
+  "source_sha256": "fd549a1e59da10cfc9759ea61bdb34a10166ff29e68f82ee5803e4ca633e08bf",
+  "member_sha256": "e9f00a7ee9d88763e7c3751afc973cc838af29533b29cb55f2f8c6570ec9f280",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UDim.Offset",
+      "type": "number",
+      "summary": "The absolute offset component of the `Datatype.UDim`.\n",
+      "description": "The absolute offset component of the `Datatype.UDim` in pixels. This value\nis added to the resolved scale portion (`Scale * referenceMeasurement`) to\nproduce the final pixel measurement. The offset is stored as an integer.\nDefaults to `0` when not specified in the constructor. This property is\nread-only.\n",
+      "default": null,
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

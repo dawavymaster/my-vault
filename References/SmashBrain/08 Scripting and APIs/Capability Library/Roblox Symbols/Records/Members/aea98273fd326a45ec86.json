@@ -1,0 +1,58 @@
+{
+  "symbol_id": "classes/KeyframeSequenceProvider/methods/KeyframeSequenceProvider:GetAnimations",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/KeyframeSequenceProvider.yaml",
+  "source_sha256": "23f143ae727d525d47f1488a0a1dd9b1380ff7b51cc121ff31c296d1612a7d70",
+  "member_sha256": "983a965a572efb805a041f4211c6d233040d99fcae28de82c36ed89792894f89",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "KeyframeSequenceProvider:GetAnimations",
+      "summary": "This function returns an `Class.InventoryPages` object which can be used\nto iterate over animations owned by a specific user.\n",
+      "description": "",
+      "code_samples": [
+        "KeyframeSequenceProvider-GetAnimations"
+      ],
+      "parameters": [
+        {
+          "name": "userId",
+          "type": "User",
+          "default": null,
+          "summary": "The user ID of the user.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Instance",
+          "summary": "An `Class.InventoryPages` of animations.\n"
+        }
+      ],
+      "tags": [
+        "Yields",
+        "Deprecated"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Animation"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "This service is deprecated and does not support the newer\n`Class.AnimationClip`. It's recommended to use `Class.AnimationClipProvider`\ninstead.\n",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

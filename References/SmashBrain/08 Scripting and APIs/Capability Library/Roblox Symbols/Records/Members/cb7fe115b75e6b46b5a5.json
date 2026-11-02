@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/BasePart/properties/BasePart.CustomPhysicalProperties",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BasePart.yaml",
+  "source_sha256": "f5d0f480c5d10d86fd1a197ce1594cc54e5f6308679975e1a28235704c4f4e1e",
+  "member_sha256": "80805dd82047f9c8b32fa76e80a483de16d1556cb12df63e749b9d4e62c71000",
+  "source_ordinals": [
+    27
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BasePart.CustomPhysicalProperties",
+      "summary": "Determines several physical properties of a part.\n",
+      "description": "`CustomPhysicalProperties` lets you customize various physical aspects of\na part, such as its density, friction, and elasticity.\n\nIf enabled, this property let's you configure these physical properties.\nIf disabled, these physical properties are determined by the\n`Class.BasePart.Material|Material` of the part.\n",
+      "code_samples": [
+        "Set-CustomPhysicalProperties"
+      ],
+      "type": "PhysicalProperties",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Part",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

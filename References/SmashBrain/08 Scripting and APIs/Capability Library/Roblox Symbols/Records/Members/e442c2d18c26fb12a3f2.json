@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/SpawnLocation/properties/SpawnLocation.Duration",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SpawnLocation.yaml",
+  "source_sha256": "615e7c2d7b714235679e113c0216bb71fbfd24c03a0595e4b4a17d5a31c9748d",
+  "member_sha256": "07ec6ae17398704774d1e191b12297f2cad4fe8954b52bb5c3545808df233430",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "SpawnLocation.Duration",
+      "summary": "The length of time, in seconds, that a `Class.ForceField` will be applied\nto a `Class.Player` character spawning at this `Class.SpawnLocation`. If\nDuration is zero, the `Class.ForceField` is never created, and it will not\ntrigger the `Class.Instance.DescendantAdded` or\n`Class.Instance.ChildAdded` events.\n",
+      "description": "The length of time, in seconds, that a `Class.ForceField` will be applied\nto a `Class.Player` character spawning at this `Class.SpawnLocation`. If\nDuration is zero, the `Class.ForceField` is never created, and it will not\ntrigger the `Class.Instance.DescendantAdded` or\n`Class.Instance.ChildAdded` events.\n\nThis default value of this property is 10 seconds.\n\nThe duration feature allows developers to easily give\n`Class.Player|Players` protection from 'spawn killing' which can be a\nfrustrating experience for players. Note, `Class.ForceField|ForceFields`\nwill only protect users from `Class.Explosion|Explosions` and weapons that\nuse `Class.Humanoid:TakeDamage()` to deal damage or otherwise check for a\n`Class.ForceField`.\n",
+      "code_samples": [
+        "SpawnLocation-ForceField"
+      ],
+      "type": "int",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Forcefield",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic",
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Part"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,4 @@
+   local MatchManager = {}
+
+   return MatchManager
+   

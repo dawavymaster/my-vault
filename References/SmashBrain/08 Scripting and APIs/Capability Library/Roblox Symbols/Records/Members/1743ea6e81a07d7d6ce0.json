@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/HumanoidDescription/properties/HumanoidDescription.StaticFacialAnimation",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/HumanoidDescription.yaml",
+  "source_sha256": "931298b3b1c184fdb779a64e5e7ffd98f9dd0b972033f6a35265867d30df0a4e",
+  "member_sha256": "4c12ec47b570c0fc3dea04e0d00ae98dccff1919e3b0cb6c7e863d87d149b36f",
+  "source_ordinals": [
+    33
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "HumanoidDescription.StaticFacialAnimation",
+      "summary": "When `true`, disables facial animations on a Dynamic Head, displaying a\nstatic mood pose instead. Defaults to `false`.\n",
+      "description": "**StaticFacialAnimation** controls whether facial animations play when\nthis description is applied to a `Class.Humanoid` with a Dynamic Head.\nWhen set to `true`, the head displays a static mood pose without any\nanimated facial movement, achieving visual parity with classic face\ndecals.\n\nEven with `StaticFacialAnimation` set to `true`,\n`Class.HumanoidDescription.MoodAnimation|MoodAnimation` still applies a\nstatic pose to give the face its characteristic expression. Setting\n`StaticFacialAnimation` to `true` is different from setting\n`MoodAnimation` to `0`, which would result in the Dynamic Head's neutral\nrest pose.\n\nThis is a per-description setting and does not affect other descriptions\nor the user's avatar globally.\n\nSee also:\n\n- [HumanoidDescription System](../../../characters/appearance.md#humanoiddescription),\n  for more information on `Class.HumanoidDescription`.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Animation",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

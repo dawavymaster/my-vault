@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/UserInputService/methods/UserInputService:RecenterUserHeadCFrame",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UserInputService.yaml",
+  "source_sha256": "f0485ef80d6f5b5201b64a2d38a4c9e02a012a26a219068a0569c7b42bf81895",
+  "member_sha256": "17a323cedac9b702ca4fc6d10c2b226b1231ac64dbc1408fab6879140a94db43",
+  "source_ordinals": [
+    23
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "UserInputService:RecenterUserHeadCFrame",
+      "summary": "Recenters the `Datatype.CFrame` of the VR headset to the current\norientation of the headset worn by the user.\n",
+      "description": "This method recenters the `Datatype.CFrame` of the VR headset to the\ncurrent orientation of the headset worn by the user. This means that the\nheadset's current orientation is set to `Datatype.CFrame.new()`.\n\nThis method behaves identically to the `Class.VRService` method\n`Class.VRService:RecenterUserHeadCFrame()|RecenterUserHeadCFrame()`.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

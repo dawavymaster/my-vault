@@ -1,0 +1,60 @@
+{
+  "symbol_id": "classes/AvatarEditorService/methods/AvatarEditorService:GetBatchItemDetailsAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AvatarEditorService.yaml",
+  "source_sha256": "16c9a7d3db295aee1822953bee2d5d516a2cb42e7c6e65e697c0fdbd72913064",
+  "member_sha256": "cc0f6e11c6b3a9bd64425d9d90b1dfa366292ac11ac75cc8c3669b478517a894",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AvatarEditorService:GetBatchItemDetailsAsync",
+      "summary": "Gets the item details for a list of items at once.\n",
+      "description": "Gets the item details for a list of items at once. More efficient than\n`Class.AvatarEditorService:GetItemDetailsAsync()` if you need to get the\nitem details for multiple items.\n\nReturns an array of items (see Item Details Response above in summary).\nEach item includes the `TimedOptions` field when the asset supports timed\nownership.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "itemIds",
+          "type": "Array",
+          "default": null,
+          "summary": "The list of item ids to get details of.\n"
+        },
+        {
+          "name": "itemType",
+          "type": "AvatarItemType",
+          "default": null,
+          "summary": "The type of the item ids provided.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "Returns an array of item details.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AssetRead"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

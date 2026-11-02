@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/DraggerService/properties/DraggerService.AngleSnapEnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DraggerService.yaml",
+  "source_sha256": "9d4b43aac51e424ce3c4fb2b495782f14b2839d0b896d8d1bb261b27248a7238",
+  "member_sha256": "9be2931cf81917cc1e5bcdeef1a6b7b6db78b3b0ae9eb9735639423f4caea890",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "DraggerService.AngleSnapEnabled",
+      "summary": "Whether rotation drags snap to multiples of\n`Class.DraggerService.AngleSnapIncrement`.\n",
+      "description": "When `true`, rotating an object with a dragger snaps the rotation to\nmultiples of `Class.DraggerService.AngleSnapIncrement`. When `false`,\nrotation is continuous and the increment has no effect.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,52 @@
+{
+  "symbol_id": "libraries/table/functions/table.find",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/libraries/table.yaml",
+  "source_sha256": "bee24fdfe2789c10c9eda1c551ac4c75b2b9609d8e157a01f483660454c1b22a",
+  "member_sha256": "fd2832f98f635eded851ac701a61ff455a5a05dc9c748b71d5f60690e2213d2c",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "table.find",
+      "summary": "Returns the index of the first occurrence of `needle` within `haystack`\nstarting from `init`.\n",
+      "description": "Within the given array-like table `haystack`, find the first occurrence of\nvalue `needle`, starting from index `init` or the beginning if not\nprovided. If the value is not found, `nil` is returned.\n\nA [linear search](https://en.wikipedia.org/wiki/Linear_search) algorithm\nis performed.\n\n```lua\nlocal t = {\"a\", \"b\", \"c\", \"d\", \"e\"}\nprint(table.find(t, \"d\")) --> 4\nprint(table.find(t, \"z\")) --> nil, because z is not in the table\nprint(table.find(t, \"b\", 3)) --> nil, because b appears before index 3\n```\n",
+      "parameters": [
+        {
+          "name": "haystack",
+          "type": "table",
+          "default": null,
+          "summary": "The array-like table to search through.\n"
+        },
+        {
+          "name": "needle",
+          "type": "Variant",
+          "default": null,
+          "summary": "The value to search for within the table.\n"
+        },
+        {
+          "name": "init",
+          "type": "number",
+          "default": null,
+          "summary": "The index at which to begin searching. Defaults to `1`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Variant",
+          "summary": "The numeric index of the first occurrence of `needle`, or `nil` if not\nfound.\n"
+        }
+      ],
+      "tags": [],
+      "code_samples": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "library",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

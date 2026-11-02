@@ -1,0 +1,71 @@
+{
+  "symbol_id": "datatypes/DateTime/constructors/DateTime.fromLocalTime",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/DateTime.yaml",
+  "source_sha256": "10c5543141c52c17a0b46ad001f0c9e8c73ae84281fa3e59938debde8a5e056c",
+  "member_sha256": "4accfd13432cdebe18f8f09e37cbf9d923b8b29008781b29d84730f13dfae455",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "constructors",
+  "source_members": [
+    {
+      "name": "DateTime.fromLocalTime",
+      "summary": "Returns a new `Datatype.DateTime` using the given units from a local time.\n",
+      "description": "Returns a new `Datatype.DateTime` using the given units from a local time.\nThe values accepted are similar to those found in the time value table\nreturned by `Datatype.DateTime:ToLocalTime()|ToLocalTime()`.\n\n- Date units (year, month, day) that produce an invalid date will raise an\n  error. For example, January 32nd or February 29th on a non-leap year.\n- Time units (hour, minute, second, millisecond) that are outside their\n  normal range are valid. For example, 90 minutes will cause the hour to\n  roll over by 1; -10 seconds will cause the minute value to roll back\n  by 1.\n- Non-integer values are rounded down. For example, providing 2.5 hours\n  will be equivalent to providing 2 hours, not 2 hours 30 minutes.\n- Omitted values are assumed to be their lowest value in their normal\n  range, except for year which defaults to 1970.\n",
+      "parameters": [
+        {
+          "name": "year",
+          "type": "number",
+          "default": 1970,
+          "summary": "The year value, between 1400 and 9999.\n"
+        },
+        {
+          "name": "month",
+          "type": "number",
+          "default": 1,
+          "summary": "The month value, between 1 and 12.\n"
+        },
+        {
+          "name": "day",
+          "type": "number",
+          "default": 1,
+          "summary": "The day of the month, between 1 and 31.\n"
+        },
+        {
+          "name": "hour",
+          "type": "number",
+          "default": 0,
+          "summary": "The hour value, between 0 and 23.\n"
+        },
+        {
+          "name": "minute",
+          "type": "number",
+          "default": 0,
+          "summary": "The minute value, between 0 and 59.\n"
+        },
+        {
+          "name": "second",
+          "type": "number",
+          "default": 0,
+          "summary": "The second value, between 0 and 60.\n"
+        },
+        {
+          "name": "millisecond",
+          "type": "number",
+          "default": 0,
+          "summary": "The millisecond value, between 0 and 999.\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

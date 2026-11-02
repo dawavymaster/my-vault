@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/UIGradient/properties/UIGradient.TileMode",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UIGradient.yaml",
+  "source_sha256": "2565dcc0332e28e383d4ed988ecb8dc394d519478c134e9f88252347266d9d31",
+  "member_sha256": "ce12b7a20a32cd1b479251cfb35416f55f190aadfac2bc3277dc75e30cdbbebe",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UIGradient.TileMode",
+      "summary": "Determines how the gradient repeats.\n",
+      "description": "This property determines what happens when the gradient\n`Class.UIGradient.Scale|Scale` is less than `1` or when\n`Class.UIGradient.Offset|Offset` shifts the gradient so that it does not\nfully cover the element. See `Enum.GradientTileMode` for possible values\nand their effect.\n\nSee also `Class.UIGradient.Scale|Scale` which controls how much of the\ncolor/transparency sequence is visible.\n",
+      "code_samples": [],
+      "type": "GradientTileMode",
+      "tags": [
+        "NotBrowsable"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "UIComponent"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -29,7 +29,7 @@ tags:
 - Hub: [[GDD/Core-Loop]]
 
 ## LihFolk References
-- [[Client-Server Model]]
-- [[Network Ownership]]
-- [[Instance Streaming]]
+- [[References/LihFolk/03 Architecture and Networking/Client-Server Model|Client-Server Model]]
+- [[References/LihFolk/03 Architecture and Networking/Network Ownership|Network Ownership]]
+- [[References/LihFolk/03 Architecture and Networking/Instance Streaming|Instance Streaming]]
 - [[Network Performance]]

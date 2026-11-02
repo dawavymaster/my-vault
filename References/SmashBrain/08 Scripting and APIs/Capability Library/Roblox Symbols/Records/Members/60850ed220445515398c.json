@@ -1,0 +1,29 @@
+{
+  "symbol_id": "datatypes/FloatCurveKey/properties/FloatCurveKey.LeftTangent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/FloatCurveKey.yaml",
+  "source_sha256": "1a599859f632c49a9c5e1d42eb922e06435ccea2e23bc104496ac952588d4981",
+  "member_sha256": "e9cc1a4ce750ff011d9ff7c1f0f505ba3b1ffce2dad8dcc8a76b21f90fbd8008",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "FloatCurveKey.LeftTangent",
+      "type": "number",
+      "summary": "The tangent to the left of this `Datatype.FloatCurveKey`.\n",
+      "description": "The slope of the curve arriving at this key from the previous key. The\ndefault value is `nil`, which means the tangent is automatically computed\n(an effective value of `0` is used during evaluation). Unlike\n`Datatype.FloatCurveKey.RightTangent|RightTangent`, this property can be\nset on a key with any interpolation mode, because the preceding segment\nmay itself use cubic interpolation and therefore needs a defined left\ntangent at this endpoint.\n",
+      "default": null,
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,5 @@
+local DataStoreService = game:GetService("DataStoreService")
+local inventoryStore = DataStoreService:GetDataStore("PlayerInventory")
+local success, currentGold = pcall(function()
+  return inventoryStore:GetAsync("User_1234")
+end)

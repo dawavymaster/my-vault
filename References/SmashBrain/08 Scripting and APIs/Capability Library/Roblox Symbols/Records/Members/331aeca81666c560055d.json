@@ -1,0 +1,47 @@
+{
+  "symbol_id": "datatypes/SharedTable/functions/SharedTable.cloneAndFreeze",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/SharedTable.yaml",
+  "source_sha256": "6de6e4f90042d635f1a180f1560ccb7193c41cdde06cdde3aedc27516ef1c433",
+  "member_sha256": "97b0eecdcccda09f34f3b23e6bc696cee77924713f9b17757506980ff24febed",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "SharedTable.cloneAndFreeze",
+      "summary": "Creates and returns a frozen (read-only) clone of the provided\n`Datatype.SharedTable`.\n",
+      "description": "Creates a frozen (read-only) clone of a `Datatype.SharedTable` and returns\nthe clone. The behavior of this function is the same as the behavior of\nclone, except that the clone is frozen.\n\nIf a deep clone is requested, then all of the cloned\n`Datatype.SharedTable` objects are frozen.\n",
+      "parameters": [
+        {
+          "name": "st",
+          "type": "SharedTable",
+          "default": null,
+          "summary": "The SharedTable object to clone.\n"
+        },
+        {
+          "name": "deep",
+          "type": "boolean?",
+          "default": false,
+          "summary": "Whether to create a deep clone (`true`) or a shallow clone (`false`).\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "SharedTable",
+          "summary": ""
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

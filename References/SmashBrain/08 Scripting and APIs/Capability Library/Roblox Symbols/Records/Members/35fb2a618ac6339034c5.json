@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/Keyframe/properties/Keyframe.Time",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Keyframe.yaml",
+  "source_sha256": "f8a53291884390a95c492283e737db48c50a27e5cc52fc9f07f3355f72bdc0c3",
+  "member_sha256": "62c6351332a6d557423589e27145fb58b72172fd847efbff858d793df48eb42b",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Keyframe.Time",
+      "summary": "The `Class.Keyframe` time position (in seconds) in an animation. This\ndetermines the time at which the `Class.Pose|Poses` inside the keyframe\nwill be shown.\n",
+      "description": "This property gives the `Class.Keyframe` time position (in seconds) in an\nanimation. This determines the time at which the `Class.Pose|Poses` inside\nthe keyframe will be shown.\n\nNote the `Class.Keyframe` with the highest time value in a\n`Class.KeyframeSequence` is used to determine the length of the animation.\n",
+      "code_samples": [
+        "Get-KeyframeSequence-Length"
+      ],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Animation"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

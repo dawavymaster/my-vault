@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/GroundController/properties/GroundController.FrictionWeight",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GroundController.yaml",
+  "source_sha256": "826414fd66c305d6d0b98466d514f9ae14f5cfb887cb52780207ac643f82a27c",
+  "member_sha256": "4b4dcc2fbb086d78270a2e8a445947337ffa64be8752f50a4ab34a8c8a56a801",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "GroundController.FrictionWeight",
+      "summary": "Amount the character's friction is weighed against the ground friction.\n",
+      "description": "Amount the character's friction is weighed against the ground friction,\nequal in behavior to the\n`Datatype.PhysicalProperties.FrictionWeight|FrictionWeight` data type of\n`Class.BasePart.CustomPhysicalProperties`. Higher values mean more of a\npart's `Datatype.PhysicalProperties.Friction|Friction` will be used.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Movement",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "ControllerBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

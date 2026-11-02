@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/Sound/properties/Sound.TimePosition",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Sound.yaml",
+  "source_sha256": "fe7c51430f13386bb6cdeffddfcc4f910748f5f90e22cf7a1c75f8ab96698112",
+  "member_sha256": "79637bb42b45a1fbd50d2aa97468c34e8ed61d8bdfcc172488b0d285294bb661",
+  "source_ordinals": [
+    23
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Sound.TimePosition",
+      "summary": "Progress of the `Class.Sound` in seconds. Can be changed to move the\nplayback position of the `Class.Sound` both before and during playback.\n",
+      "description": "This property reflects the progress of the `Class.Sound` in seconds. It\ncan be changed to move the playback position of the sound both before and\nduring playback.\n\nAs a `Class.Sound` is played, `Class.Sound.TimePosition|TimePosition`\nincreases at a rate of `Class.Sound.PlaybackSpeed|PlaybackSpeed` per\nsecond. Once `Class.Sound.TimePosition|TimePosition` reaches\n`Class.Sound.TimeLength|TimeLength`, the sound will stop unless it is\n`Class.Sound.Looped|Looped`.\n\nNote that setting `Class.Sound.TimePosition|TimePosition` to a value\ngreater than the length in a looped track will not cause it to wrap\naround. If that behavior is desired, consider the following code snippet:\n",
+      "code_samples": [
+        "Sound-TimePosition",
+        "Sound-TimePosition-2"
+      ],
+      "type": "double",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Playback",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "LegacySound"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

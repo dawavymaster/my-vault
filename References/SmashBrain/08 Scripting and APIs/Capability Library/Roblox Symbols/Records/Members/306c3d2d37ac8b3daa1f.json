@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/GuiBase2d/properties/GuiBase2d.Localize",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GuiBase2d.yaml",
+  "source_sha256": "5da436ca6688fe84c75b8858c08252049e0bff4a96f0c23b5c0bf60add711b28",
+  "member_sha256": "b55cb2b4be2e35e206dc2601585f6aa8086f7f342c87b71a3c9e6edd75b346c8",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "GuiBase2d.Localize",
+      "summary": "Automatically set to true when a localization table's\n`Class.LocalizationTable.Root` targets this object, or an ancestor of this\nobject.\n",
+      "description": "This property is automatically set to true when a localization table's\n`Class.LocalizationTable.Root` targets this object, or an ancestor of this\nobject. `Class.LocalizationTable|LocalizationTables` with their\n`Class.LocalizationTable.Root` property pointed at an instance will\nlocalize all `Class.TextLabel.TextButton` that are descendants of the root\ninstance.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [
+        "Hidden",
+        "NotReplicated",
+        "Deprecated"
+      ],
+      "deprecation_message": "This item is deprecated. Do not use it for new work.\n",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Localization",
+      "serialization": {
+        "can_load": true,
+        "can_save": false
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

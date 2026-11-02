@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/PhysicsService/methods/PhysicsService:GetMaxCollisionGroups",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PhysicsService.yaml",
+  "source_sha256": "b33b07b5136d3a764072c679a39892208ae24de27cbf9d5493aa78cde30c3a8b",
+  "member_sha256": "5422e94057a19559c9fbebd8153892b2d8811d283900e525ed514c1eeb59073d",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "PhysicsService:GetMaxCollisionGroups",
+      "summary": "Returns the maximum number of collision groups.\n",
+      "description": "Returns the maximum number of collision groups the engine supports. This\nvalue is currently 32.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "int",
+          "summary": "The maximum number of collision groups supported, currently 32.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "This method has been superseded by\n`Class.WorldRoot:GetMaxCollisionGroups()` which should be used for all new\nwork.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "This service has been deprecated in favor of per-world collision group\nconfiguration through `Class.WorldRoot` which should be used for collision\ngroup management. Existing `Class.PhysicsService` calls will forward to\n`Class.Workspace`.\n",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

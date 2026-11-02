@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/StarterPlayer/properties/StarterPlayer.UserEmotesEnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/StarterPlayer.yaml",
+  "source_sha256": "cf10175de35b815f3db69b18618dadc40e24d5ee8c4c7880dc7d6d06c043273a",
+  "member_sha256": "a5f58b446f677b402e46bc615e0d4e7a536109a11bd0fa7409023e16e2865d78",
+  "source_ordinals": [
+    26
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "StarterPlayer.UserEmotesEnabled",
+      "summary": "Determines if user-owned emotes are loaded when loading avatars.\n",
+      "description": "This property determines if user-owned emotes are loaded when loading\navatars. Setting this property to `false` disables loading. Developers can\nset the property in Studio directly.\n\nWhen emote loading is disabled, the emotes UI will still work as long as\ndevelopers choose to use the emotes feature by adding emotes within their\ngame.\n\nSee also [Avatar Emotes](../../../characters/emotes.md), an article\ndetailing how to control, customize, and play avatar emotes.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Character",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

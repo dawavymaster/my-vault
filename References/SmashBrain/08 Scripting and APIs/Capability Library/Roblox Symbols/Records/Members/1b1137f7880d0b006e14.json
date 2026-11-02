@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/VirtualInput/methods/VirtualInput:SendMousePosition",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VirtualInput.yaml",
+  "source_sha256": "c6186a47dc3a63bd1a5ad06933df5abebf51a4ca4db68986b7bf14f0d95d206e",
+  "member_sha256": "a8a62ab19083888439e7e6addbb1f6fcef9a2653990f3bdbc20261545ee36e43",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "VirtualInput:SendMousePosition",
+      "summary": "Moves the virtual mouse cursor to the specified absolute screen position.\n",
+      "description": "This method moves the virtual mouse cursor to the specified absolute\nscreen-space position, processed identically to a real hardware mouse-move\nevent.\n\nThis method throws a runtime error when the specified position overlaps an\ninteractive Roblox UI element (such as a button or active overlay in the\ntop bar, chat window, or escape menu).\n\nTo inject relative mouse movement while the cursor is locked, use\n`Class.VirtualInput:SendMouseDelta()|SendMouseDelta()` instead.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "position",
+          "type": "Vector2",
+          "default": null,
+          "summary": "The target screen-space position in pixels.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

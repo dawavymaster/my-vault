@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ReflectionMetadataItem/properties/ReflectionMetadataItem.FFlag",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ReflectionMetadataItem.yaml",
+  "source_sha256": "1a361046f1c7c41f4c94d2efe01222a761fabec48c901c84bd048fefedcf2ebc",
+  "member_sha256": "fc1cadb6af2989f71a37b3a7d0f494d4c4d7d1c0c1e1a61c263fe6a47f0164f3",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ReflectionMetadataItem.FFlag",
+      "summary": "Names a setting that controls whether this item is browsable.\n",
+      "description": "Names a Studio setting whose state controls whether this item is\nbrowsable. When set, the item is hidden unless that setting is on;\nprefixing the name with `!` inverts this. Defaults to an empty string, in\nwhich case visibility is governed only by\n`Class.ReflectionMetadataItem.Browsable`.\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Reflection",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/Mouse/properties/Mouse.X",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Mouse.yaml",
+  "source_sha256": "2dfbc823e52dd6c65f1c81a3051eaef895627098ad45d971ddd6f081210c1da4",
+  "member_sha256": "8b65b588781156b4059e9554563eb365623f8626d8e7fab51942e26c521debf1",
+  "source_ordinals": [
+    12
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Mouse.X",
+      "summary": "Describes the X (horizontal) component of the mouse's position on the\nscreen.\n",
+      "description": "When detecting changes in the mouse's position on-screen, it is\nrecommended that you use `Class.ContextActionService:BindAction()` with\n`Enum.UserInputType.MouseMovement` or\n`Class.UserInputService.InputChanged`, which both describe the position of\nthe mouse using the `Class.InputObject.Position|Position` (a\n`Datatype.Vector3`) of an `Class.InputObject`, instead of using this and\nrelated properties.\n\nThe X property describes the horizontal component of the mouse's position\non the screen. The position is measured in pixels relative to the top left\ncorner, under the topbar. This property can be used in conjunction with\n`Class.Mouse.Y` to produce a `Datatype.Vector2` representing the mouse's\nposition:\n\n```lua\nlocal position = Vector2.new(mouse.X, mouse.Y)\n```\n\nThis property does not fire `Class.Object.Changed|Changed` or the signal\nreturned from\n`Class.Object:GetPropertyChangedSignal()|GetPropertyChangedSignal`. Use\nthe `Class.Mouse.Move` event instead.\n",
+      "code_samples": [
+        "normalized-mouse-position"
+      ],
+      "type": "int",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

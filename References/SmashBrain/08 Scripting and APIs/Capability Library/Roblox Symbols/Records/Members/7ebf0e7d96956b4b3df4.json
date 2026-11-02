@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/ContentProvider/methods/ContentProvider:UnregisterEncryptedAsset",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ContentProvider.yaml",
+  "source_sha256": "e01c5c828f597c51ab6053589abf6668ea3e43f455770793297e3ea44740bf25",
+  "member_sha256": "5f5e3e789093d620b0fa7477c6e074c2cdb0cfe4c18b8fa1ff2fc51963fbc826",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ContentProvider:UnregisterEncryptedAsset",
+      "summary": "Removes the encryption key registered for a specific asset.\n",
+      "description": "Removes the encryption key associated with `assetId` by\n`Class.ContentProvider:RegisterEncryptedAsset()|RegisterEncryptedAsset()`,\nso the asset is no longer decrypted with that key. If no key is registered\nfor the asset, the call has no effect.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "assetId",
+          "type": "ContentId",
+          "default": null,
+          "summary": "The asset whose registered encryption key should be removed.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AssetManagement"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

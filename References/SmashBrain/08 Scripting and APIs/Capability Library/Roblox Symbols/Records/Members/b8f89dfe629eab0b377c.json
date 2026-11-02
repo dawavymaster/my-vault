@@ -1,0 +1,67 @@
+{
+  "symbol_id": "classes/RunService/methods/RunService:BindToSimulation",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/RunService.yaml",
+  "source_sha256": "b522390159a1a4f16b748fd5db7c7d0d14973256d08ab3e26a4134f3d6d54adb",
+  "member_sha256": "aec36652ac3e36e54474e62716c61ed02d527523443eedf5a2fd6d5a8aca5a44",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "RunService:BindToSimulation",
+      "summary": "Binds a custom function to be called at a fixed frequency which is\nindependent of the frame rate.\n",
+      "description": "`BindToSimulation()` binds a custom function to be called at a fixed\nfrequency which is independent of the frame rate. In the server authority\nmodel, bound functions will also get called when the client needs to\nresimulate. This method is only available when\n`Class.Workspace.UseFixedSimulation` is enabled.\n\nNote that since the bound function is meant for physics controllers and\nprediction, an error will trigger if you read or write from unsynchronized\nproperties or call an unsynchronized method. This error is meant to help\nguide you in writing a pure, synchronized simulation.\n\nTo synchronize inaccessible properties, you should store the relevant data\nin [attributes](../../../studio/properties.md#instance-attributes) and\nupdate the relevant property in\n`Class.RunService.PostSimulation|PostSimulation` or\n`Class.RunService.RenderStepped|RenderStepped` by reading from attributes.\nThis will leverage attribute synchronization to keep the property fully\nsynchronized through the rollback mechanism.\n",
+      "code_samples": [
+        "RunService-BindToSimulation"
+      ],
+      "parameters": [
+        {
+          "name": "function",
+          "type": "Function",
+          "default": null,
+          "summary": "The function to call. This function will be passed one parameter\ncalled `deltaTime` which shows how much time passed between the\nbeginning of the previous simulation step and the beginning of the\ncurrent simulation step.\n"
+        },
+        {
+          "name": "frequency",
+          "type": "StepFrequency",
+          "default": "Hz30",
+          "summary": "Optional `Enum.StepFrequency` value indicating the frequency at which\nto call the bound function. If not provided, the default frequency\nwill be used.\n"
+        },
+        {
+          "name": "priority",
+          "type": "int",
+          "default": 2000,
+          "summary": "Optional priority of the binding as an integer; it determines the\norder in which bound functions are called within a simulation step.\nLower numbers are called first. If two bindings have the same\npriority, the order between them is unspecified. Defaults to 2000.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "RBXScriptConnection",
+          "summary": "An `Datatype.RBXScriptConnection` that can be disconnected to unbind\nthe function from the simulation step.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

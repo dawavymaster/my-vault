@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/CompressorSoundEffect/properties/CompressorSoundEffect.GainMakeup",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/CompressorSoundEffect.yaml",
+  "source_sha256": "f04ad992fc77e47a593b6f086371445cfecaa6d7739b917ac33160bdd3573206",
+  "member_sha256": "f5b749c50505d7b97426ba831920b7a7dee0e27f2fbc9aa5c4b72106a4026625",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "CompressorSoundEffect.GainMakeup",
+      "summary": "The overall amplification applied to the effect's `Class.Sound` or\n`Class.SoundGroup` after attenuation of sounds above the threshold.\n",
+      "description": "The overall amplification applied to the effect's `Class.Sound` or\n`Class.SoundGroup` after attenuation of sounds above the threshold. Keep\nin mind this amplification will occur as long as the effect is active,\nregardless of whether the\n`Class.CompressorSoundEffect.Threshold|Threshold` has been reached or not.\nRange is `-30` to `30` (default `0`), measured in dB.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "LegacySound"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "SoundEffect"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

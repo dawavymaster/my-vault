@@ -1,0 +1,195 @@
+{
+  "query": "Cutscene chase obstacle anticipation camera damping landing root motion",
+  "engine": "FTS5 BM25 multi-query fusion + vocabulary expansion + bounded link expansion + evidence-aware reranking",
+  "embeddings": false,
+  "indexed_utc": "2026-10-26T16:54:47.237606+00:00",
+  "plan": {
+    "original_terms": [
+      "cutscene",
+      "chase",
+      "obstacle",
+      "anticipation",
+      "camera",
+      "damping",
+      "landing",
+      "root",
+      "motion"
+    ],
+    "terms": [
+      "cutscene",
+      "chase",
+      "obstacle",
+      "anticipation",
+      "camera",
+      "damping",
+      "landing",
+      "root",
+      "motion"
+    ],
+    "expanded_terms": [
+      "cutscen",
+      "obstacl"
+    ],
+    "corrections": {},
+    "routes": [
+      "cinematics"
+    ],
+    "route_paths": [
+      "01 Cutscenes",
+      "Cinematics",
+      "Directed Production",
+      "Visual Evidence"
+    ]
+  },
+  "results": [
+    {
+      "id": 10689,
+      "doc_id": 245,
+      "ordinal": 87,
+      "start_line": 643,
+      "end_line": 649,
+      "heading": "Ledger 02 — Cinematic VFX Atlas: cinematography, motion, contact, performance (batch B02) > 01 Cutscenes\\Cinematic Atlas\\Cutscene direction > L02-0077 · S02, S03, S04, S12b",
+      "body": "### L02-0077 · S02, S03, S04, S12b\n- **Path:** `01 Cutscenes\\Cinematic Atlas\\Cutscene direction\\Flight choreography built from destinations and decisions.md`\n- **Gist:** A flight needs a destination, obstacles and visible decision points laid out before the camera spline, with near, middle and far depth layers keeping orientation.\n- **Verdict:** APPLIED\n- **Applies to:** S02–S04 (1.85–5.10), S12b zip; C1, C2\n- **How:** The dive and swing are built on decision points with the destination visible: 1.85 he sees the train (head snap), 2.65 he commits, 3.60–4.10 the left arm rises toward the coming anchor, 4.25 web A, 4.90 release, 5.10 landing on the Mid car. S04's aim blends 30 % toward the anchor (4.25–4.45) and 30 % toward the landing spot from 4.70, so the destination is in frame before each turn. This is the fix for teardown defect 5 (a swing camera staring at facades with no destination).\n- **Check:** QA-VIS-01, QA-CAM-05",
+      "body_sha256": "1846ce9882e401d6e289c12ce1b41f5db7b95652671b6eca00fb5fe9c9114aaa",
+      "title": "Spider-Man Ultimate 323 — Ledger 02 (Atlas cinematography, motion, contact, performance)",
+      "authority": "project-note",
+      "domain": "character",
+      "evidence": "phase-b-ledger",
+      "sha256": "02d68a1a819b3a818e5c222ecc2184f4a32755edaebc76e6ffacef58c4770c5d",
+      "relative_path": "04 Characters and Pop Culture/SMASH Roster/Spider-Man Ultimate 323/ledgers/ledger_02.md",
+      "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\04 Characters and Pop Culture\\SMASH Roster\\Spider-Man Ultimate 323\\ledgers\\ledger_02.md",
+      "citation": "04 Characters and Pop Culture/SMASH Roster/Spider-Man Ultimate 323/ledgers/ledger_02.md:L643-L649",
+      "retrieval_reason": [
+        "any-terms",
+        "vocabulary-expansion"
+      ],
+      "index_matches_current_file": true,
+      "freshness_basis": "indexed file SHA256 verified against disk",
+      "source_urls": [],
+      "media_links": [],
+      "source_url_scope": "document-level pointers; not verified support for each passage claim",
+      "related_notes": [
+        "04 Characters and Pop Culture/SMASH Roster/Spider-Man Ultimate 323/00 Master brief.md",
+        "04 Characters and Pop Culture/SMASH Roster/Spider-Man Ultimate 323/01 Chapter plan.md",
+        "04 Characters and Pop Culture/SMASH Roster/Spider-Man Ultimate 323/02 Note ledger plan.md",
+        "04 Characters and Pop Culture/SMASH Roster/Spider-Man Ultimate 323/03 Current cutscene teardown.md"
+      ],
+      "score": 0.463948,
+      "query_coverage": 0.517
+    },
+    {
+      "id": 16752,
+      "doc_id": 1209,
+      "ordinal": 4,
+      "start_line": 40,
+      "end_line": 47,
+      "heading": "Beats structure for a 40-second hero cutscene > Failure checklist",
+      "body": "## Failure checklist\n\n- [ ] Is there a turn? A cutscene without one reads as a montage.\n- [ ] Does the opponent act as an obstacle in at least two beats?\n- [ ] Does every beat have one verb? Are two adjacent beats using the same verb (merge them)?\n- [ ] Does the climax have anticipation, release, impact and aftermath as distinct phases?\n- [ ] Does the button resolve the camera and character state (handback)?\n- [ ] Duration padding: does any beat exist only to reach 40 s? Cut it and re-plan; do not pad.",
+      "body_sha256": "62d33045ce2446f856fea7c3843911f4d7781ba3489eda3568a34b08f263c272",
+      "title": "Beats structure for a 40-second hero cutscene",
+      "authority": "research-or-guidance",
+      "domain": "studio",
+      "evidence": "unspecified; inspect source",
+      "sha256": "e8d8516f83d1b9284bcb75a369f5cef846f42ef1bdb3e8fc85732a056d1f5093",
+      "relative_path": "02 R6 Animation/Claude Research/Acting Locomotion Cinematic Motion/15 Beats structure for a 40-second hero cutscene.md",
+      "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\02 R6 Animation\\Claude Research\\Acting Locomotion Cinematic Motion\\15 Beats structure for a 40-second hero cutscene.md",
+      "citation": "02 R6 Animation/Claude Research/Acting Locomotion Cinematic Motion/15 Beats structure for a 40-second hero cutscene.md:L40-L47",
+      "retrieval_reason": [
+        "any-terms",
+        "vocabulary-expansion"
+      ],
+      "index_matches_current_file": true,
+      "freshness_basis": "indexed file SHA256 verified against disk",
+      "source_urls": [
+        "https://www.routledge.com/Acting-for-Animators/Hooks/p/book/9781032266473",
+        "https://pure.southwales.ac.uk/en/activities/masterclass-ed-hooks-acting-for-animators-part-i-and-part-ii/",
+        "https://davidbordwell.net/blog/2007/05/27/intensified-continuity-revisited/."
+      ],
+      "media_links": [],
+      "source_url_scope": "document-level pointers; not verified support for each passage claim",
+      "related_notes": [
+        "02 R6 Animation/Claude Research/Acting Locomotion Cinematic Motion/01 Acting means pursuing an objective against an obstacle.md",
+        "02 R6 Animation/Claude Research/Acting Locomotion Cinematic Motion/05 Empathy in a 40-second fight cutscene.md",
+        "02 R6 Animation/Claude Research/Acting Locomotion Cinematic Motion/29 Shot pacing and length for faceless performers.md",
+        "02 R6 Animation/Claude Research/Acting Locomotion Cinematic Motion/INDEX.md",
+        "01 Cutscenes/Studio Mastery/Cinematics and R6 Combat/01 Information release inside an unhurried cutscene.md",
+        "99 Vault Administration/Rules/Owner preferences.md",
+        "01 Cutscenes/Production Guides/Cinematic master prompt.md"
+      ],
+      "score": 0.439337,
+      "query_coverage": 0.517
+    },
+    {
+      "id": 351622,
+      "doc_id": 41828,
+      "ordinal": 3,
+      "start_line": 31,
+      "end_line": 41,
+      "heading": "Rules A: workflows, rules and references (cutscene VFX and animation) > Active rules > ANIM: body mechanics, contact, R6",
+      "body": "10. **A-010 · ANIM** · Smoothness is not uniform easing: do not ease every segment in/out; spacing follows the action. · Check: curve data is not uniformly ease-in-out on every key pair. · AQ (R6 update), AD 3, CM 5\n11. **A-011 · ANIM** · Body choreography reads with effects off: silhouettes and poses alone communicate anticipation, acceleration, contact, follow-through and recovery. · Check: Studio playback/capture with VFX disabled and a stable diagnostic camera. · CM 6, RF, SP review 1, AD 7\n12. **A-012 · ANIM** · Contact is real: the striking limb/weapon visibly meets the planned target region at the shared contact time; a miss is never hidden with a flash. · Check: at each contact event time, measure gap between striking part and target hit region in the frame (should be ~0, no penetration of face). · CM 7/15, SP 10, AD 7, RL\n13. **A-013 · ANIM** · Target reacts after contact, never before, in the direction of the force, on a continuous trajectory into the next shot. · Check: target reaction keys start at or after the contact event time; reaction vector vs strike vector. · CM 7, AD 7, SP 10, RL\n14. **A-014 · ANIM** · Recovery keeps weight: land into support, compress, then settle or redirect; no hovering feet, abrupt upright reset, torso folding into legs, or idle breathing fighting a combat pose. · Check: landing keys show contact -> compression -> settle; feet at ground height on landing frame. · CM 7, AD 6\n15. **A-015 · ANIM** · Combos change intention (path, height, rhythm vary per hit); the off hand is purposeful, neither limp nor flailing. · Check: consecutive hits in the keyframe data differ in arm path/height; off-arm has guard keys. · AD 7, CM 6\n16. **A-016 · ANIM** · Heavy heroes get longer preparation and visible settling; agile heroes cleaner redirects and faster recovery. Avoid identical recoil on every hero. · Check: compare anticipation/settle durations across hero cutscenes. · CM 6, AD 1\n17. **A-017 · ANIM** · Contact poses read from the actual camera: no full extension pointed straight down the lens; three-quarter angle preferred. · Check: Studio frame at each contact time. · AD 7, SP 10\n18. **A-018 · ANIM** · Grip contract: a held weapon pivots from its grip in the same evaluated frame as the hand; no drift, lag or spin around the wrist. · Check: weapon-to-hand relative CFrame constant across frames. · CM 6/15, AD 7\n19. **A-019 · ANIM** · Secondary motion (cape, accessories) follows the main action with bounded lag; no unrelated loop, no penetration; only one spring system owns a visible part. · Check: isolate cape/accessory writers in code; frame-check for clipping at worst-case poses. · CM 6, AD 8\n20. **A-020 · ANIM** · Classify clipping by cause before fixing (pose path / rig / grip / root); moving the camera only hides it for a locked cinematic angle. · Check: no limb, weapon or body passes through torso, wall, railing, parapet or anchors in Studio frames. · AD 8, SP acceptance",
+      "body_sha256": "81bf0023d34ceb69581bfa71c4a24f5dd489afc482ab6ced550033a590cead7e",
+      "title": "rules_A_workflows",
+      "authority": "project-note",
+      "domain": "studio",
+      "evidence": "unspecified; inspect source",
+      "sha256": "76f3463702f20d387cf8233bf293f037d6297487ff5e01576f69af11998c92d1",
+      "relative_path": "14 Studio Production/Workflows/Compliance/rules_A_workflows.md",
+      "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Workflows\\Compliance\\rules_A_workflows.md",
+      "citation": "14 Studio Production/Workflows/Compliance/rules_A_workflows.md:L31-L41",
+      "retrieval_reason": [
+        "any-terms",
+        "vocabulary-expansion"
+      ],
+      "index_matches_current_file": true,
+      "freshness_basis": "indexed file SHA256 verified against disk",
+      "source_urls": [],
+      "media_links": [],
+      "source_url_scope": "document-level pointers; not verified support for each passage claim",
+      "related_notes": [],
+      "score": 0.416373,
+      "query_coverage": 0.594
+    },
+    {
+      "id": 1401,
+      "doc_id": 68,
+      "ordinal": 60,
+      "start_line": 435,
+      "end_line": 441,
+      "heading": "Ledger 02 — Cinematic VFX Atlas: cinematography, motion, contact, performance (batch B02) > 01 Cutscenes\\Cinematic Atlas\\Cutscene contact and continuity studies > L02-0051 · S03, K-08",
+      "body": "### L02-0051 · S03, K-08\n- **Path:** `01 Cutscenes\\Cinematic Atlas\\Cutscene contact and continuity studies\\Spider-Man 2 - preserving the floor relationship through a low rescue transition.md`\n- **Gist:** A low route under an overhead obstacle needs its swept clearance and support phases solved on a locked side camera before any dramatic framing.\n- **Verdict:** REFERENCE\n- **Applies to:** S03 (the run under the NW lintel), B7; K-08; C3 §6, C8 §5 (setGeo)\n- **How:** Informs two checks. The sprint under the NW lintel (bottom ≈ 23.7, on x = 0) clears his head and mane with a wide margin even at sB 1.5, but QA-ANI-13 still sweeps it. The K-08 landing's support phases (soles and palm, then palm lifting) are judged first on C8's locked +x side camera, then in the S07 lens. Dust stays off for that pass.\n- **Check:** QA-ANI-13, QA-ANI-07",
+      "body_sha256": "aca18c8ee5f54671836cfbf32df6be7e41790c3abed089c1b8aaf2ff3a53c4b7",
+      "title": "Battle Beast Ultimate 324 — Ledger 02 (Atlas cinematography, motion, contact, performance)",
+      "authority": "project-note",
+      "domain": "character",
+      "evidence": "phase-b-ledger",
+      "sha256": "c0f34ea6adefc88581853a8cd824b1806fe63d89b4a1436f3ec3815dd1917db1",
+      "relative_path": "04 Characters and Pop Culture/SMASH Roster/Battle Beast Ultimate 324/ledgers/ledger_02.md",
+      "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\04 Characters and Pop Culture\\SMASH Roster\\Battle Beast Ultimate 324\\ledgers\\ledger_02.md",
+      "citation": "04 Characters and Pop Culture/SMASH Roster/Battle Beast Ultimate 324/ledgers/ledger_02.md:L435-L441",
+      "retrieval_reason": [
+        "any-terms",
+        "vocabulary-expansion"
+      ],
+      "index_matches_current_file": true,
+      "freshness_basis": "indexed file SHA256 verified against disk",
+      "source_urls": [],
+      "media_links": [],
+      "source_url_scope": "document-level pointers; not verified support for each passage claim",
+      "related_notes": [
+        "04 Characters and Pop Culture/SMASH Roster/Battle Beast Ultimate 324/00 Master brief.md",
+        "04 Characters and Pop Culture/SMASH Roster/Battle Beast Ultimate 324/01 Chapter plan.md",
+        "04 Characters and Pop Culture/SMASH Roster/Battle Beast Ultimate 324/02 Note ledger plan.md",
+        "04 Characters and Pop Culture/SMASH Roster/Spider-Man Ultimate 323/ledgers/ledger_02.md"
+      ],
+      "score": 0.411615,
+      "query_coverage": 0.517
+    }
+  ],
+  "stale_results_excluded": [],
+  "seconds": 0.4086,
+  "limits": [
+    "Retrieval is not a claim that references were watched or implementation tested.",
+    "Search checks hashes of candidate files; new files require build/ask refresh.",
+    "Scores are ranking values, not probability of correctness."
+  ]
+}

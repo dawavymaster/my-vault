@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/HapticEffect/properties/HapticEffect.Type",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/HapticEffect.yaml",
+  "source_sha256": "938baca025f000b5b40206030055f1fc8a512496d9b63a8a9406f4a8a65d009c",
+  "member_sha256": "d214b4a09b91b348fa41c13ed5b3ef3eac6d58c7a307b2c2e2f43d8660893d01",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "HapticEffect.Type",
+      "summary": "`Enum.HapticEffectType` describing the haptic type.\n",
+      "description": "The haptic type, such as `Enum.HapticEffectType.GameplayCollision` for a\nlarge immediate rumble that dies down quickly. The\n`Enum.HapticEffectType.Custom` value lets you specify a haptic with custom\nwaveform keys defined through\n`Class.HapticEffect:SetWaveformKeys()|SetWaveformKeys()`.\n",
+      "code_samples": [],
+      "type": "HapticEffectType",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

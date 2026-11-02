@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/Workspace/properties/Workspace.DistributedGameTime",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Workspace.yaml",
+  "source_sha256": "2b92adb3943e0ed523ad8df7289e83753da8421e71f469279cb8d0162197fc80",
+  "member_sha256": "7a32cef8ded1cfdcfb854e7be9cec69e7a83f1784a74eb8e2c5fad8805791b77",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Workspace.DistributedGameTime",
+      "summary": "The amount of time, in seconds, that the game has been running.\n",
+      "description": "The amount of time, in seconds, that the game has been running.\n\nDespite the title, this value is currently not 'Distributed' across the\nclient and the server. Instead, on the server it represents how long the\nserver has been running. On the client, it represents how long the client\nhas been connected to the server.\n\nDevelopers should not rely on the above behavior, and it is possible this\nproperty will be synchronized across clients and the server in the future.\n\nThose looking for the time since the program started running should use\nthe 'time' function instead. See below for a comparison between\nDistributedGameTime and its alternatives.\n",
+      "code_samples": [
+        "Workspace-DistributedGameTime"
+      ],
+      "type": "double",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "WorldRoot"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,29 @@
+{
+  "symbol_id": "datatypes/ValueCurveKey/properties/ValueCurveKey.Value",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/ValueCurveKey.yaml",
+  "source_sha256": "135bb06dff5980fb1c0f48affe8d3ace64b40df3f0268485f2d7410d3f9904ab",
+  "member_sha256": "98bf85436426c56b30920a025d9fe1756dbaf38ee2d2c1bbd3742bd18a5fd436",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ValueCurveKey.Value",
+      "type": "any",
+      "summary": "The value of this `Datatype.ValueCurveKey`.\n",
+      "description": "The value stored in this `Datatype.ValueCurveKey`. Defaults to `nil`. Can\nhold any supported Luau type, including numbers, booleans, strings,\n`Datatype.Vector2`, `Datatype.Vector3`, `Datatype.CFrame`,\n`Datatype.UDim`, `Datatype.UDim2`, `Datatype.NumberRange`,\n`Datatype.NumberSequence`, `Datatype.ColorSequence`, and enums. All keys\non a single `Class.ValueCurve` must hold values of the same type;\nattempting to insert a key whose value type differs from existing keys\nproduces an error.\n",
+      "default": null,
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

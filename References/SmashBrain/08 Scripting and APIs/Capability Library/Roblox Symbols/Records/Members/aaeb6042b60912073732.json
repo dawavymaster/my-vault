@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/SoundService/properties/SoundService.VolumetricAudio",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SoundService.yaml",
+  "source_sha256": "74139a1816b5901b0b2482b67e809a08c60563e474d579a6a4c6116f1d586355",
+  "member_sha256": "6ac6f6fed24f08840a6261420521e02d65373640d329f317298e957bebb40b4f",
+  "source_ordinals": [
+    11
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "SoundService.VolumetricAudio",
+      "summary": "Determines whether certain spatialized `Class.Sound|Sounds` emit\nvolumetrically, throughout the space of their parent object.\n",
+      "description": "Determines whether any `Class.Sound|Sounds` parented to a `Class.Part`\nemit volumetrically. If set to `Enum.VolumetricAudio.Enabled`, the\n`Class.Sound` will simulate being emitted from every point in the interior\nof the `Class.Part`. If set to `Enum.VolumetricAudio.Disabled`, the\n`Class.Sound` will only emit from a single point in the center of the\n`Class.Part`.\n\nNote that this does not impact `Class.Sound|Sounds` parented to other\nobjects, such as `Class.Attachment|Attachments` or\n`Class.MeshPart|MeshParts`. This also does not impact the behavior of\ninstances in the advanced audio system such as `Class.AudioEmitter`.\n",
+      "code_samples": [],
+      "type": "VolumetricAudio",
+      "tags": [
+        "NotScriptable"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

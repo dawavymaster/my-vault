@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Lighting/properties/Lighting.Technology",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Lighting.yaml",
+  "source_sha256": "cfb69e7518308d9da487d301f44decff24024501a16e5517006248df6a6a3378",
+  "member_sha256": "478199ebf87eabdad8fc398f3a053f9eda6f97fe50b6954f0ec8fd72f33528bc",
+  "source_ordinals": [
+    20
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Lighting.Technology",
+      "summary": "Determines the lighting system for rendering the 3D world. Non-scriptable.\n",
+      "description": "Determines the lighting system for rendering the 3D world. This property\nis non‑scriptable and only modifiable in Studio.\n",
+      "code_samples": [],
+      "type": "Technology",
+      "tags": [],
+      "deprecation_message": "This property has been superseded by\n`Class.Lighting.LightingStyle|LightingStyle` which determines the artistic\nintent behind lighting, and\n`Class.Lighting.PrioritizeLightingQuality|PrioritizeLightingQuality` which\nindicates whether you prefer lighting/shading quality or view distance to\nscale down first.\n",
+      "security": {
+        "read": "RobloxScriptSecurity",
+        "write": "RobloxScriptSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Environment"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

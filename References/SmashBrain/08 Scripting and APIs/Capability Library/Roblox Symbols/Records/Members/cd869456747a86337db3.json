@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/ControllerManager/properties/ControllerManager.ActiveController",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ControllerManager.yaml",
+  "source_sha256": "a06745f9a5852442463bbeaefa44e84694c332b7c2b7b3d108553b62e184d199",
+  "member_sha256": "d6a44ffed633515c26e850f65c918c8e7a5d9ef2b949f0464bf4c1fa5603bf2c",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ControllerManager.ActiveController",
+      "summary": "The `Class.ControllerBase` that is set to be activated on the character.\n",
+      "description": "The `Class.ControllerBase` that is set to be activated on the character.\nIt does not guarantee that the specified `Class.ControllerBase` is, in\nfact, active. If the `Class.ControllerBase` cannot be activated for\nwhatever reason, such as being outside of the character's\n`Class.WorldRoot` or no `Class.Part` being found to use as the floor for a\n`Class.GroundController`, it will remain set and the\n`Class.ControllerManager` will attempt to activate it in the next frame.\nThis property can be set to `nil` to disable the physics controller.\n",
+      "code_samples": [],
+      "type": "ControllerBase",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarBehavior"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

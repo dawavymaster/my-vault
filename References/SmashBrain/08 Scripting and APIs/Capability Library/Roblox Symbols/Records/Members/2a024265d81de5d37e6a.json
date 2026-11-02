@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Players/events/Players.PlayerAdded",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Players.yaml",
+  "source_sha256": "c7a3719b9687885cd322b592f941378d666b7dac7e6ffa475567b60820526362",
+  "member_sha256": "1d3c695a32902b108514a509aa5a2ef051763ff8373a601383138c5c02c12b89",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Players.PlayerAdded",
+      "summary": "Fires when a player enters the experience.\n",
+      "description": "This event fires when a player enters the experience, such as loading the\nplayer's saved `Class.GlobalDataStore` data.\n\nThis can be used alongside the `Class.Players.PlayerRemoving` event, which\nfires when a player is about to leave the experience. For instance, if you\nwould like print a message every time a new player joins or leaves:\n\n```lua\nlocal Players = game:GetService(\"Players\")\n\nPlayers.PlayerAdded:Connect(function(player)\n\tprint(player.Name .. \" joined the experience!\")\nend)\n\nPlayers.PlayerRemoving:Connect(function(player, reason)\n\tprint(player.Name .. \" left the experience! Reason: \" .. tostring(exitReason))\nend)\n```\n\nIf you want to track when a player's character is added or removed from\nthe experience, such as when a player respawns or dies, you can use the\n`Class.Player.CharacterAdded` and `Class.Player.CharacterRemoving`\nfunctions.\n\nNote that this event does not work as expected in a solo playtest mode\nbecause the player is created before scripts run that connect to\n`Class.Players.PlayerAdded|PlayerAdded`. To handle this case, as well as\ncases in which the script is added into the experience after a player\nenters, create an `onPlayerAdded()` function that you can call to handle a\nplayer's entrance.\n",
+      "code_samples": [
+        "Players-PlayerAdded1"
+      ],
+      "parameters": [
+        {
+          "name": "player",
+          "type": "Player",
+          "default": null,
+          "summary": "An instance of the player that joined the experience.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

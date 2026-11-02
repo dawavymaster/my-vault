@@ -1,0 +1,488 @@
+{
+  "date": "2026-10-24",
+  "source_count": 51,
+  "sources": [
+    {
+      "id": "geo",
+      "title": "Blender manual Geometry Nodes introduction",
+      "url": "https://projects.blender.org/blender/blender-manual/src/commit/e5c0c74ac812dbc0b3975a00b461c0ef6d953d74/manual/modeling/geometry_nodes/introduction.rst",
+      "evidence": "Existing licensed local primary-source snapshot read; development branch, not a 4.4 guarantee.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "asset",
+      "title": "Blender manual Asset Browser",
+      "url": "https://projects.blender.org/blender/blender-manual/src/commit/e5c0c74ac812dbc0b3975a00b461c0ef6d953d74/manual/editors/asset_browser.rst",
+      "evidence": "Existing local licensed primary-source snapshot read; development branch.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "track",
+      "title": "Blender manual motion tracking",
+      "url": "https://projects.blender.org/blender/blender-manual/src/commit/e5c0c74ac812dbc0b3975a00b461c0ef6d953d74/manual/movie_clip/tracking/introduction.rst",
+      "evidence": "Existing local licensed primary-source snapshot read.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "bake",
+      "title": "Installed Blender 4.4.3 bake operator reference",
+      "url": "https://docs.blender.org/api/4.4/bpy.ops.nla.html#bpy.ops.nla.bake",
+      "evidence": "Existing locally extracted installed RNA metadata read; no operator executed.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "gltf",
+      "title": "Khronos Blender glTF exporter",
+      "url": "https://github.com/KhronosGroup/glTF-Blender-IO",
+      "evidence": "Installed shipped __init__.py read: exporter4.4.56, Blender minimum 4.4.0, Apache2.0; repository is attribution route.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "rigify",
+      "title": "Blender Rigify documentation",
+      "url": "https://docs.blender.org/manual/en/4.1/addons/rigging/rigify/index.html",
+      "evidence": "Official older documentation read; installed 4.4 Rigify __init__.py separately read:0.6.10/GPL 2+.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "fspy",
+      "title": "fSpy official website",
+      "url": "https://fspy.io/",
+      "evidence": "Official body read.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "fspyrepo",
+      "title": "Official fSpy importer",
+      "url": "https://github.com/perarnia/fSpy-Blender",
+      "evidence": "Original stuffmatic route redirects here; body and latest release metadata read.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "loop",
+      "title": "Blender Extensions LoopTools",
+      "url": "https://extensions.blender.org/add-ons/looptools/",
+      "evidence": "Primary indexed page body read; subsequent direct open failed402;4.7.7,4.2+,limited support.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "retopo",
+      "title": "RetopoFlow creator repository",
+      "url": "https://github.com/CGCookie/retopoflow",
+      "evidence": "README body read; master manifest 3.4.11 min4.2 and license files read, conflicting license declarations retained.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "retopolicense",
+      "title": "RetopoFlow license file",
+      "url": "https://github.com/CGCookie/retopoflow/blob/master/RetopoFlow.LICENSE",
+      "evidence": "Code GPL 3-or-later; non-code assets restricted. Manifest separately says GPL 2-or-later.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "uvpack",
+      "title": "UVPackmaster4 requirements",
+      "url": "https://uvpackmaster.com/doc4/blender/latest/",
+      "evidence": "Documentation4.1.3 body read; Blender 2.93/3.x/4.x/5.x.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "uvsetup",
+      "title": "UVPackmaster setup",
+      "url": "https://www.uvpackmaster.com/doc4/blender/latest/10-uvpackmaster-setup/",
+      "evidence": "Body read; paid engine acquisition, separate add-on setup. Exact checkout price unverified.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "tex",
+      "title": "TexTools creator-maintained repository",
+      "url": "https://github.com/franMarz/TexTools-Blender",
+      "evidence": "README, __init__.py1.6.2, LICENSE.txt GPL 3+, repository metadata read; last push 2024-12-02.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "ucup",
+      "title": "Ucupaint creator release3.0.0",
+      "url": "https://github.com/ucupumar/ucupaint/releases/tag/3.0.0",
+      "evidence": "Release API body read;2026-10-23, creator claims tested 2.76–5.3. No local runtime test.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "ucuprepo",
+      "title": "Ucupaint repository",
+      "url": "https://github.com/ucupumar/ucupaint",
+      "evidence": "README and GitHub GPL 3 license metadata read.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "eclipsevideo",
+      "title": "Eclipse Video creator repository",
+      "url": "https://github.com/riftkuro/eclipse-video",
+      "evidence": "README, root file list, sync.py and bridge.py read; no root license found.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "eclipsevideorelease",
+      "title": "Eclipse Video1.7.12",
+      "url": "https://github.com/riftkuro/eclipse-video/releases/tag/v1.7.12",
+      "evidence": "Release API read,2026-10-18; audio-stutter fix claim, not locally reproduced.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "eclipsebridge",
+      "title": "Eclipse Blender creator source",
+      "url": "https://github.com/riftkuro/eclipse-blender",
+      "evidence": "README and __init__.py read:1.5.15/minBlender 4.2; root file list lacks license.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "eclipsebridgerelease",
+      "title": "Eclipse Blender1.5.16",
+      "url": "https://github.com/riftkuro/eclipse-blender/releases/tag/v1.5.16",
+      "evidence": "Release API read,2026-10-20, experimental camera FOV exporter; source version label stale.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "krita",
+      "title": "Krita Python scripting manual",
+      "url": "https://docs.krita.org/en/user_manual/python_scripting/introduction_to_python_scripting.html",
+      "evidence": "Manual 5.3.0 body read; Python API introduction.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "kritaanim",
+      "title": "Krita animation scripting lesson",
+      "url": "https://scripting.krita.org/lessons/animation",
+      "evidence": "Body read; import frames, UI export action limitations.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "kritalicense",
+      "title": "Krita license",
+      "url": "https://krita.org/en/about/license/",
+      "evidence": "Body read; GPL 3 application, artwork ownership, commercial use and optional paid stores.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "maker",
+      "title": "Material Maker creator repository",
+      "url": "https://github.com/RodZill4/material-maker",
+      "evidence": "README/MIT declaration and releaseAPI1.7 published 2026-07-14 read.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "makerexport",
+      "title": "Material Maker export documentation",
+      "url": "https://rodzill4.github.io/material-maker/doc/export.html",
+      "evidence": "Body read; image maps for Blender, manual material setup.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "makercli",
+      "title": "Material Maker command line",
+      "url": "https://rodzill4.github.io/material-maker/doc/command_line.html",
+      "evidence": "Body read; documented batch export targets do not include Roblox.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "painter",
+      "title": "Adobe Painter product and plans",
+      "url": "https://www.adobe.com/products/substance3d/apps/painter.html",
+      "evidence": "Relevant product/pricing excerpts read; full product page not inspected. Education noncommercial condition retained.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "painterapi",
+      "title": "Adobe Painter Python API",
+      "url": "https://adobedocs.github.io/painter-python-api/",
+      "evidence": "Body read; project/export API, displayed2024update; installed API must be checked.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "painterrelease",
+      "title": "Adobe Painter12.1 release notes",
+      "url": "https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/release-notes/version-12-1",
+      "evidence": "Body sections read, June22,2026; not claimed latest patch.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "audacity",
+      "title": "Audacity scripting manual",
+      "url": "https://manual.audacityteam.org/man/scripting.html",
+      "evidence": "Body read; namedpipe and version caveats.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "audacitymacro",
+      "title": "Audacity macro manual",
+      "url": "https://manual.audacityteam.org/man/macros.html",
+      "evidence": "Body read; fixed command sequences.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "audacityalpha",
+      "title": "Audacity4 alpha tools manual",
+      "url": "https://www.audacityteam.org/manual/menu-bar/tools/",
+      "evidence": "Body read; macro tools not enabled in current alpha.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "audacitylicense",
+      "title": "Audacity license",
+      "url": "https://github.com/audacity/audacity/blob/master/LICENSE.txt",
+      "evidence": "Official license introduction read via creator repository: application GPLv3, some source GPLv2+; documentation CC-BY3.0. Full license bundle not analyzed.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "reaper",
+      "title": "REAPER purchase",
+      "url": "https://www.reaper.fm/purchase.php",
+      "evidence": "Body read;7.83header,60/225USDconditions and60-dayevaluation.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "reaperscript",
+      "title": "REAPER ReaScript",
+      "url": "https://www.reaper.fm/sdk/reascript/reascript.php",
+      "evidence": "Body read; built-in Lua/EEL and generated local documentation.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "obs",
+      "title": "OBS remote control guide",
+      "url": "https://obsproject.com/kb/remote-control-guide",
+      "evidence": "Body read; built-in WebSocket28+, authentication.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "obslicense",
+      "title": "OBS help portal",
+      "url": "https://obsproject.com/help",
+      "evidence": "Body read; free/GPLv2; not adopting vendor blanket security assurances.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "ffprobe",
+      "title": "ffprobe manual",
+      "url": "https://ffmpeg.org/ffprobe.html",
+      "evidence": "Description/options excerpts read; machine-readable stream metadata.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "fflicense",
+      "title": "FFmpeg license",
+      "url": "https://ffmpeg.org/legal.html",
+      "evidence": "Body read; LGPL 2.1+ base with optional GPL components.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "ffnews",
+      "title": "FFmpeg releases",
+      "url": "https://ffmpeg.org/",
+      "evidence": "News excerpt read;8.1announced2026-03-16, not local version.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "kdenlive",
+      "title": "KDE Kdenlive application page",
+      "url": "https://apps.kde.org/kdenlive/",
+      "evidence": "Body read;26.08.2Oct8,2026,Windows,GPL 3-only.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "kdenproxy",
+      "title": "Kdenlive proxy settings",
+      "url": "https://docs.kdenlive.org/en/project_and_asset_management/project_settings/proxy_settings.html",
+      "evidence": "Manual 26.08body read; source replacement on final render.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "kdenrender",
+      "title": "Kdenlive rendering",
+      "url": "https://docs.kdenlive.org/en/exporting/render.html",
+      "evidence": "Relevant body read; Generate Script and zone render.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "blendermain",
+      "title": "Blender release maintenance",
+      "url": "https://www.blender.org/releases/",
+      "evidence": "Official page read; regular vs LTS policy; installed 4.4.3 is not current maintained LTS.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "forgepublisher",
+      "title": "VFX Forge publisher",
+      "url": "https://zili.dev/forge",
+      "evidence": "Product body read; editor and runtime separately advertised; personal listing 19.99EUR VAT included, no purchase proposed.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "forgerepo",
+      "title": "Forge official Emit module",
+      "url": "https://github.com/zilibobi/forge-vfx/tree/f3faf4f42ce4e87d9748c3ac4763e2cc039a0512",
+      "evidence": "README/package and main branch metadata freshly read; main still this commit, runtime2.4.0.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "forgesource",
+      "title": "Forge runtime implementation",
+      "url": "https://github.com/zilibobi/forge-vfx/blob/f3faf4f42ce4e87d9748c3ac4763e2cc039a0512/src/init.luau",
+      "evidence": "Relevant source lines1–240 read; initialization/deinitialization and scale argument forwarding inspected, not executed.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "forgetypes",
+      "title": "Forge runtime declarations",
+      "url": "https://github.com/zilibobi/forge-vfx/blob/f3faf4f42ce4e87d9748c3ac4763e2cc039a0512/index.d.ts",
+      "evidence": "Full declaration excerpt read; lifecycle and attribute APIs, not proof of local runtime.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "forgeattrs",
+      "title": "Forge attribute cache implementation",
+      "url": "https://github.com/zilibobi/forge-vfx/blob/f3faf4f42ce4e87d9748c3ac4763e2cc039a0512/src/mod/attributes.luau",
+      "evidence": "Relevant lines1–160 read; cache removes attributes and uses runtime identifier U; no module copied or executed.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "forgelicense",
+      "title": "Forge runtime license",
+      "url": "https://github.com/zilibobi/forge-vfx/blob/f3faf4f42ce4e87d9748c3ac4763e2cc039a0512/LICENSE",
+      "evidence": "Custom VFX-DL1.1 body read; Roblox runtime-only scope, not MIT despite documentation footer.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    },
+    {
+      "id": "forgeusage",
+      "title": "Forge runtime usage documentation",
+      "url": "https://docs.zilibobi.dev/vfx-forge/module/usage/",
+      "evidence": "Body read; older documentation dated 2025-08-03, compare with pinned source and actual local module.",
+      "manually_read_relevant_text": true,
+      "visual_demo_review": false,
+      "runtime_test": false
+    }
+  ],
+  "local_observations": [
+    {
+      "path": "C:/Users/hayks/AppData/Local/Roblox/Plugins/forge-v2.4.0-rc1.rbxm",
+      "read_only_probe": "file metadata and SHA256 only",
+      "bytes": 1309462,
+      "last_write_utc": "2026-10-04T00:49:43Z",
+      "sha256": "6787e3db20e6acd64447b1ac0566b9f3592dd5ea489f98348c34d5b7f2d2ba17",
+      "active_plugin_verified": false,
+      "runtime_version_verified": false
+    },
+    {
+      "path": "C:/Program Files/Blender Foundation/Blender 4.4/4.4/scripts/addons_core/rigify/__init__.py",
+      "read_only_probe": "source header and bl_info",
+      "version": "0.6.10",
+      "enabled_status_verified": false
+    },
+    {
+      "path": "C:/Program Files/Blender Foundation/Blender 4.4/4.4/scripts/addons_core/io_scene_gltf2/__init__.py",
+      "read_only_probe": "source header and bl_info",
+      "version": "4.4.56",
+      "export_tested": false
+    }
+  ]
+}

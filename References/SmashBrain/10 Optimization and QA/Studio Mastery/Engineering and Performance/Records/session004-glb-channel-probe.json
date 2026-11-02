@@ -1,0 +1,73 @@
+{
+  "scope": "read-only binary-channel evidence for known fixture; Python stdlib, no engine execution",
+  "observed_utc": "2026-10-25T11:15:46.424850+00:00",
+  "input_glb_sha256": "8e655f91a4eff66bf92e632ac72c5051c24c48aaf9184cb241f9628b60a77393",
+  "input_probe_sha256": "9819280af6a55cb922b1ef9d2537bcc1f91c65457b470891ac8cc0965637af67",
+  "script_sha256": "f7f96c24aa0a8a21d067f4f615865b2ac89332a22a4485f9c8ac47488ea405bd",
+  "node": "Shoulder",
+  "interpolation": "LINEAR",
+  "times_seconds": [
+    0.4333333373069763,
+    0.46666666865348816
+  ],
+  "endpoints_xyzw": [
+    [
+      -0.14943812787532806,
+      0.0,
+      -3.76759645703828e-09,
+      0.9887710809707642
+    ],
+    [
+      0.5226872563362122,
+      -4.369715700391907e-09,
+      -0.0,
+      0.8525245189666748
+    ]
+  ],
+  "rows": [
+    {
+      "source_frame": 24.25,
+      "decoded_slerp_vs_observed_source": 6.690769365017244e-09,
+      "decoded_nlerp_vs_observed_destination": 9.213799805298715e-09,
+      "decoded_slerp_vs_observed_destination": 0.005527193451135408
+    },
+    {
+      "source_frame": 24.5,
+      "decoded_slerp_vs_observed_source": 1.2396503316512018e-08,
+      "decoded_nlerp_vs_observed_destination": 1.239650329015765e-08,
+      "decoded_slerp_vs_observed_destination": 1.2396503316512018e-08
+    },
+    {
+      "source_frame": 24.75,
+      "decoded_slerp_vs_observed_source": 2.029805861643595e-08,
+      "decoded_nlerp_vs_observed_destination": 2.9017351991242792e-08,
+      "decoded_slerp_vs_observed_destination": 0.005527230898117492
+    }
+  ],
+  "checks": [
+    {
+      "name": "actual channel is LINEAR with declared bracketing times",
+      "passed": true
+    },
+    {
+      "name": "actual encoded endpoints match known single-axis source",
+      "passed": true
+    },
+    {
+      "name": "decoded spherical controls match observed source quarter samples",
+      "passed": true
+    },
+    {
+      "name": "decoded normalized component controls match observed destination",
+      "passed": true
+    }
+  ],
+  "passed": 4,
+  "total": 4,
+  "success": true,
+  "limits": [
+    "Only this single-axis fixture; no general Euler equivalence.",
+    "Interpolation spec allows approximations; this is measured fidelity evidence, not a universal conformance verdict.",
+    "Control uses declared interval fractions; quantized times are separately checked."
+  ]
+}

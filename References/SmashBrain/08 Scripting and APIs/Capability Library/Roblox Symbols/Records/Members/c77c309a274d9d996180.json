@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/CommerceService/methods/CommerceService:UserEligibleForRealWorldCommerceAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/CommerceService.yaml",
+  "source_sha256": "fb8a4b8ef0ba6be17a21876bd6a88fbd2b4d0aa4f6869a44e5e7232d474956a3",
+  "member_sha256": "ba98c3c02e03eee4037544df0277379f1c8932679362685b9f5beb1f8fca7038",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "CommerceService:UserEligibleForRealWorldCommerceAsync",
+      "summary": "Legacy endpoint that returns whether the current user is eligible for\nreal-world commerce; superseded by `Class.PolicyService`.\n",
+      "description": "This is a legacy endpoint that is not meant for use. To check if a user is\neligible for real world commerce, see\n`Class.PolicyService.IsEligibleToPurchaseCommerceProduct`. For more\ninformation, see\n[Commerce products](../../../production/monetization/commerce-products.md)\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": "`true` if the current user is eligible for real-world commerce.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Monetization"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ParticleEmitter/properties/ParticleEmitter.SpreadAngle",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ParticleEmitter.yaml",
+  "source_sha256": "d4c41ec398774118b8cf309ada64f4bf3b86525b03ec67edc577d205439ffefc",
+  "member_sha256": "ffb601390add80db641a977003702b2aeaf7d1c44724b449a91783781f5a75c1",
+  "source_ordinals": [
+    29
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ParticleEmitter.SpreadAngle",
+      "summary": "Determines the angles at which particles may be randomly emit, measured in\ndegrees.\n",
+      "description": "The **SpreadAngle** property determines the random angles at which a\nparticle may be emitted. For example, if the\n`Class.ParticleEmitter.EmissionDirection|EmissionDirection` is **Top**\n(+**Y**), this `Datatype.Vector2` describes the size of the random angle\nspread on the **X**/**Z** axes, in degrees.\n\nSetting one axis to 360 will cause particles to emit in all direction in a\n**circle**. Setting both to 360 will cause particles to emit in all\ndirections in a **sphere**.\n",
+      "code_samples": [],
+      "type": "Vector2",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Emission",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

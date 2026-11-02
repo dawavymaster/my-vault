@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/Beam/properties/Beam.ZOffset",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Beam.yaml",
+  "source_sha256": "03ce2fcd3a4333a6cc0163551f9cfed3b4a4b51d66721d88c79e3416ce066296",
+  "member_sha256": "3bbb535ef8cad2ec88aa2a75eb4cc9802a96708a996676b5e7b4c92242f7e971",
+  "source_ordinals": [
+    20
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Beam.ZOffset",
+      "summary": "The distance, in studs, the beam display is offset relative to the\n`Class.Workspace.CurrentCamera|CurrentCamera`.\n",
+      "description": "The distance, in studs, the beam display is offset relative to the\n`Class.Workspace.CurrentCamera|CurrentCamera`. When 0, the beam will be\ndisplayed in its standard position between\n`Class.Beam.Attachment0|Attachment0` and\n`Class.Beam.Attachment1|Attachment1`. **ZOffset** can be either positive\nor negative.\n\nThis property is particularly useful to avoid \"Z‑fighting\" when using\nmultiple `Class.Beam|Beams` between the same\n`Class.Attachment|Attachments`.\n",
+      "code_samples": [
+        "Beam-ZOffset"
+      ],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

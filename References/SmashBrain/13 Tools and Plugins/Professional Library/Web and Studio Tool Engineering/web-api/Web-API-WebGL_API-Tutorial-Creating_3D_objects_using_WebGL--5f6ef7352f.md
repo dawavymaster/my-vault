@@ -1,0 +1,236 @@
+---
+title: MDN — Creating 3D objects using WebGL
+date: '2026-10-24'
+tags:
+- research
+- studio-knowledge
+- mdn
+type: imported-reference
+source_url: https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/Tutorial/Creating_3D_objects_using_WebGL
+source_revision: c6a89971a820ca6b76479a7ffc1b32c09aae2415
+source_sha256: ec86746883dfcf4288ae78f4fd6dfa4d7ddbaf1b245d15df26e5a9f7b939afab
+review_status: automatically-converted; not individually manually studied
+implementation_status: examples not executed
+license: CC-BY-SA-2.5 prose; code terms depend on original date
+platform: Web APIs and studio tooling; not Roblox APIs
+source_prose_words: 640
+---
+
+# MDN — Creating 3D objects using WebGL
+
+Related: [Topic index](INDEX.md) · [Scope and conversion guide](../READ%20ME.md) · [WebGLRenderingContext: bindBuffer() method](Web-API-WebGLRenderingContext-bindBuffer--ddb3198389.md) · [WebGLRenderingContext: drawArrays() method](Web-API-WebGLRenderingContext-drawArrays--92a2ec9322.md) · [WebGLRenderingContext: drawElements() method](Web-API-WebGLRenderingContext-drawElements--6cad73e677.md)
+
+> **Evidence:** licensed primary reference, automatically converted from a pinned source. Not a manual study or a tested SMASH implementation. Web-specific syntax must not be pasted into Luau.
+
+## Attribution and scope
+
+Original authors: **MDN contributors**. [Canonical page](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/Tutorial/Creating_3D_objects_using_WebGL) · [Pinned source](https://github.com/mdn/content/blob/c6a89971a820ca6b76479a7ffc1b32c09aae2415/files/en-us/web/api/webgl_api/tutorial/creating_3d_objects_using_webgl/index.md) · [Contributor history](https://github.com/mdn/content/commits/c6a89971a820ca6b76479a7ffc1b32c09aae2415/files/en-us/web/api/webgl_api/tutorial/creating_3d_objects_using_webgl/index.md).
+
+Prose and this converted prose derivative: [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/). Code examples have date-dependent CC0 or MIT terms; [complete upstream license](../Records/MDN-LICENSE.txt). Changes: local navigation, provenance metadata, template fallbacks and linked rather than copied media. Dynamic compatibility tables and executable samples are not bundled.
+
+- page-type: `guide`
+
+## Reference text
+
+[MDN DefaultAPISidebar — WebGL](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/Tutorial/Creating_3D_objects_using_WebGL) [MDN PreviousNext — Web/API/WebGL_API/Tutorial/Animating_objects_with_WebGL](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/Tutorial/Creating_3D_objects_using_WebGL)
+
+Let's take our square plane into three dimensions by adding five more faces to create a cube. To do this efficiently, we're going to switch from drawing using the vertices directly by calling the [gl.drawArrays()](Web-API-WebGLRenderingContext-drawArrays--92a2ec9322.md) method to using the vertex array as a table, and referencing individual vertices in that table to define the positions of each face's vertices, by calling [gl.drawElements()](Web-API-WebGLRenderingContext-drawElements--6cad73e677.md).
+
+Consider: each face requires four vertices to define it, but each vertex is shared by three faces. We can pass a lot fewer data around by building an array of all 24 vertices, then referring to each vertex by its index into that array instead of moving entire sets of coordinates around. If you wonder why we need 24 vertices, and not just 8, it is because each corner belongs to three faces of different colors, and a single vertex needs to have a single specific color; therefore we will create three copies of each vertex in three different colors, one for each face.
+
+## Define the positions of the cube's vertices
+
+First, let's build the cube's vertex position buffer by updating the code in `initBuffers()`. This is pretty much the same as it was for the square plane, but somewhat longer since there are 24 vertices (4 per side).
+
+In the `initPositionBuffer()` function of your "init-buffers.js" module, replace the `positions` declaration with this code:
+
+```js
+const positions = [
+  // Front face
+  -1.0, -1.0, 1.0, 1.0, -1.0, 1.0, 1.0, 1.0, 1.0, -1.0, 1.0, 1.0,
+
+  // Back face
+  -1.0, -1.0, -1.0, -1.0, 1.0, -1.0, 1.0, 1.0, -1.0, 1.0, -1.0, -1.0,
+
+  // Top face
+  -1.0, 1.0, -1.0, -1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, -1.0,
+
+  // Bottom face
+  -1.0, -1.0, -1.0, 1.0, -1.0, -1.0, 1.0, -1.0, 1.0, -1.0, -1.0, 1.0,
+
+  // Right face
+  1.0, -1.0, -1.0, 1.0, 1.0, -1.0, 1.0, 1.0, 1.0, 1.0, -1.0, 1.0,
+
+  // Left face
+  -1.0, -1.0, -1.0, -1.0, -1.0, 1.0, -1.0, 1.0, 1.0, -1.0, 1.0, -1.0,
+];
+```
+
+Since we've added a z-component to our vertices, we need to update the `numComponents` of our `vertexPosition` attribute to 3.
+
+In the `setPositionAttribute()` function of your "draw-scene.js" module, change the `numComponents` constant from `2` to `3`:
+
+```js
+const numComponents = 3;
+```
+
+## Define the vertices' colors
+
+We also need to build an array of colors for each of the 24 vertices. This code starts by defining a color for each face, then uses a loop to assemble an array of all the colors for each of the vertices.
+
+In the `initColorBuffer()` function of your "init-buffers.js" module, replace the `colors` declaration with this code:
+
+```js
+const faceColors = [
+  [1.0, 1.0, 1.0, 1.0], // Front face: white
+  [1.0, 0.0, 0.0, 1.0], // Back face: red
+  [0.0, 1.0, 0.0, 1.0], // Top face: green
+  [0.0, 0.0, 1.0, 1.0], // Bottom face: blue
+  [1.0, 1.0, 0.0, 1.0], // Right face: yellow
+  [1.0, 0.0, 1.0, 1.0], // Left face: purple
+];
+
+// Convert the array of colors into a table for all the vertices.
+
+let colors = [];
+
+for (const c of faceColors) {
+  // Repeat each color four times for the four vertices of the face
+  colors = colors.concat(c, c, c, c);
+}
+```
+
+## Define the element array
+
+Once the vertex arrays are generated, we need to build the element array.
+
+In your "init-buffer.js" module, add the following function:
+
+```js
+function initIndexBuffer(gl) {
+  const indexBuffer = gl.createBuffer();
+  gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, indexBuffer);
+
+  // This array defines each face as two triangles, using the
+  // indices into the vertex array to specify each triangle's
+  // position.
+
+  // prettier-ignore
+  const indices = [
+     0,  1,  2,      0,  2,  3,    // front
+     4,  5,  6,      4,  6,  7,    // back
+     8,  9,  10,     8,  10, 11,   // top
+     12, 13, 14,     12, 14, 15,   // bottom
+     16, 17, 18,     16, 18, 19,   // right
+     20, 21, 22,     20, 22, 23,   // left
+  ];
+
+  // Now send the element array to GL
+
+  gl.bufferData(
+    gl.ELEMENT_ARRAY_BUFFER,
+    new Uint16Array(indices),
+    gl.STATIC_DRAW,
+  );
+
+  return indexBuffer;
+}
+```
+
+The `indices` array defines each face like a pair of triangles, specifying each triangle's vertices as an index into the cube's vertex arrays. Thus the cube is described as a collection of 12 triangles.
+
+Next, you need to call this new function from `initBuffers()`, and return the buffer it creates.
+
+At the end of the `initBuffers()` function of your "init-buffers.js" module, add the following code, replacing the existing `return` statement:
+
+```js
+function initBuffers(gl) {
+  // …
+
+  const indexBuffer = initIndexBuffer(gl);
+
+  return {
+    position: positionBuffer,
+    color: colorBuffer,
+    indices: indexBuffer,
+  };
+}
+```
+
+## Drawing the cube
+
+Next we need to add code to our `drawScene()` function to draw using the cube's index buffer, adding new [gl.bindBuffer()](Web-API-WebGLRenderingContext-bindBuffer--ddb3198389.md) and [gl.drawElements()](Web-API-WebGLRenderingContext-drawElements--6cad73e677.md) calls.
+
+In your `drawScene()` function, add the following code just before the `gl.useProgram` line:
+
+```js
+// Tell WebGL which indices to use to index the vertices
+gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, buffers.indices);
+```
+
+In the `drawScene()` function of your "draw-scene.js" module, replace the block just after the two `gl.uniformMatrix4fv` calls, that contains the `gl.drawArrays()` line, with the following block:
+
+```js
+{
+  const vertexCount = 36;
+  const type = gl.UNSIGNED_SHORT;
+  const offset = 0;
+  gl.drawElements(gl.TRIANGLES, vertexCount, type, offset);
+}
+```
+
+Since each face of our cube is comprised of two triangles, there are 6 vertices per side, or 36 total vertices in the cube, even though many of them are duplicates.
+
+Finally, let's replace our variable `squareRotation` by `cubeRotation` and add a second rotation around the x axis.
+
+At the start of your "webgl-demo.js" file, replace the `squareRotation` declaration with this line:
+
+```js
+let cubeRotation = 0.0;
+```
+
+In your `drawScene()` function declaration, replace the `squareRotation` with `cubeRotation`:
+
+```js
+function drawScene(gl, programInfo, buffers, cubeRotation) {
+  // …
+}
+```
+
+In your `drawScene()` function, replace the `mat4.rotate` call with the following code:
+
+```js
+mat4.rotate(
+  modelViewMatrix, // destination matrix
+  modelViewMatrix, // matrix to rotate
+  cubeRotation, // amount to rotate in radians
+  [0, 0, 1],
+); // axis to rotate around (Z)
+mat4.rotate(
+  modelViewMatrix, // destination matrix
+  modelViewMatrix, // matrix to rotate
+  cubeRotation * 0.7, // amount to rotate in radians
+  [0, 1, 0],
+); // axis to rotate around (Y)
+mat4.rotate(
+  modelViewMatrix, // destination matrix
+  modelViewMatrix, // matrix to rotate
+  cubeRotation * 0.3, // amount to rotate in radians
+  [1, 0, 0],
+); // axis to rotate around (X)
+```
+
+In your `main()` function, replace the code that calls `drawScene()` and updates `squareRotation` to pass in and update `cubeRotation` instead:
+
+```js
+drawScene(gl, programInfo, buffers, cubeRotation);
+cubeRotation += deltaTime;
+```
+
+At this point, we now have an animated cube rotating, its six faces rather vividly colored.
+
+[Interactive GitHub sample — open upstream](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/Tutorial/Creating_3D_objects_using_WebGL)
+
+[View the complete code](https://github.com/mdn/dom-examples/tree/main/webgl-examples/tutorial/sample5) | [Open this demo on a new page](https://mdn.github.io/dom-examples/webgl-examples/tutorial/sample5/)
+
+[MDN PreviousNext — Web/API/WebGL_API/Tutorial/Animating_objects_with_WebGL](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/Tutorial/Creating_3D_objects_using_WebGL)

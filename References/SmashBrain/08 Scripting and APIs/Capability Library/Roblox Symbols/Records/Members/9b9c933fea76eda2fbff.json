@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/BasePart/events/BasePart.StoppedTouching",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BasePart.yaml",
+  "source_sha256": "f5d0f480c5d10d86fd1a197ce1594cc54e5f6308679975e1a28235704c4f4e1e",
+  "member_sha256": "a693e176af47e24f7693b8fd931356a3525161cedb1bc13a10d3109a8384c6b7",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "BasePart.StoppedTouching",
+      "summary": "Fires on the local client when a part stops touching another part.\n",
+      "description": "Deprecated. Fires on the local client when a part stops touching another\npart, under conditions similar to those of `Class.BasePart.TouchEnded`.\nThis event is the client-only counterpart to `Class.BasePart.TouchEnded`:\nit only notifies the local client that the two parts have separated,\nwhereas `Class.BasePart.TouchEnded` also sends data to the server. Use\n`Class.BasePart.TouchEnded` instead.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "otherPart",
+          "type": "BasePart",
+          "default": null,
+          "summary": "The other part that stopped touching the given part.\n"
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This event is deprecated in favor of `Class.BasePart.TouchEnded`, which\nshould be used instead.\n",
+      "security": "None",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

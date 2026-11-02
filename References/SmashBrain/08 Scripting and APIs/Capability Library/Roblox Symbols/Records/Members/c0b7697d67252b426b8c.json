@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Fire/properties/Fire.SecondaryColor",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Fire.yaml",
+  "source_sha256": "2ffcbaf0a161a1c6d6910bca290eb76c5876830a7edd850223d19472be0bb4c3",
+  "member_sha256": "99efbf927ec9d58389ccc1115621100e2b841ed77a478b6844e2ebfc4794c61e",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Fire.SecondaryColor",
+      "summary": "Determines the color of the of the secondary (inner) flame particles.\n",
+      "description": "This property determines the color of the smaller particles emitted by a\n`Class.Fire` object. It is essentially the color of the inner portion of\nthe flame.\n\nNote that the inner particles use a `Class.ParticleEmitter.LightEmission`\nof `1`, so darker colors will instead cause the particles to appear\ntransparent, and black will stop rendering inner particles altogether.\n",
+      "code_samples": [],
+      "type": "Color3",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

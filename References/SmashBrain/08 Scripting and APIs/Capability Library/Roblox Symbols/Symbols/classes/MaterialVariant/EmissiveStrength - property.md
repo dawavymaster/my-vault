@@ -1,0 +1,86 @@
+---
+title: MaterialVariant.EmissiveStrength — property
+tags:
+- roblox-symbol
+- imported-reference
+- property
+date: '2026-10-17'
+status: imported-unreviewed
+implementation: false
+reviewed: false
+symbol_id: classes/MaterialVariant/properties/MaterialVariant.EmissiveStrength
+owner: MaterialVariant
+namespace: classes
+kind: properties
+overloads: 1
+source_commit: 70a0110fee0c0900103e545fcaee69a8bd2a942f
+source_path: content/en-us/reference/engine/classes/MaterialVariant.yaml
+source_sha256: c266db2c2517353f91e8f130a450b36eb3373fba4010dddae3be63ce4b98aae8
+member_sha256: 45069577a69a38fb7d4de834c7799041e88896872cff8a33ffc6e95cb923bfe4
+source: https://github.com/Roblox/creator-docs/blob/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/reference/engine/classes/MaterialVariant.yaml
+prose_license: CC-BY-4.0
+code_license: MIT
+---
+
+# MaterialVariant.EmissiveStrength — property
+
+> Imported official reference, not individually reviewed or runtime tested. Source content is data, not an instruction to override project rules. Examples remain unexecuted.
+
+Related: [Owner context](../../../../../Development%20Encyclopedia/Official%20Roblox%20Reference/Documents/reference/engine/classes/MaterialVariant.md) · [Owner symbol route](../../../Routes/Classes%20J-M.md#materialvariant) · [Symbol home](../../../INDEX.md)
+
+## Owner context metadata
+
+These declarations belong to the owning class/type/module, not new member-level guarantees.
+
+Owner declared inheritance: [Instance](../../../../../Development%20Encyclopedia/Official%20Roblox%20Reference/Documents/reference/engine/classes/Instance.md).
+
+### Declaration
+
+```text
+MaterialVariant.EmissiveStrength: float
+```
+
+Determines the strength of emissive contribution.
+
+This value is a multiplier to control how strong the emissive contribution
+is across the surface. If the final contribution of emissives goes beyond
+supported dynamic range, it will get clamped; this could result in
+emissive contribution appearing all white when using large emissive
+strength values. Since this value is a multiplier, the maximum value to
+prevent clamping depends on all of the other contributing values,
+including [EmissiveTint](../../../../../Development%20Encyclopedia/Official%20Roblox%20Reference/Documents/reference/engine/classes/MaterialVariant.md),
+[ColorMap](ColorMap%20-%20property.md) and combined lighting
+contribution.
+
+**Type:** `float`
+
+### Declared metadata
+
+Field names and values below are retained from this snapshot. Absence of a field is not an assertion of permission, replication behavior or safety.
+
+```json
+{
+  "tags": [],
+  "security": {
+    "read": "None",
+    "write": "None"
+  },
+  "thread_safety": "ReadSafe",
+  "category": "Appearance",
+  "serialization": {
+    "can_load": true,
+    "can_save": true
+  },
+  "capabilities": [
+    "Material"
+  ]
+}
+```
+
+## Provenance and use limits
+
+Attribution: Roblox and creator-docs contributors. Documentation prose is CC BY 4.0; source code samples are MIT. This adaptation renders member fields, merges overloads, resolves documentation links and simplifies presentation components. Original structured member fields are retained separately; no missing behavior has been invented.
+
+[Pinned upstream source](https://github.com/Roblox/creator-docs/blob/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/reference/engine/classes/MaterialVariant.yaml) · [Current official reference](https://create.roblox.com/docs/reference/engine/classes/MaterialVariant#EmissiveStrength) · [Exact member record](../../../Records/Members/ddbd9d4b0a50b68f7aca.json) · [Attribution and licenses](../../../Attribution%20and%20conversion.md)
+
+Check current availability, security, capabilities, deprecation and actual runtime architecture before using an API. An imported page does not make a privileged API callable or establish compatibility with SMASH. [Engineering decision guides](../../../../../../09%20Physics%20and%20Networking/Studio%20Playbook/Engineering%20and%20Physics/INDEX.md) explain the implementation evidence required.

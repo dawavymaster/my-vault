@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/TextBox/properties/TextBox.TextBounds",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextBox.yaml",
+  "source_sha256": "e6397a7a79a5c19b410e14132381523c7414d30522977899c982816ad457e842",
+  "member_sha256": "28e2944a6c1e41fc3df250b986449f739d47197b84c0160f8c56d595c3a5a015",
+  "source_ordinals": [
+    17
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextBox.TextBounds",
+      "summary": "The size of a `TextBox` element's text in offsets.\n",
+      "description": "This read-only property reflects the absolute size of rendered text in\noffsets. In other words, if you were to try to fit text into a rectangle,\nthis property would reflect the minimum dimensions of the rectangle you\nwould need in order to fit the text.\n\nUsing `Class.TextService:GetTextSize()`, you can predict what `TextBounds`\nwill be on a `TextLabel` given a string, `Class.TextBox.Font|Font`,\n`Class.TextBox.TextSize|TextSize` and frame size.\n",
+      "code_samples": [],
+      "type": "Vector2",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Text",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

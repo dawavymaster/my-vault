@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/PackageLink/properties/PackageLink.DefaultName",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PackageLink.yaml",
+  "source_sha256": "99e43bd75722c3c023fd4ee2a82eb686ac002e46e8788703b43bddf40d39a2e3",
+  "member_sha256": "8a41512cf5ffb80da20957dbeaaa92e9c16f5ac3e85d71ea246aed7c87555c2e",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "PackageLink.DefaultName",
+      "summary": "Engine-managed name of the package's root instance as it was last\npublished, kept as a baseline for detecting local name changes.\n",
+      "description": "Managed by the engine and not writable from scripts. Stores the name of\nthe package's root instance as recorded when the package was last\npublished or synced. It defaults to an empty string and is populated from\nthe base root node's name.\n\nThis value is the as-published baseline the engine compares against the\ncurrent instance name to detect local name customizations and preserve\nthem during a three-way merge when the package is updated.\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "NotAccessibleSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Link",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AssetRead"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

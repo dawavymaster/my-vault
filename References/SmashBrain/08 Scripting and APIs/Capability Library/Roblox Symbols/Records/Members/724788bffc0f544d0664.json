@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/StarterPlayer/properties/StarterPlayer.CameraMode",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/StarterPlayer.yaml",
+  "source_sha256": "cf10175de35b815f3db69b18618dadc40e24d5ee8c4c7880dc7d6d06c043273a",
+  "member_sha256": "62a780b0dfbf492bbdae5d9144a532627114ccb31a0a950488838c553f11a8b8",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "StarterPlayer.CameraMode",
+      "summary": "Changes the default camera's mode to either first or third person.\n",
+      "description": "Sets the default value for `Class.Player.CameraMode` for each player in\nthe game. The camera has two modes:\n\n#### First Person\n\nIn first person mode, the player's camera is zoomed all the way in. Unless\nthere is a visible GUI present with the `Class.GuiButton.Modal` property\nset to `true`, the mouse will be locked and the user's camera will turn as\nthe mouse moves.\n\n#### Third Person\n\nIn third person mode (default), the character can be seen in the camera.\nWhile in third person mode on Roblox:\n\n- You may right-click and drag to rotate your camera, or use the arrow\n  keys at the bottom right-hand corner of the screen.\n- When you move your mouse, your camera does not change (unless you move\n  the mouse to the end of the screen).\n- When you press any of the arrow keys, the user's character will face in\n  the corresponding arrow key's direction.\n- You can zoom in and out freely.\n",
+      "code_samples": [
+        "playing-in-first-person"
+      ],
+      "type": "CameraMode",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Camera",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

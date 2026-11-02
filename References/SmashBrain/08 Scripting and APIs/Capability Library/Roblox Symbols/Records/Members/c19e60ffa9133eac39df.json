@@ -1,0 +1,58 @@
+{
+  "symbol_id": "libraries/buffer/functions/buffer.writebits",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/libraries/buffer.yaml",
+  "source_sha256": "bb6ec48b6068c30d5876d2efacbe6318ac676521ae186c602f6658045084db8a",
+  "member_sha256": "89b2ce3c477a540036ff6c643920a15e828f4143c6734c318a50653d5964454b",
+  "source_ordinals": [
+    13
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "buffer.writebits",
+      "summary": "Writes data to the buffer based on a specific `bitCount` integer from `0`\nto `32`, inclusive.\n",
+      "description": "Writes data to the buffer based on a specific `bitCount` integer from `0`\nto `32`, inclusive. `value` is treated as an unsigned 32‑bit number and\nonly `bitCount` least significant bits are written.\n\nNote that `0` bit width is supported only to not error in generalized\ncases where bit count is dynamic, and writing 0 bits has no effect. Also\nnote that, since the max size of the buffer is 1&nbsp;GB, `bitOffset`\ncannot be handled as a 32‑bit integer number like byte offset in other\nbuffer functions.\n",
+      "parameters": [
+        {
+          "name": "b",
+          "type": "buffer",
+          "default": null,
+          "summary": "The buffer to write to.\n"
+        },
+        {
+          "name": "bitOffset",
+          "type": "number",
+          "default": null,
+          "summary": "Offset from the beginning of the buffer memory, starting from `0`.\n"
+        },
+        {
+          "name": "bitCount",
+          "type": "number",
+          "default": null,
+          "summary": "Integer bit count to write. Error is thrown if this value is not in\nrange of `0` to `32`, inclusive.\n"
+        },
+        {
+          "name": "value",
+          "type": "number",
+          "default": null,
+          "summary": "Unsigned 32‑bit number. Only `bitCount` least significant bits are\nwritten.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "code_samples": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "library",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,83 @@
+{
+  "symbol_id": "classes/Terrain/methods/Terrain:SetCell",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Terrain.yaml",
+  "source_sha256": "0ba0204989857705ff6955de82b2754f028903173ed42df3f1f5089db7459f77",
+  "member_sha256": "edaf9c14adf9d27b3bb0a1c0a83b9f11b8f55060b4e98376e60accd2c018929e",
+  "source_ordinals": [
+    20
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Terrain:SetCell",
+      "summary": "Sets the occupancy and material of a specific terrain voxel.\n",
+      "description": "Sets the occupancy of the specified terrain voxel to `1` and sets its\nmaterial to the closest smooth terrain material that matches the cell\nmaterial.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "x",
+          "type": "int",
+          "default": null,
+          "summary": "The X coordinate of the terrain cell.\n"
+        },
+        {
+          "name": "y",
+          "type": "int",
+          "default": null,
+          "summary": "The Y coordinate of the terrain cell.\n"
+        },
+        {
+          "name": "z",
+          "type": "int",
+          "default": null,
+          "summary": "The Z coordinate of the terrain cell.\n"
+        },
+        {
+          "name": "material",
+          "type": "CellMaterial",
+          "default": null,
+          "summary": "The `Enum.CellMaterial` to set for the cell.\n"
+        },
+        {
+          "name": "block",
+          "type": "CellBlock",
+          "default": null,
+          "summary": "The `Enum.CellBlock` shape type for the cell.\n"
+        },
+        {
+          "name": "orientation",
+          "type": "CellOrientation",
+          "default": null,
+          "summary": "The `Enum.CellOrientation` rotation for the cell.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This item is a deprecated function of a legacy `Class.Terrain` engine that\nhas been removed. Do not use it for new work.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Environment"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "BasePart"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

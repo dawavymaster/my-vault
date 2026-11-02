@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/UserInputService/properties/UserInputService.GyroscopeEnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UserInputService.yaml",
+  "source_sha256": "f0485ef80d6f5b5201b64a2d38a4c9e02a012a26a219068a0569c7b42bf81895",
+  "member_sha256": "9c64cd8e3991ee4f1b0a5213cb1ea9dec4dc5cd3c5e560e56742bc64502f0e03",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UserInputService.GyroscopeEnabled",
+      "summary": "Describes whether the user's device has a gyroscope.\n",
+      "description": "This property describes whether the user's device has a gyroscope, a\ncomponent found in most mobile devices that detects orientation and\nrotational speed.\n\nIf the device has a gyroscope, you can incorporate it into your experience\nusing the `Class.UserInputService:GetDeviceRotation()|GetDeviceRotation()`\nmethod or track when the device's rotation changes through the\n`Class.UserInputService.DeviceRotationChanged|DeviceRotationChanged`\nevent.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

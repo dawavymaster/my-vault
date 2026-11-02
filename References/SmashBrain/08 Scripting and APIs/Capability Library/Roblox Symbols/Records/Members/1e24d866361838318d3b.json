@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/HeapProfilerService/methods/HeapProfilerService:ServerRequestDataAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/HeapProfilerService.yaml",
+  "source_sha256": "f0a20ac2ecc4402408fd4efc51b4dc16ef0639ce4a5a666650d965b91247c254",
+  "member_sha256": "f8cf1a5b71803321341c35c323852a61a639633c4cbe25a7a2ed2d8f9e3975ab",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "HeapProfilerService:ServerRequestDataAsync",
+      "summary": "Yields until the server's Luau heap profile is available, then returns it\nas a JSON string.\n",
+      "description": "Requests a Luau heap profile from the server. When called on the server,\nthe profile is generated locally and returned immediately. When called\nfrom a client, a request is sent to the server and this function yields\nuntil the compressed profile is replicated back through\n`Class.HeapProfilerService.OnNewData`, decompressed, and returned. If the\nserver does not respond within 10 seconds, the request fails.\n\nThe returned string has the same JSON structure as\n`Class.HeapProfilerService:ClientRequestDataAsync()`.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "string",
+          "summary": "A JSON-encoded string containing the server's Luau heap profile.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

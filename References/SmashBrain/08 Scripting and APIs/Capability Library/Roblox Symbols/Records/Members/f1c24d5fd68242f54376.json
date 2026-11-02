@@ -1,0 +1,56 @@
+{
+  "symbol_id": "classes/MemoryStoreHashMap/methods/MemoryStoreHashMap:ListItemsAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MemoryStoreHashMap.yaml",
+  "source_sha256": "7edecbffc70c862d10bceb123419cd6e708cede80d66102fe412d16404fe3be4",
+  "member_sha256": "8b3faeb2b8a07693838f0dcff223409c0c4a355fcb8939663c41df8b46490e84",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "MemoryStoreHashMap:ListItemsAsync",
+      "summary": "Returns a `Class.MemoryStoreHashMapPages` object for enumerating through\nitems in the hash map.\n",
+      "description": "Returns a `Class.MemoryStoreHashMapPages` object for enumerating through\nitems in the hash map. The valid range is 1 to 200 inclusive.\n",
+      "code_samples": [
+        "listing-data-hash-map-memory-store"
+      ],
+      "parameters": [
+        {
+          "name": "count",
+          "type": "int",
+          "default": null,
+          "summary": "Maximum possible number of items that can be returned.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "MemoryStoreHashMapPages",
+          "summary": "A `Class.MemoryStoreHashMapPages` instance that enumerates the items\nas `Class.MemoryStoreHashMapPages` instances.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DataStore"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

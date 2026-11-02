@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/Humanoid/events/Humanoid.FallingDown",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "d50f6ec73f7290e61a0e6444dcc520f6d7bf98e6030c69d2b5729663cffbcaab",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Humanoid.FallingDown",
+      "summary": "Fires when the `Class.Humanoid` enters or leaves the `FallingDown`\n`Enum.HumanoidStateType`.\n",
+      "description": "The FallingDown event fires when the `Class.Humanoid` enters and leaves\nthe `FallingDown` `Enum.HumanoidStateType`.\n\nThe `Class.Humanoid` will enter the `GettingUp` state 3 seconds after the\n`FallingDown` state is enabled. When this happens this event will fire\nwith an _active_ value of _false_, and `Class.Humanoid.GettingUp` will\nfire with an _active_ value of _true_.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "active",
+          "type": "boolean",
+          "default": null,
+          "summary": "Describes whether the `Class.Humanoid` is entering or leaving the\n`FallingDown` `Enum.HumanoidStateType`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "AvatarBehavior"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

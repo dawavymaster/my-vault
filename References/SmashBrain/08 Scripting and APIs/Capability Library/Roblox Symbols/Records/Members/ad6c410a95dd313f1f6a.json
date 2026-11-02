@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/UserInputService/methods/UserInputService:GetMouseDelta",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UserInputService.yaml",
+  "source_sha256": "f0485ef80d6f5b5201b64a2d38a4c9e02a012a26a219068a0569c7b42bf81895",
+  "member_sha256": "1df1984819a061ff945ec74165ca388cf31abda318207dc06839b1a83e56fb5a",
+  "source_ordinals": [
+    13
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "UserInputService:GetMouseDelta",
+      "summary": "Returns the change, in pixels, of the position of the player's\n`Class.Mouse` in the last rendered frame. Only works if the mouse is\nlocked.\n",
+      "description": "This method returns the change, in pixels, of the position of the player's\n`Class.Mouse` in the last rendered frame, only if the mouse has been\nlocked using the `Class.UserInputService.MouseBehavior|MouseBehavior`\nproperty; otherwise the returned `Datatype.Vector2` values will be `0`.\n\nThe sensitivity of the mouse, determined in the client's settings and\n`Class.UserInputService.MouseDeltaSensitivity|MouseDeltaSensitivity`, will\ninfluence the result.\n",
+      "code_samples": [
+        "UserInputService-GetMouseDelta"
+      ],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Vector2",
+          "summary": "Change in movement of the mouse.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

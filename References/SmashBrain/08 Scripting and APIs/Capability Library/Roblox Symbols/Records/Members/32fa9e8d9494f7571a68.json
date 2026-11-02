@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/DataStoreGetOptions/properties/DataStoreGetOptions.UseCache",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DataStoreGetOptions.yaml",
+  "source_sha256": "99a0d117c4c0a6425fe32cb5324d9700c2cd901cc78d840bebe339563720bf26",
+  "member_sha256": "0ed5d006ca0afe8437915fa430d4a30732f7cb5f1ef587134cdd8a125950fa37",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "DataStoreGetOptions.UseCache",
+      "summary": "Specifies whether `Class.GlobalDataStore:GetAsync()` can return a locally\ncached value.\n",
+      "description": "This property controls whether `Class.GlobalDataStore:GetAsync()` may\nreturn a locally cached value instead of fetching from the data store\nbackend. It defaults to `true`.\n\nWhen `true`, if a cached value for the key exists and has not expired,\n`Class.GlobalDataStore:GetAsync()` returns that cached value immediately\nwithout a backend request. When `false`, the cache is bypassed and the\ncall always retrieves the latest value from the data store backend.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "DataStore"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

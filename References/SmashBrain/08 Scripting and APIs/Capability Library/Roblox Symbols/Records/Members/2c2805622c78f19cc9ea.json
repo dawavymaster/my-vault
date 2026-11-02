@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/ChannelTabsConfiguration/properties/ChannelTabsConfiguration.AbsolutePosition",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ChannelTabsConfiguration.yaml",
+  "source_sha256": "27d0435087c7edc3379e7775167c13d1e92c1372028f0c21bc7509f8b62b549d",
+  "member_sha256": "bebd4e9e15d3802e1de0a4689024e8c203b685dd564314cf021c71d1c1da887c",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ChannelTabsConfiguration.AbsolutePosition",
+      "summary": "Actual screen position of the channel tab bar, in pixels.\n",
+      "description": "Read-only property that provides the screen position of the channel tab\nbar in pixels. Behaves similarly to `Class.GuiBase2d.AbsolutePosition`.\n",
+      "code_samples": [],
+      "type": "Vector2",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "TextChatConfigurations"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

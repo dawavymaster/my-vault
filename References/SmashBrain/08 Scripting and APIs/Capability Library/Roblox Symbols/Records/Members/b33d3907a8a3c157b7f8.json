@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/UserInputService/properties/UserInputService.KeyboardEnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UserInputService.yaml",
+  "source_sha256": "f0485ef80d6f5b5201b64a2d38a4c9e02a012a26a219068a0569c7b42bf81895",
+  "member_sha256": "e187964f41f14f72b521f789e22d11708ed3f362b9b67e6b572966e6429de0d9",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UserInputService.KeyboardEnabled",
+      "summary": "Describes whether the user's device has a keyboard available.\n",
+      "description": "This property describes whether the user's device has a keyboard\navailable. If `true`, you can use key‑related methods such as\n`Class.UserInputService:IsKeyDown()|IsKeyDown()` or\n`Class.UserInputService:GetKeysPressed()|GetKeysPressed()`.\n\nFor seamless cross-platform compatibility on mixed-input devices, see\n`Class.UserInputService.PreferredInput|PreferredInput` which more\naccurately reflects which input (mouse/keyboard, touch, gamepad, etc.) the\nplayer is likely using as the **primary** input.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

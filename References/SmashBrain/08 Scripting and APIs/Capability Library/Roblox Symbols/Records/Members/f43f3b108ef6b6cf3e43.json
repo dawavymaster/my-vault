@@ -1,0 +1,63 @@
+{
+  "symbol_id": "classes/Camera/methods/Camera:ViewportPointToRay",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Camera.yaml",
+  "source_sha256": "2a0c038e5cb21dbc34610adc5be64bbe604e8222a83edf2cc2b2b08c779c0ee6",
+  "member_sha256": "ff63431c9649674584cccf55bc5ac05da2ebb39d193536c8a9a976e5a6ca508b",
+  "source_ordinals": [
+    12
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Camera:ViewportPointToRay",
+      "summary": "Creates a unit `Datatype.Ray` from a position on the viewport (in pixels),\nat a given depth from the `Class.Camera`, orientated in the camera's\ndirection. Does not account for the `Enum.ScreenInsets|CoreUISafeInsets`\ninset.\n",
+      "description": "This method creates a unit `Datatype.Ray` from a 2D position in device\nsafe viewport coordinates, defined in pixels. The ray originates from the\n`Datatype.Vector3` equivalent of the 2D position in the world at the given\ndepth (in studs) away from the `Class.Camera`.\n\nAs illustrated below, `(0, 0)` corresponds to the top‑left point of the\nRoblox top bar. This means that the input 2D position does **not** account\nfor the `Enum.ScreenInsets|CoreUISafeInsets` inset, but it does account\nfor any `Enum.ScreenInsets|DeviceSafeInsets`.\n\n<img src=\"../../../assets/engine-api/classes/Camera/ViewportPointToRayOrigin.png\" width=\"840\" alt=\"Diagram showing the origin of the device safe area viewport coordinate system.\" />\n\nNote that UI instances use a different coordinate system\n(`Class.GuiObject.AbsolutePosition` uses the\n`Enum.ScreenInsets|CoreUISafeInsets` viewport coordinate system while this\nmethod uses the `Enum.ScreenInsets|DeviceSafeInsets` viewport coordinate\nsystem). If you would like to specify position in core UI coordinates,\nplease use `Class.Camera:ScreenPointToRay()|ScreenPointToRay()`.\n\nAlso note that this method only works for the\n`Class.Workspace.CurrentCamera` camera. Other cameras, such as those you\ncreate for a `Class.ViewportFrame`, have an initial viewport size of\n`(1, 1)` and are only updated after you set them to\n`Class.Workspace.CurrentCamera|CurrentCamera`. The mismatch in viewport\nsize causes the camera to return a ray with an incorrect\n`Datatype.Ray.Direction`.\n\nThis method can be used in conjunction with the\n`Class.Camera.ViewportSize|ViewportSize` property to create a ray from the\ncentre of the screen, for example:\n\n```lua\nlocal camera = workspace.CurrentCamera\n\nlocal viewportPoint = camera.ViewportSize / 2\nlocal unitRay = camera:ViewportPointToRay(viewportPoint.X, viewportPoint.Y, 0)\n```\n\nAs the `Datatype.Ray` created is a unit ray, it is only one stud long. To\ncreate a longer ray, you can do the following:\n\n```lua\nlocal camera = workspace.CurrentCamera\n\nlocal length = 500\nlocal viewportPoint = camera.ViewportSize / 2\nlocal unitRay = camera:ViewportPointToRay(viewportPoint.X, viewportPoint.Y, 0)\nlocal extendedRay = Ray.new(unitRay.Origin, unitRay.Direction * length)\n```\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "x",
+          "type": "float",
+          "default": null,
+          "summary": "The position on the **X** axis, in pixels, of the viewport point at\nwhich to originate the `Datatype.Ray`, in device safe area\ncoordinates.\n"
+        },
+        {
+          "name": "y",
+          "type": "float",
+          "default": null,
+          "summary": "The position on the **Y** axis, in pixels, of the viewport point at\nwhich to originate the `Datatype.Ray`, in device safe area\ncoordinates.\n"
+        },
+        {
+          "name": "depth",
+          "type": "float",
+          "default": 0,
+          "summary": "The depth from the `Class.Camera`, in studs, from which to offset the\norigin of the `Datatype.Ray`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Ray",
+          "summary": "A unit `Datatype.Ray`, originating from the equivalent\n`Datatype.Vector3` world position of the given viewport coordinates at\nthe given depth away from the `Class.Camera`. This ray is orientated\nin the direction of the `Class.Camera`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/BasePart/properties/BasePart.AssemblyRootPart",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BasePart.yaml",
+  "source_sha256": "f5d0f480c5d10d86fd1a197ce1594cc54e5f6308679975e1a28235704c4f4e1e",
+  "member_sha256": "8d0593ef9f57bc863153730e49eb9bb866f0ac231cddb47d14ec6c6320019dbc",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BasePart.AssemblyRootPart",
+      "summary": "A reference to the root part of the assembly.\n",
+      "description": "This property indicates the `Class.BasePart` automatically chosen to\nrepresent the assembly's root part. If the part is not parented to the\n`Class.Workspace`, this property will be `nil`.\n\nThe root part can be changed by changing the\n`Class.BasePart.RootPriority|RootPriority` of the parts in the assembly.\n\nParts that all share the same `AssemblyRootPart` are in the same assembly.\n\nFor more information on root parts, see\n[Assemblies](../../../physics/assemblies.md).\n",
+      "code_samples": [],
+      "type": "BasePart",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Assembly",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

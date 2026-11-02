@@ -1,0 +1,56 @@
+{
+  "symbol_id": "classes/AssetService/methods/AssetService:GetAudioMetadataAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AssetService.yaml",
+  "source_sha256": "44605093ec1bbabbb7eecf9ffe139040bf3e4a77011fd78fe989f16e2b93c2c1",
+  "member_sha256": "13a80e54b7c20f1504e58ed43207d3c9f4d36abdfe45322d6978892b8e9269d6",
+  "source_ordinals": [
+    15
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AssetService:GetAudioMetadataAsync",
+      "summary": "Provides relevant metadata about a specific audio source.\n",
+      "description": "Provides relevant metadata about a specific audio source (artist, title,\nduration, type, etc.).\n",
+      "code_samples": [
+        "AssetService-GetAudioMetadataAsync"
+      ],
+      "parameters": [
+        {
+          "name": "idList",
+          "type": "Array",
+          "default": null,
+          "summary": "Array of asset or content IDs for which to retrieve metadata. Max\nbatch size is 30.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "Array of dictionary tables in the same order as the request, where\neach dictionary contains the following metadata for its asset/content:\n\n- `AssetId` (string)\n\n- `Title` (string)\n\n- `Artist` (string)\n\n- `Duration` (number) in seconds\n\n- `AudioType` (`Enum.AudioSubType`)\n\nNote that if an error occurs on fetching metadata for any of the\nrequested assets, for example the asset ID doesn't exist, its\ndictionary table is still included in the returned array but it only\ncontains the `AssetId` field for reference purposes. Additionally, if\nthe `AudioType` cannot be determined for a given asset (perhaps\nbecause it's private audio), the resulting dictionary will not contain\nan `AudioType` entry.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AssetRead"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

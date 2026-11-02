@@ -1,0 +1,41 @@
+{
+  "utc": "2026-10-26T15:47:32.497356+00:00",
+  "scope": "Original pinhole-camera arithmetic, positive forward scalar depth; not Roblox coordinate conversion, viewport-unit validation, occlusion test or runtime test.",
+  "world_units": "arbitrary consistent units",
+  "rows": [
+    {
+      "setup": "near-wide",
+      "subject_depth": 10,
+      "vertical_FOV_degrees": 60,
+      "subject_height_fraction": 0.17320508075688773,
+      "background_height_fraction": 0.08660254037844387,
+      "foreground_height_fraction": 0.34641016151377546
+    },
+    {
+      "setup": "far-narrow",
+      "subject_depth": 21.547005383792516,
+      "vertical_FOV_degrees": 30,
+      "subject_height_fraction": 0.17320508075688773,
+      "background_height_fraction": 0.11830127018922193,
+      "foreground_height_fraction": 0.22554236981299053
+    }
+  ],
+  "checks": {
+    "matched_subject_height": true,
+    "background_ratio_changes": true,
+    "foreground_ratio_changes": true,
+    "double_depth_halves_height": true,
+    "double_world_height_doubles_image_height": true,
+    "narrower_FOV_at_same_position_enlarges_subject": true,
+    "reject_behind_camera": true
+  },
+  "passed": 7,
+  "total": 7,
+  "not_tested": [
+    "Roblox engine API",
+    "Eclipse",
+    "Blender import",
+    "mobile viewport",
+    "native runtime"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "symbol_id": "datatypes/UDim/constructors/UDim.new",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/UDim.yaml",
+  "source_sha256": "fd549a1e59da10cfc9759ea61bdb34a10166ff29e68f82ee5803e4ca633e08bf",
+  "member_sha256": "4db531f36e7e51d80fabf4d5c567b62d11bb9f66503f85d8e040df77382fe412",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "constructors",
+  "source_members": [
+    {
+      "name": "UDim.new",
+      "summary": "Returns a `Datatype.UDim` from the given components.\n",
+      "description": "Returns a new `Datatype.UDim` from the given `Scale` and `Offset`\ncomponents. Both parameters are optional and default to `0` when omitted;\ncalling `UDim.new()` with no arguments produces a UDim equivalent to\n`UDim.new(0, 0)`.\n\n```lua\nlocal fullScale = UDim.new(1, 0)    -- 100% of parent, no pixel offset\nlocal fixedPixels = UDim.new(0, 200) -- 0% scale, 200 pixel offset\nlocal mixed = UDim.new(0.5, 20)      -- 50% of parent plus 20 pixels\n```\n",
+      "parameters": [
+        {
+          "name": "Scale",
+          "type": "number",
+          "default": null,
+          "summary": "The relative scale component, expressed as a fraction of the reference\nmeasurement (for example, `0.5` for 50% of the parent size along the\ncorresponding axis). Defaults to `0`.\n"
+        },
+        {
+          "name": "Offset",
+          "type": "number",
+          "default": null,
+          "summary": "The absolute pixel offset added after the scale is applied. Stored as\nan integer. Defaults to `0`.\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

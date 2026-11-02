@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/AudioEcho/properties/AudioEcho.Feedback",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioEcho.yaml",
+  "source_sha256": "fb0350ed5f7db0ad60322b98c420f7a8a7124f2f7421261639171cb2d3caa10a",
+  "member_sha256": "7ea4dfb727c908abb35c07dee6f1585451882f480f9b9447d2234389e5c49e4e",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AudioEcho.Feedback",
+      "summary": "How slowly echoes fade away.\n",
+      "description": "Determines how slowly echoes fade away, with a range of 0 to 1. A value of\n0 means that only a single echo is heard, whereas a value of 1 means that\nold echoes never fully disappear.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

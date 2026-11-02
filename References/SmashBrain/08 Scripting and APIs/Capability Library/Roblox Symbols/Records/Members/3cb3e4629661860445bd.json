@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ImageButton/properties/ImageButton.ScaleType",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ImageButton.yaml",
+  "source_sha256": "a759144ea458d57ceacd82724571b2370e299c670c8123af1031b8e82e5f40c9",
+  "member_sha256": "217ca82246fe980090bbb6c46ade4c8a575959550ccff115a9cd85b004f20aac",
+  "source_ordinals": [
+    12
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ImageButton.ScaleType",
+      "summary": "Determines how an image will scale if displayed in a UI element whose size\ndiffers from the source image.\n",
+      "description": "This property determines in what way the `Class.ImageButton.Image|Image`\nproperty is rendered when the UI element's absolute size differs from the\nsource image's size.\n\nBy default, this property is\n`Enum.ScaleType.Stretch|Enum.ScaleType.Stretch` which will simply\nstretch/compact the image dimensions so it fits the UI element's space\nexactly. Since transparent pixels are set to black when uploading to\nRoblox, transparent images should apply alpha blending to avoid a blackish\noutline around scaled images.\n\nFor `Enum.ScaleType.Slice`, when scaling up, the corners will remain the\nsource image size. The edges of the image will stretch to the width/height\nof the image. Finally, the center of the image will stretch to fill the\ncenter area of the image. To learn more about 9‑sliced images, see\n[UI 9‑Slice Design](../../../ui/9-slice.md).\n\nFor `Enum.ScaleType.Tile`, the size of each image tile is determined by\nthe `Class.ImageButton.TileSize|TileSize` property.\n",
+      "code_samples": [],
+      "type": "ScaleType",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Image",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiButton"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/SurfaceAppearance/properties/SurfaceAppearance.RoughnessMap",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SurfaceAppearance.yaml",
+  "source_sha256": "053467db3143e34239a1d8bca8c6dd2755eefc875d58685ffefa4bce9a796837",
+  "member_sha256": "1fe1bb57644f2d3ad2f42876774688d9c74edb3fdfdeea69a65d7c531ec2a727",
+  "source_ordinals": [
+    12
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "SurfaceAppearance.RoughnessMap",
+      "summary": "Determines the apparent roughness across the surface.\n",
+      "description": "This property determines the apparent roughness across the surface. The\nroughness map is a grayscale image where black pixels correspond to a\nmaximally smooth surface, and white pixels correspond to a maximally rough\nsurface.\n\nNote that surface roughness works on a very small scale. Reflections on\nsmooth surfaces are sharp and concentrated, while reflections on rough\nsurfaces are more blurry and dispersed.\n\nSee [here](../../../art/modeling/surface-appearance.md#roughness) for more\ninformation.\n",
+      "code_samples": [],
+      "type": "ContentId",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "PluginSecurity",
+        "write": "PluginSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

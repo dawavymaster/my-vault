@@ -1,0 +1,56 @@
+---
+title: AdUIType — Roblox reference
+tags:
+- roblox-reference
+- imported-source
+- engine-enum
+date: '2026-10-17'
+status: imported-official-documentation
+reviewed: false
+implementation: false
+upstream_commit: 70a0110fee0c0900103e545fcaee69a8bd2a942f
+upstream_path: reference/engine/enums/AdUIType.yaml
+source: https://github.com/Roblox/creator-docs/blob/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/reference/engine/enums/AdUIType.yaml
+license: CC-BY-4.0 prose; MIT code samples
+---
+
+# AdUIType
+
+> Official Roblox source snapshot — imported, not individually reviewed or runtime tested.
+> Attribution: Roblox and creator-docs contributors. Prose CC BY 4.0; sample code MIT. Adapted to Obsidian: YAML rendered, links rewritten, presentation components simplified; media stays upstream. Consult the pinned original for full formatting and update the snapshot before relying on changed platform behavior.
+
+[Pinned original](https://github.com/Roblox/creator-docs/blob/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/reference/engine/enums/AdUIType.yaml) · [Attribution and licenses](../../../../Attribution%20and%20licenses.md)
+
+Describes the type of ad creative currently rendered by an [AdGui](../classes/AdGui.md).
+
+
+Describes the type of ad creative that an [AdGui](../classes/AdGui.md) is currently rendering
+on its surface. Managed by the engine based on the creative asset served to
+the ad slot.
+
+
+## Items
+
+### None
+
+The [AdGui](../classes/AdGui.md) has no ad creative loaded and is not rendering ad
+content.
+
+
+**Value:** 0
+
+### Image
+
+The [AdGui](../classes/AdGui.md) is rendering a static image ad creative.
+
+
+**Value:** 1
+
+### Video
+
+The [AdGui](../classes/AdGui.md) is rendering a video ad creative.
+
+
+**Value:** 2
+
+Related: [Subject index](../../../../Indexes/reference%20-%20engine%20-%20enums.md) · [Reference home](../../../../INDEX.md)

@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/SoundService/properties/SoundService.DopplerScale",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SoundService.yaml",
+  "source_sha256": "74139a1816b5901b0b2482b67e809a08c60563e474d579a6a4c6116f1d586355",
+  "member_sha256": "97be9ae37bd7908ef19d2b73112dec1f88ba1ce90a8eba4581c743baf3a9c52c",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "SoundService.DopplerScale",
+      "summary": "Degree to which the pitch of a `Class.Sound` varies due to the Doppler\neffect.\n",
+      "description": "This property determines the degree to which the pitch of a `Class.Sound`\nvaries due to the Doppler effect. This impacts any `Class.Sound` parented\nto a `Class.BasePart` or `Class.Attachment`.\n\nThe Doppler effect is a phenomenon whereby the pitch of a sound changes as\nthe source and observer of the sound move further away or closer together,\nwhich is stronger the more quickly they are moving. Increasing\n`Class.SoundService.DopplerScale` exaggerates the impact of this effect,\nwhereas decreasing it minimizes it. By default, the value of this property\nis `1`.\n\nNote that this does not impact the behavior of instances in the advanced\naudio system, such as `Class.AudioPlayer` or `Class.AudioEmitter`.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

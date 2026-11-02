@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/UIListLayout/properties/UIListLayout.ItemLineAlignment",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UIListLayout.yaml",
+  "source_sha256": "543da6746fae4c3ca04fc1c68619d91e01283566eb495dc62c29a09a7b36c8a0",
+  "member_sha256": "8326ec4e4738ba3a0ace909ad8f106847dab2904685640cb4fe23df28fd08d16",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UIListLayout.ItemLineAlignment",
+      "summary": "In a flex layout, defines the **cross-directional** alignment of siblings\nwithin a line.\n",
+      "description": "In a [flex layout](../../../ui/list-flex-layouts.md#flex-layouts), defines\nthe **cross-directional** alignment of siblings within a line. See\n`Enum.ItemLineAlignment` for visual examples.\n\n<table size=\"small\">\n  <thead>\n    <tr>\n      <th>Setting</th>\n      <th>Sibling Behavior</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td><code>Enum.ItemLineAlignment.Automatic|Automatic</code></td>\n      <td>Aligns the layout's siblings or the specific <code>Class.UIFlexItem</code> parent to the layout's <code>Class.UIListLayout.HorizontalAlignment|HorizontalAlignment</code> or <code>Class.UIListLayout.VerticalAlignment|VerticalAlignment</code>, depending on its <code>Class.UIListLayout.FillDirection|FillDirection</code>.</td>\n    </tr>\n    <tr>\n      <td><code>Enum.ItemLineAlignment.Start|Start</code></td>\n      <td>Aligns the layout's siblings or the specific <code>Class.UIFlexItem</code> parent to the line's <b>top</b> in a horizontal fill or the line's <b>left</b> in a vertical fill.</td>\n    </tr>\n    <tr>\n      <td><code>Enum.ItemLineAlignment.Center|Center</code></td>\n      <td>Aligns the layout's siblings or the specific <code>Class.UIFlexItem</code> parent to the line's <b>center</b> in either a horizontal or vertical fill.</td>\n    </tr>\n    <tr>\n      <td><code>Enum.ItemLineAlignment.End|End</code></td>\n      <td>Aligns the layout's siblings or the specific <code>Class.UIFlexItem</code> parent to the line's <b>bottom</b> in a horizontal fill or the line's <b>right</b> in a vertical fill.</td>\n    </tr>\n    <tr>\n      <td><code>Enum.ItemLineAlignment.Stretch|Stretch</code></td>\n      <td>Stretches the layout's siblings or the specific <code>Class.UIFlexItem</code> parent to fill the entire cross‑direction of the line in either a horizontal or vertical fill.</td>\n    </tr>\n  </tbody>\n</table>\n\n<img src=\"../../../assets/engine-api/classes/UIListLayout/ItemLineAlignment.png\" width=\"720\" alt=\"Examples of options for ItemLineAlignment in a horizontal fill direction.\" />\n",
+      "code_samples": [],
+      "type": "ItemLineAlignment",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Alignment",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "UIGridStyleLayout"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

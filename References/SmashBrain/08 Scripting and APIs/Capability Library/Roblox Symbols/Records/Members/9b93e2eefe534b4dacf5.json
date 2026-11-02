@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/PluginManager/methods/PluginManager:ExportPlace",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PluginManager.yaml",
+  "source_sha256": "11db5c04868af7d4b16fe5ee379504cc312892a005a710e45010037faddfa306",
+  "member_sha256": "ed4088b1a74cc48148b2f174920d0a0c9376f468ca7c31e72cc52f4e57da545a",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "PluginManager:ExportPlace",
+      "summary": "Exports the place to an `.obj` file that is saved to the path chosen by\nthe user in a file save dialogue.\n",
+      "description": "This method exports all geometry in the place to an `.obj` file. The file\nis saved to the path chosen by the user in a file save dialogue (the\n`filePath` argument is ignored).\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "filePath",
+          "type": "string",
+          "default": null,
+          "summary": "Ignored. A file save dialogue determines the export path.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

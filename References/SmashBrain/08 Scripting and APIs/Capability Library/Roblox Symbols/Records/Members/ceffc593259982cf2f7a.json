@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Workspace/properties/Workspace.FallenPartsDestroyHeight",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Workspace.yaml",
+  "source_sha256": "2b92adb3943e0ed523ad8df7289e83753da8421e71f469279cb8d0162197fc80",
+  "member_sha256": "7cba36de7521e0cd386e435682d42c8c274d3c2b2a2d497890231c3c4a836dcf",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Workspace.FallenPartsDestroyHeight",
+      "summary": "Determines the height at which falling `Class.BasePart|BaseParts` and\ntheir ancestor `Class.Model|Models` are removed from `Class.Workspace`.\n",
+      "description": "This property determines the height at which the engine automatically\nremoves falling `Class.BasePart|BaseParts` and their ancestor\n`Class.Model|Models` from `Class.Workspace` by parenting them to `nil`.\nThis is to prevent parts that have fallen off the map from continuing to\nfall forever.\n\nIf a part removed due to this behavior is the last part in a\n`Class.Model`, that model will also be removed. This applies to all model\nancestors of the part.\n\nThis property is clamped between -50,000 and 50,000 because\n`Class.BasePart|BaseParts` do not simulate or render properly at a great\ndistance from the origin due to floating point inaccuracies.\n\nThis property can be read by scripts, but can only be set by plugins, the\ncommand bar, or the properties window in Studio.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "WorldRoot"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

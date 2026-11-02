@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/GamepadService/properties/GamepadService.GamepadCursorEnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GamepadService.yaml",
+  "source_sha256": "07b06f17ff7c42ea5f617c4656babc12535e62ab05a1787b3df7794fa80369ba",
+  "member_sha256": "57d7ed6307b124a582756aeeafe3aef8b357aedc4ea30178e4d930fee7525153",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "GamepadService.GamepadCursorEnabled",
+      "summary": "The state of the gamepad virtual cursor.\n",
+      "description": "This boolean is a read only variable that maintains the state of the\ngamepad virtual cursor. You can read this property but not write to it.\n",
+      "code_samples": [
+        "GamepadService-GamepadCursorEnabled"
+      ],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "RobloxScriptSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

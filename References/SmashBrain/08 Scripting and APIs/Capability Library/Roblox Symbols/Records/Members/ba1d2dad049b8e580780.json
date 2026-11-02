@@ -1,0 +1,48 @@
+{
+  "symbol_id": "globals/Luau globals/functions/select",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/globals/LuaGlobals.yaml",
+  "source_sha256": "8466a6059c989d8ebdbcfdfc15ee7737b53372af338866b7546f656f86e426ea",
+  "member_sha256": "59f8e141d391091a978b514acfaab69005abaad28b8be9dca41f40c3d4fdbec5",
+  "source_ordinals": [
+    18
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "select",
+      "summary": "Returns all arguments after the given index.\n",
+      "description": "Returns all arguments after argument number `index`. If negative, it will\nreturn from the end of the argument list.\n\nIf the `index` argument is set to `\"#\"`, the number of arguments that were\npassed after it is returned.\n",
+      "parameters": [
+        {
+          "name": "index",
+          "type": "Variant",
+          "default": null,
+          "summary": "The index of the argument to return all arguments after in `args`. If\nit's set to `\"#\"`, the number of arguments that were passed after it\nis returned.\n"
+        },
+        {
+          "name": "args",
+          "type": "Tuple",
+          "default": null,
+          "summary": "A tuple of arguments.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "All arguments after position `index`, or the count of arguments if\n`index` is `\"#\"`.\n"
+        }
+      ],
+      "tags": [],
+      "code_samples": [
+        "LuaGlobals-select"
+      ],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "global",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

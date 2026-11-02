@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/Smoke/properties/Smoke.RiseVelocity",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Smoke.yaml",
+  "source_sha256": "21816e30108a250581646e7a9740929d957cb9f68ff63e8473a6bfcc7e5d9cc1",
+  "member_sha256": "baa3fd3a7754582b2432a50b2ad1f6eff46d82869cc18ba6a2327786a2c8e360",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Smoke.RiseVelocity",
+      "summary": "Determines the velocity of the smoke particles.\n",
+      "description": "RiseVelocity behaves similarly to `Class.ParticleEmitter.Speed` and\n`Class.Fire.Heat`: it determines how fast the smoke particles move during\ntheir lifetime. It must be in the range [-25, 25]. Negative values will\ncause particles to emit in the bottom (-Y) direction of the parent\n`Class.BasePart`.\n\nWhen using a `Class.Smoke` effect to create fog, set this property to 0.\nFor large smoke effects, make the rise subtle (2 to 8). For chimneys and\nsmokestacks, higher values are appropriate.\n",
+      "code_samples": [
+        "Add-Smoke-to-Fire"
+      ],
+      "type": "float",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": false
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

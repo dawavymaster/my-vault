@@ -1,0 +1,56 @@
+{
+  "symbol_id": "classes/MarketplaceService/methods/MarketplaceService:PromptPremiumPurchase",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MarketplaceService.yaml",
+  "source_sha256": "c90a421df354f891085850ea4e96c8d489b34276bf221578179efe0bb074b86f",
+  "member_sha256": "a8e473e07b09127ed499ea794fd3a6bf3d38caed86fc696607f47c19940d3fa4",
+  "source_ordinals": [
+    19
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "MarketplaceService:PromptPremiumPurchase",
+      "summary": "Prompts a user to purchase Roblox Premium.\n",
+      "description": "Prompts a user to purchase\n[Roblox Premium](https://www.roblox.com/premium/membership). To learn more\nabout Premium and about incorporating Premium incentives into your\nexperience, see\n[Engagement-based payouts](../../../production/monetization/engagement-based-payouts.md).\n\n#### See Also\n\n- `Class.MarketplaceService.PromptPremiumPurchaseFinished` which fires\n  when the Premium purchase UI closes.\n- `Class.Players.PlayerMembershipChanged` which fires when the server\n  recognizes that a user's membership has changed.\n",
+      "code_samples": [
+        "prompt-premium-upsell"
+      ],
+      "parameters": [
+        {
+          "name": "player",
+          "type": "Instance",
+          "default": null,
+          "summary": "The user being prompted to purchase Premium.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This method has been superseded by\n`Class.MarketplaceService:PromptRobloxSubscriptionPurchase()|PromptRobloxSubscriptionPurchase()`.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "PromptExternalPurchase"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

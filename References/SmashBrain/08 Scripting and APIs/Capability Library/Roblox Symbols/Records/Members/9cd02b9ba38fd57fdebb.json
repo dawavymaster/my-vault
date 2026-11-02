@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/IKControl/properties/IKControl.Offset",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/IKControl.yaml",
+  "source_sha256": "8f691362d0960b58e6c1b481a13d1f419ce602e40a6695236794a3d23e06a9ab",
+  "member_sha256": "a157a1b827b9ecf80885229e91b02cde5c1a6bdff2245a3a5b25bce93cc2bbc9",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "IKControl.Offset",
+      "summary": "An additional offset applied on top of the `Class.IKControl.Target|Target`\nto change where the `Class.IKControl.EndEffector|EndEffector` moves.\n",
+      "description": "The offset is an additional `Datatype.CFrame` applied on top of the\n`Class.IKControl.Target|Target` `Datatype.CFrame` that produces the final\n`Datatype.CFrame` used to place the\n`Class.IKControl.EndEffector|EndEffector`. It's identity by default, so if\nyou don't set it, it has no effect and the\n`Class.IKControl.EndEffector|EndEffector` will use the\n`Class.IKControl.Target|Target` `Datatype.CFrame` directly. You can\nanimate it to create procedural animations such as typing on a keyboard.\nIt's useful when the `Class.IKControl.Target|Target` and\n`Class.IKControl.EndEffector|EndEffector` aren't aligned and you need to\nfix it with an additional rotation or translation.\n",
+      "code_samples": [],
+      "type": "CFrame",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Animation"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

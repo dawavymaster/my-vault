@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/Humanoid/methods/Humanoid:GetState",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "99dd76ccda9e92a74f9849b242b56f32605a37d63fd64f7ff3aa01364b37a252",
+  "source_ordinals": [
+    17
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Humanoid:GetState",
+      "summary": "Returns the humanoid's current `Enum.HumanoidStateType`.\n",
+      "description": "This method returns the humanoid's current `Enum.HumanoidStateType`,\ndescribing the activity the `Class.Humanoid` is currently doing, such as\njumping or swimming.\n\nSee also `Class.Humanoid:SetStateEnabled()` to enable or disable a\nparticular state, and `Class.Humanoid:ChangeState()` to change the current\nhumanoid state.\n",
+      "code_samples": [
+        "double-jump"
+      ],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "HumanoidStateType",
+          "summary": "The current `Enum.HumanoidStateType` of the `Class.Humanoid`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": [
+        "AvatarBehavior"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,35 @@
+{
+  "symbol_id": "globals/Roblox globals/functions/version",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/globals/RobloxGlobals.yaml",
+  "source_sha256": "57175b669700cc86192fee6603961bcadd40b6408f06d6db9ed38e6bdde4bb82",
+  "member_sha256": "b21476e75b47d188dc67d2654cc1e5ec46681476c784c2d0bce596cc1218e2f6",
+  "source_ordinals": [
+    12
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "version",
+      "summary": "Returns the current version of Roblox as a string, which includes the\ngeneration, version, patch and commit.\n",
+      "description": "Returns the current version of Roblox as a string. The integers in the\nversion string are separated by periods, and each integers represent the\nfollowing, in order:\n\n- Generation - The current generation of the application shell that is\n  hosting the client.\n- Version - The current release version of Roblox.\n- Patch - The current patch number for this version of Roblox.\n- Commit - The ID of the last internal commit that was accepted into this\n  version of the client.\n",
+      "parameters": [],
+      "returns": [
+        {
+          "type": "string",
+          "summary": "A period-separated version string in the format\n\"generation.version.patch.commit\".\n"
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "code_samples": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "global",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

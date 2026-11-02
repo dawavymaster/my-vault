@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/HumanoidDescription/properties/HumanoidDescription.ShouldersAccessory",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/HumanoidDescription.yaml",
+  "source_sha256": "931298b3b1c184fdb779a64e5e7ffd98f9dd0b972033f6a35265867d30df0a4e",
+  "member_sha256": "acc4a359c4e743bcd29ace4ec2d68dfc59de7445137a85dc6d1ba46ae2c26b72",
+  "source_ordinals": [
+    32
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "HumanoidDescription.ShouldersAccessory",
+      "summary": "A comma-separated list of asset IDs that will be added as\n`Class.Accessory|Accessories` to a `Class.Humanoid` rig when\n`Class.Humanoid:ApplyDescriptionAsync()|applied`, usually those attached\nto its shoulders (such as shoulder-mounted critters).\n",
+      "description": "**ShouldersAccessory** is a comma-separated list of asset IDs that\ndetermine what accessories should be added when the description is\n`Class.Humanoid:ApplyDescriptionAsync()|applied`, usually those attached\nto its shoulders (such as shoulder-mounted critters). The list does not\ncontain duplicates.\n\nAn error is thrown if you try to apply a new description which shares any\nassets with the existing description but a different accessory property.\n\nSee also:\n\n- [HumanoidDescription System](../../../characters/appearance.md#humanoiddescription),\n  for more information on `Class.HumanoidDescription`.\n- `Class.HumanoidDescription.BackAccessory|BackAccessory`,\n  `Class.HumanoidDescription.FaceAccessory|FaceAccessory`,\n  `Class.HumanoidDescription.FrontAccessory|FrontAccessory`,\n  `Class.HumanoidDescription.HairAccessory|HairAccessory`,\n  `Class.HumanoidDescription.HatAccessory|HatAccessory`,\n  `Class.HumanoidDescription.NeckAccessory|NeckAccessory` and\n  `Class.HumanoidDescription.WaistAccessory|WaistAccessory`, which are\n  similar properties that apply accessories like this one\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Accessories",
+      "serialization": {
+        "can_load": true,
+        "can_save": false
+      },
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

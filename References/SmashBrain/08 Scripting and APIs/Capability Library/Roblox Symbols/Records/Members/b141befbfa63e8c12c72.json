@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Team/properties/Team.Score",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Team.yaml",
+  "source_sha256": "0874085ddc40ecbfb6b6bc37811842c9630492c3ccaa0206afa49598088d677b",
+  "member_sha256": "49399fb21001a5fb0739f8484e4a82a8140a56c9f251e174b7e03d77b2e57bbc",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Team.Score",
+      "summary": "This property can be used to store an integer value associated with the\nteam. This property offers no additional functionality and is not used by\nany game services.\n",
+      "description": "This property can be used to store an integer value associated with the\nteam. This property offers no additional functionality and is not used by\nany game services.\n\nThis property is deprecated and should not be used by developers for new\nwork.\n",
+      "code_samples": [],
+      "type": "int",
+      "tags": [
+        "NotReplicated",
+        "Deprecated"
+      ],
+      "deprecation_message": "This property is deprecated and should not be used in new work. For more\ninformation on how to handle leaderboards and scoring please see\n[this tutorial](../../../players/leaderboards.md).\n",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": false
+      },
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

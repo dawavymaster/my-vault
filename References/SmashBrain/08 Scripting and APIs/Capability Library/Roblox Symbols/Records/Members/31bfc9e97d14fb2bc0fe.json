@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ViewportFrame/properties/ViewportFrame.ImageTransparency",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ViewportFrame.yaml",
+  "source_sha256": "9fb0391e6720b9f1cfb0ee755f3f72f02d3d41418451d8e958f4f3a298148df4",
+  "member_sha256": "669dbdbdc4590449f665f1cbdf382cb7fb1f00231b5477ed1369f839e7e99ad9",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ViewportFrame.ImageTransparency",
+      "summary": "Determines the transparency of the rendered viewport image.\n",
+      "description": "This property determines the transparency of the rendered viewport image,\nallowing you to change the transparency without directly modifying the\nrendered object. A value of `0` (default) is completely opaque and a value\nof `1` is completely transparent (invisible).\n\nSee also `Class.ViewportFrame.ImageColor3|ImageColor3` which determines\nhow the rendered image will be colorized.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Image",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

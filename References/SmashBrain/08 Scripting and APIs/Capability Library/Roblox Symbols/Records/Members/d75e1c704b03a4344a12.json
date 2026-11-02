@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/ScrollingFrame/methods/ScrollingFrame:GetScrollVelocity",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ScrollingFrame.yaml",
+  "source_sha256": "e08dcfb8d9de984ff41e7dca14e4972958cc9a3d48c04b3c3c8b75774b674e1a",
+  "member_sha256": "5bde1d63a58b3355a4ac053a25ddc1579db7874846f0d45fc3aa9971aa8d7502",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ScrollingFrame:GetScrollVelocity",
+      "summary": "Returns a `Datatype.Vector2` representing the current inertial scroll\nvelocity after the user stops their input.\n",
+      "description": "Returns a `Datatype.Vector2` representing the current inertial scroll\nvelocity after the user stops their input, for example lifts their finger\noff the `ScrollingFrame` on a touch-enabled device.\n\nNote that this method may only produce noticable data on an actual device\nor in an emulated scenario from Studio's **Device&nbsp;Emulator**.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Vector2",
+          "summary": "The current inertial scroll velocity in pixels per second on each\naxis, or `(0, 0)` if the frame is not coasting.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

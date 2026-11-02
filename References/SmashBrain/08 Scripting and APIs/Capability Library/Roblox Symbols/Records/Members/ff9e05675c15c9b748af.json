@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/Selection/methods/Selection:Get",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Selection.yaml",
+  "source_sha256": "87c1d63ea5c1a6f547fc2f5d6888c7f8095a4825fcf050e1a2ec3fd9f0ab4bf3",
+  "member_sha256": "602f546e534332e96e3b14724f717e5aaa7a05d97c2449a0f99bb02b440f5960",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Selection:Get",
+      "summary": "Returns an array of currently selected `Class.Instance|Instances` in\nRoblox Studio.\n",
+      "description": "Returns an array of currently selected `Class.Instance|Instances` in\nRoblox Studio.\n\nIf no `Class.Instance|Instances` are selected, the array returned will be\nempty. This function can be used in conjunction with the\n`Class.Selection.SelectionChanged` event to get the selection whenever it\nchanges.\n\nNote, this function can only be used in `Class.Plugin|Plugins` or the\ncommand line.\n\nFor changing the current selection, please see `Class.Selection:Set()`.\n",
+      "code_samples": [
+        "Selection1",
+        "Selection-SelectionChanged1"
+      ],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Instances",
+          "summary": "An array of currently selected `Class.Instance|Instances`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

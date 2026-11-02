@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/Player/properties/Player.DataComplexity",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "f5e26850dac003246c8a1e932428f7e8c159932877e2538a4672fbdd417065ee",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Player.DataComplexity",
+      "summary": "The total amount of data currently being stored in the player's cache on\nthe current place.\n",
+      "description": "This property was once used by an ancient data persistence method to\nindicate the total amount of data currently being stored in the player's\ncache on the current place.\n\n#### Notes\n\n- Booleans and numbers cost 1 data complexity unit.\n- Strings cost their length divided by 100 in data complexity units.\n- Instances cost their DataCost in data complexity units.\n- Saving the default value (0 for numbers, false for booleans, \"\" for\n  strings and `nil` for Instances) removes the key from the DataComplexity\n  count.\n- If, when using the SaveBoolean, SaveString, SaveNumber or SaveInstance\n  functions, the DataComplexity for the player goes over the limit\n  (currently 45000 units, defined by DataComplexityLimit), the function\n  throws an error, the value is not saved, and any previous value of the\n  key that was being saved to is deleted.\n",
+      "code_samples": [],
+      "type": "int",
+      "tags": [
+        "Hidden",
+        "ReadOnly",
+        "NotReplicated",
+        "Deprecated"
+      ],
+      "deprecation_message": "This item is deprecated, as it may have been used for a now obsolete data\npersistence method. Please save and load player data using\n`Class.DataStoreService` for new work.\n",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

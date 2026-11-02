@@ -1,0 +1,58 @@
+{
+  "symbol_id": "classes/CaptureService/methods/CaptureService:PromptSaveCapturesToGallery",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/CaptureService.yaml",
+  "source_sha256": "2de3ede844dee58542f0bb79049f4a3d815f21f9c771f8d9bffd70424de02461",
+  "member_sha256": "fb40364f84f65237c6688c29b1507ca4a3d28784a80fdb7a281fcf78502d85db",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "CaptureService:PromptSaveCapturesToGallery",
+      "summary": "Prompts the user to save specified captures to their gallery.\n",
+      "description": "This method prompts the user to save the captures identified by the\nprovided `contentIds` or `Class.Capture` objects to their **Captures**\ngallery within the experience's main menu.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "captures",
+          "type": "Array",
+          "default": null,
+          "summary": "An array of content IDs and/or `Class.Capture` objects.\n"
+        },
+        {
+          "name": "resultCallback",
+          "type": "Function",
+          "default": null,
+          "summary": "A callback function that will be invoked with a dictionary mapping\neach `contentId` and/or `Class.Capture` object to a boolean indicating\nif the user accepted saving that capture.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Capture"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

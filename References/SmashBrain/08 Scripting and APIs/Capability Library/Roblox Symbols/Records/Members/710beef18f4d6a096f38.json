@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/Plugin/methods/Plugin:PromptForExistingAssetIdAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Plugin.yaml",
+  "source_sha256": "89a91bfee8b616b48648789c5cf32f4902d227d674ae37d1a1a1b1c20cc8d876",
+  "member_sha256": "f0f4bdf459275a668a65dc25f83cf41757c8e2bd503cccca54140b7af2883e59",
+  "source_ordinals": [
+    23
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Plugin:PromptForExistingAssetIdAsync",
+      "summary": "Opens a window in Roblox Studio that prompts the user to select an\nexisting `Enum.AssetType.Animation` asset. The `assetType` parameter must\nbe `Animation`; other values are not supported and cause an error.\n",
+      "description": "Opens a window in Roblox Studio that prompts the user to select an\nexisting animation asset from the user's inventory. Pass `Animation` as\nthe `assetType` argument.\n\nReturns the selected animation asset ID as an `int64`, or `-1` if the user\ncloses the dialog without selecting an asset. If `assetType` is not\n`Animation`, this method errors.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "assetType",
+          "type": "string",
+          "default": null,
+          "summary": "The asset type to browse. Only `Animation` is supported.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "int64",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

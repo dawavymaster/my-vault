@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/HumanoidDescription/methods/HumanoidDescription:SetEmotes",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/HumanoidDescription.yaml",
+  "source_sha256": "931298b3b1c184fdb779a64e5e7ffd98f9dd0b972033f6a35265867d30df0a4e",
+  "member_sha256": "f6e39db0e9093fb0283a58e5fe89f7ccea73e49c0961ef9f7b5cf6cce0ad638e",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "HumanoidDescription:SetEmotes",
+      "summary": "Sets all of the emotes on this description.\n",
+      "description": "**SetEmotes** sets all of the emotes on this description given a table\nsimilar to that returned by\n`Class.HumanoidDescription:GetEmotes()|GetEmotes`. It fires\n`Class.HumanoidDescription.EmotesChanged|EmotesChanged`\n\n#### Example\n\n```lua\nlocal emotes = {\n    Salute = {3360689775}, -- Syntax note: can also use [\"Salute\"] = ...\n    Agree = {4849487550},\n    Disagree = {4849495710}\n}\nlocal hd = Instance.new(\"HumanoidDescription\")\nhd:SetEmotes(emotes)\n```\n\nSee also:\n\n- [HumanoidDescription System](../../../characters/appearance.md#humanoiddescription),\n  for more information on `Class.HumanoidDescription`.\n- `Class.HumanoidDescription:AddEmote()|AddEmote` and\n  `Class.HumanoidDescription:RemoveEmote()|RemoveEmote` which can modify\n  the added emotes on an individual level\n- `Class.HumanoidDescription.EmotesChanged|EmotesChanged`, which fires\n  when this function is called\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "emotes",
+          "type": "Dictionary",
+          "default": null,
+          "summary": "A dictionary of emotes where the key is the emote name and the value\nis an array of emote asset IDs. Example:\n\n```lua\n{\n    Salute = {3360689775},\n    Agree = {4849487550},\n    Disagree = {4849495710}\n}\n```\n\n.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

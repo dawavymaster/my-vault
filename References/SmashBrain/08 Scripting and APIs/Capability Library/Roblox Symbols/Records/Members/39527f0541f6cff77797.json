@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/BrickColorValue/events/BrickColorValue.Changed",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BrickColorValue.yaml",
+  "source_sha256": "a81a1090dbd506153fa887073e60ba1b6bfa41a9197027d79c236434301cff93",
+  "member_sha256": "6608002b899bded6ee7f539139388347500fbaabbdc633842307f0af9b8ed645",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "BrickColorValue.Changed",
+      "summary": "Fired whenever the `Class.BrickColorValue.Value` of the BrickColorValue is\nchanged.\n",
+      "description": "Fired whenever the `Class.BrickColorValue.Value` of the\n`Class.BrickColorValue` is changed. It will run with the new value being\nstored in the argument object, instead of a string representing the\nproperty being changed.\n\nThis event, like other changed events, can be used to track when an\nBrickColorValue changes and to track the different values that it may\nchange to.\n\nEquivalent changed events exist for similar objects, such as\n`Class.NumberValue` and `Class.StringValue`, depending on what object type\nbest suits the need.\n",
+      "code_samples": [
+        "BrickColorValue-Changed1"
+      ],
+      "parameters": [
+        {
+          "name": "value",
+          "type": "BrickColor",
+          "default": null,
+          "summary": "The new value after the change.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "ValueBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

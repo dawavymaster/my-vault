@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/AudioGate/properties/AudioGate.Attack",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioGate.yaml",
+  "source_sha256": "de134fe68892c6023e58bc6d856ede1db2106b39e8c435347a7b97de1c5d330d",
+  "member_sha256": "0397734af787f57bfecf8f953f994fa4c21a6524d5e2bc03042680017b343ac0",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AudioGate.Attack",
+      "summary": "Controls how long it takes for the gate to open when the signal level\nrises above the `Class.AudioGate.Threshold|Threshold`.\n",
+      "description": "The duration, in seconds, over which the gate will unmute the audio stream\nwhen the signal level rises above the\n`Class.AudioGate.Threshold|Threshold`. Ranges from 0.001 to 5.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

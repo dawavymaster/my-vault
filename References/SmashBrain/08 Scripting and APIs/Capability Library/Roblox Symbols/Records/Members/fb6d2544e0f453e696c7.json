@@ -1,0 +1,35 @@
+{
+  "symbol_id": "classes/HapticEffect/events/HapticEffect.Ended",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/HapticEffect.yaml",
+  "source_sha256": "938baca025f000b5b40206030055f1fc8a512496d9b63a8a9406f4a8a65d009c",
+  "member_sha256": "c931d18318a257d6b13614255f2c0a055d35ac62f5dfee6634e3ab7264a256e5",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "HapticEffect.Ended",
+      "summary": "Fires when the `Class.HapticEffect` has completed playback and stopped.\n",
+      "description": "Fires when the `Class.HapticEffect` has completed playback and stopped.\nNote this event will **not** fire for haptics with\n`Class.HapticEffect.Looped|Looped` set to `true` since they continue\nplaying upon reaching the end. This event will also **not** fire when the\nhaptic is stopped before playback has completed.\n\nThis event is often used to destroy an `Class.HapticEffect` when it has\ncompleted playback.\n",
+      "code_samples": [],
+      "parameters": [],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

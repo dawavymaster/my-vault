@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Camera/methods/Camera:GetRenderCFrame",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Camera.yaml",
+  "source_sha256": "2a0c038e5cb21dbc34610adc5be64bbe604e8222a83edf2cc2b2b08c779c0ee6",
+  "member_sha256": "2be4fac0cbc2d4dd6af0c77233df8b3281964da7856700f21812ca38704976eb",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Camera:GetRenderCFrame",
+      "summary": "Returns the actual `Datatype.CFrame`where the `Class.Camera` is being\nrendered, accounting for any roll applied and the impact of VR devices.\n",
+      "description": "This method returns the actual `Datatype.CFrame` of the `Class.Camera` as\nit is rendered, including the impact of VR (VR head transformations are\nnot applied to the `Class.Camera.CFrame|CFrame` property, so it is best\npractice to use `Class.Camera:GetRenderCFrame()|GetRenderCFrame()` to\nobtain the \"true\" `Datatype.CFrame` of a player's view).\n\nFor example, when using VR, the `Class.Camera` is actually rendered at the\nfollowing `Datatype.CFrame`:\n\n```lua\nlocal UserInputService = game:GetService(\"UserInputService\")\n\nlocal camera = workspace.CurrentCamera\n\nlocal headCFrame = UserInputService:GetUserCFrame(Enum.UserCFrame.Head)\nheadCFrame = headCFrame.Rotation + headCFrame.Position * camera.HeadScale\nrenderCFrame = camera.CFrame * headCFrame\n```\n\nThe camera's render `Datatype.CFrame` will only be changed to account for\nthe head when the `Class.Camera.HeadLocked|HeadLocked` property is true.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "CFrame",
+          "summary": "The `Datatype.CFrame` the `Class.Camera` is being rendered at.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

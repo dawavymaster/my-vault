@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ImageLabel/properties/ImageLabel.ImageContent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ImageLabel.yaml",
+  "source_sha256": "c6d304503c990788624a92f8a2f389e2133a1b573748bbb8fa4a894aa43f33c5",
+  "member_sha256": "ed29f814df733a5fb6daf5ec536bdc29945ce5d6099af80521b26d936eea8554",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ImageLabel.ImageContent",
+      "summary": "The image content displayed by the UI element. Supports\n[asset URIs](../../../projects/assets/index.md#asset-uris) and\n`Class.EditableImage` objects.\n",
+      "description": "This property should hold an\n[asset URI](../../../projects/assets/index.md#asset-uris) or a reference\nto an `Class.EditableImage` object.\n\nThe asset URI can reference a decal or image uploaded to Roblox. It\nfunctions identically to `Class.Decal.Texture` with regards to loading the\nimage.\n\nThe rendered image will be colorized using\n`Class.ImageButton.ImageColor3`. It is possible to make the image render\nas tiled, scaled to fit, or 9-sliced, by adjusting the\n`Class.ImageButton.ScaleType` property.\n",
+      "code_samples": [],
+      "type": "Content",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Image",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiLabel"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

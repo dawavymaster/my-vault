@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/WrapTextureTransfer/properties/WrapTextureTransfer.UVMaxBound",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/WrapTextureTransfer.yaml",
+  "source_sha256": "5c4dc3c59155879f5aa910800097f9acb99a211db1d5720cb607cf06e6586f93",
+  "member_sha256": "d4273ddf60f38c8049a5c9d86e4a45e124950d16e4d0ab85d01726bd2604eab2",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "WrapTextureTransfer.UVMaxBound",
+      "summary": "Determines the maximum bound of the UV space to include in the transfer.\n",
+      "description": "Determines the maximum bound of the UV space to include in the transfer.\nAreas of the cage mesh with UV values greater than the maximum bound\naren't included when applying the texture.\n\nThe Decal textures apply to the parent `Class.MeshPart` with the textures\nscaling linearly between UVMinBound and UVMaxBound.\n\nWhen set to default -inf, the maximum UV value is used from WrapTarget's\ncage.\n",
+      "code_samples": [],
+      "type": "Vector2",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/ScriptProfilerService/methods/ScriptProfilerService:ServerStart",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ScriptProfilerService.yaml",
+  "source_sha256": "e1d3cff7c506c391969d8f38c1a38a53409c057b552acc1ab22bc6d3b19d3873",
+  "member_sha256": "b3ce7da610fc39d498c52197a6fcf022296cf851002fa9763c1a2678d82b837d",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ScriptProfilerService:ServerStart",
+      "summary": "Begins Luau script profiling on the server.\n",
+      "description": "Begins profiling the Luau scripts running on the server. The profiler\nperiodically samples running Luau threads at `frequency` samples per\nsecond; if `frequency` is omitted it defaults to `1000`, and a value\noutside the range `[1, 10000]` raises an error.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "frequency",
+          "type": "int?",
+          "default": null,
+          "summary": "Optional sampling frequency in samples per second. Defaults to `1000`\nand must be within the range `[1, 10000]`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

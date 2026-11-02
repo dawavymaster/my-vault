@@ -1,0 +1,66 @@
+{
+  "symbol_id": "classes/MemoryStoreQueue/methods/MemoryStoreQueue:AddAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MemoryStoreQueue.yaml",
+  "source_sha256": "9eb46e630dcf207595c413ff351792d6e429426a2a49069ea68805de23b0f580",
+  "member_sha256": "f4344279dfddae30beae8011d233934fba686126efaff412dde36559d30d9b63",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "MemoryStoreQueue:AddAsync",
+      "summary": "Adds an item to the queue.\n",
+      "description": "Adds an item to the queue with the given priority and expiration. Items\nwith a higher `priority` are retrieved from the queue before items with a\nlower priority, and items with the same priority are retrieved in the\norder they were added; `priority` defaults to 0. The `expiration` value,\nin seconds, sets how long the item remains in the queue before it is\nautomatically removed. This method yields until the item has been added.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "value",
+          "type": "Variant",
+          "default": null,
+          "summary": "The value of the item to add to the queue.\n"
+        },
+        {
+          "name": "expiration",
+          "type": "int64",
+          "default": null,
+          "summary": "Item expiration time, in seconds, after which the item will be\nautomatically removed from the queue.\n"
+        },
+        {
+          "name": "priority",
+          "type": "double",
+          "default": 0,
+          "summary": "Item priority. Items with higher priority are retrieved from the queue\nbefore items with lower priority.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DataStore"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

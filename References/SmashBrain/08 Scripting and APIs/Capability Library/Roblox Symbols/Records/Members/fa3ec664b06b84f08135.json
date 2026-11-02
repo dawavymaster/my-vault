@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/DigitsRigDescription/methods/DigitsRigDescription:GetFingerTip",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DigitsRigDescription.yaml",
+  "source_sha256": "89283bd15e6e211a166de2ad7aa4b63a0d435162a5bf1a1982b5a44abc4363e9",
+  "member_sha256": "5e6bef16ecdbe760f907a3a88009d5470c4292e190b3b3a360de90851011c2c4",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "DigitsRigDescription:GetFingerTip",
+      "summary": "Returns the world-space position of the fingertip for the specified\nfinger.\n",
+      "description": "Returns the world-space position of the fingertip for the finger at the\ngiven 1-based index (1 = Thumb … 5 = Pinky). Currently always returns\n`Vector3.zero`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "fingerIndex",
+          "type": "int",
+          "default": null,
+          "summary": "1-based index of the finger to query (1 = Thumb, 2 = Index, 3 =\nMiddle, 4 = Ring, 5 = Pinky).\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Vector3",
+          "summary": "The world-space `Datatype.Vector3` position of the fingertip.\nCurrently always returns `Datatype.Vector3.zero`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Animation"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

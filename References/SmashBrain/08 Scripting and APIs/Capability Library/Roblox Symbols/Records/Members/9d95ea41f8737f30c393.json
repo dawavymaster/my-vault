@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/KeyframeSequenceProvider/methods/KeyframeSequenceProvider:GetAnimationsAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/KeyframeSequenceProvider.yaml",
+  "source_sha256": "23f143ae727d525d47f1488a0a1dd9b1380ff7b51cc121ff31c296d1612a7d70",
+  "member_sha256": "2b709e77eedc8be879cbabb02c075c9380f4b682c074906dc948eaf4aa82e0f7",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "KeyframeSequenceProvider:GetAnimationsAsync",
+      "summary": "This function returns an `Class.InventoryPages` object which can be used\nto iterate over animations owned by a specific user.\n",
+      "description": "This function returns an `Class.InventoryPages` object which can be used\nto iterate over animations owned by a specific user.\n\nThis function has a number of potential uses, such as allowing users to\nbrowse and import animations into a custom animation plugin.\n",
+      "code_samples": [
+        "KeyframeSequenceProvider-GetAnimations"
+      ],
+      "parameters": [
+        {
+          "name": "userId",
+          "type": "User",
+          "default": null,
+          "summary": "The user ID of the user.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Instance",
+          "summary": "An `Class.InventoryPages` of animations.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Animation"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "This service is deprecated and does not support the newer\n`Class.AnimationClip`. It's recommended to use `Class.AnimationClipProvider`\ninstead.\n",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

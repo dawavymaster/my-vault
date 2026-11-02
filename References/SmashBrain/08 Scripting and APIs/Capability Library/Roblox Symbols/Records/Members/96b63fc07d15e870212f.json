@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/BaseWrap/properties/BaseWrap.HSRContent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BaseWrap.yaml",
+  "source_sha256": "0c248e8afdae717181ca8ec8d70ac0fdc50c14e5645958712b73e9ab9fa66675",
+  "member_sha256": "7d01cb505a899b2b0bbb5f248f8481e3b23ea070f437e45b4520274aa4a90419",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BaseWrap.HSRContent",
+      "summary": "The hidden surface removal data for this wrap, stored as a\n`Datatype.Content` value.\n",
+      "description": "Hidden surface removal (HSR) data for this wrap, stored as a\n`Datatype.Content` value that references a precomputed mesh asset. It is\nthe backing store for `Class.BaseWrap.HSRAssetId`: that property reads the\nasset ID from this content, and setting either keeps both in sync.\n\nThe content determines which mesh triangles are hidden when clothing\nlayers overlap so occluded geometry can be culled during layered clothing\ndeformation. Generated automatically when a `Class.BaseWrap` is published;\nyou do not need to set it manually.\n",
+      "code_samples": [],
+      "type": "Content",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "RobloxScriptSecurity",
+        "write": "RobloxEngineSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

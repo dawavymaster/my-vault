@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/GuiService/properties/GuiService.TopbarInset",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GuiService.yaml",
+  "source_sha256": "581011d8695bc9b8bc85908f82313432abd58504462bbe128b41b7efac77269e",
+  "member_sha256": "e72a26467189d7bf16292ce56dc7d4976fe40fe86bd175792983a4886bc9bebf",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "GuiService.TopbarInset",
+      "summary": "Used to determine the absolute size and position of unobstructed area\nwithin top bar space.\n",
+      "description": "Returns a `Datatype.Rect` object representing the unoccupied area between\nthe Roblox left-most controls and the edge of the device safe area.\n\nThe value is dynamic and can be expected to change based on the visibility\nof UI controls such as changing the local player's\n`Class.Humanoid.Health|Health` property, usage of\n`Class.StarterGui:SetCoreGuiEnabled()`, changing the size and position of\nRoblox UI Controls, and/or others. For this reason, it's recommend that\nyou detect and react to changes of this property with\n`Class.Object:GetPropertyChangedSignal()`.\n",
+      "code_samples": [
+        "GuiService-TopbarInset"
+      ],
+      "type": "Rect",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

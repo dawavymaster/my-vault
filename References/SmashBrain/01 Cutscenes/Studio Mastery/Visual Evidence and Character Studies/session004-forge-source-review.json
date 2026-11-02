@@ -1,0 +1,32 @@
+{
+  "reviewed_utc": "2026-10-25T11:20:53.578576+00:00",
+  "source": "https://github.com/zilibobi/forge-vfx",
+  "resolved_HEAD": "f3faf4f42ce4e87d9748c3ac4763e2cc039a0512",
+  "method": "GitHub connector read public files; git ls-remote confirmed HEAD. Static reading only; source not installed or executed.",
+  "files": [
+    {
+      "path": "src/effects/beam.luau",
+      "blob_sha": "aef16f6adbd428d67489d82c14880a904fea80ac",
+      "url": "https://github.com/zilibobi/forge-vfx/blob/f3faf4f42ce4e87d9748c3ac4763e2cc039a0512/src/effects/beam.luau"
+    },
+    {
+      "path": "src/effects/bezier.luau",
+      "blob_sha": "06802de84bd0e66bcf952c3a3966f24a282a7f0e",
+      "url": "https://github.com/zilibobi/forge-vfx/blob/f3faf4f42ce4e87d9748c3ac4763e2cc039a0512/src/effects/bezier.luau"
+    },
+    {
+      "path": "src/effects/particle.luau",
+      "blob_sha": "990ad0bbf70bfe13766960afdc0c3d4bdd836a15",
+      "url": "https://github.com/zilibobi/forge-vfx/blob/f3faf4f42ce4e87d9748c3ac4763e2cc039a0512/src/effects/particle.luau"
+    }
+  ],
+  "observations": [
+    "Beam geometric-length and texture-length branches differ; constant geometry branch checks texLengthStart.",
+    "Endpoint length helper uses attachment-local positions; complete dispatch normalization not traced in this session.",
+    "Bezier emitter obtains cached carrier objects, clones reference children and emits nested effects; a path feature name does not identify visible primitive."
+  ],
+  "limits": [
+    "Potential branch concerns are unexecuted test leads, not confirmed installed-plugin defects.",
+    "Existing live-module note is historical; no fresh Studio read performed."
+  ]
+}

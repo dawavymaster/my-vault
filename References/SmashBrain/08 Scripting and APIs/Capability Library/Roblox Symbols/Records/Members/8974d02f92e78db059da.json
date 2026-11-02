@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/AudioListener/methods/AudioListener:SetDistanceAttenuation",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioListener.yaml",
+  "source_sha256": "32f3d8c20916c9f91c2487c3b677d95240282c59f7aeaa961c99fba0791ac538",
+  "member_sha256": "3eb11d0f4a3895fa6f54f054eb8d4dd1ca543c270e3ace13b391f8da0d45c679",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AudioListener:SetDistanceAttenuation",
+      "summary": "Sets the distance attenuation curve that the `Class.AudioListener` should\nuse, or uses an inverse rolloff curve if none is provided.\n",
+      "description": "Sets a volume-over-distance curve that affects how loudly the\n`Class.AudioListener` will hear any `Class.AudioEmitter|AudioEmitters`,\nbased on the distance between them. This is useful when you want a\nparticular listener to have an extended or shortened hearing range — for\nexample, a character with enhanced hearing — without modifying the\nemitting `Class.AudioEmitter` or separating emitters and listeners into\ndifferent interaction groups.\n\nThe curve is represented by a table mapping distance keys to volume\nvalues. Keys are expected to be unique numbers greater than or equal to 0,\nwhile values are expected to be numbers between 0 and 1 (inclusive).\nTables containing up to 400 key-value pairs are supported.\n\nThe volume of a `Class.AudioEmitter` from the perspective of the\n`Class.AudioListener` at a distance `d` is determined by linearly\ninterpolating between the volume levels for the points on the curve whose\ndistance values are directly above and below `d`. If there is either no\npoint below `d` or no point above `d`, the volume level of the other point\nis chosen. Essentially, the curve is a sequence of points connected by\nstraight lines, and beyond its left and right endpoints the curve extends\noutward infinitely at their respective volume levels.\n\nThis volume will be multiplied with the volumes from all other attenuation\ncurves (including the ones on the sending `Class.AudioEmitter`) to obtain\nthe final audibility.\n\nIf the table is empty or `nil`, the `Class.AudioListener` defaults to\napplying a constant volume of 1 everywhere.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "curve",
+          "type": "Dictionary",
+          "default": null,
+          "summary": "A table mapping distance keys (greater than or equal to 0) to volume\nvalues (0 to 1), or an empty/nil table to use the default constant\nvolume of 1 everywhere.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "CustomLuaState"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

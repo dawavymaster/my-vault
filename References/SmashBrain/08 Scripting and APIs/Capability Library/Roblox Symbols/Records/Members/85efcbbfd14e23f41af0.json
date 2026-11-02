@@ -1,0 +1,43 @@
+{
+  "symbol_id": "classes/Workspace/methods/Workspace:ApplyRecommendedStreamingSettings",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Workspace.yaml",
+  "source_sha256": "2b92adb3943e0ed523ad8df7289e83753da8421e71f469279cb8d0162197fc80",
+  "member_sha256": "accf4ce5aa9d0fcda224ab5762284a48937ebd672f9bf05783008ee4ace83fdb",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Workspace:ApplyRecommendedStreamingSettings",
+      "summary": "Applies Roblox's recommended instance streaming settings to the\n`Class.Workspace`.\n",
+      "description": "Applies the current recommended instance streaming settings to the\n`Class.Workspace`. Only settings that differ from their recommended values\nare changed.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": "`true` if one or more streaming properties were changed; `false` if\nevery value already matched its recommended setting.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "WorldRoot"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/RotationCurve/methods/RotationCurve:InsertKey",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/RotationCurve.yaml",
+  "source_sha256": "0d59ff6f4b6073b6455bbe73bceee9d154585ad63f6339ff0abe1f119687ab59",
+  "member_sha256": "5f07069ba9a1d37039d51572470d9e59b28069705ce05666136a478b150c45bc",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "RotationCurve:InsertKey",
+      "summary": "Adds the key passed as an argument to this curve. If a key at the same\ntime is found, it will be replaced.\n",
+      "description": "Adds the key passed as an argument to this curve. If a key at the same\ntime is found, it will be replaced. In the returned array, the first value\nis `true` if a key was added or `false` if a previous key was replaced;\nthe second value is the index at which the marker was added.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "key",
+          "type": "RotationCurveKey",
+          "default": null,
+          "summary": "`Datatype.RotationCurveKey` to insert.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "(see description) .\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

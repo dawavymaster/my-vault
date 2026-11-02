@@ -1,0 +1,40 @@
+{
+  "symbol_id": "libraries/math/functions/math.round",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/libraries/math.yaml",
+  "source_sha256": "c572ebb5479b204829bdbad0f3eb17f28c74ab0a8e47589fd8f22f52720dc9fb",
+  "member_sha256": "b7efa39b81e1f15a95a2d7b3270a0e742ae696c33971e419e16731a82eed6a49",
+  "source_ordinals": [
+    30
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "math.round",
+      "summary": "Returns the integer with the smallest difference between it and the given\nnumber.\n",
+      "description": "Returns the integer with the smallest difference between it and the given\nnumber. For example, the value `5.8` returns `6`.\n\nFor values like `0.5` that are equidistant to two integers, the value with\nthe greater difference between it and zero is chosen. In other words, the\nfunction \"rounds away from zero\" such that `0.5` rounds to `1` and `-0.5`\nrounds to `-1`.\n",
+      "parameters": [
+        {
+          "name": "x",
+          "type": "number",
+          "default": null,
+          "summary": "The value to be rounded.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "number",
+          "summary": "The nearest integer to `x`, rounding away from zero for midpoints.\n"
+        }
+      ],
+      "tags": [],
+      "code_samples": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "library",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

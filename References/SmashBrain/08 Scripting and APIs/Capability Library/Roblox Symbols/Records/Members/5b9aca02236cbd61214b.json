@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/AngularVelocity/properties/AngularVelocity.ReactionTorqueEnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AngularVelocity.yaml",
+  "source_sha256": "54c241169111680c0d87dd5df2c401061eb669b926ef58ec9ae3275a81ff6f60",
+  "member_sha256": "889c00465fc3521882472902474ce45cba875ebe7725c8c1534bc1fb8e6cc028",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AngularVelocity.ReactionTorqueEnabled",
+      "summary": "Causes the constraint to apply equal and opposite reaction forces.\n",
+      "description": "This property, when enabled, causes the constraint to apply equal and\nopposite reaction forces. This is important if the two attached parts can\ncollide, since without reaction forces collisions can create energy that\nwould otherwise be disregarded.\n\nWhen enabled, the reaction forces cause the constraint to act like an\nangular motor between the two attachments.\n\nOnly meaningful when `Class.AngularVelocity.RelativeTo|RelativeTo` is set\nto `Enum.ActuatorRelativeTo|Attachment1`.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Torque",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

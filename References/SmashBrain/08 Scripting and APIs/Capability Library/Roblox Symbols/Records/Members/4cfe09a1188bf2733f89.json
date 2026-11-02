@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/SocialService/methods/SocialService:GetPartyAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SocialService.yaml",
+  "source_sha256": "574cd9b785d9d91e8688c0b7828cefe24475dc74083c43147d5b81b8284554a6",
+  "member_sha256": "2929edeb0a93b3d5fb991c1050779efb77f051260fbf40149c2255cb3bcb0916",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "SocialService:GetPartyAsync",
+      "summary": "Returns an array of dictionaries containing data for all members of the\nspecified party who are currently in the experience.\n",
+      "description": "Returns an array of dictionaries containing data for all members\nassociated with the given `partyId`. The returned array reflects the\ncurrent state of the party across all active server instances within the\nexperience and it is ordered by the time each party member accepted the\nparty invite. This means the first element in the array is the earliest to\naccept and the last is the most recent.\n\nThis method is useful for retrieving up-to-date information about all\nparty members currently in the experience and across different servers,\nenabling coordinated group behavior such as teleportation, matchmaking, or\nparty-based gameplay logic.\n\nEach dictionary in the returned array contains the following fields:\n\n<table>\n<thead>\n  <tr>\n    <th>Key</th>\n    <th>Value Type</th>\n    <th>Description</th>\n  </tr>\n</thead>\n<tbody>\n  <tr>\n    <th><code>UserId</code></th>\n    <td>number</td>\n    <td>The player's <code>Class.Player.UserId</code> property.</td>\n  </tr>\n  <tr>\n    <th><code>PlaceId</code></th>\n    <td>number</td>\n    <td>The <code>Class.DataModel.PlaceId</code> of the place the party member is currently in.</td>\n  </tr>\n  <tr>\n    <th><code>JobId</code></th>\n    <td>string</td>\n    <td>The <code>Class.DataModel.JobId</code> of the server instance the user currently resides in.</td>\n  </tr>\n  <tr>\n    <th><code>PrivateServerId</code></th>\n    <td>string</td>\n    <td>If applicable, the <code>Class.DataModel.PrivateServerId</code> when the party member is in a private or reserved server.</td>\n  </tr>\n  <tr>\n    <th><code>ReservedServerAccessCode</code></th>\n    <td>string</td>\n    <td>If applicable, the access code for the reserved server that the user currently resides in. Useful for teleporting party members to each other using <code>Class.TeleportService:TeleportAsync()</code>.</td>\n  </tr>\n</tbody>\n</table>\n\nTo test this service in your experience, use the\n[Party Simulator](../../../studio/testing-modes.md#party-simulation) in\nRoblox Studio or publish the experience and play it in the Roblox\napplication.\n",
+      "code_samples": [
+        "SocialService-GetPartyAsync"
+      ],
+      "parameters": [
+        {
+          "name": "partyId",
+          "type": "string",
+          "default": null,
+          "summary": "The unique identifier of the party to retrieve member data for,\ncorresponding to a `Class.Player.PartyId` value.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "An array of dictionaries representing the members of the specified\nparty who are currently in the experience.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Social"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

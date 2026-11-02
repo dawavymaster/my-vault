@@ -1,0 +1,206 @@
+{
+  "query": "cinematic shot duration rhythm action reaction R6 energy readability",
+  "engine": "FTS5 BM25 multi-query fusion + vocabulary expansion + bounded link expansion + evidence-aware reranking",
+  "embeddings": false,
+  "indexed_utc": "2026-10-26T14:49:32.471385+00:00",
+  "plan": {
+    "original_terms": [
+      "cinematic",
+      "shot",
+      "duration",
+      "rhythm",
+      "action",
+      "reaction",
+      "r6",
+      "energy",
+      "readability"
+    ],
+    "terms": [
+      "cinematic",
+      "shot",
+      "duration",
+      "rhythm",
+      "action",
+      "reaction",
+      "r6",
+      "energy",
+      "readability"
+    ],
+    "expanded_terms": [
+      "cutscene",
+      "shot",
+      "camera",
+      "staging",
+      "duration3",
+      "energ"
+    ],
+    "corrections": {},
+    "routes": [
+      "r6-animation",
+      "cinematics"
+    ],
+    "route_paths": [
+      "02 R6 Animation",
+      "/Animation",
+      "Cinematics and R6 Combat",
+      "Eclipse and Animation",
+      "01 Cutscenes",
+      "Cinematics",
+      "Directed Production",
+      "Visual Evidence"
+    ]
+  },
+  "results": [
+    {
+      "id": 351746,
+      "doc_id": 41832,
+      "ordinal": 24,
+      "start_line": 223,
+      "end_line": 229,
+      "heading": "Rules E: research slice > CAMERA",
+      "body": "## CAMERA\n\n99. **E-099** [CAMERA] Every shot has a written purpose: subject, start and end composition, the fact it reveals, reason to cut, FOV intent, focus target, screen direction and duration. No two consecutive shots share a purpose, and a shot that adds no new information is cut. *Check:* the shot table lives in the cutscene module or data with a purpose per camera key. *Source:* IR-P/AAA production master prompt.md; IR-P/Camera paths with readable action.md; IR-S/Fight coverage reactions and reflected staging.md; IR-S/Promotional animation and controlled spectacle.md; QE/R001, R017, R002, R063, R064, R075, R027, R030, R039; DA/AN05 Camera movement that reveals action rather than obscures it.md; DA/AN01 From reference collection to a useful animatic.md; DA/VE09 Cinematic sets lighting and camera clearance.md; DA/BG02 Ability readability and camera feedback in a crowded arena.md\n\n100. **E-100** [CAMERA] Orientation is maintained: positions and the action axis are established first, and the axis is crossed only through visible continuous movement, a neutral angle or a new establishing view. A cut never changes scale, direction and viewpoint together without a bridging anchor. *Check:* plot camera positions per shot against the actor-target line and track the attacker-to-target screen vector across cuts. *Source:* IR-P/AAA production master prompt.md; IR-S/Directional slashes and shape hierarchy.md; IR-S/Maul performance and weapon contact.md; IR-S/Jujutsu domain spectacle and transition ownership.md; QE/R012, R016, R017, R026, R029, R034, R041, R045, R064, R075; DA/Battlegrounds showcase visual observations.md; DA/AN01 From reference collection to a useful animatic.md\n\n101. **E-101** [CAMERA] A wide shot containing the actor, the target and the full effect comes before any close insert of an event. After a run of close exchanges, a wide reset re-maps positions, and arrival in a new location gets a brief establishing view. Never more than 2 consecutive close-ups without a spatial reset. *Check:* shot order in the cutscene data, with the first shot of each event framing all participants. *Source:* IR-S/Release staging and cinematic contact.md; IR-S/Naruto contact chains and clone staging.md; IR-S/Fight coverage reactions and reflected staging.md; QE/R012, R029, R056, R059, R064; DA/Battlegrounds showcase visual observations.md",
+      "body_sha256": "dd8a22d22a26166464363ac3cba67506130d10638361ee6e6e967c76b66fe514",
+      "title": "Rules E - Research slice (Intensive Research, Deep Archive studies, Quality Expansion references)",
+      "authority": "project-note",
+      "domain": "studio",
+      "evidence": "unspecified; inspect source",
+      "sha256": "f25eb194ccb0c76b8c9db98a9c98e9cd8726f5b092167af041e697f89bade515",
+      "relative_path": "14 Studio Production/Workflows/Compliance/rules_E_research.md",
+      "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Workflows\\Compliance\\rules_E_research.md",
+      "citation": "14 Studio Production/Workflows/Compliance/rules_E_research.md:L223-L229",
+      "retrieval_reason": [
+        "any-terms",
+        "vocabulary-expansion"
+      ],
+      "index_matches_current_file": true,
+      "freshness_basis": "indexed file SHA256 verified against disk",
+      "source_urls": [],
+      "media_links": [],
+      "source_url_scope": "document-level pointers; not verified support for each passage claim",
+      "related_notes": [],
+      "score": 0.4803,
+      "query_coverage": 0.689
+    },
+    {
+      "id": 25206,
+      "doc_id": 2245,
+      "ordinal": 3,
+      "start_line": 19,
+      "end_line": 25,
+      "heading": "Fight coverage reactions and reflected staging > Proposed action-information map",
+      "body": "## Proposed action-information map\n\nFor a SMASH cinematic, begin by writing the information each shot must deliver. A contact shot can identify which limb or prop causes the next change. A reaction shot can show that a character noticed something. A wider shot can restore the positions of participants after a close exchange. A background figure can establish the next threat before the foreground action is finished. These functions are more useful than naming shots solely as cool close-up, epic angle, or cinematic zoom.\n\nCreate a simple map of the set and mark each participant's starting position. Add the intended travel direction and the important contact surface. Then place cameras that reveal those relationships. If a cut changes screen direction, check whether the previous shot, a neutral angle, or visible movement makes the new arrangement understandable. Do not rely on camera shake to conceal uncertainty about where the fighters are standing. A coherent map gives dynamic angles something meaningful to reveal.\n\nUse this reference for composition and editorial questions, not as a requirement to reproduce a realistic bathroom brawl. A stylized arena fighter has different readability needs, player expectations, and control constraints. Preserve the current game's approved movement and UI. Ordinary non-G attacks must not gain stun or knockdown because a film takedown looks effective. When an authorized cinematic uses proxy choreography, distinguish that presentation from authoritative damage and player state.",
+      "body_sha256": "ed44b6504dcb3f35434a6c3cea5af0a96adbf38ee0c7dc854b9efb984c3397cd",
+      "title": "Fight coverage reactions and reflected staging",
+      "authority": "research-or-guidance",
+      "domain": "studio",
+      "evidence": "unspecified; inspect source",
+      "sha256": "b33f70da8cfc1189a26ee69116c7a78ce0880d180c2e90ebdf810d5517500fb6",
+      "relative_path": "90 Research Archive/Campaigns/Intensive Research 2026-10-15/Studies/Fight coverage reactions and reflected staging.md",
+      "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\90 Research Archive\\Campaigns\\Intensive Research 2026-10-15\\Studies\\Fight coverage reactions and reflected staging.md",
+      "citation": "90 Research Archive/Campaigns/Intensive Research 2026-10-15/Studies/Fight coverage reactions and reflected staging.md:L19-L25",
+      "retrieval_reason": [
+        "any-terms",
+        "vocabulary-expansion"
+      ],
+      "index_matches_current_file": true,
+      "freshness_basis": "indexed file SHA256 verified against disk",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=eDSlJZeWT5Q",
+        "https://www.artofvfx.com/mission-impossible-fallout-huw-evans-vfx-supervisor-dneg/"
+      ],
+      "media_links": [],
+      "source_url_scope": "document-level pointers; not verified support for each passage claim",
+      "related_notes": [
+        "90 Research Archive/Campaigns/Intensive Research 2026-10-15/INDEX.md",
+        "90 Research Archive/Campaigns/Intensive Research 2026-10-15/Media/INDEX.md"
+      ],
+      "score": 0.47558,
+      "query_coverage": 0.521
+    },
+    {
+      "id": 313794,
+      "doc_id": 37307,
+      "ordinal": 3,
+      "start_line": 21,
+      "end_line": 27,
+      "heading": "A fight earns its duration through changing character decisions > Give reactions enough information to matter",
+      "body": "## Give reactions enough information to matter\n\nA reaction is useful when it reveals how the previous event changes the character's understanding. A startled pose after every hit can become repetitive. A specific attention shift toward a blocked route, fallen weapon or threatened partner tells the viewer why the next action differs.\n\nWith rigid R6, express that change through readable head and torso direction, whole-limb placement and root relation. Avoid tiny random adjustments intended to imitate realistic facial acting. Choose a camera scale that allows the available body channels to communicate the change. If the audience cannot identify what the actor noticed, the pause may feel empty even when its duration is generous.\n\nThe response also belongs to the opponent. A fighter who never notices failure, never changes their approach and only waits for the next contact can make the exchange feel mechanically assembled. Stage the partner's decision while preserving the current control-state rules and interruption requirements.",
+      "body_sha256": "bf3067df4144a4cd2cf1cbed9ccc7417ad6ecb42c6b169d01381dce6dd7a3ec0",
+      "title": "A fight earns its duration through changing character decisions",
+      "authority": "research-or-guidance",
+      "domain": "studio",
+      "evidence": "unspecified; inspect source",
+      "sha256": "84d15a6ba6c3288c68106cc55eda7e0844889639d3b16b60364a8b8fb6f2038b",
+      "relative_path": "01 Cutscenes/Studio Mastery/Cinematics and R6 Combat/57 A fight earns its duration through changing character decisions.md",
+      "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\01 Cutscenes\\Studio Mastery\\Cinematics and R6 Combat\\57 A fight earns its duration through changing character decisions.md",
+      "citation": "01 Cutscenes/Studio Mastery/Cinematics and R6 Combat/57 A fight earns its duration through changing character decisions.md:L21-L27",
+      "retrieval_reason": [
+        "any-terms",
+        "title-heading",
+        "vocabulary-expansion"
+      ],
+      "index_matches_current_file": true,
+      "freshness_basis": "indexed file SHA256 verified against disk",
+      "source_urls": [
+        "https://www.artofvfx.com/kung-fu-panda-2-rodolphe-guenoden-superviseur-des-animateurs-choregraphe-des-combats-dreamworks/"
+      ],
+      "media_links": [],
+      "source_url_scope": "document-level pointers; not verified support for each passage claim",
+      "related_notes": [
+        "01 Cutscenes/Studio Mastery/Cinematics and R6 Combat/01 Information release inside an unhurried cutscene.md",
+        "01 Cutscenes/Studio Mastery/Cinematics and R6 Combat/14 A director packet Claude can execute and falsify.md",
+        "01 Cutscenes/Studio Mastery/Cinematics and R6 Combat/25 Acting interruptions that change the unfinished gesture.md",
+        "01 Cutscenes/Studio Mastery/Cinematics and R6 Combat/51 Mizu restraint turns attention into a combat decision.md",
+        "01 Cutscenes/Studio Mastery/Cinematics and R6 Combat/52 Lord Shen borrows coordination instead of a generic attack list.md",
+        "01 Cutscenes/Studio Mastery/Cinematics and R6 Combat/INDEX.md"
+      ],
+      "score": 0.465172,
+      "query_coverage": 0.351
+    },
+    {
+      "id": 195376,
+      "doc_id": 16955,
+      "ordinal": 2,
+      "start_line": 25,
+      "end_line": 31,
+      "heading": "06 Naoya - speed staging without invisible gameplay > Original R6 exercise: a readable burst",
+      "body": "## Original R6 exercise: a readable burst\n\nDesign a short burst attack with three explicitly different presentations: an observer-friendly cutscene, the attacker's gameplay camera and the target's gameplay camera. Keep the underlying movement path consistent. If the action is comprehensible only because the camera cuts to a close-up, it has not yet solved the gameplay readability problem. A cinematic can reveal a surprise; a repeatable competitive action usually needs an interpretable cue appropriate to its rules.\n\nAuthor a compact preparation, a directional movement, a visible strike shape and a recovery. Decide what the target can actually perceive before the contact. Do not hide the entire preparation in a camera effect and then call the result fast. A small but clear shoulder or stance cue can give the action identity without stretching it into a slow windup. The right duration must be tested within the actual move design; this note does not prescribe universal frame counts.\n\nThe R6 head is a rigid part. Express the response with a controlled head/torso relationship rather than a human facial deformation the rig cannot produce. Keep the head attached and avoid a sudden neck rotation beyond the intended silhouette. The target's visible response should remain consistent with the project's control rules: ordinary moves may not inherit cinematic stun or knockdown merely because the reference includes a fall.",
+      "body_sha256": "4a904c2bde469cfe1485ee111cf50e4baf5f04c833acc342f5cbaa685924c997",
+      "title": "06 Naoya - speed staging without invisible gameplay",
+      "authority": "research-or-guidance",
+      "domain": "studio",
+      "evidence": "sampled-frames-inspected",
+      "sha256": "6f0bb98acc550a87c43f35fcb00fff58258c7860de8aff2006958f79177ec230",
+      "relative_path": "02 R6 Animation/Development Encyclopedia/Combat Animation Studies/Anime and Fighting Games/06 Naoya - speed staging without invisible gameplay.md",
+      "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\02 R6 Animation\\Development Encyclopedia\\Combat Animation Studies\\Anime and Fighting Games\\06 Naoya - speed staging without invisible gameplay.md",
+      "citation": "02 R6 Animation/Development Encyclopedia/Combat Animation Studies/Anime and Fighting Games/06 Naoya - speed staging without invisible gameplay.md:L25-L31",
+      "retrieval_reason": [
+        "any-terms",
+        "vocabulary-expansion"
+      ],
+      "index_matches_current_file": true,
+      "freshness_basis": "indexed file SHA256 verified against disk",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=nMImSlX845A"
+      ],
+      "media_links": [],
+      "source_url_scope": "document-level pointers; not verified support for each passage claim",
+      "related_notes": [
+        "02 R6 Animation/Development Encyclopedia/Animation Research/INDEX.md",
+        "02 R6 Animation/Development Encyclopedia/Combat Animation Studies/Anime and Fighting Games/04 Naruto and Sasuke - purposeful hand-to-hand choreography.md",
+        "02 R6 Animation/Development Encyclopedia/Combat Animation Studies/INDEX.md",
+        "02 R6 Animation/Development Encyclopedia/Combat Animation Studies/Production Lab/INDEX.md",
+        "03 VFX/Development Encyclopedia/Spatial Non-mesh VFX/INDEX.md"
+      ],
+      "score": 0.450559,
+      "query_coverage": 0.61
+    }
+  ],
+  "stale_results_excluded": [],
+  "seconds": 0.2946,
+  "limits": [
+    "Retrieval is not a claim that references were watched or implementation tested.",
+    "Search checks hashes of candidate files; new files require build/ask refresh.",
+    "Scores are ranking values, not probability of correctness."
+  ]
+}

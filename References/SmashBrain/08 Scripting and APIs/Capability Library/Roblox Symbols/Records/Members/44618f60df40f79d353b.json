@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/ContextActionService/events/ContextActionService.LocalToolUnequipped",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ContextActionService.yaml",
+  "source_sha256": "38278733faeb7c90400e8832a3c9533fc150b7c6d886de1ae35d80b8efe1f215",
+  "member_sha256": "40a482824516770adf14ce79c9c25b08011bd6ba1b0efa76814cbeae15354847",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "ContextActionService.LocalToolUnequipped",
+      "summary": "Fires when the current player unequips a `Class.Tool`.\n",
+      "description": "Fires when a `Class.Tool` is removed from the local player's\n`Class.Player.Character|Character` model, which occurs when the player\nunequips the tool. The `toolUnequipped` parameter is the `Class.Tool`\ninstance that was unequipped.\n\nThis event fires only for `Class.Tool` children removed from the\ncharacter, so it does not fire for non-Tool children. The connection is\nre-established each time the player's character respawns.\n\nThis event is useful for tearing down contextual action bindings when a\ntool is unequipped. For example, you can call\n`Class.ContextActionService:UnbindAction()|UnbindAction` inside a handler\nconnected to this event to remove tool-specific input that was bound in\nthe corresponding `Class.ContextActionService.LocalToolEquipped` handler.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "toolUnequipped",
+          "type": "Instance",
+          "default": null,
+          "summary": "The `Class.Tool` instance that was unequipped.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

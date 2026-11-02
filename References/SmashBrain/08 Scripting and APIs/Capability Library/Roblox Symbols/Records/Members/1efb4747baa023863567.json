@@ -1,0 +1,69 @@
+{
+  "symbol_id": "classes/TestService/methods/TestService:Check",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TestService.yaml",
+  "source_sha256": "2c0e6dcc6c1da1262b07daa93f24a7a1fd7480feda91c472d2f2ec627a01151d",
+  "member_sha256": "82e21a1dbe576fb26cec5e4a99a6925ac239b863ed0c6551caafb8391d478e82",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "TestService:Check",
+      "summary": "Prints result of a condition to the output.\n",
+      "description": "If `condition` is `true`, prints `Check passed:` followed by `description`\nto the output in blue text. Otherwise, prints `Check failed:` followed by\n`description` in red text.\n",
+      "code_samples": [
+        "TestService-Check1"
+      ],
+      "parameters": [
+        {
+          "name": "condition",
+          "type": "boolean",
+          "default": null,
+          "summary": "The boolean expression to evaluate as the test assertion.\n"
+        },
+        {
+          "name": "description",
+          "type": "string",
+          "default": null,
+          "summary": "A label that identifies this check in the test output.\n"
+        },
+        {
+          "name": "source",
+          "type": "Instance",
+          "default": "nil",
+          "summary": "The script instance that invoked the check, used for output\nattribution. Defaults to `nil`.\n"
+        },
+        {
+          "name": "line",
+          "type": "int",
+          "default": 0,
+          "summary": "The line number in the source script where the check was called.\nDefaults to `0`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

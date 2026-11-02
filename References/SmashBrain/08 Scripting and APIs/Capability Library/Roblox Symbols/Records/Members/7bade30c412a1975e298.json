@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/LayerCollector/properties/LayerCollector.ZIndexBehavior",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/LayerCollector.yaml",
+  "source_sha256": "40cb871235e052431f776b8ca0b00c4ca5e2a5a7847377693a74516324d0c723",
+  "member_sha256": "6ee5567a1180cb8042ed42c0e50e4ba216eeca044167672548e2fcde1981b50b",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "LayerCollector.ZIndexBehavior",
+      "summary": "Controls how `Class.GuiObject.ZIndex` behaves on all descendants of this\n`Class.LayerCollector`.\n",
+      "description": "Controls how `Class.GuiObject.ZIndex` behaves on all descendants of this\n`Class.LayerCollector`.\n\nWith `Enum.ZIndexBehavior.Sibling` (default), children always render above\ntheir parents, and the `Class.GuiObject.ZIndex|ZIndex` is used to decide\nthe order in which children of a single UI object will render over each\nother.\n\n`Enum.ZIndexBehavior.Global` sorts all descendants according to the\n`Class.GuiObject.ZIndex|ZIndex`, then breaks ties using the hierarchy\norder. As a result, descendants of a `Class.GuiObject` need to have a\n`Class.GuiObject.ZIndex|ZIndex` value that's at least as high as the\nparent, or they will render underneath their parent.\n",
+      "code_samples": [],
+      "type": "ZIndexBehavior",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiBase2d"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

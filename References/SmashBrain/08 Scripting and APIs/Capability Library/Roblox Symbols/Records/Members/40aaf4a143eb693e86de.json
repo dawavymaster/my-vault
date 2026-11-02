@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/ScriptDebuggerService/methods/ScriptDebuggerService:GetRootVariables",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ScriptDebuggerService.yaml",
+  "source_sha256": "e5f331e7e5ff5311f43326b6220346a312bad423c96d8e0345c708fc823d73d5",
+  "member_sha256": "b5c88e33c56b0bbfc05760bb17499887c592a1677c48dc35f60368a849b7d63d",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ScriptDebuggerService:GetRootVariables",
+      "summary": "Returns the root variables (locals, upvalues, globals) for a stack frame.\n",
+      "description": "Returns the root variables (locals, upvalues, globals) for the specified\nstack frame. Each variable includes a `VariablesReference` field; if\ngreater than `0`, pass it to\n`Class.ScriptDebuggerService:GetVariables()|GetVariables()` to drill into\nchildren.\n\nErrors if `frameId` is invalid. Returns empty if the `Class.DataModel` is\nnot stopped at a breakpoint or exception, or when stopped via\n`Class.ScriptDebuggerService:Pause()|Pause()`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "frameId",
+          "type": "int",
+          "default": null,
+          "summary": "The frame identifier from a debug stack frame `Id` field (see\n`Class.ScriptDebuggerService:GetStackTrace()|GetStackTrace()`).\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "List<ScriptVariable>",
+          "summary": "An array of script variable dictionaries, each containing the\nfollowing key-value pairs:\n\n- `Name` — String value indicating the variable name or table key.\n- `Value` — String representation of the value.\n- `Type` — String indicating the Luau type (`\"number\"`, `\"string\"`,\n  `\"table\"`, `\"Instance\"`, etc.).\n- `Scope` — `Enum.ScriptVariableScope` value (children inherit\n  parent's scope).\n- `VariablesReference` — If greater than `0`, call\n  `Class.ScriptDebuggerService:GetVariables()|GetVariables()` with\n  this to get children.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/UIStroke/properties/UIStroke.Transparency",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UIStroke.yaml",
+  "source_sha256": "d005a1fe415e053d991d27e1034f4a31f9fe0f703434ba1c6bab775019c2856f",
+  "member_sha256": "b23b958a56662717810cb246fabc677a89ffea0d1a0fff9f9b530e26bccba404",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UIStroke.Transparency",
+      "summary": "Sets the stroke opacity independently of the parent object's\n`Class.GuiObject.BackgroundTransparency|BackgroundTransparency` or\n`Class.TextLabel.TextTransparency|TextTransparency`.\n",
+      "description": "This property sets the stroke opacity independently of the parent object's\n`Class.GuiObject.BackgroundTransparency|BackgroundTransparency` or\n`Class.TextLabel.TextTransparency|TextTransparency`. This allows you to\nrender text and borders that are \"hollow\" (consisting of only an outline).\n\n<figure>\n<img src=\"../../../assets/ui/ui-objects/UIStroke-Transparency-A.png\" width=\"376\" />\n<figcaption><code>Transparency</code> = <code>0.5</code> &nbsp;&middot;&nbsp; <code>Class.TextLabel.TextTransparency</code> = <code>0</code></figcaption>\n</figure>\n<figure>\n<img src=\"../../../assets/ui/ui-objects/UIStroke-Transparency-B.png\" width=\"376\" />\n<figcaption><code>Transparency</code> = <code>0</code> &nbsp;&middot;&nbsp; <code>Class.TextLabel.TextTransparency</code> = <code>1</code></figcaption>\n</figure>\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "UIComponent"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

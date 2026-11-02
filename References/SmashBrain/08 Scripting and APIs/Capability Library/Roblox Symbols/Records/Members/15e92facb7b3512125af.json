@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Player/properties/Player.DevComputerMovementMode",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "48178078def595260d806207cbd98d63f2021c5afe23148d843935ddc7f49be3",
+  "source_ordinals": [
+    14
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Player.DevComputerMovementMode",
+      "summary": "Determines player's character movement mode when using a device with a\nmouse and keyboard.\n",
+      "description": "This property determines the manner in which a player moves their\ncharacter when using a device with a mouse and keyboard. This property\ncannot be set using a `Class.LocalScript` (it must be set on the server\nusing a `Class.Script`).\n\nThe default value of this property is determined by\n`Class.StarterPlayer.DevComputerMovementMode`.\n\nThis property doesn't affect players using a\n`Class.UserInputService.TouchEnabled|TouchEnabled` device. See\n`Class.Player.DevTouchMovementMode|DevTouchMovementMode` instead.\n",
+      "code_samples": [],
+      "type": "DevComputerMovementMode",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Control",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

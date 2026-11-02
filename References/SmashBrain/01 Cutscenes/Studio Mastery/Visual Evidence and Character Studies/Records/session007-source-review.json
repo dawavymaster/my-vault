@@ -1,0 +1,75 @@
+{
+  "session": "007",
+  "retrieved_date": "2026-10-25",
+  "read_modes": [
+    "Primary web guide body and selected API source sections",
+    "Pinned Forge function bodies and relevant caller/cleanup branches",
+    "One official atlas still plus eight crops of that same image",
+    "Original three-camera mathematical diagram; no Roblox render"
+  ],
+  "records": [
+    {
+      "url": "https://create.roblox.com/docs/effects/particle-emitters",
+      "state": "body-read",
+      "sections": [
+        "Orientation",
+        "Shape",
+        "Flipbooks",
+        "performance cautions"
+      ],
+      "novelty": "previously read guide; targeted revisit"
+    },
+    {
+      "url": "https://github.com/Roblox/creator-docs/blob/847353f21e313cde42352ea873a809ce49340c0e/content/en-us/reference/engine/classes/ParticleEmitter.yaml",
+      "state": "selected-source-sections-read; pinned content equals originally fetched main body",
+      "sections": [
+        "FlipbookMode",
+        "FlipbookBlendFrames",
+        "FlipbookFramerate",
+        "LockedToPart",
+        "VelocityInheritance",
+        "TimeScale",
+        "LightEmission",
+        "ZOffset"
+      ]
+    },
+    {
+      "url": "https://github.com/zilibobi/forge-vfx/blob/f3faf4f42ce4e87d9748c3ac4763e2cc039a0512/src/effects/particle.luau",
+      "state": "full-small-file-read; not executed"
+    },
+    {
+      "url": "https://github.com/zilibobi/forge-vfx/blob/f3faf4f42ce4e87d9748c3ac4763e2cc039a0512/src/effects/randomizer.luau",
+      "state": "full-small-file-read; not executed"
+    },
+    {
+      "url": "https://github.com/zilibobi/forge-vfx/blob/f3faf4f42ce4e87d9748c3ac4763e2cc039a0512/src/emitters.luau",
+      "state": "particle dispatch branch read"
+    },
+    {
+      "url": "https://github.com/zilibobi/forge-vfx/blob/f3faf4f42ce4e87d9748c3ac4763e2cc039a0512/src/mod/tween.luau",
+      "state": "timer function read"
+    },
+    {
+      "url": "https://github.com/zilibobi/forge-vfx/blob/f3faf4f42ce4e87d9748c3ac4763e2cc039a0512/src/mod/utility.luau",
+      "state": "createEmitPromise,onCancel,cleanupScope,cancellation-token functions and selected clone ancestry read"
+    },
+    {
+      "url": "https://github.com/zilibobi/forge-vfx/blob/f3faf4f42ce4e87d9748c3ac4763e2cc039a0512/src/services/effects.luau",
+      "state": "selected caller/cleanup branches read"
+    },
+    {
+      "url": "https://github.com/zilibobi/vfx-forge/blob/main/src/content/effects/particle.mdx",
+      "state": "small documentation file read; separate docs repo"
+    },
+    {
+      "url": "https://prod.docsiteassets.roblox.com/assets/lighting-and-effects/particle-emitter/8x8-Explosion.png",
+      "state": "downloaded and visually inspected as one reference still"
+    }
+  ],
+  "limits": [
+    "Static published code is not installed-plugin behavior.",
+    "No module execution, live Studio, audio or continuous viewing.",
+    "Mathematical projection uses orthographic assumptions; atlas analysis is display-space and threshold-dependent.",
+    "Normal camera-facing particles are 2D images in 3D space, not a new solid geometry primitive."
+  ]
+}

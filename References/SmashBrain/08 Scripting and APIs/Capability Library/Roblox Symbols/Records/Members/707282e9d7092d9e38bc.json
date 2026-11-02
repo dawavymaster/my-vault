@@ -1,0 +1,98 @@
+{
+  "symbol_id": "datatypes/BrickColor/constructors/BrickColor.new",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/BrickColor.yaml",
+  "source_sha256": "484973eaf9b9f51b9854d94c03db0185a6fd4e884ceecc60a89d5e7b579e9d8c",
+  "member_sha256": "8362f2402fc2479f94024e11118baf0269193918d1ac9f76afd29a5cd351e8db",
+  "source_ordinals": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "member_kind": "constructors",
+  "source_members": [
+    {
+      "name": "BrickColor.new",
+      "summary": "Constructs a `Datatype.BrickColor` from its numerical index.\n",
+      "description": "Constructs a `Datatype.BrickColor` from its numerical index (**Number** in\ncolor reference table). If the provided number does not correspond to a\nvalid `Datatype.BrickColor`, the constructor returns the default \"Medium\nstone grey\".\n",
+      "parameters": [
+        {
+          "name": "val",
+          "type": "number",
+          "default": null,
+          "summary": "The unique numerical index that identifies a brick color.\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    },
+    {
+      "name": "BrickColor.new",
+      "summary": "Constructs the closest `Datatype.BrickColor` that can be matched to the\nspecified RGB components.\n",
+      "description": "Constructs the closest `Datatype.BrickColor` that can be matched to the\nspecified RGB components, each between `0` and `1`. The match is\ndetermined by finding the `Datatype.BrickColor` whose color has the\nsmallest total distance (sum of absolute differences per channel) from the\ngiven values across all known brick colors.\n",
+      "parameters": [
+        {
+          "name": "r",
+          "type": "number",
+          "default": null,
+          "summary": "The red component of the desired color, between `0` and `1`.\n"
+        },
+        {
+          "name": "g",
+          "type": "number",
+          "default": null,
+          "summary": "The green component of the desired color, between `0` and `1`.\n"
+        },
+        {
+          "name": "b",
+          "type": "number",
+          "default": null,
+          "summary": "The blue component of the desired color, between `0` and `1`.\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    },
+    {
+      "name": "BrickColor.new",
+      "summary": "Constructs a `Datatype.BrickColor` from its name.\n",
+      "description": "Constructs a `Datatype.BrickColor` from its name, for example\n`\"Pastel Blue\"`. The name must match one of the entries in the color table\nexactly. If the name does not match a known `Datatype.BrickColor`, the\nconstructor returns the default \"Medium stone grey\".\n",
+      "parameters": [
+        {
+          "name": "name",
+          "type": "string",
+          "default": null,
+          "summary": "The exact name of the brick color as listed in the color table.\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    },
+    {
+      "name": "BrickColor.new",
+      "summary": "Constructs the closest `Datatype.BrickColor` that can be matched to the\nspecified `Datatype.Color3`.\n",
+      "description": "Constructs the closest `Datatype.BrickColor` that can be matched to the\nspecified `Datatype.Color3`. The match uses the same closest-color\nalgorithm as `Datatype.BrickColor.new(r, g, b)`, comparing the\n`Datatype.Color3` against every known brick color and returning the one\nwith the smallest total channel distance.\n",
+      "parameters": [
+        {
+          "name": "color",
+          "type": "Color3",
+          "default": null,
+          "summary": "The `Datatype.Color3` to match against all known brick colors.\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

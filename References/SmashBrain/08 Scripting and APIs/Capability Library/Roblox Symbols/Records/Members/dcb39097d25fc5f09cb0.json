@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/AirController/properties/AirController.BalanceMaxTorque",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AirController.yaml",
+  "source_sha256": "05f6807e6928df29255c0e1bf52ddde9872f4e13a172e5cb6378eda61c3d116a",
+  "member_sha256": "3bed08ebd7d0deefbc30689324a3a93ca6749e60b3077bde8beff26544143a7d",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AirController.BalanceMaxTorque",
+      "summary": "The maximum torque the character can use to remain balanced upright.\n",
+      "description": "The maximum torque the character can use to remain balanced upright. When\nmisaligned, this amount of torque is applied to reach the\n`Class.AirController.BalanceSpeed|BalanceSpeed` and realign the character.\nA higher torque means more force is required to cause the character to\ntilt. A lower torque means it's easer for the character to flip in the\nair. This property is hidden and has no effect when\n`Class.ControllerBase.BalanceRigidityEnabled` is true.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Balance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "ControllerBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

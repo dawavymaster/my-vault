@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/LinearVelocity/properties/LinearVelocity.MaxPlanarAxesForce",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/LinearVelocity.yaml",
+  "source_sha256": "29886288cf5ba8f66027e5a783675e0c0e8e7b5a4f83cea57589fabbf3f647ab",
+  "member_sha256": "f25c14cfe80afdf67acf6ce0a999403f09fdd1af4969599f8cfa78eb779daba0",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "LinearVelocity.MaxPlanarAxesForce",
+      "summary": "Maximum force along each axis that the constraint can apply to achieve the\nplane velocity. Only used if\n`Class.LinearVelocity.ForceLimitsEnabled|ForceLimitsEnabled` is `true`,\n`Class.LinearVelocity.ForceLimitMode|ForceLimitMode` is\n`Enum.ForceLimitMode|PerAxis`, and\n`Class.LinearVelocity.VelocityConstraintMode|VelocityConstraintMode` is\n`Enum.VelocityConstraintMode|Plane`.\n",
+      "description": "Maximum force along each axis that the constraint can apply to achieve the\nplane velocity. Only used if\n`Class.LinearVelocity.ForceLimitsEnabled|ForceLimitsEnabled` is `true`,\n`Class.LinearVelocity.ForceLimitMode|ForceLimitMode` is\n`Enum.ForceLimitMode|PerAxis`, and\n`Class.LinearVelocity.VelocityConstraintMode|VelocityConstraintMode` is\n`Enum.VelocityConstraintMode|Plane`. The axes used to apply the limit\ncorrespond to the `Class.LinearVelocity.RelativeTo|RelativeTo` property.\n",
+      "code_samples": [],
+      "type": "Vector2",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Limits",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

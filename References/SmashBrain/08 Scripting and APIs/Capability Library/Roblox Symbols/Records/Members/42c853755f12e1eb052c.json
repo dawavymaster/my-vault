@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/AdPortal/properties/AdPortal.PortalInvalidReason",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AdPortal.yaml",
+  "source_sha256": "ea9ce8ec7ca55c79927c3cc9fd566f2688295d2f1e2cd5729ef317c7a5e677b6",
+  "member_sha256": "19ada03495bfc1858326accb9ba721e851f18d3be79652ff9a30a5c7bd46f1c4",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AdPortal.PortalInvalidReason",
+      "summary": "A creator-facing message explaining why the portal is currently invalid,\nif it is.\n",
+      "description": "Holds a human-readable explanation of why the `Class.AdPortal` is not in a\nvalid, servable state. When the portal passes validation the value is an\nempty string; when validation fails it is populated with the specific\nreason reported by the portal's validator, such as an unsuitable parent or\na misconfigured child `Class.AdGui`.\n\nThis property is read-only and defaults to an empty string (`\"\"`). It is\nintended for surfacing configuration problems to creators in Studio.\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated",
+        "NotScriptable"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Monetization"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

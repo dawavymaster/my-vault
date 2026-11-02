@@ -1,0 +1,43 @@
+{
+  "symbol_id": "classes/ChangeHistoryService/methods/ChangeHistoryService:Redo",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ChangeHistoryService.yaml",
+  "source_sha256": "95fe52effe8142a5d802bd8855da4d1046b0742b2e8bbe4a0366c78fe0567520",
+  "member_sha256": "13634a20b592c7ba192a6a2c21befdae0351a0eda0118308855e1e992ee403f2",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ChangeHistoryService:Redo",
+      "summary": "Re-executes the most recently undone action, advancing forward through the\nundo/redo history.\n",
+      "description": "Replays the waypoint immediately ahead of the current position in the\nundo/redo history, redoing the action that a matching\n`Class.ChangeHistoryService:Undo()|Undo()` had reverted, and advances the\nredo pointer forward by one waypoint. After the waypoint is replayed, it\nfires `Class.ChangeHistoryService.OnRedo|OnRedo` with the name of the\nredone waypoint.\n\nThis method raises an error if a play is already in progress, if the\nservice is disabled (which is always the case at runtime), or if there is\nnothing left to redo. Call\n`Class.ChangeHistoryService:GetCanRedo()|GetCanRedo()` first to confirm a\nredo is available.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

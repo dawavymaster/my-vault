@@ -1,0 +1,134 @@
+{
+  "reviewer": "/root/verify_art_agents",
+  "scope": "Independent review of four root visual dossiers against saved contact sheets, timestamp manifests and selected full-size frames. No shared files edited.",
+  "verdict": "No material sample-count or visual-claim mismatch found. Two minor precision and record-consistency findings remain for root review.",
+  "sampleAudit": {
+    "overviewSampleEntries": 66,
+    "targetedSampleEntries": 36,
+    "combinedSampleEntries": 102,
+    "uniqueVideoTimestampPairs": 101,
+    "duplicate": {
+      "videoId": "ZHhqwBwmRkI",
+      "seconds": 83,
+      "alreadyAcknowledgedInDossier": true
+    },
+    "missingReferencedFrameFiles": [],
+    "contactSheetsDirectlyInspected": 10,
+    "additionalFullSizeFramesInspected": [
+      "mDYqT0_9VR4/0193.25.jpg"
+    ],
+    "note": "Counts describe sampled timestamps, including title/logo images where present, not continuous viewing or 101 distinct action poses. The extra full-size review is a repeat of a timestamp, not a new sample."
+  },
+  "dossiers": [
+    {
+      "videoId": "6McCtGP5wiY",
+      "path": "01 Cutscenes/Cinematic Atlas/Visual studies/The Hex - graphic magic that follows a readable gesture.md",
+      "overviewSamples": 12,
+      "targetedSamples": 12,
+      "uniqueSamples": 24,
+      "sheetsInspected": [
+        "contact-1.jpg",
+        "targeted-1.jpg"
+      ],
+      "countVerdict": "Correct: 62.00 through 64.75 inclusive at 0.25-second intervals gives twelve targeted samples; none overlaps the overview set.",
+      "visualVerdict": "Descriptions match the inspected images: pink foreground obstruction at 62.25, broad pink streak at 63.00, dark foreground legs at 63.25, separated purple ribbons at 63.50 and 63.75, palm composition at 64.25, green finger/forearm contours at 64.50, and flaring palm center at 64.75. The overview at 65.00 supports the surrounding airborne robot silhouettes.",
+      "claimBoundaryVerdict": "Pass. The note discloses cuts, sampled review and no audio. Production recipes are labeled original proposals; it does not infer a meshless technique, proprietary shader or measured cost.",
+      "findingIds": [],
+      "savedDossierSha256": "ff137541ce3f46f52ff61dda6dae9bb30da37c1f48180a2f37a5f64476979a1a"
+    },
+    {
+      "videoId": "ZHhqwBwmRkI",
+      "path": "01 Cutscenes/Cinematic Atlas/Visual studies/Still Here - ribbon identity and controlled brightness.md",
+      "overviewSamples": 18,
+      "targetedSamples": 12,
+      "uniqueSamples": 29,
+      "sheetsInspected": [
+        "contact-1.jpg",
+        "contact-2.jpg",
+        "targeted-1.jpg"
+      ],
+      "countVerdict": "Correct, including the explicitly disclosed repeated 83.00-second timestamp.",
+      "visualVerdict": "The purple hook at 83.00, braided horizontal form at 83.50, localized arm detail at 84.50 onward, separate warm chest accent, broad flash at 97.00, isolated arrow at 141.00, branch-framed pale center at 177.00 and profile/projectile composition at 228.00 are present in the saved samples.",
+      "claimBoundaryVerdict": "Pass. The note avoids character identification, exact attachment timing, inferred renderer and continuous edit-rhythm claims. Restraint is explicitly subject to the G-only rule.",
+      "findingIds": [],
+      "savedDossierSha256": "c304e376e20f99aa727bf306cc92f682aa19b35fea7b83cb073cba9fc585a611"
+    },
+    {
+      "videoId": "mDYqT0_9VR4",
+      "path": "01 Cutscenes/Cinematic Atlas/Visual studies/The Call - turning a small ignition into directional flight.md",
+      "overviewSamples": 18,
+      "targetedSamples": 12,
+      "uniqueSamples": 30,
+      "sheetsInspected": [
+        "contact-1.jpg",
+        "contact-2.jpg",
+        "targeted-1.jpg"
+      ],
+      "countVerdict": "Correct. The targeted set ends at 195.75; the 196.00 overview frame is separate, so all thirty timestamps are distinct.",
+      "visualVerdict": "The dark eye area, later orange eye glow, overhead luminous source at 194.25, wider red region at 194.75, abstract diagonal band at 195.00 and increasingly legible body/spear silhouette at 195.25 onward match the images. The 193.25 wording merits a small precision adjustment.",
+      "claimBoundaryVerdict": "Pass with minor wording clarification. Exact timing and camera mechanisms are expressly withheld; normal-speed viewing and the return shot are left as future work.",
+      "findingIds": [
+        "RV-01"
+      ],
+      "savedDossierSha256": "b1d67f64e1d6c663cfd5ac1982119804daf29fab5bbaf7cba352c6610c8c12ac"
+    },
+    {
+      "videoId": "ou2cxFz8cuE",
+      "path": "01 Cutscenes/Cinematic Atlas/Visual studies/Honor and Glory - heavy silhouettes and shield readability.md",
+      "overviewSamples": 18,
+      "targetedSamples": 0,
+      "uniqueSamples": 18,
+      "sheetsInspected": [
+        "contact-1.jpg",
+        "contact-2.jpg"
+      ],
+      "countVerdict": "Correct: eighteen overview frames span 16.00 to 415.00 seconds, and no targeted or continuous review is claimed.",
+      "visualVerdict": "The circular chest anchor, pale collar around the face, cool distant barrier with visible interior silhouettes at 109.00, foreground robot weapon at 180.00, gold armor and bright weapon circles at 204.00, helmet close-up at 320.00 and warm incoming firing effects at 343.00 and 365.00 are present. Saved metadata confirms channel and uploader as Overwatch EU.",
+      "claimBoundaryVerdict": "Pass. The weight recommendations are explicitly hypotheses, while dialogue, motives, rig details and acceleration measurements are excluded.",
+      "findingIds": [],
+      "savedDossierSha256": "d63d38f44e601a95f0f31b6b1902585f4668a9dae2ef163ad788e2fd7f8f7ce9"
+    }
+  ],
+  "findings": [
+    {
+      "id": "RV-01",
+      "severity": "minor-precision",
+      "path": "01 Cutscenes/Cinematic Atlas/Visual studies/The Call - turning a small ignition into directional flight.md",
+      "line": 21,
+      "claim": "At 193.25, the eyes become visible.",
+      "evidence": "In targeted-1.jpg and the full-size 0193.25.jpg, the eye area is exposed beneath the helmet, but the eyelids remain closed or heavily occluded in shadow. Bright open eyes are unambiguous at the next 193.50 sample.",
+      "interpretation": "Not a material contradiction if 'eyes' means the eye region; the current phrasing can imply an earlier eye-opening or ignition cue than this sample establishes.",
+      "recommendedChange": "At 193.25, the shadowed eye region becomes clearer beneath the helmet. From 193.50 through 194.00, bright orange eyes provide a strong local accent.",
+      "status": "reported; not edited"
+    },
+    {
+      "id": "RV-02",
+      "severity": "minor-record-consistency",
+      "paths": [
+        "outputs/SmashBrainCinematicAtlas/frame-manifest.json",
+        "outputs/SmashBrainCinematicAtlas/targeted-frame-manifest.json"
+      ],
+      "claim": "status: extracted; pending visual inspection",
+      "evidence": "All four reviewed IDs still carry this status in the overview manifest, and the three targeted IDs carry it in the targeted manifest. The dossiers and this independent contact-sheet review establish that these specific samples have been visually inspected.",
+      "recommendedChange": "Record reviewed scope for these four overview sets and these three targeted sets, preserving audioReviewed=false and continuousViewing=false. If extraction manifests are immutable snapshots, add a separate inspection ledger linked to them rather than rewriting historical status. Do not mark the other manifest video IDs reviewed based on this audit.",
+      "status": "reported; not edited"
+    }
+  ],
+  "sourcesRead": [
+    "outputs/SmashBrainCinematicAtlas/visual-studies-manifest.json",
+    "outputs/SmashBrainCinematicAtlas/frame-manifest.json",
+    "outputs/SmashBrainCinematicAtlas/targeted-frame-manifest.json",
+    "Four complete visual dossiers and their local index",
+    "Selected identity fields from four saved video metadata JSON files",
+    "Ten saved contact sheets and one full-size frame, as listed per dossier"
+  ],
+  "limits": [
+    "This audit reviewed stills, not continuous video or audio.",
+    "Contact-sheet thumbnails limit inspection of fine pixel detail; only the disputed 193.25 frame was additionally inspected at full saved resolution.",
+    "Timestamp labels were checked against manifests, but the extraction tool and original video frame indexing were not independently rerun.",
+    "Official external page linkage was not re-browsed; saved title, channel and uploader metadata were checked.",
+    "No claim of runtime implementation, source shader reconstruction or performance validation is supported.",
+    "No shared vault files, extraction manifests or root dossiers were modified by this audit."
+  ],
+  "reviewedAtUtc": "2026-10-16T07:28:12.958856+00:00"
+}

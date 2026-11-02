@@ -1,0 +1,58 @@
+{
+  "symbol_id": "classes/WrapTarget/methods/WrapTarget:CreateTextureInTargetSpaceAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/WrapTarget.yaml",
+  "source_sha256": "4ac9dfa6a0e9a1d05e396d4abdff7630934bb73c8128f54e726dddc65ad1d43b",
+  "member_sha256": "d953f2e614912a8ec58da74cda361e499aec9c9395a50de535b0be392877b01d",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "WrapTarget:CreateTextureInTargetSpaceAsync",
+      "summary": "Creates a new `Class.EditableImage` in the parent `Class.MeshPart`'s UV\nspace from a texture in cage UV space.\n",
+      "description": "Creates a new `Class.EditableImage` by transferring `texture` from cage UV\nspace into the UV space of this `Class.WrapTarget`'s parent\n`Class.MeshPart`. This method yields until the transfer is complete and\ndoes not modify the input image.\n\nThe `wrapTextureTransfer` supplies the optional reference cage through\n`Class.WrapTextureTransfer.ReferenceCageMeshContent` and the cage UV\nbounds through `Class.WrapTextureTransfer.UVMinBound` and\n`Class.WrapTextureTransfer.UVMaxBound`. Use a WrapTextureTransfer under a\n`Class.Decal` on the same MeshPart as the WrapTarget.\n\nFor example, use this method to transfer a makeup texture you own into a\nhead mesh's UV space so players can edit it directly on the head in an\nin-experience creation tool. This method also supports target-space\ntexture transfers unrelated to makeup. To transfer the edited texture back\ninto cage UV space, use\n`Class.WrapTarget:CreateTextureInCageSpaceAsync()`.\n\nThis method requires the WrapTarget to be parented to a `Class.MeshPart`\nwith valid mesh and cage data. It raises an error if either input is\ninvalid, required mesh data cannot be loaded, or the transfer fails. If\nthe device-specific editable memory budget is exhausted, it returns `nil`.\nSee `Class.EditableImage` for additional usage requirements.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "texture",
+          "type": "EditableImage",
+          "default": null,
+          "summary": "The `Class.EditableImage` in cage UV space.\n"
+        },
+        {
+          "name": "wrapTextureTransfer",
+          "type": "WrapTextureTransfer",
+          "default": null,
+          "summary": "The `Class.WrapTextureTransfer` associated with the same parent\n`Class.MeshPart` as this `Class.WrapTarget`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "EditableImage",
+          "summary": "A new `Class.EditableImage` in the parent `Class.MeshPart`'s UV space,\nor `nil` if the device-specific editable memory budget is exhausted.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AvatarAppearance",
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "BaseWrap"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

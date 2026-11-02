@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/BasePart/properties/BasePart.PivotOffset",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BasePart.yaml",
+  "source_sha256": "f5d0f480c5d10d86fd1a197ce1594cc54e5f6308679975e1a28235704c4f4e1e",
+  "member_sha256": "f31c1c59161a526a087fb74765ca868d8386512af98667a7e38472739246621a",
+  "source_ordinals": [
+    48
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BasePart.PivotOffset",
+      "summary": "Specifies the offset of the part's pivot from its `Datatype.CFrame`.\n",
+      "description": "This property specifies the offset of the part's pivot from its\n`Datatype.CFrame`, that is `Class.BasePart:GetPivot()` is the same as\n`Class.BasePart.CFrame` multiplied by `Class.BasePart.PivotOffset`.\n\nThis is convenient for setting the pivot to a location in **local** space,\nbut setting a part's pivot to a location in **world** space can be done as\nfollows:\n",
+      "code_samples": [
+        "reset-pivot",
+        "clock-hands",
+        "BasePart-PivotOffset"
+      ],
+      "type": "CFrame",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Pivot",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

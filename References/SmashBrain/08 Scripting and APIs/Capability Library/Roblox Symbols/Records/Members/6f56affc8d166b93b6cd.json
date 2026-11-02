@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/VideoFrame/properties/VideoFrame.TimeLength",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VideoFrame.yaml",
+  "source_sha256": "0a1984d9b1148bddea21705f52789d59eeadbc381d9bb29b2f1b4486bd751c67",
+  "member_sha256": "9e0b777b7481cf3b27cc44c7a103d62f4050d10f67139ce4ada6bb0623770183",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "VideoFrame.TimeLength",
+      "summary": "Indicates the length of the `Class.VideoFrame.Video` in seconds.\n",
+      "description": "This property indicates the length of the `Class.VideoFrame.Video` in\nseconds. If the video is not loaded, this value will be 0.\n",
+      "code_samples": [],
+      "type": "double",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Video",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Audio",
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

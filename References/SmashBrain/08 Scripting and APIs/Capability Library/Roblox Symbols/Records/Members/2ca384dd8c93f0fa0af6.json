@@ -1,0 +1,43 @@
+{
+  "symbol_id": "classes/VideoFrame/events/VideoFrame.Paused",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VideoFrame.yaml",
+  "source_sha256": "0a1984d9b1148bddea21705f52789d59eeadbc381d9bb29b2f1b4486bd751c67",
+  "member_sha256": "dd0afcecb20699b50f3b6a431cc6b3187e39e0962404aa64b8f3933bc131d9fc",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "VideoFrame.Paused",
+      "summary": "This event fires whenever the `Class.VideoFrame.Video` is paused using\n`Class.VideoFrame:Pause()` or by setting `Class.VideoFrame.Playing` to\nfalse.\n",
+      "description": "This event fires whenever the `Class.VideoFrame.Video` is paused using\n`Class.VideoFrame:Pause()` or by setting `Class.VideoFrame.Playing` to\nfalse.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "video",
+          "type": "string",
+          "default": null,
+          "summary": "The content ID of the paused video.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Audio",
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,577 @@
+{
+  "date": "2026-10-25",
+  "sources": [
+    {
+      "id": "S01",
+      "title": "Wayne Gilbert — What Makes or Breaks a Good Body Mechanics Shot",
+      "url": "https://www.animationmentor.com/blog/animation-tips-tricks-what-makes-or-breaks-a-good-body-mechanics-shot/",
+      "state": "primary practitioner article body read",
+      "scope": "force, turning jump decisions, lead/follow and breakdown sections",
+      "anchor": "Gilbert treats body mechanics as visible causes and sequencing, and explicitly discusses the decisions required for a turning jump.",
+      "derived_word_budget": 200
+    },
+    {
+      "id": "S02",
+      "title": "Joseph White — Animating Pushing and Pulling Motions",
+      "url": "https://www.animationmentor.com/blog/tutorial-animating-pushing-and-pulling-motions/",
+      "state": "primary creator tutorial article body read; embedded video not watched",
+      "scope": "reference, thumbnails, blocking, contact, breakdown and polish sections",
+      "anchor": "The tutorial article describes reference study, contact-aware blocking, designed breakdowns before splining, and correction of unintended keys.",
+      "derived_word_budget": 200
+    },
+    {
+      "id": "S03",
+      "title": "Chris Hurtt — Anticipation",
+      "url": "https://www.animationmentor.com/blog/anticipation-the-12-basic-principles-of-animation/",
+      "state": "primary practitioner article body read; embedded examples not watched",
+      "scope": "anticipation purpose, superhero speed, unintended anticipation sections",
+      "anchor": "Hurtt relates anticipation to preparing the viewer and warns about both inadequate preparation and reactions that begin before an impact.",
+      "derived_word_budget": 200
+    },
+    {
+      "id": "S04",
+      "title": "Derek Lieu — How to Think About Pacing in a Trailer",
+      "url": "https://www.derek-lieu.com/blog/2020/11/16/how-to-think-about-pacing-in-a-trailer",
+      "state": "primary practitioner article body read; trailer not watched",
+      "scope": "sections, information, pace and contrast discussion",
+      "anchor": "Lieu discusses time spent on ideas and sections, with contrast and breathing space as parts of trailer rhythm.",
+      "derived_word_budget": 200
+    },
+    {
+      "id": "S05",
+      "title": "Derek Lieu — Editing a Trailer in Story Chunks",
+      "url": "https://www.derek-lieu.com/blog/2019/2/9/editing-a-trailer-in-story-chunks",
+      "state": "primary practitioner article body read; embedded visual examples not inspected",
+      "scope": "grouping and ordering meaningful chunks before detailed editing",
+      "anchor": "Lieu groups dialogue, images and sound by the story or feeling they communicate before arranging the detailed edit.",
+      "derived_word_budget": 200
+    },
+    {
+      "id": "S06",
+      "title": "Derek Lieu — Questions to Ask When You Are Stuck",
+      "url": "https://www.derek-lieu.com/blog/2019/4/15/questions-to-ask-when-youre-stuck",
+      "state": "primary practitioner article body read",
+      "scope": "shot purpose, audience relevance, conveying play experience",
+      "anchor": "Lieu evaluates material through purpose, audience relevance and the experience of playing, rather than assuming quantity communicates value.",
+      "derived_word_budget": 200
+    },
+    {
+      "id": "S07",
+      "title": "Quantic Dream — Hot Tech Popcorn",
+      "url": "https://blog.quanticdream.com/hot-tech-popcorn-2/",
+      "state": "studio-authored article body read; embedded video not watched",
+      "scope": "camera team staging and proprietary camera/sequencer workflow",
+      "anchor": "Quantic Dream describes choosing cinematic angles and movement over captured performances using its in-house PopCorn camera and sequencing tool.",
+      "derived_word_budget": 200
+    },
+    {
+      "id": "S08",
+      "title": "Existing Forge creator and runtime contract dossier",
+      "url": "https://github.com/zilibobi/forge-vfx",
+      "state": "reuse of earlier source-code and creator-doc audit; no fresh runtime test",
+      "scope": "existing local dossier and pinned runtime audit",
+      "anchor": "Use the existing dossier for pinned source, installed-file evidence, runtime/export mismatches and lifecycle caveats; active plugin version remains unverified.",
+      "derived_word_budget": 200,
+      "local": "13 Tools and Plugins/Tool Research/Art Animation and Media/23 VFX Forge existing plugin and runtime export contract"
+    },
+    {
+      "id": "S09",
+      "title": "GANG IESD interview — The Mix in The Last of Us",
+      "url": "https://www.audiogang.org/wp-content/uploads/2014/09/GANG-IESD-BEST-MIX-2013-INTERVIEW-NAUGHTY-DOG-THE-LAST-OF-US.pdf",
+      "state": "primary interview text read; no audio playback",
+      "scope": "dynamic mix context plus cinematic/gameplay matching and ambience perspective passages",
+      "anchor": "Naughty Dog audio staff describe matching cinematic mixes to gameplay and considering ambience perspective across camera changes.",
+      "derived_word_budget": 200
+    },
+    {
+      "id": "S10",
+      "title": "Existing Eclipse Blender and video bridge dossiers",
+      "url": "https://github.com/riftkuro/eclipse-blender",
+      "state": "reuse of earlier creator repository audit; no new tool connection or interchange test",
+      "scope": "sampling, camera/FOV caveat, source/destination distinctions",
+      "anchor": "The earlier audit records creator bridge behavior and an experimental camera-FOV release note; compatibility still needs a short receiving test.",
+      "derived_word_budget": 200,
+      "local": "13 Tools and Plugins/Tool Research/Art Animation and Media/14 Eclipse Blender bridge with explicit direction and outputs"
+    },
+    {
+      "id": "S11",
+      "title": "Derek Lieu — Quality Control Check List for Game Trailers",
+      "url": "https://www.derek-lieu.com/blog/2022/7/11/quality-control-check-list-for-game-trailers",
+      "state": "primary practitioner article body read",
+      "scope": "export review, overlays, mixed rates, flash frames, sync, framing",
+      "anchor": "Lieu identifies export defects including accidental flash frames, overlays, mixed frame rates, audio sync and aspect-ratio mistakes.",
+      "derived_word_budget": 200
+    },
+    {
+      "id": "S12",
+      "title": "Epic — Keeping or Restoring Changes Made by Sequencer, 4.27",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/keeping-or-restoring-changes-made-by-sequencer?application_version=4.27",
+      "state": "versioned primary vendor documentation body read",
+      "scope": "track persistence versus restoration and global restore override; historical comparative engine behavior",
+      "anchor": "The versioned guide separates retained and restored track outcomes and warns that a global restore option overrides local retention. These are Unreal concepts, not Roblox API calls.",
+      "derived_word_budget": 200
+    },
+    {
+      "id": "S13",
+      "title": "Adobe — The 180-degree rule in filmmaking",
+      "url": "https://www.adobe.com/uk/creativecloud/video/discover/what-is-the-180-degree-rule.html",
+      "state": "vendor instructional article body read, including attributed filmmaker advice",
+      "scope": "relationship axis, continuity and deliberate crossing; linked film examples not watched",
+      "anchor": "The article explains preserving screen relationships through an action axis and treating a crossing as an intentional choice rather than an accidental reversal.",
+      "derived_word_budget": 200
+    },
+    {
+      "id": "S14",
+      "title": "Epic — Sequences, Shots, and Takes",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/sequences-shots-and-takes-in-unreal-engine",
+      "state": "primary vendor documentation body read",
+      "scope": "shot/subsequence organization, editing and alternate takes; no Unreal implementation test",
+      "anchor": "Epic documents separately editable shots and alternate takes within larger sequences. This is comparative workflow evidence, not a proposal to replace Eclipse.",
+      "derived_word_budget": 200
+    },
+    {
+      "id": "S15",
+      "title": "Walt Disney Animation Studios — Layout and Final Layout",
+      "url": "https://www.disneyanimation.com/process/layout/",
+      "state": "primary studio process page body read",
+      "scope": "layout decisions and finaling paragraphs",
+      "anchor": "Disney describes a layout stage for camera and staging decisions, followed by finaling after animation.",
+      "derived_word_budget": 200
+    },
+    {
+      "id": "S16",
+      "title": "Jay Jackson — Some Tips for Animating Dialogue",
+      "url": "https://www.animationmentor.com/blog/some-tips-for-animating-dialogue/",
+      "state": "primary animator article body read; no embedded footage reviewed",
+      "scope": "body/head/hands before facial detail and dialogue preparation",
+      "anchor": "Jackson prioritizes body, head and hand attitude before facial articulation.",
+      "derived_word_budget": 200
+    },
+    {
+      "id": "S17",
+      "title": "Jay Holben interviewing Sharon Calahan and Adam Habib — Onward: Quest for Magic",
+      "url": "https://theasc.com/article/onward-quest-for-magic/",
+      "state": "primary cinematographer interview read; two article stills downloaded and visually inspected",
+      "scope": "camera and lens discussion, layout/final stills; no movie playback",
+      "anchor": "The cinematographers describe deliberate lens-character choices and camera/lighting collaboration.",
+      "derived_word_budget": 200
+    },
+    {
+      "id": "S18",
+      "title": "Derek Lieu — How Trailer Editors Edit Dialogue to Music",
+      "url": "https://www.derek-lieu.com/blog/2022/3/14/how-trailer-editors-edit-dialogue-to-music",
+      "state": "primary trailer editor article body read; linked examples not played",
+      "scope": "dialogue/music integration, musical accents and emphasis handoffs",
+      "anchor": "Lieu describes fitting dialogue and musical accents together while giving different sound layers distinct moments of emphasis.",
+      "derived_word_budget": 200
+    },
+    {
+      "id": "S19",
+      "title": "Nathaniel Seymour via Animation Mentor — Character Staging to Guide Viewer Focus",
+      "url": "https://www.animationmentor.com/blog/tutorial-use-character-staging-to-guide-viewer-focus/",
+      "state": "creator tutorial accompanying article body read; video not watched",
+      "scope": "Rock/Twig staging, attention changes, stepped blocking and camera pose review",
+      "anchor": "Seymour uses contrasting activity between two characters to guide attention.",
+      "derived_word_budget": 200
+    },
+    {
+      "id": "S20",
+      "title": "Epic Games — Setting Up Pre-Roll",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/setting-up-pre-roll",
+      "state": "primary engine documentation body read; demonstration not played",
+      "scope": "system-only versus whole-engine preroll and render-dependent state",
+      "anchor": "Epic distinguishes warming an isolated effect from advancing the surrounding engine and rendered state.",
+      "derived_word_budget": 200
+    },
+    {
+      "id": "S21",
+      "title": "Tollec, Jenkins, Summers and Cunningham-Scott — Deconstructing Destruction",
+      "url": "https://media.disneyanimation.com/technology/publications/2020/siggraphDestruction_2020_talk.pdf",
+      "state": "primary Disney SIGGRAPH 2020 paper text read, pages 1–2; film footage not reviewed",
+      "scope": "effects/layout choreography, shared fracture data and character contact with moving supports",
+      "anchor": "The Frozen 2 dam workflow planned destruction with layout and established moving surfaces before final character animation.",
+      "derived_word_budget": 200
+    },
+    {
+      "id": "S22",
+      "title": "Nicholas De Lotto via Animation Mentor — Choosing Dialogue Audio for an Acting Test",
+      "url": "https://www.animationmentor.com/blog/tutorial-choosing-dialogue-audio-for-acting-tests/",
+      "state": "creator tutorial accompanying article body read; video/audio not played",
+      "scope": "emotional changes, interruptions, separate reference passes and preparation",
+      "anchor": "De Lotto discusses emotional changes, small interruptions and short reference attempts as acting-planning material.",
+      "derived_word_budget": 200
+    },
+    {
+      "id": "S23",
+      "title": "Animation Mentor — Animated Character Staging, Nathaniel Seymour",
+      "url": "https://www.youtube.com/watch?v=8zpYyH0EmxY",
+      "state": "official creator-channel video metadata verified; video-only download; 48 contact-sheet slots representing 46 distinct source timestamps visually inspected; no continuous viewing or audio",
+      "scope": "source times 0–80 presentation, 1274–1406 broad late sampling, 1355–1378 targeted one-second samples; exact lists in Records/session002-video-samples.json",
+      "anchor": "Sampled visible staging observations appear only in study 26; temporal interpolation and gaze behavior are not claimed.",
+      "derived_word_budget": 200
+    },
+    {
+      "id": "S24",
+      "title": "Creators Society interview with Joel Crawford and Januel Mercado",
+      "url": "https://www.creatorssociety.net/animation-podcast-blog/joel-crawford-januel-mercado",
+      "scope": "Transcript 31:13–35:31; animation/camera choices tied to character point of view",
+      "state": "primary director interview transcript read; no audio or film review",
+      "session": "003",
+      "derived_word_budget": 200,
+      "summary_policy": "Short source anchor only; remaining exercises are original proposals. No verbatim quotation."
+    },
+    {
+      "id": "S25",
+      "title": "Chris Williams — What is the best workflow for animating a shot?",
+      "url": "https://www.animationmentor.com/blog/whats-the-best-workflow-for-animating-a-shot-/",
+      "scope": "Article body on Spider-Man 2 falling fight event hierarchy and workflow",
+      "state": "primary animator article body read; no film playback",
+      "session": "003",
+      "derived_word_budget": 200,
+      "summary_policy": "Short source anchor only; remaining exercises are original proposals. No verbatim quotation."
+    },
+    {
+      "id": "S26",
+      "title": "Anthony Wong — Building Appealing Character Poses",
+      "url": "https://www.animationmentor.com/blog/tutorial-building-appealing-character-poses-for-animation/",
+      "scope": "Written tutorial on pose intention, silhouette, line and flexible controls",
+      "state": "creator-hosted written tutorial companion read; embedded video not viewed",
+      "session": "003",
+      "derived_word_budget": 200,
+      "summary_policy": "Short source anchor only; remaining exercises are original proposals. No verbatim quotation."
+    },
+    {
+      "id": "S27",
+      "title": "Eric Jacobus — Real Life Tekken JIN KAZAMA's Karate",
+      "url": "https://www.youtube.com/watch?v=T6wnbfVDmVE",
+      "scope": "Official channel metadata; 48 sample slots / 43 distinct source timestamps, four contact sheets including dense departure samples",
+      "state": "video-only download and sampled visual review; no continuous playback or audio",
+      "session": "003",
+      "derived_word_budget": 200,
+      "summary_policy": "Short source anchor only; remaining exercises are original proposals. No verbatim quotation."
+    },
+    {
+      "id": "S28",
+      "title": "Disney — Swoop: Animating Characters Along a Path",
+      "url": "https://cdn.disneyanimation.com/uploads/publications/swoop-animating-characters-along-a-path/siggraph23talks-22_Swoop.pdf",
+      "scope": "Two-page SIGGRAPH 2023 paper, full text read; internal Maya tool",
+      "state": "primary studio paper body read; no tool execution or footage review",
+      "session": "003",
+      "derived_word_budget": 200,
+      "summary_policy": "Short source anchor only; remaining exercises are original proposals. No verbatim quotation."
+    },
+    {
+      "id": "S29",
+      "title": "Derek Lieu — Good Transitions Make Great Trailers",
+      "url": "https://www.derek-lieu.com/blog/2018/2/24/good-transitions-make-great-trailers",
+      "scope": "Article body on transitions between story sections",
+      "state": "creator article body read; embedded examples not viewed or heard",
+      "session": "003",
+      "derived_word_budget": 200,
+      "summary_policy": "Short source anchor only; remaining exercises are original proposals. No verbatim quotation."
+    },
+    {
+      "id": "S30",
+      "title": "Derek Lieu — Tension and Trailer Stopdowns",
+      "url": "https://www.derek-lieu.com/blog/2020/1/10/tension-and-trailer-stopdowns",
+      "scope": "Article body on tension, release and stopdowns",
+      "state": "creator article body read; embedded examples not viewed or heard",
+      "session": "003",
+      "derived_word_budget": 200,
+      "summary_policy": "Short source anchor only; remaining exercises are original proposals. No verbatim quotation."
+    },
+    {
+      "id": "S31",
+      "title": "Roblox CFrame datatype reference",
+      "url": "https://create.roblox.com/docs/reference/engine/datatypes/CFrame",
+      "scope": "Relevant object/world point/vector conversion method signatures and multiplication signatures",
+      "state": "official API signatures checked; no Studio execution",
+      "session": "003",
+      "derived_word_budget": 200,
+      "summary_policy": "Brief API anchor only; numerical experiment is original and separately scoped"
+    },
+    {
+      "id": "S32",
+      "title": "PlayOverwatch — Reunion animated short",
+      "url": "https://www.youtube.com/watch?v=PKYVvPNhRR0",
+      "state": "Official video-only file; overview and targeted still samples visually inspected; no continuous/audio review",
+      "session": "004",
+      "derived_word_budget": 200,
+      "summary_policy": "Bounded short source observations only; majority of studies are original production interpretation and proposed exercises. No verbatim quotation."
+    },
+    {
+      "id": "S33",
+      "title": "Adult Swim — Samurai Jack's Best Fights",
+      "url": "https://www.youtube.com/watch?v=ZUOIEhiX6VE",
+      "state": "Official video-only compilation; selected early fight samples visually inspected; full compilation not watched",
+      "session": "004",
+      "derived_word_budget": 200,
+      "summary_policy": "Bounded short source observations only; majority of studies are original production interpretation and proposed exercises. No verbatim quotation."
+    },
+    {
+      "id": "S34",
+      "title": "Bandai Namco — Yoruichi Shihoin character trailer",
+      "url": "https://www.youtube.com/watch?v=MUKNiK5g-RM",
+      "state": "Official video-only trailer; sampled frames and on-screen captions inspected; no active-frame verification",
+      "session": "004",
+      "derived_word_budget": 200,
+      "summary_policy": "Bounded short source observations only; majority of studies are original production interpretation and proposed exercises. No verbatim quotation."
+    },
+    {
+      "id": "S35",
+      "title": "Marvel Rivals — Deadpool character reveal",
+      "url": "https://www.youtube.com/watch?v=6Y1sQPyhz5s",
+      "state": "Official video-only trailer; sampled compositions inspected; no continuous/audio review",
+      "session": "004",
+      "derived_word_budget": 200,
+      "summary_policy": "Bounded short source observations only; majority of studies are original production interpretation and proposed exercises. No verbatim quotation."
+    },
+    {
+      "id": "S36",
+      "title": "Blizzard — Ashe introduction at BlizzCon",
+      "url": "https://news.blizzard.com/en-us/article/22649421/new-overwatch-hero-ashe-reunites-with-an-old-acquaintance-in-latest-animated-short",
+      "state": "Official 2018 announcement body read; historical identity/equipment context, not current balance",
+      "session": "004",
+      "derived_word_budget": 200,
+      "summary_policy": "Bounded short source observations only; majority of studies are original production interpretation and proposed exercises. No verbatim quotation."
+    },
+    {
+      "id": "S37",
+      "title": "Marvel Rivals — Deadpool official character page",
+      "url": "https://www.marvelrivals.com/20260115/41360_1281973.html",
+      "state": "Official body sections on role labels and vision disruption read; values not imported into SMASH",
+      "session": "004",
+      "derived_word_budget": 200,
+      "summary_policy": "Bounded short source observations only; majority of studies are original production interpretation and proposed exercises. No verbatim quotation."
+    },
+    {
+      "id": "S38",
+      "title": "Archie Donato interview — animation-led Nimona transitions and compositing",
+      "url": "https://beforesandafters.com/2023/07/25/why-the-animated-feature-nimona-could-not-have-been-achieved-without-compositing/",
+      "state": "Primary participant interview body read, especially animation-led transition/effect arcs and motion-blur comparison; figures and finished sequence not inspected",
+      "session": "004",
+      "derived_word_budget": 200,
+      "summary_policy": "One short factual anchor; no quotations. Majority original SMASH transfer experiment, not a direct renderer/API recipe."
+    },
+    {
+      "id": "S39",
+      "title": "Jin Kum — Nimona storyboard-plus production account",
+      "url": "https://www.linkedin.com/posts/jin-kum-a8340217_nimona-fight-sequence-storyboard-plus-reel-activity-7315743099488514049-wsMo",
+      "state": "Creator post body read previously and reused; linked reel newly inspected this session",
+      "new_body_read": false,
+      "session": "005",
+      "derived_word_budget": 200,
+      "summary_policy": "Bounded source anchor only; majority original production proposals. No full transcript or quotation. Prior discovery is not relabeled as newly watched evidence."
+    },
+    {
+      "id": "S40",
+      "title": "Jin Kum — Nimona fight sequence storyboard-plus reel",
+      "url": "https://www.youtube.com/watch?v=jRwfcPj_-qs",
+      "state": "Creator-linked preproduction reel downloaded; sampled stills inspected; not a finished-film comparison",
+      "new_body_read": false,
+      "session": "005",
+      "derived_word_budget": 200,
+      "summary_policy": "Bounded source anchor only; majority original production proposals. No full transcript or quotation. Prior discovery is not relabeled as newly watched evidence."
+    },
+    {
+      "id": "S41",
+      "title": "Capcom Street Fighter — Marisa character guide",
+      "url": "https://www.youtube.com/watch?v=kZiy7hkBPIY",
+      "state": "Official guide video sampled, including cinematic ending; captions inspected; no live balance verification",
+      "new_body_read": false,
+      "session": "005",
+      "derived_word_budget": 200,
+      "summary_policy": "Bounded source anchor only; majority original production proposals. No full transcript or quotation. Prior discovery is not relabeled as newly watched evidence."
+    },
+    {
+      "id": "S42",
+      "title": "Capcom Street Fighter — Manon character guide",
+      "url": "https://www.youtube.com/watch?v=On9nmbUvCTw",
+      "state": "Official guide video sampled, including paired action and cinematic presentation; no active-frame or balance verification",
+      "new_body_read": false,
+      "session": "005",
+      "derived_word_budget": 200,
+      "summary_policy": "Bounded source anchor only; majority original production proposals. No full transcript or quotation. Prior discovery is not relabeled as newly watched evidence."
+    },
+    {
+      "id": "S43",
+      "title": "Delphine Zombo — Manon entrance and super-art animation",
+      "url": "https://delphinezn.artstation.com/projects/OGWkz6",
+      "state": "First-person animator account read; creator Vimeo embed unavailable with401, not visually reviewed",
+      "new_body_read": true,
+      "session": "005",
+      "derived_word_budget": 200,
+      "summary_policy": "Bounded source anchor only; majority original production proposals. No full transcript or quotation. Prior discovery is not relabeled as newly watched evidence."
+    },
+    {
+      "id": "S44",
+      "title": "Erik Aadahl interviewed by Miguel Isaza — animation sound design",
+      "url": "https://designingsound.org/2010/03/16/erik-aadahl-special-animation-sound-design-exclusive-interview/",
+      "state": "Primary participant interview body read; no audio audition or listening test",
+      "new_body_read": true,
+      "session": "005",
+      "derived_word_budget": 200,
+      "summary_policy": "Bounded source anchor only; majority original production proposals. No full transcript or quotation. Prior discovery is not relabeled as newly watched evidence."
+    },
+    {
+      "id": "S45",
+      "title": "Capcom Street Fighter — Akuma teaser trailer",
+      "url": "https://www.youtube.com/watch?v=3sAU1fPK0K4",
+      "state": "Official finished teaser downloaded and sampled; no continuous playback or audio review",
+      "new_body_read": false,
+      "session": "005",
+      "derived_word_budget": 200,
+      "summary_policy": "Bounded source anchor only; majority original production proposals. No full transcript or quotation. Prior discovery is not relabeled as newly watched evidence."
+    },
+    {
+      "id": "S46",
+      "title": "Netflix Tudum — Blue Eye Samurai stunt production",
+      "url": "https://www.netflix.com/tudum/articles/blue-eye-samurai-stunt-scene-explained",
+      "state": "Publisher production article body read, lines29–35; participant statements",
+      "new_body_read": true,
+      "session": "006",
+      "source_summary_budget": 200,
+      "summary_policy": "Short factual anchors only; original proposed application distinguished from source findings; no full copied transcripts."
+    },
+    {
+      "id": "S47",
+      "title": "Netflix — Blue Eye Samurai Making of a Warrior",
+      "url": "https://www.youtube.com/watch?v=EjTIWhJ7gEE",
+      "state": "Official production featurette downloaded; nine total session contact sheets include five for this source; selected stills only",
+      "new_body_read": false,
+      "session": "006",
+      "source_summary_budget": 200,
+      "summary_policy": "Short factual anchors only; original proposed application distinguished from source findings; no full copied transcripts."
+    },
+    {
+      "id": "S48",
+      "title": "Rodolphe Guenoden interviewed by Vincent Frei — Kung Fu Panda 2",
+      "url": "https://www.artofvfx.com/kung-fu-panda-2-rodolphe-guenoden-superviseur-des-animateurs-choregraphe-des-combats-dreamworks/",
+      "state": "Primary participant interview body read, lines48–79; no associated footage reviewed",
+      "new_body_read": true,
+      "session": "006",
+      "source_summary_budget": 200,
+      "summary_policy": "Short factual anchors only; original proposed application distinguished from source findings; no full copied transcripts."
+    },
+    {
+      "id": "S49",
+      "title": "Arc System Works America — Slayer announcement trailer",
+      "url": "https://www.youtube.com/watch?v=rQkOfw5XWeo",
+      "state": "Official finished gameplay/cinematic trailer downloaded; four contact sheets inspected; no continuous/audio review",
+      "new_body_read": false,
+      "session": "006",
+      "source_summary_budget": 200,
+      "summary_policy": "Short factual anchors only; original proposed application distinguished from source findings; no full copied transcripts."
+    },
+    {
+      "id": "S50",
+      "title": "Original rigid-box support-contact experiment",
+      "url": "Records/session006-support-lab.json",
+      "state": "Two isolated static mathematical contact experiments executed; both original diagrams inspected. No live R6 rig, animation, mass/balance simulation or engine test.",
+      "new_body_read": false,
+      "session": "006",
+      "source_summary_budget": null,
+      "summary_policy": "Short factual anchors only; original proposed application distinguished from source findings; no full copied transcripts."
+    },
+    {
+      "id": "S51",
+      "title": "THE LINE director account of Warframe 1999",
+      "url": "https://thelinestudio.com/blog/the-line-releases-new-anime-inspired-cinematic-promoting-warframe-1999-update",
+      "state": "Primary studio body read, lines16–25; no audio",
+      "kind": "written primary"
+    },
+    {
+      "id": "S52",
+      "title": "THE LINE The Hex project overview",
+      "url": "https://thelinestudio.com/work/the-hex-warframe-1999-animated-prologue",
+      "state": "Primary studio overview and credits read, lines38–50; initial timeout recovered",
+      "kind": "written primary"
+    },
+    {
+      "id": "S53",
+      "title": "THE LINE Quincy and Amir animation breakdown",
+      "url": "https://www.youtube.com/watch?v=ohDdackUz-g",
+      "state": "Creator description read; two contact sheets inspected, no continuous or audio review",
+      "kind": "creator breakdown"
+    },
+    {
+      "id": "S54",
+      "title": "THE LINE Aoi animation breakdown",
+      "url": "https://www.youtube.com/watch?v=n1S4KysXcE4",
+      "state": "Creator description read; two contact sheets inspected, no continuous or audio review",
+      "kind": "creator breakdown"
+    },
+    {
+      "id": "S55",
+      "title": "PlayWarframe The Hex finished animated prologue",
+      "url": "https://www.youtube.com/watch?v=6McCtGP5wiY",
+      "state": "Existing downloaded reference reused; three new contact sheets inspected; no continuous or audio review",
+      "kind": "finished reference reuse"
+    },
+    {
+      "id": "S56",
+      "title": "Angelique Cecere cinematic production accounts",
+      "url": "https://www.angiececere.com/projects",
+      "kind": "primary participant written account",
+      "state": "Focused historical project sections read: Kiriko, Dragonflight, War Within, Vessel of Hatred and Inarius; no linked film viewed"
+    },
+    {
+      "id": "S57",
+      "title": "Capcom director account of Rashid design and movement",
+      "url": "https://blog.playstation.com/2023/07/05/rashid-soars-into-street-fighter-6-on-july-24/",
+      "state": "Primary Capcom-authored body read, lines56–77; historical2023 design account",
+      "kind": "written primary"
+    },
+    {
+      "id": "S58",
+      "title": "Capcom Rashid reveal and move descriptions",
+      "url": "https://news.capcomusa.com/2023/07/06/rashid-flies-into-street-fighter-6-on-july-24/",
+      "state": "Primary publisher body read, lines8–22; substantial overlap with S57, not independent corroborating research",
+      "kind": "written primary overlapping"
+    },
+    {
+      "id": "S59",
+      "title": "Street Fighter official Rashid gameplay trailer",
+      "url": "https://www.youtube.com/watch?v=yP0zYYpE5_o",
+      "state": "Official video-only source downloaded; five contact sheets inspected, no continuous/audio review",
+      "kind": "finished gameplay and cinematic trailer"
+    },
+    {
+      "id": "S60",
+      "title": "Capcom issued WIT collaboration animation announcement",
+      "url": "https://prtimes.jp/main/html/rd/p/000004105.000013450.html",
+      "state": "Capcom-issued Japanese release read, lines25–47; WIT attribution and collaboration context only",
+      "kind": "written primary"
+    },
+    {
+      "id": "S61",
+      "title": "Street Fighter official Yor and Chun-Li collaboration anime",
+      "url": "https://www.youtube.com/watch?v=-VJMHCs45NE",
+      "state": "Official video-only source downloaded; five contact sheets inspected, no continuous/audio review",
+      "kind": "finished anime promotional short"
+    },
+    {
+      "id": "S62",
+      "title": "Street Fighter official Rashid character guide",
+      "url": "https://www.youtube.com/watch?v=c2U3nex-8C4",
+      "state": "Official video-only source downloaded; four contact sheets inspected and selected on-screen guide text read; no continuous or audio review",
+      "kind": "official historical character demonstration"
+    }
+  ],
+  "review_limits": {
+    "continuous_video": false,
+    "audio": false,
+    "live_implementation": false,
+    "new_media_downloaded": 0,
+    "initial_existing_still_grids_inspected": 2,
+    "additional_parent_sheet_inspections_for_read_only_review": 8,
+    "independent_review_record": "Records/root-evidence-review.json"
+  },
+  "session002_limits": "Eight fresh text sources; two source stills; one official video-only reference with 48 sampled frames. No continuous video, audio or implementation testing.",
+  "session003_limits": "Six fresh written primary sources, one official creator video, one API-signature check; 48 inspected sample slots / 43 distinct timestamps. One isolated rigid-point algebra experiment; no continuous/audio review or game/animation implementation test.",
+  "session004_limits": "Four official videos, three bounded written primary sources; sampled stills only. Requested source times deduplicated within source; decoder PTS absent. No audio, continuous review or implementation test.",
+  "session005_limits": "Four new sampled video sources: one creator preproduction reel and three official finished guides/teaser. Two new primary written bodies and one reused creator post. No continuous/audio review or implementation test. Unavailable Vimeo401 and bridge sources contribute no visual evidence.",
+  "session006_limits": "Two newly collected official video-only sources, two primary written bodies; sampled images only. Two original isolated static geometry experiments, no live R6 rig or animation test. No continuous or audio review. Unavailable sources supply no claims.",
+  "session007_limits": "Three primary written bodies, two creator video descriptions, two newly downloaded creator breakdowns and one reused finished film. Seven inspected sheets84distinct requested times,36new positions in reused footage. Source excerpts overlap semantically; zero new independent finished films. No continuous/audio/implementation evidence.",
+  "session008_limits": "Three official video-only downloads; two finished showcase/promo references and one character guide. Fourteen inspected sheets168sample slots/161distinct requested positions and161distinct resized decoded images. Three primary written bodies represent two substantially distinct accounts. No continuous/audio, source PTS, implementation or audience tests."
+}

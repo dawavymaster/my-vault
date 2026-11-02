@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/AudioEmitter/properties/AudioEmitter.DistanceAttenuationBounds",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioEmitter.yaml",
+  "source_sha256": "2acb50f8c17352436b2da58488ef4652200904c6df4dee68d3e01a2494e4db5c",
+  "member_sha256": "eee6b06e744fbc27e425c5aecd23eb05d61f097ac0a2802c1fc857669361725b",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AudioEmitter.DistanceAttenuationBounds",
+      "summary": "The minimum and maximum distance range used by the selected\n`Class.AudioEmitter.DistanceAttenuationMode|DistanceAttenuationMode`\npreset.\n",
+      "description": "Specifies the `Datatype.NumberRange` that defines the minimum and maximum\ndistances for the distance attenuation preset selected by\n`Class.AudioEmitter.DistanceAttenuationMode|DistanceAttenuationMode`. The\nemitter is at full volume when a `Class.AudioListener` is within the\nminimum distance and fully attenuated at or beyond the maximum distance.\nThe attenuation curve between these bounds is determined by the chosen\n`Enum.DistanceAttenuationMode`.\n\nDefaults to a `Datatype.NumberRange` of `[4, 10000]`. This property is\nonly used when\n`Class.AudioEmitter.DistanceAttenuationMode|DistanceAttenuationMode` is\nset to a preset other than `Enum.DistanceAttenuationMode.Custom`.\n",
+      "code_samples": [],
+      "type": "NumberRange",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Emission",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

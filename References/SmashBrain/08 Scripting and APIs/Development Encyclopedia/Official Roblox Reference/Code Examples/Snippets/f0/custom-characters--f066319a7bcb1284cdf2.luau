@@ -1,0 +1,10 @@
+   local animationId = "YOUR_ANIMATION_ID"
+   local char = script.Parent
+   local animController = char:FindFirstChildWhichIsA("Humanoid") or char:FindFirstChildOfClass("AnimationController")
+
+   local animation = Instance.new("Animation")
+   animation.AnimationId = "rbxassetid://" .. tostring(animationId)
+
+   local animTrack = animController:LoadAnimation(animation)
+   animTrack:Play(0, 1, 1)
+   

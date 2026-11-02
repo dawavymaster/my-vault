@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/Animator/methods/Animator:ApplyJointVelocities",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Animator.yaml",
+  "source_sha256": "50007c07a12924dde194fcb57afdf95db1fab19d414b32b1e4c14338dfe6e46b",
+  "member_sha256": "6ac5fd3026e48ae81859c285d477f00bb4ae155ab1f4204ffc6e4b01ee93bae7",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Animator:ApplyJointVelocities",
+      "summary": "Computes relative velocities between parts and applies them to\n`Class.Motor6D.Part1`.\n",
+      "description": "Given the current set of `Class.AnimationTrack|AnimationTracks` playing\nand their current times and play speeds, this method computes relative\nvelocities between the parts and applies them to `Class.Motor6D.Part1`\n(the part which `Animator` considers the \"child\" part). These relative\nvelocity calculations and assignments happen in the order provided.\n\nThis method doesn't apply velocities for a given joint if both of the\njoint's parts are currently part of the same assembly; for example, if\nthey are still connected directly or indirectly by motors or welds.\n\nNote that this method doesn't disable or remove the joints for you. You\nmust disable or otherwise remove the rigid joints from the assembly before\ncalling this method.\n\nThe given `Class.Motor6D|Motor6Ds` are not required to be descendants of\nthe `Class.DataModel`. Removing the joints from the `Class.DataModel`\nbefore calling this method is supported.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "motors",
+          "type": "Variant",
+          "default": null,
+          "summary": "An array of `Class.Motor6D` instances to compute and apply velocities\nfor.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Animation"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

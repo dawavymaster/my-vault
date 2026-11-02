@@ -1,0 +1,52 @@
+{
+  "symbol_id": "classes/HttpService/methods/HttpService:GenerateGUID",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/HttpService.yaml",
+  "source_sha256": "ad954b84482e5a4f7af6fbd112a17cf3b497dd97c8430756b97e05382d483ee6",
+  "member_sha256": "a720d965474361ff44ed38164ee81a93a6833d331c3ddfa35854b02129aa7cf7",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "HttpService:GenerateGUID",
+      "summary": "Generates a UUID/GUID random string, optionally with curly braces.\n",
+      "description": "This method generates a **random universally unique identifier**\n([UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier))\nstring. The sixteen octets of a UUID are represented as 32 hexadecimal\n(base&nbsp;16) digits, displayed in five groups separated by hyphens in\nthe form `8-4-4-4-12` for a total of 36 characters, for example\n`123e4567-e89b-12d3-a456-426655440000`.\n\nThe UUID specification used is\n[Version 4 (random)](<https://en.wikipedia.org/wiki/Universally_unique_identifier#Version_4_(random)>),\nvariant 1 (DCE 1.1, ISO/IEC 11578:1996). UUIDs of this version are the\nmost commonly used due to their simplicity, as they are entirely randomly\ngenerated. Note that this version does not have certain features that\nother UUID versions have, such as encoded timestamps, MAC addresses, or\ntime-based sorting like [UUIDv7](https://uuid7.com/) or\n[ULID](https://github.com/ulid/spec).\n\nThere are over 5.3&times;10<sup>36</sup> unique v4 UUIDs, in which the\nprobability of finding a duplicate within 103 trillion UUIDs is one in a\nbillion.\n\nThe `wrapInCurlyBraces` argument determines whether the returned string is\nwrapped in curly braces (`{}`). For instance:\n\n- `true`: `{94b717b2-d54f-4340-a504-bd809ef5bf5c}`\n- `false`: `db454790-7563-44ed-ab4b-397ff5df737b`\n\nThis method can be used regardless of whether HTTP requests are enabled.\n",
+      "code_samples": [
+        "HttpService-GenerateGUID"
+      ],
+      "parameters": [
+        {
+          "name": "wrapInCurlyBraces",
+          "type": "boolean",
+          "default": true,
+          "summary": "Whether the returned string should be wrapped in curly braces (`{}`).\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "string",
+          "summary": "The randomly generated UUID.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

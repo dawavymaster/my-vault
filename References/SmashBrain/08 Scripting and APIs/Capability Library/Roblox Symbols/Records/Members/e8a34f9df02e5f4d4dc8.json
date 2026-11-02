@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Trail/properties/Trail.TextureMode",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Trail.yaml",
+  "source_sha256": "ab793ac5eec5ddb20b1a08e4cdbd599e1a7d30146794c3064d2a37542ef161d9",
+  "member_sha256": "e11f42f4836b40cd32f5fe105468ea8606071d5b83efa21ce32ad537c8321ceb",
+  "source_ordinals": [
+    15
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Trail.TextureMode",
+      "summary": "Determines the manner in which the `Class.Trail.Texture|Texture` scales,\nrepeats, and moves along with the trail's attachments.\n",
+      "description": "This property, alongside `Class.Trail.TextureLength|TextureLength`,\ndetermines how a trail's `Class.Trail.Texture|Texture` scales, repeats,\nand moves along with the trail's attachments. Changing this property\nimmediately affects all existing and future trail segments.\n\n#### Scale and Repetition\n\nWhen **TextureMode** is set to `Enum.TextureMode.Wrap` or\n`Enum.TextureMode.Static`, the `Class.Trail.TextureLength|TextureLength`\nproperty sets the length of the texture as it repeats across the trail's\nlength.\n\n<img src=\"/assets/engine-api/enums/TextureMode/Wrap-Static.png\" width=\"720\" alt=\"TextureMode diagram with Wrap mode\" />\n\nWhen **TextureMode** is set to `Enum.TextureMode.Stretch`, the texture\nwill repeat `Class.Trail.TextureLength|TextureLength` times across the\ntrail's overall length.\n\n<img src=\"/assets/engine-api/enums/TextureMode/Stretch.png\" width=\"720\" alt=\"TextureMode diagram with Stretch mode\" />\n\n#### Movement\n\nThe **TextureMode** property also affects the **movement** of the trail's\ntexture as follows:\n\n- If set to `Enum.TextureMode.Stretch`, the texture will stretch out based\n  on the lifetime of the trail, and shrink inwards if the trail's\n  attachments stop moving.\n\n- If set to `Enum.TextureMode.Wrap`, the texture will be tiled as the\n  length of the trail changes, but the textures will remain stationary\n  relative to their attachments.\n\n- If set to `Enum.TextureMode.Static`, the texture will be rolled out as\n  the attachments move, and they will remain in place until their lifetime\n  is met. This setting is ideal for trail textures that should appear\n  \"stamped\" where rendered, such as paw prints or tire tracks.\n",
+      "code_samples": [],
+      "type": "TextureMode",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

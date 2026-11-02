@@ -1,0 +1,80 @@
+{
+  "symbol_id": "classes/DataStore/methods/DataStore:ListVersionsAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DataStore.yaml",
+  "source_sha256": "78164e4b9e262e2bd3cf63fca640be7b05b8a5378865d1e33c576aae6197c32b",
+  "member_sha256": "6a059e7c8a040b8f502d33e9e849a1b8574e70b0ebfa46787786a5391d994e1e",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "DataStore:ListVersionsAsync",
+      "summary": "Enumerates all versions of a key.\n",
+      "description": "This function enumerates versions of the specified key in either ascending\nor descending order specified by a `Enum.SortDirection` parameter. It can\noptionally filter the returned versions by minimum and maximum timestamp.\n",
+      "code_samples": [
+        "retrieving-datastore-versions-with-a-date-filter"
+      ],
+      "parameters": [
+        {
+          "name": "key",
+          "type": "string",
+          "default": null,
+          "summary": "Key name for the versions to list. If\n`Class.DataStoreOptions.AllScopes` was set to true when accessing the\ndata store through `Class.DataStoreService:GetDataStore()`, this key\nname must be prepended with the original scope as in \"scope/key\".\n"
+        },
+        {
+          "name": "sortDirection",
+          "type": "SortDirection",
+          "default": "Ascending",
+          "summary": "**(Optional)** Enum specifying ascending or descending sort order.\n"
+        },
+        {
+          "name": "minDate",
+          "type": "int64",
+          "default": 0,
+          "summary": "**(Optional)** Unix timestamp in milliseconds after which the versions\nshould be listed.\n"
+        },
+        {
+          "name": "maxDate",
+          "type": "int64",
+          "default": 0,
+          "summary": "**(Optional)** Unix timestamp in milliseconds up to which the versions\nshould be listed.\n"
+        },
+        {
+          "name": "pageSize",
+          "type": "int",
+          "default": 0,
+          "summary": "**(Optional)** Number of items to be returned in each page. If no\nvalue is given, the engine sends a default value of 0 to the data\nstore web service, which in turn defaults to 1024 items per page.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "DataStoreVersionPages",
+          "summary": "A `Class.DataStoreVersionPages` instance that enumerates all the\nversions of the key as `Class.DataStoreObjectVersionInfo` instances.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DataStore"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GlobalDataStore"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

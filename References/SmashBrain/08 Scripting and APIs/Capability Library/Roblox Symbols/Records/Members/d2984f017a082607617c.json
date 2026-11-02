@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Team/events/Team.PlayerRemoved",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Team.yaml",
+  "source_sha256": "0874085ddc40ecbfb6b6bc37811842c9630492c3ccaa0206afa49598088d677b",
+  "member_sha256": "1c9ddf382b449e0a3f355f08eb37892a83d3a01d547daf198bef32a95bf2a865",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Team.PlayerRemoved",
+      "summary": "Fires whenever a `Class.Player` is removed from a `Class.Team`. This can\nbe due to the `Class.Player` leaving the game, `Class.Player.Neutral`\nbeing set to true or the `Class.Player` joining a different team.\n",
+      "description": "Fires whenever a `Class.Player` is removed from a `Class.Team`. This can\nbe due to the `Class.Player` leaving the game, `Class.Player.Neutral`\nbeing set to true or the `Class.Player` joining a different team.\n\nThis event is team specific and will only fire when a `Class.Player`\nleaves the specific `Class.Team`. Any function connected to this event\nwill be passed the `Class.Player` object of the player who left the team.\nFor example:\n\n    Team.PlayerRemoved:Connect(function(player)\n    \tprint(player.Name..\" has left the team\")\n    end)\n",
+      "code_samples": [
+        "Team-Rebalance"
+      ],
+      "parameters": [
+        {
+          "name": "player",
+          "type": "Player",
+          "default": null,
+          "summary": "The `Class.Player` removed.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

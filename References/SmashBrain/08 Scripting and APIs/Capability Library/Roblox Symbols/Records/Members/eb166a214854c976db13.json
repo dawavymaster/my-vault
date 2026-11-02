@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ShirtGraphic/properties/ShirtGraphic.TextureContent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ShirtGraphic.yaml",
+  "source_sha256": "9feeaaab7ea21bbdb71c40005b8c3a02f076eb016b2ead96589ef58d49d14587",
+  "member_sha256": "a6f2e72f839f6c0d4066879270236b4e9a5603ddc6754dfc8e4983c8286c6f74",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ShirtGraphic.TextureContent",
+      "summary": "Specifies the asset URI of the t-shirt texture.\n",
+      "description": "Specifies the t-shirt texture using an\n[asset URI](../../../projects/assets/index.md#asset-uris). Although this\nproperty uses Datatype.Content, it does not support `Class.EditableImage`\nobjects.\n\nSetting either `TextureContent` or `Class.ShirtGraphic.Graphic` updates\nthe other; both share the same texture data.\n",
+      "code_samples": [],
+      "type": "Content",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "CharacterAppearance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

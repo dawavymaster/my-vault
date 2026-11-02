@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/Camera/properties/Camera.HeadLocked",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Camera.yaml",
+  "source_sha256": "2a0c038e5cb21dbc34610adc5be64bbe604e8222a83edf2cc2b2b08c779c0ee6",
+  "member_sha256": "87c6fbf2a3ef47a00d4511dce9529ef81d58e929c24a349cb2d74cc55c7b34bf",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Camera.HeadLocked",
+      "summary": "Toggles whether the camera will automatically track the head motion of a\nplayer using a VR device.\n",
+      "description": "Toggles whether the camera will automatically track the head motion of a\nplayer using a VR device. When `true` (default), the engine combines\n`Class.Camera.CFrame|CFrame` with the `Enum.UserCFrame` of the user's head\nto render the player's view with head tracking factored in. The view will\nbe rendered at the following `Datatype.CFrame`:\n\n```lua\nlocal UserInputService = game:GetService(\"UserInputService\")\n\nlocal camera = workspace.CurrentCamera\n\nlocal headCFrame = UserInputService:GetUserCFrame(Enum.UserCFrame.Head)\nheadCFrame = headCFrame.Rotation + headCFrame.Position * camera.HeadScale\n\n-- This will be equivalent to Camera:GetRenderCFrame()\nlocal renderCFrame = camera.CFrame * headCFrame\n```\n\nIt is recommended to **not** disable this property for the following\nreasons:\n\n- Players may experience motion sickness if an equivalent head tracking\n  solution is not added.\n- The Roblox Engine performs latency optimizations when `HeadLocked` is\n  true.\n\n##### See Also\n\n- `Class.VRService:GetUserCFrame()` which can be used to obtain the\n  `Datatype.CFrame` of the head.\n- `Class.VRService:RecenterUserHeadCFrame()` which is used to recenter the\n  head to the current position and orientation of the VR device.\n- The `Class.Camera:GetRenderCFrame()|GetRenderCFrame()` method which\n  returns the `Class.Camera.CFrame|CFrame` combined with the\n  `Datatype.CFrame` of the user's head.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

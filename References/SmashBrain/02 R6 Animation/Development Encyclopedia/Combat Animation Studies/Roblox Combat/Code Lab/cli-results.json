@@ -1,0 +1,182 @@
+{
+  "utc": "2026-10-17T23:20:28.530770+00:00",
+  "cases": [
+    {
+      "helper": "phase_ledger.py",
+      "fixture": "phase-example.json",
+      "exitCode": 0,
+      "expectedExitCode": 0,
+      "passed": true,
+      "report": {
+        "source_id": "synthetic-three-phase-example",
+        "clock": "supplied source seconds",
+        "input_valid": true,
+        "numeric_coverage_sufficient": true,
+        "gap_limit_s": 0.11,
+        "sample_gaps": [],
+        "phase_coverage": [
+          {
+            "phase_id": "prepare",
+            "sample_count": 3,
+            "at_least_two_samples": true
+          },
+          {
+            "phase_id": "strike",
+            "sample_count": 4,
+            "at_least_two_samples": true
+          },
+          {
+            "phase_id": "recover",
+            "sample_count": 4,
+            "at_least_two_samples": true
+          }
+        ],
+        "visual_acceptance": false,
+        "limits": "Labels and source identity are supplied, not verified. Two samples and a gap threshold do not prove continuity, contact, or rhythm."
+      },
+      "stderr": ""
+    },
+    {
+      "helper": "phase_ledger.py",
+      "fixture": "sparse-ledger-negative.json",
+      "exitCode": 1,
+      "expectedExitCode": 1,
+      "passed": true,
+      "report": {
+        "source_id": "synthetic-three-phase-example",
+        "clock": "supplied source seconds",
+        "input_valid": true,
+        "numeric_coverage_sufficient": false,
+        "gap_limit_s": 0.11,
+        "sample_gaps": [
+          {
+            "from_s": 0.0,
+            "to_s": 1.0,
+            "gap_s": 1.0
+          }
+        ],
+        "phase_coverage": [
+          {
+            "phase_id": "prepare",
+            "sample_count": 1,
+            "at_least_two_samples": false
+          },
+          {
+            "phase_id": "strike",
+            "sample_count": 0,
+            "at_least_two_samples": false
+          },
+          {
+            "phase_id": "recover",
+            "sample_count": 1,
+            "at_least_two_samples": false
+          }
+        ],
+        "visual_acceptance": false,
+        "limits": "Labels and source identity are supplied, not verified. Two samples and a gap threshold do not prove continuity, contact, or rhythm."
+      },
+      "stderr": ""
+    },
+    {
+      "helper": "phase_ledger.py",
+      "fixture": "missing-time-negative.json",
+      "exitCode": 2,
+      "expectedExitCode": 2,
+      "passed": true,
+      "report": {
+        "input_valid": false,
+        "error": "sample 0.t_s must be a finite number",
+        "visual_acceptance": false
+      },
+      "stderr": ""
+    },
+    {
+      "helper": "support_witness.py",
+      "fixture": "moving-platform-example.json",
+      "exitCode": 0,
+      "expectedExitCode": 0,
+      "passed": true,
+      "report": {
+        "input_valid": true,
+        "status": "within_proposed_tolerance",
+        "numeric_pass": true,
+        "units": "synthetic_studs",
+        "proposed_tolerance": 0.02,
+        "sample_gaps": [],
+        "excluded_non_support_samples": 2,
+        "intervals": [
+          {
+            "contact_id": "plant-a",
+            "support_id": "synthetic-platform",
+            "first_s": 0.0,
+            "last_s": 0.2,
+            "samples": 3,
+            "anchor_local": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "max_displacement": 0.0,
+            "rms_displacement": 0.0,
+            "within_proposed_tolerance": true
+          },
+          {
+            "contact_id": "plant-b",
+            "support_id": "synthetic-platform",
+            "first_s": 0.5,
+            "last_s": 0.6,
+            "samples": 2,
+            "anchor_local": [
+              -2.0,
+              0.0,
+              0.0
+            ],
+            "max_displacement": 0.0,
+            "rms_displacement": 0.0,
+            "within_proposed_tolerance": true
+          }
+        ],
+        "visual_acceptance": false,
+        "limits": "Sampled point drift only. No pose, ground normal, sole penetration, orientation, reachability, or between-sample behavior is evaluated."
+      },
+      "stderr": ""
+    },
+    {
+      "helper": "support_witness.py",
+      "fixture": "local-slip-negative.json",
+      "exitCode": 1,
+      "expectedExitCode": 1,
+      "passed": true,
+      "report": {
+        "input_valid": true,
+        "status": "exceeds_proposed_tolerance",
+        "numeric_pass": false,
+        "units": "synthetic_studs",
+        "proposed_tolerance": 0.02,
+        "sample_gaps": [],
+        "excluded_non_support_samples": 0,
+        "intervals": [
+          {
+            "contact_id": "plant-a",
+            "support_id": "synthetic-platform",
+            "first_s": 0.0,
+            "last_s": 0.1,
+            "samples": 2,
+            "anchor_local": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "max_displacement": 0.19999999999999996,
+            "rms_displacement": 0.14142135623730948,
+            "within_proposed_tolerance": false
+          }
+        ],
+        "visual_acceptance": false,
+        "limits": "Sampled point drift only. No pose, ground normal, sole penetration, orientation, reachability, or between-sample behavior is evaluated."
+      },
+      "stderr": ""
+    }
+  ],
+  "allPassed": true
+}

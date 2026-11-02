@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/ExperienceNotificationService/methods/ExperienceNotificationService:CanPromptOptInAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ExperienceNotificationService.yaml",
+  "source_sha256": "a11540673940dd519f5f1b19b3568aabcaabc85b2a8e82d1e96b2b710a8c97f9",
+  "member_sha256": "cb439052679f6bfd7704f2cc3b25716ee5ebb78a5adde92f6e9d08cc2be0e808",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ExperienceNotificationService:CanPromptOptInAsync",
+      "summary": "Indicates whether the local player can be prompted to enable\nnotifications.\n",
+      "description": "`Class.ExperienceNotificationService:CanPromptOptInAsync()|CanPromptOptInAsync()`\nreturns `true` if the local player can be prompted to enable\nnotifications. You should always use the result of this method before\ncalling `Class.ExperienceNotificationService:PromptOptIn()|PromptOptIn()`\nsince the ability to be prompted depends on various factors like the\nplayer's age or whether they've already enabled notifications for your\nexperience.\n\nThis method always infers the **local** player\n(`Class.Players.LocalPlayer`) and it can only be called from a\n`Class.LocalScript` or from a `Class.Script` with\n`Class.BaseScript.RunContext|RunContext` set to\n`Enum.RunContext.Client|Client`. It should also be called in a\n`Global.LuaGlobals.pcall|pcall()` since it's an asynchronous network call\nthat may occasionally fail.\n\nSee\n[Experience notifications](../../../production/promotion/experience-notifications.md)\nfor more details on implementing and customizing notifications, using\nlaunch data, and more.\n",
+      "code_samples": [
+        "ExperienceNotificationService1"
+      ],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": "Whether the local player can be prompted to enable notifications.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Players",
+        "Social"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

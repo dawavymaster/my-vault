@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/DepthOfFieldEffect/properties/DepthOfFieldEffect.InFocusRadius",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DepthOfFieldEffect.yaml",
+  "source_sha256": "2b008107bdb123e7ef2b009ea784b9498b912a245c9099627194d41e22ab24e0",
+  "member_sha256": "0c42f60fc555151b1214fb5f49d8302059e4294cd7d9f3cdd700a0fde1d79204",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "DepthOfFieldEffect.InFocusRadius",
+      "summary": "Controls the distance away from the\n`Class.DepthOfFieldEffect.FocusDistance|FocusDistance` where no blur is\napplied.\n",
+      "description": "Controls the distance away from the\n`Class.DepthOfFieldEffect.FocusDistance|FocusDistance` (on both sides)\nwhere no blur is applied. Measured in studs.\n\n<img src=\"../../../assets/engine-api/classes/DepthOfFieldEffect/Depth-Of-Field-Diagram.svg\" />\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Environment"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "PostEffect"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

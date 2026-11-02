@@ -1,0 +1,151 @@
+{
+  "scope": "synthetic fixtures only",
+  "steady_frames": {
+    "scope": "declared intervals; no GPU attribution or quality verdict",
+    "capture_id": "synthetic-frame-example",
+    "evidence_state": "synthetic",
+    "samples": 100,
+    "duration_ms": 1000.0,
+    "interval_rate_hz": 100.0,
+    "throughput_fps": 100.0,
+    "rate_qualification": "declared or synthetic frame spacing, not independently verified",
+    "mean_instantaneous_rate_hz_for_bias_demonstration_only": 100.0,
+    "median_ms": 10.0,
+    "p95_ms": 10.0,
+    "p99_ms": 10.0,
+    "maximum_ms": 10.0,
+    "quantile_method": "nearest rank, ceil(p*n), no interpolation",
+    "budget_ms": 16.667,
+    "intervals_above_budget": 0,
+    "time_in_above_budget_intervals_ms": 0,
+    "excess_above_budget_ms": 0,
+    "phase_maximum_ms": {
+      "other": 10.0,
+      "contact": 10.0
+    },
+    "context": {
+      "device": "fixed synthetic device",
+      "viewport": "fixed synthetic viewport",
+      "graphics_quality": "fixed synthetic graphics_quality",
+      "scenario": "fixed synthetic scenario",
+      "camera": "fixed synthetic camera",
+      "workload": "fixed synthetic workload",
+      "capture_method": "fixed synthetic capture_method",
+      "interval_basis": "synthetic-frame-spacing",
+      "interval_assignment": "ending-at-sample",
+      "warmup_policy": "fixed synthetic warmup_policy"
+    },
+    "limits": [
+      "Sparse tails can be invisible even in p99.",
+      "Small captures do not establish a stable percentile distribution.",
+      "An interval is not a GPU execution measurement.",
+      "Labels and provenance are supplied, not independently verified."
+    ]
+  },
+  "one_rare_hitch": {
+    "scope": "declared intervals; no GPU attribution or quality verdict",
+    "capture_id": "synthetic-frame-example",
+    "evidence_state": "synthetic",
+    "samples": 100,
+    "duration_ms": 1090.0,
+    "interval_rate_hz": 91.74311926605505,
+    "throughput_fps": 91.74311926605505,
+    "rate_qualification": "declared or synthetic frame spacing, not independently verified",
+    "mean_instantaneous_rate_hz_for_bias_demonstration_only": 99.1,
+    "median_ms": 10.0,
+    "p95_ms": 10.0,
+    "p99_ms": 10.0,
+    "maximum_ms": 100.0,
+    "quantile_method": "nearest rank, ceil(p*n), no interpolation",
+    "budget_ms": 16.667,
+    "intervals_above_budget": 1,
+    "time_in_above_budget_intervals_ms": 100.0,
+    "excess_above_budget_ms": 83.333,
+    "phase_maximum_ms": {
+      "other": 10.0,
+      "contact": 100.0
+    },
+    "context": {
+      "device": "fixed synthetic device",
+      "viewport": "fixed synthetic viewport",
+      "graphics_quality": "fixed synthetic graphics_quality",
+      "scenario": "fixed synthetic scenario",
+      "camera": "fixed synthetic camera",
+      "workload": "fixed synthetic workload",
+      "capture_method": "fixed synthetic capture_method",
+      "interval_basis": "synthetic-frame-spacing",
+      "interval_assignment": "ending-at-sample",
+      "warmup_policy": "fixed synthetic warmup_policy"
+    },
+    "limits": [
+      "Sparse tails can be invisible even in p99.",
+      "Small captures do not establish a stable percentile distribution.",
+      "An interval is not a GPU execution measurement.",
+      "Labels and provenance are supplied, not independently verified."
+    ]
+  },
+  "stationary_on_moving_surface": {
+    "scope": "declared support interval and point proxy in moving rigid surface coordinates",
+    "capture_id": "synthetic-contact-example",
+    "subject_identity": "synthetic-actor",
+    "subject_generation": 1,
+    "proxy_identity": "left-leg-bottom-center-proxy",
+    "surface_identity": "moving-platform-fixture",
+    "support_interval_description": "declared three-sample hold, not inferred",
+    "units": "studs",
+    "surface_frame": "rigid-local-y-up",
+    "expected_local_height": 0.0,
+    "evidence_state": "synthetic",
+    "samples": 3,
+    "duration_s": 1.0,
+    "max_sample_gap_s": 0.5,
+    "endpoint_tangential_displacement_studs": 0.0,
+    "maximum_tangential_excursion_studs": 0.0,
+    "sampled_tangential_path_studs": 0.0,
+    "peak_sampled_tangential_speed_studs_s": 0.0,
+    "maximum_absolute_height_error_studs": 0.0,
+    "quality_verdict": "not evaluated",
+    "limits": [
+      "No ankle, sole or contact inferred from R6 geometry.",
+      "Does not infer support, slips, pivots or intended takeoff.",
+      "Unknown motion between samples can exceed every reported measure.",
+      "Only a rigid local Y-up plane is modeled; not arbitrary deformation or terrain collision."
+    ]
+  },
+  "interior_slide_with_matching_endpoints": {
+    "scope": "declared support interval and point proxy in moving rigid surface coordinates",
+    "capture_id": "synthetic-contact-example",
+    "subject_identity": "synthetic-actor",
+    "subject_generation": 1,
+    "proxy_identity": "left-leg-bottom-center-proxy",
+    "surface_identity": "moving-platform-fixture",
+    "support_interval_description": "declared three-sample hold, not inferred",
+    "units": "studs",
+    "surface_frame": "rigid-local-y-up",
+    "expected_local_height": 0.0,
+    "evidence_state": "synthetic",
+    "samples": 3,
+    "duration_s": 1.0,
+    "max_sample_gap_s": 0.5,
+    "endpoint_tangential_displacement_studs": 0.0,
+    "maximum_tangential_excursion_studs": 1.0,
+    "sampled_tangential_path_studs": 2.0,
+    "peak_sampled_tangential_speed_studs_s": 2.0,
+    "maximum_absolute_height_error_studs": 0.0,
+    "quality_verdict": "not evaluated",
+    "limits": [
+      "No ankle, sole or contact inferred from R6 geometry.",
+      "Does not infer support, slips, pivots or intended takeoff.",
+      "Unknown motion between samples can exceed every reported measure.",
+      "Only a rigid local Y-up plane is modeled; not arbitrary deformation or terrain collision."
+    ]
+  },
+  "execution_receipt": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "interpreter": "C:\\Users\\hayks\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "input_files": [],
+    "implementation_sha256": "4a8ea33673d823b257f0233baf0e50b15fdfb142787c49e2ef254505526010a2",
+    "rigid_math_sha256": "322e3f42c058fd2bd46ccfc2e6ee50e2f55adc75e7455b682b696369307ea700",
+    "engine_connected": false
+  }
+}

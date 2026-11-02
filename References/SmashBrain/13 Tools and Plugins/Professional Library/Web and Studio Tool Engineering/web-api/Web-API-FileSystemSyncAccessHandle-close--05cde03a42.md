@@ -1,0 +1,113 @@
+---
+title: 'MDN — FileSystemSyncAccessHandle: close() method'
+date: '2026-10-24'
+tags:
+- research
+- studio-knowledge
+- mdn
+type: imported-reference
+source_url: https://developer.mozilla.org/en-US/docs/Web/API/FileSystemSyncAccessHandle/close
+source_revision: c6a89971a820ca6b76479a7ffc1b32c09aae2415
+source_sha256: 5f0e20c5d40cd1e3defe9b2ebcb2d90bc5caeaca96263e5ee716c7bf15cd0ca0
+review_status: automatically-converted; not individually manually studied
+implementation_status: examples not executed
+license: CC-BY-SA-2.5 prose; code terms depend on original date
+platform: Web APIs and studio tooling; not Roblox APIs
+source_prose_words: 173
+---
+
+# MDN — FileSystemSyncAccessHandle: close() method
+
+Related: [Topic index](INDEX.md) · [Scope and conversion guide](../READ%20ME.md) · [FileSystemSyncAccessHandle](Web-API-FileSystemSyncAccessHandle--3abf7f3c97.md) · [FileSystemSyncAccessHandle: flush() method](Web-API-FileSystemSyncAccessHandle-flush--48602e0ce8.md) · [FileSystemSyncAccessHandle: getSize() method](Web-API-FileSystemSyncAccessHandle-getSize--33789df27f.md) · [FileSystemSyncAccessHandle: truncate() method](Web-API-FileSystemSyncAccessHandle-truncate--f4944bf08b.md) · [File System API](Web-API-File_System_API--ad68eb0532.md) · [ArrayBuffer](../web-javascript/Web-JavaScript-Reference-Global_Objects-ArrayBuffer--ec22024866.md)
+
+> **Evidence:** licensed primary reference, automatically converted from a pinned source. Not a manual study or a tested SMASH implementation. Web-specific syntax must not be pasted into Luau.
+
+## Attribution and scope
+
+Original authors: **MDN contributors**. [Canonical page](https://developer.mozilla.org/en-US/docs/Web/API/FileSystemSyncAccessHandle/close) · [Pinned source](https://github.com/mdn/content/blob/c6a89971a820ca6b76479a7ffc1b32c09aae2415/files/en-us/web/api/filesystemsyncaccesshandle/close/index.md) · [Contributor history](https://github.com/mdn/content/commits/c6a89971a820ca6b76479a7ffc1b32c09aae2415/files/en-us/web/api/filesystemsyncaccesshandle/close/index.md).
+
+Prose and this converted prose derivative: [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/). Code examples have date-dependent CC0 or MIT terms; [complete upstream license](../Records/MDN-LICENSE.txt). Changes: local navigation, provenance metadata, template fallbacks and linked rather than copied media. Dynamic compatibility tables and executable samples are not bundled.
+
+- page-type: `web-api-instance-method`
+- browser-compat: `api.FileSystemSyncAccessHandle.close`
+
+## Reference text
+
+*[secure context required]**[worker availability: see upstream page]*
+
+The **`close()`** method of the
+[FileSystemSyncAccessHandle](Web-API-FileSystemSyncAccessHandle--3abf7f3c97.md) interface closes an open synchronous file handle, disabling any further operations on it and releasing the exclusive lock previously put on the file associated with the file handle.
+
+> [!NOTE]
+> In earlier versions of the spec, `close()`, [flush()](Web-API-FileSystemSyncAccessHandle-flush--48602e0ce8.md), [getSize()](Web-API-FileSystemSyncAccessHandle-getSize--33789df27f.md), and [truncate()](Web-API-FileSystemSyncAccessHandle-truncate--f4944bf08b.md) were wrongly specified as asynchronous methods, and older versions of some browsers implement them in this way. However, all current browsers that support these methods implement them as synchronous methods.
+
+## Syntax
+
+```js-nolint
+close()
+```
+
+### Parameters
+
+None.
+
+### Return value
+
+None ([undefined](../web-javascript/Web-JavaScript-Reference-Global_Objects-undefined--f64f22dd9c.md)).
+
+### Exceptions
+
+None.
+
+## Examples
+
+The following asynchronous event handler function is contained inside a Web Worker. On receiving a message from the main thread it:
+
+- Creates a synchronous file access handle.
+- Gets the size of the file and creates an [ArrayBuffer](../web-javascript/Web-JavaScript-Reference-Global_Objects-ArrayBuffer--ec22024866.md) to contain it.
+- Reads the file contents into the buffer.
+- Encodes the message and writes it to the end of the file.
+- Persists the changes to disk and closes the access handle.
+
+```js
+onmessage = async (e) => {
+  // Retrieve message sent to work from main script
+  const message = e.data;
+
+  // Get handle to draft file
+  const root = await navigator.storage.getDirectory();
+  const draftHandle = await root.getFileHandle("draft.txt", { create: true });
+  // Get sync access handle
+  const accessHandle = await draftHandle.createSyncAccessHandle();
+
+  // Get size of the file.
+  const fileSize = accessHandle.getSize();
+  // Read file content to a buffer.
+  const buffer = new DataView(new ArrayBuffer(fileSize));
+  const readBuffer = accessHandle.read(buffer, { at: 0 });
+
+  // Write the message to the end of the file.
+  const encoder = new TextEncoder();
+  const encodedMessage = encoder.encode(message);
+  const writeBuffer = accessHandle.write(encodedMessage, { at: readBuffer });
+
+  // Persist changes to disk.
+  accessHandle.flush();
+
+  // Always close FileSystemSyncAccessHandle if done.
+  accessHandle.close();
+};
+```
+
+## Specifications
+
+[Specification links — open upstream](https://developer.mozilla.org/en-US/docs/Web/API/FileSystemSyncAccessHandle/close)
+
+## Browser compatibility
+
+[Browser compatibility table — open upstream](https://developer.mozilla.org/en-US/docs/Web/API/FileSystemSyncAccessHandle/close)
+
+## See also
+
+- [File System API](Web-API-File_System_API--ad68eb0532.md)
+- [The File System Access API: simplifying access to local files](https://developer.chrome.com/docs/capabilities/web-apis/file-system-access)

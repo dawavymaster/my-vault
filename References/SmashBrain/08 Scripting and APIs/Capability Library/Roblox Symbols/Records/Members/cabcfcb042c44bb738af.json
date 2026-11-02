@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/InputObject/properties/InputObject.Position",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/InputObject.yaml",
+  "source_sha256": "334dbc862edd91457f1105f329808ffb0c0b30e5b1648ef2f19c62f0f2e85ccd",
+  "member_sha256": "df13591fa8f1f63bc48925d129b0186d052bb3f9b36019a88592670ebbdfb13d",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "InputObject.Position",
+      "summary": "A `Datatype.Vector3` describing the positional value of this input.\n",
+      "description": "A `Datatype.Vector3` describing the positional value of this input.\n\nFor mouse and touch input, this is the screen position of the mouse/touch,\ndescribed in the **X** and **Y** components. The inset applied to GUI\nelements (such as from the top bar) is accounted for in the position. For\nthe mouse wheel input, the **Z** component describes whether the wheel was\nmoved forward (positive number), backwards (negative number), or not at\nall (`0`).\n\nNote that an `Class.InputObject` corresponding to\n`Enum.UserInputType.MouseButton1` (left click) and\n`Enum.UserInputType.MouseButton2` (right click) supplied from an\n`Class.UserInputService.InputBegan|InputBegan` callback will not have its\n`Class.InputObject.Delta|Delta` or `Class.InputObject.Position|Position`\nupdated once created, except for when the mouse input ends. In order to\nget updated positions for mouse inputs, you must instead reference an\n`Class.InputObject` from an\n`Class.UserInputService.InputChanged|InputChanged` callback, or call\n`Class.UserInputService:GetMouseLocation()|GetMouseLocation()`. However,\nany `Class.InputObject|InputObjects` corresponding to touch inputs will\nhave their delta and position updated every frame throughout their\nlifetime.\n",
+      "code_samples": [],
+      "type": "Vector3",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

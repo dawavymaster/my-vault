@@ -1,0 +1,47 @@
+{
+  "symbol_id": "datatypes/Vector2/methods/Vector2:Angle",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/Vector2.yaml",
+  "source_sha256": "978d6231da7ec1f0a27e61f700d25b29d1d2bda6d21ec133ee200006c95bb00e",
+  "member_sha256": "e29fd2332c2f5985781ccc74aa7ef05254f1fe01b1e0613bff9c8b1cceb4c094",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Vector2:Angle",
+      "summary": "Returns the angle in radians between the two vectors.\n",
+      "description": "Returns the angle in radians between the two vectors. Specify `true` for\nthe optional `isSigned` boolean if you want a signed angle. By default,\nthe method returns the absolute value. Signed angles are a negative when\ngoing clockwise. Values are in the range `[0, pi]` for absolute angles and\n`[-pi, pi]` for signed angles.\n",
+      "parameters": [
+        {
+          "name": "other",
+          "type": "Vector2",
+          "default": null,
+          "summary": "The vector to measure the angle to.\n"
+        },
+        {
+          "name": "isSigned",
+          "type": "boolean",
+          "default": false,
+          "summary": "Whether to return a signed angle (negative when clockwise) instead of\nthe absolute value.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "number",
+          "summary": ""
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

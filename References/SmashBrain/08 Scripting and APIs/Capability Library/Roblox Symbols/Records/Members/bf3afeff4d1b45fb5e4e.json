@@ -1,0 +1,52 @@
+{
+  "symbol_id": "classes/NetworkClient/events/NetworkClient.ConnectionAccepted",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/NetworkClient.yaml",
+  "source_sha256": "1869f013181d906f55614e2f31bce41f7f8a51591a7eb25b115ca3662e7b4cd4",
+  "member_sha256": "e923079e8fe03f23848024211a0f4656bbf7e7cb7d045ec8d2a75ba7c122d1c2",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "NetworkClient.ConnectionAccepted",
+      "summary": "Fired when the client successfully connects to a server. Returns a string\nshowing the server's IP and port, and the client's\n`Class.ClientReplicator`.\n",
+      "description": "Fired when the client successfully connects to a server. Returns a string\nshowing the server's IP and Port, and the client's\n`Class.ClientReplicator`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "peer",
+          "type": "string",
+          "default": null,
+          "summary": "The server's IP and port.\n"
+        },
+        {
+          "name": "replicator",
+          "type": "Instance",
+          "default": null,
+          "summary": "The client's `Class.ClientReplicator`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Network"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "NetworkPeer"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,29 @@
+{
+  "symbol_id": "datatypes/RotationCurveKey/properties/RotationCurveKey.LeftTangent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/RotationCurveKey.yaml",
+  "source_sha256": "b35ec62eeef3aec69c4e3419663093b404233c53dbe6f3e53f777135e500ceec",
+  "member_sha256": "8dc4797a3e01861722098b58131fd6a857fa7910b32e4f54dce8cca2b1460b06",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "RotationCurveKey.LeftTangent",
+      "type": "number",
+      "summary": "The tangent to the left of this `Datatype.RotationCurveKey`.\n",
+      "description": "The incoming tangent (slope) at this key, controlling the shape of the\ncubic segment arriving from the previous key. Defaults to `0`. Unlike\n`Datatype.RotationCurveKey.RightTangent|RightTangent`, this property can\nbe set on a key regardless of its own interpolation mode, because the\npreceding segment may use cubic interpolation and needs a defined slope at\nits endpoint. Returns `nil` if the tangent has not been explicitly\nassigned.\n",
+      "default": null,
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/UIGridLayout/properties/UIGridLayout.CellSize",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UIGridLayout.yaml",
+  "source_sha256": "d9a9cd4816984fd82bac3c05f1daff9a5034e927b9b72f6a1abda52e2a36af0e",
+  "member_sha256": "17fc633786903bfbcc74bc959a80ec1572a9474063c7e6bb634ca7fbfb3d36e2",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UIGridLayout.CellSize",
+      "summary": "Determines the size of each element in the grid.\n",
+      "description": "(default {0, 100},{0, 100}) Determines the size of each element in the\ngrid. As with all UDim2s, this size can be both in a percentage of the\nparent container's size and raw pixel offset. If the element being size\nhas a `Class.UIConstraint` then the size will be determined by the\nconstraint, not the grid.\n",
+      "code_samples": [],
+      "type": "UDim2",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "UIGridStyleLayout"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

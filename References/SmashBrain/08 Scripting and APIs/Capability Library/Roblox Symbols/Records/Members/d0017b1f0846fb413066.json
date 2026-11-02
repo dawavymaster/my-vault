@@ -1,0 +1,29 @@
+{
+  "symbol_id": "datatypes/FloatCurveKey/properties/FloatCurveKey.Interpolation",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/FloatCurveKey.yaml",
+  "source_sha256": "1a599859f632c49a9c5e1d42eb922e06435ccea2e23bc104496ac952588d4981",
+  "member_sha256": "2430665a973630b65a4821cd16fb8886519ba12bc0df2ecb4bb524e1054f8ed1",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "FloatCurveKey.Interpolation",
+      "type": "KeyInterpolationMode",
+      "summary": "The key interpolation mode for the segment started by this\n`Datatype.FloatCurveKey`.\n",
+      "description": "Specifies the interpolation mode used for the curve segment that begins at\nthis key and ends at the next key on the `Class.FloatCurve`. Each segment\nof the curve can use a different interpolation mode. The default value is\n`Enum.KeyInterpolationMode.Cubic`.\n\nThe available modes are:\n\n- **Constant** — the segment holds the value of this key until the next\n  key.\n- **Linear** — the segment linearly interpolates between this key's value\n  and the next key's value.\n- **Cubic** — the segment uses a cubic Hermite spline defined by this\n  key's `Datatype.FloatCurveKey.RightTangent|RightTangent` and the next\n  key's `Datatype.FloatCurveKey.LeftTangent|LeftTangent`.\n\nChanging this property to a non-cubic mode automatically clears the\n`Datatype.FloatCurveKey.RightTangent|RightTangent` of this key, because\nonly cubic segments use a right tangent.\n",
+      "default": null,
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

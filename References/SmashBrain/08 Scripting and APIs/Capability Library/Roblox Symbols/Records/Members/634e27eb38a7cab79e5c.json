@@ -1,0 +1,58 @@
+{
+  "symbol_id": "classes/StyleRule/methods/StyleRule:SetPropertyTransition",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/StyleRule.yaml",
+  "source_sha256": "d344792bdc508bb370ac1cc1aea63c47ed0886ae3871c01ccb434eb7d22b29cc",
+  "member_sha256": "9ffc04a5c500ae7d8a5be5182b334d647955b4e3310e8d752bb7f6f3cad42eaf",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "StyleRule:SetPropertyTransition",
+      "summary": "Sets or clears the transition for a single property on the `StyleRule`.\n",
+      "description": "Sets or clears the transition for a single property on the `StyleRule`.\nWhen a transition is set for a property, any change to that property's\nstyled value will be animated over time instead of applied immediately.\n\nThe `transitionParams` parameter accepts a `Datatype.TweenInfo` that\nconfigures the transition's timing. The following `Datatype.TweenInfo`\nproperties are used:\n\n- `Datatype.TweenInfo.Time|Time` &mdash; Duration of the transition in\n  seconds.\n- `Datatype.TweenInfo.EasingStyle|EasingStyle` &mdash; The easing function\n  used for interpolation.\n- `Datatype.TweenInfo.EasingDirection|EasingDirection` &mdash; The\n  direction of the easing function.\n- `Datatype.TweenInfo.DelayTime|DelayTime` &mdash; Delay in seconds before\n  the transition starts.\n\nNote that the `Datatype.TweenInfo.RepeatCount|RepeatCount` and\n`Datatype.TweenInfo.Reverses|Reverses` fields of `Datatype.TweenInfo` are\nignored, as style transitions cannot repeat or reverse automatically.\n\nTo set transitions for multiple properties at once, see\n`Class.StyleRule:SetPropertyTransitions()|SetPropertyTransitions()`.\n",
+      "code_samples": [
+        "StyleRule-SetPropertyTransition",
+        "StyleRule-SetPropertyTransition-Tokens"
+      ],
+      "parameters": [
+        {
+          "name": "property",
+          "type": "string",
+          "default": null,
+          "summary": "String name of the property to set a transition for, for example\n`\"BackgroundColor3\"` or `\"Size\"`.\n"
+        },
+        {
+          "name": "transitionParams",
+          "type": "Variant",
+          "default": null,
+          "summary": "A `Datatype.TweenInfo` or token string defining the transition timing,\nor `nil` to remove the transition for this property.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "StyleBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

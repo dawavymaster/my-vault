@@ -1,0 +1,62 @@
+{
+  "symbol_id": "classes/CollectionService/methods/CollectionService:HasTag",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/CollectionService.yaml",
+  "source_sha256": "8525cc659c47d3365a705a7924698befbc3f52488ce84185c73b601a3c5e86a3",
+  "member_sha256": "410d6f27a1e74fe92b11f3f46f5a41a5500d4da82b116607fe5fea7e4ddf9395",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "CollectionService:HasTag",
+      "summary": "Check whether an instance has a given tag.\n",
+      "description": "This method returns whether a given `Class.Instance` has a tag.\n\nBy extension, any tags returned by a call to\n`Class.CollectionService:GetTags()|GetTags()` on an instance will return\n`true` when used with this method.\n",
+      "code_samples": [
+        "Using-Tags-and-CollectionService"
+      ],
+      "parameters": [
+        {
+          "name": "instance",
+          "type": "Instance",
+          "default": null,
+          "summary": "The instance to check for the presence of a tag.\n"
+        },
+        {
+          "name": "tag",
+          "type": "string",
+          "default": null,
+          "summary": "The tag to check for.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": "Whether the instance has the tag.\n"
+        }
+      ],
+      "tags": [
+        "CustomLuaState"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

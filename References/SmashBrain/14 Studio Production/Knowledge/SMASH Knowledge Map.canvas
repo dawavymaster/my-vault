@@ -1,0 +1,36 @@
+{
+	"nodes":[
+		{"id":"intro","type":"text","x":0,"y":-1720,"width":3020,"height":300,"text":"# SMASH knowledge map\n\nOpen any card to enter its topic. Follow the labeled connections when a production question crosses disciplines. These are real vault notes; the global graph contains the full network.\n\nResearch → focused question → proposed comparison → authorized implementation → recorded result.","color":"#6fd9e1"},
+		{"id":"Evidence","type":"file","file":"14 Studio Production/Knowledge/Topics/Research evidence and experiments.md","x":0,"y":-1200,"width":820,"height":800,"color":"#93c5fd"},
+		{"id":"References","type":"file","file":"14 Studio Production/Knowledge/Topics/Reference study navigator.md","x":1100,"y":-1200,"width":820,"height":800,"color":"#e9dc79"},
+		{"id":"Characters","type":"file","file":"14 Studio Production/Knowledge/Topics/Character identity and roster research.md","x":2200,"y":-1200,"width":820,"height":800,"color":"#71dca0"},
+		{"id":"Animation","type":"file","file":"14 Studio Production/Knowledge/Topics/Animation and body mechanics.md","x":0,"y":0,"width":820,"height":800,"color":"#b995ef"},
+		{"id":"Combat","type":"file","file":"14 Studio Production/Knowledge/Topics/Arena combat and counterplay.md","x":1100,"y":0,"width":820,"height":800,"color":"#ed967d"},
+		{"id":"VFX","type":"file","file":"14 Studio Production/Knowledge/Topics/VFX and readable spectacle.md","x":2200,"y":0,"width":820,"height":800,"color":"#e8b967"},
+		{"id":"Modeling","type":"file","file":"14 Studio Production/Knowledge/Topics/Modeling and materials.md","x":0,"y":1200,"width":820,"height":800,"color":"#83c7bd"},
+		{"id":"Environments","type":"file","file":"14 Studio Production/Knowledge/Topics/Maps and environmental composition.md","x":1100,"y":1200,"width":820,"height":800,"color":"#83c7bd"},
+		{"id":"Cinematography","type":"file","file":"14 Studio Production/Knowledge/Topics/Cutscenes and cinematography.md","x":2200,"y":1200,"width":820,"height":800,"color":"#a9b8ff"},
+		{"id":"Pipeline","type":"file","file":"14 Studio Production/Knowledge/Topics/Production pipeline and constraints.md","x":0,"y":2400,"width":820,"height":800,"color":"#a6b3cb"},
+		{"id":"Performance","type":"file","file":"14 Studio Production/Knowledge/Topics/Performance and reliability.md","x":1100,"y":2400,"width":820,"height":800,"color":"#f0a0bf"},
+		{"id":"UI","type":"file","file":"14 Studio Production/Knowledge/Topics/UI and interaction design.md","x":2200,"y":2400,"width":820,"height":800,"color":"#6fd9e1"}
+	],
+	"edges":[
+		{"id":"e0","fromNode":"Evidence","fromSide":"right","toNode":"References","toSide":"left","toEnd":"arrow","label":"qualifies observations","color":"#586b80"},
+		{"id":"e1","fromNode":"References","fromSide":"right","toNode":"Characters","toSide":"left","toEnd":"arrow","label":"grounds identity","color":"#586b80"},
+		{"id":"e2","fromNode":"Evidence","fromSide":"bottom","toNode":"Animation","toSide":"top","toEnd":"arrow","label":"defines a test","color":"#586b80"},
+		{"id":"e3","fromNode":"References","fromSide":"bottom","toNode":"Combat","toSide":"top","toEnd":"arrow","label":"offers comparisons","color":"#586b80"},
+		{"id":"e4","fromNode":"Characters","fromSide":"bottom","toNode":"VFX","toSide":"top","toEnd":"arrow","label":"guides power shapes","color":"#586b80"},
+		{"id":"e5","fromNode":"Animation","fromSide":"right","toNode":"Combat","toSide":"left","toEnd":"arrow","label":"communicates commitment","color":"#586b80"},
+		{"id":"e6","fromNode":"Combat","fromSide":"right","toNode":"VFX","toSide":"left","toEnd":"arrow","label":"defines the threat","color":"#586b80"},
+		{"id":"e7","fromNode":"Animation","fromSide":"bottom","toNode":"Modeling","toSide":"top","toEnd":"arrow","label":"requires usable rig forms","color":"#586b80"},
+		{"id":"e8","fromNode":"Combat","fromSide":"bottom","toNode":"Environments","toSide":"top","toEnd":"arrow","label":"needs readable routes","color":"#586b80"},
+		{"id":"e9","fromNode":"VFX","fromSide":"bottom","toNode":"Cinematography","toSide":"top","toEnd":"arrow","label":"shares screen space","color":"#586b80"},
+		{"id":"e10","fromNode":"Modeling","fromSide":"right","toNode":"Environments","toSide":"left","toEnd":"arrow","label":"provides a coherent kit","color":"#586b80"},
+		{"id":"e11","fromNode":"Environments","fromSide":"right","toNode":"Cinematography","toSide":"left","toEnd":"arrow","label":"supports camera clearance","color":"#586b80"},
+		{"id":"e12","fromNode":"Modeling","fromSide":"bottom","toNode":"Pipeline","toSide":"top","toEnd":"arrow","label":"needs an export contract","color":"#586b80"},
+		{"id":"e13","fromNode":"Environments","fromSide":"bottom","toNode":"Performance","toSide":"top","toEnd":"arrow","label":"sets runtime load","color":"#586b80"},
+		{"id":"e14","fromNode":"Cinematography","fromSide":"bottom","toNode":"UI","toSide":"top","toEnd":"arrow","label":"must preserve text and controls","color":"#586b80"},
+		{"id":"e15","fromNode":"Pipeline","fromSide":"right","toNode":"Performance","toSide":"left","toEnd":"arrow","label":"owns cleanup and dependencies","color":"#586b80"},
+		{"id":"e16","fromNode":"Performance","fromSide":"right","toNode":"UI","toSide":"left","toEnd":"arrow","label":"preserves essential feedback","color":"#586b80"}
+	]
+}

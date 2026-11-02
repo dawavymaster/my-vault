@@ -1,0 +1,56 @@
+{
+  "symbol_id": "classes/RemoteFunction/callbacks/RemoteFunction.OnServerInvoke",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/RemoteFunction.yaml",
+  "source_sha256": "341386016df40475730cdb7255156ae53cc5d84663a6dcbe6a7abe43fed02573",
+  "member_sha256": "dc0943741012eaa50f089e041e0af28058879228cdee96ea30f9702247c0af3c",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "callbacks",
+  "source_members": [
+    {
+      "name": "RemoteFunction.OnServerInvoke",
+      "summary": "Callback for when the `Class.RemoteFunction` is invoked with\n`Class.RemoteFunction:InvokeServer()|InvokeServer()`.\n",
+      "description": "This callback is called when the `Class.RemoteFunction` is invoked with\n`Class.RemoteFunction:InvokeServer()|InvokeServer()`. When the bound\nfunction returns, the returned values are sent back to the calling client.\n\nSee [Remote Events and Callbacks](../../../scripting/events/remote.md) for\ncode samples and further details on\n`Class.RemoteFunction.OnServerInvoke|OnServerInvoke`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "player",
+          "type": "Player",
+          "default": null,
+          "summary": "The `Class.Player` associated with the client that the\n`Class.RemoteFunction:InvokeServer()|InvokeServer()` call originates\nfrom.\n"
+        },
+        {
+          "name": "arguments",
+          "type": "Tuple",
+          "default": null,
+          "summary": "The parameters sent through\n`Class.RemoteFunction:InvokeServer()|InvokeServer()`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "Values returned by the callback function.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "RemoteEvent"
+      ],
+      "writeCapabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

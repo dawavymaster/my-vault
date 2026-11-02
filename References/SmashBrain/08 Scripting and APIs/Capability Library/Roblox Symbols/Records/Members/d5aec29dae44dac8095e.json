@@ -1,0 +1,35 @@
+{
+  "symbol_id": "classes/Path2D/events/Path2D.ControlPointChanged",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Path2D.yaml",
+  "source_sha256": "b0394274e6fb7bae16d29896d4ce5d75e7a44bd101f62aa5263e0a74a1764e49",
+  "member_sha256": "035985724a0c022c8f3ba457551aa4174c5a682db44f83578753361ef73ab105",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Path2D.ControlPointChanged",
+      "summary": "Fires any time control points change.\n",
+      "description": "Fires whenever the path's control-point data is mutated. This includes\ncalls to `Class.Path2D:SetControlPoints()`,\n`Class.Path2D:InsertControlPoint()`, `Class.Path2D:UpdateControlPoint()`,\nand `Class.Path2D:RemoveControlPoint()`. Does not fire for changes to\nvisual properties such as `Class.Path2D.Color3` or\n`Class.Path2D.Thickness`.\n",
+      "code_samples": [],
+      "parameters": [],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

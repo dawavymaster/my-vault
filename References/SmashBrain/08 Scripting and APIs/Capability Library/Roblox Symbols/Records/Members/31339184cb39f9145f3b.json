@@ -1,0 +1,66 @@
+{
+  "symbol_id": "classes/GeometryService/methods/GeometryService:CalculateConstraintsToPreserve",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GeometryService.yaml",
+  "source_sha256": "716defe01b4825672cb75a0c0726184292832abee706f3ced39ccd342dcc96d6",
+  "member_sha256": "e2e7ac8a8170b7f28d3a728d115389fcddbca098dfd79bafcf8145d2e62c1370",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "GeometryService:CalculateConstraintsToPreserve",
+      "summary": "Returns a table of `Class.Constraint|Constraints` and\n`Class.Attachment|Attachments` which you may choose to preserve, along\nwith their respective parents.\n",
+      "description": "Returns a table of `Class.Constraint|Constraints` and\n`Class.Attachment|Attachments` which you may choose to preserve, along\nwith their respective parents. Iterating over this table lets you decide\nwhether to reparent recommended constraints and attachments to their\nrespective parents.\n\nFor more information and detailed examples, see\nhttps://create.roblox.com/docs/parts/solid-modeling#in-experience-solid-modeling.\n",
+      "code_samples": [
+        "GeometryService-CalculateConstraintsToPreserve"
+      ],
+      "parameters": [
+        {
+          "name": "source",
+          "type": "Instance",
+          "default": null,
+          "summary": "An original object that the solid modeling operation was performed on,\nfor example `part` in\n`Class.GeometryService:UnionAsync()|UnionAsync()`.\n"
+        },
+        {
+          "name": "destination",
+          "type": "Array",
+          "default": null,
+          "summary": "Array of resulting `Class.BasePart|BaseParts` from the solid modeling\noperation, for example the results of\n`Class.GeometryService:UnionAsync()|UnionAsync()`.\n"
+        },
+        {
+          "name": "options",
+          "type": "Dictionary",
+          "default": "nil",
+          "summary": "Options dictionary for the method:\n\n- `tolerance` — The distance tolerance, in regards to\n  `Class.Attachment` preservation, between the attachment and the\n  closest point on the original part's surface versus the closest\n  point on the resulting part's surface. If the resulting distance\n  following the solid modeling operation is greater than this value,\n  the `Class.Instance.Parent|Parent` of attachments and their\n  associated constraints will be `nil` in the returned recommendation\n  table.\n- `weldConstraintPreserve` — A `Enum.WeldConstraintPreserve` enum\n  value describing how `Class.WeldConstraint|WeldConstraints` are\n  preserved in the resulting recommendation table.\n- `dropAttachmentsWithoutConstraints` — Boolean with default of\n  `true`. If set to `false`, `Class.Attachment|Attachments` that have\n  no `Class.Constraint|Constraints` will be preserved.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "Table containing information for general case\n`Class.Constraint|Constraints`,\n`Class.NoCollisionConstraint|NoCollisionConstraints`, and\n`Class.WeldConstraint|WeldConstraints`. In cases where an\n`Class.Attachment` or `Class.Constraint` should be dropped, its\nrespective parent will be `nil`.\n\nFor general case `Class.Constraint|Constraints` such as\n`Class.HingeConstraint`:\n\n<table size=\"small\">\n<thead>\n  <tr>\n    <th>Key</th>\n    <th>Type</th>\n  </tr>\n</thead>\n<tbody>\n  <tr>\n    <td><code>Attachment</code></td>\n    <td><code>Class.Attachment</code></td>\n  </tr>\n  <tr>\n    <td><code>Constraint</code></td>\n    <td><code>Class.Constraint</code> or <code>nil</code></td>\n  </tr>\n  <tr>\n    <td><code>AttachmentParent</code></td>\n    <td><code>Class.BasePart</code> or <code>nil</code></td>\n  </tr>\n  <tr>\n    <td><code>ConstraintParent</code></td>\n    <td><code>Class.BasePart</code> or <code>nil</code></td>\n  </tr>\n</tbody>\n</table>\n\nFor `Class.WeldConstraint|WeldConstraints`:\n\n<table size=\"small\">\n<thead>\n  <tr>\n    <th>Key</th>\n    <th>Type</th>\n  </tr>\n</thead>\n<tbody>\n  <tr>\n    <td><code>WeldConstraint</code></td>\n    <td><code>Class.WeldConstraint</code></td>\n  </tr>\n  <tr>\n    <td><code>WeldConstraintParent</code></td>\n    <td><code>Class.BasePart</code> or <code>nil</code></td>\n  </tr>\n  <tr>\n    <td><code>WeldConstraintPart0</code></td>\n    <td><code>Class.BasePart</code></td>\n  </tr>\n  <tr>\n    <td><code>WeldConstraintPart1</code></td>\n    <td><code>Class.BasePart</code></td>\n  </tr>\n</tbody>\n</table>\n\nFor `Class.NoCollisionConstraint|NoCollisionConstraints`:\n\n<table size=\"small\">\n<thead>\n  <tr>\n    <th>Key</th>\n    <th>Type</th>\n  </tr>\n</thead>\n<tbody>\n  <tr>\n    <td><code>NoCollisionConstraint</code></td>\n    <td><code>Class.NoCollisionConstraint</code></td>\n  </tr>\n  <tr>\n    <td><code>NoCollisionConstraintParent</code></td>\n    <td><code>Class.BasePart</code> or <code>nil</code></td>\n  </tr>\n  <tr>\n    <td><code>NoCollisionConstraintPart0</code></td>\n    <td><code>Class.BasePart</code></td>\n  </tr>\n  <tr>\n    <td><code>NoCollisionConstraintPart1</code></td>\n    <td><code>Class.BasePart</code></td>\n  </tr>\n</tbody>\n</table>\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "CSG"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

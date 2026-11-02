@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/NetworkSettings/properties/NetworkSettings.OutboundNetworkLossPercent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/NetworkSettings.yaml",
+  "source_sha256": "41a5b876eb98a89b43d731cc23215440b0a7669bf5a89fcfde008e14e593291f",
+  "member_sha256": "0a28b5ce4755aef16448ea4ecad76fa98f5504ff5db8cce43cc98570f4c288c5",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "NetworkSettings.OutboundNetworkLossPercent",
+      "summary": "Sets the probability that packets on playtest connections from client to\nserver are dropped.\n",
+      "description": "On [playtest](/studio/testing-modes.md#playtesting) connections, this\nproperty sets a percent probability that packets sent from client to\nserver are dropped. To maintain a stable test environment, the value is\ncapped at 0.5%. See\n[network simulation](/studio/testing-modes.md#network-simulation) for\nadditional details.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "PluginSecurity",
+        "write": "PluginSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Network"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

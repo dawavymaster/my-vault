@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/ScriptDebuggerService/methods/ScriptDebuggerService:GetStackTrace",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ScriptDebuggerService.yaml",
+  "source_sha256": "e5f331e7e5ff5311f43326b6220346a312bad423c96d8e0345c708fc823d73d5",
+  "member_sha256": "a6e69e01c66dbcecde687a4df0abad34865b01663efdf566f4ab687e5a283094",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ScriptDebuggerService:GetStackTrace",
+      "summary": "Returns the call stack for a paused thread.\n",
+      "description": "Returns the call stack for a paused thread, ordered innermost (current\nexecution point) to outermost. Use `startFrame` (1‑based) for paginated\nretrieval of large stacks.\n\nErrors if `threadId` or `startFrame` is invalid.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "threadId",
+          "type": "int",
+          "default": null,
+          "summary": "The thread identifier from a script debug thread `Id` field (see\n`Class.ScriptDebuggerService:GetThreads()|GetThreads()`).\n"
+        },
+        {
+          "name": "startFrame",
+          "type": "int?",
+          "default": "nil",
+          "summary": "Optional 1-based frame index for paginated retrieval.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "DebugStackTraceResult",
+          "summary": "Dictionary containing the frames ordered innermost (current) to\noutermost. Contains the following key-value pairs:\n\n- `Frames` — Array of debug stack frame dictionaries. Each dictionary\n  item contains the following key-value pairs:\n  - `Id` — Numerical frame identifier; use with\n    `Class.ScriptDebuggerService:GetRootVariables()|GetRootVariables()`\n    and `Class.ScriptDebuggerService:Evaluate()|Evaluate()`.\n  - `Name` — Human-readable name of the function at this frame.\n  - `ScriptPath` — Full instance path of the script, for example\n    `\"ServerScriptService.MainScript\"`.\n  - `Line` — 1-based line number where execution is paused at this\n    frame.\n- `TotalFrames` — Total frame count, provided when paginating.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

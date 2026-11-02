@@ -1,0 +1,56 @@
+{
+  "symbol_id": "classes/GuiService/methods/GuiService:InspectPlayerFromUserId",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GuiService.yaml",
+  "source_sha256": "581011d8695bc9b8bc85908f82313432abd58504462bbe128b41b7efac77269e",
+  "member_sha256": "8ec1b718856d3cfec0b41336c8a4a24878217a8deb7ea2fd6784f1f412f138b7",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "GuiService:InspectPlayerFromUserId",
+      "summary": "Allows the avatar inspection menu to appear showing the user that has the\ngiven `Class.Player.UserId|UserId`.\n",
+      "description": "This method allows the\n[Avatar Inspect Menu](../../../players/avatar-inspect-menu.md) to appear\nshowing the user that has the given `Class.Player.UserId|UserId`. This is\nespecially useful when you want to inspect players who aren't in the\ncurrent experience.\n\nSee also\n`Class.GuiService:InspectPlayerFromHumanoidDescription()|InspectPlayerFromHumanoidDescription()`\nwhich allows you to bring up the avatar inspection menu showing the assets\nlisted in a `Class.HumanoidDescription` object.\n",
+      "code_samples": [
+        "opening-the-inspect-menu-for-a-userid"
+      ],
+      "parameters": [
+        {
+          "name": "userId",
+          "type": "User",
+          "default": null,
+          "summary": "The `Class.Player.UserId|UserId` of the player to inspect.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "UI",
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

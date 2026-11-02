@@ -1,0 +1,52 @@
+{
+  "symbol_id": "classes/AssetService/methods/AssetService:CreateEditableImage",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AssetService.yaml",
+  "source_sha256": "44605093ec1bbabbb7eecf9ffe139040bf3e4a77011fd78fe989f16e2b93c2c1",
+  "member_sha256": "82d38ac286903eef9b39e54f7aaa1941255418e0ccd31985609e93c4602f9308",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AssetService:CreateEditableImage",
+      "summary": "Creates a new `Class.EditableImage`.\n",
+      "description": "Creates a new `Class.EditableImage`. By default, the resolution is set at\n512&times;512, but you can specify a different size using the method's\noption table.\n\nIf the device‑specific editable memory budget is exhausted, creation fails\nand this method returns `nil`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "editableImageOptions",
+          "type": "Dictionary?",
+          "default": null,
+          "summary": "Options table containing controls for the method:\n\n- `Size` – A `Datatype.Vector2` that specifies the image's desired\n  width and height.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "EditableImage",
+          "summary": "The new `Class.EditableImage`, or `nil` if the device-specific\neditable memory budget is exhausted.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

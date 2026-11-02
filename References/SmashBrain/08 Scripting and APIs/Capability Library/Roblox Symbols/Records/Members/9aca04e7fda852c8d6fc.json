@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/ChatWindowConfiguration/properties/ChatWindowConfiguration.BackgroundColor3",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ChatWindowConfiguration.yaml",
+  "source_sha256": "24cc272ba7e6957b324aa8dca45986061c36b3f247b5becfb85147157548f153",
+  "member_sha256": "86d645f67b4da2ed49c6c28f0aecb9df587d474e0ff3c3e7401768132d0230da",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ChatWindowConfiguration.BackgroundColor3",
+      "summary": "Background color of the default chat window.\n",
+      "description": "Background color of the default chat window. If the background color is\nnot overridden, this value will respect the user's\n`Class.GuiService.PreferredTransparency` by making the menu more gray as\nthe transparency of the menu decreases. Default value is\n`Datatype.Color3|Color3.new(25, 27, 29)`.\n",
+      "code_samples": [],
+      "type": "Color3",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "TextChatConfigurations"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

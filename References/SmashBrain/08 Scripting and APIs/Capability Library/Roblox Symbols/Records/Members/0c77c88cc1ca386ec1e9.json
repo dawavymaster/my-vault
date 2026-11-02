@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/Player/events/Player.Chatted",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "d053bace8c8c813e57a6fc8d69c7fbb0c5023208cb4e55d98c3cc9420da96a69",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Player.Chatted",
+      "summary": "Fires when a player chats in experience using Roblox's provided chat bar.\n",
+      "description": "This event fires when a `Class.Player` types a message and presses\n<kbd>Enter</kbd> in Roblox's provided chat bar. This is done using some\nLuau bindings by the default chat script. You can prevent players from\nchatting by using `Class.StarterGui:SetCoreGuiEnabled()` and setting\n`Enum.CoreGuiType.Chat` to `false`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "message",
+          "type": "string",
+          "default": null,
+          "summary": "The content of the message the player typed in chat.\n"
+        },
+        {
+          "name": "recipient",
+          "type": "Player",
+          "default": null,
+          "summary": "**Deprecated.** For whisper messages, this was the Player who was the\nintended target of the chat message.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Chat",
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/TextChatCommand/properties/TextChatCommand.PrimaryAlias",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextChatCommand.yaml",
+  "source_sha256": "16b0785aaa36d5f1b7443a5cdcc6e07792d65bdc334846c9d71ce9d49cdbb137",
+  "member_sha256": "c21afe583d92f9e2145180d19506bc326e7a21ec1fece9feccb9dc6baec1a209",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextChatCommand.PrimaryAlias",
+      "summary": "A primary alias used to trigger the `Class.TextChatCommand`.\n",
+      "description": "A primary alias used to trigger the `Class.TextChatCommand`.\n\nIf a user sends a message with `Class.TextChannel:SendAsync()` that\nmatches the `Class.TextChatCommand.PrimaryAlias|PrimaryAlias`, the message\nis not sent and instead `Class.TextChatCommand.Triggered` is fired.\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

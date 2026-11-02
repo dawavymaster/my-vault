@@ -1,0 +1,56 @@
+{
+  "symbol_id": "classes/Chat/methods/Chat:SetBubbleChatSettings",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Chat.yaml",
+  "source_sha256": "70b615fb1893329c848d77a859dd7c597e713ec9df67fc335f9fd28c81ef72b9",
+  "member_sha256": "cc0bdd5bc2dadfb1b31b79a506566cb55a0d71b022c85fbe48562f69f6626140",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Chat:SetBubbleChatSettings",
+      "summary": "Customizes various settings of the in-game bubble chat.\n",
+      "description": "This function customizes various settings of the in-game bubble chat.\n\nBefore using this, make sure that bubble chat is enabled by setting\n`Class.Chat.BubbleChatEnabled` to true.\n\nThe settings argument is a table where the keys are the names of the\nsettings you want to edit and the values are what you want to change these\nsettings to. Note that you don't have to include all of them in the\nsettings argument, omitting some will result in them keeping their default\nvalue.\n\nThis function is client-side only, attempting to call it on the server\nwill trigger an error.\n",
+      "code_samples": [
+        "customize-visual-aspects",
+        "restore-default-settings"
+      ],
+      "parameters": [
+        {
+          "name": "settings",
+          "type": "Variant",
+          "default": null,
+          "summary": "A settings table.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "This class is deprecated. Use `Class.TextChatService` instead.\n",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

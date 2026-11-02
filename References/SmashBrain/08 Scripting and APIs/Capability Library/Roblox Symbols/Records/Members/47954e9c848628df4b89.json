@@ -1,0 +1,29 @@
+{
+  "symbol_id": "datatypes/RaycastParams/properties/RaycastParams.IncludeInstances",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/RaycastParams.yaml",
+  "source_sha256": "a4a683b8851e167877972d29ffcc1a662d0175ed2bad3edbc87efd82261a18a0",
+  "member_sha256": "319aeaf916ba94350e83e3915e72ae058cbe4c5f5aa485974cb085de344e7f18",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "RaycastParams.IncludeInstances",
+      "type": "{Instance}?",
+      "summary": "An optional array of instances whose descendants will be included in the\nquery.\n",
+      "description": "An optional array of instances whose descendants will be included in the\nquery. This property can be used simultaneously with\n`Datatype.RaycastParams.ExcludeInstances|ExcludeInstances` to allow for\nmixed filtering. If an instance matches both an exclude and include\nfilter, exclusions take priority over inclusions.\n\nSetting `IncludeInstances` to `nil` versus an empty array (`{}`) has\nopposite effects. `IncludeInstances = nil` is the most permissive filter\n(includes everything), whereas `IncludeInstances = {}` is the most\nrestrictive filter (includes nothing).\n",
+      "default": null,
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

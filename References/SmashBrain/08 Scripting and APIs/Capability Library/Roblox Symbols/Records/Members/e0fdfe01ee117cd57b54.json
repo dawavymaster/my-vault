@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/ScriptDebuggerService/methods/ScriptDebuggerService:GetVariables",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ScriptDebuggerService.yaml",
+  "source_sha256": "e5f331e7e5ff5311f43326b6220346a312bad423c96d8e0345c708fc823d73d5",
+  "member_sha256": "a8c32d5403e80542856c0c7fc53b78f415e3c6cfac341fda51036f2cf812db74",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ScriptDebuggerService:GetVariables",
+      "summary": "Drills into structured variables (tables, `Class.Instance|Instances`).\n",
+      "description": "Drills into structured variables such as tables and\n`Class.Instance|Instances`. Pass a `VariablesReference` obtained from a\nscript variable returned by\n`Class.ScriptDebuggerService:GetRootVariables()|GetRootVariables()` or a\nprevious call to this method.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "variablesReference",
+          "type": "int",
+          "default": null,
+          "summary": "A reference from a previous script variable's `VariablesReference`\nfield (see\n`Class.ScriptDebuggerService:GetRootVariables()|GetRootVariables()`).\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "List<ScriptVariable>",
+          "summary": "An array of script variable dictionaries representing the children in\nthe same format as variable dictionaries from\n`Class.ScriptDebuggerService:GetRootVariables()|GetRootVariables()`.\nReturns empty if the `Class.DataModel` is not stopped at a breakpoint\nor exception, or when stopped via\n`Class.ScriptDebuggerService:Pause()|Pause()`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

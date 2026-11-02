@@ -1,0 +1,52 @@
+{
+  "symbol_id": "classes/Player/methods/Player:IsInGroupAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "e36ae86ea5db80254440c8a5ef4c150bc4a0e83a2e229ef6f3b50d4a452110b6",
+  "source_ordinals": [
+    21
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Player:IsInGroupAsync",
+      "summary": "Checks whether a player is a member of a group with the given ID.\n",
+      "description": "This method sends a request to Roblox asking whether a player is a member\nof a group, given the ID of that group.\n\nThis call may not yield the most up-to-date information. If a player\nleaves a group while they are in the experience, `IsInGroupAsync()` will\nstill think they're in that group until they leave. However, this does not\nhappen when used with a `Class.LocalScript` because the method caches\nresults, so multiple calls of `IsInGroupAsync()` on the same player with\nthe same group ID will yield the same result as when the method was first\ncalled with the given group ID. The caching behavior is on a per-peer\nbasis: a server does not share the same cache as a client.\n\nWhen a player joins a group in-experience due to a call to\n`Class.GroupService:PromptJoinAsync()`, any cached value for that player\nwill be cleared on the client where the prompt was shown.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "groupId",
+          "type": "int64",
+          "default": null,
+          "summary": "The group ID of the specified group.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": "A boolean indicating whether the player is in the specified group.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Players",
+        "Groups"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

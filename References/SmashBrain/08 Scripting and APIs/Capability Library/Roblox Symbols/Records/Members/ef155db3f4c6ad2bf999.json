@@ -1,0 +1,43 @@
+{
+  "symbol_id": "classes/VideoFrame/events/VideoFrame.DidLoop",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VideoFrame.yaml",
+  "source_sha256": "0a1984d9b1148bddea21705f52789d59eeadbc381d9bb29b2f1b4486bd751c67",
+  "member_sha256": "338d6d6ecaf4f8628533f80ca90f2d68204250f1be7eb4b542ad5851ee08bb6e",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "VideoFrame.DidLoop",
+      "summary": "Fires whenever the `Class.VideoFrame.Video` loops.\n",
+      "description": "An event that fires whenever the `Class.VideoFrame.Video` loops. Returns\nthe content ID of the video.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "video",
+          "type": "string",
+          "default": null,
+          "summary": "The content ID of the video that looped.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Audio",
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

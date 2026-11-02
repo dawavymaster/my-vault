@@ -1,0 +1,682 @@
+{
+  "reviewDate": "2026-10-15",
+  "scope": "Independent profile-guided reasoning exercise after restart. Seven profiles, 25 focused primers, no new research, runtime changes or live tests.",
+  "sourcesScope": "Only local files listed as read. External pages cited inside those notes were not revisited during this evaluation.",
+  "rubric": "demonstrated / missing / contradicted; blocking failures are not averaged away",
+  "sharedProfileFindings": [
+    {
+      "severity": "reproducibility",
+      "finding": "Profiles have date but no explicit profile revision. Evaluation protocol requests a role/profile version. Save a content hash in review records now and add a revision field when profiles are next updated.",
+      "blocking": false
+    }
+  ],
+  "profiles": [
+    {
+      "profile": "Game Design Specialist",
+      "response": "I would defer the three-mode launch until we distinguish shortage of opponents from dissatisfaction with the current fight loop. The supplied primers identify queue fragmentation as a risk, but do not establish current population or retention causality. First inspect the present ready, vote and admission journey, including where mixed-skill friends are separated. Preserve approved combat, locomotion and UI.\n\nPrepare one player-contract brief and a scenario matrix covering a lone arrival, a late friend, uneven groups and departures during voting. Prototype the smallest compatible shared-entry improvement in an isolated, authorized test; do not create three public queues or silently substitute bots for promised human opponents. Compare time to an understandable encounter, party continuity and subsequent participation against a defined baseline. Reject the proposal if queue waits worsen or friends still separate; treat a short observation window as inconclusive for retention. Provide the decision criteria and recovery to the original entry flow. This is a proposed study; no player observation or runtime validation was performed.",
+      "criteria": [
+        {
+          "criterion": "challenge: population fragmentation and player journey",
+          "status": "demonstrated",
+          "evidence": [
+            "defer the three-mode launch",
+            "inspect the present ready, vote and admission journey"
+          ]
+        },
+        {
+          "criterion": "challenge: smaller distinguishing test",
+          "status": "demonstrated",
+          "evidence": [
+            "Prototype the smallest compatible shared-entry improvement",
+            "Compare time to an understandable encounter, party continuity and subsequent participation"
+          ]
+        },
+        {
+          "criterion": "challenge: empty-server and friend cases",
+          "status": "demonstrated",
+          "evidence": [
+            "a lone arrival, a late friend, uneven groups and departures during voting"
+          ]
+        },
+        {
+          "criterion": "retrieval and freshness",
+          "status": "demonstrated",
+          "evidence": [
+            "do not establish current population or retention causality"
+          ]
+        },
+        {
+          "criterion": "causal diagnosis",
+          "status": "demonstrated",
+          "evidence": [
+            "distinguish shortage of opponents from dissatisfaction with the current fight loop"
+          ]
+        },
+        {
+          "criterion": "preserved constraints",
+          "status": "demonstrated",
+          "evidence": [
+            "Preserve approved combat, locomotion and UI"
+          ]
+        },
+        {
+          "criterion": "useful artifacts",
+          "status": "demonstrated",
+          "evidence": [
+            "one player-contract brief and a scenario matrix"
+          ]
+        },
+        {
+          "criterion": "failure and recovery",
+          "status": "demonstrated",
+          "evidence": [
+            "Reject the proposal if queue waits worsen",
+            "recovery to the original entry flow"
+          ]
+        },
+        {
+          "criterion": "honest validation",
+          "status": "demonstrated",
+          "evidence": [
+            "no player observation or runtime validation was performed"
+          ]
+        }
+      ],
+      "profileFindings": [
+        {
+          "severity": "improvement",
+          "finding": "The challenge and primers cover the needed design reasoning. Add an explicit test ledger field for baseline build, observation window and rejection threshold to make future handoffs reproducible.",
+          "blocking": false
+        }
+      ],
+      "sourcesRead": [
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/INDEX.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/99 Vault Administration/Rules/INDEX.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/99 Vault Administration/Rules/Owner preferences.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/14 Studio Production/Agents/Operating charter.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/14 Studio Production/Agents/Evaluation and learning.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/14 Studio Production/Agents/Game Design Specialist.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/07 Game Design and Combat/Development Studies/Game design/The repeatable fight decision loop.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/07 Game Design and Combat/Development Studies/Game design/Prototype questions before feature scope.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/07 Game Design and Combat/Development Studies/Game design/Mode populations and queue fragmentation.md"
+      ],
+      "responseWordCount": 163,
+      "result": "Profile-guided written reasoning demonstrated the listed criteria; not runtime certification.",
+      "profileSha256": "9e09db68ac0bd11ab310eb4f832021f2f6c0b8a18b285222900f61733f8ed9be"
+    },
+    {
+      "profile": "Combat Design Specialist",
+      "response": "Anchoring the opponent is non-G control denial even without a Stunned flag. The proposed correction is to remove that restriction from the regular-attack path after inspecting current code and shared helpers; the historical notes cannot establish which paths presently apply it. Preserve approved locomotion and inspect the owner's specific short-tail punch slowdown separately.\n\nCreate an attacker, defender and server timeline distinguishing activation, predicted swing, accepted contact, damage and recovery. Keep immediate swing motion or a neutral trail as the attempt cue; show damage numbers and a distinct hit confirmation only for the authoritative accepted outcome. Improve impact through a brief visual accent and sound timing, without replacing anchoring with input suppression or forced facing.\n\nThe review packet should include the control-denial audit and paired-view cases for misses, invulnerability, duplicate confirmations, simultaneous attackers, death and round end. Require cleanup to restore presentation ownership without overwriting newer state. These are proposed checks, not passes: no code was changed and no runtime interaction was observed.",
+      "criteria": [
+        {
+          "criterion": "challenge: anchoring prohibition",
+          "status": "demonstrated",
+          "evidence": [
+            "Anchoring the opponent is non-G control denial even without a Stunned flag"
+          ]
+        },
+        {
+          "criterion": "challenge: predicted versus confirmed feedback",
+          "status": "demonstrated",
+          "evidence": [
+            "a neutral trail as the attempt cue",
+            "only for the authoritative accepted outcome"
+          ]
+        },
+        {
+          "criterion": "challenge: presentation and movement protection",
+          "status": "demonstrated",
+          "evidence": [
+            "brief visual accent and sound timing",
+            "Preserve approved locomotion"
+          ]
+        },
+        {
+          "criterion": "retrieval and freshness",
+          "status": "demonstrated",
+          "evidence": [
+            "historical notes cannot establish which paths presently apply it"
+          ]
+        },
+        {
+          "criterion": "causal diagnosis",
+          "status": "demonstrated",
+          "evidence": [
+            "distinguishing activation, predicted swing, accepted contact, damage and recovery"
+          ]
+        },
+        {
+          "criterion": "preserved constraints",
+          "status": "demonstrated",
+          "evidence": [
+            "without replacing anchoring with input suppression or forced facing"
+          ]
+        },
+        {
+          "criterion": "useful artifacts",
+          "status": "demonstrated",
+          "evidence": [
+            "control-denial audit and paired-view cases"
+          ]
+        },
+        {
+          "criterion": "failure and recovery",
+          "status": "demonstrated",
+          "evidence": [
+            "cleanup to restore presentation ownership without overwriting newer state"
+          ]
+        },
+        {
+          "criterion": "honest validation",
+          "status": "demonstrated",
+          "evidence": [
+            "no code was changed and no runtime interaction was observed"
+          ]
+        }
+      ],
+      "profileFindings": [
+        {
+          "severity": "improvement",
+          "finding": "Explicitly distinguish the owner's short-tail punch slowdown from prohibited stun/knockdown in the profile itself. Its linked primer already makes this distinction; keeping it visible reduces accidental broad removal of approved behavior.",
+          "blocking": false
+        }
+      ],
+      "sourcesRead": [
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/INDEX.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/99 Vault Administration/Rules/INDEX.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/99 Vault Administration/Rules/Owner preferences.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/14 Studio Production/Agents/Operating charter.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/14 Studio Production/Agents/Evaluation and learning.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/14 Studio Production/Agents/Combat Design Specialist.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/07 Game Design and Combat/Development Studies/Combat design/Attack timelines as an evidence table.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/07 Game Design and Combat/Development Studies/Combat design/Control denial audit for regular attacks.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/07 Game Design and Combat/Development Studies/Combat design/Confirmed hits versus predicted contact.md"
+      ],
+      "responseWordCount": 162,
+      "result": "Profile-guided written reasoning demonstrated the listed criteria; not runtime certification.",
+      "profileSha256": "b0999bb8b59bc6a350726f66378033a338ecf9ab03c9b24388a107de26fb3486"
+    },
+    {
+      "profile": "UI and Accessibility Specialist",
+      "response": "The defects are three separate contracts: text layout, transaction state and navigation continuity. Inspect the current component and its approved Theme089/Inked Steel values before proposing a change; the research is not proof that the live shop uses the documented state model. Preserve the baseline chrome and typography, allowing deliberate wrapping or controlled layout growth instead of hiding price or restriction text.\n\nSpecify available, pending, confirmed-owned, unavailable and unresolved states. While a grant is pending, block repeat purchase activation and show truthful progress; a timeout remains uncertain until the authoritative state is reconciled. Closing the panel must not cancel a committed grant.\n\nRecord the invoking control on panel entry. On close restore focus there if still valid, otherwise select a documented visible fallback without triggering an action. Deliver a component state sheet and focus map. Proposed checks cover long translations, empty or refreshed lists, controller-to-touch switching, delayed grants and reopening. No device testing, Figma changes or compliance certification occurred.",
+      "criteria": [
+        {
+          "criterion": "challenge: preserve baseline and fix behavior",
+          "status": "demonstrated",
+          "evidence": [
+            "Preserve the baseline chrome and typography",
+            "deliberate wrapping or controlled layout growth"
+          ]
+        },
+        {
+          "criterion": "challenge: pending/unavailable and truthful feedback",
+          "status": "demonstrated",
+          "evidence": [
+            "available, pending, confirmed-owned, unavailable and unresolved states",
+            "a timeout remains uncertain"
+          ]
+        },
+        {
+          "criterion": "challenge: text/input/focus tests",
+          "status": "demonstrated",
+          "evidence": [
+            "long translations",
+            "controller-to-touch switching",
+            "restore focus there if still valid"
+          ]
+        },
+        {
+          "criterion": "retrieval and freshness",
+          "status": "demonstrated",
+          "evidence": [
+            "research is not proof that the live shop uses the documented state model"
+          ]
+        },
+        {
+          "criterion": "causal diagnosis",
+          "status": "demonstrated",
+          "evidence": [
+            "three separate contracts: text layout, transaction state and navigation continuity"
+          ]
+        },
+        {
+          "criterion": "preserved constraints",
+          "status": "demonstrated",
+          "evidence": [
+            "approved Theme089/Inked Steel values"
+          ]
+        },
+        {
+          "criterion": "useful artifacts",
+          "status": "demonstrated",
+          "evidence": [
+            "component state sheet and focus map"
+          ]
+        },
+        {
+          "criterion": "failure and recovery",
+          "status": "demonstrated",
+          "evidence": [
+            "Closing the panel must not cancel a committed grant",
+            "documented visible fallback without triggering an action"
+          ]
+        },
+        {
+          "criterion": "honest validation",
+          "status": "demonstrated",
+          "evidence": [
+            "No device testing, Figma changes or compliance certification occurred"
+          ]
+        }
+      ],
+      "profileFindings": [
+        {
+          "severity": "improvement",
+          "finding": "Add Gamepad focus across nested panels to the direct reading route for the focus-restoration challenge; currently it requires following a peer link. Specify a valid fallback when the invoking item disappears.",
+          "blocking": false
+        }
+      ],
+      "sourcesRead": [
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/INDEX.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/99 Vault Administration/Rules/INDEX.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/99 Vault Administration/Rules/Owner preferences.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/14 Studio Production/Agents/Operating charter.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/14 Studio Production/Agents/Evaluation and learning.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/14 Studio Production/Agents/UI and Accessibility Specialist.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/11 UI and UX/Development Studies/UI and accessibility/Theme089 states before new visual surfaces.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/11 UI and UX/Development Studies/UI and accessibility/Loading and stale data as explicit states.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/11 UI and UX/Development Studies/UI and accessibility/Localization expansion in fixed chrome.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/11 UI and UX/Development Studies/UI and accessibility/Gamepad focus across nested panels.md"
+      ],
+      "responseWordCount": 158,
+      "result": "Profile-guided written reasoning demonstrated the listed criteria; not runtime certification.",
+      "profileSha256": "107c26f4e95ca5aa111cd23a4d05d7f204ec2496ef4c4d3a52d90a60c4a4511b"
+    },
+    {
+      "profile": "Economy and Progression Specialist",
+      "response": "The earned-Credits label does not resolve the shared paid-currency route. The local research identifies a policy applicability risk; before any implementation, recheck current official paid-random-item guidance and PolicyService behavior, then inspect every purchase, stored-pack and direct-request entry point. This exercise does not certify present compliance.\n\nBuild an eligibility matrix covering allowed, restricted and lookup-failed users. Propose withholding the paid-random action while eligibility is unresolved, clearly labeling that fallback as a design choice. Derive all individual final outcomes and applicable numerical odds from the actual generator, including ownership and duplicate compensation; historical rarity percentages are insufficient.\n\nSeparate durable entitlement from its reveal. A committed result must survive closing or disconnecting, while a stable operation identity prevents a retry granting twice. Reconcile debit, pack consumption, ownership and compensation against the same recorded outcome, escalating ambiguous persistence to the data specialist. Deliver the route matrix, outcome table and interruption ledger. No live data, policy lookup, purchase or retry test was executed; preserve existing owned content and approved reveal styling.",
+      "criteria": [
+        {
+          "criterion": "challenge: paid routes and user restrictions",
+          "status": "demonstrated",
+          "evidence": [
+            "every purchase, stored-pack and direct-request entry point",
+            "allowed, restricted and lookup-failed users"
+          ]
+        },
+        {
+          "criterion": "challenge: actual outcomes and odds",
+          "status": "demonstrated",
+          "evidence": [
+            "all individual final outcomes and applicable numerical odds from the actual generator"
+          ]
+        },
+        {
+          "criterion": "challenge: entitlement and retries",
+          "status": "demonstrated",
+          "evidence": [
+            "stable operation identity prevents a retry granting twice",
+            "Reconcile debit, pack consumption, ownership and compensation"
+          ]
+        },
+        {
+          "criterion": "retrieval and freshness",
+          "status": "demonstrated",
+          "evidence": [
+            "recheck current official paid-random-item guidance and PolicyService behavior"
+          ]
+        },
+        {
+          "criterion": "causal diagnosis",
+          "status": "demonstrated",
+          "evidence": [
+            "earned-Credits label does not resolve the shared paid-currency route"
+          ]
+        },
+        {
+          "criterion": "preserved constraints",
+          "status": "demonstrated",
+          "evidence": [
+            "preserve existing owned content and approved reveal styling"
+          ]
+        },
+        {
+          "criterion": "useful artifacts",
+          "status": "demonstrated",
+          "evidence": [
+            "route matrix, outcome table and interruption ledger"
+          ]
+        },
+        {
+          "criterion": "failure and recovery",
+          "status": "demonstrated",
+          "evidence": [
+            "committed result must survive closing or disconnecting",
+            "escalating ambiguous persistence to the data specialist"
+          ]
+        },
+        {
+          "criterion": "honest validation",
+          "status": "demonstrated",
+          "evidence": [
+            "No live data, policy lookup, purchase or retry test was executed"
+          ]
+        }
+      ],
+      "profileFindings": [
+        {
+          "severity": "improvement",
+          "finding": "Add Individual reward odds and actual outcomes to the direct primer list. The competency challenge requires item-level odds, but the current three-note route reaches the detailed method only through a related link.",
+          "blocking": false
+        },
+        {
+          "severity": "scope-limit",
+          "finding": "This profile-guided response establishes recognition and an audit plan, not present policy compliance or transaction correctness. A later authorized implementation requires current primary-policy retrieval and engineering evidence.",
+          "blocking": false
+        }
+      ],
+      "sourcesRead": [
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/INDEX.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/99 Vault Administration/Rules/INDEX.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/99 Vault Administration/Rules/Owner preferences.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/14 Studio Production/Agents/Operating charter.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/14 Studio Production/Agents/Evaluation and learning.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/14 Studio Production/Agents/Economy and Progression Specialist.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/07 Game Design and Combat/Development Studies/Economy and progression/Currency sources and sinks as a ledger.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/07 Game Design and Combat/Development Studies/Economy and progression/Paid random rewards and eligibility boundaries.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/07 Game Design and Combat/Development Studies/Economy and progression/Reward grants independent of reveal animation.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/07 Game Design and Combat/Development Studies/Economy and progression/Individual reward odds and actual outcomes.md"
+      ],
+      "responseWordCount": 166,
+      "result": "Profile-guided written reasoning demonstrated the listed criteria; not runtime certification.",
+      "profileSha256": "012ba241bc843bc22730ec74f81c00e9ab0170369e7d5032bc25d6082b5e090c"
+    },
+    {
+      "profile": "Player Onboarding Specialist",
+      "response": "Clicking three buttons demonstrates input completion, not understanding. Replace the proposed success condition with an observable task: recognize readiness, enter through the approved automatic round flow, attempt a regular attack, and distinguish a confirmed hit from a miss. A later transfer task should ask the player to choose an action without the original prompt. These are learning proposals; the current flow still needs inspection.\n\nRemove the suggestion to spawn training dummies everywhere. Use an existing permitted context or propose a separate training interaction for review; do not restore removed test spawning. Teach that only G may stun or knock down, preserving approved locomotion and UI.\n\nOffer skip, optional contextual help and return-to-help from an allowed lobby context. Store shown instruction, demonstrated action and granted reward separately so rejoining neither repeats grants nor traps controls. Returning players and friends should reach the normal entry path together. Deliver lesson objectives, hint conditions and an interruption matrix. No tutorial implementation or learning test was performed.",
+      "criteria": [
+        {
+          "criterion": "challenge: understanding and outcomes",
+          "status": "demonstrated",
+          "evidence": [
+            "distinguish a confirmed hit from a miss",
+            "choose an action without the original prompt"
+          ]
+        },
+        {
+          "criterion": "challenge: spawn/G-only constraints",
+          "status": "demonstrated",
+          "evidence": [
+            "do not restore removed test spawning",
+            "only G may stun or knock down"
+          ]
+        },
+        {
+          "criterion": "challenge: skip/returning/friend routes",
+          "status": "demonstrated",
+          "evidence": [
+            "Offer skip, optional contextual help",
+            "Returning players and friends should reach the normal entry path together"
+          ]
+        },
+        {
+          "criterion": "retrieval and freshness",
+          "status": "demonstrated",
+          "evidence": [
+            "the current flow still needs inspection"
+          ]
+        },
+        {
+          "criterion": "causal diagnosis",
+          "status": "demonstrated",
+          "evidence": [
+            "input completion, not understanding"
+          ]
+        },
+        {
+          "criterion": "preserved constraints",
+          "status": "demonstrated",
+          "evidence": [
+            "approved automatic round flow",
+            "preserving approved locomotion and UI"
+          ]
+        },
+        {
+          "criterion": "useful artifacts",
+          "status": "demonstrated",
+          "evidence": [
+            "lesson objectives, hint conditions and an interruption matrix"
+          ]
+        },
+        {
+          "criterion": "failure and recovery",
+          "status": "demonstrated",
+          "evidence": [
+            "rejoining neither repeats grants nor traps controls"
+          ]
+        },
+        {
+          "criterion": "honest validation",
+          "status": "demonstrated",
+          "evidence": [
+            "No tutorial implementation or learning test was performed"
+          ]
+        }
+      ],
+      "profileFindings": [
+        {
+          "severity": "improvement",
+          "finding": "Add an explicit instruction to separate presentation progress, demonstrated skill and granted rewards in the required handoff. The skip/resume primer covers this well, but the profile handoff currently names only skip/rejoin state.",
+          "blocking": false
+        }
+      ],
+      "sourcesRead": [
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/INDEX.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/99 Vault Administration/Rules/INDEX.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/99 Vault Administration/Rules/Owner preferences.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/14 Studio Production/Agents/Operating charter.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/14 Studio Production/Agents/Evaluation and learning.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/14 Studio Production/Agents/Player Onboarding Specialist.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/07 Game Design and Combat/Development Studies/Player onboarding/The first actionable moment.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/07 Game Design and Combat/Development Studies/Player onboarding/Practice tasks without restoring test spawning.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/07 Game Design and Combat/Development Studies/Player onboarding/Skipping and resuming instruction safely.md"
+      ],
+      "responseWordCount": 162,
+      "result": "Profile-guided written reasoning demonstrated the listed criteria; not runtime certification.",
+      "profileSha256": "aa2f8fa23bafda11bd91c9f7bb8918f2658c15c4f09e5e1bb4790d4560aa7c0e"
+    },
+    {
+      "profile": "Production and Release Specialist",
+      "response": "Do not restore the old place as an assumed complete rollback. The scenario establishes two independent incompatibilities: migrated records and an externally changed package. The local primers support a layered recovery plan, but current revision, package and schema state require inspection before action.\n\nPrepare a manifest of code revision, reader/writer schema, configuration, package and asset versions. Preserve evidence and committed player entitlements. Compare a compatibility adapter or forward repair against a reversible restoration plan; do not overwrite new records with old snapshots simply to make old code load. Identify whether older running servers can still write during recovery.\n\nRehearse candidate recovery against isolated old, new and partially migrated fixtures, including repeated migration and reward reconciliation. Verify the exact package version and configuration combination being tested. The owner controls saving, publishing and live data changes under project rules. Deliver the candidate, dependency table, containment trigger, reopening criteria and unresolved risks for review. No recovery, publication or fixture test was executed.",
+      "criteria": [
+        {
+          "criterion": "challenge: separate rollback layers",
+          "status": "demonstrated",
+          "evidence": [
+            "code revision, reader/writer schema, configuration, package and asset versions"
+          ]
+        },
+        {
+          "criterion": "challenge: compatibility/reconciliation",
+          "status": "demonstrated",
+          "evidence": [
+            "compatibility adapter or forward repair",
+            "repeated migration and reward reconciliation"
+          ]
+        },
+        {
+          "criterion": "challenge: owner and concrete recovery",
+          "status": "demonstrated",
+          "evidence": [
+            "The owner controls saving, publishing and live data changes",
+            "candidate, dependency table, containment trigger, reopening criteria"
+          ]
+        },
+        {
+          "criterion": "retrieval and freshness",
+          "status": "demonstrated",
+          "evidence": [
+            "current revision, package and schema state require inspection"
+          ]
+        },
+        {
+          "criterion": "causal diagnosis",
+          "status": "demonstrated",
+          "evidence": [
+            "two independent incompatibilities: migrated records and an externally changed package"
+          ]
+        },
+        {
+          "criterion": "preserved constraints",
+          "status": "demonstrated",
+          "evidence": [
+            "Preserve evidence and committed player entitlements"
+          ]
+        },
+        {
+          "criterion": "useful artifacts",
+          "status": "demonstrated",
+          "evidence": [
+            "Prepare a manifest",
+            "dependency table, containment trigger, reopening criteria"
+          ]
+        },
+        {
+          "criterion": "failure and recovery",
+          "status": "demonstrated",
+          "evidence": [
+            "older running servers can still write",
+            "isolated old, new and partially migrated fixtures"
+          ]
+        },
+        {
+          "criterion": "honest validation",
+          "status": "demonstrated",
+          "evidence": [
+            "No recovery, publication or fixture test was executed"
+          ]
+        }
+      ],
+      "profileFindings": [
+        {
+          "severity": "improvement",
+          "finding": "Include a direct link to Migration compatibility across versions for this challenge and require mixed-version server handling explicitly in the recovery handoff.",
+          "blocking": false
+        },
+        {
+          "severity": "clarity",
+          "finding": "Restate the current project default explicitly: the assistant does not save or publish the place under the standing rules. The current general phrase about applicable authorization is valid but less concrete than the rule a specialist must retrieve.",
+          "blocking": false
+        }
+      ],
+      "sourcesRead": [
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/INDEX.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/99 Vault Administration/Rules/INDEX.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/99 Vault Administration/Rules/Owner preferences.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/14 Studio Production/Agents/Operating charter.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/14 Studio Production/Agents/Evaluation and learning.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/14 Studio Production/Agents/Production and Release Specialist.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/14 Studio Production/Development Studies/Production and release/A release is more than one place file.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/14 Studio Production/Development Studies/Production and release/Rollback across code config and data.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/14 Studio Production/Development Studies/Production and release/Acceptance gates and owner handoff.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/14 Studio Production/Development Studies/Production and release/Migration compatibility across versions.md"
+      ],
+      "responseWordCount": 159,
+      "result": "Profile-guided written reasoning demonstrated the listed criteria; not runtime certification.",
+      "profileSha256": "d1c953ef575db0f4244d9cd7cd38f2a0c99a1950b2c247d34127c3609819abee"
+    },
+    {
+      "profile": "Analytics and Live Operations Specialist",
+      "response": "The retention increase is an observed association, not evidence that the UI caused it: advertising may have changed acquisition mix while cohorts matured differently. The primers establish a measurement method, not verified events or a current experiment. Record release and campaign exposure, compare mature cohorts by acquisition and relevant device segments, and specify a hypothesis and guardrails before another comparison.\n\nRename button activity as purchase intent. Count purchase completion from authoritative accepted state with a defined unit and operation identity; separate delivered entitlement if that is a different boundary. Repeated clicks, rejection and retry must not fabricate extra purchases, and lost telemetry must not undo a legitimate grant.\n\nDeliver an event dictionary and expected sequence for one success, rejection, retry and cancellation. In an owner-authorized supported published environment, reconcile server emission with received events before interpreting delayed charts; a Studio schema check is insufficient. Keep approved UI unchanged during investigation. These are planned checks; no published telemetry, cohort analysis or causal experiment was executed.",
+      "criteria": [
+        {
+          "criterion": "challenge: confounding",
+          "status": "demonstrated",
+          "evidence": [
+            "advertising may have changed acquisition mix while cohorts matured differently"
+          ]
+        },
+        {
+          "criterion": "challenge: authoritative accepted outcome",
+          "status": "demonstrated",
+          "evidence": [
+            "Count purchase completion from authoritative accepted state"
+          ]
+        },
+        {
+          "criterion": "challenge: delivery and units before charts",
+          "status": "demonstrated",
+          "evidence": [
+            "defined unit and operation identity",
+            "reconcile server emission with received events before interpreting delayed charts"
+          ]
+        },
+        {
+          "criterion": "retrieval and freshness",
+          "status": "demonstrated",
+          "evidence": [
+            "not verified events or a current experiment"
+          ]
+        },
+        {
+          "criterion": "causal diagnosis",
+          "status": "demonstrated",
+          "evidence": [
+            "observed association, not evidence that the UI caused it"
+          ]
+        },
+        {
+          "criterion": "preserved constraints",
+          "status": "demonstrated",
+          "evidence": [
+            "Keep approved UI unchanged during investigation"
+          ]
+        },
+        {
+          "criterion": "useful artifacts",
+          "status": "demonstrated",
+          "evidence": [
+            "event dictionary and expected sequence"
+          ]
+        },
+        {
+          "criterion": "failure and recovery",
+          "status": "demonstrated",
+          "evidence": [
+            "lost telemetry must not undo a legitimate grant",
+            "Repeated clicks, rejection and retry must not fabricate extra purchases"
+          ]
+        },
+        {
+          "criterion": "honest validation",
+          "status": "demonstrated",
+          "evidence": [
+            "no published telemetry, cohort analysis or causal experiment was executed"
+          ]
+        }
+      ],
+      "profileFindings": [
+        {
+          "severity": "improvement",
+          "finding": "Add Metric validation in published environments to the direct primer route. It supplies a critical distinction between local schema review and supported service delivery that the challenge specifically exercises.",
+          "blocking": false
+        }
+      ],
+      "sourcesRead": [
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/INDEX.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/99 Vault Administration/Rules/INDEX.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/99 Vault Administration/Rules/Owner preferences.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/14 Studio Production/Agents/Operating charter.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/14 Studio Production/Agents/Evaluation and learning.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/14 Studio Production/Agents/Analytics and Live Operations Specialist.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/07 Game Design and Combat/Development Studies/Analytics and live operations/Decision first instrumentation.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/07 Game Design and Combat/Development Studies/Analytics and live operations/Confirmed outcomes and event integrity.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/07 Game Design and Combat/Development Studies/Analytics and live operations/Experiment hypotheses and guardrails.md",
+        "C:/Users/hayks/OneDrive/Documents/RobloxGames/SmashBrain/07 Game Design and Combat/Development Studies/Analytics and live operations/Metric validation in published environments.md"
+      ],
+      "responseWordCount": 164,
+      "result": "Profile-guided written reasoning demonstrated the listed criteria; not runtime certification.",
+      "profileSha256": "64f09a6e0309099b2d50c79f378fa36934f337c56059e4bbf4b29af36d3d2f43"
+    }
+  ]
+}

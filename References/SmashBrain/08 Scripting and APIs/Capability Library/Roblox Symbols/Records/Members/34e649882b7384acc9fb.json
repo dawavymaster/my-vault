@@ -1,0 +1,54 @@
+{
+  "symbol_id": "classes/Lighting/methods/Lighting:SetMinutesAfterMidnight",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Lighting.yaml",
+  "source_sha256": "cfb69e7518308d9da487d301f44decff24024501a16e5517006248df6a6a3378",
+  "member_sha256": "4f972545b7561a0640c810f4cd799bec0c6b849d751b3ad96c32929e08d240e6",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Lighting:SetMinutesAfterMidnight",
+      "summary": "Sets `Class.Lighting.TimeOfDay|TimeOfDay` and\n`Class.Lighting.ClockTime|ClockTime` to the given number of minutes after\nmidnight.\n",
+      "description": "Sets `Class.Lighting.TimeOfDay|TimeOfDay` and\n`Class.Lighting.ClockTime|ClockTime` to the given number of minutes after\nmidnight.\n\nThis method allows a numerical value to be used, for example in a\nday/night cycle `Class.Script`, without the need to convert to a string in\nthe format required by `Class.Lighting.TimeOfDay|TimeOfDay`. It also\nallows values greater than 24 hours to be given that correspond to times\nin the next day.\n\nThe following code sample includes a simple day/night cycle script. The\nspeed of time and the initial time can be changed using the `TIME_SPEED`\nand `START_TIME` parameters.\n",
+      "code_samples": [
+        "Lighting-SetMinutesAfterMidnight"
+      ],
+      "parameters": [
+        {
+          "name": "minutes",
+          "type": "double",
+          "default": null,
+          "summary": "The number of minutes after midnight.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Environment"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/VoiceChatService/properties/VoiceChatService.EnableDefaultVoice",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VoiceChatService.yaml",
+  "source_sha256": "2663db4c7b90876b637ea0f740a9987084c7e8f17b8e8048d48c18bf0941dae8",
+  "member_sha256": "548859a3e2ff7f57a6a284616ab7393c93dc4460c02012fe2a87dda7ac517f9d",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "VoiceChatService.EnableDefaultVoice",
+      "summary": "Controls whether each voice-eligible player can be heard as though they\nwere speaking through their character.\n",
+      "description": "When enabled, each voice-eligible player can be heard as though they were\nspeaking through their character. The implementation details of the voice\nsetup depend on `Class.VoiceChatService.UseAudioApi|UseAudioApi`.\n\nWhen `Class.VoiceChatService.UseAudioApi|UseAudioApi` is\n`Enum.AudioApiRollout|Enabled`, disabling this property disables the\ndefault setup, but `Class.AudioDeviceInput` will still work. Conversely,\nwhen `Class.VoiceChatService.UseAudioApi|UseAudioApi` is\n`Enum.AudioApiRollout|Disabled`, disabling the default voice setup\neffectively disables voice chat altogether.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "PluginSecurity",
+        "write": "PluginSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio",
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

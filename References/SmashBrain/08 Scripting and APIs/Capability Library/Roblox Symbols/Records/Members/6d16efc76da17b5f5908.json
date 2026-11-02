@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/HapticEffect/methods/HapticEffect:SetWaveformKeys",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/HapticEffect.yaml",
+  "source_sha256": "938baca025f000b5b40206030055f1fc8a512496d9b63a8a9406f4a8a65d009c",
+  "member_sha256": "db9c703f088073f3787ab6f1b5a10da6319470acd97574acd2d1bcb9e117d12f",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "HapticEffect:SetWaveformKeys",
+      "summary": "Defines a custom waveform as a table and applies it to the haptic.\n\n    This method takes in an array of `Datatype.FloatCurveKey` objects.\n",
+      "description": "This method lets you define a custom waveform as a table and apply it to\nthe haptic. It takes an array of `Datatype.FloatCurveKey` objects, each\nconstructed with three arguments: **time** in milliseconds, **value**\nranging from `0` (no haptic) to `1` (full intensity), and an\n`Enum.KeyInterpolationMode` that controls how the curve interpolates.\nbetween keys.\n",
+      "code_samples": [
+        "HapticEffect-SetWaveformKeys"
+      ],
+      "parameters": [
+        {
+          "name": "keys",
+          "type": "Array",
+          "default": null,
+          "summary": "An array of `Datatype.FloatCurveKey` objects defining the custom\nhaptic waveform, where each key specifies a time in milliseconds, an\nintensity value from 0 (no haptic) to 1 (full intensity), and an\n`Enum.KeyInterpolationMode` for interpolation between keys.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

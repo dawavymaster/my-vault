@@ -1,0 +1,52 @@
+{
+  "symbol_id": "classes/AnimationTrack/properties/AnimationTrack.IsPlaying",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AnimationTrack.yaml",
+  "source_sha256": "ec10cd0f8e13fc44e65dc673b504744493f8047b4c422f833f143931f7e5e899",
+  "member_sha256": "c3e4b6c9ebe4191f0c0d9091d3b325cb1de17c05a1312f2c80b2bb11ed49836e",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AnimationTrack.IsPlaying",
+      "summary": "A read-only property that returns true when the `Class.AnimationTrack` is\nplaying.\n",
+      "description": "A read-only property that returns true when the `Class.AnimationTrack` is\nplaying.\n\nThis property can be used to check if an animation is already playing\nbefore playing it (as that would cause it to restart). If you want to\nobtain all playing `Class.AnimationTrack|AnimationTracks` on an\n`Class.Animator` or a `Class.Humanoid`, they should use\n`Class.Animator:GetPlayingAnimationTracks()`\n",
+      "code_samples": [
+        "AnimationTrack-IsPlaying"
+      ],
+      "type": "boolean",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Animation"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,72 @@
+{
+  "symbol_id": "classes/OrderedDataStore/methods/OrderedDataStore:GetSortedAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/OrderedDataStore.yaml",
+  "source_sha256": "18b5dde3777120e63fcdcf307af4f323f8df8e85c9e0ccac05809199835dd96b",
+  "member_sha256": "b272ea05ab21511a4912f26b851197a50a197bdeda0d88271e92b4cd98d3edfc",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "OrderedDataStore:GetSortedAsync",
+      "summary": "Returns a `Class.DataStorePages` object.\n",
+      "description": "Returns a `Class.DataStorePages` object. The sort order is determined by\n**ascending**, the length of each page by **pageSize**, and\n**minValue**/**maxValue** are optional parameters which filter the\nresults.\n\nSee\n[Error codes and limits](../../../cloud-services/data-stores/error-codes-and-limits.md)\nfor request limits and descriptions of the error codes.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "ascending",
+          "type": "boolean",
+          "default": null,
+          "summary": "A boolean indicating whether the returned data pages are in ascending\norder.\n"
+        },
+        {
+          "name": "pagesize",
+          "type": "int",
+          "default": null,
+          "summary": "The length of each page. By default is 50. The max allowed value\nis 100.\n"
+        },
+        {
+          "name": "minValue",
+          "type": "Variant",
+          "default": null,
+          "summary": "Optional parameter. If set, data pages with a value less than\n**minValue** will be excluded.\n"
+        },
+        {
+          "name": "maxValue",
+          "type": "Variant",
+          "default": null,
+          "summary": "Optional parameter. If set, data pages with a value greater than\n**maxValue** will be excluded.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "DataStorePages",
+          "summary": "A sorted `Class.DataStorePages` object based on the provided\narguments.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DataStore"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GlobalDataStore"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

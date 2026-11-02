@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Workspace/properties/Workspace.StreamingTargetRadius",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Workspace.yaml",
+  "source_sha256": "2b92adb3943e0ed523ad8df7289e83753da8421e71f469279cb8d0162197fc80",
+  "member_sha256": "8ed4c68c94a4c2f6dd8263dfbb7a383edd61b2bbc2d2c578ac94de9fca8ac7bf",
+  "source_ordinals": [
+    45
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Workspace.StreamingTargetRadius",
+      "summary": "Maximum distance that content will be streamed to players.\n",
+      "description": "This property controls the maximum distance away from the player's\ncharacter or the current `Class.Player.ReplicationFocus|ReplicationFocus`\nin which content will be streamed in. Defaults to 1024 studs.\n\nNote that the engine is allowed to retain previously loaded content beyond\nthe target radius, memory permitting.\n\n#### See also\n\n- `Class.Workspace.StreamingEnabled` which controls whether content\n  streaming is enabled\n- `Class.Workspace.StreamingMinRadius`\n- `Class.Workspace.StreamingIntegrityMode`\n",
+      "code_samples": [],
+      "type": "int",
+      "tags": [
+        "NotScriptable"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Streaming",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "WorldRoot"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,38 @@
+{
+  "symbol_id": "classes/MarketplaceService/events/MarketplaceService.PromptPremiumPurchaseFinished",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MarketplaceService.yaml",
+  "source_sha256": "c90a421df354f891085850ea4e96c8d489b34276bf221578179efe0bb074b86f",
+  "member_sha256": "93b9cdd3d6e5be75c164fad5eacde051b2dc3e2f1a09cc2735331092b8e626d5",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "MarketplaceService.PromptPremiumPurchaseFinished",
+      "summary": "Fires when a purchase prompt for Roblox Premium is closed.\n",
+      "description": "This event fires when a purchase prompt for\n[Roblox Premium](https://www.roblox.com/premium/membership) closes. For\nexample, when a user receives the purchase prompt and clicks **Cancel**,\nor when they receive a success or error message and click **OK**.\n\n#### See Also\n\n- `Class.MarketplaceService.PromptPremiumPurchase|PromptPremiumPurchase`\n  to prompt a user to purchase Premium.\n- `Class.Players.PlayerMembershipChanged|PlayerMembershipChanged`, which\n  fires when the server recognizes that a user's membership has changed.\n",
+      "code_samples": [],
+      "parameters": [],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "PromptExternalPurchase"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/DataModel/properties/DataModel.VIPServerOwnerId",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DataModel.yaml",
+  "source_sha256": "6ccd3a610059f42a9384fddbb5fb2daa45fc687c813f83d168b5e0343d5503a5",
+  "member_sha256": "3111da1262e614274118ec8e6618e3cb6b042fe41d4ce65485f04f12e0573fab",
+  "source_ordinals": [
+    14
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "DataModel.VIPServerOwnerId",
+      "summary": "The `Class.Player.UserId|UserId` of the account who owns the private\nserver.\n",
+      "description": "This property indicates the `Class.Player.UserId|UserId` of the account\nwho owns the private server.\n",
+      "code_samples": [],
+      "type": "int64",
+      "tags": [
+        "Hidden",
+        "ReadOnly",
+        "NotReplicated",
+        "Deprecated"
+      ],
+      "deprecation_message": "This property has been deprecated. Use\n`Class.DataModel.PrivateServerOwnerId` instead.\n",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "ServiceProvider"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

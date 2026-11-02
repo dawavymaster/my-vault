@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/AudioTremolo/properties/AudioTremolo.Depth",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioTremolo.yaml",
+  "source_sha256": "9f1969e031205b29930fc82661cd43b15f55e62f439b4624ee15ffc60f202517",
+  "member_sha256": "822783112e28adf91a120d73580ff1ba434d1f288508a0bf7114286c9494f20d",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AudioTremolo.Depth",
+      "summary": "Controls how much the volume will raise and lower.\n",
+      "description": "Controls how much the volume will raise and lower, ranging between `0` and\n`1` with a default of `1`. If set to `0`, the volume will not oscillate at\nall.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

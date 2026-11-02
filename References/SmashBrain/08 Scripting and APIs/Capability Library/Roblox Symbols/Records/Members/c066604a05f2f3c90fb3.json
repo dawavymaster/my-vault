@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/GuiButton/events/GuiButton.MouseButton1Up",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GuiButton.yaml",
+  "source_sha256": "1fae0c2cfe6022e3ee9481123ba03bc34f7136667f3b2a1890df7430deef89f7",
+  "member_sha256": "c719f3b5c41d145f397954ab77f248e4caf049cea6f24e132431f57964bec6d1",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "GuiButton.MouseButton1Up",
+      "summary": "Fires when the user releases their left mouse button off of the\n`Class.GuiButton`.\n",
+      "description": "This event fires when the user releases their left mouse button off of the\n`Class.GuiButton`.\n\nFor an event requiring the user to press **and** release their left mouse\non a `Class.GuiButton` in order for the event to fire, consider using\n`Class.GuiButton.MouseButton1Click|MouseButton1Click`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "x",
+          "type": "int",
+          "default": null,
+          "summary": "The mouse's **X** screen coordinate in pixels.\n"
+        },
+        {
+          "name": "y",
+          "type": "int",
+          "default": null,
+          "summary": "The mouse's **Y** screen coordinate in pixels.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

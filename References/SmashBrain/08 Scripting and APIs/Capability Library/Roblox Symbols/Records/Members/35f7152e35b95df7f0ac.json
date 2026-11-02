@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/Selection/properties/Selection.SelectionThickness",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Selection.yaml",
+  "source_sha256": "87c1d63ea5c1a6f547fc2f5d6888c7f8095a4825fcf050e1a2ec3fd9f0ab4bf3",
+  "member_sha256": "9af95cc46ff5ddac118361eddd87de625c0c1b23ca5c3cc040e3dae2febfe37d",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Selection.SelectionThickness",
+      "summary": "The thickness of the selection highlight outline drawn around selected\n`Class.Instance|Instances` in Roblox Studio's viewport.\n",
+      "description": "The thickness of the selection highlight outline drawn around selected\n`Class.Instance|Instances` in Roblox Studio's viewport.\n\nThis read-only property returns the current outline thickness as a float.\nThe default value is `0.02`. The value is controlled by Roblox Studio and\ncannot be changed through the scripting API.\n\nThis property can be read in `Class.Plugin|Plugins` to query the current\nselection visualization setting, such as when drawing custom overlays that\nneed to match the built-in selection appearance.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

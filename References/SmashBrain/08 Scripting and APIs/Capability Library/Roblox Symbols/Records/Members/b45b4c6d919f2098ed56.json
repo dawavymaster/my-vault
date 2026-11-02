@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/ChatWindowConfiguration/properties/ChatWindowConfiguration.VerticalAlignment",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ChatWindowConfiguration.yaml",
+  "source_sha256": "24cc272ba7e6957b324aa8dca45986061c36b3f247b5becfb85147157548f153",
+  "member_sha256": "836f6abe3534a99d85d0547bcd8ce85e5d094c613633ecc15108e9c111ceaec7",
+  "source_ordinals": [
+    12
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ChatWindowConfiguration.VerticalAlignment",
+      "summary": "Vertical alignment of the chat window.\n",
+      "description": "Vertical alignment of the chat window. Behaves similarly to\n`Class.UIGridStyleLayout.VerticalAlignment`. Setting to\n`Enum.VerticalAlignment|Top` or `Enum.VerticalAlignment|Bottom` adds a\nsmall padding away from touching the corresponding edge of the screen.\nSetting to `Enum.VerticalAlignment|Center` aligns the window in the\nvertical middle of the screen. Default value is\n`Enum.VerticalAlignment|Top`.\n",
+      "code_samples": [],
+      "type": "VerticalAlignment",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "Unsafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "TextChatConfigurations"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,63 @@
+{
+  "symbol_id": "classes/AvatarEditorService/methods/AvatarEditorService:GetRecommendedAssets",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AvatarEditorService.yaml",
+  "source_sha256": "16c9a7d3db295aee1822953bee2d5d516a2cb42e7c6e65e697c0fdbd72913064",
+  "member_sha256": "cd546342cbe8d8e42016b11eb3fedba3a20a384567816c665fd39cbf26bc82ee",
+  "source_ordinals": [
+    21
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AvatarEditorService:GetRecommendedAssets",
+      "summary": "Returns a list of recommended assets based on a given `Enum.AssetType` and\nasset ID.\n",
+      "description": "Deprecated in favor of\n`Class.AvatarEditorService:GetRecommendedAssetsAsync()`. This method has\nthe same behavior: it returns a list of recommended assets based on the\ngiven `Enum.AvatarAssetType` and context asset ID. See\n`Class.AvatarEditorService:GetRecommendedAssetsAsync()` for the response\nformat.\n",
+      "code_samples": [
+        "getting-a-hat-recommendation"
+      ],
+      "parameters": [
+        {
+          "name": "assetType",
+          "type": "AvatarAssetType",
+          "default": null,
+          "summary": "The type of asset recommendations to retrieve recommendations for.\nOnly affects the response when item based recommendations don't exist\nfor the given `contextAssetId`.\n"
+        },
+        {
+          "name": "contextAssetId",
+          "type": "int64",
+          "default": 0,
+          "summary": "The ID of an asset with a type matching the provided assetType used\nfor context when retrieving recommendations.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "A list of recommendations based on the given `Enum.AssetType`.\n"
+        }
+      ],
+      "tags": [
+        "Yields",
+        "Deprecated"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AssetRead"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

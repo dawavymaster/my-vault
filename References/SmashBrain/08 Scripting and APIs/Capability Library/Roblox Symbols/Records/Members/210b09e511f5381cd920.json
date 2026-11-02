@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/Vector3Value/events/Vector3Value.Changed",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Vector3Value.yaml",
+  "source_sha256": "aff49790cfeac8b2b0ac8d911e6e80b48cf29fe3ae8da777c54f3500207d2d38",
+  "member_sha256": "8418ffeace2fc92fae415cb02ec5617cad6836183c6a22eead2cbcea771a218a",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Vector3Value.Changed",
+      "summary": "Fired whenever `Class.Vector3Value.Value` is changed.\n",
+      "description": "Fired whenever the `Class.Vector3Value.Value` of the `Class.Vector3Value`\nis changed. It will run with the new value being stored in the argument\nobject, instead of a string representing the property being changed.\n\nThis event, like other changed events, can be used to track when an\nVector3Value changes and to track the different values that it may change\nto.\n\nFor instance, this may be useful in games that rely on Vector3Values to\ntrack positions in the game world.\n\nEquivalent changed events exist for similar objects, such as\n`Class.NumberValue` and `Class.StringValue`, depending on what object type\nbest suits the need.\n",
+      "code_samples": [
+        "how-to-use-vector3value-changed"
+      ],
+      "parameters": [
+        {
+          "name": "value",
+          "type": "Vector3",
+          "default": null,
+          "summary": "The new value after the change.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "ValueBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

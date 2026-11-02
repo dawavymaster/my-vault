@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/SceneAnalysisService/methods/SceneAnalysisService:GetUnparentedInstancesAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SceneAnalysisService.yaml",
+  "source_sha256": "c2a115d111ca95f50b6541cd9f63f66ce690a8dd6c046157d14f017e97a26edb",
+  "member_sha256": "cfeda8d47b610ce40643e5f95d00cfc181b93171bc018d28daf90cc5a179f6e1",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "SceneAnalysisService:GetUnparentedInstancesAsync",
+      "summary": "",
+      "description": "Returns instances held by Luau but no longer in the data model, grouped by\nhost script. Each unparented instance is traced back to the script that\nholds the reference.\n\nUnparented instances that are flagged for garbage collection but not yet\ndeleted are temporarily shown with a parent of `Unknown`. This is a side\neffect of how garbage collection is intended to work and not indicative of\nany problems.\n\n#### Root dictionary\n\n| Key        | Type   | Description                          |\n| ---------- | ------ | ------------------------------------ |\n| `Name`     | string | Always `\"UnparentedInstances\"`.      |\n| `Size`     | number | Total count of unparented instances. |\n| `Children` | array  | Array of host script entries.        |\n\n#### Host script entry\n\n| Key        | Type   | Description                                                                                 |\n| ---------- | ------ | ------------------------------------------------------------------------------------------- |\n| `Name`     | string | Script path (e.g. `\"ServerScriptService.Gameplay.Combat\"`) or `\"(unknown)\"` if untraceable. |\n| `Size`     | number | Count of unparented instances held by this script.                                          |\n| `Children` | array  | Array of class entries.                                                                     |\n\n#### Class entry (leaf)\n\n| Key    | Type   | Description                                                                  |\n| ------ | ------ | ---------------------------------------------------------------------------- |\n| `Name` | string | Class name of the unparented instance (e.g. `\"Part\"`, `\"Frame\"`, `\"Sound\"`). |\n| `Size` | number | Count of unparented instances of this class from this host script.           |\n\n#### Example\n\n```lua\n{\n  Name = \"UnparentedInstances\",\n  Size = 47,\n  Children = {\n    { Name = \"ServerScriptService.Gameplay.Combat\", Size = 30, Children = {\n        { Name = \"Part\", Size = 22 },\n        { Name = \"Attachment\", Size = 8 },\n    }},\n    { Name = \"(unknown)\", Size = 17, Children = {\n        { Name = \"Frame\", Size = 12 },\n        { Name = \"Sound\", Size = 5 },\n    }},\n  }\n}\n```\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "UnparentedInstancesResult",
+          "summary": "A dictionary tree of unparented instances grouped by the host script\nholding the reference.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Player/events/Player.CharacterAppearanceLoaded",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "f6783e316c1f522b87c09166abb479d55d3fec08def1d21c3144b451f068a19a",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Player.CharacterAppearanceLoaded",
+      "summary": "Fires when the full appearance of a `Class.Player.Character|Character` has\nbeen inserted.\n",
+      "description": "This event fires when the full appearance of a\n`Class.Player.Character|Character` has been inserted. It only fires on the\nserver.\n\nA `Class.Player.Character|Character` generally has a range of objects\nmodifying its appearance, including `Class.Accoutrement|Accoutrements`,\n`Class.Shirt|Shirts`, `Class.Pants` and\n`Class.CharacterMesh|CharacterMeshes`. This event will fire when all such\nobjects have been inserted into the character.\n\nFor custom character implementations, such as using a character model\nnamed `StarterCharacter` inside `Class.StarterPlayer`, use\n`Class.Player.CharacterAdded|CharacterAdded` and handle your own\naccessories.\n\nOne use for this event is to ensure all accessories have loaded before\ndestroying them. See below for an example of this.\n",
+      "code_samples": [
+        "remove-accessories-after-loading"
+      ],
+      "parameters": [
+        {
+          "name": "character",
+          "type": "Model",
+          "default": null,
+          "summary": "The `Class.Player.Character` `Class.Model`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

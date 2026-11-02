@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "session": "004",
+  "sources": [
+    {
+      "id": "s4-glTF-spec",
+      "title": "glTF2 specification — animation time and interpolation",
+      "url": "https://github.com/KhronosGroup/glTF/blob/main/specification/2.0/Specification.adoc",
+      "source_url": "https://github.com/KhronosGroup/glTF/blob/main/specification/2.0/Specification.adoc",
+      "author": "Khronos Group contributors",
+      "revision": "8021b154c200c293c6d3a397dec6e4a502544d79",
+      "revision_kind": "GitHub file blob SHA; default branch snapshot",
+      "sections": [
+        "Animation sampler time inputs",
+        "Interpolation appendices: LINEAR/SLERP and allowed approximations"
+      ],
+      "notes": [
+        "EP29",
+        "EP31",
+        "EP32",
+        "EP34"
+      ],
+      "review_mode": "Full file fetched; only named sections read; not whole specification manually studied",
+      "date_published": null,
+      "accessed_utc": "2026-10-25"
+    },
+    {
+      "id": "s4-native-time",
+      "title": "Blender native time helpers at observed build",
+      "url": "https://github.com/blender/blender/blob/802179c51ccc/scripts/modules/bpy/utils/__init__.py",
+      "source_url": "https://github.com/blender/blender/blob/802179c51ccc/scripts/modules/bpy/utils/__init__.py",
+      "author": "Blender contributors",
+      "revision": "89d3c7c2d4802d83ae82711d5e44e006de4f8db1",
+      "revision_kind": "GitHub file blob SHA at observed build commit 802179c51ccc",
+      "sections": [
+        "time_from_frame",
+        "time_to_frame"
+      ],
+      "notes": [
+        "EP29"
+      ],
+      "review_mode": "Both complete functions read in installed source and pinned upstream source",
+      "date_published": null,
+      "accessed_utc": "2026-10-25"
+    },
+    {
+      "id": "s4-installed-gltf",
+      "title": "Installed Khronos glTF Blender I/O 4.4.56 source",
+      "url": "https://github.com/KhronosGroup/glTF-Blender-IO",
+      "source_url": "https://github.com/KhronosGroup/glTF-Blender-IO",
+      "author": "glTF-Blender-IO authors; bundled author list inspected",
+      "revision": "Installed addon 4.4.56; individual SHA256 hashes in local_sources",
+      "revision_kind": "Installed source content hashes, not upstream repository commit",
+      "sections": [
+        "Exporter mode, sampling, baking and origin options",
+        "Exporter frame-to-seconds conversion",
+        "Importer seconds-to-frame conversion",
+        "Quaternion component curves and interpolation mapping"
+      ],
+      "notes": [
+        "EP29",
+        "EP30",
+        "EP31",
+        "EP32",
+        "EP33",
+        "EP34"
+      ],
+      "review_mode": "Installed primary implementation bodies read and executed in disposable background Blender; URL is upstream locator, not claim that main equals installed version",
+      "local_sources": [
+        {
+          "path": "C:\\Program Files\\Blender Foundation\\Blender 4.4\\4.4\\scripts\\addons_core\\io_scene_gltf2\\__init__.py",
+          "sha256": "bab11349f82a79c8301ce79ffbe9591bc0838ce192e8efc8374b54d125a12312",
+          "sections_read": [
+            "bl_info version 4.4.56",
+            "scene mode",
+            "frame range/step",
+            "baking and slide options"
+          ],
+          "license_header": "Apache-2.0"
+        },
+        {
+          "path": "C:\\Program Files\\Blender Foundation\\Blender 4.4\\4.4\\scripts\\addons_core\\io_scene_gltf2\\blender\\exp\\animation\\keyframes.py",
+          "sha256": "164924f12d71a3876197ec541e7c7e65f625213ef947e8c0954eab80f3e3bc7c",
+          "sections_read": [
+            "Keyframe seconds initialization"
+          ],
+          "license_header": "Apache-2.0"
+        },
+        {
+          "path": "C:\\Program Files\\Blender Foundation\\Blender 4.4\\4.4\\scripts\\addons_core\\io_scene_gltf2\\blender\\exp\\animation\\sampled\\object\\sampler.py",
+          "sha256": "3b8e2f52ef8bc81c2c7c424fcfbd107af098b33bfc9aeae06767974baf651f8a",
+          "sections_read": [
+            "sliding seconds conversion",
+            "baked sample generation"
+          ],
+          "license_header": "Apache-2.0"
+        },
+        {
+          "path": "C:\\Program Files\\Blender Foundation\\Blender 4.4\\4.4\\scripts\\addons_core\\io_scene_gltf2\\blender\\imp\\animation_node.py",
+          "sha256": "5fcda6905c3c60912366973153518b1e10a9fb30f221f7d3a51876b306ae3845",
+          "sections_read": [
+            "quaternion antipodal handling",
+            "input seconds to frame coordinates",
+            "per-component curve creation"
+          ],
+          "license_header": "Apache-2.0"
+        },
+        {
+          "path": "C:\\Program Files\\Blender Foundation\\Blender 4.4\\4.4\\scripts\\addons_core\\io_scene_gltf2\\blender\\imp\\animation_utils.py",
+          "sha256": "bc244bf4263d0378673424b3a11f1000a45fdd18e168adde35ade6d040832444",
+          "sections_read": [
+            "make_fcurve interpolation mapping",
+            "action slots/stashing"
+          ],
+          "license_header": "Apache-2.0"
+        }
+      ],
+      "date_published": null,
+      "accessed_utc": "2026-10-25"
+    },
+    {
+      "id": "s4-render-rna",
+      "title": "Blender scene RNA at observed build — frame rate definitions",
+      "url": "https://github.com/blender/blender/blob/802179c51ccc/source/blender/makesrna/intern/rna_scene.cc",
+      "source_url": "https://github.com/blender/blender/blob/802179c51ccc/source/blender/makesrna/intern/rna_scene.cc",
+      "author": "Blender contributors",
+      "revision": "c7245b8c77ca19d43248237751c680d72be3f733",
+      "revision_kind": "GitHub file blob SHA at observed build commit",
+      "sections": [
+        "fps and fps_base property definitions"
+      ],
+      "notes": [],
+      "review_mode": "Focused definitions read; helper and installed exporter provide study anchors",
+      "date_published": null,
+      "accessed_utc": "2026-10-25"
+    }
+  ],
+  "failed_routes": [
+    {
+      "url": "https://docs.blender.org/manual/en/4.4/addons/import_export/scene_gltf2.html",
+      "result": "HTTP402 through web tool; body not reviewed; installed source used"
+    },
+    {
+      "url": "https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html#animations",
+      "result": "HTTP400/timeout through web tool; GitHub specification fallback read"
+    }
+  ],
+  "source_policy": "Narrow factual anchors; bulk studies are original production analysis. No copied full articles."
+}

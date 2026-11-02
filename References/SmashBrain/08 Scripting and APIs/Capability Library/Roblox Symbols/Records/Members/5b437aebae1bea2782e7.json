@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/Plugin/methods/Plugin:ImportFbxRigAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Plugin.yaml",
+  "source_sha256": "89a91bfee8b616b48648789c5cf32f4902d227d674ae37d1a1a1b1c20cc8d876",
+  "member_sha256": "6378a0fb7884206cb1e335a8469aa49a989fe2f3794e5e07c520319ea69d00c1",
+  "source_ordinals": [
+    15
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Plugin:ImportFbxRigAsync",
+      "summary": "Prompts the user to open a `.fbx` file, uploads the individual components\nof the model as meshes, and generates a character rig for use in\nanimation, which is loaded into the `Class.Workspace`.\n",
+      "description": "Prompts the user to open a `.fbx` file, uploads the individual components\nof the model as meshes, and generates a character rig for use in\nanimation, which is loaded into the `Class.Workspace`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "isR15",
+          "type": "boolean",
+          "default": true,
+          "summary": "Whether the rig file should be interpreted as R15. Defaults to `true`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Instance",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/AudioPlayer/properties/AudioPlayer.LoopRegion",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioPlayer.yaml",
+  "source_sha256": "7bc31f6fb728b48e6e12b02b7fb1937f497f37fb6ecb408cea723dc6d79c56dc",
+  "member_sha256": "9db799fe95aa32fd0f3951daaae185e139c9977306b034f51d7098174b05ec3e",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AudioPlayer.LoopRegion",
+      "summary": "A range, in seconds, denoting a desired loop start and loop end within the\n`Class.AudioPlayer.PlaybackRegion|PlaybackRegion` of this\n`Class.AudioPlayer`.\n",
+      "description": "A range, in seconds, denoting a desired loop start and loop end within the\n`Class.AudioPlayer.PlaybackRegion|PlaybackRegion` of this\n`Class.AudioPlayer`.\n\nIf the `Class.AudioPlayer.LoopRegion|LoopRegion` minimum is **greater**\nthan the `Class.AudioPlayer.PlaybackRegion|PlaybackRegion` minimum, the\nloop starts from the `Class.AudioPlayer.LoopRegion|LoopRegion` minimum.\n\nIf the `Class.AudioPlayer.LoopRegion|LoopRegion` minimum is **less** than\nthe `Class.AudioPlayer.PlaybackRegion|PlaybackRegion` minimum, the loop\nstarts from the `Class.AudioPlayer.PlaybackRegion|PlaybackRegion` minimum.\n\nIf the `Class.AudioPlayer.LoopRegion|LoopRegion` maximum is **greater**\nthan the `Class.AudioPlayer.PlaybackRegion|PlaybackRegion` maximum, the\nloop ends at the `Class.AudioPlayer.PlaybackRegion|PlaybackRegion`\nmaximum.\n\nIf the `Class.AudioPlayer.LoopRegion|LoopRegion` maximum is **less** than\nthe `Class.AudioPlayer.PlaybackRegion|PlaybackRegion` maximum, the loop\nends at exactly the `Class.AudioPlayer.LoopRegion|LoopRegion` maximum.\n\nIf the `Class.AudioPlayer.LoopRegion|LoopRegion` minimum **equals** the\n`Class.AudioPlayer.LoopRegion|LoopRegion` maximum, the `Class.AudioPlayer`\nuses the `Class.AudioPlayer.PlaybackRegion|PlaybackRegion` property\ninstead.\n",
+      "code_samples": [],
+      "type": "NumberRange",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Regions",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

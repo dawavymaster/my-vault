@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/GuiObject/properties/GuiObject.BorderMode",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GuiObject.yaml",
+  "source_sha256": "bb493687dabcb35792764c2fc47b825ef0920c9bcf45717fb6e25ff2028d4075",
+  "member_sha256": "d1207f637d55d3c02c958c9ba968e7d2d0b52e5a0fcbc8e800e9f25f2f791053",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "GuiObject.BorderMode",
+      "summary": "Determines in what manner the `Class.GuiObject` border is laid out\nrelative to its dimensions.\n",
+      "description": "This property determines in what manner the `Class.GuiObject` border is\nlaid out relative to its dimensions using the enum of the same name,\n`Enum.BorderMode`.\n\nNote that `Class.UIStroke` can override this property and allow for more\nadvanced border effects.\n",
+      "code_samples": [],
+      "type": "BorderMode",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiBase2d"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

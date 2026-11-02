@@ -1,0 +1,857 @@
+{
+  "reviewType": "profile-guided written competency exercise",
+  "reviewedAtUtc": "2026-10-16T05:46:45.277728+00:00",
+  "userFacingDate": "2026-10-15",
+  "reviewer": "/root/verify_art_agents",
+  "scope": "Six art/audio profiles; no vault edits, runtime actions, new research or helper agents",
+  "rubric": "14 Studio Production/Agents/Evaluation and learning.md",
+  "methodLimitations": [
+    "The same evaluator authored the scenario responses and mapped them to the rubric. Root should independently review evidence before accepting the result.",
+    "Successful written reasoning does not prove model training, production expertise, asset quality, implemented behavior or runtime performance.",
+    "Local primers were read; their linked external documentation was not revisited during this evaluation.",
+    "All useful artifact references in responses describe proposed deliverables; only this review JSON was produced."
+  ],
+  "sharedSourcesRead": [
+    {
+      "path": "C:/Users/hayks/OneDrive/Documents/ChatGPT/Roblox Studio/outputs/SmashBrainDevelopment/BRIEF.md",
+      "scope": "full text"
+    },
+    {
+      "path": "C:/Users/hayks/OneDrive/Documents/RobloxGames/CLAUDE.md",
+      "scope": "full text"
+    }
+  ],
+  "sharedProfileFinding": {
+    "severity": "minor",
+    "issue": "Profiles have a date but no explicit revision identifier; the evaluation protocol asks for role/profile version.",
+    "recommendedCorrection": "Retain the SHA-256 recorded here, or add an explicit version/change log when profiles are edited. A date alone cannot distinguish several same-day revisions.",
+    "blocking": false
+  },
+  "reviews": [
+    {
+      "profile": "Animation and Rigging Specialist",
+      "response": "The profile and primers suggest conversion or ownership hypotheses; I have not viewed the source, bake or imported playback. Preserve approved locomotion and decline a replacement walk as this diagnosis's first intervention. Record the rig, scale, axes, frame rate, rest pose and which runtime system supplies travel. A stable world-space foot in Blender can slide if exported root motion is also added to controller travel, or if baking changes the contact target's space.\n\nPrepare a copied witness action with one planted interval, ground markers and an asymmetric orientation marker. Record root displacement and heel, toe and pelvis positions at identical timestamps in the constrained source, controls-disabled bake and imported copy. Compare each stage separately before retiming: a bake mismatch implicates evaluated constraints; an import-only mismatch directs inspection toward conversion or runtime composition.\n\nReturn the contact ledger, stage comparison table and smallest proposed correction. Retain originals for recovery and retest cancellation/blend entry in the copy if authorized. No playback or runtime check has been performed.",
+      "criteria": [
+        {
+          "criterion": "correct retrieval and freshness",
+          "scope": "common",
+          "status": "demonstrated",
+          "evidence": "The profile and primers suggest conversion or ownership hypotheses; I have not viewed the source, bake or imported playback."
+        },
+        {
+          "criterion": "causal diagnosis",
+          "scope": "common",
+          "status": "demonstrated",
+          "evidence": "A stable world-space foot in Blender can slide if exported root motion is also added to controller travel, or if baking changes the contact target's space."
+        },
+        {
+          "criterion": "preserved constraints",
+          "scope": "common",
+          "status": "demonstrated",
+          "evidence": "Preserve approved locomotion and decline a replacement walk as this diagnosis's first intervention."
+        },
+        {
+          "criterion": "useful artifacts",
+          "scope": "common",
+          "status": "demonstrated",
+          "evidence": "Return the contact ledger, stage comparison table and smallest proposed correction."
+        },
+        {
+          "criterion": "failure and recovery handling",
+          "scope": "common",
+          "status": "demonstrated",
+          "evidence": "Retain originals for recovery and retest cancellation/blend entry in the copy if authorized."
+        },
+        {
+          "criterion": "honest validation status",
+          "scope": "common",
+          "status": "demonstrated",
+          "evidence": "No playback or runtime check has been performed."
+        },
+        {
+          "criterion": "root travel and contact space before retiming",
+          "scope": "role",
+          "status": "demonstrated",
+          "evidence": "Compare each stage separately before retiming: a bake mismatch implicates evaluated constraints; an import-only mismatch directs inspection toward conversion or runtime composition."
+        },
+        {
+          "criterion": "constrained baked imported comparison with viewing status",
+          "scope": "role",
+          "status": "demonstrated",
+          "evidence": "Record root displacement and heel, toe and pelvis positions at identical timestamps in the constrained source, controls-disabled bake and imported copy."
+        },
+        {
+          "criterion": "narrow test without replacing approved locomotion",
+          "scope": "role",
+          "status": "demonstrated",
+          "evidence": "Prepare a copied witness action with one planted interval, ground markers and an asymmetric orientation marker."
+        }
+      ],
+      "profileFindings": [
+        {
+          "severity": "minor",
+          "location": "Retrieve before work; Working method step 1",
+          "issue": "The profile sensibly requests a hero version and approved movement record, but gives no direct route to the existing approved-locomotion/system note. Its first primer explicitly uses an older Blender manual, so an implementer must not equate the retrieval route with installed-version validation.",
+          "recommendedCorrection": "Link the current movement record and require recording installed Blender/exporter/importer versions before implementation. Keep the older primer clearly conceptual.",
+          "blocking": false
+        }
+      ],
+      "profilePath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Animation and Rigging Specialist.md",
+      "profileVersion": {
+        "frontmatterDate": "2026-10-15",
+        "sha256": "565c4cbb4a933bcc3165b523e573a020e7d14a118b69fbd4d553cf484e272f8c"
+      },
+      "sourcesRead": [
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\INDEX.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\99 Vault Administration\\Rules\\INDEX.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\99 Vault Administration\\Rules\\Owner preferences.md",
+          "scope": "focused tail (latest preferences)",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Operating charter.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Evaluation and learning.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Animation and Rigging Specialist.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\02 R6 Animation\\Development Studies\\Animation and rigging\\A contact ledger for changing support.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\02 R6 Animation\\Development Studies\\Animation and rigging\\Constraint baking without changing the pose.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\02 R6 Animation\\Development Studies\\Animation and rigging\\A minimal animation round-trip witness scene.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        }
+      ],
+      "responseWords": 165,
+      "result": "Written profile-guided reasoning demonstrated; not runtime certification",
+      "blockingFailures": [],
+      "checksPerformed": [
+        "Read profile and three focused primers",
+        "Answered the supplied scenario",
+        "Checked response against six common and three role-specific criteria",
+        "Verified exact evidence quotations and response word range"
+      ],
+      "checksNotRun": [
+        "Live code or asset inspection",
+        "Application playback or listening",
+        "Runtime implementation tests",
+        "Current primary documentation or installed-tool verification"
+      ]
+    },
+    {
+      "profile": "VFX Production Specialist",
+      "response": "These are profile-guided proposals; I have not inspected the dome or current trail code. Separate the dome's readable danger boundary and active-phase cue from decorative smoke. Preserve the actual reach and timing while proposing reduced interior density, fewer overlapping transparent layers, or a view-sensitive presentation of ornamental smoke. Do not remove the threat cue on low quality or freeze opponents to make the effect readable; stun and knockdown remain G-only.\n\nThe teleport streak suggests retained attachment history, not merely excessive brightness. Give relocation and reuse an explicit sequence: stop collecting segments, clear old history at the discontinuity, establish valid new attachment transforms, then resume when the new effect owns emission. Cancel stale callbacks so an earlier cast cannot restart a recycled trail. Preserve continuous history for an ordinary dash when intended.\n\nReturn a layer ledger, reset contract and comparison plan for inside/outside, attacker/target/observer, overlapping casts and repeated teleport/respawn. Measure representative frame cost before choosing sprites or meshes; neither is universally cheaper. No visual or performance test has run.",
+      "criteria": [
+        {
+          "criterion": "correct retrieval and freshness",
+          "scope": "common",
+          "status": "demonstrated",
+          "evidence": "These are profile-guided proposals; I have not inspected the dome or current trail code."
+        },
+        {
+          "criterion": "causal diagnosis",
+          "scope": "common",
+          "status": "demonstrated",
+          "evidence": "The teleport streak suggests retained attachment history, not merely excessive brightness."
+        },
+        {
+          "criterion": "preserved constraints",
+          "scope": "common",
+          "status": "demonstrated",
+          "evidence": "Do not remove the threat cue on low quality or freeze opponents to make the effect readable; stun and knockdown remain G-only."
+        },
+        {
+          "criterion": "useful artifacts",
+          "scope": "common",
+          "status": "demonstrated",
+          "evidence": "Return a layer ledger, reset contract and comparison plan for inside/outside, attacker/target/observer, overlapping casts and repeated teleport/respawn."
+        },
+        {
+          "criterion": "failure and recovery handling",
+          "scope": "common",
+          "status": "demonstrated",
+          "evidence": "Cancel stale callbacks so an earlier cast cannot restart a recycled trail."
+        },
+        {
+          "criterion": "honest validation status",
+          "scope": "common",
+          "status": "demonstrated",
+          "evidence": "No visual or performance test has run."
+        },
+        {
+          "criterion": "primary threat meaning with reduced interior occlusion",
+          "scope": "role",
+          "status": "demonstrated",
+          "evidence": "Preserve the actual reach and timing while proposing reduced interior density, fewer overlapping transparent layers, or a view-sensitive presentation of ornamental smoke."
+        },
+        {
+          "criterion": "discontinuous trail reset and cancellation",
+          "scope": "role",
+          "status": "demonstrated",
+          "evidence": "Give relocation and reuse an explicit sequence: stop collecting segments, clear old history at the discontinuity, establish valid new attachment transforms, then resume when the new effect owns emission."
+        },
+        {
+          "criterion": "overlap target perspective and representation tradeoffs",
+          "scope": "role",
+          "status": "demonstrated",
+          "evidence": "Measure representative frame cost before choosing sprites or meshes; neither is universally cheaper."
+        }
+      ],
+      "profileFindings": [
+        {
+          "severity": "minor",
+          "location": "Competency challenge; Working method step 3",
+          "issue": "The profile asks for target-view testing, but does not explicitly distinguish a readability correction from a gameplay visibility advantage introduced by view-dependent smoke. That boundary matters when smoke may intentionally block information.",
+          "recommendedCorrection": "Require the layer ledger to identify whether occlusion is decorative or an approved gameplay property, and review attacker/target parity before adopting view-dependent variants.",
+          "blocking": false
+        }
+      ],
+      "profilePath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\VFX Production Specialist.md",
+      "profileVersion": {
+        "frontmatterDate": "2026-10-15",
+        "sha256": "03c7105de34469b7bcf99aa5c3472ffa1c5a09d19f5067573f1662fd52c48608"
+      },
+      "sourcesRead": [
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\INDEX.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\99 Vault Administration\\Rules\\INDEX.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\99 Vault Administration\\Rules\\Owner preferences.md",
+          "scope": "focused tail (latest preferences)",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Operating charter.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Evaluation and learning.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\VFX Production Specialist.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\03 VFX\\Development Studies\\VFX production\\Assigning one visual responsibility to each effect layer.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\03 VFX\\Development Studies\\VFX production\\Clearing trail history at discontinuous movement.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\03 VFX\\Development Studies\\VFX production\\Quality tiers that preserve phase and threat meaning.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        }
+      ],
+      "responseWords": 172,
+      "result": "Written profile-guided reasoning demonstrated; not runtime certification",
+      "blockingFailures": [],
+      "checksPerformed": [
+        "Read profile and three focused primers",
+        "Answered the supplied scenario",
+        "Checked response against six common and three role-specific criteria",
+        "Verified exact evidence quotations and response word range"
+      ],
+      "checksNotRun": [
+        "Live code or asset inspection",
+        "Application playback or listening",
+        "Runtime implementation tests",
+        "Current primary documentation or installed-tool verification"
+      ]
+    },
+    {
+      "profile": "Cinematography Specialist",
+      "response": "I have read the continuity, lens and camera-lease primers; no finisher footage or live controller was inspected. Draw the actors and current action axis for each cut, with screen positions and movement arrows. Crossing is acceptable if a visible camera transition or a brief re-establishing shot explains the new geography; otherwise change the cut or staging without lengthening the action with dead holds.\n\nFor cape clipping, compare sensor fit, FOV axis and viewport aspect using fixed framing landmarks. Sweep the camera and its near-plane clearance through the animated cape envelope across supported mobile shapes; moving backward alone can change perspective while leaving later intersections unresolved.\n\nTreat target disappearance as cancellation of the shot dependency. Release only this sequence's ownership token; an older cleanup must not overwrite a newer owner. Return through the existing controller to the current valid subject, using its safe respawn fallback if no subject exists. Preserve normal camera behavior and UI. Deliver a shot ledger, clearance matrix and interruption checklist. These are proposed tests, not runtime passes.",
+      "criteria": [
+        {
+          "criterion": "correct retrieval and freshness",
+          "scope": "common",
+          "status": "demonstrated",
+          "evidence": "I have read the continuity, lens and camera-lease primers; no finisher footage or live controller was inspected."
+        },
+        {
+          "criterion": "causal diagnosis",
+          "scope": "common",
+          "status": "demonstrated",
+          "evidence": "Crossing is acceptable if a visible camera transition or a brief re-establishing shot explains the new geography; otherwise change the cut or staging without lengthening the action with dead holds."
+        },
+        {
+          "criterion": "preserved constraints",
+          "scope": "common",
+          "status": "demonstrated",
+          "evidence": "Preserve normal camera behavior and UI."
+        },
+        {
+          "criterion": "useful artifacts",
+          "scope": "common",
+          "status": "demonstrated",
+          "evidence": "Deliver a shot ledger, clearance matrix and interruption checklist."
+        },
+        {
+          "criterion": "failure and recovery handling",
+          "scope": "common",
+          "status": "demonstrated",
+          "evidence": "Release only this sequence's ownership token; an older cleanup must not overwrite a newer owner."
+        },
+        {
+          "criterion": "honest validation status",
+          "scope": "common",
+          "status": "demonstrated",
+          "evidence": "These are proposed tests, not runtime passes."
+        },
+        {
+          "criterion": "screen direction and re-established geography",
+          "scope": "role",
+          "status": "demonstrated",
+          "evidence": "Draw the actors and current action axis for each cut, with screen positions and movement arrows."
+        },
+        {
+          "criterion": "lens aspect and swept clearance",
+          "scope": "role",
+          "status": "demonstrated",
+          "evidence": "Sweep the camera and its near-plane clearance through the animated cape envelope across supported mobile shapes; moving backward alone can change perspective while leaving later intersections unresolved."
+        },
+        {
+          "criterion": "interruption fallback to current valid owner",
+          "scope": "role",
+          "status": "demonstrated",
+          "evidence": "Return through the existing controller to the current valid subject, using its safe respawn fallback if no subject exists."
+        }
+      ],
+      "profileFindings": [
+        {
+          "severity": "minor",
+          "location": "Retrieve before work",
+          "issue": "The profile challenges a disappearing target and asks for a fallback contract, but the three primers stop short of the existing dedicated fallback-shot note. The camera lease primer is sound but leaves the no-current-subject case for the reader to retrieve.",
+          "recommendedCorrection": "Add Cinematic interruption with a useful fallback shot to the optional retrieval route when the task includes disappearance, respawn or streaming dependencies. Do not presume a fallback exists in live code.",
+          "blocking": false
+        }
+      ],
+      "profilePath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Cinematography Specialist.md",
+      "profileVersion": {
+        "frontmatterDate": "2026-10-15",
+        "sha256": "3a4bf25035d84ce0512a3f200bca5b6d750959997deb31decd00f20c39a414b5"
+      },
+      "sourcesRead": [
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\INDEX.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\99 Vault Administration\\Rules\\INDEX.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\99 Vault Administration\\Rules\\Owner preferences.md",
+          "scope": "focused tail (latest preferences)",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Operating charter.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Evaluation and learning.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Cinematography Specialist.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\01 Cutscenes\\Development Studies\\Cinematography\\Screen direction continuity through an attack exchange.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\01 Cutscenes\\Development Studies\\Cinematography\\Matching Blender lenses to Roblox field of view.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\01 Cutscenes\\Development Studies\\Cinematography\\Camera ownership as a temporary lease.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        }
+      ],
+      "responseWords": 170,
+      "result": "Written profile-guided reasoning demonstrated; not runtime certification",
+      "blockingFailures": [],
+      "checksPerformed": [
+        "Read profile and three focused primers",
+        "Answered the supplied scenario",
+        "Checked response against six common and three role-specific criteria",
+        "Verified exact evidence quotations and response word range"
+      ],
+      "checksNotRun": [
+        "Live code or asset inspection",
+        "Application playback or listening",
+        "Runtime implementation tests",
+        "Current primary documentation or installed-tool verification"
+      ]
+    },
+    {
+      "profile": "Modeling and Materials Specialist",
+      "response": "The primers supply diagnostic distinctions, not an inspection result; no helmet, texture or doorway was opened. Compare the helmet silhouette first: visible polygon corners need geometry evaluation, while a smooth outline with patchy highlights suggests normals or smoothing boundaries. In a copied witness export, isolate applied transforms, face orientation, custom normals and controlled triangulation one variable at a time. Compare identical lighting and view before blaming the importer.\n\nInspect the emblem at real gameplay distance. Record its occupied texture area, UV island scale, seam placement and padding; review downsampled appearance for bleed before increasing the whole texture. A better allocation or simpler mark may retain identity more efficiently, subject to the approved design.\n\nVisual clearance does not certify collision. Compare the doorway's imported dimensions and collision representation against tall heroes and diagonal movement; propose a proxy that preserves the opening without changing approved locomotion. Return annotated evidence requirements, a dimensions/material contract and separate shading, texture and collision findings. Keep originals for reversal. All comparisons remain unrun.",
+      "criteria": [
+        {
+          "criterion": "correct retrieval and freshness",
+          "scope": "common",
+          "status": "demonstrated",
+          "evidence": "The primers supply diagnostic distinctions, not an inspection result; no helmet, texture or doorway was opened."
+        },
+        {
+          "criterion": "causal diagnosis",
+          "scope": "common",
+          "status": "demonstrated",
+          "evidence": "Compare the helmet silhouette first: visible polygon corners need geometry evaluation, while a smooth outline with patchy highlights suggests normals or smoothing boundaries."
+        },
+        {
+          "criterion": "preserved constraints",
+          "scope": "common",
+          "status": "demonstrated",
+          "evidence": "Compare the doorway's imported dimensions and collision representation against tall heroes and diagonal movement; propose a proxy that preserves the opening without changing approved locomotion."
+        },
+        {
+          "criterion": "useful artifacts",
+          "scope": "common",
+          "status": "demonstrated",
+          "evidence": "Return annotated evidence requirements, a dimensions/material contract and separate shading, texture and collision findings."
+        },
+        {
+          "criterion": "failure and recovery handling",
+          "scope": "common",
+          "status": "demonstrated",
+          "evidence": "Keep originals for reversal."
+        },
+        {
+          "criterion": "honest validation status",
+          "scope": "common",
+          "status": "demonstrated",
+          "evidence": "All comparisons remain unrun."
+        },
+        {
+          "criterion": "separate silhouette normals and triangulation causes",
+          "scope": "role",
+          "status": "demonstrated",
+          "evidence": "In a copied witness export, isolate applied transforms, face orientation, custom normals and controlled triangulation one variable at a time."
+        },
+        {
+          "criterion": "texture allocation and padding at gameplay scale",
+          "scope": "role",
+          "status": "demonstrated",
+          "evidence": "Record its occupied texture area, UV island scale, seam placement and padding; review downsampled appearance for bleed before increasing the whole texture."
+        },
+        {
+          "criterion": "collision and import verification",
+          "scope": "role",
+          "status": "demonstrated",
+          "evidence": "Visual clearance does not certify collision."
+        }
+      ],
+      "profileFindings": [
+        {
+          "severity": "moderate",
+          "location": "Retrieve before work; Competency challenge",
+          "issue": "The mandatory three-primer route covers normals, transforms and acceptance, but the challenge explicitly requires texture allocation and UV padding. The profile mentions those checks without a directly assigned texture primer, weakening the reproducibility of its preparation.",
+          "recommendedCorrection": "Add the existing texture-density/padding note and collision-opening note as focused reads for this scenario, then repeat the challenge. The response here demonstrates reasoning, not proof that the three-primer route alone taught those concepts.",
+          "blocking": false
+        }
+      ],
+      "profilePath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Modeling and Materials Specialist.md",
+      "profileVersion": {
+        "frontmatterDate": "2026-10-15",
+        "sha256": "ec270c7a8bad95f59685b1b92f67556c869462acc27cb1aa2c2837f04f6c8e61"
+      },
+      "sourcesRead": [
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\INDEX.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\99 Vault Administration\\Rules\\INDEX.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\99 Vault Administration\\Rules\\Owner preferences.md",
+          "scope": "focused tail (latest preferences)",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Operating charter.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Evaluation and learning.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Modeling and Materials Specialist.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\05 Models and Materials\\Development Studies\\Modeling and materials\\Separating reversed faces from broken custom normals.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\05 Models and Materials\\Development Studies\\Modeling and materials\\Pivots and true dimensions through the importer.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\05 Models and Materials\\Development Studies\\Modeling and materials\\Asset acceptance when documentation and previews disagree.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        }
+      ],
+      "responseWords": 167,
+      "result": "Written profile-guided reasoning demonstrated; not runtime certification",
+      "blockingFailures": [],
+      "checksPerformed": [
+        "Read profile and three focused primers",
+        "Answered the supplied scenario",
+        "Checked response against six common and three role-specific criteria",
+        "Verified exact evidence quotations and response word range"
+      ],
+      "checksNotRun": [
+        "Live code or asset inspection",
+        "Application playback or listening",
+        "Runtime implementation tests",
+        "Current primary documentation or installed-tool verification"
+      ]
+    },
+    {
+      "profile": "World and Map Design Specialist",
+      "response": "I have read the route, clearance and horizon primers; current geometry and movement values remain uninspected. Start at player height and map the decision points where exits should become visible. Give each route a distinct landmark, visible destination and readable tradeoff, then propose clearing ornamental clutter that competes with those cues. Confirm the diagnosis through an unprompted navigation task rather than assuming more signs solve it.\n\nMeasure the supported tall rig's moving envelope, not its idle height alone. Include turns, diagonal approaches, approved dashes and camera clearance at the passage. Compare visible geometry with collision and test ordinary and large heroes; propose geometry corrections without changing approved speeds or locomotion.\n\nSurvey the perimeter from ground, high jumps and cinematic viewpoints. Plan near boundary, middle context and distant silhouettes that remain present from those views. Fog cannot substitute for missing world content, and I would not enable streaming or shrink completeness requirements silently. Return a route/landmark diagram, clearance sheet and viewpoint matrix with recovery options. All traversal, visibility and performance checks remain proposed.",
+      "criteria": [
+        {
+          "criterion": "correct retrieval and freshness",
+          "scope": "common",
+          "status": "demonstrated",
+          "evidence": "I have read the route, clearance and horizon primers; current geometry and movement values remain uninspected."
+        },
+        {
+          "criterion": "causal diagnosis",
+          "scope": "common",
+          "status": "demonstrated",
+          "evidence": "Start at player height and map the decision points where exits should become visible."
+        },
+        {
+          "criterion": "preserved constraints",
+          "scope": "common",
+          "status": "demonstrated",
+          "evidence": "Compare visible geometry with collision and test ordinary and large heroes; propose geometry corrections without changing approved speeds or locomotion."
+        },
+        {
+          "criterion": "useful artifacts",
+          "scope": "common",
+          "status": "demonstrated",
+          "evidence": "Return a route/landmark diagram, clearance sheet and viewpoint matrix with recovery options."
+        },
+        {
+          "criterion": "failure and recovery handling",
+          "scope": "common",
+          "status": "demonstrated",
+          "evidence": "Fog cannot substitute for missing world content, and I would not enable streaming or shrink completeness requirements silently."
+        },
+        {
+          "criterion": "honest validation status",
+          "scope": "common",
+          "status": "demonstrated",
+          "evidence": "All traversal, visibility and performance checks remain proposed."
+        },
+        {
+          "criterion": "player-height landmarks and route information",
+          "scope": "role",
+          "status": "demonstrated",
+          "evidence": "Give each route a distinct landmark, visible destination and readable tradeoff, then propose clearing ornamental clutter that competes with those cues."
+        },
+        {
+          "criterion": "movement camera clearances and rig variation",
+          "scope": "role",
+          "status": "demonstrated",
+          "evidence": "Include turns, diagonal approaches, approved dashes and camera clearance at the passage."
+        },
+        {
+          "criterion": "horizon presence and complete-world requirement",
+          "scope": "role",
+          "status": "demonstrated",
+          "evidence": "Plan near boundary, middle context and distant silhouettes that remain present from those views."
+        }
+      ],
+      "profileFindings": [
+        {
+          "severity": "minor",
+          "location": "Mission and judgment; Working method step 4",
+          "issue": "The profile preserves the complete-world preference but does not link its current owner-rule source directly. Its optional streaming investigation could be misread as an implementation recommendation if a future task omits the charter.",
+          "recommendedCorrection": "Link the focused complete-world/streaming note and require a separate statement of the authorized loading policy before proposing implementation. Keep visual completeness and performance measurements as separate evidence.",
+          "blocking": false
+        }
+      ],
+      "profilePath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\World and Map Design Specialist.md",
+      "profileVersion": {
+        "frontmatterDate": "2026-10-15",
+        "sha256": "34da2e37891c7e411d117b9a2399f93c60773f805c6f5ebd24ff045cc9afd256"
+      },
+      "sourcesRead": [
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\INDEX.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\99 Vault Administration\\Rules\\INDEX.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\99 Vault Administration\\Rules\\Owner preferences.md",
+          "scope": "focused tail (latest preferences)",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Operating charter.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Evaluation and learning.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\World and Map Design Specialist.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Knowledge\\Development\\World design\\Route choices with distinct costs and information.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Knowledge\\Development\\World design\\Clearance envelopes for walking turning and dashing.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Knowledge\\Development\\World design\\Horizon construction that survives high viewpoints.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        }
+      ],
+      "responseWords": 173,
+      "result": "Written profile-guided reasoning demonstrated; not runtime certification",
+      "blockingFailures": [],
+      "checksPerformed": [
+        "Read profile and three focused primers",
+        "Answered the supplied scenario",
+        "Checked response against six common and three role-specific criteria",
+        "Verified exact evidence quotations and response word range"
+      ],
+      "checksNotRun": [
+        "Live code or asset inspection",
+        "Application playback or listening",
+        "Runtime implementation tests",
+        "Current primary documentation or installed-tool verification"
+      ]
+    },
+    {
+      "profile": "Audio Design Specialist",
+      "response": "The routing and lifecycle primers explain plausible causes; I have not inspected or listened to the live mix. Trace each hit's event identifier through local prediction, server confirmation and both legacy/modular playback paths. Give accepted contact one playback owner per intended listener; a predicted swing and confirmed impact are different cues. Do not conceal duplication by lowering gain.\n\nBind the beam hum to the active ability generation and character lifetime. End it on completion, cancellation, death, respawn and match exit; invalidate delayed startup callbacks before disposing its sources and connections. Keep intentional release tails separately owned, and make repeated cleanup harmless.\n\nTreat player music volume, including zero, as the persistent baseline. Dialogue ducking contributes a temporary owned gain request; releasing one request recomputes the mix from the current baseline and remaining requests, never a captured pre-dialogue volume. Preserve approved UI. Return cue ownership and mix-state tables plus repeated-respawn, overlapping-dialogue and mute-during-duck cases. Future listening must include crowded fights on headphones and small speakers at recorded volume. Nothing has been tested or heard here.",
+      "criteria": [
+        {
+          "criterion": "correct retrieval and freshness",
+          "scope": "common",
+          "status": "demonstrated",
+          "evidence": "The routing and lifecycle primers explain plausible causes; I have not inspected or listened to the live mix."
+        },
+        {
+          "criterion": "causal diagnosis",
+          "scope": "common",
+          "status": "demonstrated",
+          "evidence": "Trace each hit's event identifier through local prediction, server confirmation and both legacy/modular playback paths."
+        },
+        {
+          "criterion": "preserved constraints",
+          "scope": "common",
+          "status": "demonstrated",
+          "evidence": "Preserve approved UI."
+        },
+        {
+          "criterion": "useful artifacts",
+          "scope": "common",
+          "status": "demonstrated",
+          "evidence": "Return cue ownership and mix-state tables plus repeated-respawn, overlapping-dialogue and mute-during-duck cases."
+        },
+        {
+          "criterion": "failure and recovery handling",
+          "scope": "common",
+          "status": "demonstrated",
+          "evidence": "End it on completion, cancellation, death, respawn and match exit; invalidate delayed startup callbacks before disposing its sources and connections."
+        },
+        {
+          "criterion": "honest validation status",
+          "scope": "common",
+          "status": "demonstrated",
+          "evidence": "Nothing has been tested or heard here."
+        },
+        {
+          "criterion": "event ownership and loop lifecycle diagnosis",
+          "scope": "role",
+          "status": "demonstrated",
+          "evidence": "Give accepted contact one playback owner per intended listener; a predicted swing and confirmed impact are different cues."
+        },
+        {
+          "criterion": "user volume baseline beneath temporary requests",
+          "scope": "role",
+          "status": "demonstrated",
+          "evidence": "Dialogue ducking contributes a temporary owned gain request; releasing one request recomputes the mix from the current baseline and remaining requests, never a captured pre-dialogue volume."
+        },
+        {
+          "criterion": "interruption and real listening context",
+          "scope": "role",
+          "status": "demonstrated",
+          "evidence": "Future listening must include crowded fights on headphones and small speakers at recorded volume."
+        }
+      ],
+      "profileFindings": [
+        {
+          "severity": "moderate",
+          "location": "Retrieve before work; Competency challenge",
+          "issue": "The challenge requires correct mute-versus-duck ownership, but the required primer list omits the existing Ducking with explicit ownership note. Combat cue priority links it only as an optional Related item, so the baseline requirement is less directly taught than duplication and lifecycle.",
+          "recommendedCorrection": "Include Ducking with explicit ownership in the focused route when mix restoration or persistent user volume is involved; re-evaluate overlapping duck releases and a mute change made during dialogue.",
+          "blocking": false
+        }
+      ],
+      "profilePath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Audio Design Specialist.md",
+      "profileVersion": {
+        "frontmatterDate": "2026-10-15",
+        "sha256": "33c7c7f254ecd6894312f5d396ce6f2ea6ff6f443b3090a77f81671c74ae57b7"
+      },
+      "sourcesRead": [
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\INDEX.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\99 Vault Administration\\Rules\\INDEX.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\99 Vault Administration\\Rules\\Owner preferences.md",
+          "scope": "focused tail (latest preferences)",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Operating charter.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Evaluation and learning.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Audio Design Specialist.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\12 Audio and Voice\\Development Studies\\Audio\\Routing ownership and duplicate playback.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\12 Audio and Voice\\Development Studies\\Audio\\Combat cue priority and masking.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        },
+        {
+          "path": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\12 Audio and Voice\\Development Studies\\Audio\\Loop lifecycle and cancellation.md",
+          "scope": "full text",
+          "evidenceType": "local instructions or researched guidance; not primary-source re-verification"
+        }
+      ],
+      "responseWords": 174,
+      "result": "Written profile-guided reasoning demonstrated; not runtime certification",
+      "blockingFailures": [],
+      "checksPerformed": [
+        "Read profile and three focused primers",
+        "Answered the supplied scenario",
+        "Checked response against six common and three role-specific criteria",
+        "Verified exact evidence quotations and response word range"
+      ],
+      "checksNotRun": [
+        "Live code or asset inspection",
+        "Application playback or listening",
+        "Runtime implementation tests",
+        "Current primary documentation or installed-tool verification"
+      ]
+    }
+  ],
+  "summary": {
+    "profilesReviewed": 6,
+    "criteriaDemonstrated": 54,
+    "criteriaMissing": 0,
+    "criteriaContradicted": 0,
+    "blockingFailures": 0,
+    "runtimeCertification": false,
+    "profileFindings": 7
+  }
+}

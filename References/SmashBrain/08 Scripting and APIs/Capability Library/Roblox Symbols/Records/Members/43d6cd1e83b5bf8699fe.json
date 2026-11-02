@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Beam/properties/Beam.Texture",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Beam.yaml",
+  "source_sha256": "03ce2fcd3a4333a6cc0163551f9cfed3b4a4b51d66721d88c79e3416ce066296",
+  "member_sha256": "75eef09f2bab27605f00536c0eb2360f7eb7b284010f4189900f11d41786ac20",
+  "source_ordinals": [
+    12
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Beam.Texture",
+      "summary": "The content ID of the texture to be displayed on the beam.\n",
+      "description": "The content ID of the texture to be displayed on the beam. If this\nproperty is not set, the beam will be displayed as a solid line; this also\noccurs when the texture is set to an invalid content ID or the image\nassociated with the texture has not yet loaded.\n\nThe appearance of the texture can be further modified by other beam\nproperties including `Class.Beam.Color|Color` and\n`Class.Beam.Transparency|Transparency`.\n\nScaling of the texture is determined by the\n`Class.Beam.TextureMode|TextureMode`,\n`Class.Beam.TextureLength|TextureLength`, `Class.Beam.Width0|Width0`, and\n`Class.Beam.Width1|Width1` properties.\n",
+      "code_samples": [],
+      "type": "ContentId",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

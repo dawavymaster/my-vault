@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/DraggerService/properties/DraggerService.HoverAnimateFrequency",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DraggerService.yaml",
+  "source_sha256": "9d4b43aac51e424ce3c4fb2b495782f14b2839d0b896d8d1bb261b27248a7238",
+  "member_sha256": "2cabae1610b8da8753648d9fb495234c2cce228ab3cc30dea0edb852458b0981",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "DraggerService.HoverAnimateFrequency",
+      "summary": "The frequency, in hertz, at which the hover highlight animates.\n",
+      "description": "How fast the hover highlight pulses, in cycles per second, when\n`Class.DraggerService.AnimateHover` is `true`. The value corresponds to\nStudio's hover-animation speed preference, which ranges from `0.5` (very\nslow) to `10` (very fast).\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

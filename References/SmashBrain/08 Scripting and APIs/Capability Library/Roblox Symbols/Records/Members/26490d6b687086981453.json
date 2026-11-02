@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/ImageButton/properties/ImageButton.Image",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ImageButton.yaml",
+  "source_sha256": "a759144ea458d57ceacd82724571b2370e299c670c8123af1031b8e82e5f40c9",
+  "member_sha256": "52a473f8caf0fd36d31f5dda00f4a52b18674f46730667266a0caf3322fe5e39",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ImageButton.Image",
+      "summary": "The image content displayed by the `Class.ImageButton` element. Reads and\nwrites to `Class.ImageButton.ImageContent|ImageContent`.\n",
+      "description": "This property is a content-type property that should hold the asset ID of\na decal or image uploaded to Roblox. It functions identically to\n`Class.Decal.Texture` with regards to loading the image from Roblox. The\nrendered image will be colorized using\n`Class.ImageButton.ImageColor3|ImageColor3`.\n\nNote that it is possible to make the image render as tiled, scaled to fit,\nor 9-sliced by adjusting the `Class.ImageButton.ScaleType|ScaleType`\nproperty.\n",
+      "code_samples": [
+        "Image-Hover-Lock"
+      ],
+      "type": "ContentId",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Image",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiButton"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

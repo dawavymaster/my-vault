@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/RunService/properties/RunService.RunState",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/RunService.yaml",
+  "source_sha256": "b522390159a1a4f16b748fd5db7c7d0d14973256d08ab3e26a4134f3d6d54adb",
+  "member_sha256": "6a3b89d74122169a97ee76253d12d415257e64fc2ddf04d4110597a79319c47a",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "RunService.RunState",
+      "summary": "The current run state of the game's simulation.\n",
+      "description": "An `Enum.RunState` value that reflects whether the game's simulation is\nstopped, running, or paused. Reading reports the current state; setting it\ntransitions the simulation, equivalent to `Class.RunService:Run()`,\n`Class.RunService:Pause()`, and `Class.RunService:Stop()` for the\ncorresponding states. Defaults to `Enum.RunState.Stopped`. Setting this\nproperty requires `Plugin` security.\n\nThe state reported here backs the context methods on `Class.RunService`:\nit is `Running` when `Class.RunService:IsRunning()|IsRunning()` returns\n`true`, and `Stopped` when `Class.RunService:IsEdit()|IsEdit()` returns\n`true`.\n",
+      "code_samples": [],
+      "type": "RunState",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "PluginSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Basic",
+        "PluginOrOpenCloud"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

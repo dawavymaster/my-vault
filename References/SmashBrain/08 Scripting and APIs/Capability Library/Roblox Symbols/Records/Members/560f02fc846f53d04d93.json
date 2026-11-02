@@ -1,0 +1,48 @@
+{
+  "symbol_id": "globals/Luau globals/functions/setfenv",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/globals/LuaGlobals.yaml",
+  "source_sha256": "8466a6059c989d8ebdbcfdfc15ee7737b53372af338866b7546f656f86e426ea",
+  "member_sha256": "1481673ec04c442c9c2bff69ddd479107e71b39f1d29693084e9d7b227c1ebb5",
+  "source_ordinals": [
+    19
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "setfenv",
+      "summary": "Sets the given function's environment.\n",
+      "description": "Sets the environment to be used by the given function. `f` can be a\nfunction or a number that specifies the function at that stack level:\nLevel 1 is the function calling `setfenv()`. `setfenv()` returns the given\nfunction.\n\nIf `f` is `0`, then `setfenv()` changes the environment of the running\nthread and returns no values.\n\n**WARNING:** This function allows uncontrolled change of the\nglobal/function environment and disables script optimizations. Changes to\nthe environment are not tracked by the script analysis tooling and may\nresult in missing or incorrect warnings.\n",
+      "parameters": [
+        {
+          "name": "f",
+          "type": "Variant",
+          "default": null,
+          "summary": "Either a function or a number that specifies the function at that\nstack level.\n"
+        },
+        {
+          "name": "fenv",
+          "type": "table",
+          "default": null,
+          "summary": "The function environment table to set for the specified function.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Variant",
+          "summary": "The function whose environment was set, or no value if `f` is `0`.\n"
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "code_samples": [],
+      "deprecation_message": "This function allows uncontrolled change of the global/function\nenvironment and disables script optimizations. Changes to the environment\nare not tracked by the script analysis tooling and may result in missing\nor incorrect warnings.\n"
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "global",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

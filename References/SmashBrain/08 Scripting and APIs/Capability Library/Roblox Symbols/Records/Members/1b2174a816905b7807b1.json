@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/TremoloSoundEffect/properties/TremoloSoundEffect.Depth",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TremoloSoundEffect.yaml",
+  "source_sha256": "d7ce9ea6883e867d60a1af7ee95353b6ad40f976b25e8f0b488685f8d38636e8",
+  "member_sha256": "1c596ceafde6dcdab670c50f56646554c1c46c43c0a0f723cad28390cc69bf1e",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TremoloSoundEffect.Depth",
+      "summary": "Controls how much the volume will raise and lower.\n",
+      "description": "Range: 0 to 1 (default 1) Controls how much the volume will raise and\nlower. This value ranges between 0 (minimum volume) and 1 (maximum\nvolume). If set to its minimum, the volume will not oscillate at all.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "LegacySound"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "SoundEffect"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

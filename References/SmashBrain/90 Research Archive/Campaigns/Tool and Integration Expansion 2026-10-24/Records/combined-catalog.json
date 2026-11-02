@@ -1,0 +1,1043 @@
+{
+  "assessments": 76,
+  "distinct_assessed_topics": 69,
+  "count_definition": "Includes existing tools, builtins, libraries and configuration capabilities, not only installable plugins. Different use-case studies of the same tool are grouped.",
+  "entries": [
+    {
+      "lane": "Art Animation and Media",
+      "id": "01",
+      "title": "Geometry Nodes for controlled physical kit generation",
+      "kind": "Blender builtin",
+      "decision": "Use existing",
+      "path": "Art Animation and Media/01 Geometry Nodes for controlled physical kit generation.md",
+      "sources": [
+        "geo"
+      ],
+      "canonical_topic": "Geometry Nodes for controlled physical kit generation",
+      "note_sha256": "ac92f6a1225aea1d7f740ea950c58dcf35a90b79f4eea1c3d2de7e839919c0fc"
+    },
+    {
+      "lane": "Art Animation and Media",
+      "id": "02",
+      "title": "Asset Browser as a reviewed internal library",
+      "kind": "Blender builtin",
+      "decision": "Use existing",
+      "path": "Art Animation and Media/02 Asset Browser as a reviewed internal library.md",
+      "sources": [
+        "asset"
+      ],
+      "canonical_topic": "Asset Browser as a reviewed internal library",
+      "note_sha256": "ff6df6f4ea9edd362e39335849fcfff0882e02aa207a480c6d5244c77ae0850e"
+    },
+    {
+      "lane": "Art Animation and Media",
+      "id": "03",
+      "title": "Movie Clip Editor for measured camera reference",
+      "kind": "Blender builtin",
+      "decision": "Use when reference has camera motion",
+      "path": "Art Animation and Media/03 Movie Clip Editor for measured camera reference.md",
+      "sources": [
+        "track"
+      ],
+      "canonical_topic": "Movie Clip Editor for measured camera reference",
+      "note_sha256": "71e4a1fd36d2b62389283e78935e3fd6314d0cbba9f9f7e2920a87174e6ef922"
+    },
+    {
+      "lane": "Art Animation and Media",
+      "id": "04",
+      "title": "Action baking as a constrained animation handoff",
+      "kind": "Blender builtin operator",
+      "decision": "Use only when a transfer requires sampling",
+      "path": "Art Animation and Media/04 Action baking as a constrained animation handoff.md",
+      "sources": [
+        "bake"
+      ],
+      "canonical_topic": "Action baking as a constrained animation handoff",
+      "note_sha256": "53a0ccbea1bedb8f351f751f855c95e9730c633d9a9fda27a9777699f7e9387c"
+    },
+    {
+      "lane": "Art Animation and Media",
+      "id": "05",
+      "title": "glTF exporter with a destination contract",
+      "kind": "Blender bundled import-export addon",
+      "decision": "Use existing export route",
+      "path": "Art Animation and Media/05 glTF exporter with a destination contract.md",
+      "sources": [
+        "gltf"
+      ],
+      "canonical_topic": "glTF exporter with a destination contract",
+      "note_sha256": "7670ed0255ef25a8d5ed4faa7dea51665c02bed6c1547b002471585814afa55c"
+    },
+    {
+      "lane": "Art Animation and Media",
+      "id": "06",
+      "title": "fSpy camera matching without unnecessary reinstallation",
+      "kind": "Native app plus official Blender importer",
+      "decision": "Use existing installation",
+      "path": "Art Animation and Media/06 fSpy camera matching without unnecessary reinstallation.md",
+      "sources": [
+        "fspy",
+        "fspyrepo"
+      ],
+      "canonical_topic": "fSpy camera matching without unnecessary reinstallation",
+      "note_sha256": "1b718cb6b11368afb60359c063a27ea79ec145425d9675cfef9dd87ee2fd83db"
+    },
+    {
+      "lane": "Art Animation and Media",
+      "id": "07",
+      "title": "LoopTools for local shape cleanup",
+      "kind": "Blender extension",
+      "decision": "Conditional small trial",
+      "path": "Art Animation and Media/07 LoopTools for local shape cleanup.md",
+      "sources": [
+        "loop"
+      ],
+      "canonical_topic": "LoopTools for local shape cleanup",
+      "note_sha256": "755c53e2d51d78ff37ae79299275da273bddb2c18910480d88cc82772be6a208"
+    },
+    {
+      "lane": "Art Animation and Media",
+      "id": "08",
+      "title": "Rigify only where a control rig earns its complexity",
+      "kind": "Blender bundled rigging addon",
+      "decision": "Conditional; not default for R6",
+      "path": "Art Animation and Media/08 Rigify only where a control rig earns its complexity.md",
+      "sources": [
+        "rigify"
+      ],
+      "canonical_topic": "Rigify only where a control rig earns its complexity",
+      "note_sha256": "26262b1434f97034d0ba250176b3b0ee1780d534745ee54fe265a198a0db71b8"
+    },
+    {
+      "lane": "Art Animation and Media",
+      "id": "09",
+      "title": "RetopoFlow for silhouette-preserving topology repair",
+      "kind": "Blender addon",
+      "decision": "Conditional after measured topology bottleneck",
+      "path": "Art Animation and Media/09 RetopoFlow for silhouette-preserving topology repair.md",
+      "sources": [
+        "retopo",
+        "retopolicense"
+      ],
+      "canonical_topic": "RetopoFlow for silhouette-preserving topology repair",
+      "note_sha256": "36dcd7053cf3b3ec4b2697840cfcbc68fc6e2f2ad404fb313c6de0ba973b81ec"
+    },
+    {
+      "lane": "Art Animation and Media",
+      "id": "10",
+      "title": "UVPackmaster for measurable packing constraints",
+      "kind": "Blender addon plus separate packing engine",
+      "decision": "Conditional commercial evaluation",
+      "path": "Art Animation and Media/10 UVPackmaster for measurable packing constraints.md",
+      "sources": [
+        "uvpack",
+        "uvsetup"
+      ],
+      "canonical_topic": "UVPackmaster for measurable packing constraints",
+      "note_sha256": "18c0e2a168ffa69c449911f3a35ad80fab12ab102e55a0fe3a05788a07f57b34"
+    },
+    {
+      "lane": "Art Animation and Media",
+      "id": "11",
+      "title": "TexTools for texel-density and bake diagnostics",
+      "kind": "Blender addon",
+      "decision": "Conditional; verify stale compatibility carefully",
+      "path": "Art Animation and Media/11 TexTools for texel-density and bake diagnostics.md",
+      "sources": [
+        "tex"
+      ],
+      "canonical_topic": "TexTools for texel-density and bake diagnostics",
+      "note_sha256": "b3932fc104cf2fbb4ea2108d0f4da28a1927e8904272659683fc5dd33b542b4c"
+    },
+    {
+      "lane": "Art Animation and Media",
+      "id": "12",
+      "title": "Ucupaint for layered materials that can be flattened",
+      "kind": "Blender addon or extension",
+      "decision": "Shortlist material trial",
+      "path": "Art Animation and Media/12 Ucupaint for layered materials that can be flattened.md",
+      "sources": [
+        "ucup",
+        "ucuprepo"
+      ],
+      "canonical_topic": "Ucupaint for layered materials that can be flattened",
+      "note_sha256": "5a96fe59660d76027efb18fa8972a9d705ddfe789a336e5173bc690fafdf719d"
+    },
+    {
+      "lane": "Art Animation and Media",
+      "id": "13",
+      "title": "Eclipse Video for synchronized reference review",
+      "kind": "Native companion app with local bridge",
+      "decision": "Shortlist existing-first companion check",
+      "path": "Art Animation and Media/13 Eclipse Video for synchronized reference review.md",
+      "sources": [
+        "eclipsevideo",
+        "eclipsevideorelease"
+      ],
+      "canonical_topic": "Eclipse Video for synchronized reference review",
+      "note_sha256": "a37fe85201726c013ea773a8312b4246802fe2e8552d85b511744675461bb02e"
+    },
+    {
+      "lane": "Art Animation and Media",
+      "id": "14",
+      "title": "Eclipse Blender bridge with explicit direction and outputs",
+      "kind": "Blender addon with local companion transport",
+      "decision": "Preserve existing bridge; validate before upgrade",
+      "path": "Art Animation and Media/14 Eclipse Blender bridge with explicit direction and outputs.md",
+      "sources": [
+        "eclipsebridge",
+        "eclipsebridgerelease"
+      ],
+      "canonical_topic": "Eclipse Blender bridge with explicit direction and outputs",
+      "note_sha256": "4b5879d0a535cdb351056772f7bdfbca4a9cbe5856c083a36615710183d8909c"
+    },
+    {
+      "lane": "Art Animation and Media",
+      "id": "15",
+      "title": "Krita for authored flipbooks and image automation",
+      "kind": "Native painting app with Python plugin API",
+      "decision": "Shortlist raster authoring trial",
+      "path": "Art Animation and Media/15 Krita for authored flipbooks and image automation.md",
+      "sources": [
+        "krita",
+        "kritaanim",
+        "kritalicense"
+      ],
+      "canonical_topic": "Krita for authored flipbooks and image automation",
+      "note_sha256": "5365fcbfecf27b737492d39873095ee30230ad663b891afb5be30512704e149c"
+    },
+    {
+      "lane": "Art Animation and Media",
+      "id": "16",
+      "title": "Material Maker for reproducible procedural textures",
+      "kind": "Native app with documented CLI export",
+      "decision": "Shortlist procedural texture trial",
+      "path": "Art Animation and Media/16 Material Maker for reproducible procedural textures.md",
+      "sources": [
+        "maker",
+        "makerexport",
+        "makercli"
+      ],
+      "canonical_topic": "Material Maker for reproducible procedural textures",
+      "note_sha256": "723870cf3807c2246408cb0bcada15482e01b5d89a1149a8287df37100d9302c"
+    },
+    {
+      "lane": "Art Animation and Media",
+      "id": "17",
+      "title": "Substance Painter when complex material work justifies cost",
+      "kind": "Native commercial app with integrated Python API",
+      "decision": "Conditional commercial option",
+      "path": "Art Animation and Media/17 Substance Painter when complex material work justifies cost.md",
+      "sources": [
+        "painter",
+        "painterapi",
+        "painterrelease"
+      ],
+      "canonical_topic": "Substance Painter when complex material work justifies cost",
+      "note_sha256": "0160a23c7ef0f82c0918b43307544c9ba56d0b8be4b975f066125b945ec8c87a"
+    },
+    {
+      "lane": "Art Animation and Media",
+      "id": "18",
+      "title": "Audacity macros and scripting with version awareness",
+      "kind": "Native audio editor plus named-pipe module",
+      "decision": "Conditional stable-build audio cleanup",
+      "path": "Art Animation and Media/18 Audacity macros and scripting with version awareness.md",
+      "sources": [
+        "audacity",
+        "audacitymacro",
+        "audacityalpha",
+        "audacitylicense"
+      ],
+      "canonical_topic": "Audacity macros and scripting with version awareness",
+      "note_sha256": "b5cab9d96199620bc0eddd3b41d2923982de2e69c513837a4c7257ccb7ad7082"
+    },
+    {
+      "lane": "Art Animation and Media",
+      "id": "19",
+      "title": "REAPER and ReaScript for cue-based sound production",
+      "kind": "Native DAW with embedded scripting",
+      "decision": "Conditional when multi-track work warrants a DAW",
+      "path": "Art Animation and Media/19 REAPER and ReaScript for cue-based sound production.md",
+      "sources": [
+        "reaper",
+        "reaperscript"
+      ],
+      "canonical_topic": "REAPER and ReaScript for cue-based sound production",
+      "note_sha256": "fd4a6c4fed523b6920d027c1b82d75ce7946ca0c74e8b390dc411090de466765"
+    },
+    {
+      "lane": "Art Animation and Media",
+      "id": "20",
+      "title": "OBS native WebSocket for repeatable capture",
+      "kind": "Native capture app with built-in WebSocket API",
+      "decision": "Shortlist capture automation",
+      "path": "Art Animation and Media/20 OBS native WebSocket for repeatable capture.md",
+      "sources": [
+        "obs",
+        "obslicense"
+      ],
+      "canonical_topic": "OBS native WebSocket for repeatable capture",
+      "note_sha256": "59bded60b6c58c401c2760705cb7ddc4dedc0413fe84ca97b151b2078c8e735d"
+    },
+    {
+      "lane": "Art Animation and Media",
+      "id": "21",
+      "title": "FFmpeg and ffprobe as the media evidence layer",
+      "kind": "CLI tools; not an MCP server",
+      "decision": "Shortlist inspect-existing CLI",
+      "path": "Art Animation and Media/21 FFmpeg and ffprobe as the media evidence layer.md",
+      "sources": [
+        "ffprobe",
+        "fflicense",
+        "ffnews"
+      ],
+      "canonical_topic": "FFmpeg",
+      "note_sha256": "6cc97cf6b8fbeff851893bd9e78bf43836dd5b24f6f7fb8085802209e2d6a7cb"
+    },
+    {
+      "lane": "Art Animation and Media",
+      "id": "22",
+      "title": "Kdenlive for trailer assembly and render handoff",
+      "kind": "Native nonlinear editor with generated render scripts",
+      "decision": "Shortlist if no suitable editor already present",
+      "path": "Art Animation and Media/22 Kdenlive for trailer assembly and render handoff.md",
+      "sources": [
+        "kdenlive",
+        "kdenproxy",
+        "kdenrender"
+      ],
+      "canonical_topic": "Kdenlive for trailer assembly and render handoff",
+      "note_sha256": "a4cb9f003fb2280df20342a007aef3c77d7da6d62c48cc304cb99c48fa8d9975"
+    },
+    {
+      "lane": "Art Animation and Media",
+      "id": "23",
+      "title": "VFX Forge existing plugin and runtime export contract",
+      "kind": "Existing Roblox Studio plugin plus separately versioned runtime",
+      "decision": "Preserve primary Forge workflow; audit existing contract",
+      "path": "Art Animation and Media/23 VFX Forge existing plugin and runtime export contract.md",
+      "sources": [
+        "forgepublisher",
+        "forgerepo",
+        "forgesource",
+        "forgetypes",
+        "forgeattrs",
+        "forgelicense",
+        "forgeusage"
+      ],
+      "canonical_topic": "VFX Forge existing plugin and runtime export contract",
+      "note_sha256": "9f22efd62e3c4ecf589dbd95a65e79b888b0440b8b94cdff2f85a7313d802fae"
+    },
+    {
+      "lane": "Roblox Engineering and Optimization",
+      "id": "01",
+      "title": "Official Studio MCP - verify the actual session",
+      "kind": "Built-in MCP server",
+      "decision": "Use existing connection after identity and capability verification",
+      "path": "Roblox Engineering and Optimization/Candidates/01 Official Studio MCP - verify the actual session.md",
+      "sources": [
+        "mcp"
+      ],
+      "canonical_topic": "Official Studio MCP - verify the actual session",
+      "note_sha256": "0aceff3f9c2a8f3115933a76ae0391b9a9bbdfa802e0f1363acafbf42be18181"
+    },
+    {
+      "lane": "Roblox Engineering and Optimization",
+      "id": "02",
+      "title": "MicroProfiler - frame spikes before optimization",
+      "kind": "Built-in client and Studio profiler",
+      "decision": "High-value existing tool; capture before proposing a fix",
+      "path": "Roblox Engineering and Optimization/Candidates/02 MicroProfiler - frame spikes before optimization.md",
+      "sources": [
+        "micro"
+      ],
+      "canonical_topic": "MicroProfiler",
+      "note_sha256": "af72a5049ddb473cc8fc356cdbbb386ed9fe6784fb0d31ec2b352245caccb8df"
+    },
+    {
+      "lane": "Roblox Engineering and Optimization",
+      "id": "03",
+      "title": "Scene Analysis - resource ownership and repeated-use growth",
+      "kind": "Built-in Studio resource inspector with engine API",
+      "decision": "High-value existing tool; use repeated lifecycle measurements",
+      "path": "Roblox Engineering and Optimization/Candidates/03 Scene Analysis - resource ownership and repeated-use growth.md",
+      "sources": [
+        "scene",
+        "scene-api"
+      ],
+      "canonical_topic": "Scene Analysis - resource ownership and repeated-use growth",
+      "note_sha256": "b46bd4ea1f732bce2ae5e52b5a609a22a3a479b97190a0201d1bfe85bc6075ea"
+    },
+    {
+      "lane": "Roblox Engineering and Optimization",
+      "id": "04",
+      "title": "Script Profiler - CPU attribution without confusing waiting",
+      "kind": "Built-in Developer Console profiler",
+      "decision": "Use for script CPU questions; pair with engine timelines",
+      "path": "Roblox Engineering and Optimization/Candidates/04 Script Profiler - CPU attribution without confusing waiting.md",
+      "sources": [
+        "script",
+        "script-api"
+      ],
+      "canonical_topic": "Script Profiler - CPU attribution without confusing waiting",
+      "note_sha256": "48eafd544ed697427d14649995496cc8714a87ba7128457ea9627e166f676157"
+    },
+    {
+      "lane": "Roblox Engineering and Optimization",
+      "id": "05",
+      "title": "Network Simulator - asymmetric latency and recovery",
+      "kind": "Built-in Studio test tool; documented beta",
+      "decision": "Conditional on installed availability; do not enable settings in research",
+      "path": "Roblox Engineering and Optimization/Candidates/05 Network Simulator - asymmetric latency and recovery.md",
+      "sources": [
+        "network",
+        "testing"
+      ],
+      "canonical_topic": "Network Simulator - asymmetric latency and recovery",
+      "note_sha256": "a22a5408d0f4e9520ebb548e3913e39c8500cb4487fb2cfdcb57a31e4b56d5c2"
+    },
+    {
+      "lane": "Roblox Engineering and Optimization",
+      "id": "06",
+      "title": "Rojo - preserve ownership before synchronizing",
+      "kind": "CLI plus Studio synchronization plugin",
+      "decision": "Existing pipeline reference; do not reinstall or silently migrate",
+      "path": "Roblox Engineering and Optimization/Candidates/06 Rojo - preserve ownership before synchronizing.md",
+      "sources": [
+        "rojo-rbx/rojo"
+      ],
+      "canonical_topic": "Rojo - preserve ownership before synchronizing",
+      "note_sha256": "0d94fad7c313b1d8e31291a69969aae843264dfae14a262acb1445e807d301ed"
+    },
+    {
+      "lane": "Roblox Engineering and Optimization",
+      "id": "07",
+      "title": "Wally - review dependency closure not just a package name",
+      "kind": "CLI and package registry ecosystem",
+      "decision": "Good fit if a real dependency need exists; prior archive already available",
+      "path": "Roblox Engineering and Optimization/Candidates/07 Wally - review dependency closure not just a package name.md",
+      "sources": [
+        "UpliftGames/wally"
+      ],
+      "canonical_topic": "Wally - review dependency closure not just a package name",
+      "note_sha256": "82c9a2b56f8d4e5c498d2c5d472245e41915c9f853bfc9551b4bb77e67c7edbf"
+    },
+    {
+      "lane": "Roblox Engineering and Optimization",
+      "id": "08",
+      "title": "pesde - evaluate cross-runtime packages without migrating blindly",
+      "kind": "CLI package manager",
+      "decision": "Conditional experiment for a real Roblox plus offline-Luau need",
+      "path": "Roblox Engineering and Optimization/Candidates/08 pesde - evaluate cross-runtime packages without migrating blindly.md",
+      "sources": [
+        "pesde-pkg/pesde",
+        "pesde-roblox",
+        "pesde-deps"
+      ],
+      "canonical_topic": "pesde - evaluate cross-runtime packages without migrating blindly",
+      "note_sha256": "12c7cbd39733dec4ad17f85b907e3d79244fb0f6cc0ee50dd77a682bd838b36f"
+    },
+    {
+      "lane": "Roblox Engineering and Optimization",
+      "id": "09",
+      "title": "Rokit - pin tools before measuring reproducibility",
+      "kind": "CLI toolchain manager",
+      "decision": "Existing pinned toolchain; preserve and validate rather than install or migrate",
+      "path": "Roblox Engineering and Optimization/Candidates/09 Rokit - pin tools before measuring reproducibility.md",
+      "sources": [
+        "rojo-rbx/rokit"
+      ],
+      "canonical_topic": "Rokit - pin tools before measuring reproducibility",
+      "note_sha256": "c48b8e13852369e434c9ae94d978e51ccbf7e043fce213b68a5659b8cb70290c"
+    },
+    {
+      "lane": "Roblox Engineering and Optimization",
+      "id": "10",
+      "title": "Lune - offline authoring automation with honest engine limits",
+      "kind": "Standalone Luau runtime and tooling libraries",
+      "decision": "Useful for pure logic and file tooling; not a Roblox game emulator",
+      "path": "Roblox Engineering and Optimization/Candidates/10 Lune - offline authoring automation with honest engine limits.md",
+      "sources": [
+        "lune-org/lune"
+      ],
+      "canonical_topic": "Lune - offline authoring automation with honest engine limits",
+      "note_sha256": "2ec05d109f0c8c01e4a33dd6b84be35f02c1ed078c9672a52cb4c2a756747986"
+    },
+    {
+      "lane": "Roblox Engineering and Optimization",
+      "id": "11",
+      "title": "Luau analyzer - catch type contracts before runtime",
+      "kind": "Official language CLI and static analyzer",
+      "decision": "High-value narrow checks with correct environment definitions",
+      "path": "Roblox Engineering and Optimization/Candidates/11 Luau analyzer - catch type contracts before runtime.md",
+      "sources": [
+        "luau-lang/luau"
+      ],
+      "canonical_topic": "Luau analyzer - catch type contracts before runtime",
+      "note_sha256": "0d16c8f762bd2861f08f599172d24caca05983ffd0ec07a78f828138b253ebd6"
+    },
+    {
+      "lane": "Roblox Engineering and Optimization",
+      "id": "12",
+      "title": "StyLua - stable review diffs without semantic promises",
+      "kind": "CLI formatter with editor and language-server options",
+      "decision": "Existing StyLua 2.5.2; evaluate scoped check-only use",
+      "path": "Roblox Engineering and Optimization/Candidates/12 StyLua - stable review diffs without semantic promises.md",
+      "sources": [
+        "JohnnyMorganz/StyLua"
+      ],
+      "canonical_topic": "StyLua",
+      "note_sha256": "2097e5db9160dda5719ddb9e813572d8bdc3dfc5158d7cfc0021917339cdcea8"
+    },
+    {
+      "lane": "Roblox Engineering and Optimization",
+      "id": "13",
+      "title": "Selene - reproducible linting with pinned Roblox definitions",
+      "kind": "CLI linter",
+      "decision": "Existing Selene 0.32.0; verify pinned definitions and file coverage",
+      "path": "Roblox Engineering and Optimization/Candidates/13 Selene - reproducible linting with pinned Roblox definitions.md",
+      "sources": [
+        "Kampfkarren/selene",
+        "selene-roblox",
+        "selene-cli"
+      ],
+      "canonical_topic": "Selene",
+      "note_sha256": "7120c084cde3456677ce89cc4c10e493622e9bfa453a12b41a156c0e7f2dc7c8"
+    },
+    {
+      "lane": "Roblox Engineering and Optimization",
+      "id": "14",
+      "title": "TestEZ - legacy framework with an archived upstream",
+      "kind": "Roblox Lua test framework/library",
+      "decision": "Legacy compatibility only; not an actively maintained default",
+      "path": "Roblox Engineering and Optimization/Candidates/14 TestEZ - legacy framework with an archived upstream.md",
+      "sources": [
+        "Roblox/testez"
+      ],
+      "canonical_topic": "TestEZ",
+      "note_sha256": "6b097a1d91b4f8d045576b80b3614a25381c501a0682a949d92570d9e6711031"
+    },
+    {
+      "lane": "Roblox Engineering and Optimization",
+      "id": "15",
+      "title": "roblox-ts - compiler choice with a migration cost",
+      "kind": "TypeScript-to-Luau compiler toolchain",
+      "decision": "Evaluate only for a justified new subsystem; no game-wide rewrite",
+      "path": "Roblox Engineering and Optimization/Candidates/15 roblox-ts - compiler choice with a migration cost.md",
+      "sources": [
+        "roblox-ts/roblox-ts"
+      ],
+      "canonical_topic": "roblox-ts - compiler choice with a migration cost",
+      "note_sha256": "b37526059373f1e0980cf6295201d7f4c09b8de408a9ba0a26c1edce75a8c085"
+    },
+    {
+      "lane": "Roblox Engineering and Optimization",
+      "id": "16",
+      "title": "run-in-roblox - old runner requiring a compatibility gate",
+      "kind": "CLI that launches Studio for script execution",
+      "decision": "Defer new adoption; compare existing official testing surfaces first",
+      "path": "Roblox Engineering and Optimization/Candidates/16 run-in-roblox - old runner requiring a compatibility gate.md",
+      "sources": [
+        "rojo-rbx/run-in-roblox",
+        "testing"
+      ],
+      "canonical_topic": "run-in-roblox - old runner requiring a compatibility gate",
+      "note_sha256": "a1af75eb96ebebab5360fa84490fbadaaeea4ea617069f034c18633cb1d5a827"
+    },
+    {
+      "lane": "Roblox Engineering and Optimization",
+      "id": "17",
+      "title": "darklua - transformation as a reviewed build step",
+      "kind": "CLI source transformer and bundler",
+      "decision": "Conditional for a defined packaging need; preserve readable source",
+      "path": "Roblox Engineering and Optimization/Candidates/17 darklua - transformation as a reviewed build step.md",
+      "sources": [
+        "seaofvoices/darklua"
+      ],
+      "canonical_topic": "darklua - transformation as a reviewed build step",
+      "note_sha256": "95da17d71a341ddbed9de344ac4bf7dd9396a1da12249caefa80ae42aac47526"
+    },
+    {
+      "lane": "Roblox Engineering and Optimization",
+      "id": "18",
+      "title": "Luau Language Server - editor intelligence tied to the real tree",
+      "kind": "Language server, editor extension and optional Studio companion",
+      "decision": "High-value if source maps match; earlier packages already archived",
+      "path": "Roblox Engineering and Optimization/Candidates/18 Luau Language Server - editor intelligence tied to the real tree.md",
+      "sources": [
+        "JohnnyMorganz/luau-lsp"
+      ],
+      "canonical_topic": "Luau Language Server - editor intelligence tied to the real tree",
+      "note_sha256": "0a75a86588aa122cbca545189cb16e2535d546538c0574fab4b12a04de9b4252"
+    },
+    {
+      "lane": "Roblox Engineering and Optimization",
+      "id": "19",
+      "title": "Open Cloud place publishing - gated release integration",
+      "kind": "Hosted Roblox API",
+      "decision": "Document only; no automatic publishing authorization",
+      "path": "Roblox Engineering and Optimization/Candidates/19 Open Cloud place publishing - gated release integration.md",
+      "sources": [
+        "publish"
+      ],
+      "canonical_topic": "Open Cloud publishing",
+      "note_sha256": "9911e1e64ea9e7c5c53850deff409f8f06dbc6cd6b44ed37f744e91c0758b3d0"
+    },
+    {
+      "lane": "Roblox Engineering and Optimization",
+      "id": "20",
+      "title": "GitHub Actions - reproducible checks separated from deployment",
+      "kind": "Hosted CI workflow service",
+      "decision": "Potential fit for source checks; current account and repository setup unverified",
+      "path": "Roblox Engineering and Optimization/Candidates/20 GitHub Actions - reproducible checks separated from deployment.md",
+      "sources": [
+        "actions-security",
+        "actions-cost"
+      ],
+      "canonical_topic": "GitHub Actions",
+      "note_sha256": "4a8bf24ee914ddc2073f4fce90ee123c240353fad51967e3e2ee62025e08abff"
+    },
+    {
+      "lane": "Production Testing and Services",
+      "id": "C01",
+      "title": "Playwright for browser acceptance and trace evidence",
+      "kind": "test-library",
+      "decision": "conditional bounded pilot; no installation or account changes performed",
+      "path": "Production Testing and Services/C01 Playwright for browser acceptance and trace evidence.md",
+      "sources": [
+        "S01"
+      ],
+      "canonical_topic": "Playwright for browser acceptance and trace evidence",
+      "note_sha256": "9047915bb49dc8dc106dca21117aaa4303fb7300d9d5cf6947e3a94de8d7abe4"
+    },
+    {
+      "lane": "Production Testing and Services",
+      "id": "C02",
+      "title": "axe for automated web accessibility checks",
+      "kind": "accessibility-library",
+      "decision": "conditional bounded pilot; no installation or account changes performed",
+      "path": "Production Testing and Services/C02 axe for automated web accessibility checks.md",
+      "sources": [
+        "S02",
+        "S03"
+      ],
+      "canonical_topic": "axe for automated web accessibility checks",
+      "note_sha256": "82d1c6b1fe915daa7e5128c68966c63bb73db18087a2413a8a8890e9b3e334dd"
+    },
+    {
+      "lane": "Production Testing and Services",
+      "id": "C03",
+      "title": "Chrome DevTools MCP for targeted browser diagnosis",
+      "kind": "standard-MCP-and-CLI",
+      "decision": "conditional bounded pilot; no installation or account changes performed",
+      "path": "Production Testing and Services/C03 Chrome DevTools MCP for targeted browser diagnosis.md",
+      "sources": [
+        "S04"
+      ],
+      "canonical_topic": "Chrome DevTools MCP for targeted browser diagnosis",
+      "note_sha256": "3eab00af06c568e086e22d1b9493651750a2624fd4d099bf8618ab4c3b7d5d1f"
+    },
+    {
+      "lane": "Production Testing and Services",
+      "id": "C04",
+      "title": "Sentry MCP for existing error investigation",
+      "kind": "hosted-standard-MCP",
+      "decision": "conditional bounded pilot; no installation or account changes performed",
+      "path": "Production Testing and Services/C04 Sentry MCP for existing error investigation.md",
+      "sources": [
+        "S05"
+      ],
+      "canonical_topic": "Sentry MCP for existing error investigation",
+      "note_sha256": "fb2922ca9bd36442781742f32740ef10ffdfad04a9542c5ba3a53782c9e19d28"
+    },
+    {
+      "lane": "Production Testing and Services",
+      "id": "C05",
+      "title": "PostHog MCP for existing product evidence",
+      "kind": "hosted-standard-MCP",
+      "decision": "conditional bounded pilot; no installation or account changes performed",
+      "path": "Production Testing and Services/C05 PostHog MCP for existing product evidence.md",
+      "sources": [
+        "S06"
+      ],
+      "canonical_topic": "PostHog MCP for existing product evidence",
+      "note_sha256": "43d82c57b3bcb9f2c3677c9d83eab3c1b11075274a5fe985be306498a84215fa"
+    },
+    {
+      "lane": "Production Testing and Services",
+      "id": "C06",
+      "title": "GameAnalytics Roblox SDK as a native integration candidate",
+      "kind": "Roblox-SDK-and-hosted-service",
+      "decision": "conditional bounded pilot; no installation or account changes performed",
+      "path": "Production Testing and Services/C06 GameAnalytics Roblox SDK as a native integration candidate.md",
+      "sources": [
+        "S07"
+      ],
+      "canonical_topic": "GameAnalytics Roblox SDK as a native integration candidate",
+      "note_sha256": "1c05cdeee1dad9f558e5385ab17d9ef055178d5260deac9940118c29706e085e"
+    },
+    {
+      "lane": "Production Testing and Services",
+      "id": "C07",
+      "title": "Linear MCP for evidence-based issue triage",
+      "kind": "hosted-standard-MCP",
+      "decision": "conditional bounded pilot; no installation or account changes performed",
+      "path": "Production Testing and Services/C07 Linear MCP for evidence-based issue triage.md",
+      "sources": [
+        "S08"
+      ],
+      "canonical_topic": "Linear MCP for evidence-based issue triage",
+      "note_sha256": "a1fdbc0ce95ce56973da0257bebf737b903071bf7d26344e6dab778c7648ccdb"
+    },
+    {
+      "lane": "Production Testing and Services",
+      "id": "C08",
+      "title": "GitHub Actions for scoped repeatable checks",
+      "kind": "CI-service",
+      "decision": "conditional bounded pilot; no installation or account changes performed",
+      "path": "Production Testing and Services/C08 GitHub Actions for scoped repeatable checks.md",
+      "sources": [
+        "S09"
+      ],
+      "canonical_topic": "GitHub Actions",
+      "note_sha256": "d79ff55ee79ff6d3339384857ca76c1ec7a12df3e8f631cc24c600039d2af3fa"
+    },
+    {
+      "lane": "Production Testing and Services",
+      "id": "C09",
+      "title": "Roblox Open Cloud publishing as a gated delivery boundary",
+      "kind": "platform-API",
+      "decision": "conditional bounded pilot; no installation or account changes performed",
+      "path": "Production Testing and Services/C09 Roblox Open Cloud publishing as a gated delivery boundary.md",
+      "sources": [
+        "S10"
+      ],
+      "canonical_topic": "Open Cloud publishing",
+      "note_sha256": "61d1d4b285c208aeea42a3c79086e8fb03f92189ac28e9218f4113d836499209"
+    },
+    {
+      "lane": "Production Testing and Services",
+      "id": "C10",
+      "title": "Roblox MicroProfiler for native performance evidence",
+      "kind": "built-in-Roblox-tool",
+      "decision": "conditional bounded pilot; no installation or account changes performed",
+      "path": "Production Testing and Services/C10 Roblox MicroProfiler for native performance evidence.md",
+      "sources": [
+        "S11"
+      ],
+      "canonical_topic": "MicroProfiler",
+      "note_sha256": "70520d37632781866e87d42001eb2e3efa7e6a0b083b9bd9c5567550bc0ee5aa"
+    },
+    {
+      "lane": "Production Testing and Services",
+      "id": "C11",
+      "title": "Roblox AnalyticsService for native gameplay questions",
+      "kind": "built-in-platform-service",
+      "decision": "conditional bounded pilot; no installation or account changes performed",
+      "path": "Production Testing and Services/C11 Roblox AnalyticsService for native gameplay questions.md",
+      "sources": [
+        "S12",
+        "S13"
+      ],
+      "canonical_topic": "Roblox AnalyticsService for native gameplay questions",
+      "note_sha256": "0bdd036a5cc15aeae01c94dba5b90a0fe2d091e3d770f9d58d80eb49987f9d64"
+    },
+    {
+      "lane": "Production Testing and Services",
+      "id": "C12",
+      "title": "Figma MCP for bounded design handoff",
+      "kind": "standard-MCP-and-exposed-connector",
+      "decision": "conditional bounded pilot; no installation or account changes performed",
+      "path": "Production Testing and Services/C12 Figma MCP for bounded design handoff.md",
+      "sources": [
+        "S14"
+      ],
+      "canonical_topic": "Figma MCP for bounded design handoff",
+      "note_sha256": "9d10b367bbc840f5834d067fcf3a73ab3ef74ab41bb4e4c7abc42481e8f1dabd"
+    },
+    {
+      "lane": "Production Testing and Services",
+      "id": "C13",
+      "title": "Storybook for a web component state laboratory",
+      "kind": "web-component-workbench",
+      "decision": "conditional bounded pilot; no installation or account changes performed",
+      "path": "Production Testing and Services/C13 Storybook for a web component state laboratory.md",
+      "sources": [
+        "S15"
+      ],
+      "canonical_topic": "Storybook for a web component state laboratory",
+      "note_sha256": "e955749f737938f260f0c8b1fbe102d4c9f8c836b804a3721b9dbff3c200a7de"
+    },
+    {
+      "lane": "Production Testing and Services",
+      "id": "C14",
+      "title": "Vitest for JavaScript support-tool logic",
+      "kind": "test-framework",
+      "decision": "conditional bounded pilot; no installation or account changes performed",
+      "path": "Production Testing and Services/C14 Vitest for JavaScript support-tool logic.md",
+      "sources": [
+        "S16"
+      ],
+      "canonical_topic": "Vitest for JavaScript support-tool logic",
+      "note_sha256": "4181332002a5cf37dee060c298dd44705aa54ebab63954c560680b0819ca48cc"
+    },
+    {
+      "lane": "Production Testing and Services",
+      "id": "C15",
+      "title": "TestEZ for focused Roblox logic contracts",
+      "kind": "Roblox-test-library",
+      "decision": "defer new adoption; retain existing pinned tests only with owned compatibility and migration evidence",
+      "path": "Production Testing and Services/C15 TestEZ for focused Roblox logic contracts.md",
+      "sources": [
+        "S17",
+        "S18"
+      ],
+      "canonical_topic": "TestEZ",
+      "note_sha256": "3e779edfe1e4bd6346bb323179714ba4778c3c3faafe3e3de012cb356ac654d3"
+    },
+    {
+      "lane": "Production Testing and Services",
+      "id": "C16",
+      "title": "Selene for Roblox-aware static diagnostics",
+      "kind": "local-linter",
+      "decision": "conditional bounded pilot; no installation or account changes performed",
+      "path": "Production Testing and Services/C16 Selene for Roblox-aware static diagnostics.md",
+      "sources": [
+        "S19"
+      ],
+      "canonical_topic": "Selene",
+      "note_sha256": "8a8575975c3c0bf39ef83620e46903dad1c2370fe6150b562cb2c5202c501ad9"
+    },
+    {
+      "lane": "Production Testing and Services",
+      "id": "C17",
+      "title": "StyLua for controlled formatting and review clarity",
+      "kind": "local-formatter",
+      "decision": "conditional bounded pilot; no installation or account changes performed",
+      "path": "Production Testing and Services/C17 StyLua for controlled formatting and review clarity.md",
+      "sources": [
+        "S20"
+      ],
+      "canonical_topic": "StyLua",
+      "note_sha256": "544680a625dab3c8e737d5712c0ef1debdc53c1fd4c4cad65335a485688df870"
+    },
+    {
+      "lane": "Production Testing and Services",
+      "id": "C18",
+      "title": "ffprobe and FFmpeg for local media evidence",
+      "kind": "local-media-CLI",
+      "decision": "conditional bounded pilot; no installation or account changes performed",
+      "path": "Production Testing and Services/C18 ffprobe and FFmpeg for local media evidence.md",
+      "sources": [
+        "S21"
+      ],
+      "canonical_topic": "FFmpeg",
+      "note_sha256": "eba25f03989b2704e97e787c35155795c260c4996188d1bdb5a0b3cf119d9746"
+    },
+    {
+      "lane": "Production Testing and Services",
+      "id": "C19",
+      "title": "Roblox native test modes and scripted test services",
+      "kind": "built-in-Studio-testing",
+      "decision": "conditional bounded pilot; no installation or account changes performed",
+      "path": "Production Testing and Services/C19 Roblox native test modes and scripted test services.md",
+      "sources": [
+        "S22",
+        "S24",
+        "S25"
+      ],
+      "canonical_topic": "Roblox native test modes and scripted test services",
+      "note_sha256": "8c6c93b2ed5030b399feca9ab54d38fa2dcdbc17372171e91988f8efc6656337"
+    },
+    {
+      "lane": "Production Testing and Services",
+      "id": "C20",
+      "title": "Roblox Developer Console for native diagnostic evidence",
+      "kind": "built-in-client-tool",
+      "decision": "conditional bounded pilot; no installation or account changes performed",
+      "path": "Production Testing and Services/C20 Roblox Developer Console for native diagnostic evidence.md",
+      "sources": [
+        "S23"
+      ],
+      "canonical_topic": "Roblox Developer Console for native diagnostic evidence",
+      "note_sha256": "6522808738bd4f54eb8f435194a15480e78189303e42bde12655d63865abcf2d"
+    },
+    {
+      "lane": "Connections and Knowledge",
+      "id": "C01",
+      "title": "Context7 documentation retrieval",
+      "kind": "Remote MCP or CLI",
+      "decision": "Directory available; public HTTP probe passed; quality pilot still required",
+      "path": "Connections and Knowledge/C01 - Context7 documentation retrieval.md",
+      "sources": [
+        "https://github.com/upstash/context7",
+        "https://context7.com/plans",
+        "https://context7.com/docs/search-api",
+        "https://context7.com/roblox/creator-docs"
+      ],
+      "canonical_topic": "Context7 documentation retrieval",
+      "note_sha256": "b17f1c6719e244656f7e723d8c555b991d8ba3b74e01e7e1aa75eab50adefd61"
+    },
+    {
+      "lane": "Connections and Knowledge",
+      "id": "C02",
+      "title": "Firecrawl structured research intake",
+      "kind": "Hosted connector or MCP",
+      "decision": "Directory available; official docs reviewed; no account or crawl executed",
+      "path": "Connections and Knowledge/C02 - Firecrawl structured research intake.md",
+      "sources": [
+        "https://docs.firecrawl.dev/mcp-server",
+        "https://docs.firecrawl.dev/features/crawl",
+        "https://www.firecrawl.dev/pricing"
+      ],
+      "canonical_topic": "Firecrawl structured research intake",
+      "note_sha256": "4257bab207bd1e6d323ad4692c02cf49cf6de47a707e38d8f6324ece662ad62c"
+    },
+    {
+      "lane": "Connections and Knowledge",
+      "id": "C03",
+      "title": "OpenAI developer documentation MCP",
+      "kind": "Official remote read-only MCP",
+      "decision": "Documented; not configured in inspected local files",
+      "path": "Connections and Knowledge/C03 - OpenAI developer documentation MCP.md",
+      "sources": [
+        "https://developers.openai.com/learn/docs-mcp"
+      ],
+      "canonical_topic": "OpenAI developer documentation MCP",
+      "note_sha256": "c82e022fce66a90be5d9ba265324e8f8158cc4ce616e7a961c77a6ff010e9c0a"
+    },
+    {
+      "lane": "Connections and Knowledge",
+      "id": "C04",
+      "title": "MCP Inspector connection diagnostics",
+      "kind": "Developer diagnostic application and CLI",
+      "decision": "Primary docs reviewed; not installed or run",
+      "path": "Connections and Knowledge/C04 - MCP Inspector connection diagnostics.md",
+      "sources": [
+        "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector"
+      ],
+      "canonical_topic": "MCP Inspector connection diagnostics",
+      "note_sha256": "f44a380ccb9b58b72f81f43598fdf92669ec8a5fd3a382f89a22d36efe2c4925"
+    },
+    {
+      "lane": "Connections and Knowledge",
+      "id": "C05",
+      "title": "MCP Registry discovery and publisher verification",
+      "kind": "Public catalog and registry API",
+      "decision": "Research source available; not an installation approval",
+      "path": "Connections and Knowledge/C05 - MCP Registry discovery and publisher verification.md",
+      "sources": [
+        "https://github.com/modelcontextprotocol/registry/blob/main/docs/modelcontextprotocol-io/moderation-policy.mdx"
+      ],
+      "canonical_topic": "MCP Registry discovery and publisher verification",
+      "note_sha256": "4cf0e82d1f9df3ea98bc5caa3ab32bf0c93e5f62b5af1cd8cfcbd5185bc823f5"
+    },
+    {
+      "lane": "Connections and Knowledge",
+      "id": "C06",
+      "title": "Agent Skills packaging and existing Claude plugins",
+      "kind": "Instruction and workflow packaging",
+      "decision": "Existing project skills and Claude plugin installations detected",
+      "path": "Connections and Knowledge/C06 - Agent Skills packaging and existing Claude plugins.md",
+      "sources": [
+        "https://agentskills.io/specification",
+        "https://code.claude.com/docs/en/plugins"
+      ],
+      "canonical_topic": "Agent Skills packaging and existing Claude plugins",
+      "note_sha256": "22e49196a22d7f728ecb1048c9ddf6ee7fb1ece1ce0d3b5611eea68a632d31dc"
+    },
+    {
+      "lane": "Connections and Knowledge",
+      "id": "C07",
+      "title": "Claude MCP scope and version compatibility",
+      "kind": "Client configuration capability",
+      "decision": "Claude2.1.283 verified; existing Roblox and Blender server entries detected",
+      "path": "Connections and Knowledge/C07 - Claude MCP scope and version compatibility.md",
+      "sources": [
+        "https://code.claude.com/docs/en/mcp"
+      ],
+      "canonical_topic": "Claude MCP scope and version compatibility",
+      "note_sha256": "4ac89de4231818607bdc52d3e13a76cce061fc0189c56fcd56f018c41f64828c"
+    },
+    {
+      "lane": "Connections and Knowledge",
+      "id": "C08",
+      "title": "Codex MCP transport and plugin scope",
+      "kind": "Client configuration capability",
+      "decision": "Local server metadata inspected; Studio route reachable",
+      "path": "Connections and Knowledge/C08 - Codex MCP transport and plugin scope.md",
+      "sources": [
+        "https://learn.chatgpt.com/docs/extend/mcp?surface=cli"
+      ],
+      "canonical_topic": "Codex MCP transport and plugin scope",
+      "note_sha256": "24783afbe4e3ad6d0ff8daacd1168f6cedbed1856a0dbe1bc344bdec49b9d142"
+    },
+    {
+      "lane": "Connections and Knowledge",
+      "id": "C09",
+      "title": "Obsidian CLI and correct vault targeting",
+      "kind": "Native desktop CLI",
+      "decision": "Executable1.13.7 detected; CLI enablement and command reachability untested",
+      "path": "Connections and Knowledge/C09 - Obsidian CLI and correct vault targeting.md",
+      "sources": [
+        "https://obsidian.md/help/cli"
+      ],
+      "canonical_topic": "Obsidian CLI and correct vault targeting",
+      "note_sha256": "db1503dd33969e6c80fbb09b9a1ab08f61c922ef08783b4f1bf181a929e15f6a"
+    },
+    {
+      "lane": "Connections and Knowledge",
+      "id": "C10",
+      "title": "Zotero reference library integration",
+      "kind": "Reference manager and documented API",
+      "decision": "Official API reviewed; no installation or account connection checked",
+      "path": "Connections and Knowledge/C10 - Zotero reference library integration.md",
+      "sources": [
+        "https://www.zotero.org/support/dev/web_api/v3/"
+      ],
+      "canonical_topic": "Zotero reference library integration",
+      "note_sha256": "0ae7ce756e1e2a36eea20d01d9c977899a6e464c659a503fa48a63cdbf402140"
+    },
+    {
+      "lane": "Connections and Knowledge",
+      "id": "C11",
+      "title": "Existing SQLite vault retrieval",
+      "kind": "Local search CLI and disposable index",
+      "decision": "Already implemented; reuse before adding a memory service",
+      "path": "Connections and Knowledge/C11 - Existing SQLite vault retrieval.md",
+      "sources": [
+        "https://sqlite.org/fts5.html"
+      ],
+      "canonical_topic": "Existing SQLite vault retrieval",
+      "note_sha256": "036ce03917dad89277eb57154f12073e77325c2aea8cef81c56bf3d49e502b81"
+    },
+    {
+      "lane": "Connections and Knowledge",
+      "id": "C12",
+      "title": "LanceDB optional semantic retrieval",
+      "kind": "Embedded retrieval library or separate enterprise service",
+      "decision": "Primary docs reviewed; no package or index created",
+      "path": "Connections and Knowledge/C12 - LanceDB optional semantic retrieval.md",
+      "sources": [
+        "https://docs.lancedb.com/"
+      ],
+      "canonical_topic": "LanceDB optional semantic retrieval",
+      "note_sha256": "074f43527fa601191b3fd43bd875aac1d81a961be131f7afae370eb82affe748"
+    },
+    {
+      "lane": "Connections and Knowledge",
+      "id": "C13",
+      "title": "Ollama optional local embeddings",
+      "kind": "Local model runtime and embedding API",
+      "decision": "Documentation reviewed; runtime and models not inventoried or tested",
+      "path": "Connections and Knowledge/C13 - Ollama optional local embeddings.md",
+      "sources": [
+        "https://docs.ollama.com/capabilities/embeddings",
+        "https://docs.ollama.com/api/embed"
+      ],
+      "canonical_topic": "Ollama optional local embeddings",
+      "note_sha256": "54a6ac7625f69914df3445f849930ab423bb73f54c9e720cdafffd77d6999b8e"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "symbol_id": "classes/AvatarEditorService/methods/AvatarEditorService:CheckApplyDefaultClothingAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AvatarEditorService.yaml",
+  "source_sha256": "16c9a7d3db295aee1822953bee2d5d516a2cb42e7c6e65e697c0fdbd72913064",
+  "member_sha256": "dc6389263d7c635058f3c60a1e929f7cd20a551c15504362daf253c2525b9c5f",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AvatarEditorService:CheckApplyDefaultClothingAsync",
+      "summary": "Used to apply default clothing to the `Class.HumanoidDescription` if\nnecessary.\n",
+      "description": "Returns a new `Class.HumanoidDescription` with the Shirt and Pants\nproperties updated if necessary. Returns `nil` if default clothing was not\nneeded.\n\nDefault clothing is necessary if the HumanoidDescription does not\ncurrently have Shirt and Pants equipped and the body colors are too\nsimilar.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "humanoidDescription",
+          "type": "HumanoidDescription",
+          "default": null,
+          "summary": "The HumanoidDescription to check if default clothing is required.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "HumanoidDescription",
+          "summary": "Returns a HumanoidDescription if default clothing was necessary.\nOtherwise returns `nil`.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

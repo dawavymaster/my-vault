@@ -1,0 +1,110 @@
+---
+title: StringValue — Roblox reference
+tags:
+- roblox-reference
+- imported-source
+- engine-class
+date: '2026-10-17'
+status: imported-official-documentation
+reviewed: false
+implementation: false
+upstream_commit: 70a0110fee0c0900103e545fcaee69a8bd2a942f
+upstream_path: reference/engine/classes/StringValue.yaml
+source: https://github.com/Roblox/creator-docs/blob/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/reference/engine/classes/StringValue.yaml
+license: CC-BY-4.0 prose; MIT code samples
+---
+
+# StringValue
+
+> Official Roblox source snapshot — imported, not individually reviewed or runtime tested.
+> Attribution: Roblox and creator-docs contributors. Prose CC BY 4.0; sample code MIT. Adapted to Obsidian: YAML rendered, links rewritten, presentation components simplified; media stays upstream. Consult the pinned original for full formatting and update the snapshot before relying on changed platform behavior.
+
+[Pinned original](https://github.com/Roblox/creator-docs/blob/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/reference/engine/classes/StringValue.yaml) · [Attribution and licenses](../../../../Attribution%20and%20licenses.md)
+
+A container object for a single string.
+
+
+Stores a single [Luau string](https://luau.org/syntax#string-literals). The
+length of the string can't be more than 200,000 characters; anything longer
+causes a `String too long` error.
+
+If the string is too long to be displayed in the **Value** field within the
+**Properties** window, it shows partial string contents and an ellipsis (...).
+
+Like all [ValueBase](ValueBase.md) objects, this single value is stored in the
+[Value](StringValue.md) property. The `Changed` event fires with the
+new value being stored in the object, instead of a string representing the
+property being changed.
+
+
+**Inherits:** [ValueBase](ValueBase.md)
+
+**Memory Category:** Instances
+
+**Code Samples:** ["Changed-Event"]
+
+## Properties
+
+### StringValue.Value
+
+The stored string.
+
+
+The stored <a href="../../../luau/strings.md">string</a>.
+
+
+**Type:** string
+
+**Security:** {"read": "None", "write": "None"}
+
+**Thread Safety:** ReadSafe
+
+**Category:** Data
+
+**Serialization:** {"can_load": true, "can_save": true}
+
+**Simulationaccess:** true
+
+## Events
+
+### StringValue.Changed
+
+Fires whenever [StringValue.Value](StringValue.md) is changed.
+
+
+Fires whenever the [IntValue.Value](IntValue.md) changes. It runs with the new
+value being stored in the argument object, instead of a string
+representing the property being changed.
+
+Listening for the `Changed` signal can be useful in games that use
+`StringValues` to track values like NPC names or item descriptions.
+
+
+**Code Samples:** ["how-to-use-stringvalue-changed"]
+
+**Parameters**
+
+- value (`string`): The new value after the change.
+
+
+**Security:** None
+
+### StringValue.changed
+
+**Parameters**
+
+- value (`string`): 
+
+**Tags:** ["Deprecated"]
+
+**Deprecation Message:** This deprecated event is a variant of `Class.StringValue.Changed` which
+should be used instead.
+
+
+**Security:** None
+
+Related: [Subject index](../../../../Indexes/reference%20-%20engine%20-%20classes.md) · [Reference home](../../../../INDEX.md)
+
+<!-- studio-api-symbol-route -->
+[Documented member cards](../../../../../../Capability%20Library/Roblox%20Symbols/Routes/Classes%20Q-S.md#stringvalue) — 1 documented symbols from the same pinned source, with overloads grouped. Imported reference; examples were not executed.
+<!-- /studio-api-symbol-route -->

@@ -1,0 +1,62 @@
+{
+  "symbol_id": "classes/SocialService/callbacks/SocialService.OnCallInviteInvoked",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SocialService.yaml",
+  "source_sha256": "574cd9b785d9d91e8688c0b7828cefe24475dc74083c43147d5b81b8284554a6",
+  "member_sha256": "37efa4c408d6b8cbd99efe55a881d5330119340b023a489a386b72f590007347",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "callbacks",
+  "source_members": [
+    {
+      "name": "SocialService.OnCallInviteInvoked",
+      "summary": "Callback for when a call is placed from the phone book.\n",
+      "description": "A callback to process when a call is placed from the phone book. The `tag`\nparameter can be used to differentiate between different \"entry points\" or\nsimilar, as described in\n`Class.SocialService:PromptPhoneBook()|PromptPhoneBook()`. Only one\ncallback can be set.\n",
+      "code_samples": [
+        "SocialService-OnCallInviteInvoked"
+      ],
+      "parameters": [
+        {
+          "name": "tag",
+          "type": "string",
+          "default": null,
+          "summary": "String to help differentiate between various phone book entry points.\n"
+        },
+        {
+          "name": "callParticipantIds",
+          "type": "Array",
+          "default": null,
+          "summary": "Array containing all of the players involved in the call. The caller\nwill always be the first player in the array.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Instance",
+          "summary": "Table including the `PlaceId` and `ReservedServerAccessCode` keys\nwhose values are the `Class.DataModel.PlaceId` and the server access\ncode returned by `Class.TeleportService:ReserveServerAsync()`,\nrespectively.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Social"
+      ],
+      "writeCapabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

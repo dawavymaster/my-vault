@@ -1,0 +1,60 @@
+{
+  "symbol_id": "classes/GlobalDataStore/methods/GlobalDataStore:GetAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GlobalDataStore.yaml",
+  "source_sha256": "4f28b79752c064460478df8c3a8256b8da22dee605b78e8a0b697f95225cecf7",
+  "member_sha256": "7a97f25dac5c99c52c9afa3ef240d963b25c6771b6526fc3ea74ecca7ba747a4",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "GlobalDataStore:GetAsync",
+      "summary": "Returns the value of a key in a specified data store and a\n`Class.DataStoreKeyInfo` instance.\n",
+      "description": "This function returns the latest value of the provided key and a\n`Class.DataStoreKeyInfo` instance. If the key does not exist or if the\nlatest version has been marked as deleted, both return values will be\n`nil`.\n\nKeys are cached locally for 4 seconds after the first read. A\n`Class.GlobalDataStore:GetAsync()` call within these 4 seconds returns a\nvalue from the cache. Modifications to the key by\n`Class.GlobalDataStore:SetAsync()` or\n`Class.GlobalDataStore:UpdateAsync()` apply to the cache immediately and\nrestart the 4 second timer.\n\nTo get a specific version, such as a version before the latest, use\n`Class.DataStore:GetVersionAsync()`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "key",
+          "type": "string",
+          "default": null,
+          "summary": "The key name for which the value is requested. If\n`Class.DataStoreOptions.AllScopes` was set to true when accessing the\ndata store through `Class.DataStoreService:GetDataStore()`, this key\nname must be prepended with the original scope as in \"scope/key\".\n"
+        },
+        {
+          "name": "options",
+          "type": "DataStoreGetOptions",
+          "default": "nil",
+          "summary": "**(Optional)** A `Class.DataStoreGetOptions` instance that controls\naspects of the read, such as whether to bypass the locally cached\nvalue via its `Class.DataStoreGetOptions.UseCache` property.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "The value of the entry in the data store with the given key and a\n`Class.DataStoreKeyInfo` instance that includes the version number,\ndate and time the version was created, and functions to retrieve\n`Class.Player.UserId|UserIds` and metadata.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DataStore"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,63 @@
+{
+  "symbol_id": "classes/EditableMesh/methods/EditableMesh:SetVertexFaceUV",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/EditableMesh.yaml",
+  "source_sha256": "651ee351f71685090ff2cd1583c46a71bf7e7dc20bef423a7b9e349ff05b5576",
+  "member_sha256": "20614e5ee5fa21e8c39b09e780787dddc3e864bd61023595fb717071d9a55f70",
+  "source_ordinals": [
+    93
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "EditableMesh:SetVertexFaceUV",
+      "summary": "Sets the UV ID of a vertex/face pair.\n",
+      "description": "Sets the UV ID for a specific corner of a face, identified by the\nvertex/face pair. This is equivalent to changing just one element of the\narray set by `Class.EditableMesh:SetFaceUVs()|SetFaceUVs()`, and is useful\nfor creating or removing a UV seam at a single vertex without affecting\nthe other corners of the face.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "vertexId",
+          "type": "int64",
+          "default": null,
+          "summary": "Vertex ID.\n"
+        },
+        {
+          "name": "faceId",
+          "type": "int64",
+          "default": null,
+          "summary": "Face ID.\n"
+        },
+        {
+          "name": "uvId",
+          "type": "int64",
+          "default": null,
+          "summary": "UV ID to set for the vertex/face pair.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

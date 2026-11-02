@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/RunService/methods/RunService:Reset",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/RunService.yaml",
+  "source_sha256": "b522390159a1a4f16b748fd5db7c7d0d14973256d08ab3e26a4134f3d6d54adb",
+  "member_sha256": "8620992e639f77395804eca87821b57bae0bdbd431e58baa269edba177b004a3",
+  "source_ordinals": [
+    12
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "RunService:Reset",
+      "summary": "Resets the current game to a waypoint set when `Class.RunService:Run()`\nwas called.\n",
+      "description": "The Reset function resets the current game to a waypoint set when Run was\ncalled. This method should only be used after Run was called.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This item is deprecated and should not be used in new work.\n",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

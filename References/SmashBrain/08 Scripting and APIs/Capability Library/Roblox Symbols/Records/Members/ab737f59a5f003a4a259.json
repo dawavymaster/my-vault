@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/Player/methods/Player:LoadString",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "2d05b29739c0e46a739983edbc45c6d06207f2a0c10f17d476519b6d82c5e47e",
+  "source_ordinals": [
+    35
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Player:LoadString",
+      "summary": "Returns a string value that was previously saved to the player.\n",
+      "description": "This function returns a string value that was previously saved to the\nplayer with `Class.Player:SaveString()` with the same key. Returns an\nempty string (\"\") if the key doesn't exist, not `nil`.\n",
+      "code_samples": [
+        "Player-LoadString1"
+      ],
+      "parameters": [
+        {
+          "name": "key",
+          "type": "string",
+          "default": null,
+          "summary": "The string key under which the string was previously saved.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "string",
+          "summary": "The saved string value, or an empty string if the key does not exist.\n"
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This item is deprecated, as it may have been used for a now obsolete data\npersistence method. Please save and load player data using\n`Class.DataStoreService` for new work.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

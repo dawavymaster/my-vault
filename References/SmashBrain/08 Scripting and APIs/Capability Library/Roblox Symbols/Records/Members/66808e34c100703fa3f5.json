@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/Sound/properties/Sound.IsPlaying",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Sound.yaml",
+  "source_sha256": "fe7c51430f13386bb6cdeffddfcc4f910748f5f90e22cf7a1c75f8ab96698112",
+  "member_sha256": "67e9a1bbe993624d68b4f22b05f1eb520dcf9e9517d20b412b5b0e686e2fa7f7",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Sound.IsPlaying",
+      "summary": "Read-only property which returns `true` when the `Class.Sound` is playing.\n",
+      "description": "This read-only property returns true when the `Class.Sound` is playing.\n\nAs `Class.Sound.IsPlaying|IsPlaying` is read-only, it cannot be used to\nplay the sound; `Class.Sound:Play()|Play()` should be used instead.\n",
+      "code_samples": [
+        "Sound-IsPlaying-IsPaused"
+      ],
+      "type": "boolean",
+      "tags": [
+        "Hidden",
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Playback",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "LegacySound"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

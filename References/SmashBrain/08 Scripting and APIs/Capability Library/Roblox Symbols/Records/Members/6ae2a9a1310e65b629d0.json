@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/VehicleSeat/properties/VehicleSeat.Throttle",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VehicleSeat.yaml",
+  "source_sha256": "43ebe604d8a6e296a5522d144418aee2ae9722f4ed829ecb361d52691de58396",
+  "member_sha256": "e10659071610e8120ddc274c6941f2db86d1d40394f0c93eecde4daf487af2d4",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "VehicleSeat.Throttle",
+      "summary": "The direction of throttle, tied to forward and backward movement inputs.\n",
+      "description": "The direction of throttle, tied to forward and backward movement inputs.\nCan be either `1` (forward), `0` (null), or `-1` (reverse). Will refresh\nback to `0` unless constantly set.\n",
+      "code_samples": [],
+      "type": "int",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "This property is not longer replicated and has been deprecated in favor of\n`Class.VehicleSeat.ThrottleFloat|ThrottleFloat` which is a float variant\nand should be used instead.\n",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Control",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic",
+        "AvatarBehavior"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "BasePart"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

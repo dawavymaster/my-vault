@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/GroundController/properties/GroundController.DecelerationTime",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GroundController.yaml",
+  "source_sha256": "826414fd66c305d6d0b98466d514f9ae14f5cfb887cb52780207ac643f82a27c",
+  "member_sha256": "dbd219bc63dac4dffe1ae0983f0164d595677368b2c3b6834a91af6d8c0091f8",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "GroundController.DecelerationTime",
+      "summary": "Estimated time taken to reach a complete stop from full speed.\n",
+      "description": "Estimated time (in seconds) taken to reach a complete stop from full speed\nafter walking input ends. The character will decelerate linearly at the\ncomputed rate, impacted by friction, so a given time may be less accurate\nwith lower friction.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Movement",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "ControllerBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

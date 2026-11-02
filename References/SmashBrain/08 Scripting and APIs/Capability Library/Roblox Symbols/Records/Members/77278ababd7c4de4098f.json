@@ -1,0 +1,29 @@
+{
+  "symbol_id": "datatypes/RotationCurveKey/properties/RotationCurveKey.Interpolation",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/RotationCurveKey.yaml",
+  "source_sha256": "b35ec62eeef3aec69c4e3419663093b404233c53dbe6f3e53f777135e500ceec",
+  "member_sha256": "a44813e0e4f97b16fb24c602e8815b01814eeb8c1f67b54e21cbfd5b8180084b",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "RotationCurveKey.Interpolation",
+      "type": "KeyInterpolationMode",
+      "summary": "The key interpolation mode for the segment started by this\n`Datatype.RotationCurveKey`.\n",
+      "description": "Defines the interpolation mode used for the curve segment that begins at\nthis key and ends at the next key. Possible values are\n`Enum.KeyInterpolationMode.Constant` (holds the key's value until the next\nkey), `Enum.KeyInterpolationMode.Linear` (linearly interpolates between\nthis key and the next using spherical linear interpolation), and\n`Enum.KeyInterpolationMode.Cubic` (uses a cubic hermite spline shaped by\n`Datatype.RotationCurveKey.RightTangent|RightTangent` and the next key's\n`Datatype.RotationCurveKey.LeftTangent|LeftTangent`). Defaults to\n`Enum.KeyInterpolationMode.Cubic`.\n\nSetting this property to a non-cubic mode automatically clears\n`Datatype.RotationCurveKey.RightTangent|RightTangent` (because tangent\nslope is only meaningful in cubic segments).\n",
+      "default": null,
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

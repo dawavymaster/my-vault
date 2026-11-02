@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Model/methods/Model:AddPersistentPlayer",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Model.yaml",
+  "source_sha256": "6ea8ce0636606aae5a5e8f11f0f746d5d2f9e5fce3c932fce63469f8ce601dee",
+  "member_sha256": "9ddcca96fd8e54438216c0fce2d4b75468f8180ad649ac189b6f25c81a23cd8b",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Model:AddPersistentPlayer",
+      "summary": "Sets this model to be persistent for the specified player.\n`Class.Model.ModelStreamingMode|ModelStreamingMode` must be set to\n`Enum.ModelStreamingMode|PersistentPerPlayer` for behavior to be changed\nas a result of addition.\n",
+      "description": "Sets this model to be persistent for the specified player. Persistent\nmodels stay present for the player regardless of streaming settings or\nconditions.\n\n`Class.Model.ModelStreamingMode|ModelStreamingMode` must be set to\n`Enum.ModelStreamingMode|PersistentPerPlayer` for behavior to be changed\nas a result of addition.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "playerInstance",
+          "type": "Player",
+          "default": "nil",
+          "summary": "The `Class.Player` to make this model persistent for.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

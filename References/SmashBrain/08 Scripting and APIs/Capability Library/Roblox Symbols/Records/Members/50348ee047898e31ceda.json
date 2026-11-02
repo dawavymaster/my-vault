@@ -1,0 +1,62 @@
+{
+  "symbol_id": "classes/ScriptEditorService/methods/ScriptEditorService:OpenScriptDocumentAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ScriptEditorService.yaml",
+  "source_sha256": "4e75d7381c94ecd73d41a2ae65055f13daaecf982b30b0c926b193248363f55e",
+  "member_sha256": "ccc51d7f0db9532b92341242839d2ec394df5022cd56150fe54e83ce66b513eb",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ScriptEditorService:OpenScriptDocumentAsync",
+      "summary": "Requests that a Script Editor open the specified script. Returns (true,\nnil) if the request succeeds. Returns (false, string) if the request\nfails, with a string that describes the problem.\n",
+      "description": "Requests that a Script Editor open the specified script. Returns (true,\nnil) if the request succeeds. Returns (false, string) if the request\nfails, with a string that describes the problem.\n\nIf the script is already open, this function succeeds and switches tabs to\nthe associated editor.\n",
+      "code_samples": [
+        "ScriptEditorService-OpenScriptDocumentAsync",
+        "ScriptEditorService-OpenScriptDocumentAsync-InitialReadOnlyReasons"
+      ],
+      "parameters": [
+        {
+          "name": "script",
+          "type": "LuaSourceContainer",
+          "default": null,
+          "summary": "The `Class.LuaSourceContainer` to open in the Script Editor.\n"
+        },
+        {
+          "name": "options",
+          "type": "Dictionary",
+          "default": "nil",
+          "summary": "A dictionary that supports the following options:\n\n- `Temporary` &mdash; Boolean. Whether to open the script in a preview\n  tab. Default is false.\n- `HighlightRange` &mdash; A nested dictionary containing a line and\n  character range to highlight in the editor. Example:\n  `HighlightRange = { Start = { Line = 10, Character = 1 }, End = { Line = 15, Character = 20 }}`.\n- `InitialReadOnlyReasons` &mdash; An array of strings. Reasons to add\n  with `Class.ScriptDocument:AddReadOnlyReasonsAsync()` once the\n  editor opens, so the script is read-only as soon as the call\n  returns. Example:\n  `InitialReadOnlyReasons = { \"MyPluginTemplateScript\" }`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "A tuple where the first value is a boolean indicating success and the\nsecond is nil on success or a string describing the problem on\nfailure.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

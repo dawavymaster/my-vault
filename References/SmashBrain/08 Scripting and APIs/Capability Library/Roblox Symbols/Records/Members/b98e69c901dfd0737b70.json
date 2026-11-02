@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/DataModel/properties/DataModel.PrivateServerId",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DataModel.yaml",
+  "source_sha256": "6ccd3a610059f42a9384fddbb5fb2daa45fc687c813f83d168b5e0343d5503a5",
+  "member_sha256": "985b09563281c032b89b41303b042a1b7746942916803f16daf428bd191b26fe",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "DataModel.PrivateServerId",
+      "summary": "Describes the private server ID of the server, if the server is a private\nserver or a `Class.TeleportService:ReserveServerAsync()|reserved server`.\n",
+      "description": "This property describes the private server ID of the server, if the server\nis a private server.\n\nIf the server is not a private server, then this property will be an empty\nstring.\n\n#### Private servers\n\nPrivate servers refer to the following:\n\n- [Private servers](../../../production/monetization/private-servers.md)\n  that users can purchase from the games page\n- Reserved servers, private servers created by the developer using\n  `Class.TeleportService:ReserveServerAsync()`\n\n#### PrivateServerId vs JobId\n\nThe PrivateServerId of a server is different from the\n`Class.DataModel.JobId`. The `Class.DataModel.JobId|JobId` is the unique\nidentifier of the current server instance.\n\nPrivate servers (private or reserved servers) can have multiple server\ninstances associated with them over time. This is because, although only\none server instance can be running at once for a private server, new\nserver instances can open and close as players join and leave the game.\nFor example, no server instance is running when nobody is playing in the\nserver. The PrivateServerId will be consistent across all of these server\ninstances, and the `Class.DataModel.JobId` will be unique for each one.\n\nSee also:\n\n- `Class.DataModel.PrivateServerOwnerId`, a property describing the owner\n  of a private server\n- `Class.TeleportService:ReserveServerAsync()`, a function which creates a\n  reserved server\n",
+      "code_samples": [
+        "detecting-private-servers"
+      ],
+      "type": "string",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "ServiceProvider"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/VRService/events/VRService.NavigationRequested",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VRService.yaml",
+  "source_sha256": "07629e92ba587e91f84d7d6aa6852bbd6077dc7d819c42ed5fd30ea1c396e948",
+  "member_sha256": "7539dd3b7d54c949cc30220b6bf503c4a3d150086c2a3eee5b33e97136588b0b",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "VRService.NavigationRequested",
+      "summary": "Fired when navigation is requested from `Class.VRService`.\n",
+      "description": "This event fires when navigation is requested from `Class.VRService` for a\nspecified `Enum.UserCFrame` VR device. It fires with a `Datatype.CFrame`\ncoordinate and the specified `Enum.UserCFrame` indicating the device\nrequesting the navigation.\n\nThis event can be used alongside `Class.UserInputService` service events\nand methods.\n\nSince this event fires locally, it can only be used in a\n`Class.LocalScript`.\n",
+      "code_samples": [
+        "VRService-NavigationRequested"
+      ],
+      "parameters": [
+        {
+          "name": "cframe",
+          "type": "CFrame",
+          "default": null,
+          "summary": "The requested `Datatype.CFrame` coordinates.\n"
+        },
+        {
+          "name": "inputUserCFrame",
+          "type": "UserCFrame",
+          "default": null,
+          "summary": "Indicates the VR device for which navigation is requested.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

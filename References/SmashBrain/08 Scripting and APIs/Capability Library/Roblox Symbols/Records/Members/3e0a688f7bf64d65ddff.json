@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/KeyframeMarker/properties/KeyframeMarker.Value",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/KeyframeMarker.yaml",
+  "source_sha256": "e155571b29e59275954c685c3bb40f67900443823d67201e92d72635de2a8c6c",
+  "member_sha256": "03a922eb69640d5878c4b30f2c311cdfd911eaccc7fe40e8f15666ea931501ea",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "KeyframeMarker.Value",
+      "summary": "A value that is specified for a `Class.KeyframeMarker`.\n",
+      "description": "A value that is specified for a `Class.KeyframeMarker`. Whenever the\nsignal created from `Class.AnimationTrack:GetMarkerReachedSignal()` gets\nfired, this value will be passed into the connected function.\n\nSee also:\n\n- `Class.Keyframe`, holds the `Class.Pose|Poses` applied to joints in a\n  `Class.Model` at a given point of time in an animation\n- `Class.AnimationTrack`, controls the playback of an animation on a\n  `Class.Humanoid` or `Class.AnimationController`\n",
+      "code_samples": [
+        "get-keyframe-markers-attached-to-a-keyframe",
+        "add-marker-remove-marker"
+      ],
+      "type": "string",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Animation"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

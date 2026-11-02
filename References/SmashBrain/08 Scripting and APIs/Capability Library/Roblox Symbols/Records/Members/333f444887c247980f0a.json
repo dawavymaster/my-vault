@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Bone/properties/Bone.Transform",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Bone.yaml",
+  "source_sha256": "1e21699297ab684e64ed80bf5d802eac83c8c03a01bd61ab1463fed4da05e774",
+  "member_sha256": "ee839150609bede57da9ae902d9b57d9430e49c0947f16291ef5e80f599f6977",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Bone.Transform",
+      "summary": "Determines the current animated offset of the bone in its local space.\n",
+      "description": "**Transform** determines the current animated offset of the bone relative\nto its `Class.Attachment.CFrame|CFrame`. This property is set by Roblox\nwhen animations on skinned meshes are played, although it can be\nmanipulated manually in a manner similar to `Class.Motor6D.Transform`.\n\nSee also:\n\n- `Class.Motor6D.Transform`, a property which plays a similar role in\n  character rig animation\n- `Class.Bone.TransformedCFrame|TransformedCFrame` and\n  `Class.Bone.TransformedWorldCFrame|TransformedWorldCFrame`, whose values\n  are partially determined by this property\n",
+      "code_samples": [],
+      "type": "CFrame",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Transform",
+      "serialization": {
+        "can_load": true,
+        "can_save": false
+      },
+      "capabilities": [
+        "Basic",
+        "Animation"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Attachment"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

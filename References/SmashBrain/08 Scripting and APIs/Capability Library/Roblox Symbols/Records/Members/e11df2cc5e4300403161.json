@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/AudioTremolo/methods/AudioTremolo:GetInputPins",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioTremolo.yaml",
+  "source_sha256": "9f1969e031205b29930fc82661cd43b15f55e62f439b4624ee15ffc60f202517",
+  "member_sha256": "ea82b0db307cad26a285947072befe7e289915070c7b3699812ed88f9eaae33b",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AudioTremolo:GetInputPins",
+      "summary": "Gets the list of pins that `Class.Wire` can use in `Class.Wire.TargetName`\nto connect to this instance via its `Class.Wire.TargetInstance` property.\n",
+      "description": "Gets the list of pins that `Class.Wire` can use in `Class.Wire.TargetName`\nto connect to this instance via its `Class.Wire.TargetInstance` property.\n\nFor `Class.AudioTremolo`, this is `Input` only.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "An array of strings representing valid pin names.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

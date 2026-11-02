@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/BloomEffect/properties/BloomEffect.Threshold",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BloomEffect.yaml",
+  "source_sha256": "bfe23d9f049240edfffc94329b3951f921377efc554da38381b6eaf6fe499270",
+  "member_sha256": "0c5cb85cc441137deedcabeaeee80be2cec451c46ed5a2bcb1cd49e16ab461b0",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BloomEffect.Threshold",
+      "summary": "Determines how bright a color must be before it blooms.\n",
+      "description": "Threshold determines how bright a color can be before it blooms. If set to\n1, only pure white colors will bloom. If set to 0, all colors will bloom.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Environment"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "PostEffect"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

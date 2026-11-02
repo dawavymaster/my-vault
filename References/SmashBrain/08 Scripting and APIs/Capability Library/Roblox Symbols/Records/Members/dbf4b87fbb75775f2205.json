@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/AnimationController/methods/AnimationController:GetPlayingAnimationTracks",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AnimationController.yaml",
+  "source_sha256": "c62b4fe7b959444463e0a3f01dde8f8b5a734e3d11939b288340550ecd05e31b",
+  "member_sha256": "9a8feeb0d5941006d118f630482b06cbd1ac4598b5c9a660439f7c9cebddbf55",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AnimationController:GetPlayingAnimationTracks",
+      "summary": "Returns an array of all `Class.AnimationTrack|AnimationTracks` that are\ncurrently being played by the `Class.AnimationController`.\n",
+      "description": "Returns an array of all `Class.AnimationTrack|AnimationTracks` that are\ncurrently being played by the `Class.AnimationController`.\n\nA typical use for this function is stopping currently playing tracks using\n`Class.AnimationTrack:Stop()`.\n\nNote this function will not return `Class.AnimationTrack|AnimationTracks`\nthat have loaded but are not playing. If the developer wishes to track\nthese they will need to index them manually. See below for one example of\nhow this could be achieved:\n",
+      "code_samples": [
+        "GetPlayingAnimationTracks",
+        "AnimationController-GetPlayingAnimationTracks"
+      ],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "An array of playing `Class.AnimationTrack|AnimationTracks`.\n"
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Animation"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

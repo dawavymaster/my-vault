@@ -1,0 +1,60 @@
+{
+  "symbol_id": "classes/AvatarEditorService/methods/AvatarEditorService:GetBundlesByAssetIdAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AvatarEditorService.yaml",
+  "source_sha256": "16c9a7d3db295aee1822953bee2d5d516a2cb42e7c6e65e697c0fdbd72913064",
+  "member_sha256": "0ed3c6da1420d3fa0969254cc4bfa7919d793ec0f87a3002621dc1190e29bc96",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AvatarEditorService:GetBundlesByAssetIdAsync",
+      "summary": "Returns a `Class.CatalogPages` object containing bundles that include the\ngiven asset.\n",
+      "description": "Returns a paginated list of bundles that contain the specified asset.\nResults are returned in ascending order by date created. Each page entry\nuses the **Item Details Response** format (see service description above).\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "assetId",
+          "type": "int64",
+          "default": null,
+          "summary": "The ID of the asset to find bundles for.\n"
+        },
+        {
+          "name": "limit",
+          "type": "int64",
+          "default": 10,
+          "summary": "The number of results per page. Accepts `10`, `25`, `50`, and `100`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "CatalogPages",
+          "summary": "A `Class.CatalogPages` object containing bundles that include the\ngiven asset.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AssetRead"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

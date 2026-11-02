@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/SpringConstraint/properties/SpringConstraint.Stiffness",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SpringConstraint.yaml",
+  "source_sha256": "11d205fc39228d79ddf0bbec64313309c0b7fbd97883b8b8b91b5863ba57e320",
+  "member_sha256": "2cbf89598e09b93516768a9be7b8b909f5838dd780d3284218a979292812ec3c",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "SpringConstraint.Stiffness",
+      "summary": "The strength of the spring. The higher this value the more force will be\napplied when the attachments are separated a different length than the\n`Class.SpringConstraint.FreeLength|FreeLength`.\n",
+      "description": "The strength of the spring. The higher this value the more force will be\napplied when the attachments are separated a different length than the\n`Class.SpringConstraint.FreeLength|FreeLength`.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Spring",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

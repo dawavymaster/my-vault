@@ -1,0 +1,73 @@
+{
+  "symbol_id": "classes/AnalyticsService/methods/AnalyticsService:LogOnboardingFunnelStepEvent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AnalyticsService.yaml",
+  "source_sha256": "6318b536d06d2e7c21550660d5c381680fdf72bf6ac76158c0eee2ef63f49123",
+  "member_sha256": "abb62ec62fa077b50dd907493b8a50740541f27d6b36dd7f00aa8f0d926aabc9",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AnalyticsService:LogOnboardingFunnelStepEvent",
+      "summary": "Logs an event used to track user actions stepping through an onboarding\nfunnel.\n",
+      "description": "Logs an event used to track user actions stepping through an onboarding\nfunnel. Funnel breakdowns only consider the user and event values from the\nfirst step in a funnel session. See\n[Funnel events](../../../production/analytics/funnel-events.md).\n",
+      "code_samples": [
+        "AnalyticsService-LogOnboardingFunnelStepEvent-TwoSteps"
+      ],
+      "parameters": [
+        {
+          "name": "player",
+          "type": "Player",
+          "default": null,
+          "summary": "The user who triggered the event.\n"
+        },
+        {
+          "name": "step",
+          "type": "int",
+          "default": null,
+          "summary": "The step number in the funnel. This should be unique for each step in\nthe funnel. All funnels start at step 1. Limited to steps 1-100.\n\nNote that if any steps are skipped, the intermediate steps will be\nconsidered completed.\n"
+        },
+        {
+          "name": "stepName",
+          "type": "string",
+          "default": null,
+          "summary": "Optional name of the step in the funnel. This field is only used for\ndisplay purposes in Roblox-provided charts.\n"
+        },
+        {
+          "name": "customFields",
+          "type": "Dictionary",
+          "default": "nil",
+          "summary": "Optional dictionary of custom fields that will provide breakdowns in\nRoblox-provided charts. Only specific keys, provided by\n`Enum.AnalyticsCustomFieldKeys`, will be used for these breakdowns.\nLimited to 8,000 unique combinations of values across the three custom\nfields per experience.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

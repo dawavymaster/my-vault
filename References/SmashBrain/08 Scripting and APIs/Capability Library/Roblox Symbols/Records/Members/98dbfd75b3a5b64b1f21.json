@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/Model/methods/Model:BreakJoints",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Model.yaml",
+  "source_sha256": "6ea8ce0636606aae5a5e8f11f0f746d5d2f9e5fce3c932fce63469f8ce601dee",
+  "member_sha256": "21f5ea159eeb94932a76d1258416182debb8cb30f06fe2aa0cac294bd827fd75",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Model:BreakJoints",
+      "summary": "Breaks connections between `BaseParts`, including surface connections with\nany adjacent parts, `Class.WeldConstraint|WeldConstraints` and all\n`Class.Weld|Welds` and other `Class.JointInstance|JointInstances`.\n",
+      "description": "Breaks connections between `BaseParts`, including surface connections with\nany adjacent parts, `Class.WeldConstraint|WeldConstraints`, and all\n`Class.Weld|Welds` and other `Class.JointInstance|JointInstances`.\n\nWhen BreakJoints is used on a Player character `Class.Model`, the\ncharacter's `Class.Humanoid` will die as it relies on the Neck joint.\n\nNote that although joints produced by surface connections with adjacent\nParts can technically be recreated using `Class.Model:MakeJoints()`, this\nwill only recreate joints produced by surfaces. Developers should not rely\non this as following the joints being broken parts may no longer be in\ncontact with each other.\n",
+      "code_samples": [
+        "Model-BreakJoints",
+        "Manual-Joint-Creation"
+      ],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

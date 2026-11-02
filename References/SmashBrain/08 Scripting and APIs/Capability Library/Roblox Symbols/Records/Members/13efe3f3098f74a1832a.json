@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/WrapTextureTransfer/properties/WrapTextureTransfer.UVMinBound",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/WrapTextureTransfer.yaml",
+  "source_sha256": "5c4dc3c59155879f5aa910800097f9acb99a211db1d5720cb607cf06e6586f93",
+  "member_sha256": "62de0ebe301ee5f742997fc42d76675f646a4ae37f3b3bbd2d93b153f04a50e7",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "WrapTextureTransfer.UVMinBound",
+      "summary": "Determines the minimum bound of the UV space to include in the transfer.\n",
+      "description": "Determines the minimum bound of the UV space to include in the transfer.\nAreas of the cage mesh with UV values smaller than the minimum bound\naren't included when applying the texture.\n\nThe Decal textures apply to the parent `Class.MeshPart` with the textures\nscaling linearly between UVMinBound and UVMaxBound.\n\nWhen set to default inf, uses the minimum UV value from WrapTarget's cage.\n",
+      "code_samples": [],
+      "type": "Vector2",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

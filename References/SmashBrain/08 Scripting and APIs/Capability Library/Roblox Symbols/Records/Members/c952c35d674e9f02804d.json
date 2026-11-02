@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/AlignPosition/properties/AlignPosition.MaxAxesForce",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AlignPosition.yaml",
+  "source_sha256": "383d1b2073cb2b6d13cdc3678c33077c0c0f4335aa86e8b8c4818b7dd3242770",
+  "member_sha256": "7a19c6862698a66479c73215cc125d6e537adecf720cd52086db98d6487978f2",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AlignPosition.MaxAxesForce",
+      "summary": "Maximum force along each axis that the constraint can apply to achieve its\ngoal.\n",
+      "description": "Maximum force along each axis that the constraint can apply to achieve its\ngoal. Only used if `Class.AlignPosition.RigidityEnabled|RigidityEnabled`\nis `false` and `Class.AlignPosition.ForceLimitMode|ForceLimitMode` is\n`Enum.ForceLimitMode|PerAxis`. The axes used to apply to the limit are\nspecified using the `Class.AlignPosition.ForceRelativeTo|ForceRelativeTo`\nproperty.\n",
+      "code_samples": [],
+      "type": "Vector3",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Compliance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

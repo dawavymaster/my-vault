@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/UISizeConstraint/properties/UISizeConstraint.MinSize",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UISizeConstraint.yaml",
+  "source_sha256": "ebdf5034f3970f46b8a29285ec37216dc20300111de8b32adb868bb73a9a2a9a",
+  "member_sha256": "6199ad95cde9451cc1ec8539f9ea750a692214f139f95bbb9628094b3b2ce721",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UISizeConstraint.MinSize",
+      "summary": "The smallest size, in pixels, the object is allowed to be.\n",
+      "description": "The smallest size, in pixels, the object is allowed to be. The **X** and\n**Y** of this value must be less than or equal to the corresponding\ncomponents of `Class.UISizeConstraint.MaxSize|MaxSize`.\n",
+      "code_samples": [],
+      "type": "Vector2",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "UIConstraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

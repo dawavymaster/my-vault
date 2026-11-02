@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/UIGridStyleLayout/properties/UIGridStyleLayout.AbsoluteContentSize",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UIGridStyleLayout.yaml",
+  "source_sha256": "ddbf9e453f12aeecc622b1ecb28c34f4d2db281b1e7469d7aec3eb5ba0163443",
+  "member_sha256": "83d541b278d3f53f033b1473f1dcd569d6cc551288f4efcf88ba59ccf383e553",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UIGridStyleLayout.AbsoluteContentSize",
+      "summary": "The absolute size of space being taken up by the grid layout.\n",
+      "description": "The **AbsoluteContentSize** property of a `Class.UIGridStyleLayout`\nreveals how much space the elements of the grid are taking up, including\nany padding created by the grid. This property is particularly useful to\nsize containers of grids such as `Class.Frame|Frames` to make sure they\naren't any larger than the grid itself.\n\nThis property updates as soon as it's read. It will not fire a\n`Class.Object.Changed` event immediately after the UI has changed, but if\nthe value is read, it will become current and a `Class.Object.Changed`\nevent will fire on the next render step.\n",
+      "code_samples": [],
+      "type": "Vector2",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "Unsafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "UILayout"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

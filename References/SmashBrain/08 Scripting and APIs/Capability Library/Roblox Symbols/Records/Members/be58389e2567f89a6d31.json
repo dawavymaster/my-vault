@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/SlidingBallConstraint/properties/SlidingBallConstraint.MotorMaxAcceleration",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SlidingBallConstraint.yaml",
+  "source_sha256": "b5ce698df9ec28233b836b89864812d174b1af65ed873d6b232f808a5bef5a62",
+  "member_sha256": "eeb624b7c0da92835a63032811ee58aa7203b031527d269f6efd62e711734a47",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "SlidingBallConstraint.MotorMaxAcceleration",
+      "summary": "The constraint's maximum acceleration when\n`Class.SlidingBallConstraint.ActuatorType|ActuatorType` is set to\n`Enum.ActuatorType|Motor` as the constraint attempts to reach its desired\n`Class.SlidingBallConstraint.Velocity|Velocity`.\n",
+      "description": "The constraint's maximum acceleration when\n`Class.SlidingBallConstraint.ActuatorType|ActuatorType` is set to\n`Enum.ActuatorType|Motor`, as the constraint attempts to reach its desired\n`Class.SlidingBallConstraint.Velocity|Velocity`.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Motor",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

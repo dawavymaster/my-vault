@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/UserInputService/events/UserInputService.DeviceAccelerationChanged",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UserInputService.yaml",
+  "source_sha256": "f0485ef80d6f5b5201b64a2d38a4c9e02a012a26a219068a0569c7b42bf81895",
+  "member_sha256": "c0c1a08f116dcd485e6aba624bddca1f59e6c66238ef90703a20a2ee22718f85",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "UserInputService.DeviceAccelerationChanged",
+      "summary": "Fires when a user moves a device that has an accelerometer.\n",
+      "description": "This event fires when a user moves a device that has an accelerometer, a\ncomponent found in most mobile devices that measures acceleration (change\nin speed). To determine whether a user's device has an accelerometer\nenabled, use\n`Class.UserInputService.AccelerometerEnabled|AccelerometerEnabled`.\n\nThis event can be used along with\n`Class.UserInputService:GetDeviceAcceleration()|GetDeviceAcceleration()`\nto determine the current movement of a user's device.\n",
+      "code_samples": [
+        "UserInputService-DeviceAccelerationChanged"
+      ],
+      "parameters": [
+        {
+          "name": "acceleration",
+          "type": "InputObject",
+          "default": null,
+          "summary": "An `Class.InputObject`, with a\n`Class.InputObject.UserInputType|UserInputType` of\n`Enum.UserInputType.Accelerometer|Accelerometer` and\n`Class.InputObject.Position|Position` that shows the force of gravity\non each local device axis.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

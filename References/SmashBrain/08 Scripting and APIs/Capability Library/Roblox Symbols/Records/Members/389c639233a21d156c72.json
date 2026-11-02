@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/IntConstrainedValue/properties/IntConstrainedValue.ConstrainedValue",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/IntConstrainedValue.yaml",
+  "source_sha256": "469bdea253380eb045ad98363ffe6a4273d33ff9da656296f4740a51b96cf699",
+  "member_sha256": "fb286e167a4b9bc4bef8f9bff67935cdc189e2d63ec02ebb3e29e7c4d84c0909",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "IntConstrainedValue.ConstrainedValue",
+      "summary": "Hold an `Integer` value between `Class.IntConstrainedValue.MinValue` and\n`Class.IntConstrainedValue.MaxValue`. Replaced by\n`Class.IntConstrainedValue.Value`, but still functional.\n",
+      "description": "Hold an `Integer` value between `Class.IntConstrainedValue.MinValue` and\n`Class.IntConstrainedValue.MaxValue`. Replaced by\n`Class.IntConstrainedValue.Value`, but still functional.\n",
+      "code_samples": [],
+      "type": "int64",
+      "tags": [
+        "Hidden",
+        "NotReplicated"
+      ],
+      "deprecation_message": "The IntConstrainedValue object has been deprecated as developers can now\nuse the `Library.math.clamp()` function to constrain values.\n",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": false
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "Deprecated"
+    ],
+    "deprecation_message": "The IntConstrainedValue object has been deprecated as developers can now use\nthe `Library.math.clamp()` function to constrain values.\n",
+    "inherits": [
+      "ValueBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

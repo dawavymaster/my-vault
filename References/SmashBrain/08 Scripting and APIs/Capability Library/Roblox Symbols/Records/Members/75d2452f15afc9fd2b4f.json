@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/BillboardGui/properties/BillboardGui.Brightness",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BillboardGui.yaml",
+  "source_sha256": "290164a76e3434042cf921e23f1f54b7b0a82de4a085dee7734408e363e33d16",
+  "member_sha256": "af293db0b5f3053416b4bf34efe6f7ffa5cf08ace61aa30d9732a7a533a3b1ee",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BillboardGui.Brightness",
+      "summary": "Determines the factor by which the `Class.BillboardGui` container's light\nis scaled when `Class.BillboardGui.LightInfluence|LightInfluence` is `0`.\n",
+      "description": "This property determines the factor by which the `Class.BillboardGui`\ncontainer's light is scaled when\n`Class.BillboardGui.LightInfluence|LightInfluence` is `0`. By default,\nthis property is `1` and can be set to any number between `0` and `1000`.\nBy modifying this property, the apparent brightness of a\n`Class.BillboardGui` can be better matched to its environment. For\ninstance, a video billboard can be brightened inside a dark room by\nincreasing `Class.BillboardGui.Brightness|Brightness` to `10`.\n\nNote that `Class.BillboardGui.Brightness|Brightness` is inaccessible in\nStudio and has no effect when either\n`Class.BillboardGui.LightInfluence|LightInfluence` is `1` or\n`Class.BillboardGui.AlwaysOnTop|AlwaysOnTop` is `true`.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "LayerCollector"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

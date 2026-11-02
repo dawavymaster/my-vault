@@ -1,0 +1,44 @@
+{
+  "symbol_id": "datatypes/Vector2/math_operations/*",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/Vector2.yaml",
+  "source_sha256": "978d6231da7ec1f0a27e61f700d25b29d1d2bda6d21ec133ee200006c95bb00e",
+  "member_sha256": "6287e19c10fe6a6620866d77a4a7d8741b52ff6cf991cbebab2189999ee81530",
+  "source_ordinals": [
+    2,
+    4
+  ],
+  "member_kind": "math_operations",
+  "source_members": [
+    {
+      "name": "*",
+      "operation": "*",
+      "summary": "Produces a `Datatype.Vector2` with each component of the second multiplied\nby the corresponding component of the first.\n",
+      "description": "Produces a `Datatype.Vector2` with each component of the second multiplied\nby the corresponding component of the first (component-wise\nmultiplication, not a dot or cross product).\n\n```lua\nprint(Vector2.new(2, 3) * Vector2.new(4, 5))  --> 8, 15\n```\n",
+      "type_a": "Vector2",
+      "type_b": "Vector2",
+      "return_type": "Vector2",
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    },
+    {
+      "name": "*",
+      "operation": "*",
+      "summary": "Produces a `Datatype.Vector2` with each component multiplied by the\nnumber.\n",
+      "description": "Produces a `Datatype.Vector2` with each component multiplied by the number\n(scalar multiplication).\n\n```lua\nprint(Vector2.new(2, 3) * 4)  --> 8, 12\n```\n",
+      "type_a": "Vector2",
+      "type_b": "number",
+      "return_type": "Vector2",
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

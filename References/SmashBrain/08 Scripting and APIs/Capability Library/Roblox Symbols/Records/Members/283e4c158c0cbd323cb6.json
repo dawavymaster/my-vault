@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/SoundEffect/properties/SoundEffect.Priority",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SoundEffect.yaml",
+  "source_sha256": "cdfb28dd0385a57700196fd5c1148b0f5d4ba8f50eb3c59e610b1d449ffb3691",
+  "member_sha256": "e753f489339fa5251d34ed016f5dcda51a99f1dc5ec8ac8d0c140458b0b0adb6",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "SoundEffect.Priority",
+      "summary": "Determines the order the effect will be applied in relation to other\neffects.\n",
+      "description": "Determines the order the effect will be applied in relation to other\neffects. Higher priority effects will be applied earlier. The exception is\nwhen Priority equals 0 (which is the default). In this case, the base\npriority for the effect will be used. If the priority of two effects are\nequal, then the order is undetermined.\n",
+      "code_samples": [],
+      "type": "int",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "LegacySound"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

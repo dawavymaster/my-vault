@@ -1,0 +1,35 @@
+{
+  "status": "original-proposed-test-matrix-not-executed",
+  "cases": [
+    {
+      "case": "essential-actor-missing",
+      "expected_review": "safe cancellation before camera acquisition",
+      "result": null
+    },
+    {
+      "case": "optional-effect-fetch-fails",
+      "expected_review": "documented reduced visual presentation",
+      "result": null
+    },
+    {
+      "case": "essential-audio-unavailable",
+      "expected_review": "explicit fallback or cancellation per shot requirement",
+      "result": null
+    },
+    {
+      "case": "late-completion-after-cancel",
+      "expected_review": "no scene restart or camera reacquisition",
+      "result": null
+    },
+    {
+      "case": "world-instance-unavailable",
+      "expected_review": "separate from asset fetch status; fallback evaluated",
+      "result": null
+    },
+    {
+      "case": "device-memory-pressure",
+      "expected_review": "measure actual readiness and playback independently",
+      "result": null
+    }
+  ]
+}

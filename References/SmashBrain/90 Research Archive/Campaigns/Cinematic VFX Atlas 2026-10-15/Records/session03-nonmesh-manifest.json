@@ -1,0 +1,406 @@
+{
+  "title": "Original analytic pulse and sparks - Session03 non-mesh lab",
+  "dateUtc": "2026-10-16",
+  "activityStartUtcApprox": "2026-10-16T08:25:00+00:00",
+  "packagedUtc": "2026-10-16T08:42:52.877050+00:00",
+  "timingNote": "Approximate lane activity start. Renderer run timestamps are exact in validation-v1.json. Parent owns active research wall-clock accounting; parallel minutes are not additive.",
+  "software": {
+    "Python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "Pillow": "12.3.0",
+    "NumPy": "2.5.3"
+  },
+  "originalAuthorship": "Analytic Python/NumPy ring and streak fields; original parameterization. No downloaded assets, image-generation call, mesh or live engine action.",
+  "scope": "Executed offline numeric math, native RGBA rendering, base-level image audit and diagnostic visual review; Roblox/Forge integration untested.",
+  "assets": {
+    "nativeFramePixels": [
+      240,
+      240
+    ],
+    "framesPerVariant": 16,
+    "variants": 2,
+    "atlasPixels": [
+      1024,
+      1024
+    ],
+    "grid": [
+      4,
+      4
+    ],
+    "cellPixels": [
+      256,
+      256
+    ],
+    "gutterPixelsPerSide": 8,
+    "resizingUsed": false,
+    "downloadedAssets": 0
+  },
+  "timing": {
+    "sequenceSeconds": 1.25,
+    "sampleRule": "i * 1.25 / 16, i=0..15",
+    "analyticCleanupSeconds": 1.0,
+    "blankTailFrames": [
+      13,
+      14,
+      15
+    ]
+  },
+  "revision": {
+    "parameter": "rimColorSrgb",
+    "before": [
+      0.42,
+      1,
+      0.68
+    ],
+    "after": [
+      0.06,
+      0.6,
+      0.25
+    ],
+    "alphaMotionSeedWidthsSparkColorPreserved": true,
+    "v1Preserved": true
+  },
+  "validationGroups": {
+    "rendererChecks": {
+      "passed": 14,
+      "total": 14
+    },
+    "independentSavedImageChecks": {
+      "passed": 9,
+      "total": 9
+    },
+    "revisionPairedFrames": {
+      "passed": 16,
+      "total": 16,
+      "checksPerPair": [
+        "same alpha",
+        "same numeric state"
+      ]
+    },
+    "freshProcessDecodedFrames": {
+      "passed": 32,
+      "total": 32
+    }
+  },
+  "visualObservation": {
+    "reviewedUtc": "2026-10-16T08:42:52.875055+00:00",
+    "method": "direct inspection of four matched timestamps on dark and light backgrounds; parent independently inspected v1",
+    "observations": [
+      "v2 ring has clearer separation on the chosen light background at early and middle samples",
+      "v2 ring and halo are dimmer and less luminous on dark background",
+      "unchanged pale sparks remain weak on light background",
+      "concentric HUD-like symmetry is unchanged and remains a stylistic limit"
+    ],
+    "decision": "bounded contrast tradeoff; neither variant is a finished or runtime-approved combat effect"
+  },
+  "sources": [
+    {
+      "url": "https://create.roblox.com/docs/effects/particle-emitters",
+      "scope": "guide opened and read; alpha, flipbook spacing, graphics-quality, memory and filtering limitations",
+      "retrievedDateUtc": "2026-10-16"
+    },
+    {
+      "url": "https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter",
+      "scope": "official page and indexed official property descriptions consulted; OneShot, lifetime, frame controls, emission cleanup, blending",
+      "retrievedDateUtc": "2026-10-16"
+    },
+    {
+      "url": "https://create.roblox.com/docs/reference/engine/enums/ParticleFlipbookLayout",
+      "scope": "official enum page read; available layout entries",
+      "retrievedDateUtc": "2026-10-16"
+    },
+    {
+      "url": "https://create.roblox.com/docs/reference/engine/enums/ParticleFlipbookMode",
+      "scope": "official enum page read; named modes",
+      "retrievedDateUtc": "2026-10-16"
+    },
+    {
+      "url": "https://www.w3.org/TR/png-3/",
+      "scope": "indexed official specification text consulted for unassociated color and linear alpha; entire specification not read",
+      "retrievedDateUtc": "2026-10-16"
+    }
+  ],
+  "notes": [
+    {
+      "path": "03 VFX/Cinematic Atlas/Non-mesh VFX lab/Analytic pulse construction with straight alpha.md",
+      "bodyWords": 483,
+      "sha256": "8fc2e937c72c8b928c6c612babc83a154e56d37318903fc8470b97a6e68fa31b"
+    },
+    {
+      "path": "03 VFX/Cinematic Atlas/Non-mesh VFX lab/Sparks follow birth and age instead of frame counters.md",
+      "bodyWords": 485,
+      "sha256": "d74444e859bd0f720165ac56b1ca5a1aad358e7101c3ba2e4765d1f701951dec"
+    },
+    {
+      "path": "03 VFX/Cinematic Atlas/Non-mesh VFX lab/Sixteen atlas cells and the duration they actually encode.md",
+      "bodyWords": 459,
+      "sha256": "0d11be62894150984ec52b11c52d0980165a6cef9a3a7f3ab6c43ca34b55e4af"
+    },
+    {
+      "path": "03 VFX/Cinematic Atlas/Non-mesh VFX lab/Alpha and gutter checks that reject bad exports.md",
+      "bodyWords": 473,
+      "sha256": "37303e1c5e3098df425937129b8f8c12083c0d8e194b328ec0aee4b96f92b729"
+    },
+    {
+      "path": "03 VFX/Cinematic Atlas/Non-mesh VFX lab/Changing only ring color reveals a background tradeoff.md",
+      "bodyWords": 481,
+      "sha256": "5adb5d3b555579f372b2bb888b3ea96cb1379237922e7978539817e923c3eaea"
+    },
+    {
+      "path": "03 VFX/Cinematic Atlas/Non-mesh VFX lab/Translate the sprite experiment into a bounded Roblox test plan.md",
+      "bodyWords": 472,
+      "sha256": "5319315a4741f85919047694c73fd69761fbfeb6d79d6b71fe5bf1499e330087"
+    }
+  ],
+  "bodyWords": 2853,
+  "limitations": [
+    "No engine or GPU execution, asset upload, native emitter randomness test or Forge operation",
+    "Diagnostic compositing is straight-alpha file input with linear-light normal source-over, not Roblox LightEmission blending",
+    "Eight-pixel base-level padding does not establish freedom from GPU mip bleed",
+    "Perfect symmetry still reads as a HUD/scanner; no contact, direction, character identity or final combat quality established",
+    "Light-background spark contrast remains weak; darker rim has a dark-background luminosity tradeoff",
+    "Same-machine fresh-process repeatability only; not cross-platform bit identity",
+    "Shared-time analytic evaluation is not a runtime scheduler, networking or playback test"
+  ],
+  "artifactFiles": [
+    {
+      "path": "color-revision-results.json",
+      "bytes": 5920,
+      "sha256": "8f144e96a346d711ac7b95e76e54e1a4b262bd3b83aae368f8cb179feb12a09f"
+    },
+    {
+      "path": "color-v1-v2-dark-light.png",
+      "bytes": 187085,
+      "sha256": "64ad944dfca21ed3dc6935a2b550f88a03f578f04d90bfcceffd65a8a3e3fc8a"
+    },
+    {
+      "path": "color_revision.py",
+      "bytes": 2867,
+      "sha256": "d3ec5830efcf2627110f3a2e6ca4d280d07514065546277e1084dbd32815fad8"
+    },
+    {
+      "path": "dark-light-contact-v1.png",
+      "bytes": 98892,
+      "sha256": "0fda82e934dfc90bd220ecce783a4cb3be5f26235de49a4336596780dff0ba0a"
+    },
+    {
+      "path": "frames/000.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "frames/001.png",
+      "bytes": 3332,
+      "sha256": "a8d13577e84777001ffd3f26497b3f80d3afa8e7570b2faf586b4d99282a448a"
+    },
+    {
+      "path": "frames/002.png",
+      "bytes": 5490,
+      "sha256": "fd44191029b1313d4cb4e038d4c2f7602ef8450c2e2cbe43be6a695ceebfead7"
+    },
+    {
+      "path": "frames/003.png",
+      "bytes": 7739,
+      "sha256": "270343c310e4da776be5c2068e2968f86679e69f75cbb04089b1755f06fb62b8"
+    },
+    {
+      "path": "frames/004.png",
+      "bytes": 8781,
+      "sha256": "32e2b2a92129eba19e83c98b0eb74be4290c202e205815102d08204ab2e06a68"
+    },
+    {
+      "path": "frames/005.png",
+      "bytes": 9497,
+      "sha256": "224919292e8d2347e3a5abfb7d792042a9dee5f75b0083197d8a7d43286ffbde"
+    },
+    {
+      "path": "frames/006.png",
+      "bytes": 10106,
+      "sha256": "c75339226091e6c441ead3805a97a7740fa070072d375508f466cd25dad788b9"
+    },
+    {
+      "path": "frames/007.png",
+      "bytes": 10719,
+      "sha256": "70a73ba6c5a848f5f4f9b8df302077f7dc0b77983a4330d5154eab80b2798a42"
+    },
+    {
+      "path": "frames/008.png",
+      "bytes": 10561,
+      "sha256": "95f188974b641d58035e5867b3ba78489a63f34d11bc6b6e0af564129d18e095"
+    },
+    {
+      "path": "frames/009.png",
+      "bytes": 10410,
+      "sha256": "53f8f082a215fbc3218011b033ddcc3d9872533a906978a97ea8961a91bb6fe3"
+    },
+    {
+      "path": "frames/010.png",
+      "bytes": 9837,
+      "sha256": "896d965da96d0ed56f45e51561cab01e2e8417f16b9d8c71b689079bb8095db9"
+    },
+    {
+      "path": "frames/011.png",
+      "bytes": 9359,
+      "sha256": "9625ab958921c0745aa85d6d34ccb520f8eed06aa46abab9a4f91a015ab08b3c"
+    },
+    {
+      "path": "frames/012.png",
+      "bytes": 8408,
+      "sha256": "316c84effc82c4d31ebe4f13016e45da610008f4222d90ec096704fb2ffb7e24"
+    },
+    {
+      "path": "frames/013.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "frames/014.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "frames/015.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "frames-v2/000.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "frames-v2/001.png",
+      "bytes": 3333,
+      "sha256": "fd03d2a390f241ea490bfba9c80799f6a5a8c170722dd32cca8efac757495ffc"
+    },
+    {
+      "path": "frames-v2/002.png",
+      "bytes": 5608,
+      "sha256": "a1327541e7b9e04b3aa58b28ca8a073dc77503d09841e3e0d8d3db3c6d95009f"
+    },
+    {
+      "path": "frames-v2/003.png",
+      "bytes": 7887,
+      "sha256": "9c8092529e9db8a04a9e9fab7959f4cc2b4599caca4ac632866d13b9b3480a93"
+    },
+    {
+      "path": "frames-v2/004.png",
+      "bytes": 8982,
+      "sha256": "d1ba8e1e086611956d0402890d0ff60330b88be2a551a04fa68a1d7d7ef65eb6"
+    },
+    {
+      "path": "frames-v2/005.png",
+      "bytes": 9618,
+      "sha256": "e6e49cff194f5c107cf6d60f9072a2ced08594416d69b2cf9c02b04fd8be6bc5"
+    },
+    {
+      "path": "frames-v2/006.png",
+      "bytes": 10253,
+      "sha256": "ea96ca71eeeb727a584dcf8ff76be5a6680d99f8a1c6564f856d35c2b960241e"
+    },
+    {
+      "path": "frames-v2/007.png",
+      "bytes": 10868,
+      "sha256": "afb8913178582f8358879a059e34a9d3df591c27c38038cf4258c6a8538a58a0"
+    },
+    {
+      "path": "frames-v2/008.png",
+      "bytes": 10691,
+      "sha256": "ce4b9f5155acf2ffe4601a5ecab401b1bd190f8f3840ee1038a0463e1acc276e"
+    },
+    {
+      "path": "frames-v2/009.png",
+      "bytes": 10455,
+      "sha256": "88805265bcfae0e686843777e4c9ff9999dcb38b9edc1a52119377ccc8161367"
+    },
+    {
+      "path": "frames-v2/010.png",
+      "bytes": 9842,
+      "sha256": "f1361e81b16487f34ecf97b0c90ce21825c0324abbf4c146b908ac1b6d758467"
+    },
+    {
+      "path": "frames-v2/011.png",
+      "bytes": 9359,
+      "sha256": "43c75d7757cac9641c6d804e6e73be6b3218d834676e9807abed2795fdbf74af"
+    },
+    {
+      "path": "frames-v2/012.png",
+      "bytes": 8410,
+      "sha256": "c17db80379484111a18481491aabe28ff3237074e02d9dee6ef5616c2dd1766a"
+    },
+    {
+      "path": "frames-v2/013.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "frames-v2/014.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "frames-v2/015.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "independent-atlas-audit.json",
+      "bytes": 1883,
+      "sha256": "ba648f3cc112d2e8d3f425a2713b58693880e11b34daa8774cc1346d15caca6c"
+    },
+    {
+      "path": "independent_atlas_audit.py",
+      "bytes": 2948,
+      "sha256": "8cebca22a6ed32601251a5abc4b56dd965fc87f3fb24d640f37ca1819687cc80"
+    },
+    {
+      "path": "pulse-atlas-v1.png",
+      "bytes": 104684,
+      "sha256": "cc15fef71a5ce8ead902a8c2184fe9143021c5d8f944982e2ebfba7b243c5f29"
+    },
+    {
+      "path": "pulse-atlas-v2.png",
+      "bytes": 105620,
+      "sha256": "03fcfb86d3e3051101c131fc2bf50a7b24b315d19f921ca109cab25479e70fca"
+    },
+    {
+      "path": "pulse-manifest-v2.json",
+      "bytes": 5616,
+      "sha256": "c116de6933413f359ebda93900c147d0234d3f63c411df50031edc83205b0edc"
+    },
+    {
+      "path": "pulse-manifest.json",
+      "bytes": 5616,
+      "sha256": "6b4295c321c638afc513ed97814ecc5ea3b9c7404caf8098940affdc1a937d1f"
+    },
+    {
+      "path": "pulse_lab.py",
+      "bytes": 11288,
+      "sha256": "d24ab6e8abab1a4bd3dfb36a6d90f8a21ec11e604a00e15e50d8caa22efe29b7"
+    },
+    {
+      "path": "README.txt",
+      "bytes": 2175,
+      "sha256": "e8d5ca1ad0ec1c4ebf0115b4517fad7be4f6c99e5aeed2864d5cbc3382a08edc"
+    },
+    {
+      "path": "repeatability-results.json",
+      "bytes": 4447,
+      "sha256": "609f4b2a8ac0c7b686dc972619beee9f02bcbc7d1d130c6184a44b3ec2dbc3bb"
+    },
+    {
+      "path": "repeatability_probe.py",
+      "bytes": 1415,
+      "sha256": "bc12b7de28a08da595d2cc64c7e36ecaca91a167f3ae44e88cc8642467d183b0"
+    },
+    {
+      "path": "sequence-contact-v1.png",
+      "bytes": 156823,
+      "sha256": "537e5fbc116751efaf6e3b55ee7b67823193b9a02521f8e2261faf22dcac45ba"
+    },
+    {
+      "path": "validation-v1.json",
+      "bytes": 12831,
+      "sha256": "d56f7a9a9a12f2faa96df04db62c8043306571b9d422dbd93892ffe11ac14453"
+    }
+  ]
+}

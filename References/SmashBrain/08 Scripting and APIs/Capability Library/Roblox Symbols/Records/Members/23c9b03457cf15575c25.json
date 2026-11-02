@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/Bone/properties/Bone.TransformedWorldCFrame",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Bone.yaml",
+  "source_sha256": "1e21699297ab684e64ed80bf5d802eac83c8c03a01bd61ab1463fed4da05e774",
+  "member_sha256": "4842bda7a6e11cc7d4d9b9de67457f32273e8d53a015cbee11be58bfa19521d5",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Bone.TransformedWorldCFrame",
+      "summary": "Describes the combined `Class.Attachment.CFrame|CFrame` offset of the bone\nand the current animation offset in world space.\n",
+      "description": "**TransformedWorldCFrame** describes the combined\n`Class.Attachment.CFrame|CFrame` offset of the bone and the current\nanimation offset (`Class.Bone.Transform|Transform`) in world space.\n\nSee also:\n\n- `Class.Bone.Transform|Transform`, a property which partially determines\n  this property's value\n- `Class.Bone.TransformedCFrame`, a local-space variant of this property\n",
+      "code_samples": [],
+      "type": "CFrame",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "Unsafe",
+      "category": "Derived World Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Basic",
+        "Animation"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Attachment"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

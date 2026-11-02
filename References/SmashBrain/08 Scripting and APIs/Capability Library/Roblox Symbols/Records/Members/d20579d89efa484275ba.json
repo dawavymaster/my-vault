@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/TeleportOptions/properties/TeleportOptions.ServerInstanceId",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TeleportOptions.yaml",
+  "source_sha256": "c90542ec624b997314b1cbae6a3a0e77780acbb596028e012b59f0241adc5d79",
+  "member_sha256": "f49f5f3abfa0c7ecccef1566b09cec83feb5bd398af4acd91280572d9bd9aa34",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TeleportOptions.ServerInstanceId",
+      "summary": "The `Class.DataModel.JobId` of the server instance to teleport to.\n",
+      "description": "This property indicates the `Class.DataModel.JobId` of the server instance\nthe user(s) should be teleported to.\n\nFor more information on how to teleport players between servers, see\n[Teleporting Between Places](../../../projects/teleport.md).\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Teleport"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

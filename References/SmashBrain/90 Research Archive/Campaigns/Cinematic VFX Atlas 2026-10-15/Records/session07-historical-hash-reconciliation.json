@@ -1,0 +1,244 @@
+{
+  "auditedAtUtc": "2026-10-16T10:56:39.088562+00:00",
+  "scope": "Read-only reconciliation of five historical note hash mismatches. Original manifests, vault notes, shared records, scripts and backups were not modified. Bodies were extracted from current notes and compared with literal authored source strings via AST parsing; scripts were not executed.",
+  "notes": [
+    {
+      "path": "01 Cutscenes/Cinematic Atlas/Cutscene direction/Status changes that make a powerful hero interesting.md",
+      "historicalManifest": "cutscene-manifest.json",
+      "historicalRawHash": "0beb46eed76d7f7d4f33ccfc776e505d118ccc2bee22761a097ac85c3bb1c636",
+      "currentRawHash": "cdfa66435a5f243416606e1decbc0738270af3e35f6dbde6fd372e4118e37507",
+      "currentBytes": 3992,
+      "historicalBodyWords": 322,
+      "currentBodyWordsWithOriginalMethod": 322,
+      "authoredSourceBodyWordsWithOriginalMethod": 322,
+      "originalCountingRegex": "\\b\\w+(?:[-\u2019']\\w+)*\\b",
+      "countMethodRecoveredFrom": "cutscene_build.py:35-36",
+      "currentSubstantiveBodyMatchesAuthoredSourceExactly": true,
+      "authoredSource": {
+        "path": "cutscene_content.py",
+        "line": 16,
+        "sha256": "393325bf864e8436db05d2c7241c45c96d5c42dbbe5934557a74c9e80725f46a"
+      },
+      "appendEvidence": {
+        "script": "integrate_session.py",
+        "approximateRelevantLines": [
+          162,
+          168
+        ],
+        "scriptSha256": "5e16251885bc3fe37fa5ed58be45b7f3f72bfde050d906c3179fccc38ae1dc26",
+        "marker": "<!-- atlas:visual -->",
+        "appendedText": "<!-- atlas:visual -->\r\n## Sampled finished reference\r\n\r\n[Honor and Glory - heavy silhouettes and shield readability](../Visual%20studies/Honor%20and%20Glory%20-%20heavy%20silhouettes%20and%20shield%20readability.md) provides observed frames and an original test plan. It does not claim continuous or audio review.\r\n<!-- /atlas:visual -->\r\n"
+      },
+      "historicalBytesReconstructedByRemovingFollowup": true,
+      "matchingReconstruction": [
+        {
+          "terminalNewlineBytes": "0d0a",
+          "sha256": "0beb46eed76d7f7d4f33ccfc776e505d118ccc2bee22761a097ac85c3bb1c636",
+          "matchesHistoricalHash": true
+        }
+      ],
+      "originalBackup": {
+        "path": "C:\\Users\\hayks\\OneDrive\\Documents\\ChatGPT\\Roblox Studio\\outputs\\SmashBrainCinematicAtlas\\backups\\Research\\Cinematic VFX Atlas 2026-10-15\\Cutscene direction\\Status changes that make a powerful hero interesting.md",
+        "sha256": "0beb46eed76d7f7d4f33ccfc776e505d118ccc2bee22761a097ac85c3bb1c636",
+        "matchesHistoricalHash": true
+      },
+      "realSubstantiveBodyChanges": false,
+      "reason": "Later integration appended a peer-reference follow-up after the original note. Original substantive body and original-method word count are unchanged.",
+      "uncertainty": null
+    },
+    {
+      "path": "01 Cutscenes/Cinematic Atlas/Cutscene direction/Compose the impact in screen space before adding shock.md",
+      "historicalManifest": "cutscene-manifest.json",
+      "historicalRawHash": "e8e0e609a413e3e1c8d731cb15a446819c978e4ae5ef34d47ba21e3887f50191",
+      "currentRawHash": "8732208ed8de99a3ddd4916637158868f0c92470d18029327c29fa3119f7a17b",
+      "currentBytes": 3976,
+      "historicalBodyWords": 314,
+      "currentBodyWordsWithOriginalMethod": 314,
+      "authoredSourceBodyWordsWithOriginalMethod": 314,
+      "originalCountingRegex": "\\b\\w+(?:[-\u2019']\\w+)*\\b",
+      "countMethodRecoveredFrom": "cutscene_build.py:35-36",
+      "currentSubstantiveBodyMatchesAuthoredSourceExactly": true,
+      "authoredSource": {
+        "path": "cutscene_content.py",
+        "line": 156,
+        "sha256": "393325bf864e8436db05d2c7241c45c96d5c42dbbe5934557a74c9e80725f46a"
+      },
+      "appendEvidence": {
+        "script": "integrate_session.py",
+        "approximateRelevantLines": [
+          162,
+          168
+        ],
+        "scriptSha256": "5e16251885bc3fe37fa5ed58be45b7f3f72bfde050d906c3179fccc38ae1dc26",
+        "marker": "<!-- atlas:visual -->",
+        "appendedText": "<!-- atlas:visual -->\r\n## Sampled finished reference\r\n\r\n[The Call - turning a small ignition into directional flight](../Visual%20studies/The%20Call%20-%20turning%20a%20small%20ignition%20into%20directional%20flight.md) provides observed frames and an original test plan. It does not claim continuous or audio review.\r\n<!-- /atlas:visual -->\r\n"
+      },
+      "historicalBytesReconstructedByRemovingFollowup": true,
+      "matchingReconstruction": [
+        {
+          "terminalNewlineBytes": "0d0a",
+          "sha256": "e8e0e609a413e3e1c8d731cb15a446819c978e4ae5ef34d47ba21e3887f50191",
+          "matchesHistoricalHash": true
+        }
+      ],
+      "originalBackup": {
+        "path": "C:\\Users\\hayks\\OneDrive\\Documents\\ChatGPT\\Roblox Studio\\outputs\\SmashBrainCinematicAtlas\\backups\\Research\\Cinematic VFX Atlas 2026-10-15\\Cutscene direction\\Compose the impact in screen space before adding shock.md",
+        "sha256": "e8e0e609a413e3e1c8d731cb15a446819c978e4ae5ef34d47ba21e3887f50191",
+        "matchesHistoricalHash": true
+      },
+      "realSubstantiveBodyChanges": false,
+      "reason": "Later integration appended a peer-reference follow-up after the original note. Original substantive body and original-method word count are unchanged.",
+      "uncertainty": null
+    },
+    {
+      "path": "01 Cutscenes/Cinematic Atlas/Cutscene direction/An attention schedule for three or more active characters.md",
+      "historicalManifest": "cutscene-manifest.json",
+      "historicalRawHash": "f5f2ae9686b3d4d230a8ce21c5392c7b9c09836c9edb86ccc2a5ee7fdf54c473",
+      "currentRawHash": "1e52ce449ef2faa4a66980f3afaf4fc686de3abdfe42ebf117a741fc82ea3a00",
+      "currentBytes": 4017,
+      "historicalBodyWords": 312,
+      "currentBodyWordsWithOriginalMethod": 312,
+      "authoredSourceBodyWordsWithOriginalMethod": 312,
+      "originalCountingRegex": "\\b\\w+(?:[-\u2019']\\w+)*\\b",
+      "countMethodRecoveredFrom": "cutscene_build.py:35-36",
+      "currentSubstantiveBodyMatchesAuthoredSourceExactly": true,
+      "authoredSource": {
+        "path": "cutscene_content.py",
+        "line": 186,
+        "sha256": "393325bf864e8436db05d2c7241c45c96d5c42dbbe5934557a74c9e80725f46a"
+      },
+      "appendEvidence": {
+        "script": "integrate_session.py",
+        "approximateRelevantLines": [
+          162,
+          168
+        ],
+        "scriptSha256": "5e16251885bc3fe37fa5ed58be45b7f3f72bfde050d906c3179fccc38ae1dc26",
+        "marker": "<!-- atlas:visual -->",
+        "appendedText": "<!-- atlas:visual -->\r\n## Sampled finished reference\r\n\r\n[The Hex - graphic magic that follows a readable gesture](../Visual%20studies/The%20Hex%20-%20graphic%20magic%20that%20follows%20a%20readable%20gesture.md) provides observed frames and an original test plan. It does not claim continuous or audio review.\r\n<!-- /atlas:visual -->\r\n"
+      },
+      "historicalBytesReconstructedByRemovingFollowup": true,
+      "matchingReconstruction": [
+        {
+          "terminalNewlineBytes": "0d0a",
+          "sha256": "f5f2ae9686b3d4d230a8ce21c5392c7b9c09836c9edb86ccc2a5ee7fdf54c473",
+          "matchesHistoricalHash": true
+        }
+      ],
+      "originalBackup": {
+        "path": "C:\\Users\\hayks\\OneDrive\\Documents\\ChatGPT\\Roblox Studio\\outputs\\SmashBrainCinematicAtlas\\backups\\Research\\Cinematic VFX Atlas 2026-10-15\\Cutscene direction\\An attention schedule for three or more active characters.md",
+        "sha256": "f5f2ae9686b3d4d230a8ce21c5392c7b9c09836c9edb86ccc2a5ee7fdf54c473",
+        "matchesHistoricalHash": true
+      },
+      "realSubstantiveBodyChanges": false,
+      "reason": "Later integration appended a peer-reference follow-up after the original note. Original substantive body and original-method word count are unchanged.",
+      "uncertainty": null
+    },
+    {
+      "path": "01 Cutscenes/Cinematic Atlas/Cutscene direction/A readable value window inside dense energy spectacle.md",
+      "historicalManifest": "cutscene-manifest.json",
+      "historicalRawHash": "9cb0f9777daedee13aee00382c377298912da23a60bb625609f73ba642031284",
+      "currentRawHash": "0d66e65ede5ca25c38b48da3049e2c61b0481698609829a86d92abe40b031a5d",
+      "currentBytes": 3928,
+      "historicalBodyWords": 316,
+      "currentBodyWordsWithOriginalMethod": 316,
+      "authoredSourceBodyWordsWithOriginalMethod": 316,
+      "originalCountingRegex": "\\b\\w+(?:[-\u2019']\\w+)*\\b",
+      "countMethodRecoveredFrom": "cutscene_build.py:35-36",
+      "currentSubstantiveBodyMatchesAuthoredSourceExactly": true,
+      "authoredSource": {
+        "path": "cutscene_content.py",
+        "line": 316,
+        "sha256": "393325bf864e8436db05d2c7241c45c96d5c42dbbe5934557a74c9e80725f46a"
+      },
+      "appendEvidence": {
+        "script": "integrate_session.py",
+        "approximateRelevantLines": [
+          162,
+          168
+        ],
+        "scriptSha256": "5e16251885bc3fe37fa5ed58be45b7f3f72bfde050d906c3179fccc38ae1dc26",
+        "marker": "<!-- atlas:visual -->",
+        "appendedText": "<!-- atlas:visual -->\r\n## Sampled finished reference\r\n\r\n[Still Here - ribbon identity and controlled brightness](../Visual%20studies/Still%20Here%20-%20ribbon%20identity%20and%20controlled%20brightness.md) provides observed frames and an original test plan. It does not claim continuous or audio review.\r\n<!-- /atlas:visual -->\r\n"
+      },
+      "historicalBytesReconstructedByRemovingFollowup": true,
+      "matchingReconstruction": [
+        {
+          "terminalNewlineBytes": "0d0a",
+          "sha256": "9cb0f9777daedee13aee00382c377298912da23a60bb625609f73ba642031284",
+          "matchesHistoricalHash": true
+        }
+      ],
+      "originalBackup": {
+        "path": "C:\\Users\\hayks\\OneDrive\\Documents\\ChatGPT\\Roblox Studio\\outputs\\SmashBrainCinematicAtlas\\backups\\Research\\Cinematic VFX Atlas 2026-10-15\\Cutscene direction\\A readable value window inside dense energy spectacle.md",
+        "sha256": "9cb0f9777daedee13aee00382c377298912da23a60bb625609f73ba642031284",
+        "matchesHistoricalHash": true
+      },
+      "realSubstantiveBodyChanges": false,
+      "reason": "Later integration appended a peer-reference follow-up after the original note. Original substantive body and original-method word count are unchanged.",
+      "uncertainty": null
+    },
+    {
+      "path": "02 R6 Animation/Cinematic Atlas/Support and contact lab/Integer-frame agreement can hide a subframe bake mismatch.md",
+      "historicalManifest": "session05-root-manifest.json",
+      "historicalRawHash": "811fd34fa1bf705db88849ef167bbc8bffcf2cbce3f956d150372c422cb275eb",
+      "currentRawHash": "68ecb011eef25128c6862e0f65d3147dcc999bb14cba7165c42835dcdb4578a9",
+      "currentBytes": 4938,
+      "historicalBodyWords": 509,
+      "currentBodyWordsWithOriginalMethod": 509,
+      "authoredSourceBodyWordsWithOriginalMethod": 509,
+      "originalCountingRegex": "\\b[\\w'-]+\\b",
+      "countMethodRecoveredFrom": "session05_root_notes.py note-record builder",
+      "currentSubstantiveBodyMatchesAuthoredSourceExactly": true,
+      "authoredSource": {
+        "path": "session05_root_notes.py",
+        "line": 50,
+        "sha256": "058e35de6611e22fef62a095423a32f8ccd1597ae6c11e3182c12c64b2120c94"
+      },
+      "appendEvidence": {
+        "script": "session06_integrate.py",
+        "approximateRelevantLines": [
+          38,
+          41
+        ],
+        "scriptSha256": "17619e790a9b4766d7d5f5a56098fd0f53dfd6808e77b40a13e7023730899f40",
+        "marker": "## Executed density follow-up",
+        "appendedText": "## Executed density follow-up\r\n\r\n[More animation keys can amplify a rotation discontinuity](../Dense%20motion%20bake%20lab/More%20animation%20keys%20can%20amplify%20a%20rotation%20discontinuity.md) extends this question with saved raw and corrected artifacts, finite-grid probes and explicitly retained failed expectations.\r\n"
+      },
+      "historicalBytesReconstructedByRemovingFollowup": true,
+      "matchingReconstruction": [
+        {
+          "terminalNewlineBytes": "0d0a",
+          "sha256": "811fd34fa1bf705db88849ef167bbc8bffcf2cbce3f956d150372c422cb275eb",
+          "matchesHistoricalHash": true
+        }
+      ],
+      "originalBackup": null,
+      "realSubstantiveBodyChanges": false,
+      "reason": "Later integration appended a peer-reference follow-up after the original note. Original substantive body and original-method word count are unchanged.",
+      "uncertainty": null
+    }
+  ],
+  "conclusion": {
+    "allFiveExplainedByAppendOnlyFollowups": true,
+    "allOriginalBodyCountsMatch": true,
+    "substantiveBodyWordDelta": 0,
+    "historicalHashesPreserved": true,
+    "recommendedAuditTreatment": "Retain original manifest hashes as creation-time snapshots. Link this reconciliation record from the final audit and record current raw hashes separately. Do not overwrite history or count appended navigation prose as new substantive study words."
+  },
+  "rootAddedSession07Reconciliation": {
+    "path": "02 R6 Animation/Cinematic Atlas/Dense motion bake lab/Plan an expressive reach after the contact math is stable.md",
+    "historicalRawHash": "0fe897c438e195a77d0bfe74ab4dfbe9d604719e6259fb131e8c21771120aa01",
+    "currentRawHash": "5fe1a5f8cd3fac0cbe56589548f297dbd99b62230064a03dd31b9c6615a75825",
+    "strippedFollowupReproducesHistoricalHash": true,
+    "matchingNewlines": [
+      {
+        "lineEndings": "'\\r\\n'",
+        "terminal": "'\\r\\n'"
+      }
+    ],
+    "bodyWordDelta": 0,
+    "reason": "Session07 integration appends Executed three-intention follow-up. Removing that appendix and restoring original line endings/terminal newline reproduces the historical raw hash."
+  },
+  "totalReconciledHistoricalChanges": 6
+}

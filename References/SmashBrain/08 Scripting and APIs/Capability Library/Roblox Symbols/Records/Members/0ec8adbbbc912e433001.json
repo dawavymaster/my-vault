@@ -1,0 +1,29 @@
+{
+  "symbol_id": "datatypes/OverlapParams/properties/OverlapParams.ExcludeInstances",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/OverlapParams.yaml",
+  "source_sha256": "6a0597ea526724fd65c285bcecaa38446b35c51f80670a33fbbd4182a8b0cfa3",
+  "member_sha256": "7e5e26c169dddc095b1e60b73b368023caad5c6cf7cebd8233451a31b037310f",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "OverlapParams.ExcludeInstances",
+      "type": "{Instance}?",
+      "summary": "An optional array of instances whose descendants will be excluded from the\nquery.\n",
+      "description": "An optional array of instances whose descendants will be excluded from the\nquery. This property can be used simultaneously with\n`Datatype.OverlapParams.IncludeInstances|IncludeInstances` to allow for\nmixed filtering, for example including a large folder but excluding\nspecific child instances. If an instance matches both an exclude and\ninclude filter, exclusions take priority over inclusions.\n",
+      "default": null,
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

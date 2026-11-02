@@ -1,0 +1,257 @@
+{
+  "created_utc": "2026-10-26T06:34:57.510372+00:00",
+  "blender_version": "4.4.3",
+  "engine": "CyclesCPU",
+  "samples": 16,
+  "seed": 31,
+  "resolution": [
+    512,
+    384
+  ],
+  "lens_mm": 35,
+  "view_transform": "Standard",
+  "cases": [
+    {
+      "view": "hero",
+      "variant": "clear",
+      "camera": [
+        5,
+        -10,
+        8
+      ],
+      "target": [
+        0,
+        4,
+        2.5
+      ],
+      "beauty": "hero-clear.png",
+      "mask": "hero-clear-mask.png",
+      "scene": "hero-clear.blend",
+      "isolated_mask": "hero-isolated-mask.png",
+      "visible_pixels": 15298,
+      "isolated_pixels": 15298,
+      "visible_fraction": 1.0
+    },
+    {
+      "view": "hero",
+      "variant": "foreground",
+      "camera": [
+        5,
+        -10,
+        8
+      ],
+      "target": [
+        0,
+        4,
+        2.5
+      ],
+      "beauty": "hero-foreground.png",
+      "mask": "hero-foreground-mask.png",
+      "scene": "hero-foreground.blend",
+      "isolated_mask": "hero-isolated-mask.png",
+      "visible_pixels": 10650,
+      "isolated_pixels": 15298,
+      "visible_fraction": 0.6961694339129298
+    },
+    {
+      "view": "hero",
+      "variant": "raised",
+      "camera": [
+        5,
+        -10,
+        8
+      ],
+      "target": [
+        0,
+        4,
+        2.5
+      ],
+      "beauty": "hero-raised.png",
+      "mask": "hero-raised-mask.png",
+      "scene": "hero-raised.blend",
+      "isolated_mask": "hero-isolated-mask.png",
+      "visible_pixels": 15298,
+      "isolated_pixels": 15298,
+      "visible_fraction": 1.0
+    },
+    {
+      "view": "return",
+      "variant": "clear",
+      "camera": [
+        -5,
+        -10,
+        7
+      ],
+      "target": [
+        0,
+        4,
+        2.5
+      ],
+      "beauty": "return-clear.png",
+      "mask": "return-clear-mask.png",
+      "scene": "return-clear.blend",
+      "isolated_mask": "return-isolated-mask.png",
+      "visible_pixels": 15980,
+      "isolated_pixels": 15980,
+      "visible_fraction": 1.0
+    },
+    {
+      "view": "return",
+      "variant": "foreground",
+      "camera": [
+        -5,
+        -10,
+        7
+      ],
+      "target": [
+        0,
+        4,
+        2.5
+      ],
+      "beauty": "return-foreground.png",
+      "mask": "return-foreground-mask.png",
+      "scene": "return-foreground.blend",
+      "isolated_mask": "return-isolated-mask.png",
+      "visible_pixels": 12592,
+      "isolated_pixels": 15980,
+      "visible_fraction": 0.7879849812265332
+    },
+    {
+      "view": "return",
+      "variant": "raised",
+      "camera": [
+        -5,
+        -10,
+        7
+      ],
+      "target": [
+        0,
+        4,
+        2.5
+      ],
+      "beauty": "return-raised.png",
+      "mask": "return-raised-mask.png",
+      "scene": "return-raised.blend",
+      "isolated_mask": "return-isolated-mask.png",
+      "visible_pixels": 15980,
+      "isolated_pixels": 15980,
+      "visible_fraction": 1.0
+    }
+  ],
+  "scope": "Original six-cube rigid body and simple environment,14static images including diagnostic masks. No physics,Studio,gameplay or motion.",
+  "visual_review": "Six beauty renders and eight masks inspected in two comparison sheets",
+  "metric": "Count red-channel pixels >127 in binary emission masks; visible divided by isolated same-camera silhouette. Static occlusion diagnostic, not aesthetic or gameplay score.",
+  "files": [
+    {
+      "path": "comparison.png",
+      "bytes": 848257,
+      "sha256": "2330602e33ca4962883e85c14028f4d9d6a6253641274be7d16837d44275f1d2"
+    },
+    {
+      "path": "hero-clear-mask.png",
+      "bytes": 85500,
+      "sha256": "f258228c30b62f98a21297597aa1a99911a70548cb695cd3c3bbf14b1f7dd347"
+    },
+    {
+      "path": "hero-clear.blend",
+      "bytes": 637490,
+      "sha256": "a1d0db2d4116bfd95b79b6b3ea77a487e6ffa303a1fdd8893e96c3a3388f53ba"
+    },
+    {
+      "path": "hero-clear.png",
+      "bytes": 178079,
+      "sha256": "8c5a2bca2bb8801680600a63aed3519e7756f1e2b66179860e16306c579bb0eb"
+    },
+    {
+      "path": "hero-foreground-mask.png",
+      "bytes": 83189,
+      "sha256": "777da348e6aa55fbdd683dd5e39a760a2c4e555b661719af7c7fd96892b0ee86"
+    },
+    {
+      "path": "hero-foreground.blend",
+      "bytes": 637490,
+      "sha256": "797fc91dd3b52db4657c42ed7279524dd7eb36c0edd9cd5a83ae671f598ad12a"
+    },
+    {
+      "path": "hero-foreground.png",
+      "bytes": 183091,
+      "sha256": "da0f0eabe2210311e9a61167a679e08be07e0ceaecfd7ec663f8fd446b7e5d3b"
+    },
+    {
+      "path": "hero-isolated-mask.png",
+      "bytes": 85500,
+      "sha256": "9841421eb6a32b85239d8dc460b667af1a69a17fccecc09f165f718061ac5bae"
+    },
+    {
+      "path": "hero-raised-mask.png",
+      "bytes": 85501,
+      "sha256": "1570b02ec1354d21ca5a48a8f9b51180e815eeed25c96588a8b6c022719c7dd8"
+    },
+    {
+      "path": "hero-raised.blend",
+      "bytes": 637490,
+      "sha256": "db14be3c19036aeb80d2b12d18e08c17a6d4f31013b23c5e130f8b272f5a8028"
+    },
+    {
+      "path": "hero-raised.png",
+      "bytes": 183815,
+      "sha256": "96513b79d6a0ea6667e3e3421343e25824ced39f24dac6f6d0c349ed13b090ed"
+    },
+    {
+      "path": "masks.png",
+      "bytes": 271508,
+      "sha256": "71262a8c912829dc1ddf2da46a1faec9ce78a51d624ade4022ff8a360693a96d"
+    },
+    {
+      "path": "return-clear-mask.png",
+      "bytes": 85406,
+      "sha256": "7ed524ef66fb4254f09388a17eaff10093df314da314727740a8adbd1d7b238f"
+    },
+    {
+      "path": "return-clear.blend",
+      "bytes": 637490,
+      "sha256": "0735d2ba61f9ee13e5f1355ed56367d4389bb968c4fc7d1df9c0c8f28695dcdb"
+    },
+    {
+      "path": "return-clear.png",
+      "bytes": 179795,
+      "sha256": "aef903471c6719b88ec377b1e050defd8a31350a0870f209b08fd81db4632611"
+    },
+    {
+      "path": "return-foreground-mask.png",
+      "bytes": 84113,
+      "sha256": "3ee4070272720b1e2be34b0a82b03c4901e358de8a5d322766453727dbee8182"
+    },
+    {
+      "path": "return-foreground.blend",
+      "bytes": 637490,
+      "sha256": "ba36f27be6873b2b1763a3242abc7f55fc3d6515a0277319a2485fa0b1d04c18"
+    },
+    {
+      "path": "return-foreground.png",
+      "bytes": 185185,
+      "sha256": "74b09b5aa66817813e346bb4d33139ad67295c9accad1127c73113661d6ecb17"
+    },
+    {
+      "path": "return-isolated-mask.png",
+      "bytes": 85406,
+      "sha256": "cf024953506dafcf867f679dc57b2e155fdb8cf943c5962e0b02d249253a1dbf"
+    },
+    {
+      "path": "return-raised-mask.png",
+      "bytes": 85407,
+      "sha256": "196ecd448a21bcaccc622f22a7d402723db8092309cef7a2c02169c421a94cd6"
+    },
+    {
+      "path": "return-raised.blend",
+      "bytes": 637490,
+      "sha256": "e4c98bcdc7add92e28db0362cb1c4ff5fdf2ffbde438cf815e34e856543e710d"
+    },
+    {
+      "path": "return-raised.png",
+      "bytes": 183433,
+      "sha256": "f557ef74a70f718e7b140952f2b9940190074fcb2ae36f8a3ae295bbf81bada1"
+    }
+  ],
+  "reviewed_utc": "2026-10-26T07:10:13.613322+00:00"
+}

@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/UserGameSettings/methods/UserGameSettings:GetOnboardingCompleted",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UserGameSettings.yaml",
+  "source_sha256": "0c686f4545fdc9227f517647cf511eedde7414fe72317db2ef56213058757f39",
+  "member_sha256": "6de1cbf315df26d780b17cf7153a6f0a58bf7ac5beed554b06b3f13a0b57eeb0",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "UserGameSettings:GetOnboardingCompleted",
+      "summary": "Checks if onboarding has been completed.\n",
+      "description": "Checks whether or not the given onboarding has been completed yet, which\nis useful for avoiding showing the onboarding animation again.\n\nIf onboardingId is not one of the accepted IDs, an error is thrown.\n\nThe onboarding process is one-way. This means that, as a developer, you\ncan force the onboarding process to completion but cannot reset it.\n\nSee also:\n\n- `Class.UserGameSettings:SetOnboardingCompleted()`, sets onboarding as\n  completed\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "onboardingId",
+          "type": "string",
+          "default": null,
+          "summary": "The onboarding ID to inquire about.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": "Whether or not the onboarding in particular has been completed yet.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

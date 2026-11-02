@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/ControllerPartSensor/properties/ControllerPartSensor.SensedMaterial",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ControllerPartSensor.yaml",
+  "source_sha256": "6cd9328aaac73e301c78cd4a08c9fe26bc4269b3e6ac50f556c32937205b05d0",
+  "member_sha256": "89d033c7ec866461c600662cd6cf7aaf5445f748054ea9689d57585962849ae1",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ControllerPartSensor.SensedMaterial",
+      "summary": "The surface `Enum.Material` of the `Class.ControllerPartSensor.SensedPart`\nthat the sensor is currently detecting.\n",
+      "description": "Surface `Enum.Material` of the part the sensor currently detects, matching\nthe material `Class.Humanoid` floor and ladder detection report for the\nsame contact. Updated as an output alongside\n`Class.ControllerPartSensor.SensedPart`,\n`Class.ControllerPartSensor.HitFrame`, and\n`Class.ControllerPartSensor.HitNormal` each time the sensor senses.\n\nDefaults to `Enum.Material.Air`.\n",
+      "code_samples": [],
+      "type": "Material",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "ControllerSensor"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

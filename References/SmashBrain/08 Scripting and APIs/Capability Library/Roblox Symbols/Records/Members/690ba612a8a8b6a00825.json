@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ClickDetector/events/ClickDetector.MouseHoverEnter",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ClickDetector.yaml",
+  "source_sha256": "5772aadd5c821e728ad174765591e5e18d01425d303ea11c42c9e2467aafb9b7",
+  "member_sha256": "ede30fd60cdc24e4157f7daf4946f1e7829034a584d26cce82c56c946e3a92f0",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "ClickDetector.MouseHoverEnter",
+      "summary": "Fires when the parent of a `Class.ClickDetector` or `Class.DragDetector`\nis hovered over by a player.\n",
+      "description": "This event fires from either a `Class.Script` or `Class.LocalScript` when\nthe parent of a `Class.ClickDetector` or `Class.DragDetector` is hovered\nover by a player. This does not entail explicit interaction with the\ndetector, for which you can listen to either\n`Class.ClickDetector.MouseClick|MouseClick` and\n`Class.ClickDetector.RightMouseClick|RightMouseClick` events.\n\nDue to the nature of user input, you should not depend on all\n`Class.ClickDetector.MouseHoverEnter|MouseHoverEnter` events firing a\ncorresponding `Class.ClickDetector.MouseHoverLeave|MouseHoverLeave` event.\n",
+      "code_samples": [
+        "ClickDetector-MouseHoverLeave1"
+      ],
+      "parameters": [
+        {
+          "name": "playerWhoHovered",
+          "type": "Player",
+          "default": null,
+          "summary": "The `Class.Player` who started hovering over the parent of a\n`Class.ClickDetector` or `Class.DragDetector`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

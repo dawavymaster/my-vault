@@ -1,0 +1,55 @@
+{
+  "symbol_id": "classes/HumanoidDescription/methods/HumanoidDescription:AddEmote",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/HumanoidDescription.yaml",
+  "source_sha256": "931298b3b1c184fdb779a64e5e7ffd98f9dd0b972033f6a35265867d30df0a4e",
+  "member_sha256": "ad991c05732bd6abfdd2a3739f57df9302cc841c06d2e495a8f430e5226f3a10",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "HumanoidDescription:AddEmote",
+      "summary": "Adds the emote to the description given a name and its asset ID.\n",
+      "description": "**AddEmote** will add an Emote asset to the description given a name and\nits asset ID. The asset ID must be for an \"Emote\" asset (see\n[Featured emotes](https://www.roblox.com/catalog?Category=0&Subcategory=39)\nin the Catalog).\n\nYou can add multiple emotes of the same name. All emotes of the same name\ncan be removed using\n`Class.HumanoidDescription:RemoveEmote()|RemoveEmote`. If an emote with\nthe same ID is added under the same name,\n`Class.HumanoidDescription.EmotesChanged|EmotesChanged` fires.\n\nSee also:\n\n- [HumanoidDescription System](../../../characters/appearance.md#humanoiddescription),\n  for more information on `Class.HumanoidDescription`.\n- `Class.HumanoidDescription:GetEmotes()|GetEmotes`, which can be used to\n  retrieve the emotes that have been added by this function\n- `Class.HumanoidDescription:SetEmotes()|SetEmotes` and\n  `Class.HumanoidDescription:RemoveEmote()|RemoveEmote`, which also\n  manipulate what emotes have been added\n- `Class.HumanoidDescription.EmotesChanged|EmotesChanged`, which fires\n  after this function is called\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "name",
+          "type": "string",
+          "default": null,
+          "summary": "A string that identifies what emote is being added. Example:\n`\"Salute\"`.\n"
+        },
+        {
+          "name": "assetId",
+          "type": "int64",
+          "default": null,
+          "summary": "An emote asset ID.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

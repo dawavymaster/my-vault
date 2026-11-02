@@ -1,0 +1,54 @@
+{
+  "symbol_id": "classes/StudioService/methods/StudioService:PromptImportFiles",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/StudioService.yaml",
+  "source_sha256": "f7e9a5ad6bd697851650fe11cda310cbfe105b6ad02acec1e2107a618260da2a",
+  "member_sha256": "2abd0cea35005bdd776b6d1ae51df1f3eff3f1de0bfe59ce285248c68db196bf",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "StudioService:PromptImportFiles",
+      "summary": "Prompts the current Studio user to select files to add as\n`Class.File|Files`.\n",
+      "description": "This function prompts the current Studio user to select one or more files,\nwhich will then be loaded as `Class.File|Files`.\n\nThrows an error if the fileTypeFilter was an empty list.\n\nSee also:\n\n- `Class.StudioService:PromptImportFilesAsync()`, the same function but\n  for loading a list of files instead of a single file\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "fileTypeFilter",
+          "type": "Array",
+          "default": "{}",
+          "summary": "A list of file types that the user is allowed to select. File types\nare formatted without a period. For example, {\"jpg\", \"png\"} would\nallow only JPG and PNG files to be selected. If no filter is provided,\nthe filter is `nil` and allows the user to select any file type.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Instances",
+          "summary": "The imported `Class.File|Files`. Returns an empty list if no files\nwere selected. Returns `nil` if the user selected one or more files\nthat were too large (FileSize greater than 100 megabytes).\n"
+        }
+      ],
+      "tags": [
+        "Yields",
+        "Deprecated"
+      ],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

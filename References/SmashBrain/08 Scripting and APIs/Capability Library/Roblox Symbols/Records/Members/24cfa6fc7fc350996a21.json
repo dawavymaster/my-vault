@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/BasePart/properties/BasePart.Orientation",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BasePart.yaml",
+  "source_sha256": "f5d0f480c5d10d86fd1a197ce1594cc54e5f6308679975e1a28235704c4f4e1e",
+  "member_sha256": "b08e27fbd31af99bbb941f0df2491d12ba1d60650dab8f4f908bd55d594a9f98",
+  "source_ordinals": [
+    47
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BasePart.Orientation",
+      "summary": "Describes the rotation of the part in the world.\n",
+      "description": "The `Orientation` property describes the part's rotation in degrees around\nthe **X**, **Y**, and **Z** axes using a `Datatype.Vector3`. The rotations\nare applied in **Y**&nbsp;⟩&nbsp;**X**&nbsp;⟩&nbsp;**Z** order. This\ndiffers from proper [Euler][1] angles and is instead [Tait-Bryan][2]\nangles which describe **yaw**, **pitch**, and **roll**.\n\nIt is also worth noting how this property differs from the\n`Datatype.CFrame.Angles()` constructor which applies rotations in a\ndifferent order (**Z**&nbsp;⟩&nbsp;**Y**&nbsp;⟩&nbsp;**X**). For better\ncontrol over the rotation of a part, it's recommended that\n`Class.BasePart.CFrame|CFrame` is set instead.\n\n[1]: https://en.wikipedia.org/wiki/Euler_angles\n[2]: https://en.wikipedia.org/wiki/Euler_angles#Tait-Bryan_angles\n\nWhen setting this property, any `Class.Weld|Welds` or\n`Class.Motor6D|Motor6Ds` connected to this part will have the matching\n`Class.JointInstance.C0|C0` or `Class.JointInstance.C1|C1` property\nupdated to allow the part to move relative to any other parts it is joined\nto. `Class.WeldConstraint|WeldConstraints` will also be temporarily\ndisabled and re-enabled during the move.\n",
+      "code_samples": [
+        "Part-Spinner"
+      ],
+      "type": "Vector3",
+      "tags": [
+        "Hidden",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Transform",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

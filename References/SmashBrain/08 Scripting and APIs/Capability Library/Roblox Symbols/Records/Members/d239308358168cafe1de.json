@@ -1,0 +1,56 @@
+{
+  "symbol_id": "classes/DragDetector/methods/DragDetector:AddConstraintFunction",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DragDetector.yaml",
+  "source_sha256": "92e6c2d5dbaadfdfd750fa1a420fee657804cccc39d4c2a7c1543f0126eb133a",
+  "member_sha256": "8480e1ef486ac6f5ad33201435f682c2fb0d7b262d5d401bdddc5620f8b74dfb",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "DragDetector:AddConstraintFunction",
+      "summary": "Adds a function to modify or constrain proposed motion.\n",
+      "description": "Adds a function to modify or constrain proposed motion. The function takes\nan input `Datatype.CFrame` of **proposed** motion and returns a\n`Datatype.CFrame` of **modified** or unmodified motion. Both the input and\noutput are expressed relative to the reference frame. You can add multiple\nfunctions which will be called in order by `priority`, passing the results\nalong in a chain.\n\nTo remove an added constraint function, call\n`Datatype.RBXScriptConnection:Disconnect()|Disconnect()` on the returned\nconnection object.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "priority",
+          "type": "int",
+          "default": null,
+          "summary": "The order of priority for functions added via this method. Higher\nvalues take precedence over lower values.\n"
+        },
+        {
+          "name": "function",
+          "type": "Function",
+          "default": null,
+          "summary": "Function for modifying or constraining proposed motion. This function\ntakes an input `Datatype.CFrame` of **proposed** motion and returns a\n`Datatype.CFrame` of **modified** or unmodified motion, both relative\nto the reference frame.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "RBXScriptConnection",
+          "summary": "Use this connection object to remove the constraint function.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Physics",
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "ClickDetector"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

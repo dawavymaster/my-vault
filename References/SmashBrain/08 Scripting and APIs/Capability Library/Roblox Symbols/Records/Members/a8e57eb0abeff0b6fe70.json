@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/DialogChoice/properties/DialogChoice.GoodbyeChoiceActive",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DialogChoice.yaml",
+  "source_sha256": "b87533c2c6815c9b291e3e0d01c207bafaef2540cf47d49fc14f3ac4b4b26a8e",
+  "member_sha256": "cbb342630369f607f3e7aed1f78b8c8668622067d98e38ca7a4a19250a3da1f1",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "DialogChoice.GoodbyeChoiceActive",
+      "summary": "Toggles whether the goodbye option will be displayed.\n",
+      "description": "Toggles whether the goodbye option will be displayed. If true, the dialog\nwill display the content of `Class.DialogChoice.GoodbyeDialog` as the last\noption after other dialog choices. Clicking on the goodbye option will\nexit the dialog.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

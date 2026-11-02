@@ -1,0 +1,63 @@
+{
+  "symbol_id": "classes/WorldRoot/methods/WorldRoot:FindPartOnRayWithWhitelist",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/WorldRoot.yaml",
+  "source_sha256": "6f49529f617f2c423fc5d5c71028e68d8c181f3ef31ad6fb26a6a05e7c262f2b",
+  "member_sha256": "3bf73219d166ed9d2a58031a2861545d8bf23899b08cf50658d8a02ba39edfc5",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "WorldRoot:FindPartOnRayWithWhitelist",
+      "summary": "Returns the first `Class.BasePart` or `Class.Terrain` cell intersecting\nwith the given `Datatype.Ray` that is in, or is a descendant of an object\nin, the given inclusion list.\n",
+      "description": "This function is a variant of `Class.WorldRoot:FindPartOnRay()` with the\naddition of an inclusion list. This lets you detect only certain parts or\n`Class.Model|Models` and is particularly useful when, for example, looking\nfor points of intersection between a ray and a single part.\n\nIf a `nil` value is given in the inclusion list, instances after it will\nbe disregarded.\n\nThose looking to **exclude** a specific group of objects should instead\nuse `Class.WorldRoot:FindPartOnRayWithIgnoreList()`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "ray",
+          "type": "Ray",
+          "default": null,
+          "summary": "A `Datatype.Ray` whose origin and direction define the raycast.\n"
+        },
+        {
+          "name": "whitelistDescendantsTable",
+          "type": "Instances",
+          "default": null,
+          "summary": "An array of objects whose descendants are the only candidates\nconsidered in the raycast.\n"
+        },
+        {
+          "name": "ignoreWater",
+          "type": "boolean",
+          "default": false,
+          "summary": "Whether `Class.Terrain` water cells are ignored by the ray. Default is\nfalse.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "The `Class.BasePart` or `Class.Terrain` cell hit, the\n`Datatype.Vector3` point of intersection, the `Datatype.Vector3`\nsurface normal at the point of intersection, and the `Enum.Material`\nof the `Class.BasePart` or terrain cell hit.\n"
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This function has been deprecated. Use `Class.WorldRoot:Raycast()` along\nwith `Datatype.RaycastParams` for new work.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Model"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

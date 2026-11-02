@@ -1,0 +1,52 @@
+{
+  "symbol_id": "classes/Player/methods/Player:IsBestFriendsWith",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "5108c20e8423ff92e6871329da225045bb4c547e427d0100cd32589a6202f6e4",
+  "source_ordinals": [
+    16
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Player:IsBestFriendsWith",
+      "summary": "Returns whether a player is friends with the specified user.\n",
+      "description": "This function was once used to return whether a player is best friends\nwith the specified user, but the feature has since been removed.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "userId",
+          "type": "User",
+          "default": null,
+          "summary": "The `Class.Player.UserId` of the user to check friendship with.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": "A boolean indicating whether the player is friends with the specified\nuser.\n"
+        }
+      ],
+      "tags": [
+        "Yields",
+        "Deprecated"
+      ],
+      "deprecation_message": "This function is obsolete because the \"best friends\" feature was removed.\nUse `Class.Player:IsFriendsWithAsync()` instead.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

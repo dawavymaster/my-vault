@@ -1,0 +1,62 @@
+{
+  "symbol_id": "classes/CollectionService/methods/CollectionService:RemoveTag",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/CollectionService.yaml",
+  "source_sha256": "8525cc659c47d3365a705a7924698befbc3f52488ce84185c73b601a3c5e86a3",
+  "member_sha256": "d50d280b636adbcbe24096b47e631a43eeeaa187b6e90d26b190647c2aca1b0a",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "CollectionService:RemoveTag",
+      "summary": "Removes a tag from an instance.\n",
+      "description": "This method removes a tag from an instance. Successfully removing a tag\nwill fire a signal created by\n`Class.CollectionService:GetInstanceRemovedSignal()|GetInstanceRemovedSignal()`\nwith the given tag.\n\nWhen removing a tag, it's common that some resources are used to give the\ntag its functionality, for example event connections or tables. To prevent\nmemory leaks, it's a good idea to clean these up (disconnect, set to\n`nil`, etc.) when no longer needed for a tag.\n",
+      "code_samples": [
+        "Using-Tags-and-CollectionService"
+      ],
+      "parameters": [
+        {
+          "name": "instance",
+          "type": "Instance",
+          "default": null,
+          "summary": "The instance to remove the tag from.\n"
+        },
+        {
+          "name": "tag",
+          "type": "string",
+          "default": null,
+          "summary": "The tag to remove from the instance.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "CustomLuaState"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

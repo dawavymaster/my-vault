@@ -1,0 +1,74 @@
+{
+  "symbol_id": "classes/WorldRoot/methods/WorldRoot:IKMoveTo",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/WorldRoot.yaml",
+  "source_sha256": "6f49529f617f2c423fc5d5c71028e68d8c181f3ef31ad6fb26a6a05e7c262f2b",
+  "member_sha256": "d1a919b6ff3d186c97bbee042b5bdcd6ad4afb0ee391f67ce7cd95e699e68ad5",
+  "source_ordinals": [
+    18
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "WorldRoot:IKMoveTo",
+      "summary": "Moves the specified part to the specified location via inverse kinematics\nrather than moving it there directly, to ensure any joints, constraints,\nor collisions that part is participating in remain physically satisfied.\n",
+      "description": "This function moves the specified part to the specified location via\n[inverse kinematics](https://en.wikipedia.org/wiki/Inverse_kinematics)\nrather than moving it there directly, to ensure any joints,\n`Class.Constraint|constraints`, or collisions that part is participating\nin remain physically satisfied. Currently this function is only available\nin Studio to `Class.Plugin|plugins`, as it currently conflicts with the\nphysics of a running game.\n\n**Translate stiffness** is a number between 0 and 1 specifying how\naggressively to match the part's position to the position part of the\ntarget CFrame. **Rotate stiffness** is a number between 0 and 1 specifying\nhow aggressively to match the part's rotation to the rotation part of the\ntarget CFrame.\n\nFor example:\n\n- If translate stiffness and rotate stiffness are both equal to 1, then\n  the part will be moved exactly to the target CFrame regardless of what\n  physical constraints there are on it.\n- If translate stiffness and rotate stiffness are both equal to 0.5, then\n  the part will try to move to exactly the target CFrame, but may be\n  pushed out of the way by physical constraints on it.\n- If translate stiffness and rotate stiffness are both equal to 0, then\n  the target CFrame will be ignored and physical constraints will be\n  solved for the object at the position where it was.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "part",
+          "type": "BasePart",
+          "default": null,
+          "summary": "The part being moved.\n"
+        },
+        {
+          "name": "target",
+          "type": "CFrame",
+          "default": null,
+          "summary": "The location to move the specified part.\n"
+        },
+        {
+          "name": "translateStiffness",
+          "type": "float",
+          "default": 0.5,
+          "summary": "A number between 0 and 1 specifying how aggressively to match the\npart's position to the position part of the target `Datatype.CFrame`.\n"
+        },
+        {
+          "name": "rotateStiffness",
+          "type": "float",
+          "default": 0.5,
+          "summary": "A number between 0 and 1 specifying how aggressively to match the\npart's rotation to the rotation part of the target `Datatype.CFrame`.\n"
+        },
+        {
+          "name": "collisionsMode",
+          "type": "IKCollisionsMode",
+          "default": "OtherMechanismsAnchored",
+          "summary": "Allows you to specify what objects should be effected by the physical\nresolution.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": [],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Model"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

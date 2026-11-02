@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/AssetDeliveryProxy/properties/AssetDeliveryProxy.Port",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AssetDeliveryProxy.yaml",
+  "source_sha256": "b677347c287874df4e78cdb58d8fa313cc33289b9043659c52e5b7d7f279f319",
+  "member_sha256": "1b58687a3f814b003718653a655cd6ee870cc77490245ae99ea2ba57cdf70022",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AssetDeliveryProxy.Port",
+      "summary": "The TCP port that the asset-delivery HTTP server listens on.\n",
+      "description": "The TCP port the proxy's HTTP server listens on. Defaults to `0`, which\ntells the server to pick an available port automatically. While the server\nis running, reading this property returns the port actually in use rather\nthan the configured value. A new port only takes effect when the server\n(re)starts via `Class.AssetDeliveryProxy.StartServer` (defaults to\n`false`).\n",
+      "code_samples": [],
+      "type": "int",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/SpawnLocation/properties/SpawnLocation.Enabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SpawnLocation.yaml",
+  "source_sha256": "615e7c2d7b714235679e113c0216bb71fbfd24c03a0595e4b4a17d5a31c9748d",
+  "member_sha256": "7945caf9d482b6e47968ca7c3c826a4323810e7aa6a53eb1fd9b9265a3e68cb6",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "SpawnLocation.Enabled",
+      "summary": "Sets whether or not the `Class.SpawnLocation` is enabled. When disabled\nplayers cannot spawn at the `Class.SpawnLocation` and the\nAllowTeamChangeOnTouch functionality is disabled.\n",
+      "description": "Sets whether or not the `Class.SpawnLocation` is enabled. When disabled\nplayers cannot spawn at the `Class.SpawnLocation` and the\n`Class.SpawnLocation.AllowTeamChangeOnTouch` functionality is disabled.\n\nThis property provides the most convenient way of preventing\n`Class.Player|Players` from spawning at a spawn.\n\nNote, although team changing on touch using\n`Class.SpawnLocation.AllowTeamChangeOnTouch` is disabled when Enabled is\nset to false, other touched events using `Class.BasePart.Touched` will\nstill fire.\n",
+      "code_samples": [
+        "SpawnLocation-Enabled"
+      ],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic",
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Part"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

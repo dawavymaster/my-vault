@@ -1,0 +1,680 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-24",
+  "scope": "research-only; proposed acceptance experiments; no installations",
+  "candidates": [
+    {
+      "id": "01",
+      "title": "Geometry Nodes for controlled physical kit generation",
+      "kind": "Blender builtin",
+      "version_evidence": "Installed Blender 4.4.3; manual is pinned development snapshot",
+      "blender_4_4_3_compatibility": "Builtin present as part of installed Blender; individual new nodes need local verification",
+      "license_evidence": "Blender GPL family; no third-party package",
+      "cost_evidence": "No additional software purchase",
+      "maintenance_evidence": "Version tied to Blender; do not auto-upgrade4.4.3",
+      "priority": "Use existing",
+      "source_ids": [
+        "geo"
+      ],
+      "peer_ids": [
+        "02",
+        "05",
+        "07"
+      ],
+      "installation_performed": false,
+      "runtime_test_performed": false,
+      "benefit_and_use_case": "For SMASH, the gain is controlled repetition with a small set of understandable dimensions. Begin with one approved module and expose only meaningful inputs: spacing, count, bend radius and end treatment. Keep a hand-built hero piece beside the generated row. Claude should explain why a repeated form belongs in the design before multiplying it. A hundred identical vents do not repair an inaccurate silhouette.",
+      "proposed_adoption_plan": "Adoption plan: use the existing application and a new disposable file. Do not import an arbitrary online node pack. Name the output collection and distinguish editable generator from export copy. Decide which instances must become exportable geometry only at the handoff stage; evaluate the result after modifiers rather than assuming the visible setup exports unchanged. A geometry generator remains unsuitable for replacing the project's non-mesh energy effects.",
+      "proposed_acceptance_experiment": "Acceptance experiment: generate a five-module curved physical railing at two radii. Record its outer dimensions, object count and evaluated triangle count, then export the copy through the existing model pipeline. Check rail ends, repeated UV orientation, surface normals and whether the importer preserves separate objects. Change the module width and repeat. Pass only if the edit propagates predictably and the export remains recognizable from both the reference camera and a side view.",
+      "limitations_and_failure_modes": "Common failure is a beautiful node graph whose output has coincident faces, unbounded density or invisible dependencies. Another is exposing twenty parameters so revisions become guesswork. Retain the simplest graph that passes the witness and preserve its input values with the export record. No generator was built or tested in this research pass.",
+      "note_path": "13 Tools and Plugins/Tool Research/Art Animation and Media/01 Geometry Nodes for controlled physical kit generation.md",
+      "body_words": 306,
+      "sha256": "ac92f6a1225aea1d7f740ea950c58dcf35a90b79f4eea1c3d2de7e839919c0fc"
+    },
+    {
+      "id": "02",
+      "title": "Asset Browser as a reviewed internal library",
+      "kind": "Blender builtin",
+      "version_evidence": "Installed Blender 4.4.3; source snapshot explicitly development branch",
+      "blender_4_4_3_compatibility": "Baseline asset browsing is available; newer snapshot options are not assumed present",
+      "license_evidence": "Blender GPL family; each external asset would have its own rights",
+      "cost_evidence": "No additional software purchase",
+      "maintenance_evidence": "Tied to Blender release; review library migrations separately",
+      "priority": "Use existing",
+      "source_ids": [
+        "asset"
+      ],
+      "peer_ids": [
+        "01",
+        "05",
+        "12"
+      ],
+      "installation_performed": false,
+      "runtime_test_performed": false,
+      "benefit_and_use_case": "Create a library of the team's own approved physical components, camera rigs and material templates. Each entry should have a purpose, scale, source file, revision, export assumptions and a contact-sheet preview. A model belongs in the library after reference review and destination testing; saving it there is not approval. Keep experiments in a separate catalog so an assistant cannot choose an attractive but rejected prototype because its filename looks final.",
+      "proposed_adoption_plan": "Adoption plan: inspect existing asset directories before adding a library path. Use one separate library file and a disposable consumer scene. Decide whether a revision should update every consumer or remain frozen. Linked data is attractive for consistent sets; appended data is useful for a deliberate one-off variant. Both need dependency checks. Do not enable a downloaded asset marketplace or fill the library with unrelated packs.",
+      "proposed_acceptance_experiment": "Acceptance experiment: mark a simple approved prop and its material as assets, place them into two test files, and change the source material. Record which consumer updates and which remains unchanged. Move the test project to a temporary sibling folder and verify image dependencies still resolve. A missing image or unexpected shared edit fails the experiment even if the viewport initially looks correct.",
+      "limitations_and_failure_modes": "For Claude, retrieval should return one suitable module plus its restrictions, rather than loading the entire collection into context. Require a short decision record: reused unchanged, deliberately varied, or rejected with reason. This reduces repeated construction effort while keeping design intent visible. It will not make weak proportions strong; it makes approved decisions easier to reproduce. No library paths or preferences were modified here.",
+      "note_path": "13 Tools and Plugins/Tool Research/Art Animation and Media/02 Asset Browser as a reviewed internal library.md",
+      "body_words": 317,
+      "sha256": "ff6df6f4ea9edd362e39335849fcfff0882e02aa207a480c6d5244c77ae0850e"
+    },
+    {
+      "id": "03",
+      "title": "Movie Clip Editor for measured camera reference",
+      "kind": "Blender builtin",
+      "version_evidence": "Installed Blender 4.4.3; pinned manual tracking introduction read",
+      "blender_4_4_3_compatibility": "Builtin workflow; footage solve and settings untested",
+      "license_evidence": "Blender GPL family",
+      "cost_evidence": "No additional software purchase",
+      "maintenance_evidence": "Core Blender tool; version-specific controls still require inspection",
+      "priority": "Use when reference has camera motion",
+      "source_ids": [
+        "track"
+      ],
+      "peer_ids": [
+        "06",
+        "13",
+        "21"
+      ],
+      "installation_performed": false,
+      "runtime_test_performed": false,
+      "benefit_and_use_case": "The practical benefit is separating motion caused by a camera from motion caused by a performer. A punch may appear to accelerate because the camera pushes in. Claude should first label fixed background features, the floor plane and apparent lens behavior. If the footage uses cuts, animated perspective cheats or heavy postprocessing, treat a mathematical solve as uncertain and use manual shot analysis instead of pretending it recovered physical truth.",
+      "proposed_adoption_plan": "Adoption plan: use a rights-cleared short clip already available, duplicate the analysis file, and preserve the original frame rate. Place tracking markers on stable features rather than the moving fighter. Solve only a continuous shot. Orient the scene using an identifiable ground direction and known reference dimension when available. Do not transfer the solved camera into a live project without reviewing the shot's purpose and viewer comfort.",
+      "proposed_acceptance_experiment": "Acceptance experiment: choose a three-second walking-camera reference with visible floor corners. Hold out several points from the solve and check whether a simple ground grid stays aligned at the beginning, middle and end. Record drift in pixels at the delivery resolution. Then compare the solve against a deliberately simple manual camera. The sophisticated option wins only if it improves the relevant alignment without introducing visible wobble.",
+      "limitations_and_failure_modes": "This tool is not a human motion-capture solution, and camera tracking does not infer R6 contact poses. Use its result as a reference measurement beside Eclipse blocking. A low solver error alone does not prove an appealing camera or correct scene scale. No footage was downloaded, tracked or continuously watched in this pass.",
+      "note_path": "13 Tools and Plugins/Tool Research/Art Animation and Media/03 Movie Clip Editor for measured camera reference.md",
+      "body_words": 306,
+      "sha256": "71e4a1fd36d2b62389283e78935e3fd6314d0cbba9f9f7e2920a87174e6ef922"
+    },
+    {
+      "id": "04",
+      "title": "Action baking as a constrained animation handoff",
+      "kind": "Blender builtin operator",
+      "version_evidence": "Installed4.4.3 RNA reference for bpy.ops.nla.bake read",
+      "blender_4_4_3_compatibility": "Operator metadata verified in existing installed snapshot; call and poll not tested",
+      "license_evidence": "Blender GPL family",
+      "cost_evidence": "No additional software purchase",
+      "maintenance_evidence": "Version-specific operator properties; inspect installed API before use",
+      "priority": "Use only when a transfer requires sampling",
+      "source_ids": [
+        "bake"
+      ],
+      "peer_ids": [
+        "08",
+        "14",
+        "13"
+      ],
+      "installation_performed": false,
+      "runtime_test_performed": false,
+      "benefit_and_use_case": "For an Eclipse handoff, identify the output skeleton rather than every control bone. The source rig may use constraints to make posing easier; the destination needs the intended resulting transforms. Keep a source action, an export action and an explicit mapping sheet. Avoid generating keys over an entire forty-second sequence before testing one planted foot, a torso turn and a prop attachment in a short witness.",
+      "proposed_adoption_plan": "Adoption plan: use the existing Blender operator in a disposable scene copy. Read the installed settings and selection state, then write the proposed call and affected objects into a review log. Do not clear constraints or overwrite the only action as a convenience. Check frame-rate agreement with Eclipse and avoid interpreting integer frame numbers as seconds. Retain any intentional held accents in the evaluation criteria.",
+      "proposed_acceptance_experiment": "Acceptance experiment: sample a one-second rigid R6-compatible output action containing a held contact, a fast shoulder rotation and a root translation. Compare world transforms before and after baking at keyed and intermediate times. Review a normal-speed preview and a contact close-up. Fail if the foot drifts, the torso flips, a prop detaches, or a timing hold changes. Record numeric tolerances before the comparison rather than selecting them after seeing a failure.",
+      "limitations_and_failure_modes": "Do not add elbow or knee deformation to solve R6 limitations. Adjust the torso, shoulder, hip, root and camera deliberately. Dense sampled curves may be necessary for faithful transfer, but they are less pleasant to edit; the editable master should remain clear. No bake, action modification or bridge transfer was performed here.",
+      "note_path": "13 Tools and Plugins/Tool Research/Art Animation and Media/04 Action baking as a constrained animation handoff.md",
+      "body_words": 298,
+      "sha256": "53a0ccbea1bedb8f351f751f855c95e9730c633d9a9fda27a9777699f7e9387c"
+    },
+    {
+      "id": "05",
+      "title": "glTF exporter with a destination contract",
+      "kind": "Blender bundled import-export addon",
+      "version_evidence": "Installed io_scene_gltf2 4.4.56; bl_info minimum 4.4.0",
+      "blender_4_4_3_compatibility": "Installed source metadata directly read; exporter not executed",
+      "license_evidence": "Apache-2.0 in installed exporter header",
+      "cost_evidence": "Bundled; no additional purchase",
+      "maintenance_evidence": "Shipped version tied to Blender 4.4 installation",
+      "priority": "Use existing export route",
+      "source_ids": [
+        "gltf"
+      ],
+      "peer_ids": [
+        "01",
+        "06",
+        "12"
+      ],
+      "installation_performed": false,
+      "runtime_test_performed": false,
+      "benefit_and_use_case": "Treat export as a contract between authored intent and supported destination data. For a physical hero prop, list the expected objects, dimensions, pivot, orientation, material slots and texture files before exporting. Separate a rich Blender preview material from the portable surface data required by the game. A procedural material, compositor glow or control rig should never be assumed to survive merely because the file extension is supported.",
+      "proposed_adoption_plan": "Adoption plan: keep the bundled exporter and inspect its actual UI or RNA options in the installed version. Export a copy of a small witness collection. Keep a sidecar record containing source revision, selected objects, export options and destination expectations. Do not install another glTF exporter just to make the menu look more capable. Use the established Roblox importer only in a later authorized implementation task.",
+      "proposed_acceptance_experiment": "Acceptance experiment: create or reuse an approved test prop with asymmetry, two materials and a deliberate pivot. Export, reimport into a separate empty Blender scene and compare bounding dimensions, front direction and material assignments. The second stage is a destination import and visual inspection under a known lighting setup; it remains pending here. A Blender round-trip can catch some defects but cannot certify Roblox behavior.",
+      "limitations_and_failure_modes": "Failure examples include unapplied scale affecting attachment offsets, silently flattened hierarchy, missing packed textures and a normal-map convention mismatch. Report the exact failing stage. Avoid changing the entire model when the problem is one export option. This test should produce a compact reusable export preset only after it succeeds; no preset or project file was changed during research.",
+      "note_path": "13 Tools and Plugins/Tool Research/Art Animation and Media/05 glTF exporter with a destination contract.md",
+      "body_words": 310,
+      "sha256": "7670ed0255ef25a8d5ed4faa7dea51665c02bed6c1547b002471585814afa55c"
+    },
+    {
+      "id": "06",
+      "title": "fSpy camera matching without unnecessary reinstallation",
+      "kind": "Native app plus official Blender importer",
+      "version_evidence": "Importer latest release metadata v1.0.3 dated 2019-07-22",
+      "blender_4_4_3_compatibility": "README says Blender 2.80+; actual4.4.3 witness needed",
+      "license_evidence": "Official importer GPL 3; app described as free open source",
+      "cost_evidence": "Free; optional donation",
+      "maintenance_evidence": "Older importer release; existing installed setup should be preserved",
+      "priority": "Use existing installation",
+      "source_ids": [
+        "fspy",
+        "fspyrepo"
+      ],
+      "peer_ids": [
+        "03",
+        "05",
+        "09"
+      ],
+      "installation_performed": false,
+      "runtime_test_performed": false,
+      "benefit_and_use_case": "Use it to reduce a common modeling error: changing geometry to compensate for the wrong camera. Pick a photograph or rendered reference with trustworthy straight edges, identify vanishing directions and preserve the original image dimensions. Establish whether the object actually has orthogonal structure. Stylized comics and heavily edited images may violate that assumption, so their camera fit should remain a design approximation.",
+      "proposed_adoption_plan": "Adoption plan: inspect the existing importer and a saved fSpy project before touching settings. Use a new Blender file and import the camera under a unique test name. Record image crop, aspect ratio, camera solution and one physical dimension. If the import fails, preserve the existing installation and diagnose the exact error before considering any version change.",
+      "proposed_acceptance_experiment": "Acceptance experiment: fit a reference of a simple building corner or mechanical object. Place a neutral blockout and compare at least six landmarks distributed across the image. Use an overlay with equal framing; report discrepancies in pixels and as a fraction of image height. Then inspect a second view for implausible stretching. A model that matches one picture only because it is severely distorted is not automatically a useful reusable asset.",
+      "limitations_and_failure_modes": "Claude should present the camera-fit uncertainty separately from the model's silhouette and material scores. Freeze the camera while correcting proportions, then reopen it only when the evidence warrants a camera revision. This prevents endless compensating edits. The old release date is a maintenance consideration, not proof of failure; a small local witness is more informative than reinstalling on speculation. No camera or reference file was created here.",
+      "note_path": "13 Tools and Plugins/Tool Research/Art Animation and Media/06 fSpy camera matching without unnecessary reinstallation.md",
+      "body_words": 310,
+      "sha256": "1b718cb6b11368afb60359c063a27ea79ec145425d9675cfef9dd87ee2fd83db"
+    },
+    {
+      "id": "07",
+      "title": "LoopTools for local shape cleanup",
+      "kind": "Blender extension",
+      "version_evidence": "Official listing 4.7.7; published 2024-05-14",
+      "blender_4_4_3_compatibility": "Listing declares Blender 4.2 LTS+;4.4.3 covered declaratively",
+      "license_evidence": "GPL 2-or-later",
+      "cost_evidence": "Free extension",
+      "maintenance_evidence": "Official listing explicitly says limited support",
+      "priority": "Conditional small trial",
+      "source_ids": [
+        "loop"
+      ],
+      "peer_ids": [
+        "01",
+        "09",
+        "10"
+      ],
+      "installation_performed": false,
+      "runtime_test_performed": false,
+      "benefit_and_use_case": "Its best proposed use is local cleanup after the form is already understood: making a mechanical opening regular, relaxing an uneven loop or improving a transition. An automatic circle can erase intentional asymmetry, and relaxation can pull a silhouette away from a reference. Claude must identify which vertices are allowed to move and which landmarks remain locked before applying a cleanup command.",
+      "proposed_adoption_plan": "Adoption plan: first check whether the extension is already present. If a later task authorizes installation, use the official Blender Extensions distribution, preserve a scene copy and record the version. Do not install an old bundled add-ons archive over the current scripts directory. Test one operation at a time so an improvement can be attributed to a specific tool rather than a long sequence of changes.",
+      "proposed_acceptance_experiment": "Acceptance experiment: take a disposable curved housing with an irregular circular opening. Save a baseline silhouette and dimensions, apply the selected cleanup, and compare the rim from front, side and a grazing-light view. Pass if the intended opening becomes regular without collapsing nearby curvature, crossing edges or changing protected dimensions. Measure the revised silhouette against the original design, not merely against a perfect circle.",
+      "limitations_and_failure_modes": "This tool does not solve UV seams, collision shape or export correctness. It also does not justify faceted surfaces on shapes that should be smooth. The deciding metric is reduced correction time while preserving form. If the same repair is simpler with Blender's existing tools, do not add the extension to the production dependency list. No extension was downloaded, enabled or executed in this research pass.",
+      "note_path": "13 Tools and Plugins/Tool Research/Art Animation and Media/07 LoopTools for local shape cleanup.md",
+      "body_words": 306,
+      "sha256": "755c53e2d51d78ff37ae79299275da273bddb2c18910480d88cc82772be6a208"
+    },
+    {
+      "id": "08",
+      "title": "Rigify only where a control rig earns its complexity",
+      "kind": "Blender bundled rigging addon",
+      "version_evidence": "Installed Rigify 0.6.10; declared minimum Blender 4.0",
+      "blender_4_4_3_compatibility": "Installed file directly read; enabled status and rig generation unverified",
+      "license_evidence": "GPL 2-or-later in installed source header",
+      "cost_evidence": "Bundled; no additional purchase",
+      "maintenance_evidence": "Official bundled component; version follows installed Blender",
+      "priority": "Conditional; not default for R6",
+      "source_ids": [
+        "rigify"
+      ],
+      "peer_ids": [
+        "04",
+        "14",
+        "13"
+      ],
+      "installation_performed": false,
+      "runtime_test_performed": false,
+      "benefit_and_use_case": "Ask what the control rig must accomplish. If a rigid arm needs three clear poses, adding a full human rig introduces mapping work without necessarily improving acting. More complex props, creatures or offline presentation models may justify additional controls. Keep the deformation/output layer separate from animator-facing controls and document exactly which outputs may leave Blender.",
+      "proposed_adoption_plan": "Adoption plan: inspect the bundled addon before considering any external rig package. Generate only in a disposable scene using an intentionally simple test model. Name controls and outputs distinctly, record rest pose and scale, and retain the original model. Do not build the final shot around a rig until the output can be evaluated independently of its controls.",
+      "proposed_acceptance_experiment": "Acceptance experiment: produce a short movement with a constrained contact and a rotating attached object. Compare the output transforms after baking with the source rig's evaluated motion. Then test the intended handoff independently. A visually impressive control interface fails if export loses a constraint, alters the rest pose or introduces a new joint the destination does not have.",
+      "limitations_and_failure_modes": "For R6, insist on rigid limb segments and use torso, shoulders, hips, root motion and carefully directed staging to express force. A tool cannot choose good anticipation or resolve an implausible center of mass by itself. If Claude recommends Rigify, its plan must identify the specific benefit, the required mapping and the rollback path. No controls were generated or existing character rigs modified here.",
+      "note_path": "13 Tools and Plugins/Tool Research/Art Animation and Media/08 Rigify only where a control rig earns its complexity.md",
+      "body_words": 294,
+      "sha256": "26262b1434f97034d0ba250176b3b0ee1780d534745ee54fe265a198a0db71b8"
+    },
+    {
+      "id": "09",
+      "title": "RetopoFlow for silhouette-preserving topology repair",
+      "kind": "Blender addon",
+      "version_evidence": "Master manifest 3.4.11; minBlender 4.2; not a claim about all4.xbranches",
+      "blender_4_4_3_compatibility": "Declared minimum includes4.4.3; no runtime validation",
+      "license_evidence": "LICENSE says codeGPL 3+; manifest saysGPL 2+; non-code assets restricted",
+      "cost_evidence": "Paid supported distribution and creator release route; price unverified",
+      "maintenance_evidence": "Repo push 2026-10-08; branch/license discrepancies need care",
+      "priority": "Conditional after measured topology bottleneck",
+      "source_ids": [
+        "retopo",
+        "retopolicense"
+      ],
+      "peer_ids": [
+        "06",
+        "07",
+        "10"
+      ],
+      "installation_performed": false,
+      "runtime_test_performed": false,
+      "benefit_and_use_case": "The production opportunity is rebuilding a dense sculpt or messy physical mesh while protecting its defining shape. It should not become a ritual applied to every prop. A clean mechanical model with intentional edge flow may already export well. Identify why retopology is needed: deformation, shading, UV control, density reduction or repair of irregular geometry.",
+      "proposed_adoption_plan": "Adoption plan: preserve the source mesh and a reference-camera render. Use the creator's packaged compatible release if selected later, rather than an arbitrary fork or a generic GitHub source archive. Keep the first trial small and avoid buying based only on a polished demo. Record which tool operation actually saved time and how much manual correction remained.",
+      "proposed_acceptance_experiment": "Acceptance experiment: rebuild a curved shoulder plate or organic physical prop with one difficult contour and one cavity. Compare silhouettes at the delivery camera and two oblique angles, inspect grazing highlights, and test the intended modifier stack. Add a checker texture and examine whether the new topology makes UVs easier. Pass only if it improves the chosen production constraint without flattening distinctive forms or producing shading ripples.",
+      "limitations_and_failure_modes": "Do not impose one universal triangle cap. Set a budget based on visibility, repetition, target device and intended deformation. If the retopology merely makes the wireframe look orderly while worsening the render, reject it. Record the preserved landmarks and any deliberately simplified details so Claude can distinguish optimization from accidental damage. This research did not run RetopoFlow or inspect its demo footage.",
+      "note_path": "13 Tools and Plugins/Tool Research/Art Animation and Media/09 RetopoFlow for silhouette-preserving topology repair.md",
+      "body_words": 296,
+      "sha256": "36dcd7053cf3b3ec4b2697840cfcbc68fc6e2f2ad404fb313c6de0ba973b81ec"
+    },
+    {
+      "id": "10",
+      "title": "UVPackmaster for measurable packing constraints",
+      "kind": "Blender addon plus separate packing engine",
+      "version_evidence": "Documentation BlenderEdition 4.1.3 forUVPackmaster 4",
+      "blender_4_4_3_compatibility": "Vendor lists Blender 4.x and Windows 10/11 x64; no local execution",
+      "license_evidence": "Commercial engine license; exact package terms must be reviewed",
+      "cost_evidence": "Paid engine; live checkout amount not verified",
+      "maintenance_evidence": "Current documentation includes4.x/5.x support; package version must be pinned",
+      "priority": "Conditional commercial evaluation",
+      "source_ids": [
+        "uvpack",
+        "uvsetup"
+      ],
+      "peer_ids": [
+        "09",
+        "11",
+        "17"
+      ],
+      "installation_performed": false,
+      "runtime_test_performed": false,
+      "benefit_and_use_case": "For SMASH physical models, useful constraints include consistent texel density, sufficient padding, deliberate mirrored regions and keeping uniquely painted hero details separate. Start with a known texture resolution and the intended camera distance. Write down which islands may rotate, which may overlap and which must preserve orientation. A densely filled tile can still be unsuitable if text or brushed metal runs in the wrong direction.",
+      "proposed_adoption_plan": "Adoption plan: compare Blender's existing packing result first. If the bottleneck persists, review the vendor's exact engine edition and license before any later purchase. Use the documented addon-and-engine route and verify their version pair. Keep presets in the project record rather than relying on hidden global defaults. No trial, purchase or download is performed in this research assignment.",
+      "proposed_acceptance_experiment": "Acceptance experiment: pack a representative kit containing a curved prop, a planar sign and repeated trim pieces. Measure tile utilization, padding at final texture size, texel-density variance and time to correct the result. Bake a high-contrast seam witness and inspect it after downsampling. The candidate passes only if it improves useful density or iteration time while respecting all constraints. A five-percent utilization gain that creates visible seam bleed is a failure.",
+      "limitations_and_failure_modes": "Automation should log the selected objects, resolution and packing policy. Avoid launching a long heuristic search without a time budget; evaluate marginal improvement against the cost of another iteration. The final game receives textures and meshes, not the packer's intelligence. That boundary is why destination inspection remains necessary even when the UV layout is mathematically valid.",
+      "note_path": "13 Tools and Plugins/Tool Research/Art Animation and Media/10 UVPackmaster for measurable packing constraints.md",
+      "body_words": 298,
+      "sha256": "18c0e2a168ffa69c449911f3a35ad80fab12ab102e55a0fe3a05788a07f57b34"
+    },
+    {
+      "id": "11",
+      "title": "TexTools for texel-density and bake diagnostics",
+      "kind": "Blender addon",
+      "version_evidence": "Source bl_info 1.6.2; README says 3.2+",
+      "blender_4_4_3_compatibility": "Broad creator compatibility claim; last push predates4.4, so4.4.3 remains untested",
+      "license_evidence": "GPL 3-or-later verified inLICENSE.txt",
+      "cost_evidence": "Free creator repository distribution",
+      "maintenance_evidence": "Repository last push 2024-12-02; not archived",
+      "priority": "Conditional; verify stale compatibility carefully",
+      "source_ids": [
+        "tex"
+      ],
+      "peer_ids": [
+        "10",
+        "12",
+        "17"
+      ],
+      "installation_performed": false,
+      "runtime_test_performed": false,
+      "benefit_and_use_case": "The most useful proposed role is diagnosis: measure whether a hero prop's surfaces receive consistent texture detail, expose mirrored or overlapping islands deliberately, and create controlled bake inputs. Claude should explain the purpose of each diagnostic. A checker pattern is evidence about sampling and distortion, not a finished material and not proof that the final texture reads well in play.",
+      "proposed_adoption_plan": "Adoption plan: check the existing addons list before adding anything. If selected later, use the maintainer's repository and record the exact source revision or packaged version. Open a disposable file and verify registration, one texel-density operation and one small bake. Do not follow old menu screenshots literally when the installed Blender interface differs. Keep the existing UV workflow available as a fallback.",
+      "proposed_acceptance_experiment": "Acceptance experiment: prepare two differently sized physical props that should share material detail scale. Measure baseline density, normalize selected surfaces and preserve intentionally enlarged hero regions. Bake a color-ID witness and inspect edges for bleed. Compare against a manual Blender-only result, including time spent repairing mistakes. Pass if the addon makes the intended standard easier to reproduce without changing protected UV regions or material assignments.",
+      "limitations_and_failure_modes": "Typical failure is treating every surface as equally important. A face emblem may deserve more texels than an unseen underside; consistency is a policy with documented exceptions. Another failure is exporting a diagnostic image as a final map. Keep naming and review states explicit. No registration, bake or texture write was performed here; the candidate remains a cautious trial because of its maintenance evidence.",
+      "note_path": "13 Tools and Plugins/Tool Research/Art Animation and Media/11 TexTools for texel-density and bake diagnostics.md",
+      "body_words": 312,
+      "sha256": "b3932fc104cf2fbb4ea2108d0f4da28a1927e8904272659683fc5dd33b542b4c"
+    },
+    {
+      "id": "12",
+      "title": "Ucupaint for layered materials that can be flattened",
+      "kind": "Blender addon or extension",
+      "version_evidence": "Creator release 3.0.0 published 2026-10-23",
+      "blender_4_4_3_compatibility": "Creator says tested 2.76–5.3; includes4.4.3 declaratively, local witness unrun",
+      "license_evidence": "GPL 3 repository metadata",
+      "cost_evidence": "Free base addon; sponsor features separate",
+      "maintenance_evidence": "Recent major release changes bake targets and interface",
+      "priority": "Shortlist material trial",
+      "source_ids": [
+        "ucup",
+        "ucuprepo"
+      ],
+      "peer_ids": [
+        "02",
+        "11",
+        "15"
+      ],
+      "installation_performed": false,
+      "runtime_test_performed": false,
+      "benefit_and_use_case": "The proposed benefit is keeping physical-material decisions editable without immediately adding a separate paid painting application. Use layers for a deliberate hierarchy: base substrate, manufacturing variation, contact wear and a few storytelling marks. Avoid covering every surface with noise. A clean hero silhouette and readable material separation should survive when all tiny scratches are hidden.",
+      "proposed_adoption_plan": "Adoption plan: inspect the existing environment first, then test the official release or Blender Extensions package in a disposable file if installation is later selected. Keep the layered source and a separate flattened export set. Name the intended channels explicitly; do not assume a packed ORM output is directly interchangeable with the destination's requested textures. Figma remains appropriate for flat signage and interface art.",
+      "proposed_acceptance_experiment": "Acceptance experiment: texture a simple curved metal prop with one painted region and one exposed edge. Export flattened color, normal and roughness witnesses at the intended resolution. Reconstruct a plain material without the addon and compare at matching lighting and exposure. Check seams, alpha boundaries, normal direction and how wear reads at gameplay distance. Pass if the flattened result preserves the intended hierarchy and requires no hidden Ucupaint dependency.",
+      "limitations_and_failure_modes": "For non-mesh VFX, use an image-authoring workflow for controlled masks rather than turning every effect into displacement geometry. For physical props, use true geometric changes only where silhouette or contact needs them. The addon can reduce repetitive layer work, but it cannot decide whether a scratch pattern suits a character. No Ucupaint package, sponsor feature or sample file was downloaded or tested here.",
+      "note_path": "13 Tools and Plugins/Tool Research/Art Animation and Media/12 Ucupaint for layered materials that can be flattened.md",
+      "body_words": 305,
+      "sha256": "5a96fe59660d76027efb18fa8972a9d705ddfe789a336e5173bc690fafdf719d"
+    },
+    {
+      "id": "13",
+      "title": "Eclipse Video for synchronized reference review",
+      "kind": "Native companion app with local bridge",
+      "version_evidence": "Latest releasev1.7.12 published 2026-10-18",
+      "blender_4_4_3_compatibility": "Separate app; Blender version irrelevant; pairing with installed Eclipse untested",
+      "license_evidence": "No project license found in inspected root; do not label permissively licensed",
+      "cost_evidence": "Public release exists; exact usage terms and any related plugin cost not verified",
+      "maintenance_evidence": "Recent release note claims audio-stutter fix",
+      "priority": "Shortlist existing-first companion check",
+      "source_ids": [
+        "eclipsevideo",
+        "eclipsevideorelease"
+      ],
+      "peer_ids": [
+        "03",
+        "14",
+        "21"
+      ],
+      "installation_performed": false,
+      "runtime_test_performed": false,
+      "benefit_and_use_case": "Its strongest use is keeping a short reference beside Eclipse while studying pose changes, contacts and pauses. Select one action with a clear beginning and end. Mark anticipation, commitment, impact, follow-through and recovery in a written shot sheet. Study the whole action at normal speed before examining frames. Do not mistake repeatedly scrubbing one impressive impact for understanding the performance.",
+      "proposed_adoption_plan": "Adoption plan: inspect whether the existing companion is already installed and preserve that working setup. If a later installation is needed, use the creator's release rather than an unrelated website carrying the same name. Confirm the plugin's own connection path and keep the local connection local. Never copy a session token into a shared note or invent an MCP interface for this app.",
+      "proposed_acceptance_experiment": "Acceptance experiment: use a short rights-cleared clip with a visible clap and an audible transient. Compare beginning, middle and end after play, pause, seek and loop operations. Record whether the reference follows Eclipse within the chosen frame tolerance and whether audio remains usable. If drift appears, distinguish a video decoding issue from the animation's own timing. The release note's fix is not a substitute for that test.",
+      "limitations_and_failure_modes": "This tool will not choose better poses automatically. Claude must still explain how a real or anime action is adapted to rigid R6 segments and how the camera preserves intent. Keep the original reference timing separate from deliberate stylized exaggeration. No reference was played, listened to or downloaded during this research pass; the acceptance experiment is proposed.",
+      "note_path": "13 Tools and Plugins/Tool Research/Art Animation and Media/13 Eclipse Video for synchronized reference review.md",
+      "body_words": 301,
+      "sha256": "a37fe85201726c013ea773a8312b4246802fe2e8552d85b511744675461bb02e"
+    },
+    {
+      "id": "14",
+      "title": "Eclipse Blender bridge with explicit direction and outputs",
+      "kind": "Blender addon with local companion transport",
+      "version_evidence": "Release v1.5.16 Oct 20; README/bl_info still 1.5.15",
+      "blender_4_4_3_compatibility": "Source declares minimum Blender 4.2; installed 4.4.3 within range, end-to-end untested",
+      "license_evidence": "No project license found in inspected root",
+      "cost_evidence": "Public release; exact usage terms not established",
+      "maintenance_evidence": "Latest release calls camera FOV export experimental",
+      "priority": "Preserve existing bridge; validate before upgrade",
+      "source_ids": [
+        "eclipsebridge",
+        "eclipsebridgerelease"
+      ],
+      "peer_ids": [
+        "04",
+        "08",
+        "13"
+      ],
+      "installation_performed": false,
+      "runtime_test_performed": false,
+      "benefit_and_use_case": "Separate three exchanges: importing an Eclipse-exported rig into Blender, exporting an armature description, and transferring sampled motion or camera data. Success in one does not certify the others. Establish which application owns the editable master for the current shot. If Eclipse owns the performance and Blender only supplies a physical prop, do not introduce a second animation master unnecessarily.",
+      "proposed_adoption_plan": "Adoption plan: keep the existing bridge toolkit identified in project context. First inspect its version and current connection state; the parent inventory says Blender MCP is presently unreachable, which is not proof that the Eclipse bridge itself is absent. Do not reinstall to solve an unrelated connection error. A later update should be isolated and compared with the preserved working version.",
+      "proposed_acceptance_experiment": "Acceptance experiment: transfer a one-second witness with a torso turn, one rigid arm lift, a planted foot, a translated root and a camera-FOV change. Record mapping, direction, frame rate and pivot conventions. Compare source and destination at start, middle, end and the contact interval. Use a second camera to expose alignment errors hidden by the hero view. Fail on ambiguous bone names, unexpected rest-pose offsets, drifting contacts or FOV mismatch.",
+      "limitations_and_failure_modes": "Claude should diagnose the first failing exchange stage and retain the original data. Avoid compensating for an unknown conversion by applying arbitrary scale or ninety-degree rotations to the entire character. Preserve R6 structure and Eclipse as primary. Source reading here did not start a server, read credentials, transfer animation or validate local connectivity.",
+      "note_path": "13 Tools and Plugins/Tool Research/Art Animation and Media/14 Eclipse Blender bridge with explicit direction and outputs.md",
+      "body_words": 299,
+      "sha256": "4b5879d0a535cdb351056772f7bdfbca4a9cbe5856c083a36615710183d8909c"
+    },
+    {
+      "id": "15",
+      "title": "Krita for authored flipbooks and image automation",
+      "kind": "Native painting app with Python plugin API",
+      "version_evidence": "Official scripting manual 5.3.0; installed version unknown",
+      "blender_4_4_3_compatibility": "File exchange with Blender; no Blender addon compatibility requirement",
+      "license_evidence": "GPL 3 application; artwork remains creator property per vendor",
+      "cost_evidence": "Free direct distribution; optional paid store editions",
+      "maintenance_evidence": "Current manual maintained; exact local release not inventoried",
+      "priority": "Shortlist raster authoring trial",
+      "source_ids": [
+        "krita",
+        "kritaanim",
+        "kritalicense"
+      ],
+      "peer_ids": [
+        "12",
+        "16",
+        "21"
+      ],
+      "installation_performed": false,
+      "runtime_test_performed": false,
+      "benefit_and_use_case": "Use Krita for designed effect silhouettes, painted masks and frame sequences where timing and shape matter more than procedural complexity. For a non-mesh impact, design a clear progression from compressed anticipation to sharp release and broken dissipation. Keep the center, contour and empty regions intentional. Figma remains the flat vector/interface route; the tools complement rather than replace each other.",
+      "proposed_adoption_plan": "Adoption plan: inventory any existing Krita installation before adding one. If selected later, use the official distribution and start with the built-in scripting interface. Build a small project template with named layers, transparent background, frame rate and export dimensions. Avoid community plugins until the core export is understood. Scripts should write into a new output directory and report exactly which frames were produced.",
+      "proposed_acceptance_experiment": "Acceptance experiment: author eight distinct transparent frames of a stylized impact, then export a sequence and assemble it using the project's verified texture pipeline. Inspect each frame at native resolution and the animation at normal speed. Check transparent-edge halos against light and dark backgrounds, consistent registration, unintended frame duplication and final disappearance. Then test the image sequence in a later Forge effect witness without adding mesh geometry.",
+      "limitations_and_failure_modes": "The pass condition is a readable motion phrase with clean alpha and reproducible exports, not merely eight files. Python should reduce naming and export mistakes; it should not randomize silhouettes to imitate artistic variation. No image or animation was authored, exported or viewed in Krita during this research. The proposed trial is deliberately small enough to reveal integration limits early.",
+      "note_path": "13 Tools and Plugins/Tool Research/Art Animation and Media/15 Krita for authored flipbooks and image automation.md",
+      "body_words": 300,
+      "sha256": "5365fcbfecf27b737492d39873095ee30230ad663b891afb5be30512704e149c"
+    },
+    {
+      "id": "16",
+      "title": "Material Maker for reproducible procedural textures",
+      "kind": "Native app with documented CLI export",
+      "version_evidence": "Creator release 1.7 published 2026-07-14",
+      "blender_4_4_3_compatibility": "Exports images for Blender; no guaranteed native Roblox target",
+      "license_evidence": "MIT repository unless otherwise specified",
+      "cost_evidence": "Open-source distribution; storefront terms vary",
+      "maintenance_evidence": "Creator repository active; stable release metadata read",
+      "priority": "Shortlist procedural texture trial",
+      "source_ids": [
+        "maker",
+        "makerexport",
+        "makercli"
+      ],
+      "peer_ids": [
+        "01",
+        "12",
+        "15"
+      ],
+      "installation_performed": false,
+      "runtime_test_performed": false,
+      "benefit_and_use_case": "Use it when repeated controlled variation is valuable: several related rock surfaces, painted-metal wear masks or a family of stylized noise textures. Define which visual features remain stable and which vary with the seed. A meaningful graph should expose art-direction parameters such as crack spacing or worn-edge width, not hundreds of unrelated sliders.",
+      "proposed_adoption_plan": "Adoption plan: inspect existing tools and compare a Blender-only graph first. If a separate app earns a trial, use the creator's stable distribution rather than automated development builds. Export to a new folder and keep graph, seed, resolution and channel interpretation together. Validate the executable's own help before automating a command copied from documentation, whose typography may not be shell-ready.",
+      "proposed_acceptance_experiment": "Acceptance experiment: produce three related material variants with the same large-scale identity and different secondary breakup. Rebuild the material from exported images in Blender without Material Maker running. Check tiling, channel alignment, normal direction, roughness range and distant readability. For a VFX mask, test its alpha or grayscale behavior on the intended non-mesh primitive instead of assuming a PBR preview predicts the effect.",
+      "limitations_and_failure_modes": "Fail the candidate if variation destroys hierarchy, export names are unstable or rerunning the same seed cannot reproduce the accepted result. A screenshot of the graph is insufficient; store the editable project and an export manifest in a later implementation. No app, graph or texture was downloaded or generated here. The current note supplies the decision and witness, not a claim of installed integration.",
+      "note_path": "13 Tools and Plugins/Tool Research/Art Animation and Media/16 Material Maker for reproducible procedural textures.md",
+      "body_words": 290,
+      "sha256": "723870cf3807c2246408cb0bcada15482e01b5d89a1149a8287df37100d9302c"
+    },
+    {
+      "id": "17",
+      "title": "Substance Painter when complex material work justifies cost",
+      "kind": "Native commercial app with integrated Python API",
+      "version_evidence": "Release 12.1 June2026 read; not claimed latest patch",
+      "blender_4_4_3_compatibility": "Mesh/image exchange; verify installed exporter and Painter build independently",
+      "license_evidence": "Proprietary Adobe terms; education offer described as noncommercial",
+      "cost_evidence": "Paid plans; exact individual checkout quote not verified",
+      "maintenance_evidence": "2026 release notes show active development; API landing page older",
+      "priority": "Conditional commercial option",
+      "source_ids": [
+        "painter",
+        "painterapi",
+        "painterrelease"
+      ],
+      "peer_ids": [
+        "10",
+        "11",
+        "12"
+      ],
+      "installation_performed": false,
+      "runtime_test_performed": false,
+      "benefit_and_use_case": "The proposed advantage is managing selective wear, masks and export consistency on a hero prop that has already passed proportion review. Start from a stable low-resolution mesh, deliberate UVs and an agreed texture budget. Do not use smart materials to conceal incorrect modeling. Establish broad material identity before scratches and dirt, then review at the camera distances that matter.",
+      "proposed_adoption_plan": "Adoption plan: first compare the existing Blender workflow and Ucupaint or Krita against the actual job. If Painter materially reduces iteration time, review the appropriate vendor plan and system requirements in a later decision. Test a representative asset before committing a whole set. Use the in-application API documentation for the exact installed build; do not assume an older web example exposes every current setting.",
+      "proposed_acceptance_experiment": "Acceptance experiment: texture one physical gauntlet or mechanical casing, then export the maps required by the established destination contract. Reconstruct a plain Blender material and later inspect the same asset in a controlled Roblox test scene. Compare edge wear placement, roughness hierarchy, seams and normal response. Change one UV island and measure the cost of updating the texture without losing art direction.",
+      "limitations_and_failure_modes": "Automation should make export naming, channel selection and output location deterministic. It should not flatten the only editable project or overwrite approved textures silently. OpenPBR support is useful interchange evidence, but compatibility must be checked at every boundary. No account, trial, purchase, installation or asset export occurred here; this remains a cost-justified candidate rather than a default requirement.",
+      "note_path": "13 Tools and Plugins/Tool Research/Art Animation and Media/17 Substance Painter when complex material work justifies cost.md",
+      "body_words": 300,
+      "sha256": "0160a23c7ef0f82c0918b43307544c9ba56d0b8be4b975f066125b945ec8c87a"
+    },
+    {
+      "id": "18",
+      "title": "Audacity macros and scripting with version awareness",
+      "kind": "Native audio editor plus named-pipe module",
+      "version_evidence": "Stable-style manual inspected; Audacity 4 alpha tools currently omit macros",
+      "blender_4_4_3_compatibility": "Independent of Blender; installed Audacity version unknown",
+      "license_evidence": "GPL license family; bundled components have separate notices",
+      "cost_evidence": "Free application; no purchase proposed",
+      "maintenance_evidence": "Active4 alpha transition creates automation compatibility risk",
+      "priority": "Conditional stable-build audio cleanup",
+      "source_ids": [
+        "audacity",
+        "audacitymacro",
+        "audacityalpha",
+        "audacitylicense"
+      ],
+      "peer_ids": [
+        "19",
+        "20",
+        "21"
+      ],
+      "installation_performed": false,
+      "runtime_test_performed": false,
+      "benefit_and_use_case": "Use macros for repeatable technical preparation of original or licensed sound files: consistent naming, format conversion, small edge fades and a documented cleanup chain. Keep creative mix decisions outside an indiscriminate batch preset. A quiet breath, explosive hit and long ambience should not all be forced to the same perceived loudness or clipped to the same duration.",
+      "proposed_adoption_plan": "Adoption plan: inspect any installed version and preserve its projects. Begin with an ordinary macro on copies, then consider the external scripting module only if conditional processing is needed. The manual warns that the pipe accepts powerful commands; keep it local and limited to the authorized workflow. Never turn it into an exposed service or accept arbitrary commands from downloaded notes.",
+      "proposed_acceptance_experiment": "Acceptance experiment: use three short test sounds with different dynamics and a known leading silence. Run the proposed chain into a separate output folder. Compare duration, peak level, noise floor and audible transients against the originals. Listen at matched playback loudness. Reject a process that removes an intended lead-in, dulls an impact or creates pumping, even when the filenames and sample rate are correct.",
+      "limitations_and_failure_modes": "For Claude, require an audio decision log: what changed, why, and what was actually listened to. A waveform view cannot certify sound quality. Prefer the smallest repeatable chain that solves a verified defect, and keep manual exceptions explicit. No pipe was enabled, no sound was processed, and no listening test occurred in this research pass.",
+      "note_path": "13 Tools and Plugins/Tool Research/Art Animation and Media/18 Audacity macros and scripting with version awareness.md",
+      "body_words": 287,
+      "sha256": "b5cab9d96199620bc0eddd3b41d2923982de2e69c513837a4c7257ccb7ad7082"
+    },
+    {
+      "id": "19",
+      "title": "REAPER and ReaScript for cue-based sound production",
+      "kind": "Native DAW with embedded scripting",
+      "version_evidence": "Vendor page header 7.83 dated 2026-10-24",
+      "blender_4_4_3_compatibility": "Independent app; Blender exchanges renders/timecode, not addon code",
+      "license_evidence": "Commercial proprietary license",
+      "cost_evidence": "USD 60discounted if eligible; USD 225commercial;60-dayevaluation; taxes extra",
+      "maintenance_evidence": "Current release header and maintained API docs read",
+      "priority": "Conditional when multi-track work warrants a DAW",
+      "source_ids": [
+        "reaper",
+        "reaperscript"
+      ],
+      "peer_ids": [
+        "18",
+        "20",
+        "22"
+      ],
+      "installation_performed": false,
+      "runtime_test_performed": false,
+      "benefit_and_use_case": "The useful role is organizing a cutscene's sound into distinct cue families: body movement, contact, environment, voice and music. Give every cue a shot identifier, intended event time and revision. A powerful impact should be judged against the preceding silence and following tail, not just by how large its waveform looks. Keep a clean master session with reversible processing.",
+      "proposed_adoption_plan": "Adoption plan: inventory existing audio software first. If REAPER is selected later, begin with its built-in Lua scripting and locally generated API documentation. Avoid loading large third-party script collections before one export workflow passes. Write scripts to operate on explicitly named regions or selected items and produce a report of rendered outputs. Do not depend on whatever track happened to be selected.",
+      "proposed_acceptance_experiment": "Acceptance experiment: build a disposable ten-second cue with a quiet anticipation, one contact and a decaying environment tail. Export separate stems and a full mix. Check their common start time, duration, absence of clipping and successful recombination. Listen at normal speed with the intended cutscene, then on modest speakers. Pass only when the important action remains understandable and dialogue is not masked.",
+      "limitations_and_failure_modes": "For usage efficiency, Claude should retrieve the cue sheet and one relevant API operation instead of reading the whole audio library. Automation can handle repetitive region naming and rendering; a human-readable mix intention must still guide levels and timing. No audio session was opened or heard here, and there is no claim that these recommendations were professionally mixed or runtime-tested.",
+      "note_path": "13 Tools and Plugins/Tool Research/Art Animation and Media/19 REAPER and ReaScript for cue-based sound production.md",
+      "body_words": 294,
+      "sha256": "fd4a6c4fed523b6920d027c1b82d75ce7946ca0c74e8b390dc411090de466765"
+    },
+    {
+      "id": "20",
+      "title": "OBS native WebSocket for repeatable capture",
+      "kind": "Native capture app with built-in WebSocket API",
+      "version_evidence": "WebSocket built in since OBS 28; local version unknown",
+      "blender_4_4_3_compatibility": "Independent of Blender; capture target and resource cost require local test",
+      "license_evidence": "GPLv2 per official help",
+      "cost_evidence": "Free application",
+      "maintenance_evidence": "Official native integration removes need for legacy duplicate plugin",
+      "priority": "Shortlist capture automation",
+      "source_ids": [
+        "obs",
+        "obslicense"
+      ],
+      "peer_ids": [
+        "13",
+        "19",
+        "21"
+      ],
+      "installation_performed": false,
+      "runtime_test_performed": false,
+      "benefit_and_use_case": "Use it to make review captures comparable. Define one scene for the game viewport, one for a side-by-side reference and one for diagnostic overlays. Keep capture resolution, frame rate and audio routing fixed across revisions. A capture should identify the build and shot, so Claude cannot accidentally compare different scenes or label an old clip as a new result.",
+      "proposed_adoption_plan": "Adoption plan: inspect the existing OBS version and profile before changing anything. Preserve current scenes and use a separate test profile or collection if needed. Enable only the local authenticated control route for a later trial. Test status queries before recording commands. Never store passwords in vault notes, and never assume that starting a recording implies consent to broadcast or publish it.",
+      "proposed_acceptance_experiment": "Acceptance experiment: record the same short controlled action twice, including a visible frame counter or timing cue. Verify that the output captures the intended window, dimensions, audio channels and complete beginning/end. Inspect capture statistics and compare performance with recording disabled. If capture load causes stutter, the video is not reliable evidence of animation timing until that bottleneck is resolved.",
+      "limitations_and_failure_modes": "Common failures are recording a stale window, capturing an overlay that hides foot contacts, or losing audio while all visual checks pass. Keep a short preflight and a post-capture media inspection. Use FFmpeg or ffprobe for file checks, then watch and listen to the result. No recording, control connection, credential access or configuration change was performed here.",
+      "note_path": "13 Tools and Plugins/Tool Research/Art Animation and Media/20 OBS native WebSocket for repeatable capture.md",
+      "body_words": 289,
+      "sha256": "59bded60b6c58c401c2760705cb7ddc4dedc0413fe84ca97b151b2078c8e735d"
+    },
+    {
+      "id": "21",
+      "title": "FFmpeg and ffprobe as the media evidence layer",
+      "kind": "CLI tools; not an MCP server",
+      "version_evidence": "Official news announces 8.1 March2026; installed build not inventoried",
+      "blender_4_4_3_compatibility": "Independent of Blender; supports file-based pipeline",
+      "license_evidence": "LGPL 2.1+ base; optional components change build to GPL",
+      "cost_evidence": "Free software; redistribution obligations depend on build",
+      "maintenance_evidence": "Active official release/documentation evidence",
+      "priority": "Shortlist inspect-existing CLI",
+      "source_ids": [
+        "ffprobe",
+        "fflicense",
+        "ffnews"
+      ],
+      "peer_ids": [
+        "13",
+        "20",
+        "22"
+      ],
+      "installation_performed": false,
+      "runtime_test_performed": false,
+      "benefit_and_use_case": "For the vault, use these tools to make evidence precise: distinguish a downloaded reference from sampled frames, record actual duration and dimensions, and detect unexpected audio tracks or frame-rate changes. For production, derive review proxies and contact sheets from existing authorized media while preserving the original file. Never upscale a reference merely to increase its size or claim that interpolation creates observed source frames.",
+      "proposed_adoption_plan": "Adoption plan: inventory existing binaries and reuse a trusted installed distribution if present. Build one small wrapper that accepts explicit local input and output paths, refuses to overwrite originals and records command options. Treat shell arguments as structured data and escape paths correctly. The present assignment does not download media or install a binary.",
+      "proposed_acceptance_experiment": "Acceptance experiment: inspect a short known clip, create a lower-resolution review copy and extract a specified set of time-stamped frames. Compare reported duration, video dimensions, frame-rate metadata and audio presence before and after. Check the actual beginning and ending images and listen to the output. If the source has variable frame timing, label samples by timestamps rather than pretending every frame has equal duration.",
+      "limitations_and_failure_modes": "This tool improves bookkeeping and reproducibility; it does not watch footage on Claude's behalf. A contact sheet omits most motion and all unreviewed audio. Require separate evidence fields for metadata, sampled visual review, continuous viewing and listening. That prevents impressive-looking research totals from overstating observation. No file was converted, sampled or played in this pass; all examples are proposed acceptance tests.",
+      "note_path": "13 Tools and Plugins/Tool Research/Art Animation and Media/21 FFmpeg and ffprobe as the media evidence layer.md",
+      "body_words": 291,
+      "sha256": "6cc97cf6b8fbeff851893bd9e78bf43836dd5b24f6f7fb8085802209e2d6a7cb"
+    },
+    {
+      "id": "22",
+      "title": "Kdenlive for trailer assembly and render handoff",
+      "kind": "Native nonlinear editor with generated render scripts",
+      "version_evidence": "Official KDE release 26.08.2dated 2026-10-08",
+      "blender_4_4_3_compatibility": "Independent Windows app; consumes Blender/game footage",
+      "license_evidence": "GPL 3-only per KDE application page",
+      "cost_evidence": "Free application",
+      "maintenance_evidence": "Current 26.08manual and recent stable release inspected",
+      "priority": "Shortlist if no suitable editor already present",
+      "source_ids": [
+        "kdenlive",
+        "kdenproxy",
+        "kdenrender"
+      ],
+      "peer_ids": [
+        "19",
+        "20",
+        "21"
+      ],
+      "installation_performed": false,
+      "runtime_test_performed": false,
+      "benefit_and_use_case": "Use it for assembling directed cutscene reviews and trailers after animation shots are understandable on their own. Build a sequence with an explicit promise, progression and payoff. Do not use constant speed ramps, flashes and rapid cuts to conceal weak contacts. Keep the game footage honest about what the player will actually experience, and distinguish cinematic shots from ordinary gameplay when they communicate different behavior.",
+      "proposed_adoption_plan": "Adoption plan: inspect any existing editor first. If Kdenlive is selected later, use the official Windows release and a dedicated project folder with source media references. Set project frame rate and delivery dimensions before editing. Preserve the generated render script as a tool-produced artifact rather than inventing undocumented command-line flags. External MLT automation needs its own version-specific verification.",
+      "proposed_acceptance_experiment": "Acceptance experiment: assemble a twenty-second trailer witness from existing authorized clips: establishment, character promise, one clear action and a readable ending. Enable proxies, close and reopen the project, then render the selected zone from original media. Check missing-media warnings, cut positions, audio sync, title readability and final frame duration. Reopen the delivered file independently and inspect it at normal speed.",
+      "limitations_and_failure_modes": "The pass condition is a coherent edit and a reproducible render, not a folder full of transitions. Claude should keep a shot list linking every edit decision to the intended viewer response. Figma may supply the flat title artwork while Eclipse remains the shot-authoring tool. No editor was installed, timeline assembled or render script executed in this research pass.",
+      "note_path": "13 Tools and Plugins/Tool Research/Art Animation and Media/22 Kdenlive for trailer assembly and render handoff.md",
+      "body_words": 286,
+      "sha256": "a4cb9f003fb2280df20342a007aef3c77d7da6d62c48cc304cb99c48fa8d9975"
+    },
+    {
+      "id": "23",
+      "title": "VFX Forge existing plugin and runtime export contract",
+      "kind": "Existing Roblox Studio plugin plus separately versioned runtime",
+      "version_evidence": "Known local forge-v2.4.0-rc1.rbxm present; public runtime2.4.0 at f3faf4f",
+      "blender_4_4_3_compatibility": "Not a Blender addon; active Studio plugin and place runtime versions unknown",
+      "license_evidence": "Runtime custom VFX-DL1.1 restricts use to Roblox runtime; editor separately licensed",
+      "cost_evidence": "Already-present project tool; no purchase or replacement recommended",
+      "maintenance_evidence": "Public main verified unchanged at pinned commit; editor active build unverified",
+      "priority": "Preserve primary Forge workflow; audit existing contract",
+      "source_ids": [
+        "forgepublisher",
+        "forgerepo",
+        "forgesource",
+        "forgetypes",
+        "forgeattrs",
+        "forgelicense",
+        "forgeusage"
+      ],
+      "peer_ids": [
+        "13",
+        "14",
+        "15",
+        "16",
+        "20"
+      ],
+      "installation_performed": false,
+      "runtime_test_performed": false,
+      "benefit_and_use_case": "This dossier strengthens the existing Forge workflow; it is not another installation recommendation. Before a later implementation, identify the place's actual module and initialization owner read-only. Compare the proposed feature against that source rather than copying the public runtime into the game. The public declaration advertises a scale overload, but the inspected fullEmit function accepts scale without forwarding it to effects.emit. Do not promise scaled emission from that overload without a local witness.",
+      "proposed_adoption_plan": "Adoption plan: preserve the current plugin and runtime. For one effect export, record class hierarchy, attachment references, texture identifiers, property values, attributes, tags, curve data and required feature version. Compare the authored and delivered copies. Attribute caching in the inspected runtime removes stored attributes into memory and leaves a cache identifier; therefore do not serialize a transient cached instance as an authoritative authoring asset or strip every attribute as cleanup.",
+      "proposed_acceptance_experiment": "Acceptance experiment: in a later authorized isolated Roblox playtest copy, emit a small particle/beam/trail witness from one cue, cancel it, repeat it and destroy its owner mid-effect. Confirm texture readiness, correct attachment space, expected completion and no lingering connections, sounds or visible effects. Use per-effect cleanup when supported; do not globally deinitialize a shared runtime to cancel one move. Inspect visible mesh effect descendants against the non-mesh rule, distinguishing invisible attachment helpers and physical props from energy geometry; retain the Green Lantern exception explicitly.",
+      "limitations_and_failure_modes": "Pass only after exported properties survive the handoff and repeated playback cleans up without affecting another actor. Record source hashes and actual active versions at that time. This pass only read metadata, creator source and the known local file hash; it did not initialize Forge, operate Studio, copy a module or test an effect.",
+      "note_path": "13 Tools and Plugins/Tool Research/Art Animation and Media/23 VFX Forge existing plugin and runtime export contract.md",
+      "body_words": 409,
+      "sha256": "9f22efd62e3c4ecf589dbd95a65e79b888b0440b8b94cdff2f85a7313d802fae"
+    }
+  ]
+}

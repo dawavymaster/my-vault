@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/BillboardGui/properties/BillboardGui.PlayerToHideFrom",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BillboardGui.yaml",
+  "source_sha256": "290164a76e3434042cf921e23f1f54b7b0a82de4a085dee7734408e363e33d16",
+  "member_sha256": "892ee6710013228a241ab259aa4e70da6eaeb264a6bed46babc152b4a9cbe06e",
+  "source_ordinals": [
+    13
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BillboardGui.PlayerToHideFrom",
+      "summary": "Used by scripts to hide the `Class.BillboardGui` from a specific player.\n",
+      "description": "Used by scripts to hide the `Class.BillboardGui` from a specific player.\n\nTo hide a `Class.BillboardGui` from more than one player, place it into\n`Class.StarterGui` and use a script to set the\n`Class.BillboardGui.Enabled|Enabled` property according to whether the\n`Class.Players.LocalPlayer|LocalPlayer` should be able to see it. The\n`Class.BillboardGui.Adornee|Adornee` property can be used to attach the\n`Class.BillboardGui` to a `Class.BasePart` or `Class.Attachment` in the\n`Class.Workspace`, instead of parenting it.\n",
+      "code_samples": [],
+      "type": "Instance",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "LayerCollector"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

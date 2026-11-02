@@ -1,0 +1,70 @@
+{
+  "rows": [
+    {
+      "label": "A",
+      "frame": 80.5,
+      "mode": "direct",
+      "joinGap": 1.2731557704981462e-07,
+      "projectedEndpointSeparationPixels": 0.0,
+      "file": "A-80.5-direct.png",
+      "sha256": "aa874f74329bcb92d855dc7f863e90fe4d743f04288b4f8669493b3b1ea0f233"
+    },
+    {
+      "label": "A",
+      "frame": 80.5,
+      "mode": "saved",
+      "joinGap": 0.012212854717567473,
+      "projectedEndpointSeparationPixels": 0.7514032696719968,
+      "file": "A-80.5-saved.png",
+      "sha256": "cc99df68547c5ebb8833cc78466633bb4dc6af7e98531744883883d3fc1e20b3"
+    },
+    {
+      "label": "B",
+      "frame": 14.5,
+      "mode": "direct",
+      "joinGap": 2.2794393510786228e-07,
+      "projectedEndpointSeparationPixels": 2.870939869592737e-05,
+      "file": "B-14.5-direct.png",
+      "sha256": "0ab7af55ac7d0a028ba5daeef06968adc7bcbde88018215023c6772f40a0233d"
+    },
+    {
+      "label": "B",
+      "frame": 14.5,
+      "mode": "saved",
+      "joinGap": 0.01659943890965548,
+      "projectedEndpointSeparationPixels": 1.0071052581825641,
+      "file": "B-14.5-saved.png",
+      "sha256": "0f795e8f33559441c49c15d4dfb91c878fec4fbafc897f19f4a19c862fab2c90"
+    },
+    {
+      "label": "C",
+      "frame": 21.5,
+      "mode": "direct",
+      "joinGap": 9.06402249678704e-08,
+      "projectedEndpointSeparationPixels": 2.870939869592737e-05,
+      "file": "C-21.5-direct.png",
+      "sha256": "70f30092b86cd57b4aafaf3c1ad5faaadc911df4282a4e898478237fd52c2e63"
+    },
+    {
+      "label": "C",
+      "frame": 21.5,
+      "mode": "saved",
+      "joinGap": 0.008730017735002198,
+      "projectedEndpointSeparationPixels": 0.5375708608616209,
+      "file": "C-21.5-saved.png",
+      "sha256": "3b82341c1f7f1ce9dc4ae1f715783819c54def727f0f7a5f8fe7ff3fb29d9751"
+    }
+  ],
+  "checks": [
+    {
+      "name": "same-time direct joins within1e-5",
+      "passed": true
+    },
+    {
+      "name": "same-time saved gaps reproduce above0.008",
+      "passed": true
+    }
+  ],
+  "limits": "Finite three known times. Projected endpoint distance is not a rendered-pixel difference or perceptual threshold. No files re-saved.",
+  "visualReview": "Root inspected all6 same-time native images in targeted-sheet.png. Overall silhouettes remain very similar; rounded joint geometry masks small geometric discrepancy. No perceptual threshold established."
+}

@@ -1,0 +1,55 @@
+{
+  "symbol_id": "classes/StyleRule/methods/StyleRule:SetProperty",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/StyleRule.yaml",
+  "source_sha256": "d344792bdc508bb370ac1cc1aea63c47ed0886ae3871c01ccb434eb7d22b29cc",
+  "member_sha256": "1f86e7f9af9095452d8d7e510d3d7584b464af1559b62e0ca17986b614cc05b9",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "StyleRule:SetProperty",
+      "summary": "Sets or updates a single property of the `StyleRule`.\n",
+      "description": "Sets a new property (or modifies an existing property) for the\n`StyleRule`. The `name` parameter should be a valid property of the\naffected `Class.GuiObject` or `Class.UIComponent` (`Class.UICorner`,\n`Class.UIGradient`, etc.), and the assigned value should match the\nproperty's value type, for example `Datatype.Vector2` for\n`Class.GuiObject.AnchorPoint|AnchorPoint` or `Datatype.Color3` for\n`Class.GuiObject.BackgroundColor3|BackgroundColor3`.\n\nAttempts to assign invalid property names such as `\"AnchorPt\"` or\n`\"BkColor\"` will silently fail. Type mismatches such as `Datatype.CFrame`\nfor `Class.GuiObject.AnchorPoint|AnchorPoint` or `Datatype.UDim2` for\n`Class.GuiObject.BackgroundColor3|BackgroundColor3` will also fail and an\nerror will appear in the [Output](../../../studio/output.md) window.\n\nTo set multiple properties for a `StyleRule` at once, see\n`Class.StyleRule:SetProperties()|SetProperties()`.\n\n```lua\nlocal ReplicatedStorage = game:GetService(\"ReplicatedStorage\")\n\nlocal coreSheet = ReplicatedStorage:FindFirstChild(\"CoreSheet\")\n\n-- Get reference to style rule\nlocal frameRule = coreSheet.Frame\n\n-- Set rule property\nframeRule:SetProperty(\"BackgroundColor3\", Color3.new(1, 0, 0.25))\n```\n\nNote that you can assign **tokens** as property values through the `$`\nprefix:\n\n```lua\nlocal ReplicatedStorage = game:GetService(\"ReplicatedStorage\")\n\nlocal coreSheet = ReplicatedStorage:FindFirstChild(\"CoreSheet\")\nlocal tokensSheet = ReplicatedStorage:FindFirstChild(\"Tokens\")\n\n-- Set new token (attribute) on tokens sheet\ntokensSheet:SetAttribute(\"MainBackgroundColor\", Color3.new(0.2, 0.2, 0.3))\n\n-- Get reference to style rule\nlocal frameRule = coreSheet.Frame\n-- Set rule property to use the token as its value\nframeRule:SetProperty(\"BackgroundColor3, \"$MainBackgroundColor\")\n```\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "name",
+          "type": "string",
+          "default": null,
+          "summary": "Property name to set, for example `\"BackgroundColor3\"`.\n"
+        },
+        {
+          "name": "value",
+          "type": "Variant",
+          "default": null,
+          "summary": "Property value to set, for example `Datatype.Color3.new(1, 0, 0.25)`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "StyleBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

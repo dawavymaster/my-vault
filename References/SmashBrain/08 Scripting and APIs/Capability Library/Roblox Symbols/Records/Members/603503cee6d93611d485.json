@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/Humanoid/properties/Humanoid.RightLeg",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "5d12832984184e64c373f047926fed263b5608a402c3e6907cb0dba681cebf1a",
+  "source_ordinals": [
+    26
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Humanoid.RightLeg",
+      "summary": "A reference to the humanoid's _Right Leg_ part.\n",
+      "description": "A reference to the humanoid's _Right Leg_ part. The value of this property\nwill always be `nil` if the humanoid's `Class.Humanoid.RigType|RigType` is\nset to R15.\n",
+      "code_samples": [],
+      "type": "BasePart",
+      "tags": [
+        "Hidden",
+        "NotReplicated",
+        "Deprecated"
+      ],
+      "deprecation_message": "This instance only works with the old R6 rig. It will not work with the\nR15 rig and should not be used in new work not using the R6 rig.\n",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": false
+      },
+      "capabilities": [
+        "AvatarBehavior"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

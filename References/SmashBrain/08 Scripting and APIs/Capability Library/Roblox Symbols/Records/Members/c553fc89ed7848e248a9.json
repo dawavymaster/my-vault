@@ -1,0 +1,52 @@
+{
+  "symbol_id": "libraries/utf8/functions/utf8.offset",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/libraries/utf8.yaml",
+  "source_sha256": "11a244eabe27029423bc757e8e32ddb8e9e52d62181bc9abb914745a6f0a7ecd",
+  "member_sha256": "9448a38bbd61b8b9be985473be2adc6cd2f2c92a71b4b7952b0657ff82272f6d",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "utf8.offset",
+      "summary": "Returns the position (in bytes) where the encoding of the `n`‑th codepoint\nof `s` (counting from byte position `i`) starts.\n",
+      "description": "Returns the position (in bytes) where the encoding of the `n`‑th codepoint\nof `s` (counting from byte position `i`) starts. A negative `n` gets\ncharacters before position `i`. The default for `i` is `1` when `n` is\nnon-negative and `#s + 1` otherwise, so that `utf8.offset(s, -n)` gets the\noffset of the `n`‑th character from the end of the string. If the\nspecified character is neither in the subject nor right after its end, the\nfunction returns `nil`.\n",
+      "parameters": [
+        {
+          "name": "s",
+          "type": "string",
+          "default": null,
+          "summary": "The UTF-8 encoded string to search within.\n"
+        },
+        {
+          "name": "n",
+          "type": "int",
+          "default": null,
+          "summary": "The character offset to seek. Positive values count forward, negative\nvalues count backward, and `0` finds the start of the character at\nbyte position `i`.\n"
+        },
+        {
+          "name": "i",
+          "type": "int",
+          "default": 1,
+          "summary": "The byte position from which to start counting. Defaults to `1` when\n`n` is non-negative and `#s + 1` when `n` is negative.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "int?",
+          "summary": "The byte position where the target codepoint begins, or `nil` if the\ncharacter is not within the string.\n"
+        }
+      ],
+      "tags": [],
+      "code_samples": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "library",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

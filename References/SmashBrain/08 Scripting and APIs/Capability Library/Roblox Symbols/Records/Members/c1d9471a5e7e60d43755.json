@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Player/properties/Player.FrustumStreaming",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "fd6f6b6f20344eaf462a7236959cb16651f796a44913c2dc1c98425e6ca028ad",
+  "source_ordinals": [
+    20
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Player.FrustumStreaming",
+      "summary": "Controls the engine's instance streaming behavior for the player's camera\nview.\n",
+      "description": "This property controls the engine's instance streaming behavior for the\ncamera view of the given player. `Enum.FrustumStreamingMode|Enabled` means\nthe player will always stream their camera view.\n`Enum.FrustumStreamingMode|Automatic` means the engine will decide to\nstream the camera view based on the player's capability (based on the\nbandwidth, device memory, etc.) and gameplay suitability.\n`Enum.FrustumStreamingMode|Disabled` means the player will never stream\ntheir camera view. `Enum.FrustumStreamingMode|Default` currently behaves\nthe same as `Enum.FrustumStreamingMode|Disabled`.\n",
+      "code_samples": [],
+      "type": "FrustumStreamingMode",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

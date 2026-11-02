@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/SensorBase/methods/SensorBase:Sense",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SensorBase.yaml",
+  "source_sha256": "9d48bd8aaed40013f0e8343ad67ef2945efddafe23fd16df089e5a87da83460d",
+  "member_sha256": "751f4728a823de9f3270ac73ed1e1669b3cecb1ba1b0cb49e1f97d0d05552b5c",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "SensorBase:Sense",
+      "summary": "Recomputes the sensor's output properties immediately.\n",
+      "description": "Recomputes the sensor's output properties immediately.\n\nThis method is deprecated and should not be used in new work. When\n`Class.SensorBase.UpdateType|UpdateType` is `Enum.SensorUpdateType.OnRead`\n(the default), the sensor recalculates its output properties automatically\nthe next time you read them, so calling this method is unnecessary. When\n`Class.SensorBase.UpdateType|UpdateType` is\n`Enum.SensorUpdateType.Manual`, the outputs are never recomputed\nautomatically; set the output properties yourself rather than calling this\nmethod.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This method should not be used in new work.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

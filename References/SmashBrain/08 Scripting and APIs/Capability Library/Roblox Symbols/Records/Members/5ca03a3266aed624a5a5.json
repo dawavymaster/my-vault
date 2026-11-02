@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/RenderSettings/properties/RenderSettings.GraphicsMode",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/RenderSettings.yaml",
+  "source_sha256": "8de06beddb9c448dba03d2edeea1d2bcc86f4517e53437b190382c0c87f434ae",
+  "member_sha256": "bd6ad8f6bfa9cf0ef2f3feb10859b1b57f9e68463c1493e86bf16616d6c70bf2",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "RenderSettings.GraphicsMode",
+      "summary": "The graphics API that Roblox will use on startup.\n",
+      "description": "Determines which graphics rendering API Roblox uses on startup, specified\nas a `Enum.GraphicsMode` value. When set to `Enum.GraphicsMode.Automatic`,\nthe engine selects the best available backend for the current platform.\nAvailable options are platform-dependent; for example,\n`Enum.GraphicsMode.Metal` is only available on macOS and\n`Enum.GraphicsMode.Direct3D11` is only available on Windows. If an\nunsupported mode is selected, the engine silently falls back to\n`Enum.GraphicsMode.Automatic`. Defaults to `Enum.GraphicsMode.Automatic`.\n\nBecause the graphics API is initialized at startup, changing this property\nonly takes effect after restarting Roblox Studio.\n",
+      "code_samples": [],
+      "type": "GraphicsMode",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "PluginSecurity",
+        "write": "PluginSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "General",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

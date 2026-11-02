@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/GuiService/methods/GuiService:SendNotification",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GuiService.yaml",
+  "source_sha256": "581011d8695bc9b8bc85908f82313432abd58504462bbe128b41b7efac77269e",
+  "member_sha256": "0641d14b40ff21a0ba462638d85eb41978ee4cf2a56af4b33aab1a6dbb919c92",
+  "source_ordinals": [
+    14
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "GuiService:SendNotification",
+      "summary": "Displays a notification described by `notificationInfo` and returns a\nunique identifier for it.\n",
+      "description": "Displays a notification built from the `notificationInfo` dictionary using\nRoblox's native notification UI, and returns a unique identifier string\nfor the notification. The following fields of `notificationInfo` are\nrecognized:\n\n<table>\n<thead>\n  <tr>\n  \t<th>Field</th>\n  \t<th>Type</th>\n  \t<th>Description</th>\n  </tr>\n</thead>\n<tbody>\n  <tr>\n  \t<td><code>Title</code></td>\n  \t<td><code>string</code></td>\n  \t<td>The notification's title text.</td>\n  </tr>\n  <tr>\n  \t<td><code>Text</code></td>\n  \t<td><code>string</code></td>\n  \t<td>The notification's body text.</td>\n  </tr>\n  <tr>\n  \t<td><code>Icon</code></td>\n  \t<td><code>string</code></td>\n  \t<td>An image asset to display with the notification.</td>\n  </tr>\n  <tr>\n  \t<td><code>Buttons</code></td>\n  \t<td><code>{[ButtonInfo]}</code></td>\n  \t<td>An array of button definitions. Each entry is a table with a <code>Text</code> (<code>string</code>), a <code>ButtonType</code> (<code>Enum.NotificationButtonType</code>), and an <code>OnActivated</code> (<code>function</code>) callback invoked when the button is pressed.</td>\n  </tr>\n  <tr>\n  \t<td><code>OnDisplay</code></td>\n  \t<td><code>function</code></td>\n  \t<td>Invoked when the notification is shown.</td>\n  </tr>\n  <tr>\n  \t<td><code>OnDismiss</code></td>\n  \t<td><code>function</code></td>\n  \t<td>Invoked when the notification is dismissed.</td>\n  </tr>\n</tbody>\n</table>\n\nThe returned identifier can be passed to\n`Class.GuiService:DismissNotification()|DismissNotification()` to dismiss\nthe notification programmatically; an empty string is returned if the\nnotification could not be queued.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "notificationInfo",
+          "type": "Dictionary",
+          "default": null,
+          "summary": "A dictionary describing the notification. Recognized fields are\n`Title` (string), `Text` (string), `Icon` (string), `Buttons` (an\narray of button tables, each with a `Text` string, a `ButtonType`\n`Enum.NotificationButtonType` value, and an `OnActivated` callback),\nand `OnDisplay`/`OnDismiss` callback functions.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "string",
+          "summary": "A unique identifier string for the notification, which can be passed\nto `Class.GuiService:DismissNotification()|DismissNotification()`.\nReturns an empty string if the notification could not be queued.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

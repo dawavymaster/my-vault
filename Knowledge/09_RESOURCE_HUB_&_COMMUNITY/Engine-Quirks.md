@@ -20,9 +20,9 @@ tags:
 ## Detailed Spec & Code
 A living list of behaviors that surprise developers. Each one links to the system it affects:
 - Deferred events change ordering assumptions in [[Task Library Coroutines and Yielding|Task Library]] and [[Events Signals and Connections|Connection Cleanup]].
-- [[Network Ownership|Network Ownership]] handoffs cause projectile stutter and false positives in [[Exploits and Anti-Cheat|Anti Cheat Patterns]].
-- [[CanvasGroup|CanvasGroup]] blurs at large sizes. [[UnreliableRemoteEvent|UnreliableRemoteEvent]] payloads over the limit are silently dropped.
-- [[Instance Streaming|StreamingEnabled]] removes parts out from under client scripts.
+- [[References/LihFolk/03 Architecture and Networking/Network Ownership|Network Ownership]] handoffs cause projectile stutter and false positives in [[Exploits and Anti-Cheat|Anti Cheat Patterns]].
+- [[References/LihFolk/57 API and Concept Atlas/CanvasGroup|CanvasGroup]] blurs at large sizes. [[References/LihFolk/57 API and Concept Atlas/UnreliableRemoteEvent|UnreliableRemoteEvent]] payloads over the limit are silently dropped.
+- [[References/LihFolk/03 Architecture and Networking/Instance Streaming|StreamingEnabled]] removes parts out from under client scripts.
 - [[Session Locking and Profile Libraries|Session Locking]] and [[DataStore Fundamentals|DataStoreService]] key cooldowns interact on fast rejoin.
 - No `__gc` on tables in Luau ([[Luau Garbage Collection and the Memory Model|Garbage Collection]]).
 
@@ -32,11 +32,11 @@ Report new ones on [[DevForum]].
 - Hub: [[MOC-Community-Resources]]
 - [[Task Library Coroutines and Yielding|Task Library]]
 - [[Events Signals and Connections|Connection Cleanup]]
-- [[Network Ownership|Network Ownership]]
+- [[References/LihFolk/03 Architecture and Networking/Network Ownership|Network Ownership]]
 - [[Exploits and Anti-Cheat|Anti Cheat Patterns]]
-- [[CanvasGroup|CanvasGroup]]
-- [[UnreliableRemoteEvent|UnreliableRemoteEvent]]
-- [[Instance Streaming|StreamingEnabled]]
+- [[References/LihFolk/57 API and Concept Atlas/CanvasGroup|CanvasGroup]]
+- [[References/LihFolk/57 API and Concept Atlas/UnreliableRemoteEvent|UnreliableRemoteEvent]]
+- [[References/LihFolk/03 Architecture and Networking/Instance Streaming|StreamingEnabled]]
 - [[Session Locking and Profile Libraries|Session Locking]]
 - [[DataStore Fundamentals|DataStoreService]]
 - [[Luau Garbage Collection and the Memory Model|Garbage Collection]]

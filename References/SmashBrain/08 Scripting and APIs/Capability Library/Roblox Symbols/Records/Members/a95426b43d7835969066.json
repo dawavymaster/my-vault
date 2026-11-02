@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Workspace/properties/Workspace.Retargeting",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Workspace.yaml",
+  "source_sha256": "2b92adb3943e0ed523ad8df7289e83753da8421e71f469279cb8d0162197fc80",
+  "member_sha256": "2d90e2b57ab4aebbdbb6b95f7c0e0dc8c262a926b5e1e8b32738cf086b8a458d",
+  "source_ordinals": [
+    37
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Workspace.Retargeting",
+      "summary": "Controls whether animation retargeting is enabled for character\nanimations.\n",
+      "description": "Sets the animation retargeting mode. Retargeting adapts animations to\ncharacter rigs of different proportions, allowing a single animation to\nplay correctly on characters of varying sizes and shapes.\n",
+      "code_samples": [],
+      "type": "AnimatorRetargetingMode",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Animation"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "WorldRoot"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

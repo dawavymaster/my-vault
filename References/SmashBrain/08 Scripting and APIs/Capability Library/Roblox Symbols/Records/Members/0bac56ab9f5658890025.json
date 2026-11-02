@@ -1,0 +1,52 @@
+{
+  "symbol_id": "classes/DataModel/methods/DataModel:GetObjects",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DataModel.yaml",
+  "source_sha256": "6ccd3a610059f42a9384fddbb5fb2daa45fc687c813f83d168b5e0343d5503a5",
+  "member_sha256": "f706ca8c5b3c35a81da439a5cfd491f835b735ea275de5cc9d00fbee6a9438dc",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "DataModel:GetObjects",
+      "summary": "Returns an array of `Class.Instance|Instances` associated with the given\ncontent URL.\n",
+      "description": "This method returns an array of `Class.Instance|Instances` associated with\nthe given content URL. It can be used to insert content from the Roblox\nlibrary. It's not possible to insert `Class.Sound|Sounds` using this\nmethod as they do not have an `Class.Instance` associated with them and\nhave only a content URL.\n\nUnlike `Class.InsertService:LoadAsset()`, `DataModel:GetObjects()` does\nnot require an asset to be \"trusted,\" meaning that an asset doesn't need\nto be owned by the logged in user, or created by Roblox, to be inserted.\nHowever, if the asset is not owned by the logged in user it must be freely\navailable.\n\nDue to this function's security context it can only be used by plugins or\nthe command bar. For an alternative that can be used in\n`Class.Script|Scripts` and `Class.LocalScript|LocalScripts`, see\n`Class.InsertService:LoadAsset()`.\n",
+      "code_samples": [
+        "view-a-plugin-s-source-code",
+        "batch-convert-decal-web-urls-to-image-content-ids"
+      ],
+      "parameters": [
+        {
+          "name": "url",
+          "type": "ContentId",
+          "default": null,
+          "summary": "The given content URL.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Instances",
+          "summary": "An array of `Class.Instance|Instances` associated with the content\nURL.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "This item is deprecated. Do not use it for new work.\n",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "ServiceProvider"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

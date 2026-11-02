@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/TextBox/properties/TextBox.ContentText",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextBox.yaml",
+  "source_sha256": "e6397a7a79a5c19b410e14132381523c7414d30522977899c982816ad457e842",
+  "member_sha256": "3d8a2edfe05d0ee7f413d14f50d39d29730264e32bf12c050849c16ca8b6ef37",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextBox.ContentText",
+      "summary": "A copy of `Class.TextBox.Text` that contains exactly what is being\nrendered by the `Class.TextBox`.\n",
+      "description": "This property provides a copy of `Class.TextBox.Text|Text` that contains\nexactly what is being rendered by the `Class.TextBox`. This is useful for\neliminating style tags used for [rich text](../../../ui/rich-text.md)\nmarkup; for example, when `Class.TextBox.RichText|RichText` is enabled,\nthe `Class.TextBox.ContentText|ContentText` property shows the text as it\nappears to the user.\n\n<table>\n    <thead>\n        <tr>\n            <th>RichText</th>\n            <th>Text</th>\n            <th>ContentText</th>\n        </tr>\n    </thead>\n    <tbody>\n        <tr>\n            <td><code>false</code></td>\n            <td>&lt;b&gt;Hello,&lt;br/&gt; world!&lt;/b&gt;</td>\n            <td>&lt;b&gt;Hello,&lt;br/&gt; world!&lt;/b&gt;</td>\n        </tr>\n        <tr>\n            <td><code>true</code></td>\n            <td>&lt;b&gt;Hello,&lt;br/&gt; world!&lt;/b&gt;</td>\n            <td>Hello,<br/> world!</td>\n        </tr>\n    </tbody>\n  </table>\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Text",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

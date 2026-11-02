@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/AudioEqualizer/methods/AudioEqualizer:GetOutputPins",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioEqualizer.yaml",
+  "source_sha256": "5a90ffe9445c7e3f39cc27516048ecf7316d591f7771e0164a77a6bd45728c0c",
+  "member_sha256": "1723c9b457f78baac79c74c7599d241a046ee7a3295268eeeb3b9d5825237a47",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AudioEqualizer:GetOutputPins",
+      "summary": "Gets the list of pins that `Class.Wire` can use in `Class.Wire.SourceName`\nto connect to this instance via its `Class.Wire.SourceInstance` property.\n",
+      "description": "Gets the list of pins that `Class.Wire` can use in `Class.Wire.SourceName`\nto connect to this instance via its `Class.Wire.SourceInstance` property.\n\nFor `Class.AudioEqualizer`, this is `Output` only.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "An array of strings representing valid pin names.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

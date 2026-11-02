@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/AlignOrientation/properties/AlignOrientation.ReactionTorqueEnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AlignOrientation.yaml",
+  "source_sha256": "747e15c75eaebece0f6807b983e50fac48d58e02867590bb6c17f9870d755981",
+  "member_sha256": "cc9aa866374a42d0c7d85128278b0068d53baf67732c0df4c2463b1aecf7356d",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AlignOrientation.ReactionTorqueEnabled",
+      "summary": "Whether the constraint applies torque only to\n`Class.Constraint.Attachment0|Attachment0`, or to both attachments in\nequal and opposite directions.\n",
+      "description": "If `false` (default), the constraint only applies torque to\n`Class.Constraint.Attachment0|Attachment0` while\n`Class.Constraint.Attachment1|Attachment1` remains unaffected. If `true`,\nthe constraint applies torque to both attachments in **equal and opposite\ndirections**.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "AlignOrientation",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

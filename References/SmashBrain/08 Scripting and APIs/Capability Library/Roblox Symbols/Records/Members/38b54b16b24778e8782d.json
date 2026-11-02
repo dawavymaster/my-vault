@@ -1,0 +1,67 @@
+{
+  "symbol_id": "classes/TeleportService/methods/TeleportService:TeleportAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TeleportService.yaml",
+  "source_sha256": "fdacac99effcc96d2b524aa9a7773827b4bdc64caa3255dcfd380d004f44eb97",
+  "member_sha256": "af7bc6ebdceb31b6b7087ce91cf85f8e8411d82d025d06d219e6fa0ae152322a",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "TeleportService:TeleportAsync",
+      "summary": "The all-encompassing method to teleport a player or group of players from\none server to another.\n",
+      "description": "This function serves as the all-encompassing method to teleport a player\nor group of players from one server to another. It can be used to:\n\n- Teleport players to a different place.\n- Teleport players to a specific server.\n- Teleport players to a reserved server.\n\n#### Server-Only\n\nThis method can only be called from the server. If you need to initiate a\nteleport from the client, use a `Class.RemoteEvent` to signal the server,\nthen call `Class.TeleportService:TeleportAsync()` from a server\n`Class.Script`. Client-side teleports using\n`Class.TeleportService:Teleport()` is not recommended for new work. See\n[Teleport between places](../../../projects/teleport.md) for more\ninformation.\n\n#### Group Teleport Limitations\n\n- Groups of players can only be teleported within a single experience.\n- No more than 50 players can be teleported with a single\n  `Class.TeleportService:TeleportAsync()` call.\n\n#### Potential Errors\n\nThis is a list of potential reasons a teleport may fail, ranging from\ninvalid teleports to network issues.\n\n<table>\n    <thead>\n        <tr>\n            <th>Error</th>\n           \t<th>Description</th>\n        </tr>\n    </thead>\n    <tbody>\n        <tr>\n            <td>Invalid placeId</td>\n            <td>The provided place ID is below 0.</td>\n        </tr>\n        <tr>\n            <td>Players empty</td>\n            <td>The provided list of players to teleport is empty.</td>\n        </tr>\n        <tr>\n            <td>List of players instances is incorrect</td>\n            <td>Any of the provided players is not a Player object.</td>\n        </tr>\n        <tr>\n            <td>TeleportOptions not of correct type</td>\n            <td>The provided teleportOption is not a TeleportOptions object.</td>\n        </tr>\n        <tr>\n            <td>TeleportAsync called from Client</td>\n            <td>The client called TeleportAsync, which can only be called from the server.</td>\n        </tr>\n        <tr>\n            <td>Incompatible Parameters</td>\n            <td>\n              Conflicting teleport options were used and TeleportService doesn't know where to send the player.<br><br>\n              Conflicting TeleportOption parameters:<br>\n               * ReservedServerAccessCode and ServerInstanceId<br>\n               * ShouldReserveServer and ServerInstanceId<br>\n               * ShouldReserveServer and ReservedServerAccessCode\n            </td>\n        </tr>\n    </tbody>\n</table>\n\nFor more information on how to teleport players between servers and\nreceive user data from a teleport, see\n[Teleport between places](../../../projects/teleport.md#sending-user-data-along-with-teleports).\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "placeId",
+          "type": "int64",
+          "default": null,
+          "summary": "The place ID the player(s) should be teleported to.\n"
+        },
+        {
+          "name": "players",
+          "type": "Instances",
+          "default": null,
+          "summary": "An array of the player(s) to teleport.\n"
+        },
+        {
+          "name": "teleportOptions",
+          "type": "Instance",
+          "default": "nil",
+          "summary": "An optional `Class.TeleportOptions` object containing additional\narguments to the `Class.TeleportService:TeleportAsync()` call. If this\nis not passed, no result will be returned.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Instance",
+          "summary": "If a `Class.TeleportOptions` parameter is passed, this will be a\n`Class.TeleportAsyncResult` object that provides information about the\nfinal teleport destination.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "UI",
+        "Teleport"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

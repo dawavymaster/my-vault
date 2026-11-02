@@ -1,0 +1,94 @@
+{
+  "recorded_at_utc": "2026-10-18T01:29:35.367079+00:00",
+  "read_date_utc": "2026-10-18",
+  "evidence_mode": "Official web documentation text read; local workflow files read. No source video or audio reviewed for this task.",
+  "sources": [
+    {
+      "id": "memory",
+      "title": "How Claude remembers your project",
+      "url": "https://code.claude.com/docs/en/memory",
+      "actual_read_scope": "Project instructions versus memory, instruction-loading scope, imports, concision and contradictory instructions.",
+      "guide_prefixes": [
+        "01"
+      ],
+      "derived_word_budget_maximum": 95,
+      "read": true
+    },
+    {
+      "id": "sub-agents",
+      "title": "Create custom subagents",
+      "url": "https://code.claude.com/docs/en/sub-agents",
+      "actual_read_scope": "Definition fields; project discovery scope; ordinary separate subagent context; shared usage and handoff cost.",
+      "guide_prefixes": [
+        "02"
+      ],
+      "derived_word_budget_maximum": 150,
+      "read": true
+    },
+    {
+      "id": "costs",
+      "title": "Manage costs effectively",
+      "url": "https://code.claude.com/docs/en/costs",
+      "actual_read_scope": "Usage diagnostics and distinction between session API estimates and subscription billing.",
+      "guide_prefixes": [
+        "03"
+      ],
+      "derived_word_budget_maximum": 95,
+      "read": true
+    },
+    {
+      "id": "best-practices",
+      "title": "Best practices for Claude Code",
+      "url": "https://code.claude.com/docs/en/best-practices",
+      "actual_read_scope": "Concrete verification criteria and evidence suitable for a task.",
+      "guide_prefixes": [
+        "03"
+      ],
+      "derived_word_budget_maximum": 75,
+      "read": true
+    },
+    {
+      "id": "context-window",
+      "title": "Explore the context window",
+      "url": "https://code.claude.com/docs/en/context-window",
+      "actual_read_scope": "Context composition diagnostics; actual loaded context versus inventory.",
+      "guide_prefixes": [
+        "01"
+      ],
+      "derived_word_budget_maximum": 65,
+      "read": true
+    },
+    {
+      "id": "prompt-caching",
+      "title": "How Claude Code uses prompt caching",
+      "url": "https://code.claude.com/docs/en/prompt-caching",
+      "actual_read_scope": "Automatic matching-prefix caching; root instruction edits in an already running session; compaction boundary.",
+      "guide_prefixes": [
+        "01"
+      ],
+      "derived_word_budget_maximum": 135,
+      "read": true
+    },
+    {
+      "id": "evals",
+      "title": "Demystifying evals for AI agents",
+      "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+      "actual_read_scope": "Task, trial, grader, execution trace, outcome and categories of graders.",
+      "guide_prefixes": [
+        "04"
+      ],
+      "derived_word_budget_maximum": 105,
+      "read": true
+    }
+  ],
+  "copyright_method": "Short bounded paraphrases, no copied documentation archive. Each source allocation is below 200 words. The task protocols, examples and benchmarks are original proposals, not attributed claims of tested behavior.",
+  "version_boundary": "Documentation as retrieved; locally installed Claude 2.1.283 was reported by the coordinator, not launched by this author. The current documentation may differ from an installed session.",
+  "not_performed": [
+    "Claude runtime invocation",
+    "profile registration or dispatch test",
+    "usage or quality benchmark",
+    "model training",
+    "native game behavior test",
+    "config or permission changes"
+  ]
+}

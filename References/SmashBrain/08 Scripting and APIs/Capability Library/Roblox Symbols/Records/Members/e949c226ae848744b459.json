@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Explosion/properties/Explosion.DestroyJointRadiusPercent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Explosion.yaml",
+  "source_sha256": "7dbfbf638c1d190e0fbc8de99092b9ab43a01ee379166d357df8c7110fa67b05",
+  "member_sha256": "45dee60c4ac1f1329dd9864d8a93fbb6506913ac81135c0e17f54695465e99fa",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Explosion.DestroyJointRadiusPercent",
+      "summary": "Used to set the proportion of the `Class.Explosion.BlastRadius`, between 0\nand 1, within which all joints will be destroyed. Anything outside of this\nrange will only have the `Class.Explosion` force applied to it.\n",
+      "description": "Used to set the proportion of the `Class.Explosion.BlastRadius`, between 0\nand 1, within which all joints will be destroyed. Anything outside of this\nrange will only have the `Class.Explosion` force applied to it.\n\nFor example, if `Class.Explosion.BlastRadius` is set to 100 and\nDestroyJointRadiusPercent is set to 0.5, any joints within a radius of 50\nstuds would be broken. Any joints between the ranges of 50 and 100 studs\nwouldn't be destroyed, but the `Class.Explosion` force would still be\napplied to the `Class.BasePart|BaseParts`.\n\nThis property allows developers to make `Class.Explosion|Explosions`\n'non-lethal' to `Class.Humanoid|Humanoids` by setting\nDestroyJointRadiusPercent to 0. This means the neck joint will not be\nbroken when characters come into contact with the `Class.Explosion`.\n",
+      "code_samples": [
+        "Explosion-DestroyJointRadiusPercent",
+        "Custom-Explosion"
+      ],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarBehavior"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

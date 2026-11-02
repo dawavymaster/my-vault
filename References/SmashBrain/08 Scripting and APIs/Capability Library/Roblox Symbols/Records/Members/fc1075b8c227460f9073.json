@@ -1,0 +1,35 @@
+{
+  "symbol_id": "classes/Plugin/events/Plugin.Deactivation",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Plugin.yaml",
+  "source_sha256": "89a91bfee8b616b48648789c5cf32f4902d227d674ae37d1a1a1b1c20cc8d876",
+  "member_sha256": "c5061cbb61f10908fe06b97a0e16ecfcaabad91a9e6646a8a4dab391c5ed0ebc",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Plugin.Deactivation",
+      "summary": "Fired when the plugin is deactivated.\n",
+      "description": "Fired when the `Class.Plugin` is deactivated. This occurs when either the\nplugin code calls `Class.Plugin:Deactivate()|Deactivate()`, or because\nsome other plugin called `Class.Plugin:Activate()|Activate()`, which\nforces all other plugins to lose their active state.\n\nSee also `Class.Plugin.Unloading|Unloading` which fires immediately before\nthe plugin is unloaded or reloaded via uninstallation, deactivation, or\nupdating.\n",
+      "code_samples": [],
+      "parameters": [],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

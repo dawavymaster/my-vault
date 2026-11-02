@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/Lighting/methods/Lighting:GetMoonDirection",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Lighting.yaml",
+  "source_sha256": "cfb69e7518308d9da487d301f44decff24024501a16e5517006248df6a6a3378",
+  "member_sha256": "adf892e5348a173543816854dafd74279da3666f0a05e5b294ec30cb9ebb1926",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Lighting:GetMoonDirection",
+      "summary": "Returns a `Datatype.Vector3` representing the direction of the moon.\n",
+      "description": "Returns a `Datatype.Vector3` representing the direction of the moon from\nthe position <Typography noWrap>`(0, 0, 0)`</Typography>. Note that when\nthe moon has \"set\" and is no longer visible, the `Datatype.Vector3`\nreturned by this method will continue to point towards the moon below the\nhorizon.\n\n`Class.Lighting:GetSunDirection()|GetSunDirection()` is a variant of this\nmethod for obtaining the direction of the sun.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Vector3",
+          "summary": "`Datatype.Vector3` representing the direction of the moon.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": [
+        "Environment"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

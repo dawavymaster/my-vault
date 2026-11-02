@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/BindableEvent/methods/BindableEvent:Fire",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BindableEvent.yaml",
+  "source_sha256": "ea18f3980218f8c85432c69268b07306195be8b55e6116211519319cee6f470d",
+  "member_sha256": "c74a32cd5e570e1582c79ef8439986fe3e35e93177ca6413777aa7eab1fc4303",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "BindableEvent:Fire",
+      "summary": "Fires the `Class.BindableEvent` which in turn fires the\n`Class.BindableEvent.Event|Event` event.\n",
+      "description": "Fires the `Class.BindableEvent` which in turn fires the\n`Class.BindableEvent.Event|Event` event. This method does not yield, even\nif no script has connected to the event, and even if a connected function\nyields.\n\nAny type of Roblox object such as an `Datatype.Enum`, `Class.Instance`, or\nothers can be passed as a parameter to\n`Class.BindableEvent:Fire()|Fire()`, as well as Luau types such as\nnumbers, strings, and booleans, although you should carefully explore the\n[limitations](../../../scripting/events/bindable.md#argument-limitations).\n\nSee [Bindable events and callbacks](../../../scripting/events/bindable.md)\nfor code samples and further details on\n`Class.BindableEvent:Fire()|Fire()`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "arguments",
+          "type": "Tuple",
+          "default": null,
+          "summary": "Values to pass to `Class.BindableEvent.Event|Event` events connected\nto the same `Class.BindableEvent`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

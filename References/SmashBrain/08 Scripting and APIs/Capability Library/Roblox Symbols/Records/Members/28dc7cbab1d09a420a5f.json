@@ -1,0 +1,78 @@
+{
+  "symbol_id": "classes/ContextActionService/methods/ContextActionService:BindActionAtPriority",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ContextActionService.yaml",
+  "source_sha256": "38278733faeb7c90400e8832a3c9533fc150b7c6d886de1ae35d80b8efe1f215",
+  "member_sha256": "dab1258d66029f149390c5b6574f614f531a8368e7b8819c326aa96107df2b4b",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ContextActionService:BindActionAtPriority",
+      "summary": "Behaves like `Class.ContextActionService:BindAction()|BindAction` but also\nallows a priority to be assigned to the bound action for overlapping input\ntypes (higher before lower).\n",
+      "description": "BindActionAtPriority behaves like\n`Class.ContextActionService:BindAction()|BindAction` but also allows a\npriority to be assigned to the bound action. If multiple actions are bound\nto the same input, the higher priority function is called regardless of\nthe order in which the actions were bound. In other words, this function\noverrides the normal \"stack\" behavior of BindAction.\n",
+      "code_samples": [
+        "contextactionservice-bindaction-priorities"
+      ],
+      "parameters": [
+        {
+          "name": "actionName",
+          "type": "string",
+          "default": null,
+          "summary": "A string representing the action being performed (e.g. \"HonkHorn\" or\n\"OpenDoor\").\n"
+        },
+        {
+          "name": "functionToBind",
+          "type": "Function",
+          "default": null,
+          "summary": "The action-handling function, called with the following parameters\nwhen the bound inputs are triggered: string (actionName),\n`Enum.UserInputState` and an InputObject.\n"
+        },
+        {
+          "name": "createTouchButton",
+          "type": "boolean",
+          "default": null,
+          "summary": "Whether a GUI button should be created for the action on touch input\ndevices.\n"
+        },
+        {
+          "name": "priorityLevel",
+          "type": "int",
+          "default": null,
+          "summary": "The priority level at which the action should be bound (higher\nconsidered before lower).\n"
+        },
+        {
+          "name": "inputTypes",
+          "type": "Tuple",
+          "default": null,
+          "summary": "Any number of Enum.KeyCode or Enum.UserInputType representing the\ninputs to bind to the action.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,72 @@
+{
+  "symbol_id": "classes/RecommendationService/methods/RecommendationService:LogActionEvent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/RecommendationService.yaml",
+  "source_sha256": "f6481bd332aba4450fa8796cd4c5363b4433ca2bdd8fc8eae5734a5537cc56a5",
+  "member_sha256": "762a22fa190b72587284290a15643ceb918535d90f5fa6f956bdc368cb0749e6",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "RecommendationService:LogActionEvent",
+      "summary": "Logs a user action, such as a reaction or play, taken on a recommended\nitem.\n",
+      "description": "This function logs a user action on a recommended item, such as a \"like,\"\n\"share,\" or \"purchase.\" It requires the `itemId` of the item and a\n`tracingId` from the GenerateItemListAsync response to link the action to\na specific recommendation context. Additional details about the action can\nbe provided in the `actionEventDetails` dictionary.\n\nLogging actions is essential for recommendation configurations that rank\nitems based on user engagement such as number of likes or purchases.\n\nThis function can only be called from the **client**.\n\n**Note:** Only `LogActionEvent` calls in production actually log actions.\nCalling this function in Studio doesn't have any effect; you can call it\nas many times as you want when testing.\n",
+      "code_samples": [
+        "LogActionEvent-example"
+      ],
+      "parameters": [
+        {
+          "name": "actionType",
+          "type": "RecommendationActionType",
+          "default": null,
+          "summary": "The enum for the type of action.\n"
+        },
+        {
+          "name": "itemId",
+          "type": "string",
+          "default": null,
+          "summary": "The item ID returned from registration and\n`Class.RecommendationService.GenerateItemListAsync|GenerateItemListAsync`.\n"
+        },
+        {
+          "name": "tracingId",
+          "type": "string",
+          "default": null,
+          "summary": "The tracing ID returned from the\n`Class.RecommendationService.GenerateItemListAsync|GenerateItemListAsync`\nresponse. Each item has a `TracingId`.\n"
+        },
+        {
+          "name": "actionEventDetails",
+          "type": "Dictionary",
+          "default": "nil",
+          "summary": "A dictionary containing the following fields:\n\n- `Weight` &mdash; A number representing the weight of the action.\n  Default is 1.\n- `DestinationPlaceId` &mdash; The ID of the place the user was sent\n  to after the action. Used for\n  `Enum.RecommendationActionType.Play|Play`.\n- `CommentText` &mdash; Any text associated with the action, such as a\n  comment. Used for `Enum.RecommendationActionType.Comment|Comment`.\n- `ReactionType` &mdash; A string describing the type of reaction, for\n  example, \"like\" or \"dislike\". Used for\n  `Enum.RecommendationActionType.AddReaction|AddReaction` or\n  `Enum.RecommendationActionType.RemoveReaction|RemoveReaction`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": "No return value.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

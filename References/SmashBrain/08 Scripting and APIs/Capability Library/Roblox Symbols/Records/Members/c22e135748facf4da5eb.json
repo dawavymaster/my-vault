@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Workspace/properties/Workspace.PrimalPhysicsSolver",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Workspace.yaml",
+  "source_sha256": "2b92adb3943e0ed523ad8df7289e83753da8421e71f469279cb8d0162197fc80",
+  "member_sha256": "d03f2bb227fc1d931661d120395f404af227dc7bd837097cf52be2e4bd3d6625",
+  "source_ordinals": [
+    33
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Workspace.PrimalPhysicsSolver",
+      "summary": "Controls whether the experimental Primal Physics Solver is enabled.\n",
+      "description": "The Primal Physics Solver is an experimental constraint solver that can\nimprove accuracy in complex setup. Setting this property to\n`Enum.PrimalPhysicsSolver|Experimental` enables it.\n",
+      "code_samples": [],
+      "type": "PrimalPhysicsSolver",
+      "tags": [
+        "NotScriptable"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "WorldRoot"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

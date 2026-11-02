@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/Player/methods/Player:PromptAgeCheck",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "af5671dd4e6f83e532a4a13d3f2ea5c3de06ccc69fe38fe6ca45ce0f0d766c7e",
+  "source_ordinals": [
+    38
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Player:PromptAgeCheck",
+      "summary": "Prompts the player to complete age verification.\n",
+      "description": "This method requests that the player be shown the age verification prompt.\nWhen called from a `Class.LocalScript`, it must target the\n`Class.Players.LocalPlayer`; when called from a server `Class.Script`, it\ncan target any `Class.Player`. Repeated calls for the same player within a\nshort cooldown window are silently ignored.\n\nOn success, the `PromptAgeCheckRequested` event fires on the target\nplayer's client. When the player passes verification, their\n`Class.Player.AgeChecked` property transitions to\n`Enum.AgeCheckStatus.Checked`.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

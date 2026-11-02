@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Decal/properties/Decal.Shiny",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Decal.yaml",
+  "source_sha256": "5a931ba7e9613256f6422df3e36e6de5643f7a13ac3312fa6a70a84b32c0f3aa",
+  "member_sha256": "56009cc07d863fb3136537f75d1fbb5850494e0ed0f90790c4e8f5be271a7309",
+  "source_ordinals": [
+    12
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Decal.Shiny",
+      "summary": "Deprecated property that previously set the shininess of the decal.\n",
+      "description": "This property dictates how shiny the decal is. It takes a value between\n`0` and `1`, where `1` is \"fully shiny.\"\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [
+        "NotReplicated",
+        "Deprecated"
+      ],
+      "deprecation_message": "This non-functional property is deprecated and should not be used in new\nwork.\n",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": false
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "FaceInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

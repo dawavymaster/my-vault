@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/TextLabel/properties/TextLabel.ContentText",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextLabel.yaml",
+  "source_sha256": "2591bdc586ffd70b3792fa6705e26b5a64867446d9a155fed0c4b8e78d468991",
+  "member_sha256": "adb2b742470888853736fb705c17d9865253fa45a31a858a57145f7fd6e79bbf",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextLabel.ContentText",
+      "summary": "A copy of `Class.TextLabel.Text` that contains exactly what is being\nrendered by the `Class.TextLabel`.\n",
+      "description": "This property provides a copy of `Class.TextLabel.Text|Text` that contains\nexactly what is being rendered by the `Class.TextLabel`. This is useful\nfor eliminating style tags used for [rich text](../../../ui/rich-text.md)\nmarkup; for example, when `Class.TextLabel.RichText|RichText` is enabled,\nthe `Class.TextLabel.ContentText|ContentText` property shows the text as\nit appears to the user.\n\n<table>\n    <thead>\n        <tr>\n            <th>RichText</th>\n            <th>Text</th>\n            <th>ContentText</th>\n        </tr>\n    </thead>\n    <tbody>\n        <tr>\n            <td><code>false</code></td>\n            <td>&lt;b&gt;Hello,&lt;br/&gt; world!&lt;/b&gt;</td>\n            <td>&lt;b&gt;Hello,&lt;br/&gt; world!&lt;/b&gt;</td>\n        </tr>\n        <tr>\n            <td><code>true</code></td>\n            <td>&lt;b&gt;Hello,&lt;br/&gt; world!&lt;/b&gt;</td>\n            <td>Hello,<br/> world!</td>\n        </tr>\n    </tbody>\n  </table>\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Text",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiLabel"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

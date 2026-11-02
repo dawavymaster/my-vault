@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/Workspace/properties/Workspace.AirTurbulenceIntensity",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Workspace.yaml",
+  "source_sha256": "2b92adb3943e0ed523ad8df7289e83753da8421e71f469279cb8d0162197fc80",
+  "member_sha256": "5716e5dfd1e8b0d89c691ddfd5c31d1eb2609e54630d751fc08cbe5ea82f8daf",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Workspace.AirTurbulenceIntensity",
+      "summary": "Controls the strength of turbulence present in the wind velocity field,\naffecting the aerodynamic force model.\n",
+      "description": "Controls the intensity of turbulence by determining the magnitude of\nfluctuations in wind velocities. Ranges from `0` to `1`, with a value of\n`0` disabling turbulence and a value of `1` providing the most intense\nturbulence. The values of `AirTurbulenceIntensity` roughly correspond to\nthe following levels:\n\n- `(0, 0.4]`: Low intensity turbulence\n- `(0.4, 0.7]`: Moderate intensity turbulence\n- `(0.7, 1]`: High intensity turbulence\n\nThe magnitude of the fluctuations at a fixed intensity scale linearly with\nthe magnitude of the global wind, except in the case that the global wind\nis zero. When the global wind is zero, the magnitude of the fluctuations\nscale exponentially with `AirTurbulenceIntensity`, allowing low and high\nintensity turbulence to exist with wind velocities that still average out\nto zero.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "AirProperties",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics",
+        "Environment"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "WorldRoot"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

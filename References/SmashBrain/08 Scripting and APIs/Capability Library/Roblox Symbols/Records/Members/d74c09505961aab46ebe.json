@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/Tool/properties/Tool.ManualActivationOnly",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Tool.yaml",
+  "source_sha256": "bc4b46bc647727b287b890a88a59937dded4091f574ab82b3337c6f2392bd3e0",
+  "member_sha256": "1dc3a72aeeee2dc588b366dfe42da2e4290dbd5f082f4643d2ed9f78b6368dbe",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Tool.ManualActivationOnly",
+      "summary": "Controls whether the `Class.Tool` can be activated without executing\n`Class.Tool:Activate()`.\n",
+      "description": "This property controls whether the `Class.Tool` can be activated without\nexplicitly executing `Class.Tool:Activate()` in a script.\n\nWhen set to `true`, the tool will only fire `Class.Tool.Activated` when\n`Class.Tool:Activate()` is called. This also suppresses the\n`Class.ContextActionService:BindActivate()` function.\n\nWhen set to `false`, mouse clicks (when the tool is equipped) will also\nfire `Class.Tool.Activated`.\n",
+      "code_samples": [
+        "sprint-tool"
+      ],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "BackpackItem"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

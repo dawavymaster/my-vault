@@ -1,0 +1,54 @@
+{
+  "symbol_id": "classes/VRService/methods/VRService:GetUserCFrameEnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VRService.yaml",
+  "source_sha256": "07629e92ba587e91f84d7d6aa6852bbd6077dc7d819c42ed5fd30ea1c396e948",
+  "member_sha256": "62d0737e0c779c67675ff845ca34edcdc0b164c8a191abe10ff699ab123d2836",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "VRService:GetUserCFrameEnabled",
+      "summary": "Returns true if the specified `Enum.UserCFrame` is available to be\nlistened to.\n",
+      "description": "This method returns true if the specified `Enum.UserCFrame` virtual\nreality device (VR) is available to be listened to. It can be used to\ndetermine whether a specified VR device, such as `Enum.UserCFrame.Head`,\nis connected to the user's game.\n\nThis can also be used alongside the several `Class.UserInputService` VR\nmethods and events.\n\nThis method will only work when used in a `Class.LocalScript`.\n",
+      "code_samples": [
+        "VRService-GetUserCFrameEnabled"
+      ],
+      "parameters": [
+        {
+          "name": "type",
+          "type": "UserCFrame",
+          "default": null,
+          "summary": "The specified type of VR device.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": "A boolean indicating whether the specified VR device is enabled\n(`true`) or disabled (`false`).\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,52 @@
+{
+  "symbol_id": "classes/DataModel/methods/DataModel:BindToClose",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DataModel.yaml",
+  "source_sha256": "6ccd3a610059f42a9384fddbb5fb2daa45fc687c813f83d168b5e0343d5503a5",
+  "member_sha256": "9873b2a3831ff2608a5d870d27c8c6169c343d15fc81ec64f2cbd28406cba846",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "DataModel:BindToClose",
+      "summary": "Binds a function to be called before the server shuts down.\n",
+      "description": "Binds a function to be called before the server shuts down. If the bound\nfunction accepts a parameter, it passes `Enum.CloseReason` specifying the\nreason for the server shutdown.\n\nYou can bind multiple functions by calling\n`Class.DataModel:BindToClose()|BindToClose()` repeatedly. Bound functions\nare called in parallel and run at the same time.\n\nThe experience server waits 30 seconds for all bound functions to stop\nrunning before it shuts down. After 30 seconds, the server shuts down even\nif functions are still running. Teleports are disabled during moderation\nshutdowns.\n\nTo verify that the current session is not in Roblox Studio, use\n`Class.RunService:IsStudio()`. This prevents bound functions from\ncompleting their run in offline testing sessions.\n\nWhen you use `Class.DataStoreService`, you should also use `BindToClose`\nto bind a function saving all unsaved data to\n`Class.GlobalDataStore|DataStores`. This prevents data loss if the server\nshuts down unexpectedly.\n\nSee also:\n\n- `Enum.CloseReason` for reasons for the experience server shutdown.\n- `Class.PluginGui:BindToClose()`, which binds a function to a\n  `Class.PluginGui` close button.\n",
+      "code_samples": [
+        "saving-player-data-before-shutting-down",
+        "DataModel-BindToClose1"
+      ],
+      "parameters": [
+        {
+          "name": "function",
+          "type": "Function",
+          "default": null,
+          "summary": "A function called before the experience server shuts down. If the\nbound function accepts a parameter, it passes `Enum.CloseReason`\nspecifying the reason for the server shutdown.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "ServiceProvider"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

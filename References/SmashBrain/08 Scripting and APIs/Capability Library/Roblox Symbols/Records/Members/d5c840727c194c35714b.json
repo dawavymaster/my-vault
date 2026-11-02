@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/VehicleSeat/properties/VehicleSeat.ThrottleFloat",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VehicleSeat.yaml",
+  "source_sha256": "43ebe604d8a6e296a5522d144418aee2ae9722f4ed829ecb361d52691de58396",
+  "member_sha256": "03a66cb75578be9b6adf1a7edc403bd22cc8b12617f647b9a96015aa4a6e1deb",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "VehicleSeat.ThrottleFloat",
+      "summary": "The forward-to-reverse throttle float, tied to forward and backward\nmovement inputs.\n",
+      "description": "The forward-to-reverse throttle float, tied to forward and backward\nmovement inputs. Can range between `1` (forward) and `-1` (reverse). Will\nrefresh back to `0` (null) unless constantly set.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Control",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic",
+        "AvatarBehavior"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "BasePart"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

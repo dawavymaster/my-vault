@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/UIDragDetector/properties/UIDragDetector.BoundingUI",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UIDragDetector.yaml",
+  "source_sha256": "63e9ff0dff42c110460a744693e3a765a2956315b8516c0a27a701b90ea8ffa1",
+  "member_sha256": "5a54070711b39e65d647d13e55daae70014585fc35c8d61b3b3ea81a5e0b3882",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UIDragDetector.BoundingUI",
+      "summary": "Instance whose bounding area defines the drag boundaries for the parent\n`Class.GuiObject`.\n",
+      "description": "When set, the `Class.UIDragDetector` instance will not allow the bounds of\nthe parent `Class.GuiObject` to be dragged outside the bounds of the\n**BoundingUI** instance.\n\nNote that if a portion of the parent `Class.GuiObject` is outside the\n**BoundingUI** bounds, the initial input position at drag start and its\nrelative position during drag will be used for bounding detection until\nthe entirety of the dragged object is within the bounds, after which the\nobject will be constrained inside the bounds.\n",
+      "code_samples": [],
+      "type": "GuiBase2d",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "UIComponent"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

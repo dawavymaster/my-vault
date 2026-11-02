@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/BillboardGui/properties/BillboardGui.SizeOffset",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BillboardGui.yaml",
+  "source_sha256": "290164a76e3434042cf921e23f1f54b7b0a82de4a085dee7734408e363e33d16",
+  "member_sha256": "ba6c2b0f1931178872bd8482cff7d772b05a98c2f2e6dc897f380fccd3855529",
+  "source_ordinals": [
+    15
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BillboardGui.SizeOffset",
+      "summary": "A 2D offset in size-relative units that acts like an anchor point.\n",
+      "description": "A 2D offset in size-relative units that acts like an anchor point. This\ncan be used similarly to the `Class.GuiObject.AnchorPoint` property, but\nthe values are different.\n\n<table size=\"small\">\n<thead>\n<th>Size Offset</th>\n<th>Explanation</th>\n</thead>\n<tbody>\n<tr>\n<td><code>0, 0</code></td>\n<td>The default in which UI will be anchored at its center.</td>\n</tr>\n<tr>\n<td><code>0.5, 0.5</code></td>\n<td>UI will anchor at the bottom left.</td>\n</tr>\n<tr>\n<td><code>0.5, -0.5</code></td>\n<td>UI will anchor at the top left.</td>\n</tr>\n<tr>\n<td><code>-0.5, 0.5</code></td>\n<td>UI will anchor at the top right.</td>\n</tr>\n<tr>\n<td><code>-0.5, -0.5</code></td>\n<td>UI will anchor at the bottom right.</td>\n</tr>\n</tbody>\n</table>\n\nSee also `Class.BillboardGui.StudsOffset|StudsOffset`,\n`Class.BillboardGui.StudsOffsetWorldSpace|StudsOffsetWorldSpace`,\n`Class.BillboardGui.ExtentsOffset|ExtentsOffset`, and\n`Class.BillboardGui.ExtentsOffsetWorldSpace|ExtentsOffsetWorldSpace` which\nare offset properties that work in 3D space instead.\n",
+      "code_samples": [],
+      "type": "Vector2",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "LayerCollector"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

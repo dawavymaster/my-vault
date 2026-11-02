@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/TextBox/properties/TextBox.TextDirection",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextBox.yaml",
+  "source_sha256": "e6397a7a79a5c19b410e14132381523c7414d30522977899c982816ad457e842",
+  "member_sha256": "8ffb09d2582eb5502189611d3422452c2c333ceffe39fb8d728f1b8d94507e2c",
+  "source_ordinals": [
+    20
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextBox.TextDirection",
+      "summary": "Direction in which the text is rendered.\n",
+      "description": "`Enum.TextDirection` in which the `Class.TextBox` renders its text.\nDefaults to `Enum.TextDirection.Auto`, which picks direction from the text\ncontent so right-to-left scripts render right-to-left.\n`Enum.TextDirection.LeftToRight` and `Enum.TextDirection.RightToLeft`\nforce left-to-right or right-to-left rendering.\n\nSupports [styling](../../../ui/styling/index.md).\n",
+      "code_samples": [],
+      "type": "TextDirection",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Text",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

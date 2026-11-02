@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/GuiObject/properties/GuiObject.InputSink",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GuiObject.yaml",
+  "source_sha256": "bb493687dabcb35792764c2fc47b825ef0920c9bcf45717fb6e25ff2028d4075",
+  "member_sha256": "286236782e4abfc3490cfba2f31c3d96b752cba690e36caf6e86a95265dd87e9",
+  "source_ordinals": [
+    13
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "GuiObject.InputSink",
+      "summary": "Controls whether, and how, the `Class.GuiObject` sinks input that occurs\nover it.\n",
+      "description": "Controls whether, and to what degree, the `Class.GuiObject` sinks input\nthat occurs over it, using `Enum.InputSink`. Sinking input prevents it\nfrom passing through to objects behind the element, including 3D objects\nin the world such as those with a `Class.ClickDetector` or\n`Class.DragDetector`. It defaults to `Enum.InputSink.None`, except on\n`Class.GuiButton` objects (`Class.ImageButton` and `Class.TextButton`),\nwhere it defaults to `Enum.InputSink.Activate`.\n\n- `Enum.InputSink.None` — the object does not sink input on its own.\n- `Enum.InputSink.Activate` — the object sinks the mouse-button and touch\n  press/release input used to activate it, but lets other input (such as\n  mouse movement) pass through.\n- `Enum.InputSink.All` — the object sinks all input that occurs over it.\n\nThis property is a more granular successor to the boolean\n`Class.GuiObject.Active|Active` property, which can only sink all input or\nnone. The `Class.GuiObject.InputBegan|InputBegan`,\n`Class.GuiObject.InputChanged|InputChanged`, and\n`Class.GuiObject.InputEnded|InputEnded` events fire regardless of this\nproperty's value.\n",
+      "code_samples": [],
+      "type": "InputSink",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiBase2d"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

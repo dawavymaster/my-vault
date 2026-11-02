@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Player/properties/Player.AccountAge",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "5184dbb6f9e4082a20d314c6fa13815828c74338d89d76bc0a23bbc95230bafd",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Player.AccountAge",
+      "summary": "Describes the player's account age in days.\n",
+      "description": "This property describes how long ago a player's account was registered in\ndays. It is set using the `Class.Player:SetAccountAge()|SetAccountAge()`\nmethod, which cannot be accessed by scripts.\n",
+      "code_samples": [],
+      "type": "int",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

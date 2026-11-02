@@ -1,0 +1,80 @@
+{
+  "symbol_id": "classes/HttpService/methods/HttpService:PostAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/HttpService.yaml",
+  "source_sha256": "ad954b84482e5a4f7af6fbd112a17cf3b497dd97c8430756b97e05382d483ee6",
+  "member_sha256": "ad18a11e90d3a06c04e04cd644b44cafee930cacd314a9a6990cd43910e752c7",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "HttpService:PostAsync",
+      "summary": "Sends an HTTP `POST` request.\n",
+      "description": "This method sends an HTTP `POST` request. It functions similarly to\n`Class.HttpService:RequestAsync()|RequestAsync()` except that it accepts\nHTTP request parameters as method parameters instead of a single\ndictionary and returns only the body of the HTTP response. Generally, this\nmethod is useful only as a shorthand and\n`Class.HttpService:RequestAsync()|RequestAsync()` should be used in most\ncases.\n\nWhen `true`, the `compress` parameter controls whether a large request\nbody is compressed using **gzip**.\n\nThe `url` parameter also accepts a `Datatype.Secret` value — use\n`Class.HttpService:GetSecret()|GetSecret` combined with\n`Datatype.Secret:AddPrefix()|AddPrefix` and\n`Datatype.Secret:AddSuffix()|AddSuffix`to safely embed secret credentials\n(such as API keys) directly in the URL without exposing their values.\n",
+      "code_samples": [
+        "HttpService-Pastebin"
+      ],
+      "parameters": [
+        {
+          "name": "url",
+          "type": "Variant",
+          "default": null,
+          "summary": "The destination address for the data.\n"
+        },
+        {
+          "name": "data",
+          "type": "string",
+          "default": null,
+          "summary": "The data being sent.\n"
+        },
+        {
+          "name": "content_type",
+          "type": "HttpContentType",
+          "default": "ApplicationJson",
+          "summary": "Modifies the value in the `Content-Type` header sent with the request.\n"
+        },
+        {
+          "name": "compress",
+          "type": "boolean",
+          "default": false,
+          "summary": "Determines whether the data is compressed (**gzipped**) when sent.\n"
+        },
+        {
+          "name": "headers",
+          "type": "Variant",
+          "default": null,
+          "summary": "Used to specify some HTTP request headers.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "string",
+          "summary": "The HTTP response sent back indicating the request result.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Network"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

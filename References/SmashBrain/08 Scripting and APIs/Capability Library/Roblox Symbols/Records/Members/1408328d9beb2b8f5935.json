@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/StudioService/properties/StudioService.ShowWeldDetails",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/StudioService.yaml",
+  "source_sha256": "f7e9a5ad6bd697851650fe11cda310cbfe105b6ad02acec1e2107a618260da2a",
+  "member_sha256": "f0d74a706c51f8714984a91e83224d50e2013637a99120dd740de6cd90facff5",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "StudioService.ShowWeldDetails",
+      "summary": "Reflects whether weld details are drawn in the 3D viewport.\n",
+      "description": "Reflects whether Studio draws weld details in the 3D viewport. When\nenabled, `Class.WeldConstraint|WeldConstraints` between parts are\nvisualized. This property is read-only and defaults to `false`.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "RobloxScriptSecurity",
+        "write": "RobloxScriptSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,29 @@
+{
+  "symbol_id": "datatypes/Vector2/properties/Vector2.Magnitude",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/Vector2.yaml",
+  "source_sha256": "978d6231da7ec1f0a27e61f700d25b29d1d2bda6d21ec133ee200006c95bb00e",
+  "member_sha256": "3c7d4c99cfa5aee4a8e3a872e2427b98646c7efab445c3c44805cfa89c8b525d",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Vector2.Magnitude",
+      "type": "number",
+      "summary": "The length of the `Datatype.Vector2`.\n",
+      "description": "The length (magnitude) of the `Datatype.Vector2`, computed as\n`math.sqrt(X^2 + Y^2)`. This property is read-only.\n\n```lua\nlocal v = Vector2.new(3, 4)\nprint(v.Magnitude)  --> 5\n```\n",
+      "default": null,
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

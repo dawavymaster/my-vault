@@ -1,0 +1,5 @@
+local a = Vector3.new(1, 0, 0)
+local b = Vector3.new(0, 1, 0)
+print(a:Angle(b))                         --> 1.5707963... (pi/2)
+print(a:Angle(b, Vector3.new(0, 0, 1)))   --> 1.5707963... (positive, CCW about +Z)
+print(b:Angle(a, Vector3.new(0, 0, 1)))   --> -1.5707963... (negative, CW about +Z)

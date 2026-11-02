@@ -1,0 +1,66 @@
+{
+  "symbol_id": "classes/InsertService/methods/InsertService:CreateMeshPartAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/InsertService.yaml",
+  "source_sha256": "4ca7ae2837769a8331a1f46bd9139470775fab88705a57c258e9c2fcdb1ded29",
+  "member_sha256": "39d1d5e9b7ad87b8ca1e8d7b4eb3706e094184d2e4ceb0d6b2612c2980e47598",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "InsertService:CreateMeshPartAsync",
+      "summary": "Creates a new `Class.MeshPart` with specified fidelity values.\n",
+      "description": "Creates a new `Class.MeshPart` with specified\n`Class.MeshPart.CollisionFidelity|CollisionFidelity` and\n`Class.MeshPart.RenderFidelity|RenderFidelity`. Because\n`Class.MeshPart.MeshId` is read only, this is the way to create a\n`Class.MeshPart` through scripts without having to clone an existing one.\nIt throws errors if creation fails.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "meshId",
+          "type": "ContentId",
+          "default": null,
+          "summary": "Mesh asset ID.\n"
+        },
+        {
+          "name": "collisionFidelity",
+          "type": "CollisionFidelity",
+          "default": null,
+          "summary": "Set `Class.MeshPart.CollisionFidelity`.\n"
+        },
+        {
+          "name": "renderFidelity",
+          "type": "RenderFidelity",
+          "default": null,
+          "summary": "Set `Class.MeshPart.RenderFidelity`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "MeshPart",
+          "summary": "New `Class.MeshPart` instance.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

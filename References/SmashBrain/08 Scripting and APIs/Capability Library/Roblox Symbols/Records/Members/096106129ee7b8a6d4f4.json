@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Beam/properties/Beam.Attachment1",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Beam.yaml",
+  "source_sha256": "03ce2fcd3a4333a6cc0163551f9cfed3b4a4b51d66721d88c79e3416ce066296",
+  "member_sha256": "3df557ca598a72a34894b332da61ff85adbec23951b91f46366858cafcce099f",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Beam.Attachment1",
+      "summary": "The `Class.Attachment` the beam ends at.\n",
+      "description": "The `Class.Attachment` the beam ends at. This attachment is the fourth and\nfinal control point on the beam's cubic Bézier curve; its orientation,\nalongside the `Class.Beam.CurveSize1|CurveSize1` property, determines the\nposition of the third control point. See\n[Beams](../../../effects/beams.md#curve) for more details.\n\nFor the `Class.Attachment` where the beam originates from, see\n`Class.Beam.Attachment0|Attachment0`.\n",
+      "code_samples": [],
+      "type": "Attachment",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Shape",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

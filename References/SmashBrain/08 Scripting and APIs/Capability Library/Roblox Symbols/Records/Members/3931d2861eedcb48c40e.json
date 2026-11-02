@@ -1,0 +1,62 @@
+{
+  "symbol_id": "classes/TeleportService/methods/TeleportService:PromptExperienceDetailsAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TeleportService.yaml",
+  "source_sha256": "fdacac99effcc96d2b524aa9a7773827b4bdc64caa3255dcfd380d004f44eb97",
+  "member_sha256": "0458d779e12a77afcf9d640cae9a638dd5bcc85af3555c29921b6f2f352c596a",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "TeleportService:PromptExperienceDetailsAsync",
+      "summary": "Prompts a `Class.Player` with information about the specified experience.\nThe player can choose to teleport to the target experience through the\nprompt.\n",
+      "description": "Prompts the specified `Class.Player` with information of the specified\nexperience. The prompt includes the experience name, creator name,\nmaturity rating, etc. The prompt also includes a **Join** button which the\nplayer can use to be teleported to the target experience. If the player is\nineligible to join the target experience, the button will be disabled.\n\nAny teleport failures after the player clicks the **Join** button will\nalso fire `Class.TeleportService.TeleportInitFailed` providing a reason\nfor the failure.\n\n#### Limitations\n\n- For security purposes, teleporting a user from your experience to\n  another experience owned by others fails by default. See\n  [here](../../../projects/teleport.md#enable-cross-experience-teleportation)\n  for steps to enable cross-experience teleportation.\n- This function currently can only be called from the client with\n  `Class.Players.LocalPlayer` as the `player` parameter.\n- The join button will always be disabled during Studio playtesting; to\n  test aspects of your experience using it, you must publish the\n  experience and play it in the Roblox application.\n",
+      "code_samples": [
+        "present-experience-details-page"
+      ],
+      "parameters": [
+        {
+          "name": "player",
+          "type": "Player",
+          "default": null,
+          "summary": "The `Class.Player` to be presented the prompt.\n"
+        },
+        {
+          "name": "universeId",
+          "type": "int64",
+          "default": null,
+          "summary": "`Class.DataModel.UniverseId` of the experience to be presented to the\n`Class.Player`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "PromptExperienceDetailsResult",
+          "summary": "`Enum.PromptExperienceDetailsResult`\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Teleport"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

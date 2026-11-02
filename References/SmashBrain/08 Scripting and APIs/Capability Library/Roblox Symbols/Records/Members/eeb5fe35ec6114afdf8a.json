@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/InputContext/properties/InputContext.Enabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/InputContext.yaml",
+  "source_sha256": "434bcf195efe71e1e53115d865e1eaaa40766258a80683cb5f968b9d70a02306",
+  "member_sha256": "2149e674fa7fa541974a96b56de109095d50bfa42af77d3375db97601079e51d",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "InputContext.Enabled",
+      "summary": "Determines if this `InputContext` is enabled or not.\n",
+      "description": "Determines if this `InputContext` is enabled or not. When `false`, all of\nthe descendant actions of the context do not receive any signals except\nwhen `Enabled` is toggled from `true` to `false`, in which case a final\n\"end\" signal is triggered if a key is pressed or a two-directional input\nis not zero.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

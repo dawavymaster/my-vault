@@ -1,0 +1,52 @@
+{
+  "symbol_id": "classes/PartOperation/methods/PartOperation:SubstituteGeometry",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PartOperation.yaml",
+  "source_sha256": "8a6932b2836cfde97d18c3e4d8229a33f04a7edef377532a72b3e7abeeee0165",
+  "member_sha256": "0ca5180a053d724ca22583dd0be9de8f6ccfc3ad55dc00f1963040c8814f672e",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "PartOperation:SubstituteGeometry",
+      "summary": "Substitutes the geometry of this `Class.PartOperation` with the geometry\nof another `Class.PartOperation`.\n",
+      "description": "Substitutes the geometry of this `Class.PartOperation` with the geometry\nof another `Class.PartOperation`. This makes it easier to utilize the\ngeometry of a solid modeling operation like\n`Class.GeometryService:UnionAsync()|UnionAsync()`,\n`Class.GeometryService:SubtractAsync()|SubtractAsync()`, or\n`Class.GeometryService:IntersectAsync()|IntersectAsync()` but maintain\nproperties, attributes, tags, and children of the main part such as\n`Class.Attachment|Attachments`, `Class.Constraint|Constraints`,\n`Class.ParticleEmitter|ParticleEmitters`, light objects, decals, and more.\nThis approach also circumvents the potential \"flicker\" of completely\nreplacing the original `Class.PartOperation` with another.\n\nNote that if you're calling this method on a `Class.PartOperation` with\nchild `Class.Attachment|Attachments` or `Class.Constraint|Constraints`,\nyou should calculate the affected instances with\n`Class.GeometryService:CalculateConstraintsToPreserve()|CalculateConstraintsToPreserve()`,\nthen drop those whose recommended parent is `nil`.\n",
+      "code_samples": [
+        "PartOperation-SubstituteGeometry"
+      ],
+      "parameters": [
+        {
+          "name": "source",
+          "type": "Instance",
+          "default": null,
+          "summary": "The `Class.PartOperation` whose geometry will substitute the geometry\nof this `Class.PartOperation`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic",
+        "CSG"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "TriangleMeshPart"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

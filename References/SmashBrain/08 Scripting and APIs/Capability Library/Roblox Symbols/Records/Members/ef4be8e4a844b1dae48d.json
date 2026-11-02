@@ -1,0 +1,37 @@
+{
+  "symbol_id": "datatypes/User/constructors/User.fromId",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/User.yaml",
+  "source_sha256": "edd03d4c188641c83ed05430694e65de01de4b32abf1a98d8c7d7fce7969d128",
+  "member_sha256": "f407c69e7491cef6b97082ccabd7a049c1fa4255355edd1747aba7a72f708435",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "constructors",
+  "source_members": [
+    {
+      "name": "User.fromId",
+      "summary": "Creates a `Datatype.User` from a domain user ID within the current\nexperience.\n",
+      "description": "Creates a new `Datatype.User` from the given domain user ID, using the\ncurrent experience as the domain. The ID must be a valid domain user ID\n(above the global user ID range).\n",
+      "parameters": [
+        {
+          "name": "domainUserId",
+          "type": "int64",
+          "default": null,
+          "summary": "The domain-scoped user ID to construct the User from. Must be above\nthe global user ID range.\n"
+        }
+      ],
+      "code_samples": [
+        "User-fromId"
+      ],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,67 @@
+{
+  "symbol_id": "classes/LocalizationTable/methods/LocalizationTable:SetEntryContext",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/LocalizationTable.yaml",
+  "source_sha256": "9741b04e4211ff4f0e66f33bed85a80eb000fb56075efa9312234999c6d3be78",
+  "member_sha256": "f3bbdb27e7078daf8c128ca4ea196126e04beabf433e7ce50bf9ccf5b9cdbe33",
+  "source_ordinals": [
+    11
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "LocalizationTable:SetEntryContext",
+      "summary": "Sets the **Context** field of a LocalizationTable entry to `newContext`,\nusing the specified `key`, `source`, and `context` to narrow down the\nentry that will have this change applied.\n",
+      "description": "Sets the **Context** field of a LocalizationTable entry to `newContext`,\nusing the specified `key`, `source`, and `context` to narrow down the\nentry that will have this change applied.\n\nThe entry is identified by the (`key`, `source`, `context`) triple (see\n`Class.LocalizationTable:RemoveEntry()` for lookup rules). If no matching\nentry exists, a new entry is created with the provided `key`, `source`,\nand `newContext`. The method throws an error if setting the new context\nwould cause the entry to conflict with another existing entry that shares\nthe same key, source, and context combination.\n\nThe **Context** field stores an `Class.Instance:GetFullName()` path that\nthe automatic text replacement system uses for disambiguation when\nmultiple entries share the same **Source** string.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "key",
+          "type": "string",
+          "default": null,
+          "summary": "The unique key of the entry. If non-empty, identifies the entry by\nitself.\n"
+        },
+        {
+          "name": "source",
+          "type": "string",
+          "default": null,
+          "summary": "The source text of the entry. Used with context to identify the entry\nwhen key is empty.\n"
+        },
+        {
+          "name": "context",
+          "type": "string",
+          "default": null,
+          "summary": "The current `Class.Instance:GetFullName()` path of the entry. Used\nwith source to identify the entry when key is empty.\n"
+        },
+        {
+          "name": "newContext",
+          "type": "string",
+          "default": null,
+          "summary": "The new context string to assign to the entry.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

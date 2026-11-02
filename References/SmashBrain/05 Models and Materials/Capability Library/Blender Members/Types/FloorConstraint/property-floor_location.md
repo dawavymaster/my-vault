@@ -1,0 +1,65 @@
+---
+title: "bpy.types.FloorConstraint.floor_location (property)"
+tags: ["blender-api","symbol-reference","imported-metadata"]
+date: "2026-10-17"
+status: "reference-metadata"
+implementation: false
+source_version: "4.4.3"
+source_commit: "802179c51ccc68b776e7a2fad23503b961577013"
+evidence: "imported-rna-metadata-unreviewed"
+license: "GPL-3.0-or-later"
+tested_implementation: false
+member_kind: "property"
+symbol_key: "FloorConstraint:property:floor_location"
+source_snapshot_sha256: "944a576567582c8d9c3d61d8b06ee9057a8aa795f70604a65d1989c9f6c68158"
+source_record_sha256: "0bf2c7a5c4a4edff60864d6f83a7970c61968630c93f448b982948d2aea4390f"
+source_json_path: "types.FloorConstraint.own_properties[2]"
+---
+
+# bpy.types.FloorConstraint.floor\_location (property)
+
+Related: [Own-member index](INDEX.md) · [Existing type reference](../../../../Motion%20Atlas/Blender%20Python%20API%20Reference/Types/FloorConstraint.md) · [Subject](../../Subjects/Animation%20and%20Rigging.md) · [Method and evidence limits](../../METHOD.md) · [License](../../LICENSE-AND-PROVENANCE.md)
+
+Imported Blender 4.4.3 RNA metadata; behavior remains unreviewed. No example, export or runtime operation was executed for this card.
+
+## Source description
+
+> Location of target that object will not pass through
+
+## Property metadata
+
+- `identifier`: `"floor_location"`
+- `name`: `"Floor Location"`
+- `type`: `"ENUM"`
+- `subtype`: `"NONE"`
+- `is_readonly`: `false`
+- `is_required`: `false`
+- `is_never_none`: `false`
+- `is_output`: `false`
+- `is_enum_flag`: `false`
+- `is_animatable`: `true`
+- `unit`: `"NONE"`
+- `srna`: `null`
+- `default`: `"FLOOR_X"`
+- `enum_scope`: `"Static items exposed by RNA; dynamic context-dependent items may be absent."`
+
+Static enum items recorded in this process:
+
+| Identifier | Display name | Description | Value |
+|---|---|---|---|
+| FLOOR\_X | X |  | 0 |
+| FLOOR\_Y | Y |  | 1 |
+| FLOOR\_Z | Z |  | 2 |
+| FLOOR\_NEGATIVE\_X | -X |  | 3 |
+| FLOOR\_NEGATIVE\_Y | -Y |  | 4 |
+| FLOOR\_NEGATIVE\_Z | -Z |  | 5 |
+
+## Provenance
+
+Snapshot `944a576567582c8d9c3d61d8b06ee9057a8aa795f70604a65d1989c9f6c68158`; record `0bf2c7a5c4a4edff60864d6f83a7970c61968630c93f448b982948d2aea4390f`. [Original complete RNA snapshot](../../../../Motion%20Atlas/Blender%20Python%20API%20Reference/Records/rna-snapshot.json); [Source acquisition receipt](../../../../Motion%20Atlas/Blender%20Python%20API%20Reference/Records/source-acquisition.json).
+
+The following match locates the **owning type declaration**, not the exact member implementation:
+
+- [source/blender/makesrna/intern/rna\_constraint.cc:1861](https://github.com/blender/blender/blob/802179c51ccc68b776e7a2fad23503b961577013/source/blender/makesrna/intern/rna_constraint.cc#L1861) · [preserved source](../../../../Motion%20Atlas/Blender%20Python%20API%20Reference/Sources/source/blender/makesrna/intern/rna_constraint.cc)
+
+Attribution: Blender Authors and upstream contributors. This rearrangement is GPL-3.0-or-later; original source-file notices remain intact.

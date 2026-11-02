@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/UIPageLayout/properties/UIPageLayout.ScrollWheelInputEnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UIPageLayout.yaml",
+  "source_sha256": "e56a0c574c6c8519c3a8527ef8de18e5aef0c1224d6ea214ab0f63421f489034",
+  "member_sha256": "e707b96152821af04b38ed9ac30cefe74fc0d6c5db8747d71fccf992da356fb9",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UIPageLayout.ScrollWheelInputEnabled",
+      "summary": "Controls the use of scroll wheel, in case that it is intended for\nsomething else. Defaults to true.\n",
+      "description": "When set to true, mouse scroll wheel input navigates between pages.\nScrolling up moves to the previous page and scrolling down moves to the\nnext page. Set this to false when the scroll wheel is intended for other\ninteractions in the UI. Defaults to `true`.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Input",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "UIGridStyleLayout"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

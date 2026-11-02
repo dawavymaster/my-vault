@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/AnimationController/events/AnimationController.AnimationPlayed",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AnimationController.yaml",
+  "source_sha256": "c62b4fe7b959444463e0a3f01dde8f8b5a734e3d11939b288340550ecd05e31b",
+  "member_sha256": "2d5eec448597ab2e718331b02257938e168919f001c6b8df429fe35d8fa2b83e",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "AnimationController.AnimationPlayed",
+      "summary": "Fires whenever the `Class.AnimationController` begins playing an\nanimation. It returns the `Class.AnimationTrack` playing.\n",
+      "description": "This event fires whenever the `Class.AnimationController` begins playing\nan animation. It returns the `Class.AnimationTrack` playing.\n\nThe `Class.AnimationTrack` can be used to access the animation's playback\nfunctions and events. It will only fire for animations playing on the\nspecific `Class.AnimationController`.\n\nSee `Class.Humanoid.AnimationPlayed` for the `Class.Humanoid` variant of\nthis function.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "animationTrack",
+          "type": "AnimationTrack",
+          "default": null,
+          "summary": "The `Class.AnimationTrack` that was played.\n"
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Animation"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

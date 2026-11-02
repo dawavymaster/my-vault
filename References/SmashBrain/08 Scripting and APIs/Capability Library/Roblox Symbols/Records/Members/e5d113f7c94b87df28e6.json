@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/BillboardGui/properties/BillboardGui.ExtentsOffset",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BillboardGui.yaml",
+  "source_sha256": "290164a76e3434042cf921e23f1f54b7b0a82de4a085dee7734408e363e33d16",
+  "member_sha256": "5ae4c47945be9f8215efd4821b9ded479764f2cea8a8eab7f3f0fe2ffb861ebf",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BillboardGui.ExtentsOffset",
+      "summary": "Determines how the `Class.BillboardGui` is offset from its\n`Class.BillboardGui.Adornee|Adornee`, relative to the `Class.Camera`\norientation, in units half the dimensions of the model's\n`Class.Camera`-aligned bounding box.\n",
+      "description": "This property determines how the `Class.BillboardGui` is offset from its\n`Class.BillboardGui.Adornee|Adornee`, relative to the `Class.Camera`\norientation, in units half the dimensions of the model's\n`Class.Camera`-aligned bounding box.\n\nSee also `Class.BillboardGui.StudsOffset|StudsOffset` which works\nsimilarly but uses stud units, or\n`Class.BillboardGui.ExtentsOffsetWorldSpace|ExtentsOffsetWorldSpace` which\nworks similarly except the offset orientation is relative to the global\naxes.\n",
+      "code_samples": [],
+      "type": "Vector3",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "LayerCollector"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

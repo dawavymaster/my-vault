@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/MarketplaceService/events/MarketplaceService.PromptRobloxSubscriptionPurchaseFinished",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MarketplaceService.yaml",
+  "source_sha256": "c90a421df354f891085850ea4e96c8d489b34276bf221578179efe0bb074b86f",
+  "member_sha256": "ba98ec62e9ed3d3f393114e46cb937fff7a8fdfc35eb2a6373ecbaf10aede97d",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "MarketplaceService.PromptRobloxSubscriptionPurchaseFinished",
+      "summary": "Fires when a purchase prompt for Roblox Plus is closed.\n",
+      "description": "This event fires when a purchase prompt for Roblox Plus closes. For\nexample, when a user receives the purchase prompt and clicks **Cancel**,\nor when they receive a success or error message and click **OK**.\n\nNote that this event firing does **not** guarantee the subscription was\nsuccessfully processed. Listen to `Class.Player.HasRobloxSubscription` via\n`Class.Instance:GetPropertyChangedSignal()` on the server to confirm a\nsubscription change before granting rewards.\n\n#### See Also\n\n- `Class.MarketplaceService.PromptRobloxSubscriptionPurchase|PromptRobloxSubscriptionPurchase`\n  to prompt a user to purchase Roblox Plus.\n- `Class.Player.HasRobloxSubscription`, which can be observed via\n  `Class.Instance:GetPropertyChangedSignal()` to detect when a user's\n  subscription status changes.\n",
+      "code_samples": [
+        "MarketplaceService-PromptRobloxSubscriptionPurchaseFinished"
+      ],
+      "parameters": [
+        {
+          "name": "user",
+          "type": "Player",
+          "default": null,
+          "summary": "The `Class.Player` who received the prompt.\n"
+        },
+        {
+          "name": "didTryPurchasing",
+          "type": "boolean",
+          "default": null,
+          "summary": "Whether the user attempted to purchase Roblox Plus.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "PromptExternalPurchase"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

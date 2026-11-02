@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ParticleEmitter/properties/ParticleEmitter.FlipbookStartRandom",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ParticleEmitter.yaml",
+  "source_sha256": "d4c41ec398774118b8cf309ada64f4bf3b86525b03ec67edc577d205439ffefc",
+  "member_sha256": "06d715ed2711b13a91ae91d761e19199078950d59f4b290e043cc6ddedf57bdd",
+  "source_ordinals": [
+    13
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ParticleEmitter.FlipbookStartRandom",
+      "summary": "Determines whether the animation starts at a random frame chosen per\nparticle instead of always starting at frame zero.\n",
+      "description": "The **FlipbookStartRandom** property determines whether each particle\nbegins at a random frame of the animation instead of always starting at\nthe first frame. One use case is to enable this property and also set\n`Class.ParticleEmitter.FlipbookFramerate|FlipbookFramerate` to zero,\ncausing each emitted particle to be a static frame chosen randomly from\nthe flipbook texture.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Flipbook",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

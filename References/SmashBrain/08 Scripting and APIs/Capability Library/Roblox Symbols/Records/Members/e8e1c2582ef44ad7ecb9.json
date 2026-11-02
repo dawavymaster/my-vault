@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/ScrollingFrame/properties/ScrollingFrame.AbsoluteWindowSize",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ScrollingFrame.yaml",
+  "source_sha256": "e08dcfb8d9de984ff41e7dca14e4972958cc9a3d48c04b3c3c8b75774b674e1a",
+  "member_sha256": "c0ab072a42b4ca61f8141c467b169c026bb7128ac7e16223d4361c3ab72f13b0",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ScrollingFrame.AbsoluteWindowSize",
+      "summary": "The size of the frame, in offsets, without the scroll bars.\n",
+      "description": "The size of the frame, in offsets, without the scroll bars. This read-only\nproperty represents the visible content area of the `ScrollingFrame`: the\nframe's `Class.GuiBase2d.AbsoluteSize|AbsoluteSize` minus the space\noccupied by any currently visible scroll bar gutters\n(`Class.ScrollingFrame.ScrollBarThickness|ScrollBarThickness`). If no\nscroll bars are visible, this equals the frame's absolute size.\n",
+      "code_samples": [],
+      "type": "Vector2",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "Unsafe",
+      "category": "Scrolling",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

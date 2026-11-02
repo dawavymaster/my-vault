@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/ProximityPromptService/properties/ProximityPromptService.Enabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ProximityPromptService.yaml",
+  "source_sha256": "43eb99b9d0786a44c80c150af58b95480aab3dc6eb8d8fd8993065177528cfb0",
+  "member_sha256": "f5fc57d09735d764af996690a0079fede54e6cf31bda2568ed059ffbcdcc237b",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ProximityPromptService.Enabled",
+      "summary": "Whether `Class.ProximityPrompt|ProximityPrompts` are enabled, and\ntherefore shown, in-experience.\n",
+      "description": "This property determines whether `Class.ProximityPrompt|ProximityPrompts`\nare enabled, and therefore shown, in-experience. When false, no prompts\nwill be shown.\n\nFor example, in a round-based system, you can disable prompts at certain\npoints in the experience to disable proximity-based interactions:\n",
+      "code_samples": [
+        "ProximityPromptService-Enabled"
+      ],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "Service",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

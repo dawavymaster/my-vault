@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/MaterialService/properties/MaterialService.CobblestoneName",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MaterialService.yaml",
+  "source_sha256": "d289690641bfa5b4bd06985f2dd3a8b9ef533bd45973b09c8b332698a43db9fe",
+  "member_sha256": "64ae9228995ee2742d6013cc4630d8e39937e0f0ad34d8c38ed60fb45960f7a6",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "MaterialService.CobblestoneName",
+      "summary": "Specify `Class.MaterialVariant` name to override built-in Cobblestone.\n",
+      "description": "Specify `Class.MaterialVariant` name to override built-in Cobblestone. The\nSpecified MaterialVariant must have `Class.MaterialVariant.BaseMaterial`\nset to Cobblestone. This property is not scriptable; use\n`Class.MaterialService:GetBaseMaterialOverride()` and\n`Class.MaterialService:SetBaseMaterialOverride()` to access it from\nscripts.\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [
+        "NotScriptable"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "RobloxEngineSecurity",
+        "write": "RobloxEngineSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Material Overrides",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Material"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

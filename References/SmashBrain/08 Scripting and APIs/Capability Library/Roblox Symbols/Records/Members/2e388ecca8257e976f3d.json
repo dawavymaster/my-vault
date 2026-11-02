@@ -1,0 +1,63 @@
+{
+  "symbol_id": "classes/LocalizationTable/methods/LocalizationTable:SetEntry",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/LocalizationTable.yaml",
+  "source_sha256": "9741b04e4211ff4f0e66f33bed85a80eb000fb56075efa9312234999c6d3be78",
+  "member_sha256": "590f4d6f3679ace418036bfd24a765001b2dbd9c4e3974308eb9a4d3c2a89616",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "LocalizationTable:SetEntry",
+      "summary": "Sets the translation `text` for the `targetLocaleId` locale on the entry\nidentified by `key`, creating the entry if it doesn't exist.\n",
+      "description": "Deprecated. Prefer `Class.LocalizationTable:SetEntryValue()` for matching\nan entry by key, source, and context, or\n`Class.LocalizationTable:SetEntries()` to set many entries at once. Sets\nthe translation `text` for the locale `targetLocaleId` on the\n`Class.LocalizationTable` entry identified by `key`, creating a new entry\nwith an empty source and context if no entry with that key exists. When\n`targetLocaleId` matches the table's\n`Class.LocalizationTable.SourceLocaleId`, the entry's **Source** field is\nalso set to `text`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "key",
+          "type": "string",
+          "default": null,
+          "summary": "The unique key identifying the entry. If no entry with this key\nexists, a new entry is created.\n"
+        },
+        {
+          "name": "targetLocaleId",
+          "type": "string",
+          "default": null,
+          "summary": "The Roblox locale identifier (for example, \"en-us\" or \"fr-fr\") for the\ntranslation to set.\n"
+        },
+        {
+          "name": "text",
+          "type": "string",
+          "default": null,
+          "summary": "The translation text to store for the specified locale.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This item has been superseded by `Class.LocalizationTable:SetEntries()`\nwhich should be used in all new work.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

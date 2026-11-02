@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/StudioTestService/methods/StudioTestService:EndTest",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/StudioTestService.yaml",
+  "source_sha256": "f9ab56113a4e1bb820891a5d9740ba8635f7a15e4d4cb0b2ef575e70962a911e",
+  "member_sha256": "def85cd6efc3956e5b78a5c1e353e1d69da2efaa4a7bf00b5b029737c735b429",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "StudioTestService:EndTest",
+      "summary": "Ends the current Studio test session from the server DataModel.\n",
+      "description": "Ends the current Studio test session if called from the server\n`Class.DataModel`, even if the test was not started by this service.\n\nIf the test was started by\n`Class.StudioTestService:ExecutePlayModeAsync()` or\n`Class.StudioTestService:ExecuteRunModeAsync()`, the value passed here is\nreturned by that method.\n\nThis method returns immediately and ends the test session asynchronously.\nIt errors if called from any `Class.DataModel` other than that of the\nserver during a running Studio test session.\n",
+      "code_samples": [
+        "StudioTestService-EndTest"
+      ],
+      "parameters": [
+        {
+          "name": "value",
+          "type": "Variant",
+          "default": null,
+          "summary": "Value returned to the calling\n`Class.StudioTestService:ExecutePlayModeAsync()` or\n`Class.StudioTestService:ExecuteRunModeAsync()` method.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

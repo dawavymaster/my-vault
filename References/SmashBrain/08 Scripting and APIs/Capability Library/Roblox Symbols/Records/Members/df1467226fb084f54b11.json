@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/StudioDeviceSimulatorService/methods/StudioDeviceSimulatorService:GetScalingModeAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/StudioDeviceSimulatorService.yaml",
+  "source_sha256": "929498b441e6b3ee3d51b1a41021f9cf7750c619b8b945e4061a3c74eb550f29",
+  "member_sha256": "3ed2c187a946ca54cf7d760af329195dfdd05b60e38b94e62fda18a137c466ba",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "StudioDeviceSimulatorService:GetScalingModeAsync",
+      "summary": "Returns how the simulated resolution currently maps to the Studio\nviewport.\n",
+      "description": "Returns the current `Enum.DeviceSimulatorScalingMode` for how the\nsimulated resolution maps to the Studio viewport. See\n`Class.StudioDeviceSimulatorService:SetScalingModeAsync()|SetScalingModeAsync()`\nfor the available modes.\n\nRequires an active device; errors when `GetDeviceAsync()` returns\n`\"default\"`.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "DeviceSimulatorScalingMode",
+          "summary": "The current `Enum.DeviceSimulatorScalingMode`.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/Humanoid/properties/Humanoid.FloorMaterial",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "ca61d80d2cf3febca8f87d57762bbc96c98a70d28cac189158c877bfff40cd7c",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Humanoid.FloorMaterial",
+      "summary": "Describes the `Enum.Material` that the `Class.Humanoid` is currently\nstanding on. If the `Class.Humanoid` isn't standing on anything, the value\nof this property will be _Air_.\n",
+      "description": "This is a read-only property that describes the `Enum.Material` the\n`Class.Humanoid` is currently standing on. It works with both regular\n`Class.BasePart|Parts` and `Class.Terrain` voxels.\n\nThe code sample below demonstrates how to listen to when this property\nchanges using `Class.Object:GetPropertyChangedSignal()`. When the material\nthe humanoid is standing on changes, it will print a message indicating\nthe new material being stood on.\n\n```lua\nlocal Humanoid = route.to.humanoid\n\nHumanoid:GetPropertyChangedSignal(\"FloorMaterial\"):Connect(function()\n\tprint(\"New value for FloorMaterial: \" .. tostring(Humanoid.FloorMaterial))\nend)\n```\n\n#### Caveats\n\n- When the `Class.Humanoid` is not standing on a floor, the value of this\n  property will be set to _Air_.\n  - This occurs because Enum properties cannot have an empty value.\n  - This can cause some confusion if a part has its material is set to\n    Air, though in practice, parts are not supposed to use that material\n    in the first place.\n- The character model of the `Class.Humanoid` must be able to collide with\n  the floor, or else it will not be detected.\n  - You cannot test if the `Class.Humanoid` is swimming with this\n    property. You should instead use its `Class.Humanoid:GetState()`\n    function.\n",
+      "code_samples": [],
+      "type": "Material",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Control",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "AvatarBehavior"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/Instance/properties/Instance.PredictionMode",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Instance.yaml",
+  "source_sha256": "c33d7492848cbfc84df6e94edae30c3dbe128ed8a3303fffb33cf6a05b22731e",
+  "member_sha256": "c12e637c509ce0cfd8b9ed839af26a7095b5fb14a186d65197504d5949362347",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Instance.PredictionMode",
+      "summary": "Reflects the client-side prediction mode applied to the instance under\nserver-authoritative physics.\n",
+      "description": "This property reflects the `Enum.PredictionMode` currently applied to the\ninstance, which determines whether the instance's state is predicted on\nthe client ahead of the authoritative server state under\nserver-authoritative physics. It defaults to\n`Enum.PredictionMode|Automatic`.\n\nThis property is read-only and cannot be assigned directly from a script;\nthe prediction mode is set through `Class.RunService:SetPredictionMode()`.\nThe property is shown in Studio's Properties window only when the\nexperience uses server-authoritative physics.\n\n- `Enum.PredictionMode|Automatic` (default) — the engine automatically\n  decides whether to predict the instance. Currently, only\n  `Class.BasePart|BaseParts` near the local player character's\n  `Class.Humanoid` are predicted, within a dynamic radius that grows and\n  shrinks based on the device's capacity to handle the simulation load.\n- `Enum.PredictionMode|On` — the instance is always predicted. If it is a\n  `Class.BasePart`, its physics properties are predicted ahead of the\n  replicated authoritative server state, and mismatches in the instance's\n  attributes between the client and server cause a rollback and\n  resimulation.\n- `Enum.PredictionMode|Off` — the instance is not predicted, and regular\n  network ownership semantics apply.\n",
+      "code_samples": [],
+      "type": "PredictionMode",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated",
+        "NotScriptable"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "scope": "original offline synthetic algebra and protocol models; no engine/network/device benchmark",
+  "script_sha256": "f92dfbf4635a5e6443bc180721e759a5d9f30abaa7e8beca345278b5f5de218d",
+  "cosmetic_statuses": [
+    "accepted",
+    "stale-sequence",
+    "expired",
+    "accepted"
+  ],
+  "final_cosmetic_value": 90.0,
+  "cost_admission": [
+    true,
+    true,
+    false,
+    false,
+    true
+  ],
+  "stationary_target_sweep": {
+    "kind": "swept-contact",
+    "t": 0.4
+  },
+  "moving_target_sweep": {
+    "kind": "swept-contact",
+    "t": 0.45
+  },
+  "initial_overlap": {
+    "kind": "initial-overlap-or-touch",
+    "t": 0.0
+  },
+  "negative_control_endpoint_only_detects_crossing": false,
+  "impulse": {
+    "delta_velocity": [
+      0.0,
+      5.0,
+      0.0
+    ],
+    "delta_angular_momentum": [
+      0.0,
+      0.0,
+      10.0
+    ]
+  },
+  "candidate_cap_control": {
+    "declared_candidate_count": 5,
+    "early_cap_four": [],
+    "filter_then_select": [
+      "legal-target"
+    ],
+    "scope": "fixed explicit candidate order; not Roblox query behavior"
+  },
+  "step_ledger": {
+    "callback_steps": [
+      2,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      1
+    ],
+    "received": 0.275,
+    "processed": 0.27,
+    "discarded": 0.0049999999999999715,
+    "balance_error": 3.2959746043559335e-17
+  },
+  "limits": [
+    "No Roblox API operation, packet serializer, clock sync, collision solver, live game, or GPU/device performance measurement.",
+    "Unit cases exercise bounded model assumptions, not production conformance."
+  ]
+}

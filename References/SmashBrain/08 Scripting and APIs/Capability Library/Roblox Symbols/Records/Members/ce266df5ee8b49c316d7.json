@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/Model/properties/Model.ModelStreamingMode",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Model.yaml",
+  "source_sha256": "6ea8ce0636606aae5a5e8f11f0f746d5d2f9e5fce3c932fce63469f8ce601dee",
+  "member_sha256": "5413d7a7981a3bd59a76e2a52d9b3a150c05a0b8e72d36b4a50b6ca2d89fbf8a",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Model.ModelStreamingMode",
+      "summary": "Controls the model streaming behavior on `Class.Model|Models` when\ninstance streaming is enabled.\n",
+      "description": "Controls how `Class.Model|Models` are streamed in and out when instance\n[streaming](../../../workspace/streaming/index.md) is enabled. Behavior\ndepends on the selected enum. Has no effect when streaming is not enabled.\n\nThis property should only be changed in Studio via the\n[Properties](../../../studio/properties.md) window when streaming is\nenabled, or in `Class.Script|Scripts`, but never in\n`Class.LocalScript|LocalScripts` (doing so can result in undefined\nbehavior).\n",
+      "code_samples": [],
+      "type": "ModelStreamingMode",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

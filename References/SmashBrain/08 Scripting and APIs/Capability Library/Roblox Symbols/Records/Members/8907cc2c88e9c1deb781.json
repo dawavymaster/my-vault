@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/BodyForce/properties/BodyForce.Force",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BodyForce.yaml",
+  "source_sha256": "3f41dbcdb2549e528d61a6c1208f46ae9702257a77dc165a5218327d043e8f12",
+  "member_sha256": "8fcb89ec1fead493726d86fdc0bd2eabaa510c3996e79edcd66c2ba9f2afd2de",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BodyForce.Force",
+      "summary": "Determines the force exerted on each axis.\n",
+      "description": "This property determines the magnitude of force exerted on each axis,\nrelative to the world.\n",
+      "code_samples": [],
+      "type": "Vector3",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Goals",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "Deprecated"
+    ],
+    "deprecation_message": "This object is deprecated and should not be used for new work. Use\n`Class.VectorForce` instead, and see the\n[legacy conversion notes](../../../physics/mover-constraints.md#legacy-mover-conversion).\n",
+    "inherits": [
+      "BodyMover"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

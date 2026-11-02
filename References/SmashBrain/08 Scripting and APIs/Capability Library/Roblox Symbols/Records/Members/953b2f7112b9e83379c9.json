@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/ScriptContext/methods/ScriptContext:SetTimeout",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ScriptContext.yaml",
+  "source_sha256": "782d4dfaaf89b7ae2eba67e4d020456fe0f26a96701ae6edb8c8614ad6ecb9a9",
+  "member_sha256": "88bb02e1b2177c5f9a554e9fdf2e07d04d47e5b7f8bbbdc16c58494ec146c2c7",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ScriptContext:SetTimeout",
+      "summary": "Limits how long a script is allowed to run without yielding.\n",
+      "description": "Sets the watchdog time limit that the engine applies to running scripts.\nThe value becomes the per-resumption execution budget: if a thread runs\nfor longer than `seconds` since it was last resumed without yielding, the\nwatchdog aborts it with the runtime error\n`Script timeout: exhausted allowed execution time`.\n\nThe timeout defaults to `0`, which disables the watchdog so that scripts\nmay run without any time limit. Call this method with a positive value to\nenable enforcement, or pass `0` to turn it back off.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "seconds",
+          "type": "double",
+          "default": null,
+          "summary": "The maximum time, in seconds, that a script may run between yields\nbefore the watchdog interrupts it. A value of `0` disables the\ntimeout.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

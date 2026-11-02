@@ -1,0 +1,52 @@
+{
+  "symbol_id": "classes/AnimationTrack/properties/AnimationTrack.WeightCurrent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AnimationTrack.yaml",
+  "source_sha256": "ec10cd0f8e13fc44e65dc673b504744493f8047b4c422f833f143931f7e5e899",
+  "member_sha256": "44327bae5c7a16aaa0054514daec1712c2bde3aa8308831a77d1d52c96c4162f",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AnimationTrack.WeightCurrent",
+      "summary": "Read-only property that gives the current weight of the\n`Class.AnimationTrack`.\n",
+      "description": "When weight is set in an `Class.AnimationTrack` it does not change\ninstantaneously but moves from `Class.AnimationTrack.WeightCurrent` to\n`Class.AnimationTrack.WeightTarget`. The time it takes to do this is\ndetermined by the `fadeTime` parameter given when the animation is played,\nor the weight is adjusted.\n\n`Class.AnimationTrack.WeightCurrent` can be checked against\n`Class.AnimationTrack.WeightTarget` to see if the desired weight has been\nreached. Note that these values should not be checked for equality with\nthe `==` operator, as both of these values are floats. To see if\n`Class.AnimationTrack.WeightCurrent` has reached the target weight, it is\nrecommended to see if the distance between those values is sufficiently\nsmall.\n",
+      "code_samples": [
+        "AnimationWeight"
+      ],
+      "type": "float",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Animation"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

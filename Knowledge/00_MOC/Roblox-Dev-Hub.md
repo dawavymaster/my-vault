@@ -31,6 +31,10 @@ tags:
 - [[Luau-Architecture-MOC]]: Driftwrights code: standards → modules → tests
 - [[Blender-Roblox-Pipeline-MOC]]: Blender → Roblox asset pipeline and budgets
 
+### Imported Libraries
+- [[References/LihFolk/00 Start Here|LihFolk]]: Roblox guides (1,333 notes)
+- [[References/SmashBrain/00 START HERE|SmashBrain]]: cutscenes, R6 animation, VFX, models, scripting (45k notes)
+
 ## Suggested Paths
 - **New to the stack:** [[External Tooling - Rojo Wally Selene StyLua|Rojo]] → [[Strict Type Checking|Strict Mode]] → [[Services-and-GetService]] → [[Replication Rules|Replication Model]] → [[RemoteEvents RemoteFunctions and Unreliable Remotes|RemoteEvents and RemoteFunctions]].
 - **Shipping secure gameplay:** [[Server Authority and Validation|Server Authoritative Validation]] → [[Rate Limiting and Abuse Prevention|Rate Limiting]] → [[Exploits and Anti-Cheat|Anti Cheat Patterns]] → [[Session Locking and Profile Libraries|Session Locking]].

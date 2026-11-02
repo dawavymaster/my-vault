@@ -1,0 +1,367 @@
+{
+  "title": "Phase-preserving sampling and clock mismatch experiment",
+  "laneStartedUtc": "2026-10-16T09:30:20Z",
+  "packagedUtc": "2026-10-16T09:42:10.970313+00:00",
+  "scope": "Original offline capture-schedule comparison. Prior renderer reused unchanged; no new source-video download. No Roblox execution.",
+  "sourceRendererSha256": "5c8a71644dc4157fda53aad6c350f467b63fef57e463168e1e8804492dad8963",
+  "software": {
+    "Python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "NumPy": "2.5.3",
+    "Pillow": "12.3.0"
+  },
+  "sourceParameters": {
+    "index": 7,
+    "uniformSourceSeconds": 0.525,
+    "phaseSourceSeconds": 0.46475,
+    "fixedEqualDwellSeconds": 0.075
+  },
+  "visualReview": {
+    "method": "Author and root directly inspected capture-comparison and playback-clock-comparison; still study, not continuous playback.",
+    "observations": [
+      "Phase cell retains a brighter and apparently more extensive gold star; star geometry is unchanged.",
+      "Equal-dwell phase playback shows plain arrival at the analytic peak time, then introduces the stronger star later.",
+      "Source-timed hold retains a nearly unchanged strong star across later sampled times.",
+      "Light-background gold and orange remain weak.",
+      "Changing a full-frame capture time also changes primary fade and aftermath ages."
+    ],
+    "decision": "Preserve both exports and timing failures; do not mix in a second geometry, color or moving-streak experiment."
+  },
+  "testGroups": {
+    "authoring": {
+      "passed": 16,
+      "total": 16
+    },
+    "independentSavedExport": {
+      "passed": 12,
+      "total": 12
+    },
+    "sensitivityChecks": {
+      "passed": 3,
+      "total": 3
+    }
+  },
+  "artifactCounts": {
+    "nativeRGBAFiles": 32,
+    "pairedImagesUnchanged": 15,
+    "atlases": 2,
+    "diagnosticSheets": 2,
+    "sourceVideosDownloaded": 0,
+    "numericSweepOffsetsPerCellCount": 1001,
+    "numericSweepCellCounts": [
+      8,
+      16,
+      32,
+      64
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://create.roblox.com/docs/effects/particle-emitters.md",
+      "saved": "Sources/particle-emitters.txt",
+      "retrievedUtc": "2026-10-16T09:38:06.804912+00:00",
+      "bytes": 26655,
+      "sha256": "96402d401599d5771b507144edc4fa35d304c1040a3cb10ddc3014be53f2b53e",
+      "scope": "Read relevant flipbook layout, timing, blending, lifetime and spacing sections, not all API entries."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/ParticleEmitter.yaml",
+      "saved": "Sources/ParticleEmitter.yaml.txt",
+      "retrievedUtc": "2026-10-16T09:38:07.025548+00:00",
+      "bytes": 40817,
+      "sha256": "d4c41ec398774118b8cf309ada64f4bf3b86525b03ec67edc577d205439ffefc",
+      "scope": "Read relevant flipbook layout, timing, blending, lifetime and spacing sections, not all API entries."
+    }
+  ],
+  "notes": [
+    {
+      "path": "03 VFX/Cinematic Atlas/Phase-preserving VFX lab/A retained contact peak can still arrive late.md",
+      "bodyWords": 497,
+      "sha256": "29d64f10fff3af8bddbc05e508fbb5ddd6d6b62e51cc7bfd9ceb3f0d25558102"
+    },
+    {
+      "path": "03 VFX/Cinematic Atlas/Phase-preserving VFX lab/Capture timestamps and playback clocks are different contracts.md",
+      "bodyWords": 502,
+      "sha256": "0b35b14bba982f473c689525e9ed2ea7c3393c7080cac81e6b706505a5098113"
+    },
+    {
+      "path": "03 VFX/Cinematic Atlas/Phase-preserving VFX lab/Crossfading samples cannot recover an omitted envelope peak.md",
+      "bodyWords": 509,
+      "sha256": "2251e57efc0a2cdd658090275a9ac4257c24af2cf5bc8068cf72b88e6d4b6a88"
+    },
+    {
+      "path": "03 VFX/Cinematic Atlas/Phase-preserving VFX lab/Test temporal sample density before increasing texture resolution.md",
+      "bodyWords": 497,
+      "sha256": "e96d5add4e276aa3684cbed29b5bd8608dc608fab183a4c9b09b3ba07e848fc6"
+    },
+    {
+      "path": "03 VFX/Cinematic Atlas/Phase-preserving VFX lab/Export validation must travel with the capture schedule.md",
+      "bodyWords": 497,
+      "sha256": "c8def542c07a43337ca412cc45564c2a2d07263538a7e2030455409e48a17ccf"
+    },
+    {
+      "path": "03 VFX/Cinematic Atlas/Phase-preserving VFX lab/An AI sampler must report timing failures separately from image gains.md",
+      "bodyWords": 516,
+      "sha256": "aedea50092b37b2bda202765c28b0a665efb2026fc0e4ec404cedd0be9d91989"
+    }
+  ],
+  "originalBodyWords": 3018,
+  "artifactFiles": [
+    {
+      "path": "atlas-phase.png",
+      "bytes": 15981,
+      "sha256": "d907e448e3533301002ce436106cf16a560b816616661c63866e88cccb5cc1d2"
+    },
+    {
+      "path": "atlas-uniform.png",
+      "bytes": 16250,
+      "sha256": "c63e8138871e4f17a3e12fefedc6af033588056e77cdb658fe09a3efc141cf09"
+    },
+    {
+      "path": "capture-comparison.png",
+      "bytes": 48618,
+      "sha256": "337733e21ede9353e9732f009a0390cdf768754c582dd5f4cdedfc6d8a4c4577"
+    },
+    {
+      "path": "directional_renderer.py",
+      "bytes": 11537,
+      "sha256": "5c8a71644dc4157fda53aad6c350f467b63fef57e463168e1e8804492dad8963"
+    },
+    {
+      "path": "experiment.json",
+      "bytes": 19489,
+      "sha256": "29bd0cde28bb113eb11b8c56a0a95507d0ac6f312fcc83503a15af9bceded3cf"
+    },
+    {
+      "path": "independent-audit.json",
+      "bytes": 1919,
+      "sha256": "1325097907116bae7d2089ec181add2b5508a428c10ad470959d9615d85c8cc2"
+    },
+    {
+      "path": "independent_audit.py",
+      "bytes": 3646,
+      "sha256": "5f1ff6181dd133c3d99b7a236470838e9878070dfb2b12122971df0e91286dc8"
+    },
+    {
+      "path": "phase/000.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "phase/001.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "phase/002.png",
+      "bytes": 1632,
+      "sha256": "d7d2e460ab7009fa67b3468ab8500ea52d68ccea8cdf163bc08949b597081631"
+    },
+    {
+      "path": "phase/003.png",
+      "bytes": 2057,
+      "sha256": "ffdf13a36e1d20a84eb75fc0dda6845f6b62f658b10d04e77ba00c4e5c5f1234"
+    },
+    {
+      "path": "phase/004.png",
+      "bytes": 1755,
+      "sha256": "610248ac984ae5d4476ceb72772f54428c2071d2d07a82713bbb7d947dddd0c8"
+    },
+    {
+      "path": "phase/005.png",
+      "bytes": 1368,
+      "sha256": "e50a844aeb4c7a31f9678ef5ba9f7982e4f03728b982dc4611b4047824654a19"
+    },
+    {
+      "path": "phase/006.png",
+      "bytes": 1479,
+      "sha256": "2ea432eab9c4d4b75ca9b68bcbd9dd5bedabc6213c014f5e4b5738f97a5e593b"
+    },
+    {
+      "path": "phase/007.png",
+      "bytes": 2312,
+      "sha256": "39be474fe1347476ab0c5d97c8645e90178d82dd33a4677a19efb129be2b06c6"
+    },
+    {
+      "path": "phase/008.png",
+      "bytes": 2371,
+      "sha256": "1af9804c7ec5f2043a1dfd63e1d210c9ca7ee4e7aa857530a6d3c2fffecb719e"
+    },
+    {
+      "path": "phase/009.png",
+      "bytes": 851,
+      "sha256": "c0c9a1efa6eb015ecc02e67b695bbed6e691241cd85847dea0febdad4981d1e0"
+    },
+    {
+      "path": "phase/010.png",
+      "bytes": 824,
+      "sha256": "280a2fe4c242aa4fdd406c03a4e68208ddbad575967f3bd69cc903ac76628e3b"
+    },
+    {
+      "path": "phase/011.png",
+      "bytes": 431,
+      "sha256": "d56d0c57a98c64cd4cff1411395fc1b48da5a64f7e4e3422da9c369f004dde3c"
+    },
+    {
+      "path": "phase/012.png",
+      "bytes": 387,
+      "sha256": "5d2aee899b26cbee0e5a348b5e24ba05cfbdf0af09dd33c2891ca2b884b7342e"
+    },
+    {
+      "path": "phase/013.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "phase/014.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "phase/015.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "phase_lab.py",
+      "bytes": 7799,
+      "sha256": "f80b655087076705eb08ab86b973c08f8c225cf5b1fa71cf6ee5edd16de9a62a"
+    },
+    {
+      "path": "playback-clock-comparison.png",
+      "bytes": 50557,
+      "sha256": "315affac5e1eade3287d8b1f4f83c59d0b8a97d38129878ff73f392918b5c374"
+    },
+    {
+      "path": "README.txt",
+      "bytes": 1599,
+      "sha256": "b12f62ee5ec34a82e3d04b14eab0a787117a96cb5f6a5b88cd7e02bfa2aa32ea"
+    },
+    {
+      "path": "sampling-sensitivity.json",
+      "bytes": 2522,
+      "sha256": "f1a1f2da02e4c054c4978470bc8e3d252213afe2985dff348ce616221280448c"
+    },
+    {
+      "path": "sampling_sensitivity.py",
+      "bytes": 1743,
+      "sha256": "df24ee9ace5cfb14b754e601e3fb316bae672899fb4f4e6bc0dd410332466e86"
+    },
+    {
+      "path": "schedule-phase.json",
+      "bytes": 448,
+      "sha256": "234282c6e3c9d4551825b0709ba8feba589d12c6d6878f08651586bcdcc9f109"
+    },
+    {
+      "path": "schedule-uniform.json",
+      "bytes": 448,
+      "sha256": "cc42a83eee3c90eb8cb4c6c721c6f94097a78286a22927ea3972d28f8fa8def6"
+    },
+    {
+      "path": "shared-spec.json",
+      "bytes": 1991,
+      "sha256": "8b85cee3e41f527111f431e37775aeb4182be49c5dc66188397f749fbb313c27"
+    },
+    {
+      "path": "Sources/particle-emitters.txt",
+      "bytes": 26655,
+      "sha256": "96402d401599d5771b507144edc4fa35d304c1040a3cb10ddc3014be53f2b53e"
+    },
+    {
+      "path": "Sources/ParticleEmitter.yaml.txt",
+      "bytes": 40817,
+      "sha256": "d4c41ec398774118b8cf309ada64f4bf3b86525b03ec67edc577d205439ffefc"
+    },
+    {
+      "path": "sources.json",
+      "bytes": 887,
+      "sha256": "5b4fc1ad723e5acbe80f6ec015f83985d5f90ebedf5140c932f943d287ca6e92"
+    },
+    {
+      "path": "uniform/000.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "uniform/001.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "uniform/002.png",
+      "bytes": 1632,
+      "sha256": "d7d2e460ab7009fa67b3468ab8500ea52d68ccea8cdf163bc08949b597081631"
+    },
+    {
+      "path": "uniform/003.png",
+      "bytes": 2057,
+      "sha256": "ffdf13a36e1d20a84eb75fc0dda6845f6b62f658b10d04e77ba00c4e5c5f1234"
+    },
+    {
+      "path": "uniform/004.png",
+      "bytes": 1755,
+      "sha256": "610248ac984ae5d4476ceb72772f54428c2071d2d07a82713bbb7d947dddd0c8"
+    },
+    {
+      "path": "uniform/005.png",
+      "bytes": 1368,
+      "sha256": "e50a844aeb4c7a31f9678ef5ba9f7982e4f03728b982dc4611b4047824654a19"
+    },
+    {
+      "path": "uniform/006.png",
+      "bytes": 1479,
+      "sha256": "2ea432eab9c4d4b75ca9b68bcbd9dd5bedabc6213c014f5e4b5738f97a5e593b"
+    },
+    {
+      "path": "uniform/007.png",
+      "bytes": 2357,
+      "sha256": "0b9e765fdd1afd8b74b71433ec545797855ff107777860d5d1c44d7fe1e35093"
+    },
+    {
+      "path": "uniform/008.png",
+      "bytes": 2371,
+      "sha256": "1af9804c7ec5f2043a1dfd63e1d210c9ca7ee4e7aa857530a6d3c2fffecb719e"
+    },
+    {
+      "path": "uniform/009.png",
+      "bytes": 851,
+      "sha256": "c0c9a1efa6eb015ecc02e67b695bbed6e691241cd85847dea0febdad4981d1e0"
+    },
+    {
+      "path": "uniform/010.png",
+      "bytes": 824,
+      "sha256": "280a2fe4c242aa4fdd406c03a4e68208ddbad575967f3bd69cc903ac76628e3b"
+    },
+    {
+      "path": "uniform/011.png",
+      "bytes": 431,
+      "sha256": "d56d0c57a98c64cd4cff1411395fc1b48da5a64f7e4e3422da9c369f004dde3c"
+    },
+    {
+      "path": "uniform/012.png",
+      "bytes": 387,
+      "sha256": "5d2aee899b26cbee0e5a348b5e24ba05cfbdf0af09dd33c2891ca2b884b7342e"
+    },
+    {
+      "path": "uniform/013.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "uniform/014.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "uniform/015.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    }
+  ],
+  "limits": [
+    "No engine playback, shader, GPU, memory, network, hit detection or perceptual test.",
+    "High-envelope threshold is a diagnostic choice, not a salience standard.",
+    "Peak was found on a finite 10us search grid, not a symbolic continuous maximum.",
+    "Same-machine fresh-process reproducibility does not establish cross-platform bit identity.",
+    "Image improvement does not resolve display-clock delay or held-duration distortion."
+  ]
+}

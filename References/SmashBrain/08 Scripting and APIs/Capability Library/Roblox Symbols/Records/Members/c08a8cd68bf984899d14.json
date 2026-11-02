@@ -1,0 +1,52 @@
+{
+  "symbol_id": "libraries/utf8/functions/utf8.codepoint",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/libraries/utf8.yaml",
+  "source_sha256": "11a244eabe27029423bc757e8e32ddb8e9e52d62181bc9abb914745a6f0a7ecd",
+  "member_sha256": "2a696f1d7d58f5af307928c933dbe7f81ef02f0086bdcfb28d7638b53841dc32",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "utf8.codepoint",
+      "summary": "Returns the codepoints (as integers) from all codepoints in a given\nstring.\n",
+      "description": "Returns the codepoints (as integers) from all codepoints in the provided\nstring (str) that start between byte positions `i` and `j` (both\nincluded). The default for `i` is `1` and for `j` is `i`. It raises an\nerror if it meets any invalid byte sequence.\n",
+      "parameters": [
+        {
+          "name": "str",
+          "type": "string",
+          "default": null,
+          "summary": "The UTF-8 encoded string to extract codepoints from.\n"
+        },
+        {
+          "name": "i",
+          "type": "int",
+          "default": 1,
+          "summary": "The index of the codepoint that should be fetched from this string.\n"
+        },
+        {
+          "name": "j",
+          "type": "int",
+          "default": "i",
+          "summary": "The index of the last codepoint between `i` and `j` that will be\nreturned. If excluded, this will default to the value of `i`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Tuple<int>",
+          "summary": "The codepoints as integers for all characters that start between byte\npositions `i` and `j`.\n"
+        }
+      ],
+      "tags": [],
+      "code_samples": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "library",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

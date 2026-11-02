@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ImageLabel/properties/ImageLabel.SliceScale",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ImageLabel.yaml",
+  "source_sha256": "c6d304503c990788624a92f8a2f389e2133a1b573748bbb8fa4a894aa43f33c5",
+  "member_sha256": "b8bd65bf851eae038cd09075e985e889d7a383bf0df78af0aa44a7ee0dfd9d1f",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ImageLabel.SliceScale",
+      "summary": "Scales the 9-slice edges by the specified ratio.\n",
+      "description": "Scales the 9-slice edges by the specified ratio. This means that the edges\naround the 9-slice will grow as if you'd uploaded a new version of the\ntexture upscaled. Defaults to `1.0`.\n\nSee also `Class.ImageLabel.ScaleType|ScaleType`,\n`Class.ImageLabel.SliceCenter|SliceCenter`, and\n`Class.ImageLabel.SliceScale|SliceScale`.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Image",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiLabel"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

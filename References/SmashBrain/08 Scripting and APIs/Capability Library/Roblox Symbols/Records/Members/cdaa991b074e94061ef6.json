@@ -1,0 +1,58 @@
+{
+  "symbol_id": "classes/Players/methods/Players:GetHumanoidDescriptionFromUserId",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Players.yaml",
+  "source_sha256": "c7a3719b9687885cd322b592f941378d666b7dac7e6ffa475567b60820526362",
+  "member_sha256": "d5dbb0505d21e234995a34ab0af6599dd53c9eba4ec8b2ad3e8cc785305a1c0e",
+  "source_ordinals": [
+    12
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Players:GetHumanoidDescriptionFromUserId",
+      "summary": "Returns a HumanoidDescription which specifies everything equipped for the\navatar of the user specified by the passed in userId.\n",
+      "description": "Returns a `Class.HumanoidDescription` which specifies everything equipped\nfor the avatar of the user specified by the passed in `userId`, including\nscales and body colors. This method has been superseded by\n`Class.Players:GetHumanoidDescriptionFromUserIdAsync()|GetHumanoidDescriptionFromUserIdAsync()`,\nwhich should be used in new work.\n",
+      "code_samples": [
+        "get-humanoiddescription-from-userid"
+      ],
+      "parameters": [
+        {
+          "name": "userId",
+          "type": "User",
+          "default": null,
+          "summary": "The userId for a Roblox user. (The UserId is the number in the profile\nof the user e.g www.roblox.com/users/1/profile).\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "HumanoidDescription",
+          "summary": "HumanoidDescription initialized with the passed in user's avatar\nspecification.\n"
+        }
+      ],
+      "tags": [
+        "Yields",
+        "Deprecated"
+      ],
+      "deprecation_message": "This method has been superseded by\n`Class.Players.GetHumanoidDescriptionFromUserIdAsync|GetHumanoidDescriptionFromUserIdAsync()`.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AvatarAppearance",
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

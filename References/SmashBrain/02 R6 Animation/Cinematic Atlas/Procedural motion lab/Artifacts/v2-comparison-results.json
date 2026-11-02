@@ -1,0 +1,110 @@
+{
+  "utc": "2026-10-16T08:06:02.678310+00:00",
+  "scope": "two-frame geometry-only comparison; v1 source and render frames preserved",
+  "variant": "ease-in-out",
+  "seed": 7341,
+  "parameterChange": {
+    "name": "secondaryCenterlineZOffset",
+    "before": {
+      "arc-primary": 0,
+      "arc-satellite-a": 0,
+      "arc-satellite-b": 0
+    },
+    "afterAmplitudes": {
+      "arc-primary": 0.0,
+      "arc-satellite-a": 0.3,
+      "arc-satellite-b": -0.3
+    },
+    "function": "amplitude * sin(pi * global path parameter); exact zero at full-path endpoints",
+    "units": "Blender study units"
+  },
+  "preserved": [
+    "timing",
+    "fixed camera",
+    "seed",
+    "colors",
+    "ribbon widths",
+    "core radii",
+    "renderer settings",
+    "primary geometry",
+    "source and target full-path endpoints"
+  ],
+  "checks": [
+    {
+      "timeSeconds": 0.5,
+      "identity": "arc-primary",
+      "timingPreserved": true,
+      "widthsPreserved": true,
+      "primaryGeometryPreserved": true,
+      "seed": 7341
+    },
+    {
+      "timeSeconds": 0.5,
+      "identity": "arc-satellite-a",
+      "timingPreserved": true,
+      "widthsPreserved": true,
+      "primaryGeometryPreserved": null,
+      "seed": 7341
+    },
+    {
+      "timeSeconds": 0.5,
+      "identity": "arc-satellite-b",
+      "timingPreserved": true,
+      "widthsPreserved": true,
+      "primaryGeometryPreserved": null,
+      "seed": 7341
+    },
+    {
+      "timeSeconds": 0.75,
+      "identity": "arc-primary",
+      "timingPreserved": true,
+      "widthsPreserved": true,
+      "primaryGeometryPreserved": true,
+      "seed": 7341
+    },
+    {
+      "timeSeconds": 0.75,
+      "identity": "arc-satellite-a",
+      "timingPreserved": true,
+      "widthsPreserved": true,
+      "primaryGeometryPreserved": null,
+      "seed": 7341
+    },
+    {
+      "timeSeconds": 0.75,
+      "identity": "arc-satellite-b",
+      "timingPreserved": true,
+      "widthsPreserved": true,
+      "primaryGeometryPreserved": null,
+      "seed": 7341
+    }
+  ],
+  "renders": [
+    {
+      "timeSeconds": 0.5,
+      "path": "v2-ease-in-out-006.png",
+      "v1StateHash": "e0d4e0a0c6cc7796373b209fe3e200bfad4e278b9949732061beb9508f34193e",
+      "v2StateHash": "a8a4d0dc0ab1131633f3502d307148f8ba99153f0f16891f458f2c482e4a9547",
+      "fileSha256": "5d20f5087599b68fcc15212a1aee74f379d0897ce5015c8512cb5b77a139055e"
+    },
+    {
+      "timeSeconds": 0.75,
+      "path": "v2-ease-in-out-009.png",
+      "v1StateHash": "26cd9cb22011f0e5c7db3483063c23afdb4bc48209e5e2181fe91bf51345065a",
+      "v2StateHash": "9f91d9caa28829b7e6d36df8c37397ca0eee6534ac710ca0f4c814c400d86e1d",
+      "fileSha256": "213bd7afd186c78a99ed0208d257b3ef948254b908e4f00e78ae7808f047f9b0"
+    }
+  ],
+  "visualOutcome": {
+    "inspectedArtifact": "v1-v2-separation-comparison.png",
+    "scope": "direct static contact-sheet inspection at two fixed times; no continuous v2 playback",
+    "observations": [
+      "At0.50s the strands form a separated three-pronged fan above the source.",
+      "At0.75s dark background gaps are clearly visible between all three strips.",
+      "The result reads more like three parallel claws or leaves; no turbulence or target-contact behavior was added."
+    ],
+    "judgment": "Specific overlap defect improved in these two views; overall art direction and production suitability remain unapproved."
+  },
+  "v1FrameHashesPreserved": true,
+  "numericChecksPassed": true
+}

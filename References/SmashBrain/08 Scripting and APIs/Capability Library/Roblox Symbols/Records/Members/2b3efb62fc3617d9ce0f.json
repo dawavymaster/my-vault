@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/PartOperation/properties/PartOperation.SmoothingAngle",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PartOperation.yaml",
+  "source_sha256": "8a6932b2836cfde97d18c3e4d8229a33f04a7edef377532a72b3e7abeeee0165",
+  "member_sha256": "0a01c7cb00fb08dd33a6a670ca825602ce7862632abcd28bc39475b686e1e9ae",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "PartOperation.SmoothingAngle",
+      "summary": "An angle in degrees which affects the smooth shading of a solid modeled\npart.\n",
+      "description": "This property represents an angle in degrees for a threshold value between\nface normals on a [solid modeled](../../../parts/solid-modeling.md) part.\nIf the normal difference is less than the value, normals will be adjusted\nto smooth the difference. While a value between 30 and 70 degrees usually\nproduces a good result, values between 90 and 180 are not recommended as\nthey may cause a \"shadowing\" effect on unions with sharp edges.\n\nNote that smoothing does not affect the normals between different\nmaterials or different colors.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic",
+        "CSG"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "TriangleMeshPart"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

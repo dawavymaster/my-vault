@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/VideoPlayer/methods/VideoPlayer:Unload",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VideoPlayer.yaml",
+  "source_sha256": "1a55c7438f7faf773f9f2727cea9a7643435e77100bd5e731be195b9a1de67a7",
+  "member_sha256": "770d281f868cc00fab1475a1148cd1285e2f175074c1439ef9e9f1d566c52114",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "VideoPlayer:Unload",
+      "summary": "Unloads the `Class.VideoPlayer.VideoContent` to save resources.\n",
+      "description": "Unloads the `Class.VideoPlayer.VideoContent|VideoContent` to save\nresources. After calling this method, the\n`Class.VideoPlayer.IsLoaded|IsLoaded` property is false, and the\n`Class.VideoPlayer.TimePosition|TimePosition` resets to 0. To play the\nvideo again, the `Class.VideoPlayer:LoadAsync()|LoadAsync()` or\n`Class.VideoPlayer:Play()|Play()` method must be called to reload the\nvideo.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Audio",
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

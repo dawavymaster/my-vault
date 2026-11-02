@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/Explosion/properties/Explosion.Visible",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Explosion.yaml",
+  "source_sha256": "7dbfbf638c1d190e0fbc8de99092b9ab43a01ee379166d357df8c7110fa67b05",
+  "member_sha256": "7c8b16e5d2674c76c23ae8be72521ee44e94802bae3d10be4b72ae7eacdae464",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Explosion.Visible",
+      "summary": "This property determines whether or not the visual effect of an\n`Class.Explosion` is shown or not.\n",
+      "description": "This property determines whether or not the visual effect of an\n`Class.Explosion` is shown or not.\n\nWhen Visible is set to false, the explosion will still affect\n`Class.BasePart|BaseParts` in its `Class.Explosion.BlastRadius`, the only\ndifference is it will not be seen.\n\nOne use for this property would be for a developer to make their own\ncustom explosion effects using a `Class.ParticleEmitter`, while retaining\nthe default `Class.Explosion` functionality.\n",
+      "code_samples": [
+        "Explosion-Visible"
+      ],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarBehavior"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

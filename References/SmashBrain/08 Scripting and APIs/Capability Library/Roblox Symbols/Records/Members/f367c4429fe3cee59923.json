@@ -1,0 +1,54 @@
+{
+  "symbol_id": "classes/TextChatService/methods/TextChatService:CanUserChatAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextChatService.yaml",
+  "source_sha256": "303df4257784e0036ff24b2676c8f9e6e34e9084a995182c6daaa95212d50120",
+  "member_sha256": "08c42bce7579b190ec96c2f6fc69027caf340a694f996d811b1ccf24b3e23aaf",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "TextChatService:CanUserChatAsync",
+      "summary": "Determines whether a user has permission to chat in experiences.\n",
+      "description": "Determines whether a user has permission to chat in experiences. Factors\nsuch as parental control settings may prevent the user from sending\nmessages. Errors if the `userId` is not in the current server. Note that\nthis method can be used with all current player\n`Class.Player.UserId|UserIds` in a `Class.Script` with\n`Class.Script.RunContext|RunContext` of `Enum.RunContext.Server` or\n`Enum.RunContext.Legacy`. This method can also be used in a\n`Class.LocalScript` but only with the `Class.Player.UserId|UserId` of the\nlocal player.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "userId",
+          "type": "User",
+          "default": null,
+          "summary": "The `Class.Player.UserId` of the user whose chat permission is being\nchecked.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": "A boolean indicating whether the user has permission to chat.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

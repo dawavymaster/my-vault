@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/DataModel/properties/DataModel.CreatorType",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DataModel.yaml",
+  "source_sha256": "6ccd3a610059f42a9384fddbb5fb2daa45fc687c813f83d168b5e0343d5503a5",
+  "member_sha256": "ed809f713af7ced31b4985f61f8996dde0333a50dcbe4f73cd8440a882b1ed4d",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "DataModel.CreatorType",
+      "summary": "Describes the `Enum.CreatorType` of the place, whether the place is owned\nby a user or a group.\n",
+      "description": "This property describes the `Enum.CreatorType` of the place, whether the\nplace is owned by a user or a group. If `User`, then the\n`Class.DataModel.CreatorId` property will describe the\n`Class.Player.UserId|UserId` of the account that owns the game. If\n`Group`, then it will describe the group ID.\n",
+      "code_samples": [
+        "detect-when-the-place-owner-joins-the-game"
+      ],
+      "type": "CreatorType",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "ServiceProvider"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

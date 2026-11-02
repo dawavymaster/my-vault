@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/Stats/methods/Stats:GetMemoryCategoryNames",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Stats.yaml",
+  "source_sha256": "8a22b1eec1f9859a7ed1bca1216c63ba001e2bdf2d7f01c64c71a4f77176a156",
+  "member_sha256": "066a3b0bd981eebbd66b52346b5234916d5baba9f80670a7d1713bdfee5e4c00",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Stats:GetMemoryCategoryNames",
+      "summary": "Internal-only. Returns an array of the names of every developer memory\ncategory the engine tracks.\n",
+      "description": "Requires the `InternalTest` security capability; not callable from\nordinary scripts. Returns an array of strings containing the name of every\nmemory category the engine tracks, in category-index order. The entries\ncorrespond one-to-one with the measurements returned by\n`Class.Stats:GetMemoryUsageMbAllCategories()`, so the two arrays can be\nread together to label each per-category memory value.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "An array of strings, one per tracked memory category, ordered to match\nthe values returned by `Class.Stats:GetMemoryUsageMbAllCategories()`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "InternalTest"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

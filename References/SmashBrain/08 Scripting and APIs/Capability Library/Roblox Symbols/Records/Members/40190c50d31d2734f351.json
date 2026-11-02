@@ -1,0 +1,59 @@
+{
+  "symbol_id": "classes/Player/methods/Player:LoadCharacterWithHumanoidDescriptionAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "7a8f6e55f025babd2b27ab84dd0486c95f8709ad919fe680bcf10013acffc6b3",
+  "source_ordinals": [
+    30
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Player:LoadCharacterWithHumanoidDescriptionAsync",
+      "summary": "Spawns a player character with everything equipped in the passed in\n`Class.HumanoidDescription`.\n",
+      "description": "This method spawns a player character with everything equipped in the\npassed in `Class.HumanoidDescription`.\n\nAfter calling this method for an individual player, it is not recommended\nto call it again for the same player until after that player's\n`Class.Player.CharacterAppearanceLoaded|CharacterAppearanceLoaded` event\nhas fired.\n\nSee also\n[HumanoidDescription System](../../../characters/appearance.md#humanoiddescription),\nan article which explains the humanoid description system in greater\ndetail and provides several scripting examples.\n",
+      "code_samples": [
+        "spawn-characters-with-humanoiddescription"
+      ],
+      "parameters": [
+        {
+          "name": "humanoidDescription",
+          "type": "HumanoidDescription",
+          "default": null,
+          "summary": "A `Class.HumanoidDescription` containing traits like body\nparts/colors, body scaling, accessories, clothing, and animations that\nwill be equipped to the loaded character.\n"
+        },
+        {
+          "name": "assetTypeVerification",
+          "type": "AssetTypeVerification",
+          "default": "Default",
+          "summary": "The asset type verification mode.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

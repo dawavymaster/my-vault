@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/Logger/events/Logger.MessageOut",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Logger.yaml",
+  "source_sha256": "5d56135ad1324decf146e35b649168687fa893eba79b8339169486fd4d1beffb",
+  "member_sha256": "662f8af93059534a8608b343066d3f5f4c812d3eb0cf9b586afa2831747c70c6",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Logger.MessageOut",
+      "summary": "Fires when a message is logged through this logger or any of its\ndescendants.\n",
+      "description": "Fires whenever a message is logged through this logger or any logger\nbeneath it in the hierarchy. Because a logged message fires `MessageOut`\non the originating logger and each of its ancestors, a listener attached\nto a parent logger observes every message emitted by its descendants. The\n`message` parameter contains the fully rendered text (template\nplaceholders already replaced), and the `context` parameter carries the\nstructured key-value pairs when the message was logged with a context\ntable; otherwise it is nil.\n\n```lua\nlocal LogService = game:GetService(\"LogService\")\nlocal combat = LogService:GetLogger(\"Combat\")\n\ncombat.MessageOut:Connect(function(message, messageType, context)\n\tprint(\"[Combat]\", message)\nend)\n\n-- A message logged on a descendant also fires the parent's MessageOut.\ncombat:GetLogger(\"Damage\"):Info(\"Hit for {amount}\", {amount = 10})\n-- Prints: [Combat] Hit for 10\n```\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "message",
+          "type": "string",
+          "default": null,
+          "summary": "The fully rendered message string after any template placeholder\nsubstitution.\n"
+        },
+        {
+          "name": "messageType",
+          "type": "MessageType",
+          "default": null,
+          "summary": "A `Enum.MessageType` value indicating the severity level of the\nmessage.\n"
+        },
+        {
+          "name": "context",
+          "type": "Dictionary",
+          "default": null,
+          "summary": "A dictionary of key-value pairs provided when the message was logged,\nor nil if no context was supplied.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Logging"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

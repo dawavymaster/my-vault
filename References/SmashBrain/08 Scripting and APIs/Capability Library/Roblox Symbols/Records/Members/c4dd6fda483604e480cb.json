@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/AudioEcho/methods/AudioEcho:GetInputPins",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioEcho.yaml",
+  "source_sha256": "fb0350ed5f7db0ad60322b98c420f7a8a7124f2f7421261639171cb2d3caa10a",
+  "member_sha256": "fa7dbf76626ba6e381d927df980587c4dcc2e1cf2bddd7a40ddac6cee922791d",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AudioEcho:GetInputPins",
+      "summary": "Gets the list of pins that `Class.Wire` can use in `Class.Wire.TargetName`\nto connect to this instance via its `Class.Wire.TargetInstance` property.\n",
+      "description": "Gets the list of pins that `Class.Wire` can use in `Class.Wire.TargetName`\nto connect to this instance via its `Class.Wire.TargetInstance` property.\n\nFor `Class.AudioEcho`, this is `Input` only.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "An array of strings representing valid pin names.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

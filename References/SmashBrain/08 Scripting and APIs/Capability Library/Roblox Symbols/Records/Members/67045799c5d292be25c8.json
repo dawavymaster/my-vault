@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/BodyVelocity/properties/BodyVelocity.Velocity",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BodyVelocity.yaml",
+  "source_sha256": "6e85ae0bff626a8f17fd33bb1339ce301c3f14c50a68cbb6a299e99c38708b42",
+  "member_sha256": "3fb101599cefed11c36fce9baae3dd965cee6415f7479fff796fda5935668282",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BodyVelocity.Velocity",
+      "summary": "Determines the goal velocity.\n",
+      "description": "This property (not to be confused with `Class.BasePart.Velocity`)\ndetermines the target velocity towards which force will be exerted. It is\nspecified relative to the world, not the assembly.\n",
+      "code_samples": [],
+      "type": "Vector3",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Goals",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "Deprecated"
+    ],
+    "deprecation_message": "This object is deprecated and should not be used for new work. Use\n`Class.LinearVelocity` instead, and see the\n[legacy conversion notes](../../../physics/mover-constraints.md#legacy-mover-conversion).\n",
+    "inherits": [
+      "BodyMover"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

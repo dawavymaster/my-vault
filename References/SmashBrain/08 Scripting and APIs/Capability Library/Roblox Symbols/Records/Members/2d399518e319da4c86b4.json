@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/HumanoidDescription/methods/HumanoidDescription:SetEquippedEmotes",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/HumanoidDescription.yaml",
+  "source_sha256": "931298b3b1c184fdb779a64e5e7ffd98f9dd0b972033f6a35265867d30df0a4e",
+  "member_sha256": "404a34d900a2e61a7d4589fd368e0652dd127cb6e9255ea453c35a87f465787c",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "HumanoidDescription:SetEquippedEmotes",
+      "summary": "Sets the currently equipped emotes given an array of emote names.\n",
+      "description": "**SetEquippedEmotes** sets the currently equipped emotes given an array of\nemote names as they were passed to\n`Class.HumanoidDescription:AddEmote()|AddEmote` or\n`Class.HumanoidDescription:SetEmotes()|SetEmotes`. It can also take an\narray of tables similar to that returned by\n`Class.HumanoidDescription:GetEquippedEmotes()|GetEquippedEmotes`. Calling\nthis function fires\n`Class.HumanoidDescription.EquippedEmotesChanged|EquippedEmotesChanged`.\n\n#### Example\n\n```lua\nlocal hd = Instance.new(\"HumanoidDescription\")\nhd:SetEmotes({Salute = {3360689775}, Agree = {4849487550}})\n-- Can provide either an array of strings... (index is slot number)\nhd:SetEquippedEmotes({\"Salute\", \"Agree\"})\n-- ...or an array of tables as returned by GetEquippedEmotes (Slot and Name keys set)\nhd:SetEquippedEmotes({{Slot = 1, Name = \"Salute\"}, {Slot = 2, Name = \"Agree\"}})\n```\n\nSee also:\n\n- [HumanoidDescription System](../../../characters/appearance.md#humanoiddescription),\n  for more information on `Class.HumanoidDescription`.\n- `Class.HumanoidDescription:GetEquippedEmotes()|GetEquippedEmotes`, which\n  returns a value describing the equipped emotes set by this function\n- `Class.HumanoidDescription.EquippedEmotesChanged|EquippedEmotesChanged`,\n  which fires when this function is called\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "equippedEmotes",
+          "type": "Array",
+          "default": null,
+          "summary": "An array of emote names. Example:\n\n```lua\n{ \"Disagree\", \"Agree\", \"Salute\" }\n```\n\n&ndash; OR &ndash; An array of tables describing the name and slot\nwhich each emote is equipped. Example:\n\n```lua\n{\n    {Slot = 3, Name = \"Salute\"},\n    {Slot = 2, Name = \"Agree\"},\n    {Slot = 1, Name = \"Disagree\"},\n}\n```\n\n.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

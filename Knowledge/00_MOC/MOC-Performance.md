@@ -20,7 +20,7 @@ tags:
 - [[Parallel Luau and Actors|Parallel Luau]]: Scripts under an `Actor` can run in parallel; `task.desynchronize()` enters parallel phase.
 - [[MicroProfiler Guide|MicroProfiler]]: Toggle: Ctrl+Alt+F6 (client) / Developer Console → MicroProfiler (server dumps).
 - [[Memory Budgets and Leaks|Memory Categories]]: Developer Console → Memory: CoreMemory vs PlaceMemory (Instances, LuaHeap, PhysicsParts, GraphicsTexture, Sounds…).
-- [[Instance Streaming|StreamingEnabled]]: Client only receives Workspace content near the player (`StreamingTargetRadius` / `StreamingMinRadius`).
+- [[References/LihFolk/03 Architecture and Networking/Instance Streaming|StreamingEnabled]]: Client only receives Workspace content near the player (`StreamingTargetRadius` / `StreamingMinRadius`).
 - [[Object Pooling|Object Pooling]]: Reuse Instances (bullets, VFX, UI rows) instead of Clone/Destroy each time.
 - [[Events Signals and Connections|Connection Cleanup]]: Every `:Connect` returns an RBXScriptConnection, so `:Disconnect()` it when the owner dies.
 

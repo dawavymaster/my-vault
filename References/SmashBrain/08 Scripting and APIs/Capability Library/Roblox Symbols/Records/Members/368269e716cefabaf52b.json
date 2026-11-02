@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Sound/properties/Sound.PlayOnRemove",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Sound.yaml",
+  "source_sha256": "fe7c51430f13386bb6cdeffddfcc4f910748f5f90e22cf7a1c75f8ab96698112",
+  "member_sha256": "dbb8eec9693362a1619add33b45102305f220909e4b6082ba768702c50ff9c9f",
+  "source_ordinals": [
+    16
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Sound.PlayOnRemove",
+      "summary": "When `true`, the `Class.Sound` will play when it is removed from the\nexperience.\n",
+      "description": "When `true`, the `Class.Sound` will play when it is removed from the\nexperience by parenting the `Class.Sound` or one if its ancestors to\n`nil`. This means all of the following will cause the sound to play when\n`Class.Sound.PlayOnRemove|PlayOnRemove` is `true`:\n\n- `sound:Destroy()`\n- `sound.Parent = nil`\n- `sound.Parent.Parent = nil`\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "LegacySound"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

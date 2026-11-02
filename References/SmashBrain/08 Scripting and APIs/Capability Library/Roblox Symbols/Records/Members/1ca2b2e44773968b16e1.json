@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/AlignPosition/properties/AlignPosition.MaxVelocity",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AlignPosition.yaml",
+  "source_sha256": "383d1b2073cb2b6d13cdc3678c33077c0c0f4335aa86e8b8c4818b7dd3242770",
+  "member_sha256": "4f69823d7451f71d7c1716d87c3994aec526049672ab83cd31ec94272eb44fc5",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AlignPosition.MaxVelocity",
+      "summary": "Maximum speed the attachments can move when converging.\n",
+      "description": "Maximum speed the attachments can move when converging. Only used if\n`Class.AlignPosition.RigidityEnabled|RigidityEnabled` is `false`.\n\nNote that `Class.AlignPosition.MaxVelocity|MaxVelocity`, as well as\n`Class.AlignPosition.MaxForce|MaxForce`, are **caps** to the velocity and\nforce respectively. The actual scale is determined by\n`Class.AlignPosition.Responsiveness|Responsiveness`.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Compliance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

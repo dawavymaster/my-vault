@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/AnimationConstraint/properties/AnimationConstraint.IsKinematic",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AnimationConstraint.yaml",
+  "source_sha256": "ac6408c5217f72d1140fa4509eb54bf354fb3ee88c563e3509b918ab0067109c",
+  "member_sha256": "ae574b163cfa2eddd59f5eb7e25022ec2e87ee9dbfe105b3f15af3f0834ae60f",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AnimationConstraint.IsKinematic",
+      "summary": "Toggles whether the constraint is kinematic or physically simulated.\n",
+      "description": "When `true`, the connected parts follow the\n`Class.AnimationConstraint.Transform|Transform` perfectly without\nparticipating in physics simulation. When `false`, the connected parts\nfollow the trajectory using forces and torques limited by\n`Class.AnimationConstraint.MaxForce|MaxForce` and\n`Class.AnimationConstraint.MaxTorque|MaxTorque`.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics",
+        "Animation"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

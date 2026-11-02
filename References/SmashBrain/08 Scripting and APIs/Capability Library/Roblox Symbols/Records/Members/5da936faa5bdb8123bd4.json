@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/ParticleEmitter/properties/ParticleEmitter.LocalTransparencyModifier",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ParticleEmitter.yaml",
+  "source_sha256": "d4c41ec398774118b8cf309ada64f4bf3b86525b03ec67edc577d205439ffefc",
+  "member_sha256": "93a57ddf69f814604cc32bc25a1e739bd7cf132ff843602a634af7358a2a6cbe",
+  "source_ordinals": [
+    17
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ParticleEmitter.LocalTransparencyModifier",
+      "summary": "Determines a multiplier for `Class.ParticleEmitter.Transparency` that is\nonly visible to the local client.\n",
+      "description": "The `LocalTransparencyModifier` property is a multiplier applied to the\nparticle emitter's `Class.ParticleEmitter.Transparency|Transparency` that\nis only visible to the local client. It does not replicate from client to\nserver and is useful for when particles should not render for a specific\nclient.\n\nUses the same formula as `Class.BasePart.LocalTransparencyModifier`:\n\n`1` - ((`1` - `Class.ParticleEmitter.Transparency|Transparency`) &times;\n(`1` - `LocalTransparencyModifier`))\n\nA value of `0` (default) has no effect on the particle transparency. A\nvalue of `1` makes all particles completely invisible to the local client\nregardless of their `Class.ParticleEmitter.Transparency|Transparency`\nvalue.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [
+        "Hidden",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

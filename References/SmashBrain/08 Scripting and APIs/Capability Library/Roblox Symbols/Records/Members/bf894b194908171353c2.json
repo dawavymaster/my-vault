@@ -1,0 +1,58 @@
+{
+  "symbol_id": "classes/WorldRoot/methods/WorldRoot:GetPartsInPart",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/WorldRoot.yaml",
+  "source_sha256": "6f49529f617f2c423fc5d5c71028e68d8c181f3ef31ad6fb26a6a05e7c262f2b",
+  "member_sha256": "2364c55e8bc0aadf6e2db2314ab2eacb03e079d35ce902a64d12232d5f69add5",
+  "source_ordinals": [
+    16
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "WorldRoot:GetPartsInPart",
+      "summary": "Returns an array of parts whose occupied space is shared with the given\npart.\n",
+      "description": "`Class.WorldRoot:GetPartsInPart()` returns an array of parts whose\noccupied space is shared with the given part (which must exist in the same\n`Class.WorldRoot` as the parts to be queried). This method can be used in\nplace of `Class.BasePart:GetTouchingParts()` and is generally a better\nchoice.\n\nAs noted, this spatial query method considers the **exact volume**\noccupied by the given part using a full geometric collision check. As an\nexample, a concave/hollow part won't match queried parts within it unless\nthey actually overlap/touch such a part. For simpler volumes, consider\nusing `Class.WorldRoot:GetPartBoundsInBox()` or\n`Class.WorldRoot:GetPartBoundsInRadius()`, as they are less accurate but\nperform more efficiently.\n\nThis method uses a `Datatype.OverlapParams` object to describe reusable\nportions of the spatial query, such as an inclusion or exclusion list, the\nmaximum number of parts to query, what\n[collision group](../../../workspace/collisions.md#collision-filtering) to\nuse, and whether the query favors an intersected part's\n`Class.BasePart.CanCollide` value over its `Class.BasePart.CanQuery`\nvalue.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "part",
+          "type": "BasePart",
+          "default": null,
+          "summary": "The part whose volume is to be checked against other parts.\n"
+        },
+        {
+          "name": "overlapParams",
+          "type": "OverlapParams",
+          "default": "OverlapParams{MaxParts=0, Tolerance=0, BruteForceAllSlow=false, RespectCanCollide=false, CollisionGroup=Default, FilterDescendantsInstances={}}",
+          "summary": "Contains reusable portions of the spatial query parameters.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "List<BasePart>",
+          "summary": "An array of `Class.BasePart|BaseParts` which matched the spatial\nquery.\n"
+        }
+      ],
+      "tags": [
+        "CustomLuaState"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": [],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Model"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

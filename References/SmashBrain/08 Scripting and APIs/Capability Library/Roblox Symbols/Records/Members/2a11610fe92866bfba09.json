@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/Attachment/properties/Attachment.Rotation",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Attachment.yaml",
+  "source_sha256": "3b9c7bc4a32bf5344663373c75ac2393c0464c86f4e9acae1b1945ab246eb49b",
+  "member_sha256": "b90d5cacdab4dd3b43f089faf33a8b5505a025908de3d10f7695ec2e4a5e4d4a",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Attachment.Rotation",
+      "summary": "Rotation of the attachment relative to the rotation of its parent.\n",
+      "description": "Rotation of the attachment relative to the rotation of its parent.\nRotations are in **Z**,&nbsp;**Y**,&nbsp;**X** order.\n",
+      "code_samples": [],
+      "type": "Vector3",
+      "tags": [
+        "Hidden",
+        "NotReplicated",
+        "Deprecated"
+      ],
+      "deprecation_message": "This property is deprecated and should not be used in new work. See\n`Class.Attachment.Orientation|Orientation` instead.\n",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Transform",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Basic"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

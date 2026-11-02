@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/TextButton/properties/TextButton.FontFace",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextButton.yaml",
+  "source_sha256": "78a835bd47cfc8726c7152d603bec802a1ad1621b295647917c3a221a1088328",
+  "member_sha256": "7ed1008c3e7b05d72551c96dcc138cead6d7a13b3190e977908c5701e255dfe8",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextButton.FontFace",
+      "summary": "Determines the font used to render text.\n",
+      "description": "This property is similar to the `Class.TextButton.Font|Font` property but\nallows setting fonts that don't exist in `Enum.Font`.\n\nThis property is kept in sync with the `Class.TextButton.Font|Font`\nproperty, such that when setting `Class.TextButton.FontFace|FontFace`, the\nfont is set to the corresponding `Enum.Font` value or to\n`Enum.Font.Unknown` if there are no matches.\n",
+      "code_samples": [],
+      "type": "Datatype.Font",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Text",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiButton"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

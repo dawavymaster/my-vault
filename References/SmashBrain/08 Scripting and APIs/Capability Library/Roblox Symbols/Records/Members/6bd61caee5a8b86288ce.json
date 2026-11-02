@@ -1,0 +1,52 @@
+{
+  "symbol_id": "classes/Player/methods/Player:DistanceFromCharacter",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "d1ca6873727c2162e9c4f47a203e56ddaa899eae0816f343f528fa6803ada7be",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Player:DistanceFromCharacter",
+      "summary": "Returns the distance between the character's head and the given\n`Datatype.Vector3`, or `0` if the player has no character.\n",
+      "description": "This method returns the distance between the character's head and the\ngiven `Datatype.Vector3` point, or `0` if the player has no\n`Class.Player.Character|Character`.\n\nThis is useful when determining the distance between a player and another\nobject or location in experience.\n\nIf you would like to determine the distance between two non-player\ninstances or positions, you can use the following:\n",
+      "code_samples": [
+        "Player-DistanceFromCharacter1",
+        "Player-DistanceFromCharacter"
+      ],
+      "parameters": [
+        {
+          "name": "point",
+          "type": "Vector3",
+          "default": null,
+          "summary": "The location from which player's distance to is being measured.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "float",
+          "summary": "The distance in studs between the player and the location.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

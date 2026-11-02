@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/TextButton/properties/TextButton.ContentText",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextButton.yaml",
+  "source_sha256": "78a835bd47cfc8726c7152d603bec802a1ad1621b295647917c3a221a1088328",
+  "member_sha256": "651d04578316871747c96c021455b53762d03254c073241dbaa50babc1890a24",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextButton.ContentText",
+      "summary": "A copy of `Class.TextButton.Text` that contains exactly what is being\nrendered by the `Class.TextButton`.\n",
+      "description": "This property provides a copy of `Class.TextButton.Text|Text` that\ncontains exactly what is being rendered by the `Class.TextButton`. This is\nuseful for eliminating style tags used for\n[rich text](../../../ui/rich-text.md) markup; for example, when\n`Class.TextButton.RichText|RichText` is enabled, the\n`Class.TextButton.ContentText|ContentText` property shows the text as it\nappears to the user.\n\n<table>\n    <thead>\n        <tr>\n            <th>RichText</th>\n            <th>Text</th>\n            <th>ContentText</th>\n        </tr>\n    </thead>\n    <tbody>\n        <tr>\n            <td><code>false</code></td>\n            <td>&lt;b&gt;Hello,&lt;br/&gt; world!&lt;/b&gt;</td>\n            <td>&lt;b&gt;Hello,&lt;br/&gt; world!&lt;/b&gt;</td>\n        </tr>\n        <tr>\n            <td><code>true</code></td>\n            <td>&lt;b&gt;Hello,&lt;br/&gt; world!&lt;/b&gt;</td>\n            <td>Hello,<br/> world!</td>\n        </tr>\n    </tbody>\n  </table>\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Text",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiButton"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

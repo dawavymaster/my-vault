@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Workspace/properties/Workspace.SignalBehavior",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Workspace.yaml",
+  "source_sha256": "2b92adb3943e0ed523ad8df7289e83753da8421e71f469279cb8d0162197fc80",
+  "member_sha256": "f656ea60a4f939120fc83a6dfabcb71ee04448f30f3ad328f7298e6a9d9909c4",
+  "source_ordinals": [
+    39
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Workspace.SignalBehavior",
+      "summary": "Configures when the engine resumes event handlers.\n",
+      "description": "This property determines whether event handlers will be resumed\nimmediately when the event fires, or deferred and then resumed at a later\nresumption point. Resumption points currently include:\n\n- Input processing (resumes once per input to be processed, see\n  `Class.UserInputService`)\n- `Class.RunService.PreRender`\n- Legacy waiting script resumption such as `wait()`, `spawn()`, and\n  `delay()`\n- `Class.RunService.PreAnimation`\n- `Class.RunService.PreSimulation`\n- `Class.RunService.PostSimulation`\n- Waiting script resumption such as `Library.task.wait()`,\n  `Library.task.spawn()`, and `Library.task.delay()`\n- `Class.RunService.Heartbeat`\n- `Class.DataModel.BindToClose`\n\nFor more information, see\n[Deferred Events](../../../scripting/events/deferred.md).\n",
+      "code_samples": [],
+      "type": "SignalBehavior",
+      "tags": [
+        "NotScriptable"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "WorldRoot"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

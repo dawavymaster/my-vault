@@ -1,0 +1,171 @@
+{
+  "blender_version": "4.4.3",
+  "evidence": "read-only RNA inspection; no modeling operation tested",
+  "types": {
+    "BevelModifier": {
+      "width": {
+        "description": "Bevel amount",
+        "type": "FLOAT",
+        "readonly": false,
+        "enum_values": null
+      },
+      "segments": {
+        "description": "Number of segments for round edges/verts",
+        "type": "INT",
+        "readonly": false,
+        "enum_values": null
+      },
+      "affect": {
+        "description": "Affect edges or vertices",
+        "type": "ENUM",
+        "readonly": false,
+        "enum_values": [
+          "VERTICES",
+          "EDGES"
+        ]
+      },
+      "limit_method": {
+        "description": "",
+        "type": "ENUM",
+        "readonly": false,
+        "enum_values": [
+          "NONE",
+          "ANGLE",
+          "WEIGHT",
+          "VGROUP"
+        ]
+      },
+      "harden_normals": {
+        "description": "Match normals of new faces to adjacent faces",
+        "type": "BOOLEAN",
+        "readonly": false,
+        "enum_values": null
+      }
+    },
+    "WeightedNormalModifier": {
+      "mode": {
+        "description": "Weighted vertex normal mode to use",
+        "type": "ENUM",
+        "readonly": false,
+        "enum_values": [
+          "FACE_AREA",
+          "CORNER_ANGLE",
+          "FACE_AREA_WITH_ANGLE"
+        ]
+      },
+      "weight": {
+        "description": "Corrective factor applied to faces' weights, 50 is neutral, lower values increase weight of weak faces, higher values increase weight of strong faces",
+        "type": "INT",
+        "readonly": false,
+        "enum_values": null
+      },
+      "keep_sharp": {
+        "description": "Keep sharp edges as computed for default split normals, instead of setting a single weighted normal for each vertex",
+        "type": "BOOLEAN",
+        "readonly": false,
+        "enum_values": null
+      }
+    },
+    "TriangulateModifier": {
+      "quad_method": {
+        "description": "Method for splitting the quads into triangles",
+        "type": "ENUM",
+        "readonly": false,
+        "enum_values": [
+          "BEAUTY",
+          "FIXED",
+          "FIXED_ALTERNATE",
+          "SHORTEST_DIAGONAL",
+          "LONGEST_DIAGONAL"
+        ]
+      },
+      "ngon_method": {
+        "description": "Method for splitting the n-gons into triangles",
+        "type": "ENUM",
+        "readonly": false,
+        "enum_values": [
+          "BEAUTY",
+          "CLIP"
+        ]
+      },
+      "keep_custom_normals": {
+        "description": "Try to preserve custom normals.\nWarning: Depending on chosen triangulation method, shading may not be fully preserved, \"Fixed\" method usually gives the best result here",
+        "type": "BOOLEAN",
+        "readonly": false,
+        "enum_values": null
+      }
+    },
+    "DecimateModifier": {
+      "decimate_type": {
+        "description": "",
+        "type": "ENUM",
+        "readonly": false,
+        "enum_values": [
+          "COLLAPSE",
+          "UNSUBDIV",
+          "DISSOLVE"
+        ]
+      },
+      "ratio": {
+        "description": "Ratio of triangles to reduce to (collapse only)",
+        "type": "FLOAT",
+        "readonly": false,
+        "enum_values": null
+      },
+      "use_collapse_triangulate": {
+        "description": "Keep triangulated faces resulting from decimation (collapse only)",
+        "type": "BOOLEAN",
+        "readonly": false,
+        "enum_values": null
+      }
+    },
+    "SubsurfModifier": {
+      "subdivision_type": {
+        "description": "Select type of subdivision algorithm",
+        "type": "ENUM",
+        "readonly": false,
+        "enum_values": [
+          "CATMULL_CLARK",
+          "SIMPLE"
+        ]
+      },
+      "levels": {
+        "description": "Number of subdivisions to perform in the 3D viewport",
+        "type": "INT",
+        "readonly": false,
+        "enum_values": null
+      },
+      "render_levels": {
+        "description": "Number of subdivisions to perform when rendering",
+        "type": "INT",
+        "readonly": false,
+        "enum_values": null
+      }
+    },
+    "RemeshModifier": {
+      "mode": {
+        "description": "",
+        "type": "ENUM",
+        "readonly": false,
+        "enum_values": [
+          "BLOCKS",
+          "SMOOTH",
+          "SHARP",
+          "VOXEL"
+        ]
+      },
+      "voxel_size": {
+        "description": "Size of the voxel in object space used for volume evaluation. Lower values preserve finer details.",
+        "type": "FLOAT",
+        "readonly": false,
+        "enum_values": null
+      },
+      "use_smooth_shade": {
+        "description": "Output faces with smooth shading rather than flat shaded",
+        "type": "BOOLEAN",
+        "readonly": false,
+        "enum_values": null
+      }
+    }
+  }
+}

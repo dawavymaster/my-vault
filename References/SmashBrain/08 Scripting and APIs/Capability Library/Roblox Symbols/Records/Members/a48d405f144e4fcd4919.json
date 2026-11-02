@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/SoundService/properties/SoundService.RespectFilteringEnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SoundService.yaml",
+  "source_sha256": "74139a1816b5901b0b2482b67e809a08c60563e474d579a6a4c6116f1d586355",
+  "member_sha256": "09853b1b68ab7acc26eadc7a1ced5c75bb9bdde7d59c35fa688edf2dad9de95b",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "SoundService.RespectFilteringEnabled",
+      "summary": "Sets whether `Class.Sound` playback from a client will replicate to the\nserver.\n",
+      "description": "This property determines whether `Class.Sound` playback is replicated from\nthe client to the server, and therefore from the server. In other words,\nwhen a `Class.LocalScript` calls `Class.Sound:Play()|Play()` and this\nproperty is `true`, the sound will only play on the respective client. If\nthis property is `false`, other clients will also hear the sound.\n\nDefault is `true`, meaning filtering is enabled.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

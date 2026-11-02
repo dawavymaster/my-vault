@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ScrollingFrame/properties/ScrollingFrame.HorizontalScrollBarInset",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ScrollingFrame.yaml",
+  "source_sha256": "e08dcfb8d9de984ff41e7dca14e4972958cc9a3d48c04b3c3c8b75774b674e1a",
+  "member_sha256": "208d7a50085501f788167bb41e6c4d86cc9f80c83f08960398e70a2bae8f65be",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ScrollingFrame.HorizontalScrollBarInset",
+      "summary": "Indicates whether `Class.ScrollingFrame.CanvasSize|CanvasSize` is inset by\n`Class.ScrollingFrame.ScrollBarThickness|ScrollBarThickness` on the\nhorizontal axis.\n",
+      "description": "Indicates whether the scrollable canvas is inset by\n`Class.ScrollingFrame.ScrollBarThickness|ScrollBarThickness` to account\nfor the horizontal scroll bar. Because the horizontal scroll bar occupies\nspace along the bottom edge, this inset reduces the canvas height.\nDefaults to `Enum.ScrollBarInset.None`.\n\n- `Enum.ScrollBarInset|None` — the canvas is never inset; content may be\n  obscured behind the horizontal scroll bar when it is visible.\n- `Enum.ScrollBarInset|ScrollBar` — the canvas is inset only while the\n  horizontal scroll bar is visible.\n- `Enum.ScrollBarInset|Always` — the canvas is always inset regardless of\n  whether the horizontal scroll bar is visible.\n",
+      "code_samples": [],
+      "type": "ScrollBarInset",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Scrolling",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

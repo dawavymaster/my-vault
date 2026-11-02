@@ -1,0 +1,5 @@
+Original Blender 4.4.3 camera/contact experiment. Factory-startup background process; no live game or live Blender scene changed. contact_camera_blocking.blend is the 72-frame object-keyed scene. blocking-preview.mp4 is a 3-second original research preview, not downloaded reference media. The primitive actors stretch limbs and slide feet; this is not a finished performance.
+
+IMPORTANT: experiment.json is the initial, superseded stage. crossed-024.png, crossed-030.png and crossed-036.png are intentionally retained failed controls: timeline camera markers overrode the requested camera. Only crossed-v2-* files are corrected opposite-side controls. camera-repair.json records the repair. package.json and visibility-probes.json contain current scope. Four torso-corner rays hit a pillar while the torso-center ray stays clear. The tested bounds remain inside the image; no clipping or blocked-center conclusion is supported.
+
+All 72 preview frames decoded. Root visually reviewed 18 timeline positions and three corrected controls, not continuous playback. ARDY files are official demonstration references; the AI model was not installed or executed.

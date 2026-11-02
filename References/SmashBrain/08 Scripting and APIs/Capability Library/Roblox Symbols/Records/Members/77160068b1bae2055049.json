@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/BasePart/properties/BasePart.Anchored",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BasePart.yaml",
+  "source_sha256": "f5d0f480c5d10d86fd1a197ce1594cc54e5f6308679975e1a28235704c4f4e1e",
+  "member_sha256": "db4a2654d8bfc03b202240bd7a8012c821fb3327858d775152ef536b361e0024",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BasePart.Anchored",
+      "summary": "Determines whether a part is immovable by physics.\n",
+      "description": "The `Anchored` property determines whether the part will be immovable by\nphysics. When enabled, a part will never change position due to gravity,\nother part collisions, overlapping other parts, or any other\nphysics-related causes. As a result, two anchored parts will never fire\nthe `Class.BasePart.Touched|Touched` event on each other.\n\nAn anchored part may still be moved by changing its\n`Class.BasePart.CFrame|CFrame` or `Class.BasePart.Position|Position`, and\nit still may have a nonzero\n`Class.BasePart.AssemblyLinearVelocity|AssemblyLinearVelocity` and\n`Class.BasePart.AssemblyAngularVelocity|AssemblyAngularVelocity`.\n\nFinally, if an unanchored part is joined with an anchored part through an\nobject like a `Class.Weld`, it too will act anchored. If such a joint\nbreaks, the part may be affected by physics again. See\n[Assemblies](../../../physics/assemblies.md) for more details.\n\nNetwork ownership cannot be set on anchored parts. If a part's anchored\nstatus changes on the server, the network ownership of that part will be\naffected.\n",
+      "code_samples": [
+        "Part-Anchored-Toggle"
+      ],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Part",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/VideoFrame/properties/VideoFrame.Video",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VideoFrame.yaml",
+  "source_sha256": "0a1984d9b1148bddea21705f52789d59eeadbc381d9bb29b2f1b4486bd751c67",
+  "member_sha256": "b2d7503617f6bbf3351d55052e42d7b08b51f60f68ec83467a86f2d81228ae26",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "VideoFrame.Video",
+      "summary": "The content ID of the video file a `Class.VideoFrame` object is associated\nwith.\n",
+      "description": "The content ID of the video file a `Class.VideoFrame` object is associated\nwith. To save resources and improve performance, set this property to `\"\"`\nwhen the `Class.VideoFrame` is not visible or in use.\n",
+      "code_samples": [
+        "creating-and-playing-a-video"
+      ],
+      "type": "ContentId",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Video",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio",
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

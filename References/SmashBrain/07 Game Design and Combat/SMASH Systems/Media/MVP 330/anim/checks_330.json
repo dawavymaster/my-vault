@@ -1,0 +1,898 @@
+{
+ "V1": {
+  "name": "Superhero landing",
+  "length": 4.6,
+  "keys": {
+   "Root": 60,
+   "Neck": 64,
+   "Right": 87,
+   "Left": 57,
+   "RLeg": 58,
+   "LLeg": 59,
+   "Pos": 55
+  },
+  "fk_baked": {
+   "maxJointStepDegPerFrame_excludingListed": 26.3,
+   "at": [
+    1.467,
+    "Left"
+   ],
+   "over31_all": [
+    [
+     1.967,
+     "Right",
+     33.5,
+     "fist-to-sky whip"
+    ]
+   ],
+   "listedExceptions": [
+    [
+     1.9,
+     2.0,
+     "Right",
+     "fist-to-sky whip"
+    ]
+   ],
+   "limbCornersBelowMinus0.05": [],
+   "belowCount": 0,
+   "ledgerPinnedDrift_from_to_perFrame_total": {
+    "RLeg": [
+     [
+      1.43,
+      1.53,
+      0.001,
+      0.001
+     ],
+     [
+      1.83,
+      4.6,
+      0.007,
+      0.001
+     ]
+    ],
+    "LLeg": [
+     [
+      0.57,
+      4.6,
+      0.006,
+      0.001
+     ]
+    ]
+   },
+   "heuristicLowFootDrift_from_to_perFrame_total": {
+    "RLeg": [
+     [
+      0.57,
+      1.57,
+      0.062,
+      0.097
+     ],
+     [
+      2.47,
+      4.6,
+      0.005,
+      0.005
+     ]
+    ],
+    "LLeg": [
+     [
+      0.57,
+      4.6,
+      0.006,
+      0.001
+     ]
+    ]
+   },
+   "heuristicRule": "fk.py rule: any leg whose lowest corner is < 0.12 above the floor from 0.55 s counts as planted (also catches lift-off/touch-down frames of steps)"
+  },
+  "solver": {
+   "maxStep": 33.6,
+   "at": [
+    1.967,
+    "Right"
+   ],
+   "below": 0,
+   "maxHipSplayWhenRootBelow0.6": 7.9,
+   "pinnedDrift_from_to_perFrame_total": {
+    "RLeg": [
+     [
+      1.43,
+      1.53,
+      0.0,
+      0.0
+     ],
+     [
+      1.83,
+      4.6,
+      0.0,
+      0.0
+     ]
+    ],
+    "LLeg": [
+     [
+      0.57,
+      4.6,
+      0.0,
+      0.0
+     ]
+    ]
+   }
+  },
+  "swingFoot_dragUnder0.03_skim0.03to0.12": {
+   "dragFrames": [],
+   "skimFrames": [
+    [
+     1.567,
+     "RLeg",
+     0.089,
+     0.062
+    ],
+    [
+     1.733,
+     "RLeg",
+     0.058,
+     0.501
+    ]
+   ]
+  }
+ },
+ "V2": {
+  "name": "Ground-pound roar",
+  "length": 4.6,
+  "keys": {
+   "Root": 69,
+   "Neck": 67,
+   "Right": 83,
+   "Left": 85,
+   "RLeg": 73,
+   "LLeg": 75,
+   "Pos": 65
+  },
+  "fk_baked": {
+   "maxJointStepDegPerFrame_excludingListed": 23.1,
+   "at": [
+    1.2,
+    "RLeg"
+   ],
+   "over31_all": [
+    [
+     1.833,
+     "RLeg",
+     36.0,
+     "stomp drive-down"
+    ],
+    [
+     1.867,
+     "RLeg",
+     33.0,
+     "stomp drive-down"
+    ],
+    [
+     1.933,
+     "Right",
+     34.1,
+     "roar arm fling"
+    ],
+    [
+     1.933,
+     "Left",
+     34.1,
+     "roar arm fling"
+    ],
+    [
+     1.967,
+     "Right",
+     33.6,
+     "roar arm fling"
+    ],
+    [
+     1.967,
+     "Left",
+     33.6,
+     "roar arm fling"
+    ],
+    [
+     2.0,
+     "Right",
+     36.5,
+     "roar arm fling"
+    ],
+    [
+     2.0,
+     "Left",
+     36.5,
+     "roar arm fling"
+    ]
+   ],
+   "listedExceptions": [
+    [
+     1.9,
+     2.04,
+     "Right",
+     "roar arm fling"
+    ],
+    [
+     1.9,
+     2.04,
+     "Left",
+     "roar arm fling"
+    ],
+    [
+     1.8,
+     1.94,
+     "RLeg",
+     "stomp drive-down"
+    ]
+   ],
+   "limbCornersBelowMinus0.05": [],
+   "belowCount": 0,
+   "ledgerPinnedDrift_from_to_perFrame_total": {
+    "RLeg": [
+     [
+      0.57,
+      1.5,
+      0.004,
+      0.002
+     ],
+     [
+      1.97,
+      4.6,
+      0.01,
+      0.0
+     ]
+    ],
+    "LLeg": [
+     [
+      0.57,
+      4.6,
+      0.012,
+      0.002
+     ]
+    ]
+   },
+   "heuristicLowFootDrift_from_to_perFrame_total": {
+    "RLeg": [
+     [
+      0.57,
+      1.53,
+      0.118,
+      0.117
+     ],
+     [
+      1.9,
+      4.6,
+      0.01,
+      0.006
+     ]
+    ],
+    "LLeg": [
+     [
+      0.57,
+      1.57,
+      0.004,
+      0.002
+     ],
+     [
+      1.9,
+      3.7,
+      0.007,
+      0.001
+     ]
+    ]
+   },
+   "heuristicRule": "fk.py rule: any leg whose lowest corner is < 0.12 above the floor from 0.55 s counts as planted (also catches lift-off/touch-down frames of steps)"
+  },
+  "solver": {
+   "maxStep": 36.5,
+   "at": [
+    2.0,
+    "Right"
+   ],
+   "below": 0,
+   "maxHipSplayWhenRootBelow0.6": 10.0,
+   "pinnedDrift_from_to_perFrame_total": {
+    "RLeg": [
+     [
+      0.57,
+      1.5,
+      0.0,
+      0.0
+     ],
+     [
+      1.97,
+      4.6,
+      0.0,
+      0.0
+     ]
+    ],
+    "LLeg": [
+     [
+      0.57,
+      4.6,
+      0.0,
+      0.0
+     ]
+    ]
+   }
+  },
+  "swingFoot_dragUnder0.03_skim0.03to0.12": {
+   "dragFrames": [],
+   "skimFrames": [
+    [
+     1.533,
+     "RLeg",
+     0.058,
+     0.118
+    ],
+    [
+     1.9,
+     "RLeg",
+     0.031,
+     0.219
+    ]
+   ]
+  }
+ },
+ "V3": {
+  "name": "Acrobat",
+  "length": 4.6,
+  "keys": {
+   "Root": 42,
+   "Neck": 56,
+   "Right": 58,
+   "Left": 64,
+   "RLeg": 52,
+   "LLeg": 53,
+   "Pos": 53
+  },
+  "fk_baked": {
+   "maxJointStepDegPerFrame_excludingListed": 29.6,
+   "at": [
+    1.667,
+    "Right"
+   ],
+   "over31_all": [
+    [
+     0.067,
+     "RLeg",
+     48.0,
+     "front flip spin"
+    ],
+    [
+     0.067,
+     "LLeg",
+     36.2,
+     "front flip spin"
+    ],
+    [
+     0.1,
+     "RLeg",
+     41.9,
+     "front flip spin"
+    ],
+    [
+     0.1,
+     "LLeg",
+     31.6,
+     "front flip spin"
+    ],
+    [
+     0.167,
+     "Right",
+     33.5,
+     "front flip spin"
+    ],
+    [
+     0.167,
+     "Left",
+     35.4,
+     "front flip spin"
+    ],
+    [
+     0.2,
+     "Right",
+     33.1,
+     "front flip spin"
+    ],
+    [
+     0.2,
+     "Left",
+     33.0,
+     "front flip spin"
+    ]
+   ],
+   "listedExceptions": [
+    [
+     0.0,
+     0.56,
+     "*",
+     "front flip spin"
+    ]
+   ],
+   "limbCornersBelowMinus0.05": [],
+   "belowCount": 0,
+   "ledgerPinnedDrift_from_to_perFrame_total": {
+    "RLeg": [
+     [
+      0.57,
+      4.6,
+      0.008,
+      0.0
+     ]
+    ],
+    "LLeg": [
+     [
+      0.57,
+      1.57,
+      0.006,
+      0.001
+     ],
+     [
+      1.8,
+      4.6,
+      0.007,
+      0.001
+     ]
+    ]
+   },
+   "heuristicLowFootDrift_from_to_perFrame_total": {
+    "RLeg": [
+     [
+      0.57,
+      4.6,
+      0.008,
+      0.0
+     ]
+    ],
+    "LLeg": [
+     [
+      0.57,
+      1.57,
+      0.006,
+      0.001
+     ],
+     [
+      1.9,
+      3.7,
+      0.006,
+      0.002
+     ]
+    ]
+   },
+   "heuristicRule": "fk.py rule: any leg whose lowest corner is < 0.12 above the floor from 0.55 s counts as planted (also catches lift-off/touch-down frames of steps)"
+  },
+  "solver": {
+   "maxStep": 29.6,
+   "at": [
+    1.667,
+    "Right"
+   ],
+   "below": 0,
+   "maxHipSplayWhenRootBelow0.6": 16.9,
+   "pinnedDrift_from_to_perFrame_total": {
+    "RLeg": [
+     [
+      0.57,
+      4.6,
+      0.0,
+      0.0
+     ]
+    ],
+    "LLeg": [
+     [
+      0.57,
+      1.57,
+      0.0,
+      0.0
+     ],
+     [
+      1.8,
+      4.6,
+      0.0,
+      0.0
+     ]
+    ]
+   }
+  },
+  "swingFoot_dragUnder0.03_skim0.03to0.12": {
+   "dragFrames": [],
+   "skimFrames": [
+    [
+     1.767,
+     "LLeg",
+     0.079,
+     0.548
+    ]
+   ]
+  }
+ },
+ "V4": {
+  "name": "Power-up",
+  "length": 4.6,
+  "keys": {
+   "Root": 44,
+   "Neck": 53,
+   "Right": 56,
+   "Left": 56,
+   "RLeg": 49,
+   "LLeg": 52,
+   "Pos": 65
+  },
+  "fk_baked": {
+   "maxJointStepDegPerFrame_excludingListed": 25.3,
+   "at": [
+    2.333,
+    "Right"
+   ],
+   "over31_all": [],
+   "listedExceptions": [],
+   "limbCornersBelowMinus0.05": [],
+   "belowCount": 0,
+   "ledgerPinnedDrift_from_to_perFrame_total": {
+    "RLeg": [
+     [
+      0.6,
+      2.43,
+      0.01,
+      0.003
+     ]
+    ],
+    "LLeg": [
+     [
+      0.6,
+      2.43,
+      0.01,
+      0.004
+     ]
+    ]
+   },
+   "heuristicLowFootDrift_from_to_perFrame_total": {
+    "RLeg": [
+     [
+      0.6,
+      2.23,
+      0.01,
+      0.001
+     ]
+    ],
+    "LLeg": [
+     [
+      0.6,
+      1.6,
+      0.01,
+      0.0
+     ],
+     [
+      2.2,
+      2.6,
+      0.043,
+      0.074
+     ]
+    ]
+   },
+   "heuristicRule": "fk.py rule: any leg whose lowest corner is < 0.12 above the floor from 0.60 s counts as planted (also catches lift-off/touch-down frames of steps)"
+  },
+  "solver": {
+   "maxStep": 25.3,
+   "at": [
+    2.333,
+    "Right"
+   ],
+   "below": 0,
+   "maxHipSplayWhenRootBelow0.6": 0,
+   "pinnedDrift_from_to_perFrame_total": {
+    "RLeg": [
+     [
+      0.6,
+      2.43,
+      0.0,
+      0.0
+     ]
+    ],
+    "LLeg": [
+     [
+      0.6,
+      2.43,
+      0.0,
+      0.0
+     ]
+    ]
+   }
+  },
+  "swingFoot_dragUnder0.03_skim0.03to0.12": {
+   "dragFrames": [],
+   "skimFrames": []
+  }
+ },
+ "V5": {
+  "name": "Swagger walk-in",
+  "length": 4.6,
+  "keys": {
+   "Root": 64,
+   "Neck": 60,
+   "Right": 69,
+   "Left": 69,
+   "RLeg": 67,
+   "LLeg": 68,
+   "Pos": 69
+  },
+  "fk_baked": {
+   "maxJointStepDegPerFrame_excludingListed": 23.2,
+   "at": [
+    1.6,
+    "RLeg"
+   ],
+   "over31_all": [],
+   "listedExceptions": [],
+   "limbCornersBelowMinus0.05": [],
+   "belowCount": 0,
+   "ledgerPinnedDrift_from_to_perFrame_total": {
+    "RLeg": [
+     [
+      0.0,
+      0.53,
+      0.004,
+      0.001
+     ],
+     [
+      0.97,
+      1.5,
+      0.003,
+      0.001
+     ],
+     [
+      1.8,
+      4.6,
+      0.007,
+      0.0
+     ]
+    ],
+    "LLeg": [
+     [
+      0.0,
+      0.07,
+      0.001,
+      0.001
+     ],
+     [
+      0.5,
+      0.97,
+      0.002,
+      0.001
+     ],
+     [
+      1.43,
+      4.6,
+      0.006,
+      0.002
+     ]
+    ]
+   },
+   "heuristicLowFootDrift_from_to_perFrame_total": {
+    "RLeg": [
+     [
+      0.0,
+      0.2,
+      0.003,
+      0.001
+     ],
+     [
+      0.4,
+      0.63,
+      0.578,
+      0.682
+     ],
+     [
+      0.87,
+      1.07,
+      0.194,
+      0.201
+     ],
+     [
+      1.33,
+      1.6,
+      0.86,
+      1.141
+     ],
+     [
+      1.7,
+      2.0,
+      0.524,
+      0.721
+     ]
+    ],
+    "LLeg": [
+     [
+      0.0,
+      0.2,
+      0.512,
+      0.649
+     ],
+     [
+      0.43,
+      0.63,
+      0.062,
+      0.061
+     ],
+     [
+      0.87,
+      1.1,
+      0.742,
+      1.031
+     ],
+     [
+      1.33,
+      1.6,
+      0.152,
+      0.155
+     ],
+     [
+      1.73,
+      4.6,
+      0.006,
+      0.001
+     ]
+    ]
+   },
+   "heuristicRule": "fk.py rule: any leg whose lowest corner is < 0.12 above the floor from 0.00 s counts as planted (also catches lift-off/touch-down frames of steps)"
+  },
+  "solver": {
+   "maxStep": 23.2,
+   "at": [
+    1.6,
+    "RLeg"
+   ],
+   "below": 0,
+   "maxHipSplayWhenRootBelow0.6": 0,
+   "pinnedDrift_from_to_perFrame_total": {
+    "RLeg": [
+     [
+      0.0,
+      0.53,
+      0.0,
+      0.0
+     ],
+     [
+      0.97,
+      1.5,
+      0.0,
+      0.0
+     ],
+     [
+      1.8,
+      4.6,
+      0.0,
+      0.0
+     ]
+    ],
+    "LLeg": [
+     [
+      0.0,
+      0.07,
+      0.0,
+      0.0
+     ],
+     [
+      0.5,
+      0.97,
+      0.0,
+      0.0
+     ],
+     [
+      1.43,
+      4.6,
+      0.0,
+      0.0
+     ]
+    ]
+   }
+  },
+  "swingFoot_dragUnder0.03_skim0.03to0.12": {
+   "dragFrames": [],
+   "skimFrames": [
+    [
+     0.167,
+     "LLeg",
+     0.099,
+     0.152
+    ],
+    [
+     0.2,
+     "LLeg",
+     0.078,
+     0.512
+    ],
+    [
+     0.433,
+     "LLeg",
+     0.052,
+     0.438
+    ],
+    [
+     0.467,
+     "LLeg",
+     0.052,
+     0.062
+    ],
+    [
+     0.6,
+     "RLeg",
+     0.068,
+     0.118
+    ],
+    [
+     0.633,
+     "RLeg",
+     0.119,
+     0.578
+    ],
+    [
+     0.867,
+     "RLeg",
+     0.093,
+     0.627
+    ],
+    [
+     0.9,
+     "RLeg",
+     0.048,
+     0.194
+    ],
+    [
+     1.067,
+     "LLeg",
+     0.032,
+     0.278
+    ],
+    [
+     1.1,
+     "LLeg",
+     0.107,
+     0.742
+    ],
+    [
+     1.333,
+     "LLeg",
+     0.074,
+     0.529
+    ],
+    [
+     1.367,
+     "LLeg",
+     0.058,
+     0.152
+    ],
+    [
+     1.567,
+     "RLeg",
+     0.052,
+     0.297
+    ],
+    [
+     1.6,
+     "RLeg",
+     0.077,
+     0.86
+    ],
+    [
+     1.7,
+     "RLeg",
+     0.093,
+     0.168
+    ],
+    [
+     1.733,
+     "RLeg",
+     0.035,
+     0.524
+    ],
+    [
+     1.767,
+     "RLeg",
+     0.046,
+     0.192
+    ]
+   ]
+  }
+ }
+}

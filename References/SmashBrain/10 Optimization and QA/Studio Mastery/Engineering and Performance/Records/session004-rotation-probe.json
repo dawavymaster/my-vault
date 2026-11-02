@@ -1,0 +1,72 @@
+{
+  "scope": "saved synthetic Blender4.4.3 scenes only; single-axis local shoulder rotation",
+  "started_utc": "2026-10-25T11:11:42.642602+00:00",
+  "finished_utc": "2026-10-25T11:11:42.652812+00:00",
+  "blender_version": "4.4.3",
+  "build_hash": "802179c51ccc",
+  "script_sha256": "08100b849abbc8f023c01e3dac0f32debc0a066eaa2f91398fd25360710263c9",
+  "inputs": [
+    {
+      "file": "integer-rate-source.blend",
+      "sha256": "cef5707c14ef1a276bd626126383d66ae8d637f180ab82dd0b19af1938b57a15"
+    },
+    {
+      "file": "integer-rate-destination.blend",
+      "sha256": "55fbceffec837011b77ce13d1986b9f27f8a28752a46819f95379b4a4506899d"
+    }
+  ],
+  "source_rotation_mode": "XYZ",
+  "destination_rotation_mode": "QUATERNION",
+  "rows": [
+    {
+      "source_frame": 24.25,
+      "destination_frame": 13.25,
+      "source_angle_radians": 0.05000000819563866,
+      "destination_angle_radians": 0.03894561901688576,
+      "source_to_slerp_component_error": 5.587935447692871e-09,
+      "destination_to_nlerp_component_error": 1.5235163268286442e-08,
+      "source_to_destination_component_error": 0.005527191656699264
+    },
+    {
+      "source_frame": 24.5,
+      "destination_frame": 13.5,
+      "source_angle_radians": 0.4000000059604645,
+      "destination_angle_radians": 0.4000000059604645,
+      "source_to_slerp_component_error": 6.143906154658885e-08,
+      "destination_to_nlerp_component_error": 5.968370705246749e-08,
+      "source_to_destination_component_error": 3.0710273076375983e-09
+    },
+    {
+      "source_frame": 24.75,
+      "destination_frame": 13.75,
+      "source_angle_radians": 0.75,
+      "destination_angle_radians": 0.761054515838623,
+      "source_to_slerp_component_error": 6.664001874625056e-08,
+      "destination_to_nlerp_component_error": 3.001550859659859e-08,
+      "source_to_destination_component_error": 0.005527260887026321
+    }
+  ],
+  "checks": [
+    {
+      "name": "source quarter samples match same-axis slerp control",
+      "passed": true
+    },
+    {
+      "name": "destination samples match normalized component interpolation",
+      "passed": true
+    },
+    {
+      "name": "midpoint agreement conceals quarter disagreement",
+      "passed": true
+    }
+  ],
+  "passed": 3,
+  "total": 3,
+  "success": true,
+  "limits": [
+    "No arbitrary multi-axis rotation equivalence claim.",
+    "No modification or save of input scenes.",
+    "No Studio or Eclipse operation.",
+    "Component metric is sign-aware quaternion distance, not degrees or spatial distance."
+  ]
+}

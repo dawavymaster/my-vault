@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/BodyAngularVelocity/properties/BodyAngularVelocity.P",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BodyAngularVelocity.yaml",
+  "source_sha256": "dec5c9d75d2cdd88b9f2c21e911f6591de6d91ecbc759b6a9b51e25eab93f44a",
+  "member_sha256": "88df8f59b9f2add35aad314380a2ca5af474b0ff0a3cf34d9837a9dead491fcd",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BodyAngularVelocity.P",
+      "summary": "Determines how aggressive of a torque is applied in reaching the goal\nangular velocity.\n",
+      "description": "This property determines how much power is used while applying torque in\norder to reach the goal\n`Class.BodyAngularVelocity.AngularVelocity|AngularVelocity`. The higher\nthis value, the more power will be used and the faster it will be used.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Goals",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "Deprecated"
+    ],
+    "deprecation_message": "This object is deprecated and should not be used for new work. Use\n`Class.AngularVelocity` instead, and see the\n[legacy conversion notes](../../../physics/mover-constraints.md#legacy-mover-conversion).\n",
+    "inherits": [
+      "BodyMover"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

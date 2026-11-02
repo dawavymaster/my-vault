@@ -1,0 +1,75 @@
+{
+  "symbol_id": "datatypes/ColorSequence/constructors/ColorSequence.new",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/ColorSequence.yaml",
+  "source_sha256": "63f0c76cd3257eeda1dd00e4f27d5ee3c0712cf09ac705d64e4e2df7cb0a5c7f",
+  "member_sha256": "4395ed64de4b774a4c7e515964aaa504f475797b76eec9d6084f70850c81ae7d",
+  "source_ordinals": [
+    0,
+    1,
+    2
+  ],
+  "member_kind": "constructors",
+  "source_members": [
+    {
+      "name": "ColorSequence.new",
+      "summary": "Returns a new `Datatype.ColorSequence` that is entirely the specified\ncolor.\n",
+      "description": "Returns a sequence of two keypoints with `c` for both the start and end\nvalues.\n\n```lua\nlocal colorSequence = ColorSequence.new(c)\n-- Equivalent to\nlocal colorSequence = ColorSequence.new{\n    ColorSequenceKeypoint.new(0, c),\n    ColorSequenceKeypoint.new(1, c)\n}\n```\n",
+      "parameters": [
+        {
+          "name": "c",
+          "type": "Color3",
+          "default": null,
+          "summary": "The `Datatype.Color3` value used for both the start and end of the\nsequence.\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    },
+    {
+      "name": "ColorSequence.new",
+      "summary": "Returns a new `Datatype.ColorSequence` with `c0` as the start value and\n`c1` as the end value.\n",
+      "description": "Returns a new `Datatype.ColorSequence` with `c0` as the start value and\n`c1` as the end value.\n\n```lua\nlocal colorSequence = ColorSequence.new(c0, c1)\n-- Equivalent to\nlocal colorSequence = ColorSequence.new{\n    ColorSequenceKeypoint.new(0, c0),\n    ColorSequenceKeypoint.new(1, c1)\n}\n```\n",
+      "parameters": [
+        {
+          "name": "c0",
+          "type": "Color3",
+          "default": null,
+          "summary": "The `Datatype.Color3` value at the start of the sequence (time 0).\n"
+        },
+        {
+          "name": "c1",
+          "type": "Color3",
+          "default": null,
+          "summary": "The `Datatype.Color3` value at the end of the sequence (time 1).\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    },
+    {
+      "name": "ColorSequence.new",
+      "summary": "Returns a new `Datatype.ColorSequence` from an array of\n`Datatype.ColorSequenceKeypoint|ColorSequenceKeypoints`.\n",
+      "description": "Returns a new `Datatype.ColorSequence` from an array of\n`Datatype.ColorSequenceKeypoint|ColorSequenceKeypoints`. The keypoints\nmust be in a non-descending time value order. At least two keypoints must\nbe provided, and they must have a time value of `0` (first) and `1`\n(last).\n\n```lua\nlocal red = Color3.fromRGB(255, 0, 0)\nlocal cyan = Color3.fromRGB(0, 190, 200)\nlocal purple = Color3.fromRGB(190, 0, 255)\n\nlocal colorSequence = ColorSequence.new{\n    ColorSequenceKeypoint.new(0, red),\n    ColorSequenceKeypoint.new(0.5, cyan),\n    ColorSequenceKeypoint.new(1, purple)\n}\n```\n",
+      "parameters": [
+        {
+          "name": "keypoints",
+          "type": "Array",
+          "default": null,
+          "summary": "An array of `Datatype.ColorSequenceKeypoint` values ordered by\nnon-descending time, starting at time 0 and ending at time 1. Must\ncontain at least 2 and no more than 20 keypoints.\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

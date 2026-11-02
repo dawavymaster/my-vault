@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/MeshPart/properties/MeshPart.MeshContent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MeshPart.yaml",
+  "source_sha256": "b8d4dabea775a6de8916eed16d88304fdf4c3bb3225f7548b45eab18d7c71052",
+  "member_sha256": "d6bef8c654aeffcc786103d44ad7abba0972765771584f4dfaaeb8d515f1fc29",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "MeshPart.MeshContent",
+      "summary": "The mesh that is displayed on the `Class.MeshPart`. Supports\n[asset URIs](../../../projects/assets/index.md#asset-uris) and\n`Class.EditableMesh` objects.\n",
+      "description": "The mesh that is displayed on the `Class.MeshPart`. Supports\n[asset URIs](../../../projects/assets/index.md#asset-uris) and\n`Class.EditableMesh` objects.\n\nNote that this property cannot be changed directly by scripts, as the\ncollision geometry of the mesh cannot be recomputed in real time. See\n`Class.AssetService:CreateMeshPartAsync()` as a method to create a new\n`Class.MeshPart` from a given `Datatype.Content` with a specified\n`Class.MeshPart.CollisionFidelity|CollisionFidelity`.\n`Class.MeshPart:ApplyMesh()` can be used to overwrite the\n`Class.MeshPart.MeshContent|MeshContent`,\n`Class.MeshPart.TextureContent|TextureContent`, and collision geometry of\nan existing `Class.MeshPart`.\n",
+      "code_samples": [],
+      "type": "Content",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "NotAccessibleSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "TriangleMeshPart"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

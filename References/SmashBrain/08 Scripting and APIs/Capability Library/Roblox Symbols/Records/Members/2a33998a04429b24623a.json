@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/TextLabel/properties/TextLabel.RichText",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextLabel.yaml",
+  "source_sha256": "2591bdc586ffd70b3792fa6705e26b5a64867446d9a155fed0c4b8e78d468991",
+  "member_sha256": "b35f86084960f14d1bbc22c750faff303010c2df99fe44cd1c11495a8aa71c55",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextLabel.RichText",
+      "summary": "Determines whether the `Class.TextLabel` renders its text using rich text\nformatting.\n",
+      "description": "This property determines whether the `Class.TextLabel` renders its text\nusing [rich text](../../../ui/rich-text.md) markup to style sections of\nthe string in bold, italics, specific colors, and more.\n\nTo use rich text, simply include rich text formatting tags in the\n`Class.TextLabel.Text|Text` string.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Text",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiLabel"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

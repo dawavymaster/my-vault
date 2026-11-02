@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/ClimbController/properties/ClimbController.BalanceSpeed",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ClimbController.yaml",
+  "source_sha256": "967e6920ab25ddab6debd8b13f67dd831f00bfb88749ce706b8012317e432176",
+  "member_sha256": "f45b0c43efac5dc624e39f8eacb35680eae6ac843171531eb7f3c8089159b373",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ClimbController.BalanceSpeed",
+      "summary": "The maximum angular speed used to align the\n`Class.ControllerManager.RootPart` upright and with the climbed surface.\n",
+      "description": "The maximum angular speed used to align the\n`Class.ControllerManager.RootPart` upright and aligned to the\n`Class.ControllerManager.ClimbSensor.HitNormal`. A lower value means it\ntakes longer for the root part to recover to the align position when\nmisaligned. A higher value results in a quicker recovery.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Balance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "ControllerBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

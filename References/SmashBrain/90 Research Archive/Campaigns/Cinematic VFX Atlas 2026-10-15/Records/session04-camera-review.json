@@ -1,0 +1,168 @@
+{
+  "reviewedUtc": "2026-10-16T09:12:30.950518+00:00",
+  "scope": "Read four scripts and four JSON artifacts; inspected side comparison and all three timeline contact sheets; independently decoded existing MP4 and verified saved-image hashes. No Blender rerender, live app, installation or new download.",
+  "findings": [
+    {
+      "priority": "low",
+      "category": "reporting",
+      "location": "session04-camera/package.json: reviewState",
+      "issue": "The package still records root inspection as pending, while root reports inspecting the three timeline sheets and corrected control sheet.",
+      "recommendation": "Update the canonical package reviewState with the actual selected-frame review scope; keep continuous viewing false."
+    },
+    {
+      "priority": "low",
+      "category": "provenance",
+      "location": "session04-camera/experiment.json: frames and limits",
+      "issue": "The preserved initial-stage manifest still labels three failed crossed renders as opposite-side and says only 16 stills were rendered. camera-repair.json corrects these facts, but experiment.json itself has no stage/supersession pointer.",
+      "recommendation": "Preserve the original record, but add an explicit canonical package/README pointer marking it initial-stage evidence and directing consumers to camera-repair.json and package.json. Do not use its crossed entries as valid controls."
+    }
+  ],
+  "blockingCorrectnessFindings": [],
+  "checks": {
+    "initialMathChecksPassed": 7,
+    "initialMathChecksTotal": 7,
+    "repairChecksPassed": 9,
+    "repairChecksTotal": 9,
+    "imageHashChecks": [
+      {
+        "path": "safe-001.png",
+        "matches": true
+      },
+      {
+        "path": "safe-012.png",
+        "matches": true
+      },
+      {
+        "path": "safe-023.png",
+        "matches": true
+      },
+      {
+        "path": "safe-024.png",
+        "matches": true
+      },
+      {
+        "path": "safe-028.png",
+        "matches": true
+      },
+      {
+        "path": "safe-029.png",
+        "matches": true
+      },
+      {
+        "path": "safe-030.png",
+        "matches": true
+      },
+      {
+        "path": "safe-031.png",
+        "matches": true
+      },
+      {
+        "path": "safe-036.png",
+        "matches": true
+      },
+      {
+        "path": "safe-047.png",
+        "matches": true
+      },
+      {
+        "path": "safe-048.png",
+        "matches": true
+      },
+      {
+        "path": "safe-060.png",
+        "matches": true
+      },
+      {
+        "path": "safe-072.png",
+        "matches": true
+      },
+      {
+        "path": "crossed-024.png",
+        "matches": true
+      },
+      {
+        "path": "crossed-030.png",
+        "matches": true
+      },
+      {
+        "path": "crossed-036.png",
+        "matches": true
+      },
+      {
+        "path": "crossed-v2-024.png",
+        "matches": true
+      },
+      {
+        "path": "crossed-v2-030.png",
+        "matches": true
+      },
+      {
+        "path": "crossed-v2-036.png",
+        "matches": true
+      }
+    ],
+    "allImageHashesMatch": true,
+    "failedAndCorrectedControls": [
+      {
+        "frame": 24,
+        "failedControlEqualsSafePixels": true,
+        "correctedControlDiffersFromSafePixels": true
+      },
+      {
+        "frame": 30,
+        "failedControlEqualsSafePixels": true,
+        "correctedControlDiffersFromSafePixels": true
+      },
+      {
+        "frame": 36,
+        "failedControlEqualsSafePixels": true,
+        "correctedControlDiffersFromSafePixels": true
+      }
+    ],
+    "previewDecodedFrames": 72,
+    "previewMetadata": {
+      "ffmpeg_version": "7.1-essentials_build-www.gyan.dev built with gcc 14.2.0 (Rev1, Built by MSYS2 project)",
+      "codec": "h264",
+      "pix_fmt": "yuv420p(progressive)",
+      "fps": 24.0,
+      "source_size": [
+        640,
+        360
+      ],
+      "size": [
+        640,
+        360
+      ],
+      "rotate": 0,
+      "duration": 3.0
+    },
+    "previewHashMatches": true,
+    "timelinePNGCount": 72,
+    "renderOperationsArithmetic": 91,
+    "probedFrames": [
+      23,
+      24,
+      30,
+      47,
+      48
+    ],
+    "allProbedBoundsInside": true,
+    "minimumProbedNormalizedY": 0.0005468566669151187,
+    "contactActorACenterFirstHit": "A torso",
+    "contactActorAPillarCornerHits": 4,
+    "contactActorACornerRayCount": 8
+  },
+  "observations": [
+    "Corrected opposite-side renders reverse left/right actor ordering and introduce obvious partial pillar occlusion.",
+    "Center ray remains clear to actor A torso; four of eight torso-corner rays hit the pillar. This is not an occluded-area percentage.",
+    "All recorded whole-object projection bounds are inside at five sampled frames, with roughly 0.00055 normalized lower margin; do not claim clipping or all-frame containment.",
+    "The object-keyed figures visibly stretch limbs and slide feet; camera/blocking observations do not certify finished animation.",
+    "The 72-frame MP4 was decoded for integrity, not continuously watched; reviewer visually inspected the 18 selected timeline frames and 3 corrected control frames in existing sheets."
+  ],
+  "limitations": [
+    "No independent fresh Blender load or rerender was needed; repair behavior is supported by script inspection, recorded assertions and materially different saved controls.",
+    "Box corners and center rays do not establish full per-pixel visibility or shadow causation.",
+    "This review does not turn point coincidence into physical collision, biomechanical plausibility or Roblox runtime synchronization."
+  ],
+  "writes": "This independent review JSON only."
+}

@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/TextGenerator/properties/TextGenerator.TopP",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextGenerator.yaml",
+  "source_sha256": "2a3b33761b7b208a8c430a8f42ce539d652e609f408003d07f1661a46dca5909",
+  "member_sha256": "5c1fe49dfa571648fac8b3c6edc1fe09aa1aea9bb0a87c68626687a8ad417097",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextGenerator.TopP",
+      "summary": "Helps the AI model narrow or expand the range of possible words to sample\nfrom while generating the next token.\n",
+      "description": "Helps the model narrow or expand the range of possible words to sample\nfrom while generating the next token. This setting narrows the token\nchoices to only contain words that together make up a certain percentage\nof total likelihood (for example, 90%). A lower `TopP` means the model\nsticks to closer and more predictable choices, while a higher `TopP` opens\nthe door to more diverse and creative responses. Values outside the\naccepted range are clamped to the range of `[0.5, 1.0]`. Default is `0.9`.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

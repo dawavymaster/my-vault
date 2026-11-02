@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/Player/properties/Player.AutoJumpEnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "536d47a7325fd1f993f40537dbfc0f9c1982446287a0af65440f85d1b6ffb92a",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Player.AutoJumpEnabled",
+      "summary": "Determines whether the character of a player using a mobile device will\nautomatically jump upon hitting an obstacle.\n",
+      "description": "This property determines whether the `Class.Player.Character|Character` of\na `Class.Player` using a mobile device will automatically jump when they\nhit an obstacle. This can make levels more navigable while on a mobile\ndevice.\n\nWhen the player joins the experience, the\n`Class.StarterPlayer.AutoJumpEnabled` value determines the initial state\nof this property. Then, this property determines the value of the\n`Class.Humanoid.AutoJumpEnabled` property of the\n`Class.Player.Character|Character` on spawn. In other words, it is\npossible to set the auto-jump behavior on a per-character, per-player, and\nper-experience basis using these three properties.\n",
+      "code_samples": [
+        "Auto-Jump-Toggle"
+      ],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

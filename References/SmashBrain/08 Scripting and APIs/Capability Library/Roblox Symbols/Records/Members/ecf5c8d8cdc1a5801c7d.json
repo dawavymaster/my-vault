@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/BuoyancySensor/properties/BuoyancySensor.FullySubmerged",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BuoyancySensor.yaml",
+  "source_sha256": "32b711867cbdd8c187b2051bee91eb53d37e7f47b00a49e652fdeca2cff85f88",
+  "member_sha256": "ed1021458a8e3cdcafba49d2d89143af3dbcd3eaadcc24a3a15fa3b6c952cea4",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BuoyancySensor.FullySubmerged",
+      "summary": "True when the entirety of the `Class.BasePart` is submerged in\n`Class.Terrain` water with at least one voxel of water above it.\n",
+      "description": "This property is true when the entirety of the `Class.BasePart` is\nsubmerged in `Class.Terrain` water with at least one voxel of water above\nit.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Output",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "SensorBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

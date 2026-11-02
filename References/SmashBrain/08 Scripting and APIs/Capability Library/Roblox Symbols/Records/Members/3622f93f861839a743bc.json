@@ -1,0 +1,65 @@
+{
+  "symbol_id": "classes/ScriptEditorService/methods/ScriptEditorService:RegisterScriptAnalysisCallback",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ScriptEditorService.yaml",
+  "source_sha256": "4e75d7381c94ecd73d41a2ae65055f13daaecf982b30b0c926b193248363f55e",
+  "member_sha256": "d461c9d2b8b25fceaf047fafc3231369c7235342df062d035df0959a7ba98ea4",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ScriptEditorService:RegisterScriptAnalysisCallback",
+      "summary": "Registers a Script Analysis callback `callbackFunction` named `name` with\n`priority`.\n",
+      "description": "Registers a Script Analysis callback `callbackFunction` named `name` with\n`priority`. When Script Analysis in Studio runs, all registered callbacks\ncall in order of ascending priority. Each callback is intended to return a\nresponse table matching the format specified below. Callbacks should not\nyield.\n\nThe request table has the following format, where `script` is the\n`LuaSourceContainer` that is going to be analyzed.\n\n```\ntype Request = {\n  script: LuaSourceContainer?\n}\n```\n\nThe response table has the following format, where `diagnostics` is an\narray of diagnostic tables. Each diagnostic table has the entries listed\nbelow.\n\n```\ntype Response = {\n  diagnostics: {\n    {\n      range: {\n        start: {\n          line: number,\n          character: number,\n        },\n        [\"end\"]: {\n          line: number,\n          character: number,\n        }\n      },\n      code: string?,\n      message: string,\n      severity: Enum.Severity?,\n      codeDescription: { href: string }?\n    }\n  }\n}\n```\n\n- `range` represents a text range that should be highlighted by the\n  linter, providing what line/character to start highlighting and what\n  line/character to stop highlighting.\n- `code` is a label for the message.\n- `message` is a warning message to be displayed for the line. This will\n  also appear on a tooltip when the user hovers their cursor over the line\n  in the Script Editor.\n- `severity` is a `Enum.Severity` value for the diagnostics. This\n  determines how the diagnostic is categorized in the Script Analysis tool\n  in Studio, as well as how text is highlighted in the Script Editor.\n- `codeDescription` links to a relevant page on the creator docs. This URL\n  must be an `https` request to `create.roblox.com`; no other URLs display\n  in the editor.\n",
+      "code_samples": [
+        "ScriptEditorService-RegisterScriptAnalysisCallback"
+      ],
+      "parameters": [
+        {
+          "name": "name",
+          "type": "string",
+          "default": null,
+          "summary": "A unique identifier for this callback, used to deregister it later\nwith `Class.ScriptEditorService:DeregisterScriptAnalysisCallback()`.\n"
+        },
+        {
+          "name": "priority",
+          "type": "int",
+          "default": null,
+          "summary": "The invocation order among registered callbacks; lower values run\nfirst.\n"
+        },
+        {
+          "name": "callbackFunction",
+          "type": "Function",
+          "default": null,
+          "summary": "The function invoked during Script Analysis with the signature\n`(Request: table) -> table`, returning a response containing\ndiagnostics.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

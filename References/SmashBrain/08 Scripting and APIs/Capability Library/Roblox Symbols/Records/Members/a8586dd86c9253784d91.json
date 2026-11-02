@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/StarterPlayer/properties/StarterPlayer.CharacterJumpPower",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/StarterPlayer.yaml",
+  "source_sha256": "cf10175de35b815f3db69b18618dadc40e24d5ee8c4c7880dc7d6d06c043273a",
+  "member_sha256": "12a3fcbededa810f3ef88507500bd03da3ddec89b46b6f64a0e0795368f8bbc1",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "StarterPlayer.CharacterJumpPower",
+      "summary": "Determines the starting value of `Class.Humanoid.JumpPower` for\n`Class.Player.Character`.\n",
+      "description": "This property determines the starting value of `Class.Humanoid.JumpPower`\nfor a player's `Class.Player.Character`, with a default of `50`, minimum\nof `0`, and maximum of `1000`.\n\nThis property is only visible in the **Properties** window If\n`Class.StarterPlayer.CharacterUseJumpPower|CharacterUseJumpPower` is set\nto `true`, as it would not be relevant otherwise.\n\nSince this property is only relevant for characters being spawned in the\nfuture, changing it will not change any existing player characters.\nChanges to this property will only take effect when a player respawns.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Character Jump Settings",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

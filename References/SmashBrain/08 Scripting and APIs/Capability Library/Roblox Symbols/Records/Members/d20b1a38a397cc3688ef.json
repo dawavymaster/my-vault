@@ -1,0 +1,29 @@
+{
+  "symbol_id": "datatypes/DockWidgetPluginGuiInfo/properties/DockWidgetPluginGuiInfo.InitialEnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/DockWidgetPluginGuiInfo.yaml",
+  "source_sha256": "d3e5ed9faa1f5f66bbf636b643b5185e6f3190189182b064fb277a3a5a1fbdd5",
+  "member_sha256": "2c91a5f2dd81286bf332137512fd1db748b9eb7ec7e22c4dc0fe1fe73b3946b4",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "DockWidgetPluginGuiInfo.InitialEnabled",
+      "type": "bool",
+      "summary": "The enabled state of the `Class.PluginGui` if it does not have a saved\nstate from a previous session.\n",
+      "description": "The initial enabled state of a `Class.PluginGui` created using this\n`Datatype.DockWidgetPluginGuiInfo`. If a `Class.PluginGui` with the same\n''pluginGuiId'' has previously been created in an earlier session of\nRoblox Studio, then it will reload that saved enabled state (unless\n`InitialEnabledShouldOverrideRestore` is true).\n",
+      "default": null,
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

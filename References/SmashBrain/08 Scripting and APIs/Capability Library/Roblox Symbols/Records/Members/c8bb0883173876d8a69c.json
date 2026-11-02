@@ -1,0 +1,29 @@
+{
+  "symbol_id": "datatypes/ValueCurveKey/properties/ValueCurveKey.Interpolation",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/ValueCurveKey.yaml",
+  "source_sha256": "135bb06dff5980fb1c0f48affe8d3ace64b40df3f0268485f2d7410d3f9904ab",
+  "member_sha256": "e661af77843cee3e1ab406795552a5fd62f3d3008d645a6c5a9c2e8b0829f79b",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ValueCurveKey.Interpolation",
+      "type": "KeyInterpolationMode",
+      "summary": "The key interpolation mode for the segment started by this\n`Datatype.ValueCurveKey`.\n",
+      "description": "Specifies the interpolation mode used for the curve segment that begins at\nthis key and ends at the next key on the `Class.ValueCurve`. Each segment\nof the curve can use a different interpolation mode. The default value is\n`Enum.KeyInterpolationMode.Constant`.\n\nThe available modes are:\n\n- **Constant** — the segment holds the value of this key until the next\n  key.\n- **Linear** — the segment linearly interpolates between this key's value\n  and the next key's value.\n- **Cubic** — the segment uses a cubic Hermite spline defined by this\n  key's `Datatype.ValueCurveKey.RightTangent|RightTangent` and the next\n  key's `Datatype.ValueCurveKey.LeftTangent|LeftTangent`.\n\nNot all value types support Linear or Cubic interpolation. Non-numerical\ntypes such as strings, booleans, and enums revert to Constant\ninterpolation regardless of this setting.\n\nChanging this property to a non-cubic mode automatically clears the\n`Datatype.ValueCurveKey.RightTangent|RightTangent` of this key, because\nonly cubic segments use a right tangent.\n",
+      "default": null,
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

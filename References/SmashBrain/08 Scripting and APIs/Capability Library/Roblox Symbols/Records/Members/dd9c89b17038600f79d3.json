@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/AnimationTrack/properties/AnimationTrack.Length",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AnimationTrack.yaml",
+  "source_sha256": "ec10cd0f8e13fc44e65dc673b504744493f8047b4c422f833f143931f7e5e899",
+  "member_sha256": "2ee394d29425f3a78d7408615d88a762ef20b4a3ab38e8bf723d2ab0914d302d",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AnimationTrack.Length",
+      "summary": "A read-only property that returns the length (in seconds) of an\n`Class.AnimationTrack`. This will return `0` until the animation has fully\nloaded and thus may not be immediately available.\n",
+      "description": "A read-only property that returns the length (in seconds) of an\n`Class.AnimationTrack`. This will return `0` until the animation has fully\nloaded and thus may not be immediately available.\n\nWhen the `Class.AnimationTrack.Speed` of an `Class.AnimationTrack` is\nequal to `1`, the animation will take `Class.AnimationTrack.Length` (in\nseconds) to complete.\n",
+      "code_samples": [
+        "Animation-Speed-2"
+      ],
+      "type": "float",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Animation"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

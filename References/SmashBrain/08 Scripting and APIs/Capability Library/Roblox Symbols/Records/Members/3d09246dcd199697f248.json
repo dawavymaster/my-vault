@@ -1,0 +1,58 @@
+{
+  "symbol_id": "classes/WireframeHandleAdornment/methods/WireframeHandleAdornment:AddLine",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/WireframeHandleAdornment.yaml",
+  "source_sha256": "e2310908bf1bb1b0eae9a3c2961890b73e4baee2cc28d12c21d8748847546e44",
+  "member_sha256": "15f633420803caececa6b2c74a6c20c4b451372b44952a79f978ede1a906bcf9",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "WireframeHandleAdornment:AddLine",
+      "summary": "Adds a line to the wireframe adornment from a starting point to an ending\npoint relative to the center of the\n`Class.WireframeHandleAdornment.Adornee|Adornee`.\n",
+      "description": "This method adds a line to the wireframe adornment from a starting point\nto an ending point, both defined as a `Datatype.Vector3` relative to the\ncenter of the `Class.WireframeHandleAdornment.Adornee|Adornee`.\n\nNote that you can make a multicolor wireframe by changing the adornment's\n`Class.WireframeHandleAdornment.Color3|Color3` property before new lines\nare drawn via `Class.WireframeHandleAdornment:AddLine()|AddLine()`, as\ndemonstrated in the following code sample.\n",
+      "code_samples": [
+        "WireframeHandleAdornment-Multicolor"
+      ],
+      "parameters": [
+        {
+          "name": "from",
+          "type": "Vector3",
+          "default": null,
+          "summary": "Starting point of the line.\n"
+        },
+        {
+          "name": "to",
+          "type": "Vector3",
+          "default": null,
+          "summary": "Ending point of the line.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic",
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "HandleAdornment"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

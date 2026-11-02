@@ -1,0 +1,62 @@
+{
+  "symbol_id": "classes/OpenCloudApiV1/methods/OpenCloudApiV1:CreateUserNotificationAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/OpenCloudApiV1.yaml",
+  "source_sha256": "29f44f05191cdef6590c6c8593b848dd3906bc3178c7d751220548f9d427d9b8",
+  "member_sha256": "cb8dfec32f4fb66e485da631d1b2f5e35eb506049a979326715790206b420603",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "OpenCloudApiV1:CreateUserNotificationAsync",
+      "summary": "Deprecated method that attempted to send a user notification via Open\nCloud; always errors.\n",
+      "description": "Deprecated. Attempted to send a notification to the specified user via the\nOpen Cloud Notifications API. Always errors with\n`\"API CreateUserNotificationAsync is not enabled.\"`\n\nThe `user` parameter is the target user identifier and `userNotification`\nis an `OpenCloudModel` container (created via\n`Class.OpenCloudApiV1:CreateModel()`) populated with notification payload\nfields.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "user",
+          "type": "string",
+          "default": null,
+          "summary": "The target user identifier.\n"
+        },
+        {
+          "name": "userNotification",
+          "type": "OpenCloudModel",
+          "default": null,
+          "summary": "An `OpenCloudModel` container (from\n`Class.OpenCloudApiV1:CreateModel()`) populated with notification\npayload fields.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "OpenCloudModel",
+          "summary": "Unused; the call always errors.\n"
+        }
+      ],
+      "tags": [
+        "Yields",
+        "Deprecated"
+      ],
+      "deprecation_message": "This method is deprecated. Do not use it for new work.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Network"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated",
+      "Deprecated"
+    ],
+    "deprecation_message": "This class is deprecated and should not be used for new work. Use\n`Class.HttpService` instead and see the\n[In-experience HTTP requests guide](../../../cloud-services/http-service.md).\n",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

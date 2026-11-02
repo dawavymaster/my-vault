@@ -1,0 +1,61 @@
+{
+  "symbol_id": "classes/LocalizationTable/methods/LocalizationTable:RemoveEntry",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/LocalizationTable.yaml",
+  "source_sha256": "9741b04e4211ff4f0e66f33bed85a80eb000fb56075efa9312234999c6d3be78",
+  "member_sha256": "d7f7ebd82bd809476d90baa7a82fdcaf7f09b179a2930289792329c90eca86de",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "LocalizationTable:RemoveEntry",
+      "summary": "Removes an entry from the LocalizationTable, using the specified `key`,\n`source`, and `context` to narrow down the specific entry to be removed.\n",
+      "description": "Removes an entry from the LocalizationTable, using the specified `key`,\n`source`, and `context` to narrow down the specific entry to be removed.\n\nThe entry is identified by the (`key`, `source`, `context`) triple. If\n`key` is non-empty it alone identifies the entry because keys are unique\nwithin the table. If `key` is empty the entry is matched by the (`source`,\n`context`) pair. When no matching entry exists the call is a silent no-op.\n\nRemoving an entry deletes all of its translations and metadata. To remove\nonly a single locale's translation from an entry while keeping the entry\nitself, use `Class.LocalizationTable:RemoveEntryValue()` instead.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "key",
+          "type": "string",
+          "default": null,
+          "summary": "The unique key of the entry to remove. If non-empty, identifies the\nentry by itself.\n"
+        },
+        {
+          "name": "source",
+          "type": "string",
+          "default": null,
+          "summary": "The source text of the entry. Used with context to identify the entry\nwhen key is empty.\n"
+        },
+        {
+          "name": "context",
+          "type": "string",
+          "default": null,
+          "summary": "The `Class.Instance:GetFullName()` path used for disambiguation. Used\nwith source to identify the entry when key is empty.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

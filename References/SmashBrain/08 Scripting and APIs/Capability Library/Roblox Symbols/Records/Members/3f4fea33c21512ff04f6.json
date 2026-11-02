@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ScreenGui/properties/ScreenGui.DisplayOrder",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ScreenGui.yaml",
+  "source_sha256": "279147c10ee8dd6ecd533ff224844307b71e1999f79910d12fddde14535b985f",
+  "member_sha256": "29248ae06ebc066e6e344490eb3a26e72d1dfc9d0825a94c0a22735470253ab2",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ScreenGui.DisplayOrder",
+      "summary": "Controls the Z-index order in which multiple `Class.ScreenGui` containers\nare drawn.\n",
+      "description": "This property controls the Z-index order in which multiple\n`Class.ScreenGui` containers are drawn. Those with a higher\n`Class.ScreenGui.DisplayOrder|DisplayOrder` will be drawn on top of those\nwith a lower value.\n",
+      "code_samples": [],
+      "type": "int",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "LayerCollector"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

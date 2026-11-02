@@ -1,0 +1,54 @@
+{
+  "symbol_id": "classes/StudioService/methods/StudioService:PromptImportFile",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/StudioService.yaml",
+  "source_sha256": "f7e9a5ad6bd697851650fe11cda310cbfe105b6ad02acec1e2107a618260da2a",
+  "member_sha256": "daa6628877c19d059a8a1faf7f795b1dca805a4dd10d6a102e33f2f0d6c6d1cc",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "StudioService:PromptImportFile",
+      "summary": "Prompts the current Studio user to select one file to add as a\n`Class.File`.\n",
+      "description": "This function prompts the current Studio user to select one file, which\nwill then be loaded as a `Class.File`.\n\nSee also:\n\n- `Class.StudioService:PromptImportFiles()`, the same function but for\n  loading a list of files instead of a single file\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "fileTypeFilter",
+          "type": "Array",
+          "default": "{}",
+          "summary": "A list of file types that the user is allowed to select. File types\nare formatted without a period. For example, {\"jpg\", \"png\"} would\nallow only a JPG or PNG file to be selected. If no filter is provided,\nthe filter is `nil` and allows the user to select any file type.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Instance",
+          "summary": "The imported `Class.File`. Returns `nil` if no files were selected, or\nif the selected file was too large (FileSize greater than 100\nmegabytes).\n"
+        }
+      ],
+      "tags": [
+        "Yields",
+        "Deprecated"
+      ],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

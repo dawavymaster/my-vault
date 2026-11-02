@@ -1,0 +1,59 @@
+{
+  "symbol_id": "classes/Chat/methods/Chat:RegisterChatCallback",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Chat.yaml",
+  "source_sha256": "70b615fb1893329c848d77a859dd7c597e713ec9df67fc335f9fd28c81ef72b9",
+  "member_sha256": "414776a3904bd6719a4df9c019394fa96c62b77f210bf4db49c224a6807c3f94",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Chat:RegisterChatCallback",
+      "summary": "Register a function to be called upon the invocation of some chat system\nevent (`Class.Chat:InvokeChatCallback()|InvokeChatCallback`).\n",
+      "description": "RegisterChatCallback binds a function to some chat system event in order\nto affect the behavior of the Luau chat system. The first argument\ndetermines the event (using the `Enum.ChatCallbackType` enum) to which the\nsecond argument, the function, shall be bound. The default Luau chat\nsystem uses `Class.Chat:InvokeChatCallback()|InvokeChatCallback` to invoke\nregistered functions. Attempting to register a server- or client- only\ncallback on a peer that isn't a server or client respectively will raise\nan error. The following sections describe in what ways registered\nfunctions will be used.\n\n#### OnCreatingChatWindow\n\nClient-only. Invoked before the client constructs the chat window. Must\nreturn a table of settings to be merged into the information returned by\nthe ChatSettings module.\n\n#### OnClientFormattingMessage\n\nClient-only. Invoked before the client displays a message (whether it is a\nplayer chat message, system message, or /me command). This function is\ninvoked with the message object and may (or may not) return a table to be\nmerged into `message.ExtraData`.\n\n#### OnClientSendingMessage\n\nNot invoked at this time.\n\n#### OnServerReceivingMessage\n\nServer-only. Invoked when the server receives a message from a speaker\n(note that speakers may not necessarily be a `Class.Player` chatting).\nThis callback is called with the Message object. The function can make\nchanges to the Message object to change the manner in which the message is\nprocessed. **The Message object must be returned for this callback to do\nanything.** Setting this callback can allow the server to, for example:\n\n- Set `message.ShouldDeliver` to false in order to cancel delivery of the\n  message to players (useful for implementing a chat exclusion list)\n- Get/set the speaker's name color (`message.ExtraData.NameColor`, a\n  Color3) on a message-by-message basis\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "callbackType",
+          "type": "ChatCallbackType",
+          "default": null,
+          "summary": "The callback to which the function shall be registered (this\ndetermines in what way the function is called).\n"
+        },
+        {
+          "name": "callbackFunction",
+          "type": "Function",
+          "default": null,
+          "summary": "The function to call when the callback is invoked using\nChat:InvokeChatCallback.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "This class is deprecated. Use `Class.TextChatService` instead.\n",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

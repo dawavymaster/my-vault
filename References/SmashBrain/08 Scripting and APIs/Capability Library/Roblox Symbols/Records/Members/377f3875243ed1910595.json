@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/JointInstance/properties/JointInstance.Active",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/JointInstance.yaml",
+  "source_sha256": "7d47c6bab25bc8f5a517c2e3a29f0c176f5bf397c73218a86a66d806af28380c",
+  "member_sha256": "6a7734d97f34427e5d2ac26e9b7397fbee208a33819a0099094159cce6ef30d2",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "JointInstance.Active",
+      "summary": "Determines if the joint is currently active in the world.\n",
+      "description": "This property determines if the joint is currently active in the world.\n\nIf the `Class.JointInstance` is not in `Class.Workspace` or\n`Class.JointsService`, or one of its parts is not in `Class.Workspace`,\nthe joint will be inactive.\n\nRigid joints like `Class.Weld`, `Class.Snap`, `Class.WeldConstraint`,\n`Class.Motor`, or `Class.Motor6D` may also be disabled due to conflicts\nwith other rigid joints, such as joints between the same two parts or\nindirect cycles in the weld graph. Joints disabled this way may be\nre-enabled later when another joint or part is added or removed.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Physics"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

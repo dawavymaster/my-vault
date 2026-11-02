@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/AvatarEditorService/events/AvatarEditorService.PromptSetFavoriteCompleted",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AvatarEditorService.yaml",
+  "source_sha256": "16c9a7d3db295aee1822953bee2d5d516a2cb42e7c6e65e697c0fdbd72913064",
+  "member_sha256": "d19e68c41a07919f3d4d9165afbe4aaf0ec6b39ade8b74b5609db3082e63f9fb",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "AvatarEditorService.PromptSetFavoriteCompleted",
+      "summary": "Fires when the `Class.AvatarEditorService:PromptSetFavorite()` operation\nis completed.\n",
+      "description": "Fires when the `Class.AvatarEditorService:PromptSetFavorite()` operation\nis completed. It gives a status `Enum.AvatarPromptResult|enum` indicating\nwhether the prompt succeeded, failed or permission was not granted by the\nuser.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "result",
+          "type": "AvatarPromptResult",
+          "default": null,
+          "summary": "The result of the prompt.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Players",
+        "PlatformAvatarEditing"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

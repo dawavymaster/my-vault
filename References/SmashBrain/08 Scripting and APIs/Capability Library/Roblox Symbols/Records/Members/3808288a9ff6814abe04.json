@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/TextChatCommand/properties/TextChatCommand.SecondaryAlias",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextChatCommand.yaml",
+  "source_sha256": "16b0785aaa36d5f1b7443a5cdcc6e07792d65bdc334846c9d71ce9d49cdbb137",
+  "member_sha256": "8d74f20de0a99a2dfea47ea378ce9cdcde1e3ec3e27c1644937ae45d8115125f",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextChatCommand.SecondaryAlias",
+      "summary": "A secondary alias used to trigger the `Class.TextChatCommand`.\n",
+      "description": "A secondary alias used to trigger the `Class.TextChatCommand`, in addition\nto its `Class.TextChatCommand.PrimaryAlias|PrimaryAlias`.\n\nIf a user sends a message with `Class.TextChannel:SendAsync()` that\nmatches the `Class.TextChatCommand.SecondaryAlias|SecondaryAlias`, the\nmessage is not sent and instead `Class.TextChatCommand.Triggered` is\nfired, exactly as it is for the\n`Class.TextChatCommand.PrimaryAlias|PrimaryAlias`. Matching is\ncase-insensitive, and the alias must be followed by the end of the message\nor a space, so a `Class.TextChatCommand.SecondaryAlias|SecondaryAlias` of\n`\"/e\"` matches `\"/e\"` and `\"/e dance\"` but not `\"/emote\"`.\n\nDefaults to an empty string, in which case only the\n`Class.TextChatCommand.PrimaryAlias|PrimaryAlias` triggers the command.\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

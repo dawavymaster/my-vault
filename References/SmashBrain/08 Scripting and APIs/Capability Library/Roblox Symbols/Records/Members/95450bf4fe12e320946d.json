@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/UIGradient/properties/UIGradient.Type",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UIGradient.yaml",
+  "source_sha256": "2565dcc0332e28e383d4ed988ecb8dc394d519478c134e9f88252347266d9d31",
+  "member_sha256": "724a22f4382bbeafbab9a40d3adc1238427d1fe80fb5355e2e4ea10bce18b130",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UIGradient.Type",
+      "summary": "Determines the shape of the gradient as linear, radial, elliptical, or\nconical.\n",
+      "description": "This property determines how the gradient varies across the parent\n`Class.GuiObject`. See `Enum.GradientType` for possible values and their\neffect.\n\nSee also `Class.UIGradient.Scale|Scale` which controls how much of the\ncolor/transparency sequence is visible, and\n`Class.UIGradient.TileMode|TileMode` which determines repetition behavior.\n",
+      "code_samples": [],
+      "type": "GradientType",
+      "tags": [
+        "NotBrowsable"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "UIComponent"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

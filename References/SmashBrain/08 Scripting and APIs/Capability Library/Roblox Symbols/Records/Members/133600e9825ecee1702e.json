@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/ChangeHistoryService/events/ChangeHistoryService.OnRecordingStarted",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ChangeHistoryService.yaml",
+  "source_sha256": "95fe52effe8142a5d802bd8855da4d1046b0742b2e8bbe4a0366c78fe0567520",
+  "member_sha256": "497e51173dd6a5805668cc559fe58e4a8ae8be53dc4399f8f7df85e3a2686272",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "ChangeHistoryService.OnRecordingStarted",
+      "summary": "Fired when the user begins an action. Parameters come from\n`Class.ChangeHistoryService:TryBeginRecording()|TryBeginRecording()`.\n",
+      "description": "Fires when a plugin begins a recording with\n`Class.ChangeHistoryService:TryBeginRecording()|TryBeginRecording()`,\ncarrying the same `name` and `displayName` values that were passed to that\ncall.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "name",
+          "type": "string",
+          "default": null,
+          "summary": "Name of the action being performed suitable for logging and coding\npurposes.\n"
+        },
+        {
+          "name": "displayName",
+          "type": "string?",
+          "default": null,
+          "summary": "Name of the action being performed to display to the user.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

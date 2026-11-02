@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/TextLabel/properties/TextLabel.Text",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextLabel.yaml",
+  "source_sha256": "2591bdc586ffd70b3792fa6705e26b5a64867446d9a155fed0c4b8e78d468991",
+  "member_sha256": "e120a6f89445ad364dc875fa686edfe5ee1f8df8d6b7fb30f2d35c91a2a514da",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextLabel.Text",
+      "summary": "Determines the string rendered by the `Class.TextLabel`.\n",
+      "description": "This property determines the text content rendered by the\n`Class.TextLabel`. The visual properties of the string rendered to the\nscreen is determined by `Class.TextLabel.TextColor3|TextColor3`,\n`Class.TextLabel.TextTransparency|TextTransparency`,\n`Class.TextLabel.TextSize|TextSize`, `Class.TextLabel.Font|Font`,\n`Class.TextLabel.TextScaled|TextScaled`,\n`Class.TextLabel.TextWrapped|TextWrapped`,\n`Class.TextLabel.TextXAlignment|TextXAlignment` and\n`Class.TextLabel.TextYAlignment|TextYAlignment`.\n\nIt is possible to render emoji such as 🔒 and other symbols which aren't\naffected by the `Class.TextLabel.TextColor3|TextColor3` property. These\ncan be pasted into `Class.Script` and `Class.LocalScript` objects, as well\nas the field within the [Properties](../../../studio/properties.md)\nwindow.\n\nThis property may contain newline characters. Similarly, this property may\ncontain a tab character, but it will render as a space instead.\n",
+      "code_samples": [
+        "Fading-Banner",
+        "Emoji-in-Text"
+      ],
+      "type": "string",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Text",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiLabel"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

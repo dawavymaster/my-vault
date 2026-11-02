@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/ChangeHistoryService/methods/ChangeHistoryService:IsRecordingInProgress",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ChangeHistoryService.yaml",
+  "source_sha256": "95fe52effe8142a5d802bd8855da4d1046b0742b2e8bbe4a0366c78fe0567520",
+  "member_sha256": "a12c2c2593af9d658d3b8d10e171463040ff7a6cd2f8beda405bcbc17ce8a6e8",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ChangeHistoryService:IsRecordingInProgress",
+      "summary": "Returns whether the plugin currently has a recording in progress,\noptionally checking for a specific recording identifier.\n",
+      "description": "Reports whether the calling plugin has a recording in progress that was\nstarted with\n`Class.ChangeHistoryService:TryBeginRecording()|TryBeginRecording()`.\n\nWhen called without an `identifier`, it returns `true` if any recording is\nactive for the plugin. When an `identifier` is supplied, it returns `true`\nonly if the active recording's identifier matches that value. It returns\n`false` when the service is disabled or when the plugin has no active\nrecording.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "identifier",
+          "type": "string?",
+          "default": null,
+          "summary": "Optional identifier of a specific recording to check for. When\nomitted, the method reports whether _any_ recording is in progress for\nthe plugin.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": "`true` if a matching recording is in progress; otherwise `false`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

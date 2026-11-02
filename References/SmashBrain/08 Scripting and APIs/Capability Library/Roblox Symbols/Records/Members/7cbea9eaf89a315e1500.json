@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/Stats/properties/Stats.PhysicsStepTimeMs",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Stats.yaml",
+  "source_sha256": "8a22b1eec1f9859a7ed1bca1216c63ba001e2bdf2d7f01c64c71a4f77176a156",
+  "member_sha256": "5d4decfdf652c2f2b6a9b68f86784ca5268b4e5ac2eb5b4b6b187edc798336c9",
+  "source_ordinals": [
+    12
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Stats.PhysicsStepTimeMs",
+      "summary": "A measurement of how long it takes for the physics engine to update its\ncurrent state, in milliseconds. If this value is high, then it means the\ngame instance is under stress from the physics simulations taking place.\n",
+      "description": "A measurement of how long it takes for the physics engine to update its\ncurrent state, in milliseconds. If this value is high, then it means the\ngame instance is under stress from the physics simulations taking place.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated",
+        "Deprecated"
+      ],
+      "deprecation_message": "Use `Class.Stats.PhysicsStepTime` instead.\n",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

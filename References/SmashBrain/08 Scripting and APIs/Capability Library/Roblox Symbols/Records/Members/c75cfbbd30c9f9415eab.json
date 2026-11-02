@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/UIPageLayout/properties/UIPageLayout.Animated",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UIPageLayout.yaml",
+  "source_sha256": "e56a0c574c6c8519c3a8527ef8de18e5aef0c1224d6ea214ab0f63421f489034",
+  "member_sha256": "e2ec3f175e4fbf4d9106bac91feb8300a561389ddfba1f224c87746fd3322a84",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UIPageLayout.Animated",
+      "summary": "Whether or not to animate transitions between pages.\n",
+      "description": "When set to true, page transitions use the configured\n`Class.UIPageLayout.EasingStyle`, `Class.UIPageLayout.EasingDirection`,\nand `Class.UIPageLayout.TweenTime` to animate the movement between pages.\nWhen set to false, page transitions are instantaneous. Defaults to `true`.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "UIGridStyleLayout"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

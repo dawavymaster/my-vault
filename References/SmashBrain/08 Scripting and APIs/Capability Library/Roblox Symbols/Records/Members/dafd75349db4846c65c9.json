@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/BasePart/properties/BasePart.MaterialVariant",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BasePart.yaml",
+  "source_sha256": "f5d0f480c5d10d86fd1a197ce1594cc54e5f6308679975e1a28235704c4f4e1e",
+  "member_sha256": "b1873f66040b3e87ab50c2e5f7f5417015e205c1713378e08cd6720c7eac0d85",
+  "source_ordinals": [
+    46
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BasePart.MaterialVariant",
+      "summary": "The name of `Class.MaterialVariant`.\n",
+      "description": "The system searches the `Class.MaterialVariant` instance with the\nspecified `MaterialVariant` name and `Class.BasePart.Material|Material`\ntype. If it successfully finds a matching `Class.MaterialVariant`\ninstance, it uses that instance to replace the default material. The\ndefault material can be the built-in material or an override\n`Class.MaterialVariant` specified in `Class.MaterialService`.\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

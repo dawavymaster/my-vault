@@ -1,0 +1,54 @@
+{
+  "symbol_id": "classes/MarketplaceService/methods/MarketplaceService:RankProductsAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MarketplaceService.yaml",
+  "source_sha256": "c90a421df354f891085850ea4e96c8d489b34276bf221578179efe0bb074b86f",
+  "member_sha256": "cc346b2b62efbd7e24a4d7471306af96a2b908e1ee0c61bbea21a05176559f7d",
+  "source_ordinals": [
+    25
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "MarketplaceService:RankProductsAsync",
+      "summary": "Takes a list of product IDs and returns a personalized ordered list of\nthose products.\n",
+      "description": "Takes a list of product IDs and returns a personalized ordered list of\nthose products.\n\nThis API has a client-side throttling limit of 10 requests per minute. If\nyou exceed this limit, wait 60 seconds and make the request again.\n",
+      "code_samples": [
+        "MarketplaceService-RankProductsSample"
+      ],
+      "parameters": [
+        {
+          "name": "productIdentifiers",
+          "type": "Array",
+          "default": null,
+          "summary": "An array of objects identifying the products you want to rank. This\narray can include up to 50 items.\n\nEach `ProductIdentifier` has:\n\n- `Enum.InfoType`: Enum.InfoType\n  - Must be either `Enum.InfoType.GamePass` or\n    `Enum.InfoType.Product`.\n- `Id`: number\n  - The ID of the game pass or developer product.\n\n```lua\nlocal ProductIdentifier = {\n\tInfoType = Enum.InfoType.GamePass,\n\tId = 123456\n}\n```\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "List<RankedItem>",
+          "summary": "The array of ranked items in a personalized order for the current\nuser.\n\nEach array has:\n\n- `ProductIdentifier`: The corresponding ID from the input array.\n- `ProductInfo`: The standard product info dictionary returned by\n  `Class.MarketplaceService.GetProductInfoAsync|GetProductInfoAsync`.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

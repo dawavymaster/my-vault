@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/Players/properties/Players.LocalPlayer",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Players.yaml",
+  "source_sha256": "c7a3719b9687885cd322b592f941378d666b7dac7e6ffa475567b60820526362",
+  "member_sha256": "24fd582492aa3ab15f881b50f2842f141e785e23c44eb0a85dbb60fa4c2fc864",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Players.LocalPlayer",
+      "summary": "The `Class.Player` that the `Class.LocalScript` is running for.\n",
+      "description": "This read-only property refers to the `Class.Player` whose client is\nrunning the experience.\n\nThis property is only defined for `Class.LocalScript|LocalScripts` and\n`Class.ModuleScript|ModuleScripts` required by them, since they run on the\nclient. For the server, on which `Class.Script` objects run their code,\nthis property is `nil`.\n",
+      "code_samples": [],
+      "type": "Player",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

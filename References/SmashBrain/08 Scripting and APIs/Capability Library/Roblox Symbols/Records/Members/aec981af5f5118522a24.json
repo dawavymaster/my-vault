@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/Stats/properties/Stats.DataSendKbps",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Stats.yaml",
+  "source_sha256": "8a22b1eec1f9859a7ed1bca1216c63ba001e2bdf2d7f01c64c71a4f77176a156",
+  "member_sha256": "cb254df99c3a7dcbfc048d112fb1d57871f855f5d349824794e33c072a724f27",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Stats.DataSendKbps",
+      "summary": "In a networked game, this describes roughly how many kilobytes of data are\nbeing sent by the current instance, per second.\n",
+      "description": "In a networked game, this property describes roughly how many kilobytes of\ndata are being sent by the current instance, per second. If from the\nserver's perspective, this represents the total amount of data being sent\nto the clients connected to the server. If from a client's perspective,\nthis represents the total amount of data being sent to the server.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

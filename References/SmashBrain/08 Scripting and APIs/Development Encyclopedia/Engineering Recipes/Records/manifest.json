@@ -1,0 +1,367 @@
+{
+  "date": "2026-10-17",
+  "scope": "Engineering Recipes only",
+  "notes": [
+    {
+      "title": "01 Secure ability requests and a measurable rejection budget",
+      "source": [
+        [
+          "Security boundary",
+          "https://create.roblox.com/docs/scripting/security/client-server-boundary"
+        ],
+        [
+          "UnreliableRemoteEvents announcement",
+          "https://devforum.roblox.com/t/introducing-unreliableremoteevents/2724155/"
+        ]
+      ],
+      "peers": [
+        2,
+        7,
+        9,
+        12
+      ],
+      "old": [
+        "10 Optimization and QA/Development Studies/Security and abuse/Structural validation before expensive work.md",
+        "10 Optimization and QA/Development Studies/Security and abuse/Rate limits that reflect operation cost.md"
+      ],
+      "body_words": 841
+    },
+    {
+      "title": "02 Persistence retries that preserve intent and dirty revisions",
+      "source": [
+        [
+          "DataStore changes",
+          "https://devforum.roblox.com/t/datastores-access-and-storage-updates/3597255/"
+        ],
+        [
+          "Current service limits",
+          "https://create.roblox.com/docs/cloud-services/data-stores/error-codes-and-limits"
+        ],
+        [
+          "GlobalDataStore contract",
+          "https://create.roblox.com/docs/reference/engine/classes/GlobalDataStore"
+        ]
+      ],
+      "peers": [
+        1,
+        9,
+        10,
+        12
+      ],
+      "old": [
+        "09 Physics and Networking/Development Studies/Data and services/Shutdown draining and the limits of final saves.md",
+        "09 Physics and Networking/Development Studies/Data and services/Session leases and stale-writer fencing.md"
+      ],
+      "body_words": 832
+    },
+    {
+      "title": "03 Streaming readiness for distant cinematic stages",
+      "source": [
+        [
+          "Multiple Replication Foci",
+          "https://devforum.roblox.com/t/new-instance-streaming-feature-multiple-replication-foci/3848736"
+        ],
+        [
+          "Instance streaming",
+          "https://create.roblox.com/docs/workspace/streaming"
+        ]
+      ],
+      "peers": [
+        4,
+        6,
+        7,
+        8
+      ],
+      "old": [
+        "09 Physics and Networking/Development Studies/Networking/INDEX.md",
+        "10 Optimization and QA/Development Studies/Performance/INDEX.md"
+      ],
+      "body_words": 843
+    },
+    {
+      "title": "04 Profiling an effect burst without hiding its worst frame",
+      "source": [
+        [
+          "MicroProfiler improvements",
+          "https://devforum.roblox.com/t/introducing-microprofiler-memory-profiling-flame-graphs-diffs-and-much-more/3226910"
+        ],
+        [
+          "ScriptProfiler features",
+          "https://devforum.roblox.com/t/new-features-in-scriptprofiler/2838140"
+        ],
+        [
+          "MicroProfiler modes",
+          "https://create.roblox.com/docs/performance-optimization/microprofiler/modes"
+        ]
+      ],
+      "peers": [
+        3,
+        7,
+        9,
+        12
+      ],
+      "old": [
+        "10 Optimization and QA/Development Studies/Performance/INDEX.md",
+        "03 VFX/Non-mesh Production/Expansion 02/INDEX.md"
+      ],
+      "body_words": 817
+    },
+    {
+      "title": "05 Cross-device actions and mobile cancellation semantics",
+      "source": [
+        [
+          "IAS full release",
+          "https://devforum.roblox.com/t/full-release-input-action-system-ias-newly-converted-player-scripts/4678416"
+        ],
+        [
+          "IAS migration updates",
+          "https://devforum.roblox.com/t/client-beta-input-action-system-is-now-available-to-publish-in-experiences/3890979"
+        ],
+        [
+          "InputActionLabel beta boundary",
+          "https://devforum.roblox.com/t/studio-beta-no-code-hotkey-hints-with-inputactionlabel/4779420/1"
+        ]
+      ],
+      "peers": [
+        1,
+        6,
+        8,
+        11
+      ],
+      "old": [
+        "11 UI and UX/Development Studies/UI and accessibility/Input glyphs that follow actual context.md",
+        "11 UI and UX/SMASH UI/UI direction - Inked Steel.md"
+      ],
+      "body_words": 827
+    },
+    {
+      "title": "06 Camera leases and recovery when cinematics overlap",
+      "source": [
+        [
+          "Camera contract",
+          "https://create.roblox.com/docs/reference/engine/classes/Camera"
+        ],
+        [
+          "RunService scheduling",
+          "https://create.roblox.com/docs/reference/engine/classes/RunService"
+        ],
+        [
+          "Task library announcement",
+          "https://devforum.roblox.com/t/task-library-now-available/1387845/1/"
+        ]
+      ],
+      "peers": [
+        3,
+        5,
+        7,
+        8
+      ],
+      "old": [
+        "14 Studio Production/Workflows/Reference-first creation and visual acceptance.md",
+        "01 Cutscenes/Development Studies/Cinematography/INDEX.md"
+      ],
+      "body_words": 822
+    },
+    {
+      "title": "07 Effect pooling with generation-safe lifetimes",
+      "source": [
+        [
+          "Task scheduling announcement",
+          "https://devforum.roblox.com/t/task-library-now-available/1387845/1/"
+        ],
+        [
+          "Task API",
+          "https://create.roblox.com/docs/reference/engine/libraries/task"
+        ]
+      ],
+      "peers": [
+        1,
+        3,
+        4,
+        6,
+        12
+      ],
+      "old": [
+        "03 VFX/Non-mesh Production/Expansion 02/INDEX.md",
+        "08 Scripting and APIs/Development Studies/Luau architecture/INDEX.md"
+      ],
+      "body_words": 812
+    },
+    {
+      "title": "08 Multiplayer fixtures separate simulation from platform behavior",
+      "source": [
+        [
+          "Party Simulator announcement",
+          "https://devforum.roblox.com/t/beta-studio-party-simulator-play-test-your-party-based-logic/4037049"
+        ],
+        [
+          "Studio testing modes",
+          "https://create.roblox.com/docs/studio/testing-modes"
+        ]
+      ],
+      "peers": [
+        2,
+        5,
+        6,
+        9,
+        12
+      ],
+      "old": [
+        "14 Studio Production/Workflows/Reference-first creation and visual acceptance.md",
+        "10 Optimization and QA/Development Studies/Quality assurance/INDEX.md"
+      ],
+      "body_words": 796
+    },
+    {
+      "title": "09 Bounded observability that explains a bad cinematic",
+      "source": [
+        [
+          "ScriptProfiler features",
+          "https://devforum.roblox.com/t/new-features-in-scriptprofiler/2838140"
+        ],
+        [
+          "MicroProfiler modes",
+          "https://create.roblox.com/docs/performance-optimization/microprofiler/modes"
+        ]
+      ],
+      "peers": [
+        1,
+        2,
+        4,
+        8,
+        11
+      ],
+      "old": [
+        "10 Optimization and QA/Development Studies/Security and abuse/Security telemetry that supports investigation.md",
+        "07 Game Design and Combat/Development Studies/Analytics and live operations/INDEX.md"
+      ],
+      "body_words": 848
+    },
+    {
+      "title": "10 Luau types express contracts but do not validate hostile data",
+      "source": [
+        [
+          "New type solver release",
+          "https://devforum.roblox.com/t/general-release-luau%E2%80%99s-new-type-solver/4084991"
+        ],
+        [
+          "Luau type introduction",
+          "https://luau.org/types/"
+        ],
+        [
+          "Runtime boundary validation",
+          "https://create.roblox.com/docs/scripting/security/client-server-boundary"
+        ]
+      ],
+      "peers": [
+        1,
+        2,
+        7,
+        12
+      ],
+      "old": [
+        "08 Scripting and APIs/Development Studies/Luau architecture/Versioned schemas for shared payloads.md",
+        "08 Scripting and APIs/Development Studies/Luau architecture/INDEX.md"
+      ],
+      "body_words": 807
+    },
+    {
+      "title": "11 Timeline intervals keep R6 contact and VFX on one clock",
+      "source": [
+        [
+          "Task scheduler announcement",
+          "https://devforum.roblox.com/t/task-library-now-available/1387845/1/"
+        ],
+        [
+          "RunService API",
+          "https://create.roblox.com/docs/reference/engine/classes/RunService"
+        ]
+      ],
+      "peers": [
+        4,
+        6,
+        7,
+        9,
+        12
+      ],
+      "old": [
+        "90 Research Archive/Campaigns/R6 Animation and Non-mesh VFX 2026-10-17/INDEX.md",
+        "03 VFX/Non-mesh Production/Expansion 02/Lab/Atlas integrity and temporal sampling counterexamples.md"
+      ],
+      "body_words": 821
+    },
+    {
+      "title": "12 Six reusable Luau helpers with explicit adoption limits",
+      "source": [
+        [
+          "Luau language and type contracts",
+          "https://luau.org/types/"
+        ],
+        [
+          "Studio testing modes",
+          "https://create.roblox.com/docs/studio/testing-modes"
+        ]
+      ],
+      "peers": [
+        1,
+        2,
+        7,
+        8,
+        10,
+        11
+      ],
+      "old": [
+        "08 Scripting and APIs/Development Studies/Luau architecture/INDEX.md",
+        "10 Optimization and QA/Development Studies/Quality assurance/INDEX.md"
+      ],
+      "body_words": 880
+    }
+  ],
+  "substantive_notes": 12,
+  "body_words": 9946,
+  "modules": 6,
+  "offline_test_cases": 18,
+  "offline_runtime": "Lune 0.11.0",
+  "engine_tested": false,
+  "live_changes": false,
+  "source_review": "11 rendered original DevForum posts; not all replies or media",
+  "code_sha256": {
+    "CueWindow.luau": "9a322fbcedac516e6272ea94b4d5f1ecb46f833902d9ed15c851b2fbce7eafc9",
+    "GenerationScope.luau": "1b0fcd4b4c753fc2c7586d9e3457b8ef5c46dfa3e62a0f0da980b1f4631e8387",
+    "RetrySchedule.luau": "7a9fafa3c8045785274c28e2c02cb6d27ac15b4a20b9713a865e4fd5565b1a5d",
+    "RevisionBuffer.luau": "f8374993a20d8be9ededa0d8dbba43e0892f4a211903d2838a1a191f77e4bd84",
+    "RingLog.luau": "a234d4d05e50b494bbbaa3fab3ba23a13a4abb4a12e130d314b62bd39a1d2fb6",
+    "tests.luau": "2c3eb009e2a2fe57d63d46fad60de605f19f8e8247c187aa02fa52647136c020",
+    "TokenBucket.luau": "5999b390cec39e4bd8c9ab69db0d89920e3d50cbf4254b8d14f2c0f04539e17f"
+  },
+  "forum_topics": 11,
+  "metadata_valid": true,
+  "broken_local_links": [],
+  "local_link_occurrences": 158,
+  "note_sha256": {
+    "01 Secure ability requests and a measurable rejection budget.md": "27048abf2f6dca4b0738ae43a58c1d41347fed7d3a4c44ed9fe48e12b8e95799",
+    "02 Persistence retries that preserve intent and dirty revisions.md": "bfc9edd072e067fc5159029b09f5d6d2b6fe198c1c75f3c1a151fa4381bfb517",
+    "03 Streaming readiness for distant cinematic stages.md": "5fbb59be4d8f622d13d4187ebea556bb077427c12b553be0c8a80db2ba57e3e4",
+    "04 Profiling an effect burst without hiding its worst frame.md": "e9c02be26ce4043faa276a38b4c0e1540c50029406e54c294ce26b165b06a0f0",
+    "05 Cross-device actions and mobile cancellation semantics.md": "d5e7854981f758136a6cc4ffd837e7f53bcae1705cfc668c5a3c67dfe1ce50c1",
+    "06 Camera leases and recovery when cinematics overlap.md": "8f7973979f897af258a578bf1f63de1804986fe43297d22f9c0e46840f370611",
+    "07 Effect pooling with generation-safe lifetimes.md": "9c579077000a3a5167b82b2572075f42661eb36e91d06ea17e15cbb8dd3c479c",
+    "08 Multiplayer fixtures separate simulation from platform behavior.md": "0a03f47751300dd95650df6b23b50800ddf90d76bc5f8020d22348fc6e856d5c",
+    "09 Bounded observability that explains a bad cinematic.md": "5e4c684c455032a1020a6902febf2205f52501c3657a69df27ada930d64ebc89",
+    "10 Luau types express contracts but do not validate hostile data.md": "bcc44ecc3e7d65586e616e2643e4fd2733183b327be527f5a1001eff13910763",
+    "11 Timeline intervals keep R6 contact and VFX on one clock.md": "8265a533cf70990ac1b03418c17b4bfff8a796a020ffe912c95b0c70c9213ec9",
+    "12 Six reusable Luau helpers with explicit adoption limits.md": "d9aac35cf220d0990c28264428c508728ba93f94160f9d2704e324a78fbe37ab",
+    "INDEX.md": "0dd6a13be02967f6c5b833d8f67ba1b90cf9d93c5002fb53dcc8552a376ac409"
+  },
+  "documentation_source_urls": 10,
+  "static_analyzer_executed": false,
+  "original_offline_test_cases": 14,
+  "review_regression_cases": 4,
+  "independent_challenges": 12,
+  "independent_challenges_passed_after_repair": 12,
+  "repairedUTC": "2026-10-17T23:37:56.768229+00:00",
+  "repair_summary": [
+    "GenerationScope does not invoke non-primitive error formatters.",
+    "TokenBucket rejects overflowing elapsed time before mutation; positive refill saturates."
+  ]
+}

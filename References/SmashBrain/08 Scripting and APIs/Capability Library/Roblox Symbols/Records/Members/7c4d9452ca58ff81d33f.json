@@ -1,0 +1,68 @@
+{
+  "symbol_id": "classes/MemoryStoreHashMap/methods/MemoryStoreHashMap:UpdateAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MemoryStoreHashMap.yaml",
+  "source_sha256": "7edecbffc70c862d10bceb123419cd6e708cede80d66102fe412d16404fe3be4",
+  "member_sha256": "f7706eb40d9fddf30943c380f5be8e16f1571cd0db64667c03c507868686a572",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "MemoryStoreHashMap:UpdateAsync",
+      "summary": "Retrieves the value of a key from a hash map and lets you update it to a\nnew value.\n",
+      "description": "Retrieves the value of a key from a hash map and lets you update it to a\nnew value.\n\nThis method accepts a callback function that retrieves the existing key\nvalue and passes it to a transform function, which returns the new value\nfor the item, with these exceptions:\n\n- If the key does not exist, the old value passed to the function is\n  `nil`.\n- If the function returns `nil`, the update is canceled.\n\nThe new value is saved only if the key was not updated (for example, by a\ndifferent game server) since the moment it was read. If the value changed\nin that time, the transform function is called again with the most recent\nitem value. This cycle repeats until the value is saved successfully or\nthe transform function returns `nil` to abort the operation.\n",
+      "code_samples": [
+        "updating-hash-map-memory-store"
+      ],
+      "parameters": [
+        {
+          "name": "key",
+          "type": "string",
+          "default": null,
+          "summary": "The key whose value you want to update.\n"
+        },
+        {
+          "name": "transformFunction",
+          "type": "Function",
+          "default": null,
+          "summary": "The transform function, which you provide. This function takes the old\nvalue as an input and returns the new value.\n"
+        },
+        {
+          "name": "expiration",
+          "type": "int64",
+          "default": null,
+          "summary": "Item expiration in seconds, after which the item is automatically\nremoved from the hash map. The maximum expiration time is 45 days\n(3,888,000 seconds).\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Variant",
+          "summary": "The last value returned by the transform function.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DataStore"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

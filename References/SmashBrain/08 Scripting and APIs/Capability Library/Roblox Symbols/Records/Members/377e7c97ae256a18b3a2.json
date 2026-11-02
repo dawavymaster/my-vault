@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Player/methods/Player:ClearCharacterAppearance",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "9428aa6458a06ea453ed72c97b649d10bca4fed9eddc2cbbc8f277b87073d734",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Player:ClearCharacterAppearance",
+      "summary": "Removes all accessories and other character appearance objects from a\nplayer's `Class.Player.Character|Character`.\n",
+      "description": "This method removes all `Class.Accessory`, `Class.Shirt`, `Class.Pants`,\n`Class.CharacterMesh`, and `Class.BodyColors` from the given player's\n`Class.Player.Character|Character`. In addition, it also removes the\nT-Shirt `Class.Decal` on the player's torso. The character's body part\ncolors and face will remain unchanged. This method does nothing if the\nplayer does not have a `Class.Player.Character|Character`.\n",
+      "code_samples": [
+        "Player-ClearCharacterAppearance1"
+      ],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

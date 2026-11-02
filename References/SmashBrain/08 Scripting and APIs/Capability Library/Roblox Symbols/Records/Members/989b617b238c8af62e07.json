@@ -1,0 +1,64 @@
+{
+  "symbol_id": "classes/WorldRoot/methods/WorldRoot:Raycast",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/WorldRoot.yaml",
+  "source_sha256": "6f49529f617f2c423fc5d5c71028e68d8c181f3ef31ad6fb26a6a05e7c262f2b",
+  "member_sha256": "9b643ee4ba4c558b3b8d84620efe249bf98a624d922f40d8c9d5355171855b30",
+  "source_ordinals": [
+    22
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "WorldRoot:Raycast",
+      "summary": "Casts a ray using an origin, direction, and optional\n`Datatype.RaycastParams`, then returns a `Datatype.RaycastResult` if an\neligible object or terrain intersects the ray.\n",
+      "description": "Casts a ray using an origin, direction, and optional\n`Datatype.RaycastParams`. If it finds an eligible `Class.BasePart` or\n`Class.Terrain` cell, a `Datatype.RaycastResult` is returned containing\nthe results of the operation. If no `Datatype.RaycastParams` object is\nprovided, the defaults are used (all parts are considered and\n`Class.Terrain` water is not ignored).\n\nNote that the length (magnitude) of the directional vector is important,\nas objects/terrain further away than its length will not be tested. If\nyou're using a `Datatype.CFrame` to help create the ray components,\nconsider using `Datatype.CFrame.LookVector` as the directional vector and\nmultiply it by the desired length as shown in the example below. The\nmaximum length of the direction vector is 15,000 studs.\n\nThis method does **not** use a `Datatype.Ray` object, but its origin and\ndirection components can be borrowed from `Datatype.Ray.Origin` and\n`Datatype.Ray.Direction`.\n",
+      "code_samples": [
+        "worldroot---raycast"
+      ],
+      "parameters": [
+        {
+          "name": "origin",
+          "type": "Vector3",
+          "default": null,
+          "summary": "The origin point of the ray.\n"
+        },
+        {
+          "name": "direction",
+          "type": "Vector3",
+          "default": null,
+          "summary": "The directional vector of the ray. Note that the length of this vector\nmatters, as parts/terrain further away than its length will not be\ntested.\n"
+        },
+        {
+          "name": "raycastParams",
+          "type": "RaycastParams",
+          "default": "RaycastParams{IgnoreWater=false, BruteForceAllSlow=false, RespectCanCollide=false, CollisionGroup=Default, FilterDescendantsInstances={}}",
+          "summary": "An object used to specify hit eligibility in the raycast operation. If\nnot provided, default values are used where all parts are considered\nand `Class.Terrain` water is not ignored.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "RaycastResult?",
+          "summary": "Contains the results of a raycast operation, or `nil` if no eligible\n`Class.BasePart` or `Class.Terrain` cell was hit.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": [],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Model"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

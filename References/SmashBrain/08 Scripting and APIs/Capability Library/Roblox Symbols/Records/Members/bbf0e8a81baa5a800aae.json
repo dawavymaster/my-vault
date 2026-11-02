@@ -1,0 +1,59 @@
+{
+  "symbol_id": "classes/ReflectionService/methods/ReflectionService:GetClass",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ReflectionService.yaml",
+  "source_sha256": "8aa222bb75908ff4a04077c980778b5ea7d36ceb92bf2392043465bbc0cdfb70",
+  "member_sha256": "d80d92bdebf80382a04dd9b9ccb3dae0af10ae7e1da1e8447dd6adfb76f8485e",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ReflectionService:GetClass",
+      "summary": "Returns information about a class when given its name, assuming that class\nis accessible.\n",
+      "description": "Given a class name in the Roblox API, returns a `ReflectedClass`\ndictionary with information about the associated class's reflection state.\nIf no such class name exists, returns `nil`.\n\nIf you pass in a `ReflectionClassFilter` dictionary, you can adjust the\nset of eligible classes and adjust the output behavior:\n\n```lua\n{\n\t-- The security context to use; can be more expansive than the current script's security\n\tSecurity: SecurityCapabilities?, -- default: SecurityCapabilities.fromCurrent()\n\t-- Require classes to derive from the passed-in class name\n\tIsA: string?, -- default: nil\n\t-- Whether to exclude Studio display information about the class\n\tExcludeDisplay: boolean?, -- default: false\n}\n```\n\nIf the class name is valid, you'll get the following `ReflectedClass`\ndictionary as output:\n\n```lua\n{\n\t-- The name of the class\n\tName: string,\n\t-- Whether the class is serialized (able to be saved to disk)\n\tSerialized: boolean,\n\t-- The class's parent in the instance hierarchy (unless it's the root)\n\tSuperclass: string?,\n\t-- The names of the class's direct children in the instance hierarchy\n\tSubclasses: {string},\n\t-- Studio display information\n\tDisplay: {\n\t\t-- Always \"General\" for classes\n\t\tCategory: string,\n\t\t-- A message indicating that the class is deprecated, if applicable\n\t\tDeprecationMessage: string?,\n\t}?,\n\t-- The security permissions required to access this class\n\tPermits: {\n\t\t-- If the class is a Service, the security capabilities required to obtain access. If not applicable, this field isn't present\n\t\tGetService: SecurityCapabilities?,\n\t\t-- The security capabilities required to create an instance of this class. If not possible, this field isn't present\n\t\tNew: SecurityCapabilities?,\n\t}\n}\n```\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "className",
+          "type": "string",
+          "default": null,
+          "summary": "The name of the class for which you wish to retrieve information.\n"
+        },
+        {
+          "name": "filter",
+          "type": "Dictionary",
+          "default": "nil",
+          "summary": "An optional filter to restrict or expand the set of classes that this\nmethod can return and change the method's behavior.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "ReflectedClass?",
+          "summary": "A `ReflectedClass` dictionary with reflection information if the class\nexists; otherwise, `nil`.\n"
+        }
+      ],
+      "tags": [
+        "CustomLuaState"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

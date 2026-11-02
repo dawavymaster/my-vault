@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/Mouse/properties/Mouse.Target",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Mouse.yaml",
+  "source_sha256": "2dfbc823e52dd6c65f1c81a3051eaef895627098ad45d971ddd6f081210c1da4",
+  "member_sha256": "05e72b4bb96125df3abfd1a224390e7e8cc5b8319ad7963f267a6925ae1dc590",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Mouse.Target",
+      "summary": "The object in 3D space the `Class.Mouse|mouse` is pointing to.\n",
+      "description": "The object in 3D space the `Class.Mouse|mouse` is pointing to.\n\nNote:\n\n- If `Class.Mouse.TargetFilter` has been set, the target filter and its\n  descendants will be ignored.\n- When the mouse is not pointing at a `Class.BasePart`, for example when\n  it is pointing at the sky, Target will be `nil`.\n- Developers looking for the position of the mouse in 3D space should use\n  `Class.Mouse.Hit`.\n",
+      "code_samples": [
+        "Mouse-Button1Down"
+      ],
+      "type": "BasePart",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

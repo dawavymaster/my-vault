@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/GuiObject/properties/GuiObject.GuiState",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GuiObject.yaml",
+  "source_sha256": "bb493687dabcb35792764c2fc47b825ef0920c9bcf45717fb6e25ff2028d4075",
+  "member_sha256": "b5c0c9836166b0330bd10706c56a5f6a9d71d2eab111227b999ef809df3e846b",
+  "source_ordinals": [
+    12
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "GuiObject.GuiState",
+      "summary": "Determines whether the player's mouse is being actively pressed on the\n`Class.GuiObject` or not.\n",
+      "description": "When the player's finger is being tapped and held on the\n`Class.GuiObject`, the `Class.GuiObject.GuiState|GuiState` of the\n`Class.GuiObject` will be set to `Enum.GuiState.Press|Press`. Similarly,\nWhen the player's finger is being released from the `Class.GuiObject`, the\n`Class.GuiObject.GuiState|GuiState` of the `Class.GuiObject` will be set\nto `Enum.GuiState.Idle|Idle`, and when\n`Class.GuiObject.Interactable|Interactable` is turned off on the\n`Class.GuiObject`, the `Class.GuiState` of the `Class.GuiObject` will be\nset to `Enum.GuiState.NonInteractable|NonInteractable`.\n",
+      "code_samples": [],
+      "type": "GuiState",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiBase2d"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

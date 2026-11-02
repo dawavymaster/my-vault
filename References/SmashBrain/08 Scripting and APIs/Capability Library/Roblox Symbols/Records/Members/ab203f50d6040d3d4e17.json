@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/BasePart/properties/BasePart.CanTouch",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BasePart.yaml",
+  "source_sha256": "f5d0f480c5d10d86fd1a197ce1594cc54e5f6308679975e1a28235704c4f4e1e",
+  "member_sha256": "2206c6b5878bc1a28b39de0f29d123ff70471014f1cb08e344ed7dbc9fa48e37",
+  "source_ordinals": [
+    19
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BasePart.CanTouch",
+      "summary": "Determines if `Class.BasePart.Touched|Touched` and\n`Class.BasePart.TouchEnded|TouchEnded` events fire on the part.\n",
+      "description": "This property determines if `Class.BasePart.Touched|Touched` and\n`Class.BasePart.TouchEnded|TouchEnded` events fire on the part. If `true`,\nother touching parts must also have `CanTouch` set to `true` for touch\nevents to fire. If `false`, touch events cannot be set up for the part and\nattempting to do so will throw an error. Similarly, if the property is set\nto `false` after a touch event is connected, the event will be\ndisconnected and the `Class.TouchTransmitter` removed.\n\nNote that this collision logic can be set to respect\n[collision groups](../../../workspace/collisions.md#collision-filtering)\nthrough the `Class.Workspace.TouchesUseCollisionGroups` property. If\n`true`, parts in non-colliding groups will ignore both collisions **and**\ntouch events, thereby making this property irrelevant.\n\n#### Performance\n\nThere is a small performance gain on parts that have both `CanTouch` and\n`Class.BasePart.CanCollide|CanCollide` set to `false`, as these parts will\nnever need to compute any kind of part to part collisions. However, they\ncan still be hit by `Class.WorldRoot:Raycast()|Raycasts` and\n`Datatype.OverlapParams` queries.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Collision",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,52 @@
+{
+  "symbol_id": "classes/UserInputService/events/UserInputService.InputChanged",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UserInputService.yaml",
+  "source_sha256": "f0485ef80d6f5b5201b64a2d38a4c9e02a012a26a219068a0569c7b42bf81895",
+  "member_sha256": "2e6aa93ebb4ac6cf5685bfdae81840dff33fd4056c69acc4d1787f31322e65c1",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "UserInputService.InputChanged",
+      "summary": "Fires when a user changes how they're interacting with an input device\nsuch as a mouse or gamepad.\n",
+      "description": "This event fires when a user changes how they're interacting with an input\ndevice such as a mouse or gamepad. Can be used along with\n`Class.UserInputService.InputBegan|InputBegan` and\n`Class.UserInputService.InputEnded|InputEnded` to track when user input\nbegins, changes, and ends.\n\nSee also `Class.InputBinding` as a way to hook input device interactions\nto `Class.InputAction|InputActions`.\n\nNote that this event only fires when the Roblox client window is in focus.\nIt will not fire when the window is minimized.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "input",
+          "type": "InputObject",
+          "default": null,
+          "summary": "An `Class.InputObject` instance containing information about the\nuser's input.\n"
+        },
+        {
+          "name": "gameProcessedEvent",
+          "type": "boolean",
+          "default": null,
+          "summary": "Indicates whether the engine internally observed this input and acted\non it. Generally this refers to UI processing, so if a button was\ntouched or clicked from this input, `gameProcessedEvent` will be\n`true`. To ignore events that are automatically handled by Roblox like\nscrolling in a `Class.ScrollingFrame`, check that `gameProcessedEvent`\nis `false`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

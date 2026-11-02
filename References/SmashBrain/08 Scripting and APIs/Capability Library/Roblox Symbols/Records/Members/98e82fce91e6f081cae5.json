@@ -1,0 +1,59 @@
+{
+  "symbol_id": "classes/EditableMesh/methods/EditableMesh:SetFaceColors",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/EditableMesh.yaml",
+  "source_sha256": "651ee351f71685090ff2cd1583c46a71bf7e7dc20bef423a7b9e349ff05b5576",
+  "member_sha256": "ce6066a7a02f27d0a865bf1a713b8c076e71de64ded86aa56a4b00b479ffbfc7",
+  "source_ordinals": [
+    79
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "EditableMesh:SetFaceColors",
+      "summary": "Sets the face's vertex colors to new color IDs.\n",
+      "description": "Assigns new color IDs to the corners of a face, replacing whatever color\nIDs were previously set. The array must contain one color ID per vertex of\nthe face, in the same winding order as\n`Class.EditableMesh:GetFaceVertices()|GetFaceVertices()`. Use this to\ncreate a color seam at a vertex shared by multiple faces.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "faceId",
+          "type": "int64",
+          "default": null,
+          "summary": "Face ID for which to update the vertex colors.\n"
+        },
+        {
+          "name": "ids",
+          "type": "Array",
+          "default": null,
+          "summary": "List of new color IDs to use for the given face's vertices.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "CustomLuaState"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

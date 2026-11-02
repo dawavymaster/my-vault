@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/AudioLimiter/properties/AudioLimiter.MaxLevel",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioLimiter.yaml",
+  "source_sha256": "26727b9794afcd38994732ad09503b427fce78c96d7e133f2e21dbfbb943f3b1",
+  "member_sha256": "04cc93939d88458cedebd1342b24b82d4c1538051c523581bbe59e178a7658b4",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AudioLimiter.MaxLevel",
+      "summary": "The maximum volume tolerated.\n",
+      "description": "The maximum volume, in decibels, that the limiter will allow to pass\nthrough without reduction. Whenever the input stream exceeds\n`Class.AudioLimiter.MaxLevel|MaxLevel`, the output stream's volume will be\nreduced to compensate. This value ranges from `-12` to `0`.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

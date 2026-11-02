@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/MeshPart/properties/MeshPart.RenderFidelity",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MeshPart.yaml",
+  "source_sha256": "b8d4dabea775a6de8916eed16d88304fdf4c3bb3225f7548b45eab18d7c71052",
+  "member_sha256": "f1feaf88a5341d9cea7711433059aa57f3ad1a4bc48ba454031a295b004a9a93",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "MeshPart.RenderFidelity",
+      "summary": "The level of detail used to render the `Class.MeshPart`.\n",
+      "description": "This property determines the level of detail that the `Class.MeshPart`\nwill be shown in. It can be set to the possible values of the\n`Enum.RenderFidelity` enum.\n\nThe default value is `Enum.RenderFidelity.Automatic|Automatic`, meaning\nthe mesh's detail is based on its distance from the camera as outlined in\nthe following table.\n\n<table>\n    <thead>\n        <tr>\n            <th>Distance From Camera</th>\n            <th>Render Fidelity</th>\n            <th>Example</th>\n        </tr>\n    </thead>\n    <tbody>\n        <tr>\n            <td>Less than 250 studs</td>\n            <td>Highest</td>\n            <td><img src=\"../../../assets/modeling/meshes/Render-Fidelity-High.jpg\" width=\"200\" /></td>\n        </tr>\n        <tr>\n            <td>250-500 studs</td>\n            <td>Medium</td>\n            <td><img src=\"../../../assets/modeling/meshes/Render-Fidelity-Medium.jpg\" width=\"200\" /></td>\n        </tr>\n        <tr>\n            <td>500 or more studs</td>\n            <td>Lowest</td>\n            <td><img src=\"../../../assets/modeling/meshes/Render-Fidelity-Low.jpg\" width=\"200\" /></td>\n        </tr>\n    </tbody>\n</table>\n",
+      "code_samples": [],
+      "type": "RenderFidelity",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "TriangleMeshPart"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

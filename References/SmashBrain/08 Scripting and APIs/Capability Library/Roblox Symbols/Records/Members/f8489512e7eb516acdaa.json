@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/UIScale/properties/UIScale.Scale",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UIScale.yaml",
+  "source_sha256": "5a735dd29abf1a09d6d5d7f407c2263e170d263afb40735774a0a5670e26f505",
+  "member_sha256": "285d397e6d769f02f48f8cbc33863ad506d71fbf59792f9b57937b9d5b0296ca",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UIScale.Scale",
+      "summary": "Determines the multiplier to apply to the parent UI element's size.\n",
+      "description": "The Scale property determines the multiplier used on the parent UI\nelement's `Class.GuiBase2d.AbsoluteSize`. When set to 0.5, an AbsoluteSize\nof {0, 200}, {0, 50} becomes {0, 100}, {0, 25}. Similarly, when set to 2,\nsuch an AbsoluteSize would become {0, 400}, {0, 100}.\n",
+      "code_samples": [
+        "UI-Scale-Demo"
+      ],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "UIComponent"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

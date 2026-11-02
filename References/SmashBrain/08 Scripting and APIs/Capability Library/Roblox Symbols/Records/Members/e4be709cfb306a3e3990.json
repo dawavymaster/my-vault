@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/AnimationTrack/properties/AnimationTrack.Speed",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AnimationTrack.yaml",
+  "source_sha256": "ec10cd0f8e13fc44e65dc673b504744493f8047b4c422f833f143931f7e5e899",
+  "member_sha256": "cd7a3dacbae42782ad18bd29deaae9eaf1399e907e07709efc2e154d61ff8991",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AnimationTrack.Speed",
+      "summary": "Read-only property that gives the current playback speed of the\n`Class.AnimationTrack`.\n",
+      "description": "This read-only property gives the current playback speed of the\n`Class.AnimationTrack`. When equal to `1`, the amount of time an animation\ntakes to complete is equal to `Class.AnimationTrack.Length`, in seconds.\n\nIf the speed is adjusted through `Class.AnimationTrack:AdjustSpeed()`, the\nactual time it will take a track to play can be computed by dividing the\nlength by the speed. Speed is a unitless quantity.\n",
+      "code_samples": [
+        "Animation-Speed",
+        "Animation-Speed-2"
+      ],
+      "type": "float",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Animation"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

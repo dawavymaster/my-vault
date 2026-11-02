@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Model/methods/Model:RemovePersistentPlayer",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Model.yaml",
+  "source_sha256": "6ea8ce0636606aae5a5e8f11f0f746d5d2f9e5fce3c932fce63469f8ce601dee",
+  "member_sha256": "5cd483c97c0380e1f8bd885a12681fb09c592ec8bdeb8974039304f105ce8268",
+  "source_ordinals": [
+    15
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Model:RemovePersistentPlayer",
+      "summary": "Makes this model no longer persistent for the specified player.\n`Class.Model.ModelStreamingMode|ModelStreamingMode` must be set to\n`Enum.ModelStreamingMode|PersistentPerPlayer` for behavior to be changed\nas a result of removal.\n",
+      "description": "Makes this model no longer persistent for the specified player. This does\nnot guarantee the model will immediately be removed for the player; after\ncalling this method, the model will be treated as\n`Enum.ModelStreamingMode|Atomic` for that player and will remain present\nas long as it is within the target streaming radius.\n\n`Class.Model.ModelStreamingMode|ModelStreamingMode` must be set to\n`Enum.ModelStreamingMode|PersistentPerPlayer` for behavior to be changed\nas a result of removal.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "playerInstance",
+          "type": "Player",
+          "default": "nil",
+          "summary": "The `Class.Player` to make this model no longer persistent for.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

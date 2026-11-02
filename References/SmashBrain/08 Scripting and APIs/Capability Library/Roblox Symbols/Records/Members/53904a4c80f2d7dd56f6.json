@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/Humanoid/methods/Humanoid:GetLimb",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "4afaa9af8760d60e00268c82cf2c03833e3d9f591b8a1c0a4448cbbb291bfeb0",
+  "source_ordinals": [
+    13
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Humanoid:GetLimb",
+      "summary": "Returns the `Enum.Limb` enum that is associated with the given\n`Class.Part`.\n",
+      "description": "This method returns the `Enum.Limb` enum that is associated with the given\n`Class.Part`. It works for both R15 and R6 rigs, for example:\n\n```lua\n-- For R15\nprint(humanoid:GetLimb(character.LeftUpperLeg))  -- Enum.Limb.LeftLeg\nprint(humanoid:GetLimb(character.LeftLowerLeg))  -- Enum.Limb.LeftLeg\nprint(humanoid:GetLimb(character.LeftFoot))  -- Enum.Limb.LeftLeg\n\n-- For R6\nprint(humanoid:GetLimb(character:FindFirstChild(\"Left Leg\")))  -- Enum.Limb.LeftLeg\n```\n\nNote that `Class.Humanoid:GetLimb()` will throw an error if the part's\nparent is not set to the humanoid's parent.\n",
+      "code_samples": [
+        "Humanoid-GetLimb1"
+      ],
+      "parameters": [
+        {
+          "name": "part",
+          "type": "Instance",
+          "default": null,
+          "summary": "The `Class.Part` for which the `Enum.Limb|Enum.Limb` is to be\nretrieved.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Limb",
+          "summary": "The `Enum.Limb` the part corresponds with.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AvatarBehavior"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

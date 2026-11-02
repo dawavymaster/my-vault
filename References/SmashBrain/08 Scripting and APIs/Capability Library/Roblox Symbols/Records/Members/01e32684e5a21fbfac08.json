@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/DepthOfFieldEffect/properties/DepthOfFieldEffect.FarIntensity",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DepthOfFieldEffect.yaml",
+  "source_sha256": "2b008107bdb123e7ef2b009ea784b9498b912a245c9099627194d41e22ab24e0",
+  "member_sha256": "8ea2e48d41d00c21db8041159418e7c04be8be4a94f1a8e05e9cd93cbacb5ca2",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "DepthOfFieldEffect.FarIntensity",
+      "summary": "Intensity of the far field blur.\n",
+      "description": "Intensity of the far field blur, moving out in distance from the\n`Class.DepthOfFieldEffect.FocusDistance|FocusDistance` point plus\n`Class.DepthOfFieldEffect.InFocusRadius|InFocusRadius` value.\n\n<img src=\"../../../assets/engine-api/classes/DepthOfFieldEffect/Depth-Of-Field-Diagram.svg\" />\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Environment"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "PostEffect"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

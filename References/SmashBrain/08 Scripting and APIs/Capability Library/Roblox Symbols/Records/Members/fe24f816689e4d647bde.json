@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/ConfigService/methods/ConfigService:ClearTestingValue",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ConfigService.yaml",
+  "source_sha256": "05f261a1f003ddbeb3fe56c5a989c8bc124cd60e160a3278e77ae52fa9959f31",
+  "member_sha256": "7bae84bb9b1f3adedbe327db217df94857d54111bd4708cf6d9bbb032aecd70a",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ConfigService:ClearTestingValue",
+      "summary": "Clears current testing value for the given key.\n",
+      "description": "Removes a testing override created by the\n`Class.ConfigService:SetTestingValue()|SetTestingValue()` function. The\nactual configured value will be returned after calling this function.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "key",
+          "type": "string",
+          "default": null,
+          "summary": "Key of the configuration to clear testing value for.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

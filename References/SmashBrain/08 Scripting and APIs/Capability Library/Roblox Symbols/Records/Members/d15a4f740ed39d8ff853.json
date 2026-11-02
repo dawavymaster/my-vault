@@ -1,0 +1,62 @@
+{
+  "symbol_id": "classes/AdService/methods/AdService:RegisterAdOpportunityAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AdService.yaml",
+  "source_sha256": "eebcb9e2bbd330e58daadfe5e8288cec40b73d8c0520272541c9e740be44da81",
+  "member_sha256": "e4d58c80a4a772403f43c8dd694133e47b3cedb25bd1400855f05450b3f7ad97",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AdService:RegisterAdOpportunityAsync",
+      "summary": "Tracks how many times a user had the chance to watch a video ad and the\nrate at which they actually watched the ad.\n",
+      "description": "This method may only be called from a `Class.Script` with\n`Enum.RunContext.Client`.\n\nRegisters a `Class.GuiButton` for ad opportunity tracking. Once\nregistered, the system periodically checks whether the button is visible\nand unobstructed (the topmost input-sinking element at its center point).\nThese visibility transitions are reported as ad opportunity impressions\nand used to measure the rate at which users are presented with, and choose\nto watch, rewarded video ads.\n\nThe `instance` must be a `Class.GuiButton` that is a descendant of a\n`Class.ScreenGui` under `Class.PlayerGui`. If the instance is moved out of\na valid hierarchy at runtime, tracking pauses automatically and resumes\nwhen it returns to a valid ancestor. Call\n`Class.AdService:UnregisterAdOpportunity()|UnregisterAdOpportunity` to\nstop tracking the instance.\n",
+      "code_samples": [
+        "AdService-RegisterAdOpportunityAsync"
+      ],
+      "parameters": [
+        {
+          "name": "instance",
+          "type": "Instance",
+          "default": null,
+          "summary": "The `Class.GuiButton` to track as a rewarded video ad opportunity.\nMust be a descendant of a `Class.ScreenGui`.\n"
+        },
+        {
+          "name": "placementId",
+          "type": "int64?",
+          "default": null,
+          "summary": "The ID of the placement of the rewarded video ad inside the\nexperience. Allows for reporting on the performance of individual ad\nplacements.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Monetization"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

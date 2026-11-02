@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/InstanceAdornment/properties/InstanceAdornment.Adornee",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/InstanceAdornment.yaml",
+  "source_sha256": "bdbb8d0bde29827d1bdb3edc926aece41f69dc8dfe07a564d59531c4a3ceb5d2",
+  "member_sha256": "e3a1d7ca0739675deae1f2d671d823cd4556b245c82257aabd60c222f26ec06d",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "InstanceAdornment.Adornee",
+      "summary": "Which `Class.Instance` to adorn.\n",
+      "description": "Since adornments are usually parented to some GUI, this property\ndetermines which `Class.Instance` they are adorning. They render in 3D\npositioned relative to the \"adornee\", not to their parent.\n",
+      "code_samples": [],
+      "type": "Instance",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic",
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiBase3d"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

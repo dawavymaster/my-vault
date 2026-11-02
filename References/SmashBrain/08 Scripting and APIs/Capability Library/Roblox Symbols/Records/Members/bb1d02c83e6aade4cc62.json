@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/LineForce/properties/LineForce.ApplyAtCenterOfMass",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/LineForce.yaml",
+  "source_sha256": "3621b2529d3621bfa5615a33b80a305b76a3a2a823124d8f7ffa02905e14c38d",
+  "member_sha256": "aac33c6f08ec990fc0e41866fbbcc63a465a250a70f1e4e594993f5f8b61f8b3",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "LineForce.ApplyAtCenterOfMass",
+      "summary": "Whether force is applied at the center of mass of the parent assembly.\n",
+      "description": "When `true`, force is applied at the center of mass of the parent assembly\nof `Class.LineForce.Attachment0|Attachment0`, and the line determining the\ndirection of the force will start at the said center of mass. When\n`false`, force is applied at `Class.LineForce.Attachment0|Attachment0` and\nthe line determining the direction will also start at\n`Class.LineForce.Attachment0|Attachment0`.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "LineForce",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

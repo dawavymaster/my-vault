@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/CylindricalConstraint/properties/CylindricalConstraint.AngularSpeed",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/CylindricalConstraint.yaml",
+  "source_sha256": "3ec78c8c985476f1e87848f058574cf5a7b58f9eeec6ccf4713834ad15096f10",
+  "member_sha256": "e4bc00582733294e6bd5a8602b21dd079959f005e00e42ffbc89982207e342d1",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "CylindricalConstraint.AngularSpeed",
+      "summary": "Target angular speed. This value is unsigned as the servo will always move\ntoward its target. In radians per second.\n",
+      "description": "Target angular speed. This value is unsigned as the servo will always move\ntoward its target. In radians per second.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "AngularServo",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "SlidingBallConstraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

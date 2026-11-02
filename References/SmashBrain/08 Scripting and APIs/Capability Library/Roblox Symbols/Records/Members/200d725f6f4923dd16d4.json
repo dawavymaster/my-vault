@@ -1,0 +1,62 @@
+{
+  "symbol_id": "classes/AnimationTrack/methods/AnimationTrack:AdjustWeight",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AnimationTrack.yaml",
+  "source_sha256": "ec10cd0f8e13fc44e65dc673b504744493f8047b4c422f833f143931f7e5e899",
+  "member_sha256": "84739667237dad4be8b41d5f294bef83aa6d9b52c950d0c7f9cdb41c1492e746",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AnimationTrack:AdjustWeight",
+      "summary": "Changes the weight of an animation, with the optional `fadeTime` parameter\ndetermining how long it takes for `Class.AnimationTrack.WeightCurrent` to\nreach `Class.AnimationTrack.WeightTarget`.\n",
+      "description": "Changes the weight of an animation, with the optional `fadeTime` parameter\ndetermining how long it takes for `Class.AnimationTrack.WeightCurrent` to\nreach `Class.AnimationTrack.WeightTarget`.\n\nWhen weight is set in an `Class.AnimationTrack` it does not change\ninstantaneously but moves from `Class.AnimationTrack.WeightCurrent` to\n`Class.AnimationTrack.WeightTarget`. The time it takes to do this is\ndetermined by the `fadeTime` parameter given when the animation is played,\nor the weight is adjusted.\n\nThe animation weighting system is used to determine how\n`Class.AnimationTrack|AnimationTracks` playing at the same priority are\nblended together. The default weight is `1`, and no movement will be\nvisible on an `Class.AnimationTrack` with a weight of `0`. The pose that\nis shown at any point in time is determined by the weighted average of all\nthe `Class.Pose|Poses` and the `Class.AnimationTrack.WeightCurrent` of\neach `Class.AnimationTrack`. See below for an example of animation\nblending in practice. In most cases blending animations is not required\nand using `Class.AnimationTrack.Priority` is more suitable.\n",
+      "code_samples": [
+        "AnimationTrack-Change-Weight"
+      ],
+      "parameters": [
+        {
+          "name": "weight",
+          "type": "float",
+          "default": 1,
+          "summary": "The weight the animation is to be changed to.\n"
+        },
+        {
+          "name": "fadeTime",
+          "type": "float",
+          "default": 0.100000001,
+          "summary": "The duration of time that the animation will fade between the old\nweight and the new weight for.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "CustomLuaState"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Animation"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

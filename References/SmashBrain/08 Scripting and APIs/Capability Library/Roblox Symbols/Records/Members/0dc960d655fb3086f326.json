@@ -1,0 +1,54 @@
+{
+  "symbol_id": "classes/AssetService/methods/AssetService:SavePlaceAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AssetService.yaml",
+  "source_sha256": "44605093ec1bbabbb7eecf9ffe139040bf3e4a77011fd78fe989f16e2b93c2c1",
+  "member_sha256": "d8982e097be72679ecfd2dad7e1dd99ccc073ddcbf509bed084b7be9424155a2",
+  "source_ordinals": [
+    22
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AssetService:SavePlaceAsync",
+      "summary": "Saves the state of the current place.\n",
+      "description": "Saves the current state of the place. Keep in mind the following\nguidelines and restrictions:\n\n- This method only works for places that are created with\n  `Class.AssetService:CreatePlaceAsync()` or that have the API enabled\n  through the place's settings.\n- This method overwrites the previous state of the place. To revert a\n  save, publish an older version of the place.\n- There are cases when saves can occur simultaneously in Studio and in\n  multiple experience servers. The order of the saves happen in the order\n  they are called.\n- An active Team Create session in Studio blocks all saves from occurring.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "requestParameters",
+          "type": "Dictionary?",
+          "default": null,
+          "summary": "Optional dictionary that includes `SaveWithoutPublish`, a boolean\nindicating whether to save with publish or without publish, and\n`PlaceId`, the destination place ID to save over. An example usage\nwould be: AssetService:SavePlaceAsync({PlaceId = 1, SaveWithoutPublish\n= true}). If PlaceId is not provided, the default behavior will save\nover the current original place which is calling SavePlaceAsync. If\nSaveWithoutPublish is not provided, the default behavior is\nSaveWithoutPublish=false.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AssetCreateUpdate"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

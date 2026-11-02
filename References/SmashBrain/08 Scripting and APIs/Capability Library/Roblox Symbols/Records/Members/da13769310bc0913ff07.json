@@ -1,0 +1,65 @@
+{
+  "symbol_id": "classes/GuiObject/events/GuiObject.TouchPan",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GuiObject.yaml",
+  "source_sha256": "bb493687dabcb35792764c2fc47b825ef0920c9bcf45717fb6e25ff2028d4075",
+  "member_sha256": "2aa7f06b562e5016f6a650ccb487964cecb15be202b5029216f7daa1c03fb4c9",
+  "source_ordinals": [
+    13
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "GuiObject.TouchPan",
+      "summary": "Fires when the player moves their finger on the UI element.\n",
+      "description": "This event fires when the player moves their finger on the UI element\nusing a touch-enabled device. It fires shortly before\n`Class.GuiObject.TouchSwipe` would, and does not fire with\n`Class.GuiObject.TouchTap`. This event is useful for allowing the player\nto manipulate the position of UI elements on the screen.\n\nThis event fires with a table of `Datatype.Vector2` that describe the\nrelative screen positions of the fingers involved in the gesture. In\naddition, it fires multiple times: `Enum.UserInputState.Begin` after a\nbrief delay, `Enum.UserInputState.Change` when the player moves their\nfinger during the gesture, and finally with `Enum.UserInputState.End`.\n",
+      "code_samples": [
+        "Panning-UI-Element"
+      ],
+      "parameters": [
+        {
+          "name": "touchPositions",
+          "type": "Array",
+          "default": null,
+          "summary": "A Luau array of `Datatype.Vector2` objects, each indicating the\nposition of all the fingers involved in the gesture.\n"
+        },
+        {
+          "name": "totalTranslation",
+          "type": "Vector2",
+          "default": null,
+          "summary": "Indicates how far the pan gesture has gone from its starting point.\n"
+        },
+        {
+          "name": "velocity",
+          "type": "Vector2",
+          "default": null,
+          "summary": "Indicates how quickly the gesture is being performed in each\ndimension.\n"
+        },
+        {
+          "name": "state",
+          "type": "UserInputState",
+          "default": null,
+          "summary": "Indicates the `Enum.UserInputState` of the gesture.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiBase2d"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

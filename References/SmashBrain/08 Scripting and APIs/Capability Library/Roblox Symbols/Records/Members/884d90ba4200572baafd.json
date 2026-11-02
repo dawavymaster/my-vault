@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/MaterialVariant/properties/MaterialVariant.EmissiveMaskContent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MaterialVariant.yaml",
+  "source_sha256": "c266db2c2517353f91e8f130a450b36eb3373fba4010dddae3be63ce4b98aae8",
+  "member_sha256": "1311e882e8d3fc212f5a990ff979e92e90329b752ac2e838a2b2ced753eda0cc",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "MaterialVariant.EmissiveMaskContent",
+      "summary": "Determines the emissivity across the surface.\n",
+      "description": "This property determines the apparent emissivity across the surface. An\nemissive mask is a grayscale image where black pixels correspond to no\nemissivity, and white pixels correspond to full emissivity.\n\nThe emissive contribution gets added to total lighting contribution across\nthe surface, and the sum gets multiplied by the albedo texture, which\nwould be sampled from `Class.MaterialVariant.ColorMap|ColorMap` if\nprovided.\n",
+      "code_samples": [],
+      "type": "Content",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "PluginSecurity",
+        "write": "PluginSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Material"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

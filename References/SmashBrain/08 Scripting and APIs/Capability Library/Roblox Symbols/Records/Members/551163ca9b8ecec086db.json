@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/Humanoid/methods/Humanoid:PlayEmoteAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "e02ab3f5d3f7b0229d15033b33ffb4d7da9bb75269f6bda55c0bbdbeb8200789",
+  "source_ordinals": [
+    27
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Humanoid:PlayEmoteAsync",
+      "summary": "Plays emotes and returns if was successfully ran.\n",
+      "description": "If the emote could not be played because the emoteName is not found in the\nHumanoidDescription, this method will give an error. The method will\nreturn true to indicate that the emote was played successfully.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "emoteName",
+          "type": "string",
+          "default": null,
+          "summary": "name of the emote to play.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": "successfully played.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AvatarBehavior"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

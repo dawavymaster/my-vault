@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/Dialog/events/Dialog.DialogChoiceSelected",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Dialog.yaml",
+  "source_sha256": "c1cd6f1cfc12613c802d3b6948a0bb4ccb57be061408efb1423ba9a69b201173",
+  "member_sha256": "ac1d34e0df6da885aec87eae37bb32435763d89667b5377be834e681cd111e09",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Dialog.DialogChoiceSelected",
+      "summary": "Fired when a player chooses something to say, through a `Class.Dialog`\ninstance.\n",
+      "description": "Fired when a player chooses something to say, through a `Class.Dialog`\ninstance.\n\nThis event is client-side only and will not fire on the server. It should\nbe connected to in either a `Class.LocalScript` or a `Class.ModuleScript`\nrequired by a `Class.LocalScript`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "player",
+          "type": "Instance",
+          "default": null,
+          "summary": "The `Class.Player` who made the selection.\n"
+        },
+        {
+          "name": "dialogChoice",
+          "type": "Instance",
+          "default": null,
+          "summary": "The `Class.DialogChoice` that was selected by the player.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/RemoteEvent/events/RemoteEvent.OnServerEvent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/RemoteEvent.yaml",
+  "source_sha256": "ca39869159de6cddef5ec4638e5c2b7236570c69a2fa6b37c46910d530317095",
+  "member_sha256": "e883036ac9e5f943a2d8f6917936f9b4dcc7ec0babbe890cc65e52aabb3b0add",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "RemoteEvent.OnServerEvent",
+      "summary": "Fires from a `Class.Script` when\n`Class.RemoteEvent:FireServer()|FireServer()` is called on the same\n`Class.RemoteEvent` instance from a `Class.LocalScript`.\n",
+      "description": "Fires from a `Class.Script` when\n`Class.RemoteEvent:FireServer()|FireServer()` is called on the same\n`Class.RemoteEvent` instance from a `Class.LocalScript`.\n\nSee [Remote Events and Callbacks](../../../scripting/events/remote.md) for\ncode samples and further details on\n`Class.RemoteEvent.OnServerEvent|OnServerEvent`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "player",
+          "type": "Player",
+          "default": null,
+          "summary": "The `Class.Player` associated with the client that the\n`Class.RemoteEvent:FireServer()|FireServer()` call originates from.\n"
+        },
+        {
+          "name": "arguments",
+          "type": "Tuple",
+          "default": null,
+          "summary": "The parameters sent through\n`Class.RemoteEvent:FireServer()|FireServer()`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "RemoteEvent"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "BaseRemoteEvent"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

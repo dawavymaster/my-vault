@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/StarterPlayer/properties/StarterPlayer.LoadCharacterLayeredClothing ",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/StarterPlayer.yaml",
+  "source_sha256": "cf10175de35b815f3db69b18618dadc40e24d5ee8c4c7880dc7d6d06c043273a",
+  "member_sha256": "cefa6ee1517203abb0154d70f97463b2e3fc006e0ff822d8cd910b7462fb975c",
+  "source_ordinals": [
+    23
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "StarterPlayer.LoadCharacterLayeredClothing ",
+      "summary": "Indicates whether characters spawning into an experience will have layered\nclothing accessories equipped on them.\n",
+      "description": "Indicates whether characters spawning into an experience will have layered\nclothing accessories equipped on them (Although\n`Class.Workspace.MeshPartHeadsAndAccessories` also need to be enabled in\nthe `Class.Workspace`).\n\nThis property also gates the `Class.WrapLayer.AutoSkin` feature. When set\nto `Disabled`, the automatic skinning transfer pipeline for WrapLayers\ndoes not run, and `Class.WrapLayer.AutoSkin` has no effect. For more\ninformation, see\n[Automatic Skinning Transfer](../../../avatar/automatic-skinning-transfer.md).\n",
+      "code_samples": [],
+      "type": "LoadCharacterLayeredClothing",
+      "tags": [
+        "NotReplicated",
+        "NotScriptable"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Character",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

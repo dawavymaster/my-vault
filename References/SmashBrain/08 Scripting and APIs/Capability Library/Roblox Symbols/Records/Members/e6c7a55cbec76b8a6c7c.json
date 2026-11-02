@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/BasePart/properties/BasePart.CanQuery",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BasePart.yaml",
+  "source_sha256": "f5d0f480c5d10d86fd1a197ce1594cc54e5f6308679975e1a28235704c4f4e1e",
+  "member_sha256": "44e0d69e143b22775b25c089223275d5e75ab627259ecc562d338cf119e7f9b9",
+  "source_ordinals": [
+    18
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BasePart.CanQuery",
+      "summary": "Determines whether the part is considered during spatial query operations.\n",
+      "description": "This property determines whether the part is considered during spatial\nquery operations, such as\n`Class.WorldRoot:GetPartBoundsInBox()|GetPartBoundsInBox` or\n`Class.WorldRoot:Raycast()|Raycast`. Note that\n`Class.BasePart.CanCollide|CanCollide` must be disabled for `CanQuery` to\ntake effect, and spatial query functions will never include parts with\n`CanQuery` of `false`.\n\nBeyond this property, it is also possible to exclude parts which are\ndescendants of a given list of parts using an `Datatype.OverlapParams` or\n`Datatype.RaycastParams` object when calling the spatial query functions.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Collision",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

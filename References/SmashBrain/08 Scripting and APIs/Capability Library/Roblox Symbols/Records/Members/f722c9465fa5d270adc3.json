@@ -1,0 +1,81 @@
+{
+  "symbol_id": "libraries/debug/functions/debug.traceback",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/libraries/debug.yaml",
+  "source_sha256": "b227a8b7d7ced3bbc19c0d0783ef66d70718d2d59a96ecb5763220939ed75554",
+  "member_sha256": "a2678673c29c96927b2d81299a76514fc943f0fe9ce2fa633d94ad199c36de4a",
+  "source_ordinals": [
+    0,
+    1
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "debug.traceback",
+      "summary": "Returns a string of undefined format that describes the current function\ncall stack.\n",
+      "description": "Returns a traceback of the current function call stack as a string; in\nother words, a description of the functions that have been called up to\nthis point. During debugging, this behaves like an error stack trace but\ndoes not stop execution of the script.\n\nThe `level` parameter specifies what level of the call stack to consider,\nwith `1` being the call of `Library.debug.traceback()` itself, `2` being\nthe call of the function calling `Library.debug.traceback()`, and so on.\nSee the code sample below for an example of sequential function calls.\n\nNote that this function will often return inaccurate results (compared to\nthe original source code) and that the format of the returned traceback\nmay change at any time. You should **not** parse the return value for\nspecific information such as script names or line numbers.\n\nThe following example includes sequential function calls; `fnB()` is\ncalled, and it calls `fnA()` which then calls `Library.debug.traceback()`.\n\n```lua\nlocal function fnA()\n\tprint(debug.traceback(\"Specific moment during fnA()\"))\nend\n\nlocal function fnB()\n\tfnA()\nend\n\n-- Call function fnB() to begin traceback\nfnB()\n```\n",
+      "parameters": [
+        {
+          "name": "message",
+          "type": "string",
+          "default": "",
+          "summary": "The first line of the returned string.\n"
+        },
+        {
+          "name": "level",
+          "type": "number",
+          "default": 1,
+          "summary": "The number of calls \"up\" the call stack to return.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "string",
+          "summary": "Traceback of the current function call stack.\n"
+        }
+      ],
+      "tags": [],
+      "code_samples": [],
+      "deprecation_message": ""
+    },
+    {
+      "name": "debug.traceback",
+      "summary": "Returns a string of undefined format that describes the current function\ncall stack.\n",
+      "description": "Returns a traceback of the current function call stack as a string; in\nother words, a description of the functions that have been called up to\nthis point. During debugging, this behaves like an error stack trace but\ndoes not stop execution of the script.\n\nThe `level` parameter specifies what level of the call stack to consider,\nwith `1` being the call of `Library.debug.traceback()` itself, `2` being\nthe call of the function calling `Library.debug.traceback()`, and so on.\nSee the code sample below for an example of sequential function calls.\n\nNote that this function will often return inaccurate results (compared to\nthe original source code) and that the format of the returned traceback\nmay change at any time. You should **not** parse the return value for\nspecific information such as script names or line numbers.\n\nThe following example includes sequential function calls; `fnB()` is\ncalled, and it calls `fnA()` which then calls `Library.debug.traceback()`.\n\n```lua\nlocal function fnA()\n\tprint(debug.traceback(\"Specific moment during fnA()\"))\nend\n\nlocal function fnB()\n\tfnA()\nend\n\n-- Call function fnB() to begin traceback\nfnB()\n```\n",
+      "parameters": [
+        {
+          "name": "thread",
+          "type": "thread",
+          "default": null,
+          "summary": "A thread as returned by `Library.coroutine.create()`.\n"
+        },
+        {
+          "name": "message",
+          "type": "string",
+          "default": "",
+          "summary": "The first line of the returned string.\n"
+        },
+        {
+          "name": "level",
+          "type": "number",
+          "default": 1,
+          "summary": "The number of calls \"up\" the call stack to return.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "string",
+          "summary": "Traceback of the current function call stack.\n"
+        }
+      ],
+      "tags": [],
+      "code_samples": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "library",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

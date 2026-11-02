@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ParticleEmitter/properties/ParticleEmitter.FlipbookLayout",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ParticleEmitter.yaml",
+  "source_sha256": "d4c41ec398774118b8cf309ada64f4bf3b86525b03ec67edc577d205439ffefc",
+  "member_sha256": "3100370392cad5c784f0f61bad0d259c7dd5319043822b6b080faa5b73de64f4",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ParticleEmitter.FlipbookLayout",
+      "summary": "Determines the layout of the flipbook texture. Must be None, Grid2x2,\nGrid4x4, Grid8x8 or Custom.\n",
+      "description": "The **FlipbookLayout** property determines the layout of the texture. It\ncan be any value of the `Enum.ParticleFlipbookLayout` enum:\n\n- **None** &ndash; Disable flipbook features and use the texture as a\n  single static texture over the particle's lifetime.\n- **Grid2x2** &ndash; 2&times;2 frames for a 4-frame animation.\n- **Grid4x4** &ndash; 4&times;4 frames for a 16-frame animation.\n- **Grid8x8** &ndash; 8&times;8 frames for a 64-frame animation.\n- **Custom** &ndash; A custom grid size defined by\n  `Class.ParticleEmitter.FlipbookSizeX|FlipbookSizeX` and\n  `Class.ParticleEmitter.FlipbookSizeY|FlipbookSizeY`.\n",
+      "code_samples": [],
+      "type": "ParticleFlipbookLayout",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Flipbook",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

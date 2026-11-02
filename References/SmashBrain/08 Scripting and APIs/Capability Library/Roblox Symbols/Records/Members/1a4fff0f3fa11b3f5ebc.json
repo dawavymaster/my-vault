@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/RemoteCommandService/methods/RemoteCommandService:GetExecutingPlayer",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/RemoteCommandService.yaml",
+  "source_sha256": "55dd66909c438d5602b6bcfddc540a4da129ad5c858e313bfe38ff427cff53f0",
+  "member_sha256": "943e98c47d0cd61cf2ef20ab88ddb4455a68b91b9fbe78400229850c0a25a065",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "RemoteCommandService:GetExecutingPlayer",
+      "summary": "Returns the `Class.Player` for the Studio collaborator who started the\ncommand that is currently executing.\n",
+      "description": "Call this from inside a running command on the collaborative editing\nserver to find the `Class.Player` that represents the collaborator who\nsubmitted it. The server compares the command's originating network\naddress against the connected players and returns the matching\n`Class.Player`, or `nil` when no player matches.\n\nThis method may only be called from within an active persistent command,\nand raises an error if there is no such command, such as when called from\na one-shot command or after the command has stopped.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Player",
+          "summary": "The `Class.Player` representing the collaborator who started the\nrunning command, or `nil` if no connected player matches.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Unknown"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

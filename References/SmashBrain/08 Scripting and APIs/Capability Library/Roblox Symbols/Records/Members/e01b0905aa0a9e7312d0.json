@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/AlignOrientation/properties/AlignOrientation.MaxAngularVelocity",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AlignOrientation.yaml",
+  "source_sha256": "747e15c75eaebece0f6807b983e50fac48d58e02867590bb6c17f9870d755981",
+  "member_sha256": "6838e2abd67c598e0c5851fd93d73d0a379607da24e9a4b7d63eef6b3e3006c0",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AlignOrientation.MaxAngularVelocity",
+      "summary": "Maximum angular velocity the constraint can use to reach its goal.\n",
+      "description": "Maximum angular velocity the constraint can use to reach its goal. Only\nused if `Class.AlignOrientation.RigidityEnabled|RigidityEnabled` is\n`false`.\n\nNote that `Class.AlignOrientation.MaxAngularVelocity|MaxAngularVelocity`,\nas well as `Class.AlignOrientation.MaxTorque|MaxTorque`, are **caps** to\nthe angular velocity and torque respectively. The actual scale is\ndetermined by `Class.AlignOrientation.Responsiveness|Responsiveness`.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Compliance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

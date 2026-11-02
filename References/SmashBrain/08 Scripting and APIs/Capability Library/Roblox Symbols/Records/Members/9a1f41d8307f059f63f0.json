@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/AudioRecorder/methods/AudioRecorder:GetOutputPins",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioRecorder.yaml",
+  "source_sha256": "d7afdcc7e267760097bcd270477cf1910bbd8fce9cbafadf7f2dc4fca98c3d92",
+  "member_sha256": "7dd25c10ae89f4256329dcef8128f6d756ac280727c00701fecfd1807f45ae44",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AudioRecorder:GetOutputPins",
+      "summary": "Gets the list of pins that `Class.Wire` can use in `Class.Wire.SourceName`\nto connect to this instance via its `Class.Wire.SourceInstance` property.\n",
+      "description": "Gets the list of pins that `Class.Wire` can use in `Class.Wire.SourceName`\nto connect to this instance via its `Class.Wire.SourceInstance` property.\n\nFor `Class.AudioRecorder`, there are none.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "An array of strings representing valid pin names.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

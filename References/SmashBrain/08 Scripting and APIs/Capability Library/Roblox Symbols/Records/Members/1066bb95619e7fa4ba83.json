@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/SoundService/methods/SoundService:GetMixerTime",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SoundService.yaml",
+  "source_sha256": "74139a1816b5901b0b2482b67e809a08c60563e474d579a6a4c6116f1d586355",
+  "member_sha256": "7dca3c350557125a37c535291a79b853a573aa8e973210059ad6fce9cef76487",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "SoundService:GetMixerTime",
+      "summary": "Returns a number in seconds which increases as the audio engine mixes.\n",
+      "description": "Returns a number in seconds that increases as the audio engine produces\noutput. Because this clock is derived from the number of audio samples the\nmixer has processed, it is stable, sample-accurate, and monotonically\nincreasing, which makes it suitable for scheduling audible changes at\nprecise moments.\n\nUse this value as the basis for the `atTime` argument of methods that\nsupport scheduling playback to begin or end at an exact point in the\nfuture, such as `Class.AudioPlayer:Play()|Play()` and\n`Class.AudioPlayer:Stop()|Stop()`. Those methods expect times derived from\n`Class.SoundService:GetMixerTime()|GetMixerTime()`.\n\nNote, `Class.SoundService:GetMixerTime()|GetMixerTime()` starts at an\narbitrary value, and can differ between machines. It is not suitable for\nsynchronizing audio across sessions or networks.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "double",
+          "summary": "A number in seconds. This value is stable, sample-accurate, and\nmonotonically-increasing. It's intended to be used for scheduling\naudible changes at precise times.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

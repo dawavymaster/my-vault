@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/AudioSpeechToText/methods/AudioSpeechToText:GetInputPins",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioSpeechToText.yaml",
+  "source_sha256": "0e80c695ad13acda1312b4ff71e6420aa69673c0e1b638ebc1331e22a0bd9bcc",
+  "member_sha256": "c998aab057d7495a0a73e9b91ccd94c095bb6dc1d8f0decd1877642acf254e0f",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AudioSpeechToText:GetInputPins",
+      "summary": "Gets the list of pins that a `Class.Wire` can use in\n`Class.Wire.TargetName` to connect to this instance via its\n`Class.Wire.TargetInstance` property.\n",
+      "description": "Gets the list of pins that a `Class.Wire` can use in\n`Class.Wire.TargetName` to connect to this instance via its\n`Class.Wire.TargetInstance` property.\n\nFor `Class.AudioSpeechToText`, this is `Input` only.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "An array of strings representing valid pin names.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

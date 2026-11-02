@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/Workspace/properties/Workspace.CurrentCamera",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Workspace.yaml",
+  "source_sha256": "2b92adb3943e0ed523ad8df7289e83753da8421e71f469279cb8d0162197fc80",
+  "member_sha256": "c626894ffc8393a43abb10f752eb9d005a2a1b7083d67f8a60c680b62fb9ba00",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Workspace.CurrentCamera",
+      "summary": "The `Class.Camera` object being used by the local player.\n",
+      "description": "The `Class.Camera` object being used by the local player.\n\n#### How to use CurrentCamera\n\nWhen looking for a client's `Class.Camera` object, use this property\nrather than looking for a child of `Class.Workspace` named \"Camera\".\n\nWhen you set this property, all other `Camera` objects in the `Workspace`\nare destroyed, including the previous `CurrentCamera`. If you set this\nproperty to `nil` or to a camera that is not a descendant of the Workspace\n(or the `CurrentCamera` is otherwise destroyed), a new `Camera` will be\ncreated and assigned. Avoid these scenarios, as destroying the camera can\nhave unintended consequences.\n\nFor more information, see\n[Script the camera](../../../workspace/camera/index.md#script-the-camera).\n",
+      "code_samples": [],
+      "type": "Camera",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "WorldRoot"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

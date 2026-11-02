@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/Player/properties/Player.HasRobloxSubscription",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "4d53ad88def124b62714512e9cfd45ce9a824ed03534e8ea946d8683ec344a14",
+  "source_ordinals": [
+    22
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Player.HasRobloxSubscription",
+      "summary": "Indicates whether the player has an active Roblox subscription.\n",
+      "description": "This read-only property is `true` when the player has an active Roblox\nsubscription (the flagship Roblox membership), and `false` otherwise. It\nis set by the server and cannot be changed by scripts.\n\nUse this property instead of `Class.Player.MembershipType` to check for\nthe Roblox subscription.\n",
+      "code_samples": [
+        "check-roblox-subscription"
+      ],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "RobloxEngineSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

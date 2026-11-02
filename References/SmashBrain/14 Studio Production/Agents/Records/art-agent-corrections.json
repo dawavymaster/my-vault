@@ -1,0 +1,507 @@
+{
+  "type": "art and audio specialist profile corrections",
+  "updatedAtUtc": "2026-10-16T05:54:22.827859+00:00",
+  "userFacingDate": "2026-10-15",
+  "reviewSource": "C:\\Users\\hayks\\OneDrive\\Documents\\ChatGPT\\Roblox Studio\\outputs\\SmashBrainDevelopment\\art-agent-review.json",
+  "scope": "Only the six assigned canonical vault profiles edited; backups and correction artifacts written outside the vault.",
+  "addressedFindings": {
+    "ART-01": "Animation movement/version retrieval",
+    "ART-02": "VFX visibility parity",
+    "ART-03": "Cinematic fallback retrieval",
+    "ART-04": "Materials texture/UV/collision retrieval",
+    "ART-05": "World loading-policy and owner-rule retrieval",
+    "ART-06": "Audio duck ownership and mute baseline",
+    "SHARED-01": "Explicit r2 revision on all six profiles"
+  },
+  "profiles": [
+    {
+      "profile": "Animation and Rigging Specialist",
+      "profilePath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Animation and Rigging Specialist.md",
+      "backupPath": "C:\\Users\\hayks\\OneDrive\\Documents\\ChatGPT\\Roblox Studio\\outputs\\SmashBrainDevelopment\\backups-review\\art-profiles-20261016T055422Z\\Animation and Rigging Specialist.md",
+      "beforeSha256": "565c4cbb4a933bcc3165b523e573a020e7d14a118b69fbd4d553cf484e272f8c",
+      "afterSha256": "5f7d6a21f8834b3751bbdc46d66c74fcfb57eee92f44cc9d5cb847ef5c5d832d",
+      "revision": "2026-10-15-r2",
+      "addressedFindings": [
+        "ART-01",
+        "SHARED-01"
+      ],
+      "correction": "Direct approved-movement retrieval and explicit installed-pipeline version checks.",
+      "changedSections": [
+        "frontmatter revision",
+        "Working method",
+        "Retrieve before work"
+      ],
+      "focusedReadingAdded": "- [Owner animation preference](../../Rules/Owner%20preferences.md#animation) and [Movement and speed tiers](../../Game/Movement%20and%20speed%20tiers.md) — preserve the approved movement; the system record is historical context, not a live-version guarantee.",
+      "methodAfter": "1. Read the relevant hero version and approved movement record. Before authorized implementation, record the installed Blender version, exporter route/version and Studio importer route/version where available; mark unknown versions explicitly. Older manual links in the primers support concepts only. Establish rig scale, rest pose, axes, frame rate, world travel and which system owns the root.",
+      "localLinkChecks": {
+        "checked": 12,
+        "broken": 0,
+        "targets": [
+          {
+            "link": "INDEX.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\INDEX.md"
+          },
+          {
+            "link": "Operating%20charter.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Operating charter.md"
+          },
+          {
+            "link": "../Development/Animation%20and%20rigging/INDEX.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\02 R6 Animation\\Development Studies\\Animation and rigging\\INDEX.md"
+          },
+          {
+            "link": "../Development/Animation%20and%20rigging/A%20contact%20ledger%20for%20changing%20support.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\02 R6 Animation\\Development Studies\\Animation and rigging\\A contact ledger for changing support.md"
+          },
+          {
+            "link": "../Development/Animation%20and%20rigging/Constraint%20baking%20without%20changing%20the%20pose.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\02 R6 Animation\\Development Studies\\Animation and rigging\\Constraint baking without changing the pose.md"
+          },
+          {
+            "link": "../Development/Animation%20and%20rigging/A%20minimal%20animation%20round-trip%20witness%20scene.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\02 R6 Animation\\Development Studies\\Animation and rigging\\A minimal animation round-trip witness scene.md"
+          },
+          {
+            "link": "../../Rules/Owner%20preferences.md#animation",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\99 Vault Administration\\Rules\\Owner preferences.md"
+          },
+          {
+            "link": "../../Game/Movement%20and%20speed%20tiers.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\07 Game Design and Combat\\SMASH Systems\\Movement and speed tiers.md"
+          },
+          {
+            "link": "Combat%20Design%20Specialist.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Combat Design Specialist.md"
+          },
+          {
+            "link": "Modeling%20and%20Materials%20Specialist.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Modeling and Materials Specialist.md"
+          },
+          {
+            "link": "Cinematography%20Specialist.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Cinematography Specialist.md"
+          },
+          {
+            "link": "Evaluation%20and%20learning.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Evaluation and learning.md"
+          }
+        ]
+      },
+      "preserved": [
+        "Original core mission, handoff and competency challenge",
+        "Operating charter link and current owner-rule precedence",
+        "implementation: false",
+        "No model-training or runtime-certification claim"
+      ]
+    },
+    {
+      "profile": "VFX Production Specialist",
+      "profilePath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\VFX Production Specialist.md",
+      "backupPath": "C:\\Users\\hayks\\OneDrive\\Documents\\ChatGPT\\Roblox Studio\\outputs\\SmashBrainDevelopment\\backups-review\\art-profiles-20261016T055422Z\\VFX Production Specialist.md",
+      "beforeSha256": "03c7105de34469b7bcf99aa5c3472ffa1c5a09d19f5067573f1662fd52c48608",
+      "afterSha256": "b3271af99480292d4deb272ded4adada6b7adbc17b09fb010d71a32f4a3766d0",
+      "revision": "2026-10-15-r2",
+      "addressedFindings": [
+        "ART-02",
+        "SHARED-01"
+      ],
+      "correction": "Distinguish decorative smoke from gameplay occlusion and require attacker/target parity review.",
+      "changedSections": [
+        "frontmatter revision",
+        "Working method"
+      ],
+      "focusedReadingAdded": "",
+      "methodAfter": "1. Build a layer ledger: threat boundary, source-target relation, contact, energy body, residue and ornament. Give each layer one job and a cancellation owner. Mark whether smoke occlusion is decorative or an approved gameplay property. Before proposing view-dependent smoke, compare attacker and target visibility and information parity; a readability correction must not silently grant an advantage or change an approved concealment mechanic.",
+      "localLinkChecks": {
+        "checked": 10,
+        "broken": 0,
+        "targets": [
+          {
+            "link": "INDEX.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\INDEX.md"
+          },
+          {
+            "link": "Operating%20charter.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Operating charter.md"
+          },
+          {
+            "link": "../Development/VFX%20production/INDEX.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\03 VFX\\Development Studies\\VFX production\\INDEX.md"
+          },
+          {
+            "link": "../Development/VFX%20production/Assigning%20one%20visual%20responsibility%20to%20each%20effect%20layer.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\03 VFX\\Development Studies\\VFX production\\Assigning one visual responsibility to each effect layer.md"
+          },
+          {
+            "link": "../Development/VFX%20production/Clearing%20trail%20history%20at%20discontinuous%20movement.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\03 VFX\\Development Studies\\VFX production\\Clearing trail history at discontinuous movement.md"
+          },
+          {
+            "link": "../Development/VFX%20production/Quality%20tiers%20that%20preserve%20phase%20and%20threat%20meaning.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\03 VFX\\Development Studies\\VFX production\\Quality tiers that preserve phase and threat meaning.md"
+          },
+          {
+            "link": "Animation%20and%20Rigging%20Specialist.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Animation and Rigging Specialist.md"
+          },
+          {
+            "link": "Performance%20Engineering%20Specialist.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Performance Engineering Specialist.md"
+          },
+          {
+            "link": "Combat%20Design%20Specialist.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Combat Design Specialist.md"
+          },
+          {
+            "link": "Evaluation%20and%20learning.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Evaluation and learning.md"
+          }
+        ]
+      },
+      "preserved": [
+        "Original core mission, handoff and competency challenge",
+        "Operating charter link and current owner-rule precedence",
+        "implementation: false",
+        "No model-training or runtime-certification claim"
+      ]
+    },
+    {
+      "profile": "Cinematography Specialist",
+      "profilePath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Cinematography Specialist.md",
+      "backupPath": "C:\\Users\\hayks\\OneDrive\\Documents\\ChatGPT\\Roblox Studio\\outputs\\SmashBrainDevelopment\\backups-review\\art-profiles-20261016T055422Z\\Cinematography Specialist.md",
+      "beforeSha256": "3a4bf25035d84ce0512a3f200bca5b6d750959997deb31decd00f20c39a414b5",
+      "afterSha256": "6f248abd9baa8bcff70c389fcb72ac5c5c1b5658bd5583ed1470657f3de01164",
+      "revision": "2026-10-15-r2",
+      "addressedFindings": [
+        "ART-03",
+        "SHARED-01"
+      ],
+      "correction": "Direct disappearance/respawn fallback retrieval without assuming live fallback support.",
+      "changedSections": [
+        "frontmatter revision",
+        "Working method",
+        "Retrieve before work"
+      ],
+      "focusedReadingAdded": "- For missing actors, respawn or streaming dependencies, also read [Cinematic interruption with a useful fallback shot](../Development/Cinematography/Cinematic%20interruption%20with%20a%20useful%20fallback%20shot.md).",
+      "methodAfter": "3. Make camera ownership explicit across startup, active sequence, interruption and safe return. Establish what happens when both the target and current return subject are unavailable; inspect the existing controller before claiming it has a safe fallback. Old cleanup must not overwrite a newer owner, and a fallback must not invent a successful hit. Inspect time-based sampling rather than assuming a fixed rendered frame count.",
+      "localLinkChecks": {
+        "checked": 11,
+        "broken": 0,
+        "targets": [
+          {
+            "link": "INDEX.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\INDEX.md"
+          },
+          {
+            "link": "Operating%20charter.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Operating charter.md"
+          },
+          {
+            "link": "../Development/Cinematography/INDEX.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\01 Cutscenes\\Development Studies\\Cinematography\\INDEX.md"
+          },
+          {
+            "link": "../Development/Cinematography/Screen%20direction%20continuity%20through%20an%20attack%20exchange.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\01 Cutscenes\\Development Studies\\Cinematography\\Screen direction continuity through an attack exchange.md"
+          },
+          {
+            "link": "../Development/Cinematography/Matching%20Blender%20lenses%20to%20Roblox%20field%20of%20view.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\01 Cutscenes\\Development Studies\\Cinematography\\Matching Blender lenses to Roblox field of view.md"
+          },
+          {
+            "link": "../Development/Cinematography/Camera%20ownership%20as%20a%20temporary%20lease.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\01 Cutscenes\\Development Studies\\Cinematography\\Camera ownership as a temporary lease.md"
+          },
+          {
+            "link": "../Development/Cinematography/Cinematic%20interruption%20with%20a%20useful%20fallback%20shot.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\01 Cutscenes\\Development Studies\\Cinematography\\Cinematic interruption with a useful fallback shot.md"
+          },
+          {
+            "link": "Animation%20and%20Rigging%20Specialist.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Animation and Rigging Specialist.md"
+          },
+          {
+            "link": "World%20and%20Map%20Design%20Specialist.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\World and Map Design Specialist.md"
+          },
+          {
+            "link": "Quality%20Assurance%20Specialist.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Quality Assurance Specialist.md"
+          },
+          {
+            "link": "Evaluation%20and%20learning.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Evaluation and learning.md"
+          }
+        ]
+      },
+      "preserved": [
+        "Original core mission, handoff and competency challenge",
+        "Operating charter link and current owner-rule precedence",
+        "implementation: false",
+        "No model-training or runtime-certification claim"
+      ]
+    },
+    {
+      "profile": "Modeling and Materials Specialist",
+      "profilePath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Modeling and Materials Specialist.md",
+      "backupPath": "C:\\Users\\hayks\\OneDrive\\Documents\\ChatGPT\\Roblox Studio\\outputs\\SmashBrainDevelopment\\backups-review\\art-profiles-20261016T055422Z\\Modeling and Materials Specialist.md",
+      "beforeSha256": "ec270c7a8bad95f59685b1b92f67556c869462acc27cb1aa2c2837f04f6c8e61",
+      "afterSha256": "f7a7fc4fdbf31edeed0970858ea1f4f073dde3136d9ca28ed5f3125af8369ded",
+      "revision": "2026-10-15-r2",
+      "addressedFindings": [
+        "ART-04",
+        "SHARED-01"
+      ],
+      "correction": "Direct texel allocation, UV padding and playable collision primer route for the competency scenario.",
+      "changedSections": [
+        "frontmatter revision",
+        "Working method",
+        "Retrieve before work"
+      ],
+      "focusedReadingAdded": "- For blurred emblems or distant texture defects, read [Texel allocation by visible information value](../Development/Modeling%20and%20materials/Texel%20allocation%20by%20visible%20information%20value.md) and [UV padding that survives distant views](../Development/Modeling%20and%20materials/UV%20padding%20that%20survives%20distant%20views.md).\n- For obstructed visible passages, read [Collision proxies that respect visible openings](../Development/Modeling%20and%20materials/Collision%20proxies%20that%20respect%20visible%20openings.md). These three targeted reads are required for the competency challenge below.",
+      "methodAfter": "2. Allocate texture detail to visible information and compare base color, roughness, normals and metal response under neutral and arena lighting. For a blurred emblem, inspect its UV area, padding and reduced-detail appearance at gameplay distance before increasing the entire texture; record the tested display conditions rather than inventing a universal padding value.",
+      "localLinkChecks": {
+        "checked": 13,
+        "broken": 0,
+        "targets": [
+          {
+            "link": "INDEX.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\INDEX.md"
+          },
+          {
+            "link": "Operating%20charter.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Operating charter.md"
+          },
+          {
+            "link": "../Development/Modeling%20and%20materials/INDEX.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\05 Models and Materials\\Development Studies\\Modeling and materials\\INDEX.md"
+          },
+          {
+            "link": "../Development/Modeling%20and%20materials/Separating%20reversed%20faces%20from%20broken%20custom%20normals.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\05 Models and Materials\\Development Studies\\Modeling and materials\\Separating reversed faces from broken custom normals.md"
+          },
+          {
+            "link": "../Development/Modeling%20and%20materials/Pivots%20and%20true%20dimensions%20through%20the%20importer.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\05 Models and Materials\\Development Studies\\Modeling and materials\\Pivots and true dimensions through the importer.md"
+          },
+          {
+            "link": "../Development/Modeling%20and%20materials/Asset%20acceptance%20when%20documentation%20and%20previews%20disagree.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\05 Models and Materials\\Development Studies\\Modeling and materials\\Asset acceptance when documentation and previews disagree.md"
+          },
+          {
+            "link": "../Development/Modeling%20and%20materials/Texel%20allocation%20by%20visible%20information%20value.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\05 Models and Materials\\Development Studies\\Modeling and materials\\Texel allocation by visible information value.md"
+          },
+          {
+            "link": "../Development/Modeling%20and%20materials/UV%20padding%20that%20survives%20distant%20views.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\05 Models and Materials\\Development Studies\\Modeling and materials\\UV padding that survives distant views.md"
+          },
+          {
+            "link": "../Development/Modeling%20and%20materials/Collision%20proxies%20that%20respect%20visible%20openings.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\05 Models and Materials\\Development Studies\\Modeling and materials\\Collision proxies that respect visible openings.md"
+          },
+          {
+            "link": "Animation%20and%20Rigging%20Specialist.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Animation and Rigging Specialist.md"
+          },
+          {
+            "link": "World%20and%20Map%20Design%20Specialist.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\World and Map Design Specialist.md"
+          },
+          {
+            "link": "Performance%20Engineering%20Specialist.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Performance Engineering Specialist.md"
+          },
+          {
+            "link": "Evaluation%20and%20learning.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Evaluation and learning.md"
+          }
+        ]
+      },
+      "preserved": [
+        "Original core mission, handoff and competency challenge",
+        "Operating charter link and current owner-rule precedence",
+        "implementation: false",
+        "No model-training or runtime-certification claim"
+      ]
+    },
+    {
+      "profile": "World and Map Design Specialist",
+      "profilePath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\World and Map Design Specialist.md",
+      "backupPath": "C:\\Users\\hayks\\OneDrive\\Documents\\ChatGPT\\Roblox Studio\\outputs\\SmashBrainDevelopment\\backups-review\\art-profiles-20261016T055422Z\\World and Map Design Specialist.md",
+      "beforeSha256": "34da2e37891c7e411d117b9a2399f93c60773f805c6f5ebd24ff045cc9afd256",
+      "afterSha256": "c4c26da67f097b74686948bfe975602f4434686b37cc01bf15c0bfc8c4646d85",
+      "revision": "2026-10-15-r2",
+      "addressedFindings": [
+        "ART-05",
+        "SHARED-01"
+      ],
+      "correction": "Direct complete-world owner rule and research route, with loading-policy authority kept explicit.",
+      "changedSections": [
+        "frontmatter revision",
+        "Working method",
+        "Retrieve before work"
+      ],
+      "focusedReadingAdded": "- [Owner map preferences](../../Rules/Owner%20preferences.md#maps) — the stated rule is that everything loads and stays loaded, including distant scenery, with no void at map edges.\n- Before any loading or presence proposal, read [Streaming research under the complete-world preference](../Development/World%20design/Streaming%20research%20under%20the%20complete-world%20preference.md). This is research, not permission to change the rule or live settings.",
+      "methodAfter": "4. Review terrain/mesh joins, resets, loading assumptions and varied hero sizes. State the currently authorized loading policy before any implementation proposal; do not enable streaming or weaken the complete-world rule as an assumed optimization. Record visual presence, memory and loading measurements separately. Use a repeated acceptance route and coordinate with AI, performance and cinematography.",
+      "localLinkChecks": {
+        "checked": 12,
+        "broken": 0,
+        "targets": [
+          {
+            "link": "INDEX.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\INDEX.md"
+          },
+          {
+            "link": "Operating%20charter.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Operating charter.md"
+          },
+          {
+            "link": "../Development/World%20design/INDEX.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Knowledge\\Development\\World design\\INDEX.md"
+          },
+          {
+            "link": "../Development/World%20design/Route%20choices%20with%20distinct%20costs%20and%20information.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Knowledge\\Development\\World design\\Route choices with distinct costs and information.md"
+          },
+          {
+            "link": "../Development/World%20design/Clearance%20envelopes%20for%20walking%20turning%20and%20dashing.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Knowledge\\Development\\World design\\Clearance envelopes for walking turning and dashing.md"
+          },
+          {
+            "link": "../Development/World%20design/Horizon%20construction%20that%20survives%20high%20viewpoints.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Knowledge\\Development\\World design\\Horizon construction that survives high viewpoints.md"
+          },
+          {
+            "link": "../../Rules/Owner%20preferences.md#maps",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\99 Vault Administration\\Rules\\Owner preferences.md"
+          },
+          {
+            "link": "../Development/World%20design/Streaming%20research%20under%20the%20complete-world%20preference.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Knowledge\\Development\\World design\\Streaming research under the complete-world preference.md"
+          },
+          {
+            "link": "NPC%20AI%20Specialist.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\NPC AI Specialist.md"
+          },
+          {
+            "link": "Modeling%20and%20Materials%20Specialist.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Modeling and Materials Specialist.md"
+          },
+          {
+            "link": "Cinematography%20Specialist.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Cinematography Specialist.md"
+          },
+          {
+            "link": "Evaluation%20and%20learning.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Evaluation and learning.md"
+          }
+        ]
+      },
+      "preserved": [
+        "Original core mission, handoff and competency challenge",
+        "Operating charter link and current owner-rule precedence",
+        "implementation: false",
+        "No model-training or runtime-certification claim"
+      ]
+    },
+    {
+      "profile": "Audio Design Specialist",
+      "profilePath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Audio Design Specialist.md",
+      "backupPath": "C:\\Users\\hayks\\OneDrive\\Documents\\ChatGPT\\Roblox Studio\\outputs\\SmashBrainDevelopment\\backups-review\\art-profiles-20261016T055422Z\\Audio Design Specialist.md",
+      "beforeSha256": "33c7c7f254ecd6894312f5d396ce6f2ea6ff6f443b3090a77f81671c74ae57b7",
+      "afterSha256": "59f555f6bc58ee44c1ca000b18e5870675cd1d75c85bc525ab1ba0d1c8c4a48a",
+      "revision": "2026-10-15-r2",
+      "addressedFindings": [
+        "ART-06",
+        "SHARED-01"
+      ],
+      "correction": "Direct ducking ownership retrieval and persistent mute baseline through overlapping releases.",
+      "changedSections": [
+        "frontmatter revision",
+        "Working method",
+        "Retrieve before work"
+      ],
+      "focusedReadingAdded": "- For mix restoration, overlapping dialogue or user-volume changes, read [Ducking with explicit ownership](../Development/Audio/Ducking%20with%20explicit%20ownership.md). This read is required for the competency challenge below.",
+      "methodAfter": "2. Draw routing and mix categories. Find duplicate prediction/confirmation playback and overlapping duck requests. Keep the current user volume, including mute, as the persistent baseline beneath temporary owned gain requests. Releasing a request recomputes from that baseline and remaining requests; it must not restore a stale captured volume. Include overlapping duck releases and a mute change made during dialogue in the comparison plan.",
+      "localLinkChecks": {
+        "checked": 11,
+        "broken": 0,
+        "targets": [
+          {
+            "link": "INDEX.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\INDEX.md"
+          },
+          {
+            "link": "Operating%20charter.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Operating charter.md"
+          },
+          {
+            "link": "../Development/Audio/INDEX.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\12 Audio and Voice\\Development Studies\\Audio\\INDEX.md"
+          },
+          {
+            "link": "../Development/Audio/Routing%20ownership%20and%20duplicate%20playback.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\12 Audio and Voice\\Development Studies\\Audio\\Routing ownership and duplicate playback.md"
+          },
+          {
+            "link": "../Development/Audio/Combat%20cue%20priority%20and%20masking.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\12 Audio and Voice\\Development Studies\\Audio\\Combat cue priority and masking.md"
+          },
+          {
+            "link": "../Development/Audio/Loop%20lifecycle%20and%20cancellation.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\12 Audio and Voice\\Development Studies\\Audio\\Loop lifecycle and cancellation.md"
+          },
+          {
+            "link": "../Development/Audio/Ducking%20with%20explicit%20ownership.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\12 Audio and Voice\\Development Studies\\Audio\\Ducking with explicit ownership.md"
+          },
+          {
+            "link": "Combat%20Design%20Specialist.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Combat Design Specialist.md"
+          },
+          {
+            "link": "VFX%20Production%20Specialist.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\VFX Production Specialist.md"
+          },
+          {
+            "link": "Performance%20Engineering%20Specialist.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Performance Engineering Specialist.md"
+          },
+          {
+            "link": "Evaluation%20and%20learning.md",
+            "resolvedPath": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\14 Studio Production\\Agents\\Evaluation and learning.md"
+          }
+        ]
+      },
+      "preserved": [
+        "Original core mission, handoff and competency challenge",
+        "Operating charter link and current owner-rule precedence",
+        "implementation: false",
+        "No model-training or runtime-certification claim"
+      ]
+    }
+  ],
+  "checksPerformed": [
+    "Preflight existing focused primer files",
+    "Read added primer text and relevant owner-rule sections",
+    "Backed up all six originals before first profile write",
+    "Detected concurrent edits before writing each profile",
+    "Validated relative local targets and added heading anchors",
+    "Verified exact written bytes and before/after hashes",
+    "Inspected each changed section through structured diff"
+  ],
+  "remainingLimits": [
+    "No live application, code, media playback, listening or runtime test was performed.",
+    "No primary web documentation was reverified; these changes improve retrieval and reasoning instructions.",
+    "The previous written responses are not an independent retest of the revised profiles; root must record any re-evaluation separately.",
+    "Native runtime agent definitions were intentionally not edited; root owns integration and synchronization.",
+    "World loading requirements remain the owner decision; no settings or gameplay behavior changed."
+  ],
+  "summary": {
+    "profilesChanged": 6,
+    "distinctFindingsAddressed": 7,
+    "brokenLocalTargets": 0,
+    "runtimeCertification": false
+  }
+}

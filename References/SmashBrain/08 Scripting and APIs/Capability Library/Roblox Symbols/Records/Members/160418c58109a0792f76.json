@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/WrapDeformer/methods/WrapDeformer:GetDeformedCFrameAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/WrapDeformer.yaml",
+  "source_sha256": "32d19b2590b30c9c63c9a1a2a9dd34818e9feffff0ff932299f1215280b7800a",
+  "member_sha256": "4bd608f44d54521a4f15b471829907eec9858dd109e44de28bc9529f97f2a419",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "WrapDeformer:GetDeformedCFrameAsync",
+      "summary": "Returns a `Datatype.CFrame` deformed comparably to the `Class.MeshPart`.\n",
+      "description": "Returns a `Datatype.CFrame` deformed by the same deformation field used\nfor the geometry of the parent `Class.MeshPart`. This method is useful for\nthe placement of accessories.\n\nThe input and output `Datatype.CFrame` are both in the space of the parent\n`Class.MeshPart`; only position (not rotation) will be deformed. This\nmethod respects all updates made to the deformation inputs prior to the\nrequest.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "originalCFrame",
+          "type": "CFrame",
+          "default": null,
+          "summary": "The `Datatype.CFrame`, expressed in the local space of the parent\n`Class.MeshPart`, whose position is deformed.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "CFrame",
+          "summary": "A `Datatype.CFrame` in the parent `Class.MeshPart` space with its\nposition displaced by the same deformation field applied to the parent\nmesh; rotation is unchanged.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "BaseWrap"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

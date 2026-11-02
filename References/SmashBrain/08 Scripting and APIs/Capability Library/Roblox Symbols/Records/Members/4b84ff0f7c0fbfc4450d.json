@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/FaceControls/properties/FaceControls.JawLeft",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/FaceControls.yaml",
+  "source_sha256": "ef2e9dd53dac6acc5deaf1f2b633fbbf1b24530c932c910755c16ae9de4c208b",
+  "member_sha256": "84d0adf1b829984c5e29970e7cd6ac748983b8b48691145c81a71f677c36bb3b",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "FaceControls.JawLeft",
+      "summary": "Moves mouth and jaw to the left (character left).\n",
+      "description": "Moves the mouth and jaw to the character's left. Like all\n`Class.FaceControls` properties, this value is clamped between 0 and 1 and\ndefaults to 0, meaning no displacement. `Class.FaceControls.JawRight`\napplies the opposite displacement, moving the mouth and jaw to the\ncharacter's right.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Jaw",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Animation"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

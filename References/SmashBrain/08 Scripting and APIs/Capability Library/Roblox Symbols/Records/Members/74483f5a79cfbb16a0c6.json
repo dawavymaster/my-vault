@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/Instance/events/Instance.DescendantAdded",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Instance.yaml",
+  "source_sha256": "c33d7492848cbfc84df6e94edae30c3dbe128ed8a3303fffb33cf6a05b22731e",
+  "member_sha256": "2055c12c69b39670bd31959a8a5b5edaeb36fbc343001480e8c7a2fbd1f25b9b",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Instance.DescendantAdded",
+      "summary": "Fires after a descendant is added to the `Class.Instance`.\n",
+      "description": "This event fires after a descendant is added to the `Class.Instance`.\n\nAs it fires for every descendant, parenting an object to the\n`Class.Instance` will fire the event for this object and all of its\ndescendants individually.\n\nIf you're only concerned with the **direct children** of the\n`Class.Instance`, use `Class.Instance.ChildAdded` instead.\n\nSee also `Class.Instance.DescendantRemoving`.\n",
+      "code_samples": [
+        "Instance-DescendantAdded1"
+      ],
+      "parameters": [
+        {
+          "name": "descendant",
+          "type": "Instance",
+          "default": null,
+          "summary": "The `Class.Instance` that has been added.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

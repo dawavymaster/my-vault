@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/AnimationClip/properties/AnimationClip.Length",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AnimationClip.yaml",
+  "source_sha256": "165b2b7ecc1ec7e7d25270979fa7de357ff6aec3c8f736ef11b652c44440f08e",
+  "member_sha256": "170c8b7bdf0dbc68beb9f8eaaf7acaf734b45e2897c30d98e6e766d661967c9e",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AnimationClip.Length",
+      "summary": "The length in seconds of this clip. Returns `0` until the animation has\nfully loaded.\n",
+      "description": "The read-only length, in seconds, of this `Class.AnimationClip`, computed\nfrom the timing of the underlying animation data (its keyframes or\ncurves).\n\nBecause a clip's animation data may still be downloading when the property\nis first accessed, `Length` returns `0` until the animation has fully\nloaded. Poll for a non-zero value if you need the duration right away.\n\n`Class.AnimationTrack` instances load an `Class.AnimationClip` when an\n`Class.Animation` is requested via its\n`Class.Animation.AnimationId|AnimationId`, and\n`Class.AnimationTrack.Length` reflects the underlying\n`Class.AnimationClip` value.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": [
+        "Animation"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/Humanoid/events/Humanoid.ApplyDescriptionFinished",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "07fb594a4aab431037293a58d9d0522375c2009c298b313fc32ac93d7f1a3810",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Humanoid.ApplyDescriptionFinished",
+      "summary": "Fires when a `Class.HumanoidDescription` has finished being applied to the\n`Class.Humanoid`.\n",
+      "description": "Fires when the `Class.Humanoid` finishes applying a\n`Class.HumanoidDescription` to the character, at the end of\n`Class.Humanoid:ApplyDescriptionAsync()` or\n`Class.Humanoid:ApplyDescriptionResetAsync()`. The `description` parameter\nis the `Class.HumanoidDescription` that was applied.\n\nThe event fires on the server and replicates to clients, so server or\nclient listeners can respond when the character's appearance has been\nupdated.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "description",
+          "type": "HumanoidDescription",
+          "default": null,
+          "summary": "The `Class.HumanoidDescription` that was applied to the character.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

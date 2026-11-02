@@ -1,0 +1,58 @@
+{
+  "symbol_id": "classes/Humanoid/methods/Humanoid:SetStateEnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "0c4be35083e331462d1fd9bf9700e31eb92d390e4145aa2604229179ef5c5d76",
+  "source_ordinals": [
+    32
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Humanoid:SetStateEnabled",
+      "summary": "Sets whether a given `Enum.HumanoidStateType` is enabled for the\n`Class.Humanoid`.\n",
+      "description": "This method sets whether a given `Enum.HumanoidStateType` is enabled for\nthe `Class.Humanoid`. When a particular `Enum.HumanoidStateType` is\ndisabled, the `Class.Humanoid` can never enter that state. This is true\nregardless if the attempt to change state is made using\n`Class.Humanoid:ChangeState()` or Roblox internal `Class.Humanoid` code.\n\nNote that using `SetStateEnabled()` on the server does not replicate the\nchange to the client, nor vice-versa.\n",
+      "code_samples": [
+        "jump-cooldown"
+      ],
+      "parameters": [
+        {
+          "name": "state",
+          "type": "HumanoidStateType",
+          "default": null,
+          "summary": "The `Enum.HumanoidStateType` to be enabled or disabled.\n"
+        },
+        {
+          "name": "enabled",
+          "type": "boolean",
+          "default": null,
+          "summary": "`true` if `state` is to be enabled, `false` if `state` is to be\ndisabled.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AvatarBehavior"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

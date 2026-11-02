@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/PathfindingService/properties/PathfindingService.EmptyCutoff",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PathfindingService.yaml",
+  "source_sha256": "04354dfc9b854189540733bda58ca08760e487f82a74de280d9352178ff12be9",
+  "member_sha256": "7fa24f4e2536b1c31952c91aa8a65d3eddeca0029e753c558375c7a5878ef41a",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "PathfindingService.EmptyCutoff",
+      "summary": "Sets the percent of a voxel has to be occupied to be considered empty.\nDefaults to 0.16.\n",
+      "description": "This function worked with the legacy pathfinding system. The pathfinding\nsystem currently uses a navigation grid and the EmptyCutoff is unused.\n\nWhen the `Class.PathfindingService` computes a path using\n`Class.PathfindingService:ComputeRawPathAsync()` or\n`Class.PathfindingService:ComputeRawPathAsync()` it uses the voxel\nrepresentation of the world. A voxel is one cube in a grid overlaid on the\nworld. In this case the voxels being used are 4x4x4. This property sets\nthe percent of a voxel has to be occupied to be considered empty. Defaults\nto 0.16.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [
+        "NotReplicated",
+        "Deprecated"
+      ],
+      "deprecation_message": "This property is deprecated, since the legacy pathfinding system using it\nhas since been removed. Do not use it for new work.\n",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": false
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

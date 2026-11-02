@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/UserInputService/properties/UserInputService.MouseIconContent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UserInputService.yaml",
+  "source_sha256": "f0485ef80d6f5b5201b64a2d38a4c9e02a012a26a219068a0569c7b42bf81895",
+  "member_sha256": "8a06097813dbeb31f55b82cce019eb920c593cdb87d9df7e743adcc11c0179d5",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UserInputService.MouseIconContent",
+      "summary": "The content ID of the image for the user's mouse icon. Only supports asset\nURIs.\n",
+      "description": "This property determines the content ID of the image for the user's mouse\nicon. If blank, a default arrow pointer is used. While the cursor hovers\nover certain UI objects such as an `Class.ImageButton`,\n`Class.TextButton`, `Class.TextBox`, or `Class.ProximityPrompt`, this\nimage will be overridden and temporarily ignored. Only asset URIs are\nsupported for this property.\n\nTo hide the cursor entirely, do **not** use a transparent image; instead,\nset `Class.UserInputService.MouseIconEnabled|MouseIconEnabled` to `false`.\n",
+      "code_samples": [
+        "UserInputService-MouseIcon"
+      ],
+      "type": "Content",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

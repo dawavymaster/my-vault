@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/ScriptProfilerService/methods/ScriptProfilerService:ClientRequestData",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ScriptProfilerService.yaml",
+  "source_sha256": "e1d3cff7c506c391969d8f38c1a38a53409c057b552acc1ab22bc6d3b19d3873",
+  "member_sha256": "e43a7552dbd0863c912e93c0698d6702c51549b9cd4f78c8d53374e9e5e68815",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ScriptProfilerService:ClientRequestData",
+      "summary": "Requests the current script profiling data from the specified player's\nclient.\n",
+      "description": "Requests a snapshot of the profiling data collected for the given player's\nclient. The data is not returned directly; instead it is delivered\nasynchronously through the\n`Class.ScriptProfilerService.OnNewData|OnNewData` event as a JSON string.\n\nWhen called on the server this replicates a data request to the target\nclient, and when called on the client it gathers the local player's\nprofiling data directly. On a client the `player` argument must be the\nlocal player.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "player",
+          "type": "Player",
+          "default": null,
+          "summary": "The `Class.Player` whose client should report its profiling data. When\ncalled on a client, this must be the local player.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

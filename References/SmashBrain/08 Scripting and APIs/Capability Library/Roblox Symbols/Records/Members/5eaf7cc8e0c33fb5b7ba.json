@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/DraggerService/properties/DraggerService.LinearSnapEnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DraggerService.yaml",
+  "source_sha256": "9d4b43aac51e424ce3c4fb2b495782f14b2839d0b896d8d1bb261b27248a7238",
+  "member_sha256": "c39949e0ef1d05595d136d923478fce4db9c4bd645809f153da667f0da09c91d",
+  "source_ordinals": [
+    11
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "DraggerService.LinearSnapEnabled",
+      "summary": "Whether positional drags snap to a grid of\n`Class.DraggerService.LinearSnapIncrement`.\n",
+      "description": "When `true`, moving an object with a dragger snaps its position to a grid\nwhose spacing is `Class.DraggerService.LinearSnapIncrement`. When `false`,\nmovement is continuous and the increment has no effect.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

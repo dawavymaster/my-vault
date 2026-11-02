@@ -1,0 +1,39 @@
+{
+  "symbol_id": "classes/AnimationTrack/events/AnimationTrack.DidLoop",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AnimationTrack.yaml",
+  "source_sha256": "ec10cd0f8e13fc44e65dc673b504744493f8047b4c422f833f143931f7e5e899",
+  "member_sha256": "8bd96fc38fc4f34d15b45b93d1784654f993b6fcbcaacb2650ff648ab97a9887",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "AnimationTrack.DidLoop",
+      "summary": "Fires when an `Class.AnimationTrack` loops on the next update following\nthe end of the previous animation loop.\n",
+      "description": "This event fires whenever a looped `Class.AnimationTrack` completes a\nloop, on the next update.\n\nCurrently it may also fire at the exact end of a non looped animation\ntrack but this behavior should not be relied upon.\n",
+      "code_samples": [
+        "AnimationTrack-DidLoop"
+      ],
+      "parameters": [],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Animation"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/SurfaceAppearance/properties/SurfaceAppearance.NormalMapContent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SurfaceAppearance.yaml",
+  "source_sha256": "053467db3143e34239a1d8bca8c6dd2755eefc875d58685ffefa4bce9a796837",
+  "member_sha256": "a06c0b4cd81c8b49453572447ec3f51a82429a519745c7db544828f71505e911",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "SurfaceAppearance.NormalMapContent",
+      "summary": "`Datatype.Content` object that modifies the lighting of the surface by\nadding bumps, dents, cracks, and curves.\n",
+      "description": "A `Datatype.Content` that modifies the lighting of the surface by adding\nbumps, dents, cracks, and curves, without adding more polygons. The normal\nmap is an RGB image that modifies the surface's normal vector used for\nlighting calculations, where the **R**, **G**, and **B** channels\ncorrespond to the **X**, **Y**, and **Z** components of the local surface\nvector respectively. The content can hold an\n[asset URI](../../../projects/assets/index.md#asset-uris) or a reference\nto an `Class.EditableImage` object.\n\nRoblox expects tangent-space normal maps in the \"OpenGL format\" (the **G**\nchannel is not inverted), and imported meshes must include tangent\ninformation. Defaults to an empty content, in which case no normal map is\napplied.\n",
+      "code_samples": [],
+      "type": "Content",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "PluginSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

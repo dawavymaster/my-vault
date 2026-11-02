@@ -1,0 +1,52 @@
+{
+  "symbol_id": "globals/Roblox globals/functions/ypcall",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/globals/RobloxGlobals.yaml",
+  "source_sha256": "57175b669700cc86192fee6603961bcadd40b6408f06d6db9ed38e6bdde4bb82",
+  "member_sha256": "6d35d44fcf89009382c0078b9f2f99c1be9930e055c3955be7a164588efc329b",
+  "source_ordinals": [
+    15
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "ypcall",
+      "summary": "Legacy function to work around an old task scheduling limitation of\n`Global.LuaGlobals.pcall()`.\n",
+      "description": "Legacy function to work around an old task scheduling limitation of\n`Global.LuaGlobals.pcall()`; should not be used for new work (use\n`Global.LuaGlobals.pcall()` instead).\n",
+      "parameters": [
+        {
+          "name": "f",
+          "type": "function",
+          "default": null,
+          "summary": "The function to be called in protected mode.\n"
+        },
+        {
+          "name": "args",
+          "type": "Tuple",
+          "default": null,
+          "summary": "Additional arguments to pass to the function.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "bool",
+          "summary": "Whether the function executed successfully without raising an error.\n"
+        },
+        {
+          "type": "Variant",
+          "summary": "The return values of the function on success, or the error message on\nfailure.\n"
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "code_samples": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "global",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

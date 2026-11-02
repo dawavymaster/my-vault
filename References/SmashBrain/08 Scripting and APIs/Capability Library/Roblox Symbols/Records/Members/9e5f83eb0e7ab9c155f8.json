@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/AudioChannelSplitter/properties/AudioChannelSplitter.Layout",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioChannelSplitter.yaml",
+  "source_sha256": "15d464b9a87b32638fbd7200360fb59e02e358ddfaf47c683edafebb8c2a5cf0",
+  "member_sha256": "312eaacc7d4808f0d84795aa34f036bfe077297d023f80a8ea9d7de1c787abef",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AudioChannelSplitter.Layout",
+      "summary": "Controls the input channel layout to be split from.\n",
+      "description": "Controls the input channel layout to be split from. When changed, all\naudio streams prior to this channel splitter's input may need to be\nup-mixed (widened to at least as many channels as the input requires).\n\nThe **Output** pin produces a copy of the stream wired to **Input** but,\ndepending on the value of `Class.AudioChannelSplitter.Layout`:\n\n- For `Enum.AudioChannelLayout.Mono|Mono`, the **Center** pin produces an\n  audio stream.\n- For `Enum.AudioChannelLayout.Stereo|Stereo`, the **Left** and **Right**\n  pins produce audio streams.\n- For `Enum.AudioChannelLayout.Quad|Quad`, the **Left**, **Right**,\n  **BackLeft**, and **BackRight** pins produce audio streams.\n- `Enum.AudioChannelLayout.Surround_5|Surround_5` is the same as `Quad`,\n  plus **Center** produces an audio stream.\n- `Enum.AudioChannelLayout.Surround_5_1|Surround_5_1` is the same as\n  `Surround_5`, plus **Sub** produces an audio stream.\n- `Enum.AudioChannelLayout.Surround_7_1|Surround_7_1` is the same as\n  `Surround_5_1`, plus **SurroundLeft** and **SurroundRight** produce\n  audio streams.\n- For `Enum.AudioChannelLayout.Surround_7_1_4|Surround_7_1_4`, all\n  secondary output pins produce audio streams.\n",
+      "code_samples": [],
+      "type": "AudioChannelLayout",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

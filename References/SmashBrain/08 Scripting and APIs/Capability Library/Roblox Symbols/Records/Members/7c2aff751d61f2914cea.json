@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/AlignOrientation/properties/AlignOrientation.CFrame",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AlignOrientation.yaml",
+  "source_sha256": "747e15c75eaebece0f6807b983e50fac48d58e02867590bb6c17f9870d755981",
+  "member_sha256": "87b61a514aa913348f5351543fd61d932c12a85e5305adba2f99a35f50856c39",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AlignOrientation.CFrame",
+      "summary": "The `Datatype.CFrame` orientation with which the constraint will attempt\nto match the orientation of `Class.Constraint.Attachment0|Attachment0`.\n",
+      "description": "The `Datatype.CFrame` orientation (translation component ignored) with\nwhich the constraint will attempt to match the orientation of\n`Class.Constraint.Attachment0|Attachment0`. Only used when\n`Class.AlignOrientation.Mode|Mode` is set to\n`Enum.OrientationAlignmentMode|OneAttachment`.\n",
+      "code_samples": [],
+      "type": "CFrame",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "TargetOrientation",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,56 @@
+{
+  "symbol_id": "classes/RecommendationService/methods/RecommendationService:GetRecommendationItemAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/RecommendationService.yaml",
+  "source_sha256": "f6481bd332aba4450fa8796cd4c5363b4433ca2bdd8fc8eae5734a5537cc56a5",
+  "member_sha256": "ec1eb1d8f49c775a7dc296d242ba6c73a54d06e90bb272bc2568d949a543816f",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "RecommendationService:GetRecommendationItemAsync",
+      "summary": "Retrieves a single registered recommendation item by its `ItemId`.\n",
+      "description": "This function returns a single recommendation item by its `ItemId`. This\nis useful for getting the details of a specific item without having to\nfetch a whole list.\n\nThis function can be called only from the **server**.\n",
+      "code_samples": [
+        "GetRecommendationItemAsync-example"
+      ],
+      "parameters": [
+        {
+          "name": "itemId",
+          "type": "string",
+          "default": null,
+          "summary": "The ID of the item to retrieve.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Dictionary",
+          "summary": "A dictionary representing the recommendation item with the following\nfields:\n\n- `ItemId` &mdash; The unique ID for the item.\n- `ReferenceId` &mdash; The developer-provided ID for the item.\n- `TracingId` &mdash; An ID for tracking recommendation sessions. This\n  will be empty when fetching a single item directly.\n- `Creator` &mdash; A table containing the `CreatorId` and\n  `CreatorType`.\n- `Attributes` &mdash; A list of content attributes associated with\n  the item.\n- `CustomTags` &mdash; A list of custom string tags.\n- `Visibility` &mdash; An enum of type\n  `Enum.RecommendationItemVisibility|RecommendationItemVisibility`.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

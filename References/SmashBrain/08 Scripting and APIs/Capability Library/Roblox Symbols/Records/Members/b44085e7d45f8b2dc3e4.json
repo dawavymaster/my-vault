@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/ScreenshotHud/properties/ScreenshotHud.HidePlayerGuiForCaptures",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ScreenshotHud.yaml",
+  "source_sha256": "a34de507c21f6128f232a7ae27395da1f859d343c616ad691be9d72ced399482",
+  "member_sha256": "1528c7036a491416a4de3bb1d929922da4599cf7961daa404ee8dbc383005177",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ScreenshotHud.HidePlayerGuiForCaptures",
+      "summary": "Whether the local player's GUI is hidden while a screenshot is captured.\n",
+      "description": "Determines whether the local player's GUI is hidden while a screenshot is\ncaptured through the `Class.ScreenshotHud`. Defaults to `true`, so any\nenabled `Class.ScreenGui` instances under the\n`Class.Players.LocalPlayer`'s `Class.PlayerGui` are hidden for the\nduration of the capture and restored afterward. A saved capture is only\nflagged as GUI-free when both this property and\n`Class.ScreenshotHud.HideCoreGuiForCaptures` are enabled.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

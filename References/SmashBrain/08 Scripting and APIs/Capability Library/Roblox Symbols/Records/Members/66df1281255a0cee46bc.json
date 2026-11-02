@@ -1,0 +1,67 @@
+{
+  "symbol_id": "classes/DataStoreService/methods/DataStoreService:SetRateLimitForRequestType",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DataStoreService.yaml",
+  "source_sha256": "0768b85f9ed8a2f627eab6a0415207795b47b263784730aefb311f2e312ecadb",
+  "member_sha256": "c7c274812032150d4e54dace06c14c4b6ca2e03ac179f98420f45b9292ac5c89",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "DataStoreService:SetRateLimitForRequestType",
+      "summary": "Sets the rate limit for a given request type per minute.\n",
+      "description": "Sets the per-server rate limit (requests per minute) for a given Data\nStore request type. The configured limit overrides the default rate limit\nfor that request type on the current server. The rate limit is calculated\nas `rateLimit = baseLimit + (perPlayerLimit * numPlayers)`, where\n`numPlayers` is the current number of active players on the server.\n`Enum.DataStoreRequestType.OnUpdate|DataStoreRequestType.OnUpdate` and\n`Enum.DataStoreRequestType.UpdateAsync|DataStoreRequestType.UpdateAsync`\ncannot be configured with this function. Calling this API with those\nrequest types will result in an error.\n\nYou should call this API **once per request type during server\ninitialization**. We don't recommend calling this API during active\nexperience logic. If called multiple times, the new limit definitions will\nimmediately overwrite the previous ones.\n\nThe `baseLimit` and `perPlayerLimit` have different constraints depending\non the request type. See the table below for more information.\n\n##### Constraints by Request Type\n\n| Request Type            | baseLimit constraints | perPlayerLimit constraints |\n| :---------------------- | :-------------------- | :------------------------- |\n| GetAsync                | [0, 60]               | [0, 40]                    |\n| SetIncrementAsync       | [0, 60]               | [0, 40]                    |\n| UpdateAsync             | N/A                   | N/A                        |\n| GetSortedAsync          | [0, 5]                | [0, 2]                     |\n| SetIncrementSortedAsync | [0, 30]               | [0, 5]                     |\n| OnUpdate                | N/A                   | N/A                        |\n| ListAsync               | [0, 5]                | [0, 2]                     |\n| GetVersionAsync         | [0, 5]                | [0, 2]                     |\n| RemoveVersionAsync      | [0, 5]                | [0, 2]                     |\n| StandardRead            | [0, 10000]            | [0, 200]                   |\n| StandardWrite           | [0, 10000]            | [0, 200]                   |\n| StandardList            | [0, 10000]            | [0, 200]                   |\n| StandardRemove          | [0, 10000]            | [0, 200]                   |\n| OrderedRead             | [0, 10000]            | [0, 200]                   |\n| OrderedWrite            | [0, 10000]            | [0, 200]                   |\n| OrderedList             | [0, 10000]            | [0, 200]                   |\n| OrderedRemove           | [0, 10000]            | [0, 200]                   |\n",
+      "code_samples": [
+        "DataStoreService-SetRateLimitForRequestType1"
+      ],
+      "parameters": [
+        {
+          "name": "requestType",
+          "type": "DataStoreRequestType",
+          "default": null,
+          "summary": "The `Enum.DataStoreRequestType` to configure the rate limit for.\n"
+        },
+        {
+          "name": "baseLimit",
+          "type": "int",
+          "default": null,
+          "summary": "The base number of requests allowed per minute regardless of player\ncount.\n"
+        },
+        {
+          "name": "perPlayerLimit",
+          "type": "int",
+          "default": null,
+          "summary": "The additional number of requests per minute granted for each\nconnected player.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DataStore"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

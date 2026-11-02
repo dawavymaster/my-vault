@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/SpecialMesh/properties/SpecialMesh.MeshType",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SpecialMesh.yaml",
+  "source_sha256": "38a5b3338c0982902e1b7b35d3b5b7ebbb7ed1df9017ec675fabb8f851258037",
+  "member_sha256": "37a0177e507d399372cf434ef5017e567ad6d5200bbfe2d846489cdab8d49ba7",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "SpecialMesh.MeshType",
+      "summary": "Determines the type of mesh that will be applied to the `Class.BasePart`\nthe `Class.SpecialMesh` is parented to.\n",
+      "description": "The mesh that the `Class.SpecialMesh`object applies to the\n`Class.BasePart` depends on the MeshType property. A number of options are\navailable.\n\n- **Brick** - A block shape, equivalent to a `Class.BlockMesh`\n- **Cylinder** - A cylinder, identical to a `Class.Part` with a\n  `Class.Part.Shape` of 'Cylinder'\n- **FileMesh** - A user uploaded Mesh, equivalent to `Class.FileMesh` that\n  a texture can be applied to using the `Class.FileMesh.TextureId`\n  property\n- **Head** - A character head shape\n- **Sphere** - A sphere shape, similar to a `Class.Part` with a\n  `Class.Part.Shape` of 'Ball' but can be freely resized on all axis\n- **Wedge** - A wedge shape, identical to a `Class.WedgePart`\n- **Torso** - A block with sloped sides, due to be deprecated\n\nNote, each MeshType will scale differently when using\n`Class.DataModelMesh.Scale`, for more information on this please see the\npage on `Class.DataModelMesh.Scale`.\n",
+      "code_samples": [
+        "Mesh-VertexColor"
+      ],
+      "type": "MeshType",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "FileMesh"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

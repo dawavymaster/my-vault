@@ -1,0 +1,42 @@
+{
+  "symbol_id": "globals/Luau globals/functions/getmetatable",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/globals/LuaGlobals.yaml",
+  "source_sha256": "8466a6059c989d8ebdbcfdfc15ee7737b53372af338866b7546f656f86e426ea",
+  "member_sha256": "5028ecbd1a8d1c5437a70af0a64ad64d9006b04b60bca49ef2efd1dc7f4e91f6",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "getmetatable",
+      "summary": "Returns the metatable of the given value.\n",
+      "description": "Returns the metatable of the given value `t` if it has one, otherwise\nreturns `nil`. If `t` does have a metatable, and the `__metatable`\nmetamethod is set, it returns that value instead.\n\n`t` can be a value of any type, not only a table, and this function\ndoesn't error when `t` isn't a table. However, it doesn't always return\n`nil` for non-table values. Strings and many Roblox types, such as\n`Class.Instance`, have locked metatables, so this function returns the\nstring `\"The metatable is locked\"` for them. To check whether a value uses\na specific metatable, compare the result directly, such as\n`getmetatable(value) == MyClass`.\n",
+      "parameters": [
+        {
+          "name": "t",
+          "type": "Variant",
+          "default": null,
+          "summary": "The value to fetch the metatable of.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Variant",
+          "summary": "The metatable of `t`, the value of the `__metatable` metamethod if\nset, or `nil` if no metatable exists.\n"
+        }
+      ],
+      "tags": [],
+      "code_samples": [
+        "LuaGlobals-getmetatable"
+      ],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "global",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/UIDragDetector/properties/UIDragDetector.MaxDragTranslation",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UIDragDetector.yaml",
+  "source_sha256": "63e9ff0dff42c110460a744693e3a765a2956315b8516c0a27a701b90ea8ffa1",
+  "member_sha256": "54fa5bd093d1b427d384e5ef36094e7468f616177aa30122933219d5d4a62194",
+  "source_ordinals": [
+    14
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UIDragDetector.MaxDragTranslation",
+      "summary": "Along with `Class.UIDragDetector.MinDragTranslation|MinDragTranslation`,\nimpedes the detector's attempts to generate linear/planar motion.\n",
+      "description": "If the corresponding `Datatype.UDim.Offset|Offset` and/or\n`Datatype.UDim.Scale|Scale` values are greater than those of\n`Class.UIDragDetector.MinDragTranslation|MinDragTranslation` in all\ndimensions, linear/planar translation will be clamped within the range of\n`Class.UIDragDetector.MinDragTranslation|MinDragTranslation` and\n`Class.UIDragDetector.MaxDragTranslation|MaxDragTranslation`.\n\nThis is not a constraint; it merely impedes the detector's attempts to\ngenerate motion in order to remain within limits. See\n`Class.UIDragDetector:AddConstraintFunction()|AddConstraintFunction()` to\nadd custom constraint to a drag.\n\nOnly relevant if `Class.UIDragDetector.DragStyle|DragStyle` is\n`Enum.UIDragDetectorDragStyle.TranslateLine` or\n`Enum.UIDragDetectorDragStyle.TranslatePlane`.\n",
+      "code_samples": [],
+      "type": "UDim2",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Drag Limits",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "UIComponent"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

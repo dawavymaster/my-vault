@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/Players/methods/Players:UnbanAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Players.yaml",
+  "source_sha256": "c7a3719b9687885cd322b592f941378d666b7dac7e6ffa475567b60820526362",
+  "member_sha256": "e11c2094a3f731745d1b681fbb8a7fb045bc97250db5a61467ada57b48bb09ac",
+  "source_ordinals": [
+    26
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Players:UnbanAsync",
+      "summary": "Unbans players banned from `Class.Players:BanAsync()` or the User\nRestrictions Open Cloud API. This method is enabled and disabled by the\n`Class.Players.BanningEnabled` property, which you can toggle in Studio.\n",
+      "description": "Unbans players banned from `Class.Players:BanAsync()` or the\n[User Restrictions Open Cloud API](/cloud/reference/UserRestriction). This\nmethod is enabled and disabled by the `Class.Players.BanningEnabled`\nproperty, which you can toggle in Studio.\n\nLike `Class.Players:BanAsync()`, this method takes in a `config`\ndictionary that will let you bulk unban users. This configures the users\nthat are unbanned and the scope from which they are unbanned from.\n\nUnbans will only take effect on bans with the same `ApplyToUniverse`\nscope. For example, an unban with `ApplyToUniverse` set to `true` will not\ninvalidate a previous ban with `ApplyToUniverse` set to `false`. In other\nwords, a universe level unban will not invalidate a place level ban. The\nopposite also holds true.\n\nFor the case where a user's device may be blocked by a ban where\n`ApplyDeviceBlock` was set to `true`, an unban applied by this method will\noverride the device block for the unbanned player. Please note that\nunbanning a user through any other method, such as the Open Cloud API or\nthe Creator Hub, will not lift the device block.\n\nThis method invokes a HTTP call to backend services, which are throttled\nand may fail. If you are calling this API with multiple UserIds, this\nmethod will attempt to make this HTTP call for each UserId. It will then\naggregate any error messages and join them as a comma separated list. For\nexample, if this method is invoked for five `UserIds`: `{1, 2, 3, 4, 5}`\nand requests for users 2 and 4 fail then the following error message\nappears:\n`HTTP failure for UserId 2: Timedout, HTTP 504 (Service unavailable) failure for UserId 4: Service exception.`\nThe message will always include `failure for UserId {}` if it is an HTTP\nerror. It is undefined behavior if you pass in both valid and invalid\nUserIds, i.e. a `UserId` that is not a positive number, as some network\nrequests may succeed before all input is validated.\n\nBecause of the risks associated with banning users, this method may only\nbe called on the backend server. Client side calls will result in an\nerror. You may test this API in Studio, Team Create, and Team Test, but\nthe bans will not apply to production. This function call will only\nattempt ban requests on production servers and not in Studio testing.\nHowever, all input validation steps will still work in Studio.\n\nThis API uses the\n[User Restrictions Open Cloud API](/cloud/reference/UserRestriction). You\nwill be able to utilize these APIs to manage your bans in third party\napplications.\n",
+      "code_samples": [
+        "Players-Unban"
+      ],
+      "parameters": [
+        {
+          "name": "config",
+          "type": "Dictionary",
+          "default": null,
+          "summary": "<table><thead>\n<tr>\n  <th>Name</th>\n  <th>Type</th>\n  <th>Description</th>\n</tr></thead>\n<tbody>\n  <tr>\n    <td><code>UserIds</code></td>\n    <td>array</td>\n    <td>UserIDs to be force allowed into the experience(s). <br /> <br />Max size is <code>50</code>.</td>\n  </tr>\n  <tr>\n    <td><code>ApplyToUniverse</code></td>\n    <td>boolean</td>\n    <td>Propagates the unban to all places within this universe.<br /></td>\n  </tr>\n</tbody>\n</table>\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Players",
+        "Consequences"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

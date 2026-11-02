@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/LinearVelocity/properties/LinearVelocity.PrimaryTangentAxis",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/LinearVelocity.yaml",
+  "source_sha256": "29886288cf5ba8f66027e5a783675e0c0e8e7b5a4f83cea57589fabbf3f647ab",
+  "member_sha256": "32d816bd621807cbf66e79f48a291905a2ff002bba1333b4e1c0c108306250bd",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "LinearVelocity.PrimaryTangentAxis",
+      "summary": "The primary axis in the plane, when\n`Class.LinearVelocity.VelocityConstraintMode|VelocityConstraintMode` is\nset to `Enum.VelocityConstraintMode|Plane`.\n",
+      "description": "The primary axis in the plane, when\n`Class.LinearVelocity.VelocityConstraintMode|VelocityConstraintMode` is\nset to `Enum.VelocityConstraintMode|Plane`. Value depends on the value of\n`Class.LinearVelocity.RelativeTo|RelativeTo` as follows:\n\n- If `Class.LinearVelocity.RelativeTo|RelativeTo` is set to\n  `Enum.ActuatorRelativeTo|Attachment0`, this axis is the\n  `Class.Attachment.Axis|Axis` of\n  `Class.Constraint.Attachment0|Attachment0`.\n- If `Class.LinearVelocity.RelativeTo|RelativeTo` is set to\n  `Enum.ActuatorRelativeTo|Attachment1`, this axis is the\n  `Class.Attachment.Axis|Axis` of\n  `Class.Constraint.Attachment1|Attachment1`.\n- If `Class.LinearVelocity.RelativeTo|RelativeTo` is set to\n  `Enum.ActuatorRelativeTo|World`, this value must be specified in the\n  world space.\n",
+      "code_samples": [],
+      "type": "Vector3",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Plane",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

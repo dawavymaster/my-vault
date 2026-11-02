@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/AnimationClip/properties/AnimationClip.Loop",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AnimationClip.yaml",
+  "source_sha256": "165b2b7ecc1ec7e7d25270979fa7de357ff6aec3c8f736ef11b652c44440f08e",
+  "member_sha256": "058e14bf9937c445bdd1bfb9228192f5b7fab77fcf97e6879296e6bb2720e6b1",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AnimationClip.Loop",
+      "summary": "Determines whether the animation stored in this `Class.AnimationClip` is\nintended to loop.\n",
+      "description": "Determines whether the animation stored in this `Class.AnimationClip` is\nintended to loop. When set to true, the animation will continuously repeat\neach time it finishes.\n\nNote that `Class.AnimationTrack` instances internally load an\n`Class.AnimationClip` when an `Class.Animation` is requested via its\n`Class.Animation.AnimationId|AnimationId`, and the\n`Class.AnimationTrack.Looped` property will default to the original\n`Class.AnimationClip` value. Note also that this value can be overwritten.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Animation"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

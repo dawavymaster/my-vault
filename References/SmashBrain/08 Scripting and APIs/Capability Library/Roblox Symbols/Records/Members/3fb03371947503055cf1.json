@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/VideoDisplay/properties/VideoDisplay.TileSize",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VideoDisplay.yaml",
+  "source_sha256": "235aa61ab0595c445a8f0066abdcfaab9b51c975cf64bde2f23443bdc5b74ca0",
+  "member_sha256": "07720c54e7c207e942e59cdfe92bda502f573d733dacbdfa29a53a2978d1cd40",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "VideoDisplay.TileSize",
+      "summary": "Sets the tiling size of the `Class.VideoDisplay`.\n",
+      "description": "This property sets the tiling size of the `Class.VideoDisplay` with a\ndefault of\n<Typography noWrap>`Datatype.UDim2.new(1, 0, 1, 0)`</Typography>. Tiling\nstarts at the top-left corner of the video. This property is only active\nif the `Class.VideoDisplay.ScaleType|ScaleType` for the\n`Class.VideoDisplay` is set to `Enum.ScaleType.Tile`.\n",
+      "code_samples": [],
+      "type": "UDim2",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Video",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

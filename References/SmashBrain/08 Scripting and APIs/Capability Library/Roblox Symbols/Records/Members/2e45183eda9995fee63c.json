@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/GuiObject/properties/GuiObject.Draggable",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GuiObject.yaml",
+  "source_sha256": "bb493687dabcb35792764c2fc47b825ef0920c9bcf45717fb6e25ff2028d4075",
+  "member_sha256": "025bc917cdd4d03a69764048fe4b99625fcd814d806f3e9499a62819747eb4be",
+  "source_ordinals": [
+    11
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "GuiObject.Draggable",
+      "summary": "Determines whether a `Class.GuiObject` (and its descendants) can be\ndragged around the screen.\n",
+      "description": "This indicates whether a `Class.GuiObject` (and its descendants) can be\ndragged around the screen.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This property is deprecated. Use `Class.UIDragDetector` instead, as it\nsupports more input types and can be better customized.\n",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiBase2d"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,58 @@
+{
+  "symbol_id": "classes/CollectionService/methods/CollectionService:CreateCollection",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/CollectionService.yaml",
+  "source_sha256": "8525cc659c47d3365a705a7924698befbc3f52488ce84185c73b601a3c5e86a3",
+  "member_sha256": "e3f0f7e19edeff80951d38fac0059ba19f47ae796a5cbdc6d7d5ea1c8a686b1e",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "CollectionService:CreateCollection",
+      "summary": "Creates a `Datatype.Collection` that tracks every instance matching a\nquery.\n",
+      "description": "This method creates a `Datatype.Collection`, a **live, query-based group**\nof instances. Unlike tag-based methods such as\n`Class.CollectionService:GetTagged()|GetTagged()` which return a fixed\narray at the moment they are called, a `Datatype.Collection` continuously\ntracks which instances match `query` and notifies you as instances enter\nand leave the result set.\n\nThe `query` string is a CSS-inspired selector that follows the same\nselector conventions used by\n`Class.Instance:QueryDescendants()|QueryDescendants()` and the\n`Class.StyleRule` styling selectors. Filters stack conjunctively,\ncombinators express hierarchy, and comma-separated selectors form a union:\n\n- `ClassName` — Instances of that class (uses\n  `Class.Instance:IsA()|IsA()`), for example `Part` or `Model`.\n- `#Name` — Instances with a matching `Class.Instance.Name|Name`.\n- `.Tag` — Instances carrying a `Class.CollectionService` tag.\n- `[Property = value]` — Instances whose property equals a value.\n- `[$Attribute]` or `[$Attribute = value]` — Instances that have an\n  attribute, optionally matching a value.\n- `A > B` (direct child) and `A >> B` (any descendant) combinators.\n- `:has(...)` and `:not(...)` pseudoclasses.\n\nThe rightmost selector in a chain identifies the matched instance, so\n`Folder > Part` tracks the parts, not the folders.\n\n```lua\nlocal CollectionService = game:GetService(\"CollectionService\")\n\n-- Track every Part tagged \"KillBrick\" anywhere under Workspace\nlocal killBricks: Collection = CollectionService:CreateCollection(\"Part.KillBrick\")\n\n-- When a part joins the collection, make it glow red\n-- OnAdded fires once for each part already matching, then again for each new match\nfunction killBricks.OnAdded(brick: Part)\n\tbrick.Material = Enum.Material.Neon\n\tbrick.Color = Color3.new(1, 0, 0)\nend\n\n-- Kill any humanoid that touches a matched part\nfunction killBricks.OnTouched(brick: Part, otherPart: BasePart)\n\tlocal character: Instance? = otherPart.Parent\n\tlocal humanoid = character and character:FindFirstChildOfClass(\"Humanoid\")\n\tif humanoid then\n\t\thumanoid.Health = 0\n\tend\nend\n\n-- Fires when a part stops matching (tag removed, reparented out, or destroyed)\nfunction killBricks.OnRemoved(brick: Part)\n\tprint(\"Deactivating\", brick:GetFullName())\nend\n```\n\n#### Notes\n\n- The collection remains active until you call\n  `Datatype.Collection:Destroy()|Destroy()` or its `root` is destroyed.\n- Lifecycle callbacks are queued rather than invoked synchronously, so a\n  newly assigned `OnAdded` may fire on a later resumption point rather\n  than during the assignment itself.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "query",
+          "type": "string",
+          "default": null,
+          "summary": "A selector string describing which instances to match. See the\ndescription for the supported syntax.\n"
+        },
+        {
+          "name": "root",
+          "type": "Instance",
+          "default": "nil",
+          "summary": "The instance whose descendants are searched. Pass this to restrict the\nsearch to a subtree, such that instances outside that subtree never\nmatch and an instance is removed from the collection if it is\nreparented out of `root`. Defaults to `Class.Workspace` when omitted.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Collection",
+          "summary": "A `Datatype.Collection` that reactively tracks the instances matching\n`query`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

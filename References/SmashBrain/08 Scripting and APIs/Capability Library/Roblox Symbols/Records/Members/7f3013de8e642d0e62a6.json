@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/Capture/properties/Capture.SourceUniverseId",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Capture.yaml",
+  "source_sha256": "a345a5b422216b706f3e41f24b3e2b84f56f89723e63f60071b6c60f6c8f76c1",
+  "member_sha256": "2c55833b307bb1e71ee0979233955447a482088a41e8e28642d87c584f29140e",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Capture.SourceUniverseId",
+      "summary": "The ID of the experience in which the capture was taken.\n",
+      "description": "The universe (experience) ID of the experience in which the capture was\ntaken. Defaults to `0` when the source universe is unknown or unset. This\nproperty is read-only.\n",
+      "code_samples": [],
+      "type": "int64",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": [
+        "Capture"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

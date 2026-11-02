@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/ObjectValue/events/ObjectValue.Changed",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ObjectValue.yaml",
+  "source_sha256": "a66b3b8747a98fa75fe84d3013cdb139f553adf452a60eb5056325ec937bc924",
+  "member_sha256": "8689c04c27231f427b2fdd75b8665f0c1743a27963499b63d43e73434ae0bb94",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "ObjectValue.Changed",
+      "summary": "Fires whenever the `Class.ObjectValue.Value` is changed.\n",
+      "description": "Fires whenever the `Class.ObjectValue.Value` changes. It runs with the new\nvalue being stored in the argument object, instead of a string\nrepresenting the property being changed.\n\nListening for the `Changed` signal can be useful in games that use\n`ObjectValues` to track game state, such as an RPG targeting system.\n",
+      "code_samples": [
+        "ObjectValue-Changed1"
+      ],
+      "parameters": [
+        {
+          "name": "value",
+          "type": "Instance",
+          "default": null,
+          "summary": "The new value after the change.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "ValueBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,62 @@
+{
+  "symbol_id": "classes/CaptureService/methods/CaptureService:ReadCapturesFromGalleryAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/CaptureService.yaml",
+  "source_sha256": "2de3ede844dee58542f0bb79049f4a3d815f21f9c771f8d9bffd70424de02461",
+  "member_sha256": "baced8b966eed15c3bec97121df69297f15dbb90b3f542c36a4c3e54751c7084",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "CaptureService:ReadCapturesFromGalleryAsync",
+      "summary": "Returns a paginated list of captures from the user's gallery.\n",
+      "description": "This client-side function returns a paginated list of captures from the\nuser's gallery as a `Class.CapturesPages` object sorted\nreverse-chronologically, which can be used to iterate through the\ncaptures. The results can be filtered by capture type with the\n`captureTypeFilters` parameter. If this parameter isn't provided, the\nfunction returns all captures.\n\nIf `readFromAllEligibleExperiences` is `true`, captures from all eligible\nexperiences will be read. If `false`, only those from the current\nexperience will be read. Additionally, captures taken with\n`Class.CaptureService:CaptureScreenshot()|CaptureScreenshot()` and\nsubsequently saved with\n`Class.CaptureService:PromptSaveCapturesToGallery()|PromptSaveCapturesToGallery()`\nwill not be returned by this method.\n",
+      "code_samples": [
+        "ReadCapturesFromGalleryAsync-example"
+      ],
+      "parameters": [
+        {
+          "name": "captureTypeFilters",
+          "type": "Array",
+          "default": "{}",
+          "summary": "An array of `Enum.CaptureType`.\n"
+        },
+        {
+          "name": "readFromAllEligibleExperiences",
+          "type": "boolean",
+          "default": false,
+          "summary": "A boolean; default is `false`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "Tuple of (result: `Enum.ReadCapturesFromGalleryResult`, capturesPages:\n`Class.CapturesPages`)\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Capture"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

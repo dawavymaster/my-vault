@@ -21,7 +21,7 @@ tags:
 - [[Session Locking and Profile Libraries|Session Locking]]: One server "owns" a player's data key at a time; others must wait or steal after timeout.
 - [[Hitboxes and Hit Detection|Hitbox Detection]]: Options: spatial queries (`GetPartBoundsInBox`, `GetPartsInPart`), raycasts/shapecasts, or Touched (unreliable).
 - [[Spatial Queries|Raycasting]]: `workspace:Raycast(origin, direction, params)` → `RaycastResult?` (Instance, Position, Normal, Material, Distance).
-- [[Pathfinding|PathfindingService]]: `PathfindingService:CreatePath({AgentRadius, AgentHeight, AgentCanJump, Costs})` → `path:ComputeAsync(a, b)`.
+- [[References/LihFolk/09 Gameplay Systems/Pathfinding|PathfindingService]]: `PathfindingService:CreatePath({AgentRadius, AgentHeight, AgentCanJump, Costs})` → `path:ComputeAsync(a, b)`.
 - [[Behaviour Trees Utility AI and State Machines for NPCs|Behavior Trees]]: Tree of nodes returning Success / Failure / Running; ticked at a fixed rate.
 - [[Procedural World Generation|Procedural Generation]]: `math.noise(x, y, z)` = Perlin in [-1, 1]; layer octaves for fBm terrain.
 

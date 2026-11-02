@@ -1,0 +1,41 @@
+{
+  "symbol_id": "datatypes/Region3/methods/Region3:ExpandToGrid",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/Region3.yaml",
+  "source_sha256": "043aa7d9f82308af8dcae17a898e5b53fb02fac11cc192a4b9ce8250cdd8c4a4",
+  "member_sha256": "5ed6b228087eefb96e63a75d4395c925cb49b5ad0c47e195670f07b415dc0702",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Region3:ExpandToGrid",
+      "summary": "Expands the `Datatype.Region3` to fit a grid based on the provided\nresolution.\n",
+      "description": "Expands the `Datatype.Region3` based on the provided resolution and\nreturns the expanded `Datatype.Region3` aligned to the `Class.Terrain`\nvoxel grid.\n",
+      "parameters": [
+        {
+          "name": "resolution",
+          "type": "number",
+          "default": null,
+          "summary": "The grid resolution to align the region bounds to, in studs. Must be a\npositive number.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Region3",
+          "summary": "A new Region3 whose minimum bounds are floored and maximum bounds are\nceiled to the nearest multiple of `resolution`.\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,62 @@
+{
+  "symbol_id": "classes/Chat/methods/Chat:FilterStringForPlayerAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Chat.yaml",
+  "source_sha256": "70b615fb1893329c848d77a859dd7c597e713ec9df67fc335f9fd28c81ef72b9",
+  "member_sha256": "cc72d56ab6388ed98d4fb46441d073329844fb0b7b2090c6a44086a24d5e456c",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Chat:FilterStringForPlayerAsync",
+      "summary": "Filters a string appropriate to the given player's age settings, so they\nsee what is appropriate to them.\n",
+      "description": "The FilterStringForPlayerAsync function filters a string appropriate to\nthe given player's age settings, so they see what is appropriate to them.\nThis function will only work if called from a `Class.Script` on the\nserver. If called on a client it will fail.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "stringToFilter",
+          "type": "string",
+          "default": null,
+          "summary": "String being filtered.\n"
+        },
+        {
+          "name": "playerToFilterFor",
+          "type": "Player",
+          "default": null,
+          "summary": "Player that the string is being filtered for.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "string",
+          "summary": "Filtered string result.\n"
+        }
+      ],
+      "tags": [
+        "Yields",
+        "Deprecated"
+      ],
+      "deprecation_message": "This item has been superseded by `Class.Chat:FilterStringAsync()` and\n`Class.Chat:FilterStringForBroadcast()` which should be used in all new\nwork\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "This class is deprecated. Use `Class.TextChatService` instead.\n",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

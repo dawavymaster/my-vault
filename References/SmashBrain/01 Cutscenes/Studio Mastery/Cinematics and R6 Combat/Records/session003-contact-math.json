@@ -1,0 +1,176 @@
+{
+  "executed_utc": "2026-10-25T10:46:59.957701+00:00",
+  "scope": "Pure Python rigid-point algebra only; not an R6 rig, contact solver, animation, or Studio/Blender test",
+  "units": "arbitrary scene units",
+  "local_point": [
+    0.7,
+    -3,
+    0.4
+  ],
+  "initial_root": [
+    0,
+    3,
+    0
+  ],
+  "world_anchor": [
+    0.7,
+    0,
+    0.4
+  ],
+  "formula": "p_world = translation + R * p_local; anchored translation = anchor - R * p_local",
+  "cases": [
+    {
+      "yaw_degrees": 0,
+      "naive_drift": 0.0,
+      "corrected_root": [
+        0.0,
+        3,
+        0.0
+      ],
+      "corrected_anchor_error": 0.0
+    },
+    {
+      "yaw_degrees": 15,
+      "naive_drift": 0.21046716091640336,
+      "corrected_root": [
+        -0.07967569644335615,
+        3,
+        0.19480300105613718
+      ],
+      "corrected_anchor_error": 0.0
+    },
+    {
+      "yaw_degrees": 30,
+      "naive_drift": 0.4173331703570059,
+      "corrected_root": [
+        -0.10621778264910708,
+        3,
+        0.40358983848622443
+      ],
+      "corrected_anchor_error": 0.0
+    },
+    {
+      "yaw_degrees": 45,
+      "naive_drift": 0.6170584935461857,
+      "corrected_root": [
+        -0.07781745930520234,
+        3,
+        0.6121320343559642
+      ],
+      "corrected_anchor_error": 5.551115123125783e-17
+    },
+    {
+      "yaw_degrees": 60,
+      "naive_drift": 0.8062257748298548,
+      "corrected_root": [
+        0.003589838486224517,
+        3,
+        0.8062177826491069
+      ],
+      "corrected_anchor_error": 0.0
+    },
+    {
+      "yaw_degrees": 90,
+      "naive_drift": 1.140175425099138,
+      "corrected_root": [
+        0.2999999999999999,
+        3,
+        1.1
+      ],
+      "corrected_anchor_error": 1.1102230246251565e-16
+    },
+    {
+      "yaw_degrees": 135,
+      "naive_drift": 1.4897109838967126,
+      "corrected_root": [
+        0.912132034355964,
+        3,
+        1.1778174593052024
+      ],
+      "corrected_anchor_error": 1.1102230246251565e-16
+    },
+    {
+      "yaw_degrees": 180,
+      "naive_drift": 1.61245154965971,
+      "corrected_root": [
+        1.4,
+        3,
+        0.8000000000000002
+      ],
+      "corrected_anchor_error": 0.0
+    }
+  ],
+  "max_corrected_error": 1.1102230246251565e-16,
+  "passed": true,
+  "limits": [
+    "One point only; no sole plane or collision constraint",
+    "No Motor6D or animation priority behavior",
+    "No moving support or two-foot constraint",
+    "No rendering, interpolation, or playback"
+  ],
+  "camera_projection_check": {
+    "scope": "Original pinhole camera algebra; not Roblox viewport output or rendered evidence",
+    "vertical_fov_degrees": 50,
+    "image_size": [
+      1280,
+      720
+    ],
+    "cases": [
+      {
+        "camera_orbit_degrees": 0,
+        "stationary_world_anchor": [
+          0.7,
+          0,
+          0.4
+        ],
+        "projected_pixel": [
+          695.1118084789535,
+          366.1761799310675
+        ],
+        "depth": 9.805806756909202
+      },
+      {
+        "camera_orbit_degrees": 30,
+        "stationary_world_anchor": [
+          0.7,
+          0,
+          0.4
+        ],
+        "projected_pixel": [
+          672.958931415715,
+          371.0813485908939
+        ],
+        "depth": 9.51515268045037
+      },
+      {
+        "camera_orbit_degrees": 60,
+        "stationary_world_anchor": [
+          0.7,
+          0,
+          0.4
+        ],
+        "projected_pixel": [
+          640.2945992766698,
+          372.97545112151323
+        ],
+        "depth": 9.407477449121473
+      },
+      {
+        "camera_orbit_degrees": 90,
+        "stationary_world_anchor": [
+          0.7,
+          0,
+          0.4
+        ],
+        "projected_pixel": [
+          607.5335443422954,
+          371.14259265914245
+        ],
+        "depth": 9.511632554201928
+      }
+    ],
+    "horizontal_pixel_change": -87.57826413665816,
+    "world_anchor_displacement": 0,
+    "passed": true
+  }
+}

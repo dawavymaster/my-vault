@@ -1,0 +1,223 @@
+{
+  "reviewedAtUtc": "2026-10-16T09:50:06.344266+00:00",
+  "reviewer": "verify_engineering_agents",
+  "verdict": "No concrete correctness or reporting issue found in the reviewed six notes and current v3 artifact package.",
+  "findings": [],
+  "scope": {
+    "read": [
+      "session05_support_lab.py",
+      "session05_support_verify.py",
+      "session05-support/experiment.json",
+      "session05-support/verification.json",
+      "session05-support/package.json",
+      "six Support and contact lab substantive notes",
+      "INDEX.md",
+      "session05-root-manifest.json"
+    ],
+    "visualInspection": "Both comparison sheets, 16 still positions total. Independent reviewer did not inspect every timeline image or watch the preview continuously. Root reports all72 timeline images inspected via six sheets.",
+    "execution": "Recomputed quantities from saved JSON coordinates and decoded preview with FFmpeg. Did not rerun Blender, render new images, install or execute UnderPressure."
+  },
+  "notes": [
+    {
+      "path": "02 R6 Animation/Cinematic Atlas/Support and contact lab/Fixed-length reach makes impossible targets visible.md",
+      "sha256": "c2e18afa469527c6c6d3b278b5c87d8dd31dd850d7521245e33937ec2993da61",
+      "hashMatches": true,
+      "bodyWords": 511,
+      "wordCountMatches": true
+    },
+    {
+      "path": "02 R6 Animation/Cinematic Atlas/Support and contact lab/A planted foot is a spatial condition before it is a performance.md",
+      "sha256": "e11558c40e189f0775d7e6a9d2e80ef044b9fa377a181dc8755bfef8ef9b8677",
+      "hashMatches": true,
+      "bodyWords": 523,
+      "wordCountMatches": true
+    },
+    {
+      "path": "02 R6 Animation/Cinematic Atlas/Support and contact lab/Contact witnesses belong on surfaces rather than object centers.md",
+      "sha256": "62c4e1ddd598dc8326fb6c45cb0cc2a283385f180b1616c89d877e5c8ba09a1b",
+      "hashMatches": true,
+      "bodyWords": 518,
+      "wordCountMatches": true
+    },
+    {
+      "path": "02 R6 Animation/Cinematic Atlas/Support and contact lab/Integer-frame agreement can hide a subframe bake mismatch.md",
+      "sha256": "811fd34fa1bf705db88849ef167bbc8bffcf2cbce3f956d150372c422cb275eb",
+      "hashMatches": true,
+      "bodyWords": 509,
+      "wordCountMatches": true
+    },
+    {
+      "path": "02 R6 Animation/Cinematic Atlas/Support and contact lab/A useful animation control must fail for the intended reason.md",
+      "sha256": "d1647f783881d0b367f6a43af995d0a7416ce1205af264dde2e6556e1e8734bc",
+      "hashMatches": true,
+      "bodyWords": 496,
+      "wordCountMatches": true
+    },
+    {
+      "path": "02 R6 Animation/Cinematic Atlas/Support and contact lab/AI contact labels need a separate acceptance boundary.md",
+      "sha256": "8caae0b7f1df99b663867bdfe09a023098706e3da07e8300dc3a9bd7cf2c946a",
+      "hashMatches": true,
+      "bodyWords": 527,
+      "wordCountMatches": true
+    }
+  ],
+  "counts": {
+    "notes": 6,
+    "bodyWords": 3084,
+    "localLinksChecked": 81,
+    "brokenLinks": 0,
+    "imageHashesChecked": 16,
+    "decodedPreviewFrames": 72
+  },
+  "validation": {
+    "allNoteHashesMatch": true,
+    "allWordCountsMatch": true,
+    "missingLinks": [],
+    "imageHashes": [
+      {
+        "path": "planted-001.png",
+        "matches": true
+      },
+      {
+        "path": "planted-012.png",
+        "matches": true
+      },
+      {
+        "path": "planted-024.png",
+        "matches": true
+      },
+      {
+        "path": "planted-030.png",
+        "matches": true
+      },
+      {
+        "path": "planted-036.png",
+        "matches": true
+      },
+      {
+        "path": "planted-048.png",
+        "matches": true
+      },
+      {
+        "path": "planted-060.png",
+        "matches": true
+      },
+      {
+        "path": "planted-072.png",
+        "matches": true
+      },
+      {
+        "path": "following-001.png",
+        "matches": true
+      },
+      {
+        "path": "following-012.png",
+        "matches": true
+      },
+      {
+        "path": "following-024.png",
+        "matches": true
+      },
+      {
+        "path": "following-030.png",
+        "matches": true
+      },
+      {
+        "path": "following-036.png",
+        "matches": true
+      },
+      {
+        "path": "following-048.png",
+        "matches": true
+      },
+      {
+        "path": "following-060.png",
+        "matches": true
+      },
+      {
+        "path": "following-072.png",
+        "matches": true
+      }
+    ],
+    "previewHashMatches": true,
+    "previewResolution": [
+      640,
+      360
+    ],
+    "previewFPS": 24.0,
+    "timelinePNGCount": 72,
+    "canonicalCopies": [
+      {
+        "path": "experiment.json",
+        "matches": true
+      },
+      {
+        "path": "verification.json",
+        "matches": true
+      },
+      {
+        "path": "package.json",
+        "matches": true
+      },
+      {
+        "path": "planted.blend",
+        "matches": true
+      },
+      {
+        "path": "following.blend",
+        "matches": true
+      },
+      {
+        "path": "planted-preview.mp4",
+        "matches": true
+      }
+    ],
+    "rootManifestExperimentMatchesExternal": true,
+    "rootManifestVerificationMatchesExternal": true,
+    "rootManifestPackageMatchesExternal": true
+  },
+  "recomputedEvidence": {
+    "maximumLengthResidualFromSerializedCoordinates": 3.7436728272943753e-07,
+    "maximumTargetResidual": 3.69010642082685e-07,
+    "maximumEndpointDrift": {
+      "planted": 2.0914776396182476e-07,
+      "following": 0.3500000238418646
+    },
+    "armAndRootStatesExactlyEqualBetweenVariants": true,
+    "note": "These computations verify serialized records, not a fresh independent Blender solve. Tiny difference from reported length residual reflects recomputation precision."
+  },
+  "reviewedClaims": [
+    {
+      "claim": "Fixed-length unreachable control leaves a gap instead of stretching.",
+      "assessment": "Supported by script and saved verification. Both0.55 segments are retained and reported remaining target gap is2.0522910113641273. Control mutation is unsaved; no collision/physics claim."
+    },
+    {
+      "claim": "Planted targets remove world-space sliding in the constrained diagnostic, without establishing weight or natural performance.",
+      "assessment": "Supported by serialized drift values and comparison sheets. Notes explicitly disclose stiff torso/head, no toe or heel articulation, no force/pressure/physical balance model."
+    },
+    {
+      "claim": "Surface contact is distinct from center coincidence.",
+      "assessment": "Supported by scripted target box left plane x1.0, final hand center x0.9 and sphere radius0.1. At frame30 reported surface gap≈1.71e-7 and center gap≈0.1. Single analytic sphere-plane construction is correctly distinguished from general collision."
+    },
+    {
+      "claim": "Integer-frame agreement does not cover subframe interpolation.",
+      "assessment": "Accurate. Notes retain five tested subframe maxima0.005981896760021179 and0.0047703660995752845 as limitations. Eight passing fresh-process checks concern integer agreement/floor/proxies and unsaved reach control; they do not assert fractional equivalence."
+    },
+    {
+      "claim": "Initial elbow/sole and v2 center-contact defects are accidental failures retained for diagnosis.",
+      "assessment": "Accurately separated from deliberate foot-follow and unreachable controls. Earlier checks can pass despite visual defects; notes do not claim all historical renders or scenes remain retained. package.json explicitly limits v2 retention to one image, manifest and script."
+    },
+    {
+      "claim": "UnderPressure results are primary-source research, not locally reproduced outcomes.",
+      "assessment": "Checked primary HTML v1 method/evaluation and Table2. Overall F1 Ours0.947 versus OT0.909 is correct. Section6 describes contact constraints and learned-force-preserving cleanup. Notes clearly state no dataset/checkpoint/dependencies installed or executed, and distinguish authored contact labels from predicted support and forces.",
+      "source": "https://arxiv.org/html/2208.04598v1"
+    }
+  ],
+  "limitations": [
+    "No independent Blender execution was performed in this review; fresh-process solve claims were checked against verifier source and saved report.",
+    "No continuous viewing or audio review.",
+    "Local link existence and file hashes do not certify artistic quality, engine import, performance, balance or runtime gameplay authority.",
+    "The five subframe probes are not a bound over the continuous interval.",
+    "No Roblox mapping from scene units was established."
+  ]
+}

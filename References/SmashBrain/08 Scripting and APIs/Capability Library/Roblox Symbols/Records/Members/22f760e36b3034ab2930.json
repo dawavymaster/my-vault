@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/TeleportAsyncResult/properties/TeleportAsyncResult.PrivateServerId",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TeleportAsyncResult.yaml",
+  "source_sha256": "d8d2436a33126f1670b165c1587c7944e1aef0764e0e649db62afd3929ce9f80",
+  "member_sha256": "5ecf42776253e569d776949b0dad61c4a2ee75dfc398fd01c9e798d91f875dec",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TeleportAsyncResult.PrivateServerId",
+      "summary": "The private server ID of the reserved server that the players are being\nteleported to.\n",
+      "description": "The private server ID of the reserved server that the players are being\nteleported to. This field is populated only if the teleport is to a\nreserved server.\n\nThis field is not the same as the private server ID of the server that\ninitiated the teleport, please see: `Class.DataModel.PrivateServerId`\n\nSee also:\n\nFor more information on how to teleport players between servers, see\n[Teleporting Between Places](../../../projects/teleport.md).\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": [
+        "Teleport"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

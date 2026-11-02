@@ -1,0 +1,46 @@
+{
+  "symbol_id": "globals/Luau globals/functions/rawget",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/globals/LuaGlobals.yaml",
+  "source_sha256": "8466a6059c989d8ebdbcfdfc15ee7737b53372af338866b7546f656f86e426ea",
+  "member_sha256": "a67ec5f821a72f1c321bbcd77967e2c597ac3e0fcf37f54f63712336ecd56b54",
+  "source_ordinals": [
+    14
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "rawget",
+      "summary": "Gets the real value of `table[index]`, bypassing any metamethods.\n",
+      "description": "Gets the real value of `table[index]` without invoking the `__index`\nmetamethod. The first argument must be a table; the second can be any\nnon-`nil` value. If the key does not exist in the table itself, `rawget()`\nreturns `nil` rather than walking up the metatable chain.\n\nThis is useful for inspecting a table's own stored fields when a\nmetatable-based lookup chain would otherwise intercept the access.\n\n```lua\nlocal fallback = {x = 10}\nlocal t = setmetatable({}, {__index = fallback})\nprint(t.x) --> 10 (found via __index)\nprint(rawget(t, \"x\")) --> nil (not in t itself)\nt.y = 20\nprint(rawget(t, \"y\")) --> 20 (stored directly in t)\n```\n",
+      "parameters": [
+        {
+          "name": "t",
+          "type": "table",
+          "default": null,
+          "summary": "The table to be referenced.\n"
+        },
+        {
+          "name": "index",
+          "type": "Variant",
+          "default": null,
+          "summary": "The index to get from `t`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Variant",
+          "summary": "The value stored at `t[index]`, or `nil` if the key does not exist in\nthe table itself.\n"
+        }
+      ],
+      "tags": [],
+      "code_samples": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "global",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

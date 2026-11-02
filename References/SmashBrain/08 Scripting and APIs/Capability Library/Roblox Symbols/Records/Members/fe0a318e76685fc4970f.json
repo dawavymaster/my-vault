@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/PVAdornment/properties/PVAdornment.Adornee",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PVAdornment.yaml",
+  "source_sha256": "cd8eeabab669242bb7c8e7bd323840197ac2e5ec796500c1afb07c21d8ee5388",
+  "member_sha256": "0bb14c6d6bdd65b84dbc61f4c70ac740baddf5af77812b3900942e1efb20e973",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "PVAdornment.Adornee",
+      "summary": "The `Class.PVInstance` which this `Class.PVAdornment` is attached to.\n",
+      "description": "The `Class.PVInstance` which this `Class.PVAdornment` is attached to. An\nadornment will stay positioned and rotated relative to its adornee, even\nif the adornee moves.\n",
+      "code_samples": [],
+      "type": "PVInstance",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiBase3d"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

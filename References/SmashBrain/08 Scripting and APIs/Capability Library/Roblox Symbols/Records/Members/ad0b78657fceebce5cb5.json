@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/PlayerScripts/methods/PlayerScripts:RegisterComputerCameraMovementMode",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PlayerScripts.yaml",
+  "source_sha256": "08b37908721a1a699ad704da197e613a9f0b2393473e59b066c7b8b08f5542c9",
+  "member_sha256": "c9b7c1909fcb6e76fbf749ae961c1621d0342c86801cd1f8e92ac3e51ce441b8",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "PlayerScripts:RegisterComputerCameraMovementMode",
+      "summary": "Registers that a computer camera movement mode is available to be selected\nfrom the game menu.\n",
+      "description": "Adds `cameraMovementMode` to the set of `Enum.ComputerCameraMovementMode`\noptions a player can select in the in-experience settings menu on\nmouse-and-keyboard devices. A new `Class.PlayerScripts` instance is\npre-populated with the default computer camera modes\n(`Enum.ComputerCameraMovementMode.Default`,\n`Enum.ComputerCameraMovementMode.Classic`, and\n`Enum.ComputerCameraMovementMode.Follow`); the first call to this method\nclears that default set so that only the modes you explicitly register are\noffered, and each later call adds one more. Registering a mode notifies\nthe settings menu so its list of camera options updates.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "cameraMovementMode",
+          "type": "ComputerCameraMovementMode",
+          "default": null,
+          "summary": "The `Enum.ComputerCameraMovementMode` to add to the selectable options\nin the settings menu.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Input",
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

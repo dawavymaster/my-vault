@@ -1,0 +1,29 @@
+{
+  "symbol_id": "datatypes/Rect/properties/Rect.Min",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/Rect.yaml",
+  "source_sha256": "7a8e30ff88b06e8f928b9f1a772fd89f1160cd00c9ecbcc54aab7ebfd137a2d5",
+  "member_sha256": "b60a65d43b8bf66e877c03e48ff21918cc50fdd9948599250b8c7133276e49d1",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Rect.Min",
+      "type": "Vector2",
+      "summary": "The coordinates of the top-left corner.\n",
+      "description": "The top-left corner of the rectangle as a `Datatype.Vector2`. When you\nconstruct a `Datatype.Rect` with two positions, this property returns the\ncomponent-wise minimum of those positions regardless of the order they\nwere passed in. Defaults to `(0, 0)` for a `Datatype.Rect` created with no\narguments.\n",
+      "default": null,
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

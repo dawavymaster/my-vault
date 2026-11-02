@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/RunService/events/RunService.PreRender",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/RunService.yaml",
+  "source_sha256": "b522390159a1a4f16b748fd5db7c7d0d14973256d08ab3e26a4134f3d6d54adb",
+  "member_sha256": "46d1b73fc9aa3817cf28c825b610901ce5e521e1d9091d4ddab0439d23a63ba6",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "RunService.PreRender",
+      "summary": "Fires every frame, prior to the frame being rendered.\n",
+      "description": "The `PreRender` event (replacement for\n`Class.RunService.RenderStepped|RenderStepped`) fires every frame, prior\nto the frame being rendered. The `deltaTimeRender` argument indicates the\ntime that has elapsed since the previous frame.\n\nThis event allows you to run code and update the world before it's drawn\non a player's screen. This is useful for last‑minute adjustments such as\nchanging object positions, updating animations, or preparing visual\neffects, but it should be used sparingly as the engine cannot start to\nrender the frame until code running in this event has finished executing.\n\nAs `PreRender` is client-side, it can only be used in a\n`Class.LocalScript`, in a `Class.ModuleScript` required by a\n`Class.LocalScript`, or in a `Class.Script` with\n`Class.BaseScript.RunContext|RunContext` set to `Enum.RunContext.Client`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "deltaTimeRender",
+          "type": "double",
+          "default": null,
+          "summary": "The time (in seconds) that has elapsed since the previous frame.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

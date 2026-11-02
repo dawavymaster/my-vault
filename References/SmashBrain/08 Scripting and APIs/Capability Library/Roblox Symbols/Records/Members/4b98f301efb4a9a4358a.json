@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/HumanoidDescription/properties/HumanoidDescription.GraphicTShirt",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/HumanoidDescription.yaml",
+  "source_sha256": "931298b3b1c184fdb779a64e5e7ffd98f9dd0b972033f6a35265867d30df0a4e",
+  "member_sha256": "1f344c7e9c9cde250c204b22c25e47be1620cf0052a8b05958d1c169248fbea9",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "HumanoidDescription.GraphicTShirt",
+      "summary": "Determines the `Class.ShirtGraphic.Graphic|Graphic` used by a\n`Class.ShirtGraphic`.\n",
+      "description": "**GraphicTShirt** determines the `Class.ShirtGraphic.Graphic|Graphic` used\nby a `Class.ShirtGraphic` instance when\n`Class.Humanoid:ApplyDescriptionAsync()` is called on a `Class.Humanoid`.\nThe asset type must be for a **T‑Shirt**, not a **Decal** or **Image**.\n\n#### See Also\n\n- [HumanoidDescription System](../../../characters/appearance.md#humanoiddescription),\n  for more information on `Class.HumanoidDescription`.\n- `Class.HumanoidDescription.Shirt|Shirt`, which can provide the same\n  functionality in addition to providing textures for the entire torso and\n  arms\n- `Class.HumanoidDescription.TorsoColor|TorsoColor`, which can change the\n  color of the torso underneath the t-shirt texture\n",
+      "code_samples": [],
+      "type": "int64",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Clothes",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/BodyThrust/properties/BodyThrust.Force",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BodyThrust.yaml",
+  "source_sha256": "54dab08d7a31d81358a05d105861bbc3747d887c8160462091f14afc44a55ace",
+  "member_sha256": "49d13479ea3be01fafcb57b3072b61fff0b1133de0ff4731f32d9c2ba91323d0",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BodyThrust.Force",
+      "summary": "Determines the amount of force exerted on each axis relative to the\nassembly.\n",
+      "description": "This property determines the amount of force exerted on each axis relative\nto the assembly. The force is exerted at the\n`Class.BodyThrust.Location|Location` which is also relative to the\nassembly.\n",
+      "code_samples": [],
+      "type": "Vector3",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Goals",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "Deprecated"
+    ],
+    "deprecation_message": "This object is deprecated and should not be used for new work. Use\n`Class.VectorForce` instead, and see the\n[legacy conversion notes](../../../physics/mover-constraints.md#legacy-mover-conversion).\n",
+    "inherits": [
+      "BodyMover"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

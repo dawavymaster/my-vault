@@ -1,0 +1,52 @@
+{
+  "symbol_id": "classes/WebStreamClient/methods/WebStreamClient:Send",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/WebStreamClient.yaml",
+  "source_sha256": "dedc100777b17772703e068b3661890886b2565c22c3c2923388fd93ebfae2e4",
+  "member_sha256": "fdf49407aaa1693efd5e77cb168f314286a772bc01c28427b2b3f6d11036b2cf",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "WebStreamClient:Send",
+      "summary": "Enqueues data to be transmitted to the server over the streaming\nconnection.\n",
+      "description": "Enqueues data to be transmitted to the server over the connection. Only\nworks on clients created with `Enum.WebStreamClientType.WebSocket`. For\nother client types it does nothing.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "data",
+          "type": "string",
+          "default": null,
+          "summary": "Text string to send to the server.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Network"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

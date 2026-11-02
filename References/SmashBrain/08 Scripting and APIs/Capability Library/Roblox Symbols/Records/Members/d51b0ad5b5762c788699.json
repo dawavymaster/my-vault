@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/DataModel/properties/DataModel.PlaceId",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DataModel.yaml",
+  "source_sha256": "6ccd3a610059f42a9384fddbb5fb2daa45fc687c813f83d168b5e0343d5503a5",
+  "member_sha256": "c2dfc9b777de1e182aa6b41644033a8e44e2029b05b3436e6d8dbc24e7f212c7",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "DataModel.PlaceId",
+      "summary": "Describes the ID of the place running on the server.\n",
+      "description": "This property describes the ID of the place running on the server.\n\nIf the place has not been published to Roblox, this ID will correspond\nwith the template being used.\n\n#### See Also\n\n- `Class.DataModel.GameId`, which describes the ID of the experience that\n  the current place belongs to\n- `Class.DataModel.JobId`, which is a unique identifier for the server\n  game instance running\n- `Class.TeleportService`, which is a service that can be used to\n  transport `Class.Player|Players` between places\n",
+      "code_samples": [],
+      "type": "int64",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "ServiceProvider"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

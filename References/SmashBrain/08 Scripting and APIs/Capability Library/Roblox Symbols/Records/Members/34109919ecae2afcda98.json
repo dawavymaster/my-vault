@@ -1,0 +1,53 @@
+{
+  "symbol_id": "datatypes/CFrame/constructors/CFrame.fromMatrix",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/CFrame.yaml",
+  "source_sha256": "42e0818ffb5475328f8b91d624100cfb8edea75840648bf272bb4000c449c1fb",
+  "member_sha256": "663ba57b78fdd47c307413b6132e84858b9fdc721b71878f8883188cdf166870",
+  "source_ordinals": [
+    15
+  ],
+  "member_kind": "constructors",
+  "source_members": [
+    {
+      "name": "CFrame.fromMatrix",
+      "summary": "Returns a `Datatype.CFrame` from a translation and the columns of a\nrotation matrix.\n",
+      "description": "Returns a `Datatype.CFrame` from a translation and the columns of a\nrotation matrix. If `vZ` is excluded, the third column is calculated as\n`vX:Cross(vY).Unit`.\n",
+      "parameters": [
+        {
+          "name": "pos",
+          "type": "Vector3",
+          "default": null,
+          "summary": "The 3D position of the `Datatype.CFrame`.\n"
+        },
+        {
+          "name": "vX",
+          "type": "Vector3",
+          "default": null,
+          "summary": "Equivalent to `Datatype.CFrame.RightVector|RightVector`.\n"
+        },
+        {
+          "name": "vY",
+          "type": "Vector3",
+          "default": null,
+          "summary": "Equivalent to `Datatype.CFrame.UpVector|UpVector`.\n"
+        },
+        {
+          "name": "vZ",
+          "type": "Vector3",
+          "default": null,
+          "summary": "Equivalent to -`Datatype.CFrame.LookVector|LookVector`.\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

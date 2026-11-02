@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/Part/properties/Part.Shape",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Part.yaml",
+  "source_sha256": "70fc6f58f93cf7f296bc81accc6c9f21df33e49d0cff29cb6b648854459ddbf8",
+  "member_sha256": "82209dcd0ce91cd86c3e2beec656af0293b9503d20b93416761467d5b7d33bf3",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Part.Shape",
+      "summary": "Sets the overall shape of the object.\n",
+      "description": "The Shape property sets the overall shape of the object to one of a\npredetermined list of built-in shapes.\n\nThe `Enum.PartType` enum controls the shape value, and has five possible\nshapes:\n\n| Shape/Value | Description                             |\n| ----------- | --------------------------------------- |\n| Ball        | A spherical shape.                      |\n| Block       | A block shape.                          |\n| Cylinder    | A cylinder shape.                       |\n| Wedge       | A wedge shape with a slope on one side. |\n| CornerWedge | A wedge shape with slopes on two sides. |\n\n`Class.MeshPart` and [solid modeling](../../../parts/solid-modeling.md)\ncan be used to obtain completely custom part shapes.\n\nCollisions between balls, blocks, and wedges, and corner wedges are exact,\nwhereas collisions between terrain, cylinders, TriangleMeshes, and other\ngeometry types are approximations. This means that the ball shape can be\nuseful to create stable colliders for car wheels.\n",
+      "code_samples": [
+        "using-a-script-to-create-a-part"
+      ],
+      "type": "PartType",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Part",
+      "serialization": {
+        "can_load": true,
+        "can_save": false
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "FormFactorPart"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Beam/properties/Beam.TextureContent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Beam.yaml",
+  "source_sha256": "03ce2fcd3a4333a6cc0163551f9cfed3b4a4b51d66721d88c79e3416ce066296",
+  "member_sha256": "3d998a623fc91d565d49b459a807471962364155688eea37d17b2d95370b889d",
+  "source_ordinals": [
+    13
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Beam.TextureContent",
+      "summary": "The texture displayed on the beam. Supports\n[asset URIs](../../../projects/assets/index.md#asset-uris).\n",
+      "description": "The texture displayed on the beam. Supports\n[asset URIs](../../../projects/assets/index.md#asset-uris).\n\nIf this property is set to `Datatype.Content.none`, the beam displays as a\nsolid line colored by its `Class.Beam.Color|Color` property. The\nappearance of the texture can be further modified by\n`Class.Beam.Color|Color`, `Class.Beam.Transparency|Transparency`, and\nscaling is determined by `Class.Beam.TextureMode|TextureMode`,\n`Class.Beam.TextureLength|TextureLength`, `Class.Beam.Width0|Width0`, and\n`Class.Beam.Width1|Width1`.\n",
+      "code_samples": [],
+      "type": "Content",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

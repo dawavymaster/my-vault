@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Team/properties/Team.AutoColorCharacters",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Team.yaml",
+  "source_sha256": "0874085ddc40ecbfb6b6bc37811842c9630492c3ccaa0206afa49598088d677b",
+  "member_sha256": "25799a5e8d9fdbcc1138d4f05e732064c59594c3482eade4de122616e2c8411b",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Team.AutoColorCharacters",
+      "summary": "Deprecated and no longer functional. Historically set whether or not\n`Class.Player` character models on a team would be colored to\n`Class.Team.TeamColor`.\n",
+      "description": "Historically set whether or not `Class.Player` character models on a team\nwould be colored to `Class.Team.TeamColor`.\n\nDevelopers are advised not to use this property as the script which\nchanged the team colors has since been removed from the default character.\nThis property is deprecated and should not be used for new work.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [
+        "NotReplicated",
+        "Deprecated"
+      ],
+      "deprecation_message": "This property is deprecated and no longer functions, it should not be used\nfor new work.\n",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": false
+      },
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

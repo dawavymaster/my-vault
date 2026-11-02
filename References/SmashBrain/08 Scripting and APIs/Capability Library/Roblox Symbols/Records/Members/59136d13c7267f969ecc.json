@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/EncodingService/methods/EncodingService:GetDecompressedBufferSize",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/EncodingService.yaml",
+  "source_sha256": "bbb05059a7a441cdd255b4e3f7cb0f25978c2b5f9297f1208662446110ff5ae3",
+  "member_sha256": "415f76d4b6a4ed574b28646bf1f35e1d6e6673e38c80e904191367d438694170",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "EncodingService:GetDecompressedBufferSize",
+      "summary": "Returns the expected decompressed size of a compressed buffer, or nil if\nthe size is unknown or invalid.\n",
+      "description": "Reports the size of the decompressed data stored in a compressed\n`Library.buffer`. If the compressed data doesn't have a size or the size\nis corrupted or invalid (larger than 1GB), function returns `nil`. When a\n`nil` is returned, attempting to use\n`Class.EncodingService.DecompressBuffer` on this `Library.buffer` will\nthrow an error.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "input",
+          "type": "buffer",
+          "default": null,
+          "summary": "`Library.buffer` with compressed binary data\n"
+        },
+        {
+          "name": "algorithm",
+          "type": "CompressionAlgorithm",
+          "default": null,
+          "summary": "`Enum.CompressionAlgorithm` used to compress it\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "int?",
+          "summary": "Integer size of the decompressed data or 'nil'\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

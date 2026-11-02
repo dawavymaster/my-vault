@@ -1,0 +1,35 @@
+{
+  "symbol_id": "classes/Plugin/events/Plugin.Unloading",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Plugin.yaml",
+  "source_sha256": "89a91bfee8b616b48648789c5cf32f4902d227d674ae37d1a1a1b1c20cc8d876",
+  "member_sha256": "5481089cd5ab45f80a174f1329713e1ad410c182048ab26d923c8e206499fd6d",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Plugin.Unloading",
+      "summary": "Fires immediately before the `Class.Plugin` stops running.\n",
+      "description": "This event fires immediately before the `Class.Plugin` stops running.\nPlugins are unloaded when disabled, uninstalled, about to be updated, or\nwhen the place is closing.\n\nIt enables a plugin to clean up after itself before its scripts stop\nrunning, e.g. to remove unnecessary instances from the `Class.DataModel`.\nIf a plugin does not clean up properly, the old copies will remain. When\nthis occurs, users may be forced to close and reopen the place which is a\nbad user experience.\n\nPlugin-related instances such as\n`Class.PluginToolbarButton|PluginToolbarButtons`,\n`Class.DockWidgetPluginGui|DockWidgetPluginGuis`, and\n`Class.PluginGui|PluginGuis` are automatically cleaned up when the plugin\nis unloaded so there is no need to remove them.\n",
+      "code_samples": [],
+      "parameters": [],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

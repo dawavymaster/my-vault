@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/Team/properties/Team.TeamColor",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Team.yaml",
+  "source_sha256": "0874085ddc40ecbfb6b6bc37811842c9630492c3ccaa0206afa49598088d677b",
+  "member_sha256": "8bc98b0e65db3b0db4fd4ca83079136f6139e5d4a8e6bff671bb8615e9a33bc2",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Team.TeamColor",
+      "summary": "This property sets the color of the `Class.Team`. Determines the\n`Class.Player.TeamColor` property of players who are a member of the team.\nAlso determines the color displayed on the player list and above player's\nheads.\n",
+      "description": "This property sets the color of the `Class.Team`. Determines the\n`Class.Player.TeamColor` property of players who are a member of the team.\n\nA lot of Roblox's default team functionality is based on the team color,\nrather than the name or object. For example,\n`Class.SpawnLocation|SpawnLocations` can be assigned to a team via\n`Class.SpawnLocation.TeamColor`. For this reason it is recommended that\ndevelopers ensure each `Class.Team` has a unique TeamColor.\n\nAny player which is a part of a team will have their name color changed to\nthe team's TeamColor property. They will also be put underneath the team\nheading on the player list.\n",
+      "code_samples": [
+        "Team-Only-Door"
+      ],
+      "type": "BrickColor",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

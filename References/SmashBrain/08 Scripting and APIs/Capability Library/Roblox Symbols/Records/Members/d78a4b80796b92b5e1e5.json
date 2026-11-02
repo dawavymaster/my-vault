@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/TextLabel/properties/TextLabel.TextScaled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextLabel.yaml",
+  "source_sha256": "2591bdc586ffd70b3792fa6705e26b5a64867446d9a155fed0c4b8e78d468991",
+  "member_sha256": "5112c71f54c27f1d88591026d7b9984902b611edd43e67712bcc5df67198ea49",
+  "source_ordinals": [
+    16
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextLabel.TextScaled",
+      "summary": "Changes whether text is resized to fit within the `Class.TextLabel`.\n",
+      "description": "This property determines whether text is scaled so that it fills the\nlabel's entire space. When enabled, `Class.TextLabel.TextSize|TextSize` is\nignored and `Class.TextLabel.TextWrapped|TextWrapped` is automatically\nenabled. This property is useful for rendering text elements within\n`Class.BillboardGui|BillboardGuis`. When this property is used for\n[on-screen UI](../../../ui/on-screen-containers.md), it may be helpful to\nuse a `Class.UITextSizeConstraint` to restrict the range of possible text\nsizes.\n\n##### Automatic Sizing\n\nIt's recommended that you avoid usage of\n`Class.TextLabel.TextScaled|TextScaled` and adjust UI to take advantage of\nthe `Class.GuiObject.AutomaticSize|AutomaticSize` property instead. Here\nare the core differences between the two properties:\n\n- `Class.TextLabel.TextScaled|TextScaled` scales the content (text) to\n  accommodate the UI. Without careful consideration, some text may become\n  unreadable if scaled too small.\n\n- `Class.GuiObject.AutomaticSize|AutomaticSize` resizes the UI to\n  accommodate content while maintaining a consistent font size. For more\n  information, see [here](../../../ui/size-modifiers.md#automatic-sizing).\n\nAdditionally, it's recommended that you avoid applying both\n`Class.GuiObject.AutomaticSize|AutomaticSize` and\n`Class.TextLabel.TextScaled|TextScaled` and to the same `Class.TextLabel`.\n`Class.GuiObject.AutomaticSize|AutomaticSize` determines the maximum\namount of available space that a `Class.GuiObject` can use (in this case,\ntext), while `Class.TextLabel.TextScaled|TextScaled` uses the available\nspace determined by `Class.GuiObject.AutomaticSize|AutomaticSize` to scale\nthe font size up to the maximum font size (100) if there are no size\nconstraints.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Text",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiLabel"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

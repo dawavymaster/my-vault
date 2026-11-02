@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/Model/methods/Model:MakeJoints",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Model.yaml",
+  "source_sha256": "6ea8ce0636606aae5a5e8f11f0f746d5d2f9e5fce3c932fce63469f8ce601dee",
+  "member_sha256": "f46355dabaa056f08593c9f452339e2b0bf9dc6cd4e9a527460b1e865848924e",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Model:MakeJoints",
+      "summary": "Goes through all `Class.BasePart|BaseParts` in the `Class.Model`. If any\npart's side has a SurfaceType that can make a joint it will create a joint\nwith any adjacent parts.\n",
+      "description": "SurfaceType based joining is deprecated. Don't use MakeJoints for new\nprojects. Use `Class.WeldConstraint|WeldConstraints` and\n`Class.HingeConstraint|HingeConstraints` instead.\n\nGoes through all `Class.BasePart|Parts` in the `Class.Model` and creates\njoints between the specified Parts and any planar touching surfaces,\ndepending on the parts' surfaces.\n\n- Smooth surfaces will not create joints\n- Glue surfaces will create a `Class.Glue` joint\n- Weld will create a `Class.Weld` joint with any surface except for\n  Unjoinable\n- Studs, Inlet, or Universal will each create a `Class.Snap` joint with\n  either of other the other two surfaces (e.g. Studs with Inlet and\n  Universal)\n- Hinge and Motor surfaces create `Class.Rotate` and `Class.RotateV` joint\n  instances\n\nThis function doesn't work if the Part is not a descendant of\n`Class.Workspace`. Therefore, you must first ensure the Model is parented\nto Workspace before using MakeJoints.\n",
+      "code_samples": [
+        "Model-MakeJoints",
+        "Simple-Joint-Creation"
+      ],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This joint type has been deprecated. Don't use it for new work. Use\n`Class.WeldConstraint|WeldConstraints` and\n`Class.HingeConstraint|HingeConstraints` instead.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/DragDetector/properties/DragDetector.VRSwitchKeyCode",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DragDetector.yaml",
+  "source_sha256": "92e6c2d5dbaadfdfd750fa1a420fee657804cccc39d4c2a7c1543f0126eb133a",
+  "member_sha256": "910796ae767da2393172a3299c87c75a8199d523933a1d7cf0636c1ef95fe0dc",
+  "source_ordinals": [
+    24
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "DragDetector.VRSwitchKeyCode",
+      "summary": "During VR input, the modifier `Enum.KeyCode` for the secondary mode of\nmotion.\n",
+      "description": "During VR input, the `Enum.KeyCode` for toggling the secondary mode of\nmotion. Only applies if the drag detector's\n`Class.DragDetector.DragStyle|DragStyle` has both primary and secondary\nmodes of motion.\n",
+      "code_samples": [],
+      "type": "KeyCode",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Mode Switching",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics",
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "ClickDetector"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/DataStoreInfo/properties/DataStoreInfo.CreatedTime",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DataStoreInfo.yaml",
+  "source_sha256": "e1f0454f045dadecd36f0f68ba0516530022f624b4bf9e14fb64bfbdd96e9944",
+  "member_sha256": "472a134baa7f2f56d26314cc0508f23080d5f69ca7abbb7458fe38695a5b4623",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "DataStoreInfo.CreatedTime",
+      "summary": "Indicates when the data store was created in milliseconds since epoch.\n",
+      "description": "This property indicates when the data store was created in milliseconds\nsince epoch.\n",
+      "code_samples": [],
+      "type": "int64",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": [
+        "DataStore"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/SurfaceAppearance/properties/SurfaceAppearance.ColorMapContent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SurfaceAppearance.yaml",
+  "source_sha256": "053467db3143e34239a1d8bca8c6dd2755eefc875d58685ffefa4bce9a796837",
+  "member_sha256": "6d1c31210e6c21b73a3250541ff4f50f0be6f4d6e883b8ed02a28bb5c3b88edc",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "SurfaceAppearance.ColorMapContent",
+      "summary": "`Datatype.Content` object that determines the color and opacity of the\nsurface.\n",
+      "description": "A `Datatype.Content` that determines the color and opacity of the surface\n(sometimes called the **albedo** texture). The content can hold an\n[asset URI](../../../projects/assets/index.md#asset-uris) or a reference\nto an `Class.EditableImage` object.\n\nThe alpha channel of the texture controls its opacity, which behaves\ndifferently based on the `Class.SurfaceAppearance.AlphaMode` setting. It\ndefaults to an empty content, in which case no color map is applied.\nAssigning an `Class.EditableImage` is useful for dynamically generating or\nmodifying textures at runtime, such as in avatar customization and other\nin-experience content creation workflows.\n",
+      "code_samples": [],
+      "type": "Content",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "PluginSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

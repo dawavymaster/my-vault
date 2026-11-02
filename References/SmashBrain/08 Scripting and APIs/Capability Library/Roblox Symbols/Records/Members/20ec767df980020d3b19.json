@@ -1,0 +1,62 @@
+{
+  "symbol_id": "classes/GlobalDataStore/methods/GlobalDataStore:OnUpdate",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GlobalDataStore.yaml",
+  "source_sha256": "4f28b79752c064460478df8c3a8256b8da22dee605b78e8a0b697f95225cecf7",
+  "member_sha256": "929b8bd75289220ad0c40bb3f141402334d8ba017291c09817d60ce3e66ca5ca",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "GlobalDataStore:OnUpdate",
+      "summary": "Sets a callback function to be executed any time the value associated with\na key is changed.\n",
+      "description": "This function sets `callback` as the function to be run any time the value\nassociated with the `key` changes. Once every minute, OnUpdate polls for\nchanges by other servers. Changes made on the same server will run the\nfunction immediately. In other words, functions like\n`Class.GlobalDataStore:IncrementAsync()|IncrementAsync()`,\n`Class.GlobalDataStore:SetAsync()|SetAsync()`, and\n`Class.GlobalDataStore:UpdateAsync()|UpdateAsync()` change the key's value\nin the data store and will cause the function to run.\n\nIt's recommended that you **disconnect** the connection when the\nsubscription to the key is no longer needed.\n",
+      "code_samples": [
+        "GlobalDataStore-OnUpdate1"
+      ],
+      "parameters": [
+        {
+          "name": "key",
+          "type": "string",
+          "default": null,
+          "summary": "The key identifying the entry being retrieved from the data store.\n"
+        },
+        {
+          "name": "callback",
+          "type": "Function",
+          "default": null,
+          "summary": "The function to be executed any time the value associated with **key**\nis changed.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "RBXScriptConnection",
+          "summary": "The connection to the key being tracked for updates.\n"
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This function has been deprecated and should not be used in new work. You\ncan use the `Class.MessagingService|Cross Server Messaging Service` to\npublish and subscribe to topics to receive near real-time updates,\ncompletely replacing the need for this function.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DataStore"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

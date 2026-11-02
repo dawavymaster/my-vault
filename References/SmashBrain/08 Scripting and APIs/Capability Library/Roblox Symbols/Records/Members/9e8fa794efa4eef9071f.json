@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/SkateboardPlatform/properties/SkateboardPlatform.Steer",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SkateboardPlatform.yaml",
+  "source_sha256": "20f39a459a4f73063feff0e43aa40616896c45bf5cec2f06143a240f9d5f652a",
+  "member_sha256": "aa999df30861938a04efec0d4296a9955d0d6b50c8f05112e431cd3b19909be7",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "SkateboardPlatform.Steer",
+      "summary": "The direction of movement, tied to the keys A and D. Must be 1 (right), 0\n(straight), or -1 (left). Will refresh back to 0 unless constantly set.\n",
+      "description": "The direction of movement, tied to the keys A and D. Must be 1 (right), 0\n(straight), or -1 (left). Will refresh back to 0 unless constantly set.\n",
+      "code_samples": [],
+      "type": "int",
+      "tags": [],
+      "deprecation_message": "The SkateboardPlatform object has been deprecated and is no longer\nsupported by Roblox. Developers looking to create skateboards or similar\nvehicles are advised to program their own systems. Additionally, the\n`Class.VehicleSeat` object can be used to quickly create simple vehicles.\n",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Control",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "Deprecated"
+    ],
+    "deprecation_message": "The SkateboardPlatform object has been deprecated and is no longer supported\nby Roblox. Developers looking to create skateboards or similar vehicles are\nadvised to program their own systems. Additionally, the `Class.VehicleSeat`\nobject can be used to quickly create simple vehicles.\n",
+    "inherits": [
+      "Part"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

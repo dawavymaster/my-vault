@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/Studio/properties/Studio.Enable Http Sandboxing",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Studio.yaml",
+  "source_sha256": "f46214517c57f4bf1ea4b7f9b0ad7f235c935eb5f352fa25168911fb6071b676",
+  "member_sha256": "1ed89c5fd03f42cfb077c7830c0b95b2bc890c09ec3dfd605e18e627f32f71de",
+  "source_ordinals": [
+    67
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Studio.Enable Http Sandboxing",
+      "summary": "Controls whether HTTP requests from plugins are sandboxed.\n",
+      "description": "Controls whether HTTP requests from plugins are sandboxed. This must be\nset in Studio Settings > Studio tab.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "PluginSecurity",
+        "write": "PluginSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Advanced",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

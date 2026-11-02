@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/BasePart/properties/BasePart.SpecificGravity",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BasePart.yaml",
+  "source_sha256": "f5d0f480c5d10d86fd1a197ce1594cc54e5f6308679975e1a28235704c4f4e1e",
+  "member_sha256": "713dc660177d357c1a33e25875888baecce90b87dde5f331a5e11be04eb4c030",
+  "source_ordinals": [
+    62
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BasePart.SpecificGravity",
+      "summary": "The ratio of the part's density to the density of water determined by the\n`Class.BasePart.Material`.\n",
+      "description": "The ratio of the part's density to the density of water determined by the\n`Class.BasePart.Material`. Effects the part's behavior when in a water\nterrain cell. Essentially, SpecificGravity refers to how many times more\ndense a part is than water.\n\n<table>\n\t<thead>\n\t\t<tr>\n\t\t\t<th>Material</th>\n\t\t\t<th>SpecificGravity</th>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Plastic</td>\n\t\t\t<td>0.7</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Wood</td>\n\t\t\t<td>0.35</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Slate</td>\n\t\t\t<td>2.7</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Concrete</td>\n\t\t\t<td>2.4</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>CorrodedMetal</td>\n\t\t\t<td>7.85</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>DiamondMetal</td>\n\t\t\t<td>7.85</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Foil</td>\n\t\t\t<td>7.6</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Grass</td>\n\t\t\t<td>0.9</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Ice</td>\n\t\t\t<td>0.91</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Marble</td>\n\t\t\t<td>2.56</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Granite</td>\n\t\t\t<td>2.7</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Brick</td>\n\t\t\t<td>1.92</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Pebble</td>\n\t\t\t<td>2.4</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Sand</td>\n\t\t\t<td>1.6</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Fabric</td>\n\t\t\t<td>0.7</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>SmoothPlastic</td>\n\t\t\t<td>0.7</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Metal</td>\n\t\t\t<td>7.85</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>WoodPlanks</td>\n\t\t\t<td>0.35</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Cobblestone</td>\n\t\t\t<td>2.7</td>\n\t\t</tr>\n\t</thead>\n</table>\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated",
+        "Deprecated"
+      ],
+      "deprecation_message": "This item is deprecated. See `Class.BasePart.CustomPhysicalProperties` to\nsee how to configure the physical properties of BaseParts. Do not use it\nfor new work.\n",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

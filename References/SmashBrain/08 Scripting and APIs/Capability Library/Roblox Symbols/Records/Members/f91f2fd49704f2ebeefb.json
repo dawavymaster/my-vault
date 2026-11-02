@@ -1,0 +1,46 @@
+{
+  "symbol_id": "libraries/bit32/functions/bit32.rshift",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/libraries/bit32.yaml",
+  "source_sha256": "c8db8c7c6266b97e54147b8093ed4bf0903f3dc3dad18c958b5c9a98e5772b6a",
+  "member_sha256": "c839446f1be5332739d83d41abbd7389fabb15b9247e7142a1a7dc49d06f31c2",
+  "source_ordinals": [
+    14
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "bit32.rshift",
+      "summary": "Returns a number whose bits have been logically shifted to the right by a\ngiven displacement.\n",
+      "description": "Returns the number `x` shifted `disp` bits to the right. The number `disp`\nmay be any representable integer. Negative displacements shift to the\nleft. In any direction, vacant bits are filled with zeros. In particular,\ndisplacements with absolute values higher than 31 result in zero (all bits\nare shifted out).\n\n<img src=\"../../../assets/engine-api/libraries/bit32/RSHIFT.png\" width=\"500\" alt=\"Number shifted 3 to the right\" />\n\nFor positive displacements, the following equality holds:\n\n```lua\nlocal b, disp = 0xF00, 3\nassert(bit32.rshift(b, disp) == (b % 2^32 / 2^disp) // 1)\n```\n\nThis shift operation is what is called logical shift.\n",
+      "parameters": [
+        {
+          "name": "x",
+          "type": "number",
+          "default": null,
+          "summary": "The number whose bits to shift.\n"
+        },
+        {
+          "name": "disp",
+          "type": "number",
+          "default": null,
+          "summary": "The number of bit positions to shift right.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "number",
+          "summary": "The result of logically shifting `x` right by `disp` bits.\n"
+        }
+      ],
+      "tags": [],
+      "code_samples": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "library",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

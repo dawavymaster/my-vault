@@ -1,0 +1,64 @@
+{
+  "symbol_id": "libraries/buffer/functions/buffer.copy",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/libraries/buffer.yaml",
+  "source_sha256": "bb6ec48b6068c30d5876d2efacbe6318ac676521ae186c602f6658045084db8a",
+  "member_sha256": "a859b00fbc5c221dcaa10570c3def4b338953a939b291eb3a7114f3599a568d2",
+  "source_ordinals": [
+    24
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "buffer.copy",
+      "summary": "Copies bytes between buffers.\n",
+      "description": "Copies `count` bytes from `source` starting at offset `sourceOffset` into\nthe `target` at `targetOffset`.\n\nIt's possible for `source` and `target` to be the same. Copying an\noverlapping region inside the same buffer acts as if the source region is\ncopied into a temporary buffer and then that buffer is copied over to the\ntarget.\n",
+      "parameters": [
+        {
+          "name": "target",
+          "type": "buffer",
+          "default": null,
+          "summary": "Buffer to copy data into.\n"
+        },
+        {
+          "name": "targetOffset",
+          "type": "number",
+          "default": null,
+          "summary": "Offset from the beginning of the buffer memory, starting from `0`.\n"
+        },
+        {
+          "name": "source",
+          "type": "buffer",
+          "default": null,
+          "summary": "Buffer to take the data from.\n"
+        },
+        {
+          "name": "sourceOffset",
+          "type": "number?",
+          "default": 0,
+          "summary": "Offset from the beginning of the buffer memory, starting from `0`.\n"
+        },
+        {
+          "name": "count",
+          "type": "number?",
+          "default": null,
+          "summary": "Number of bytes to copy. If omitted, the whole `source` data starting\nfrom `sourceOffset` is taken.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "code_samples": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "library",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,50 @@
+{
+  "symbol_id": "datatypes/SharedTable/functions/SharedTable.clone",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/SharedTable.yaml",
+  "source_sha256": "6de6e4f90042d635f1a180f1560ccb7193c41cdde06cdde3aedc27516ef1c433",
+  "member_sha256": "3ba19603fce95598be36185eabe5176598b08e7d6478f8f3ae075de5b908dcab",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "SharedTable.clone",
+      "summary": "Creates and returns a clone of the provided `Datatype.SharedTable`.\n",
+      "description": "Creates a clone of a `Datatype.SharedTable` and returns the clone.\n\nIf the optional `deep` argument is not present, or if it is present and\nits value is `false`, then a shallow clone is created. A shallow clone\ncopies only the top-level `Datatype.SharedTable` object. If any value in\nthe `Datatype.SharedTable` itself is a `Datatype.SharedTable`, then both\nthe original `Datatype.SharedTable` and the clone `Datatype.SharedTable`\nwill refer to the same `Datatype.SharedTable`.\n\nThe shallow clone operation is atomic, so the clone `Datatype.SharedTable`\nwill contain a consistent snapshot of the state in the original\n`Datatype.SharedTable`, even if it is being modified concurrently from\nother scripts.\n\nIf the optional `deep` argument is present and its value is `true`, then a\ndeep clone is created. A deep clone recursively copies a structure of\n`Datatype.SharedTable` objects, such that there is no state shared between\nthe original `Datatype.SharedTable` and the clone.\n\nThe clone of each `Datatype.SharedTable` within the graph of\n`Datatype.SharedTable` objects is atomic, but the deep clone as a whole is\nnot atomic. Thus, the clone of each `Datatype.SharedTable` within the\ngraph will contain a consistent snapshot of the state of the original\n`Datatype.SharedTable` object from which it was cloned, but the states of\ndifferent `Datatype.SharedTable` objects may be inconsistent if the graph\nis being modified concurrently from other scripts.\n\nThe `Datatype.SharedTable` object(s) being cloned may be frozen\n(read-only) or not. Regardless, the newly created clones are _not_ frozen\n(and are thus modifiable). To create frozen clones, use the\n`Datatype.SharedTable.cloneAndFreeze` function.\n\nTo illustrate the difference between a shallow clone and a deep clone,\nconsider the following samples. This first sample creates a shallow clone\nand the second creates a deep clone.\n",
+      "parameters": [
+        {
+          "name": "st",
+          "type": "SharedTable",
+          "default": null,
+          "summary": "The `Datatype.SharedTable` object to clone.\n"
+        },
+        {
+          "name": "deep",
+          "type": "boolean?",
+          "default": false,
+          "summary": "Whether to create a deep clone (`true`) or a shallow clone (`false`).\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "SharedTable",
+          "summary": ""
+        }
+      ],
+      "code_samples": [
+        "SharedTable-ShallowClone",
+        "SharedTable-DeepClone"
+      ],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

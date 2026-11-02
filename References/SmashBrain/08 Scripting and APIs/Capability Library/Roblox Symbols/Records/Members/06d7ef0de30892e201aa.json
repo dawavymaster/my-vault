@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/VideoDisplay/properties/VideoDisplay.VideoRectOffset",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VideoDisplay.yaml",
+  "source_sha256": "235aa61ab0595c445a8f0066abdcfaab9b51c975cf64bde2f23443bdc5b74ca0",
+  "member_sha256": "caf2136be2f7f070d7c322ca673168fa596075ff0716641c7e510a22ec864bf6",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "VideoDisplay.VideoRectOffset",
+      "summary": "The offset in pixels of the sub-area of a video to be displayed.\n",
+      "description": "Allows the partial display of a video in conjunction with\n`Class.VideoDisplay.VideoRectSize|VideoRectSize`. This property determines\nthe pixel offset (from the top-left) of the video area to be displayed.\n",
+      "code_samples": [],
+      "type": "Vector2",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Video",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

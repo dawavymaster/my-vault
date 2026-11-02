@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/TextChatService/events/TextChatService.SendingMessage",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextChatService.yaml",
+  "source_sha256": "303df4257784e0036ff24b2676c8f9e6e34e9084a995182c6daaa95212d50120",
+  "member_sha256": "1807a86c9664fb414a5b829dbfb4b1ff40ddf2c141530dd987637e5d27358dbe",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "TextChatService.SendingMessage",
+      "summary": "Fires when `Class.TextChannel:SendAsync()` is called by the sending\nclient.\n",
+      "description": "Fires when `Class.TextChannel:SendAsync()` is called by the sending\nclient. Use this to allow placeholder messages to be shown to the user\nwhile waiting for server response to `Class.TextChannel:SendAsync()`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "textChatMessage",
+          "type": "TextChatMessage",
+          "default": null,
+          "summary": "The `Class.TextChatMessage` from the `Class.TextChannel:SendAsync()`\ncall.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

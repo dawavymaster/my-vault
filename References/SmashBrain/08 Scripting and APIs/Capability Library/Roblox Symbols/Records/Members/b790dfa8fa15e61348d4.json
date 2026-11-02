@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/TextLabel/properties/TextLabel.TextSize",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextLabel.yaml",
+  "source_sha256": "2591bdc586ffd70b3792fa6705e26b5a64867446d9a155fed0c4b8e78d468991",
+  "member_sha256": "055fb1b51efc6a5298cfd34e4d28bbea4bfc880ac4c7de4a56c97fd32d0dc72c",
+  "source_ordinals": [
+    17
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextLabel.TextSize",
+      "summary": "Determines the line height of text in offsets.\n",
+      "description": "This property determines the height of one line of rendered text. The unit\nis in offsets, not points (which is used in most document editing\nprograms). The `Enum.Font.Legacy` font does not hold this property.\n",
+      "code_samples": [
+        "Kaboom-Text"
+      ],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Text",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiLabel"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

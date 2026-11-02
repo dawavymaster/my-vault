@@ -1,0 +1,59 @@
+{
+  "symbol_id": "classes/ReflectionService/methods/ReflectionService:GetPropertiesOfClass",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ReflectionService.yaml",
+  "source_sha256": "8aa222bb75908ff4a04077c980778b5ea7d36ceb92bf2392043465bbc0cdfb70",
+  "member_sha256": "21caffc0793b18f8bab32d9ff0a2601e5e900ec6ca38f8cf8decfeccff7ecb2a",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ReflectionService:GetPropertiesOfClass",
+      "summary": "Returns a list of properties for a given class with filters applied.\n",
+      "description": "Given a class name in the Roblox API, returns a list of\n`ReflectedProperty` dictionaries for all properties of that class that\nmatch the provided filter criteria. If no such class name exists, returns\n`nil`.\n\nIf you pass in a `ReflectionMemberFilter` dictionary, you can adjust the\nset of eligible properties and adjust the output behavior:\n\n```lua\n{\n\t-- The security context to use; can be more expansive than the current script's security\n\tSecurity: SecurityCapabilities?, -- default: SecurityCapabilities.fromCurrent()\n\t-- Whether to exclude inherited properties from superclasses\n\tExcludeInherited: boolean?, -- default: false\n\t-- Whether to exclude Studio display information about the properties\n\tExcludeDisplay: boolean?, -- default: false\n}\n```\n\nIf the class name is valid and that class has properties, you'll get a\nlist of `ReflectedProperty` dictionaries as output, each with the\nfollowing structure:\n\n```lua\n{\n\t-- The name of the property\n\tName: string,\n\t-- The superclass from which the property is inherited, or the class name if not inherited\n\tOwner: string,\n\t-- Whether the property is serialized (able to be saved to disk or sent over the network)\n\tSerialized: boolean,\n\t-- The type of the property\n\tType: ReflectionType,\n\t-- The content type of the property, if applicable\n\tContentType: Enum.AssetType?,\n\t-- Studio display information\n\tDisplay: {\n\t\t-- The category under which the property is listed in Studio\n\t\tCategory: string,\n\t\t-- A message indicating that the property is deprecated, if applicable\n\t\tDeprecationMessage: string?,\n\t}?,\n\t-- The security permissions required to access this property\n\tPermits: {\n\t\t-- The security context required to read this property\n\t\tRead: SecurityCapabilities?,\n\t\t-- The security context required to read this property while thread-safe\n\t\tReadParallel: SecurityCapabilities?,\n\t\t-- The security context required to write to this property\n\t\tWrite: SecurityCapabilities?,\n\t\t-- The security context required to write to this property while thread-safe\n\t\tWriteParallel: SecurityCapabilities?,\n\t},\n}\n```\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "className",
+          "type": "string",
+          "default": null,
+          "summary": "The name of the class for which you wish to retrieve properties.\n"
+        },
+        {
+          "name": "filter",
+          "type": "Dictionary",
+          "default": "nil",
+          "summary": "An optional filter to restrict or expand the set of properties that\nthis method can return and change the method's behavior.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "List<ReflectedProperty>",
+          "summary": "A list of `ReflectedProperty` dictionaries with reflection information\nfor each property of the class that matches the filter criteria.\n"
+        }
+      ],
+      "tags": [
+        "CustomLuaState"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

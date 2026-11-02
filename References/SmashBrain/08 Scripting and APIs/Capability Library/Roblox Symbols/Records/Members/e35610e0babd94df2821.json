@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/PluginManagerInterface/methods/PluginManagerInterface:CreatePlugin",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PluginManagerInterface.yaml",
+  "source_sha256": "b9c7adf54aa70f5d2b76532873663807813881e4d250c2aa039dd7b2fedc3dc9",
+  "member_sha256": "3d050e28295ac3de5d89ef75048111f50b3caaa3e430b2f05ef605f30c73ecc2",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "PluginManagerInterface:CreatePlugin",
+      "summary": "Deprecated. Creates and returns a new `Class.Plugin`; use `Class.Plugin`\ninstead.\n",
+      "description": "Creates and returns a new `Class.Plugin` object, attached to the current\nplace's data model. The returned plugin is associated with the plugin that\ncalled this method, so it unloads together with its creator.\n\nThis method is deprecated. The steps to create a plugin have changed, and\nnew work should use `Class.Plugin` directly rather than constructing one\nthrough `PluginManager()`. Calling this method requires plugin security.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Instance",
+          "summary": "The newly created `Class.Plugin`.\n"
+        }
+      ],
+      "tags": [
+        "Deprecated",
+        "CustomLuaState"
+      ],
+      "deprecation_message": "The steps to create a plugin have changed. To learn more, see\n`Class.Plugin`.\n",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

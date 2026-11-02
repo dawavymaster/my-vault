@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/BillboardGui/properties/BillboardGui.AlwaysOnTop",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BillboardGui.yaml",
+  "source_sha256": "290164a76e3434042cf921e23f1f54b7b0a82de4a085dee7734408e363e33d16",
+  "member_sha256": "36e9b8ea4f62807e3d35461febd4193af8ccf2185f012e56e4c4b55a616a8116",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BillboardGui.AlwaysOnTop",
+      "summary": "Determines whether the `Class.BillboardGui` will always be rendered on top\nof other 3D objects.\n",
+      "description": "This property determines whether the `Class.BillboardGui` will always\nrender on top of other 3D objects.\n\nWhen set to `false` (default), the `Class.BillboardGui` renders like other\n3D content and is occluded by other 3D objects. When set to `true`, the\n`Class.BillboardGui` always renders on top of 3D content and the\nappearance changes significantly:\n\n- Colors match how they appear inside a `Class.ScreenGui`.\n- Text may appear sharper on high DPI devices.\n- `Class.BillboardGui.LightInfluence|LightInfluence` is treated as though\n  it's `0`.\n- `Class.BillboardGui.Brightness|Brightness` has no effect.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "LayerCollector"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

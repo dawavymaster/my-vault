@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/VideoFrame/properties/VideoFrame.RollOffMaxDistance",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VideoFrame.yaml",
+  "source_sha256": "0a1984d9b1148bddea21705f52789d59eeadbc381d9bb29b2f1b4486bd751c67",
+  "member_sha256": "8b592d62d7b2335875cde873e1c74439266aac38d7a060bb4738ec33645c02e5",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "VideoFrame.RollOffMaxDistance",
+      "summary": "The maximum distance, in studs, a listener can be from the video's part\nand still hear its audio.\n",
+      "description": "The maximum distance, in studs, a client's listener can be from the\n`Class.VideoFrame`'s part and still hear its audio. Defaults to `10000`.\n\nThis property only affects playback when the `Class.VideoFrame` is 3D, as\ndescribed in the class's \"2D and 3D Sound\" section; it has no effect on a\nglobal `Class.VideoFrame`. How `RollOffMaxDistance` affects the\nattenuation of the sound depends on the\n`Class.VideoFrame.RollOffMode|RollOffMode` property.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Video",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio",
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

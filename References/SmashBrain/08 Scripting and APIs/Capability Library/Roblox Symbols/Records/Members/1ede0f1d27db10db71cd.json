@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/SceneAnalysisService/methods/SceneAnalysisService:GetAnimationMemoryAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SceneAnalysisService.yaml",
+  "source_sha256": "c2a115d111ca95f50b6541cd9f63f66ce690a8dd6c046157d14f017e97a26edb",
+  "member_sha256": "b07b59a0f2bea6d41c1161d216d6bb6fce96c87e00298fb51c54561c5ff2ba72",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "SceneAnalysisService:GetAnimationMemoryAsync",
+      "summary": "",
+      "description": "Returns loaded animation clip memory. The same asset shared by multiple\nAnimators appears only once, with all owners listed.\n\n#### Root dictionary\n\n| Key        | Type   | Description                                                      |\n| ---------- | ------ | ---------------------------------------------------------------- |\n| `Name`     | string | Always `\"AnimationMemory\"`.                                      |\n| `Size`     | number | Total loaded clip memory in bytes.                               |\n| `Children` | array  | Array of clip entries and optionally an out-of-data model group. |\n\n#### Clip entry\n\nEach child in `Children` is either a clip entry or the \"not in data model\"\ngroup (see below).\n\n| Key       | Type   | Description                                                 |\n| --------- | ------ | ----------------------------------------------------------- |\n| `Name`    | string | The asset ID (e.g. `\"rbxassetid://111\"`).                   |\n| `Size`    | number | Clip memory in bytes.                                       |\n| `AssetId` | string | The asset ID string (same value as `Name`).                 |\n| `Owners`  | array  | Array of owner entries for all Animators playing this clip. |\n\n#### Owner entry\n\n| Key         | Type   | Description                                                                  |\n| ----------- | ------ | ---------------------------------------------------------------------------- |\n| `Name`      | string | Full path to the owning Animator (e.g. `\"Workspace.NPC.Humanoid.Animator\"`). |\n| `ClassName` | string | Class name of the owner (e.g. `\"Animator\"`).                                 |\n\n#### \"Not in data model\" group\n\nClips from Animators held only by Lua (not parented in the data model) are\ncollected into a single group entry.\n\n| Key        | Type   | Description                                   |\n| ---------- | ------ | --------------------------------------------- |\n| `Name`     | string | Always `\"Not In DataModel\"`.                  |\n| `Size`     | number | Sum of clip bytes in this group.              |\n| `Children` | array  | Array of clip entries (same schema as above). |\n\n#### Example\n\n```lua\n{\n  Name = \"AnimationMemory\",\n  Size = 1048576,\n  Children = {\n    { Name = \"rbxassetid://111\", Size = 32768, AssetId = \"rbxassetid://111\",\n      Owners = {\n        { Name = \"Workspace.Player.Humanoid.Animator\", ClassName = \"Animator\" },\n    }},\n    { Name = \"rbxassetid://444\", Size = 65536, AssetId = \"rbxassetid://444\",\n      Owners = {\n        { Name = \"Workspace.NPC1.Humanoid.Animator\", ClassName = \"Animator\" },\n        { Name = \"Workspace.NPC2.Humanoid.Animator\", ClassName = \"Animator\" },\n    }},\n    { Name = \"Not In DataModel\", Size = 32768, Children = {\n        { Name = \"rbxassetid://555\", Size = 32768, AssetId = \"rbxassetid://555\",\n          Owners = {\n            { Name = \"Animator\", ClassName = \"Animator\" },\n        }},\n    }},\n  }\n}\n```\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "AnimationMemoryResult",
+          "summary": "A dictionary tree of loaded animation clip memory, deduplicated by\nclip.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

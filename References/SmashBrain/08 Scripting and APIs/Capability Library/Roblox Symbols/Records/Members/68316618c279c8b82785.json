@@ -1,0 +1,55 @@
+{
+  "symbol_id": "datatypes/SharedTable/functions/SharedTable.update",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/SharedTable.yaml",
+  "source_sha256": "6de6e4f90042d635f1a180f1560ccb7193c41cdde06cdde3aedc27516ef1c433",
+  "member_sha256": "ea7c603b255bb25027ffd745826df349b0675027c2e5aee3341cc22187ff87f0",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "SharedTable.update",
+      "summary": "Updates the value with the provided key via the provided update function.\n",
+      "description": "Atomically updates the value of an element.\n\nWhen a `Datatype.SharedTable` is accessed concurrently from scripts\nrunning in different execution contexts, it is possible for their accesses\nto interleave unpredictably. Because of this, code like the following is\ngenerally incorrect, because the value may have changed between the read\non the first line and the update on the second line:\n\n```lua\nlocal st = SharedTable.new({ x = \"a\" })\nlocal oldValue = st[\"x\"]\nst[\"x\"] = oldValue .. \",x\"\nprint(st[\"x\"]) --> a,x\n```\n\nThe update function makes it possible to perform an atomic update to an\nelement. It takes a function that it will call with the current value of\nthe element. The function can then compute and return the new value. Note\nthat the function may be called multiple times if the\n`Datatype.SharedTable` is being concurrently modified from other scripts.\n\nIf the `Datatype.SharedTable` is frozen, the operation fails and an error\nwill be raised.\n",
+      "parameters": [
+        {
+          "name": "st",
+          "type": "SharedTable",
+          "default": null,
+          "summary": "The `Datatype.SharedTable` object to be updated.\n"
+        },
+        {
+          "name": "key",
+          "type": "string | number",
+          "default": null,
+          "summary": "The key of the element in the `Datatype.SharedTable` object to be\nupdated.\n"
+        },
+        {
+          "name": "f",
+          "type": "function",
+          "default": null,
+          "summary": "The function that will be called to compute the new value for the\nelement.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "code_samples": [
+        "SharedTable-Update"
+      ],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

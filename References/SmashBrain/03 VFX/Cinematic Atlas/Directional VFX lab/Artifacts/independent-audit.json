@@ -1,0 +1,257 @@
+{
+  "utc": "2026-10-16T09:02:36.056811+00:00",
+  "tests": [
+    {
+      "name": "aligned original atlas",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "name": "aligned wrong frame order rejected",
+      "passed": true,
+      "errors": [
+        "frame 2 order/payload",
+        "frame 6 order/payload"
+      ]
+    },
+    {
+      "name": "aligned gutter contamination rejected",
+      "passed": true,
+      "errors": [
+        "frame 0 gutter alpha"
+      ]
+    },
+    {
+      "name": "aligned truncated atlas rejected",
+      "passed": true,
+      "errors": [
+        "atlas dimensions/channels"
+      ]
+    },
+    {
+      "name": "delayed original atlas",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "name": "delayed wrong frame order rejected",
+      "passed": true,
+      "errors": [
+        "frame 2 order/payload",
+        "frame 6 order/payload"
+      ]
+    },
+    {
+      "name": "delayed gutter contamination rejected",
+      "passed": true,
+      "errors": [
+        "frame 0 gutter alpha"
+      ]
+    },
+    {
+      "name": "delayed truncated atlas rejected",
+      "passed": true,
+      "errors": [
+        "atlas dimensions/channels"
+      ]
+    }
+  ],
+  "passed": 8,
+  "total": 8,
+  "freshProcessFrames": [
+    {
+      "variant": "aligned",
+      "frame": 0,
+      "identicalDecodedRgba": true,
+      "sourceFileUnchanged": true
+    },
+    {
+      "variant": "aligned",
+      "frame": 1,
+      "identicalDecodedRgba": true,
+      "sourceFileUnchanged": true
+    },
+    {
+      "variant": "aligned",
+      "frame": 2,
+      "identicalDecodedRgba": true,
+      "sourceFileUnchanged": true
+    },
+    {
+      "variant": "aligned",
+      "frame": 3,
+      "identicalDecodedRgba": true,
+      "sourceFileUnchanged": true
+    },
+    {
+      "variant": "aligned",
+      "frame": 4,
+      "identicalDecodedRgba": true,
+      "sourceFileUnchanged": true
+    },
+    {
+      "variant": "aligned",
+      "frame": 5,
+      "identicalDecodedRgba": true,
+      "sourceFileUnchanged": true
+    },
+    {
+      "variant": "aligned",
+      "frame": 6,
+      "identicalDecodedRgba": true,
+      "sourceFileUnchanged": true
+    },
+    {
+      "variant": "aligned",
+      "frame": 7,
+      "identicalDecodedRgba": true,
+      "sourceFileUnchanged": true
+    },
+    {
+      "variant": "aligned",
+      "frame": 8,
+      "identicalDecodedRgba": true,
+      "sourceFileUnchanged": true
+    },
+    {
+      "variant": "aligned",
+      "frame": 9,
+      "identicalDecodedRgba": true,
+      "sourceFileUnchanged": true
+    },
+    {
+      "variant": "aligned",
+      "frame": 10,
+      "identicalDecodedRgba": true,
+      "sourceFileUnchanged": true
+    },
+    {
+      "variant": "aligned",
+      "frame": 11,
+      "identicalDecodedRgba": true,
+      "sourceFileUnchanged": true
+    },
+    {
+      "variant": "aligned",
+      "frame": 12,
+      "identicalDecodedRgba": true,
+      "sourceFileUnchanged": true
+    },
+    {
+      "variant": "aligned",
+      "frame": 13,
+      "identicalDecodedRgba": true,
+      "sourceFileUnchanged": true
+    },
+    {
+      "variant": "aligned",
+      "frame": 14,
+      "identicalDecodedRgba": true,
+      "sourceFileUnchanged": true
+    },
+    {
+      "variant": "aligned",
+      "frame": 15,
+      "identicalDecodedRgba": true,
+      "sourceFileUnchanged": true
+    },
+    {
+      "variant": "delayed",
+      "frame": 0,
+      "identicalDecodedRgba": true,
+      "sourceFileUnchanged": true
+    },
+    {
+      "variant": "delayed",
+      "frame": 1,
+      "identicalDecodedRgba": true,
+      "sourceFileUnchanged": true
+    },
+    {
+      "variant": "delayed",
+      "frame": 2,
+      "identicalDecodedRgba": true,
+      "sourceFileUnchanged": true
+    },
+    {
+      "variant": "delayed",
+      "frame": 3,
+      "identicalDecodedRgba": true,
+      "sourceFileUnchanged": true
+    },
+    {
+      "variant": "delayed",
+      "frame": 4,
+      "identicalDecodedRgba": true,
+      "sourceFileUnchanged": true
+    },
+    {
+      "variant": "delayed",
+      "frame": 5,
+      "identicalDecodedRgba": true,
+      "sourceFileUnchanged": true
+    },
+    {
+      "variant": "delayed",
+      "frame": 6,
+      "identicalDecodedRgba": true,
+      "sourceFileUnchanged": true
+    },
+    {
+      "variant": "delayed",
+      "frame": 7,
+      "identicalDecodedRgba": true,
+      "sourceFileUnchanged": true
+    },
+    {
+      "variant": "delayed",
+      "frame": 8,
+      "identicalDecodedRgba": true,
+      "sourceFileUnchanged": true
+    },
+    {
+      "variant": "delayed",
+      "frame": 9,
+      "identicalDecodedRgba": true,
+      "sourceFileUnchanged": true
+    },
+    {
+      "variant": "delayed",
+      "frame": 10,
+      "identicalDecodedRgba": true,
+      "sourceFileUnchanged": true
+    },
+    {
+      "variant": "delayed",
+      "frame": 11,
+      "identicalDecodedRgba": true,
+      "sourceFileUnchanged": true
+    },
+    {
+      "variant": "delayed",
+      "frame": 12,
+      "identicalDecodedRgba": true,
+      "sourceFileUnchanged": true
+    },
+    {
+      "variant": "delayed",
+      "frame": 13,
+      "identicalDecodedRgba": true,
+      "sourceFileUnchanged": true
+    },
+    {
+      "variant": "delayed",
+      "frame": 14,
+      "identicalDecodedRgba": true,
+      "sourceFileUnchanged": true
+    },
+    {
+      "variant": "delayed",
+      "frame": 15,
+      "identicalDecodedRgba": true,
+      "sourceFileUnchanged": true
+    }
+  ],
+  "allFreshProcessFramesMatch": true,
+  "scope": "Same installed machine, independent saved-image layout checks and fresh Python process. No GPU mip, Roblox playback, contact physics or runtime sync test."
+}

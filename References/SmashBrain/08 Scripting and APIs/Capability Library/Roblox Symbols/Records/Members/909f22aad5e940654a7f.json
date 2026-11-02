@@ -1,0 +1,58 @@
+{
+  "symbol_id": "classes/CommerceService/methods/CommerceService:PromptRealWorldCommerceBrowser",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/CommerceService.yaml",
+  "source_sha256": "fb8a4b8ef0ba6be17a21876bd6a88fbd2b4d0aa4f6869a44e5e7232d474956a3",
+  "member_sha256": "0f8eaf39a13d79a20a04590dc28ddeeb0bc9282b2d74678bae68fb96bd835d1e",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "CommerceService:PromptRealWorldCommerceBrowser",
+      "summary": "Legacy endpoint that opens an in-experience browser to a real-world\ncommerce URL for the specified player; superseded by\n`Class.CommerceService:PromptCommerceProductPurchase()`.\n",
+      "description": "This is a legacy endpoint that is not meant for use. To open the webview\nto the purchasing flow for real world commerce, see\n`Class.CommerceService:PromptCommerceProductPurchase`. For more\ninformation, see\n[Commerce products](../../../production/monetization/commerce-products.md)\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "player",
+          "type": "Player",
+          "default": null,
+          "summary": "The `Class.Player` for whom the browser opens. When called from a\nclient script, this must be the local player.\n"
+        },
+        {
+          "name": "url",
+          "type": "string",
+          "default": null,
+          "summary": "The real-world commerce URL to open. The URL must be on the commerce\nallowlist, or the request is ignored.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Monetization"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

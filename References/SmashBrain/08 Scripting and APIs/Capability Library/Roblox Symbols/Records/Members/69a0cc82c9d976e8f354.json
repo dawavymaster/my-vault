@@ -1,0 +1,69 @@
+{
+  "symbol_id": "classes/TeleportService/events/TeleportService.TeleportInitFailed",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TeleportService.yaml",
+  "source_sha256": "fdacac99effcc96d2b524aa9a7773827b4bdc64caa3255dcfd380d004f44eb97",
+  "member_sha256": "a735f451bec676e004318bd9a1f5c8317fe9f7e1110a6b2da86a0b007cc0d33b",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "TeleportService.TeleportInitFailed",
+      "summary": "Fires when a teleport fails to start, leaving the player in their current\nserver.\n",
+      "description": "This event fires on both the client and the server when a request to\nteleport from a function such as `Class.TeleportService:TeleportAsync()`\nfails and the player does not leave the current server. It provides a\nreason for the failure, as well as all of the information necessary to\nretry the teleport. If a group teleport fails, the event will fire once\nper player.\n\n#### TeleportOptions\n\nThe `Class.TeleportOptions` object provided by this event is not identical\nto the one passed to the original `Class.TeleportService:TeleportAsync()`\ncall. It is a new object populated with the necessary parameters to retry\nthe teleport and send the player to the exact same destination. This is\nespecially important for facilitating group teleports when they fail.\n\n<table>\n    <thead>\n        <tr>\n            <th>Original Teleport Type</th>\n\t          <th>Teleport Data</th>\n\t          <th>ReservedServerAccessCode</th>\n\t          <th>ServerInstanceId</th>\n\t          <th>ShouldReserveServer</th>\n        </tr>\n    </thead>\n    <tbody>\n        <tr>\n            <td>Individual player to place</td>\n            <td>Original value</td>\n            <td>None</td>\n            <td>None</td>\n            <td>false</td>\n        </tr>\n        <tr>\n            <td>Player(s) to reserved server</td>\n            <td>Original value</td>\n            <td>Original value, or the code generated if ShouldReserveServer was originally true</td>\n            <td>None</td>\n            <td>false</td>\n        </tr>\n        <tr>\n            <td>Player(s) to specific server</td>\n            <td>Original value</td>\n            <td>None</td>\n            <td>Original value</td>\n            <td>false</td>\n        </tr>\n        <tr>\n            <td>Players to place</td>\n            <td>Original value</td>\n            <td>None</td>\n            <td>Same destination ID as the other players in the original teleport</td>\n            <td>false</td>\n        </tr>\n    </tbody>\n</table>\n\nFor more information on how to teleport players between servers, see\n[Teleport between places](../../../projects/teleport.md).\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "player",
+          "type": "Instance",
+          "default": null,
+          "summary": "The `Class.Player` instance that failed to teleport.\n"
+        },
+        {
+          "name": "teleportResult",
+          "type": "TeleportResult",
+          "default": null,
+          "summary": "The reason for the teleport failure.\n"
+        },
+        {
+          "name": "errorMessage",
+          "type": "string",
+          "default": null,
+          "summary": "The message provided to the player explaining the teleport failure.\n"
+        },
+        {
+          "name": "placeId",
+          "type": "int64",
+          "default": null,
+          "summary": "The original target place ID of the teleport.\n"
+        },
+        {
+          "name": "teleportOptions",
+          "type": "Instance",
+          "default": null,
+          "summary": "A `Class.TeleportOptions` object that can be passed back to\n`Class.TeleportService:TeleportAsync()` to retry the failed teleport.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Teleport"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

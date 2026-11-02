@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/Players/methods/Players:GetUserIdFromNameAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Players.yaml",
+  "source_sha256": "c7a3719b9687885cd322b592f941378d666b7dac7e6ffa475567b60820526362",
+  "member_sha256": "438cb72be2efc2d304205fef98ab508f5ec987e034b972fc2bfd86b7f24f3b46",
+  "source_ordinals": [
+    20
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Players:GetUserIdFromNameAsync",
+      "summary": "Sends a query to the Roblox website for the `Class.Player.UserId|userId`\nof an account with a given username.\n",
+      "description": "This function will send a query to the Roblox website asking what the\n`Class.Player.UserId` is of the account with the given `Class.Player`\nname.\n\nThis method errors if no account exists with the given username. If you\naren't certain such an account exists, it's recommended to wrap calls to\nthis function with `Global.LuaGlobals.pcall()`. In addition, you can\nmanually cache results to quickly make future calls with the same\nusername. See the code samples to learn more.\n",
+      "code_samples": [
+        "UserId-From-Name",
+        "UserId-From-Name-Cache"
+      ],
+      "parameters": [
+        {
+          "name": "userName",
+          "type": "string",
+          "default": null,
+          "summary": "The username of the player being specified.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "int64",
+          "summary": "The `Class.Player.UserId` of a user whose name is specified.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

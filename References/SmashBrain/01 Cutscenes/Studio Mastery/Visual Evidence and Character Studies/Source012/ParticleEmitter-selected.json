@@ -1,0 +1,117 @@
+{
+  "url": "https://raw.githubusercontent.com/Roblox/creator-docs/4e795e65a41fd48624fd85442292a81baa6bb3f5/content/en-us/reference/engine/classes/ParticleEmitter.yaml",
+  "commit": "4e795e65a41fd48624fd85442292a81baa6bb3f5",
+  "source_sha256": "d4c41ec398774118b8cf309ada64f4bf3b86525b03ec67edc577d205439ffefc",
+  "selected_sections": [
+    {
+      "name": "ParticleEmitter.Enabled",
+      "summary": "Determines if particles emit from the emitter.\n",
+      "description": "The **Enabled** property determines if particles emit from the emitter.\nSetting this to `false` stops further particles from spawning, but any\nexisting particles remain active until they expire. This property is\nuseful when you have a pre-made particle effect that you want to remain\ndisabled until you need it to emit particles.\n\nIf you want to clear all particles from a disabled emitter, call\n`Class.ParticleEmitter:Clear()|Clear()`. Then, if desired, call\n`Class.ParticleEmitter:Emit()|Emit()` on the emitter to emit and render\nparticles.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Emission",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    },
+    {
+      "name": "ParticleEmitter.LockedToPart",
+      "summary": "Determines whether the particles rigidly move with the part they're being\nemitted from.\n",
+      "description": "The **LockedToPart** property determines if particles \"stick\" to the\nemission source (the `Class.Attachment` or `Class.BasePart` to which the\n`Class.ParticleEmitter` is parented). If `true`, active particles will\nmove in lock step if the parent object moves.\n\nAlternatively, consider using the\n`Class.ParticleEmitter.VelocityInheritance|VelocityInheritance` property\nwith a value of 1 which may be more appropriate for some effects.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Particles",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    },
+    {
+      "name": "ParticleEmitter.TimeScale",
+      "summary": "Value between 0 and 1 that controls the speed of the particle effect.\n",
+      "description": "A value between 0 and 1 that controls the speed of the particle effect. At\n1, it runs at normal speed; at 0.5 it runs at half speed; at 0 it freezes\nin time.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Particles",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    },
+    {
+      "name": "ParticleEmitter.VelocityInheritance",
+      "summary": "Determines how much of the parent's velocity is inherited by particles\nwhen emitted.\n",
+      "description": "The **VelocityInheritance** property determines how much of the parent\npart's `Class.BasePart.Velocity|Velocity` is inherited by particles when\nthey are emitted. A value of 0 means that no velocity is inherited, while\na value of 1 means the particle will have the exact same speed as the\nparent `Class.BasePart`.\n\nWhen used in conjunction with `Class.ParticleEmitter.Drag|Drag`, a\nparticle emitter can appear to \"shed\" particles from a moving part.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Particles",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    },
+    {
+      "name": "ParticleEmitter:Clear",
+      "summary": "Clears all particles that have been emitted.\n",
+      "description": "The **Clear** method instantly clears all existing particles that have\nbeen emitted by the `Class.ParticleEmitter` through its natural emission\n(non-zero `Class.ParticleEmitter.Rate|Rate` on an\n`Class.ParticleEmitter.Enabled|Enabled` emitter) or via\n`Class.ParticleEmitter:Emit()|Emit()`.\n",
+      "code_samples": [
+        "ParticleEmitter-Burst"
+      ],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ]
+}

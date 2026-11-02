@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/Workspace/properties/Workspace.EnableSLIMAvatars",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Workspace.yaml",
+  "source_sha256": "2b92adb3943e0ed523ad8df7289e83753da8421e71f469279cb8d0162197fc80",
+  "member_sha256": "d96993d50ff0a83e3452381e3d401ae9213c456632100e0f9d5059625fa5af36",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Workspace.EnableSLIMAvatars",
+      "summary": "Controls whether SLIM rendering is used for avatars in the experience.\n",
+      "description": "This `Enum.RolloutState` property controls whether a\n`Enum.ModelLevelOfDetail|SLIM` model is generated for avatar characters in\nthe experience. When enabled and instance streaming is active, avatars\nrender using SLIM in the same way that setting `Class.Model.LevelOfDetail`\nto `Enum.ModelLevelOfDetail|SLIM` works for other models.\n\nWhen set to `Enum.RolloutState|Enabled`, avatars use SLIM rendering. When\nset to `Enum.RolloutState|Disabled`, avatars use the traditional rendering\napproach. `Enum.RolloutState|Default` follows the current engine-wide\nrollout state.\n\nThis property cannot be set through developer-facing Luau and must be set\nin Studio through the Properties window, Command Bar, or a plugin.\n",
+      "code_samples": [],
+      "type": "RolloutState",
+      "tags": [
+        "NotScriptable"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Streaming",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "WorldRoot"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

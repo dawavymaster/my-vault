@@ -1,0 +1,63 @@
+{
+  "symbol_id": "classes/TestService/methods/TestService:Checkpoint",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TestService.yaml",
+  "source_sha256": "2c0e6dcc6c1da1262b07daa93f24a7a1fd7480feda91c472d2f2ec627a01151d",
+  "member_sha256": "3144d22af036c353fe9d5e2e1f2b158e96a52c1cac37fe42eb83a29fd886b8ca",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "TestService:Checkpoint",
+      "summary": "Prints `Test checkpoint:` followed by a string to the output in blue text.\n",
+      "description": "Prints `Test checkpoint:` followed by `text` to the output in blue text.\n",
+      "code_samples": [
+        "TestService-Checkpoint1"
+      ],
+      "parameters": [
+        {
+          "name": "text",
+          "type": "string",
+          "default": null,
+          "summary": "The message to print alongside the checkpoint label.\n"
+        },
+        {
+          "name": "source",
+          "type": "Instance",
+          "default": "nil",
+          "summary": "The script instance that invoked the checkpoint, used for output\nattribution. Defaults to `nil`.\n"
+        },
+        {
+          "name": "line",
+          "type": "int",
+          "default": 0,
+          "summary": "The line number in the source script where the checkpoint was called.\nDefaults to `0`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

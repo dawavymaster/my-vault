@@ -1,0 +1,41 @@
+{
+  "symbol_id": "datatypes/UDim2/constructors/UDim2.fromOffset",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/UDim2.yaml",
+  "source_sha256": "9ff6b95106a281360b35b1ac2092eabb6a19498c6ae2c759df175c726eac3273",
+  "member_sha256": "d6b22e7ac899c3465988bf64801c594b6234ced720eb47c88a6fa66650e8a674",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "constructors",
+  "source_members": [
+    {
+      "name": "UDim2.fromOffset",
+      "summary": "Returns a new `Datatype.UDim2` with the given offset components and no\nscaling.\n",
+      "description": "Returns a new `Datatype.UDim2` with the given offset coordinates and no\nscaling. Equivalent to:\n\n```lua\nlocal xOffset, yOffset = 100, 50\nprint(UDim2.fromOffset(xOffset, yOffset) == UDim2.new(0, xOffset, 0, yOffset)) --> true\n```\n",
+      "parameters": [
+        {
+          "name": "xOffset",
+          "type": "number",
+          "default": 0,
+          "summary": "The absolute logical pixel offset for the horizontal (**X**) axis.\n"
+        },
+        {
+          "name": "yOffset",
+          "type": "number",
+          "default": 0,
+          "summary": "The absolute logical pixel offset for the vertical (**Y**) axis.\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

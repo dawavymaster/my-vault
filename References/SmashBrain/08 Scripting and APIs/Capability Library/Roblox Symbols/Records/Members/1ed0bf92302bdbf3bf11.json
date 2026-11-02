@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/BasePart/properties/BasePart.ResizeableFaces",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BasePart.yaml",
+  "source_sha256": "f5d0f480c5d10d86fd1a197ce1594cc54e5f6308679975e1a28235704c4f4e1e",
+  "member_sha256": "a8bbe96f4e10217f8b46c3dad1f3a954843e75abe2f30cbdb8aa3add17759b51",
+  "source_ordinals": [
+    52
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BasePart.ResizeableFaces",
+      "summary": "Describes the faces on which a part may be resized.\n",
+      "description": "The `ResizeableFaces` property uses a `Datatype.Faces` object to describe\nthe different faces on which a part may be resized. For most\nimplementations of `Class.BasePart`, such as `Class.Part` and\n`Class.WedgePart`, this property includes all faces. However,\n`Class.TrussPart` will set its `ResizeableFaces` set to only two faces\nsince those kinds of parts must have two `Class.BasePart.Size|Size`\ndimensions of length `2`.\n\nThis property is most commonly used with tools for building and\nmanipulating parts and has little use outside of that context. The\n`Class.Handles` class, which has the `Class.Handles.Faces` property, can\nbe used in conjunction with this property to display only the handles on\nfaces that can be resized on a part.\n",
+      "code_samples": [
+        "Resize-Handles"
+      ],
+      "type": "Faces",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

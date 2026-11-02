@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Lighting/properties/Lighting.GeographicLatitude",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Lighting.yaml",
+  "source_sha256": "cfb69e7518308d9da487d301f44decff24024501a16e5517006248df6a6a3378",
+  "member_sha256": "7cf0653b3265e0d732161a07697460b13d337f6c8881530f1a38a85f85e77806",
+  "source_ordinals": [
+    12
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Lighting.GeographicLatitude",
+      "summary": "The geographic latitude, in degrees, of the scene, influencing the result\nof `Lighting` time on the position of the sun and moon.\n",
+      "description": "The geographic latitude, in degrees, of the scene, influencing the result\nof `Lighting` time on the position of the sun and moon. When calculating\nthe position of the sun, the earth's tilt is also taken into account.\n\nChanging `GeographicLatitude` will alter the position of the sun at every\n`Class.Lighting.TimeOfDay|TimeOfDay`. If you're looking to obtain the sun\nor moon's position, use\n`Class.Lighting:GetSunDirection()|GetSunDirection()` or\n`Class.Lighting:GetMoonDirection()|GetMoonDirection()`.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Environment"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

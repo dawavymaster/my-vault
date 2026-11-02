@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/BaseScript/properties/BaseScript.Enabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BaseScript.yaml",
+  "source_sha256": "a719d42e0a848de8a7766aef52d1de3e1929abe10c96e87b822c06915e7af59a",
+  "member_sha256": "bedb72e6e2736014ad85464c8e9531b49549e6bd453d126f3e62afa3adc7059f",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BaseScript.Enabled",
+      "summary": "Determines whether a `Class.BaseScript` runs or not.\n",
+      "description": "Determines whether a `Class.BaseScript` runs or not. We recommend this\nproperty over the similar but opposite\n`Class.BaseScript.Disabled|Disabled`.\n\nSetting this property to false while the script is running drops its\nreferences to the script's thread; a thread that is yielded (or that\nyields later) is never resumed and becomes eligible for garbage\ncollection. A thread that is actively executing continues to run until it\nnext yields or returns.\n\nIf this property is changed from false to true, a fresh run of the script\nis started. This means that `Class.BaseScript.Enabled|Enabled` can be\ntoggled to restart a script.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "LuaSourceContainer"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

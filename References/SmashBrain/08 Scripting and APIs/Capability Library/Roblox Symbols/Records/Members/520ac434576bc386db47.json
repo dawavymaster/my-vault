@@ -1,0 +1,65 @@
+{
+  "symbol_id": "classes/DataStoreService/methods/DataStoreService:GetDataStore",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DataStoreService.yaml",
+  "source_sha256": "0768b85f9ed8a2f627eab6a0415207795b47b263784730aefb311f2e312ecadb",
+  "member_sha256": "fe86543d11ba603fa77acc603fd1125ab915d1d56774b324413a119228ea11e9",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "DataStoreService:GetDataStore",
+      "summary": "Creates a `Class.DataStore` instance with the provided name and scope.\n",
+      "description": "This function creates a `Class.DataStore` instance with the provided name\nand scope. Subsequent calls to this method with the same name/scope will\nreturn the same object.\n\nUsing the `scope` parameter will restrict operations to that scope by\nautomatically prepending the scope to keys in all operations done on the\ndata store. This function also accepts an optional\n`Class.DataStoreOptions` instance which includes options for enabling\n`Class.DataStoreOptions.AllScopes|AllScopes`. See\n[Versioning, listing, and caching](../../../cloud-services/data-stores/versioning-listing-and-caching.md#scopes)\nfor details on scope.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "name",
+          "type": "string",
+          "default": null,
+          "summary": "Name of the data store.\n"
+        },
+        {
+          "name": "scope",
+          "type": "string",
+          "default": "global",
+          "summary": "**(Optional)** A string specifying the scope.\n"
+        },
+        {
+          "name": "options",
+          "type": "Instance",
+          "default": "nil",
+          "summary": "**(Optional)** A `Class.DataStoreOptions` instance to enable\nexperimental features and v2 API features.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "DataStore",
+          "summary": "A `Class.DataStore` instance with provided name and optional scope.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DataStore"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Workspace/properties/Workspace.UseNewLuauTypeSolver",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Workspace.yaml",
+  "source_sha256": "2b92adb3943e0ed523ad8df7289e83753da8421e71f469279cb8d0162197fc80",
+  "member_sha256": "093bcc0a3c30e979512169d005a08a03f9e587569ae0dd41e276b4745dea7000",
+  "source_ordinals": [
+    51
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Workspace.UseNewLuauTypeSolver",
+      "summary": "Controls whether the new Luau type solver is used for type inference.\n",
+      "description": "This `Enum.RolloutState` property controls whether the new Luau type\nsolver is used for type inference and type checking in scripts. The new\ntype solver provides improved accuracy and performance for type analysis.\nNote that `Class.Workspace.LuauTypeCheckMode` controls the mode (strict,\nnonstrict, etc.) while this property controls which solver implementation\nis active. `Enum.RolloutState|Default` follows the current engine-wide\nrollout state.\n",
+      "code_samples": [],
+      "type": "RolloutState",
+      "tags": [
+        "NotScriptable"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Scripting",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "WorldRoot"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,49 @@
+{
+  "symbol_id": "datatypes/Color3/functions/Color3.toHSV",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/Color3.yaml",
+  "source_sha256": "25c8e2c640732091ae21dc7aaec46c2e15a1b8b351c0d92eeb0c8b21ed4b1291",
+  "member_sha256": "e52514b45f719ba7c1258cbe583a5b68e6957f170eb2371abf8387b66713025d",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "Color3.toHSV",
+      "summary": "Returns the hue, saturation, and value of a `Datatype.Color3`.\n",
+      "description": "Returns the hue, saturation, and value of a `Datatype.Color3`. This\nfunction is the inverse operation of the `Datatype.Color3.fromHSV()`\nconstructor.\n",
+      "parameters": [
+        {
+          "name": "color",
+          "type": "Color3",
+          "default": null,
+          "summary": "The Color3 to convert to HSV.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "number",
+          "summary": ""
+        },
+        {
+          "type": "number",
+          "summary": ""
+        },
+        {
+          "type": "number",
+          "summary": ""
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": "This function is functionally equivalent to `Datatype.Color3:ToHSV()`.\n"
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

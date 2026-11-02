@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/ContextActionService/methods/ContextActionService:GetCurrentLocalToolIcon",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ContextActionService.yaml",
+  "source_sha256": "38278733faeb7c90400e8832a3c9533fc150b7c6d886de1ae35d80b8efe1f215",
+  "member_sha256": "b79c313ef42f6abe28b1c5cf88c087c5dfd9ed4ee54316acb41e0bc7b8af900a",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ContextActionService:GetCurrentLocalToolIcon",
+      "summary": "Return the `Class.BackpackItem.TextureId` of a `Class.Tool` currently\n`Class.Tool.Equipped|equipped` by the `Class.Player`.\n",
+      "description": "GetCurrentLocalToolIcon will return the `Class.BackpackItem.TextureId` of\na `Class.Tool` currently `Class.Tool.Equipped|equipped` by the\n`Class.Player`, or `nil` if there is no such Tool or if the player lacks a\n`Class.Player.Character|Character`.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "string",
+          "summary": "A content string from the Tool's TextureId, or `nil` if one could not\nbe found.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

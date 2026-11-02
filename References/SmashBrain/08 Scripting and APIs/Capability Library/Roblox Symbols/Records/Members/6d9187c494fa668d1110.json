@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/StudioDeviceSimulatorService/methods/StudioDeviceSimulatorService:SetDeviceAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/StudioDeviceSimulatorService.yaml",
+  "source_sha256": "929498b441e6b3ee3d51b1a41021f9cf7750c619b8b945e4061a3c74eb550f29",
+  "member_sha256": "1d010a95e48091f3653abcbb533572a215953c4c7852896bc9680b8c7152b152",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "StudioDeviceSimulatorService:SetDeviceAsync",
+      "summary": "Activates the specified device or stops simulation if `\"default\"` is\npassed.\n",
+      "description": "Activates the specified device. Passing `\"default\"` stops simulation and\nis equivalent to calling `StopSimulationAsync`.\n\nErrors in PlayServer mode. Errors if the device ID does not exist.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "deviceId",
+          "type": "string",
+          "default": null,
+          "summary": "The unique identifier of the device to activate, or `\"default\"` to\nstop simulation.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

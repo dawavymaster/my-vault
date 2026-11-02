@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/PluginMenu/properties/PluginMenu.Visible",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PluginMenu.yaml",
+  "source_sha256": "8242c8bdeccda0fac194c6ba18ecc192a73b93a25c525f5b7d71f18a24d4eb0c",
+  "member_sha256": "c40423ffd338d25f4ec8d24e0f65c14bfae7b3854cd5f39eb45124e1b2ed82a6",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "PluginMenu.Visible",
+      "summary": "Determines whether the menu is shown when it is used as a submenu.\n",
+      "description": "This property determines whether a `Class.PluginMenu` is shown when it is\ndisplayed as a submenu of another menu, that is, when it has been added to\na parent menu through `Class.PluginMenu:AddMenu()`. It defaults to `true`;\nsetting it to `false` hides the submenu's entry in its parent menu.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "RobloxScriptSecurity",
+        "write": "RobloxScriptSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

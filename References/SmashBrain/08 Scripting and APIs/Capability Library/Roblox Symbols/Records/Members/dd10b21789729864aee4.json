@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/AlignPosition/properties/AlignPosition.ReactionForceEnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AlignPosition.yaml",
+  "source_sha256": "383d1b2073cb2b6d13cdc3678c33077c0c0f4335aa86e8b8c4818b7dd3242770",
+  "member_sha256": "9a81d3ba3ffe2dfda7d4b713bed4729018470ad84338d4e47f215aae66f79a3f",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AlignPosition.ReactionForceEnabled",
+      "summary": "Whether the constraint applies force only to\n`Class.Constraint.Attachment0|Attachment0`, or to both attachments in\nequal and opposite directions.\n",
+      "description": "If `false` (default), the constraint only applies force to\n`Class.Constraint.Attachment0|Attachment0` while\n`Class.Constraint.Attachment1|Attachment1` remains unaffected. If `true`,\nthe constraint applies force to both attachments in **equal and opposite\ndirections**.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "AlignPosition",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

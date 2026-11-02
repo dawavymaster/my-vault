@@ -1,0 +1,35 @@
+{
+  "symbol_id": "datatypes/Vector3/constructors/Vector3.FromNormalId",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/Vector3.yaml",
+  "source_sha256": "99ed47e83a497cf71f7d4cd1fdb9149a276ea292d69b649959c0bdee34737971",
+  "member_sha256": "5d7abb75c0942d85ad11326a3d5e3dbd2c8ab625dd4588ae5eb00a979d72ec47",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "constructors",
+  "source_members": [
+    {
+      "name": "Vector3.FromNormalId",
+      "summary": "Returns a new `Datatype.Vector3` in the given direction.\n",
+      "description": "Returns a unit `Datatype.Vector3` pointing in the direction of the given\n`Enum.NormalId`. For example, `Enum.NormalId.Top` returns `(0, 1, 0)` and\n`Enum.NormalId.Front` returns `(0, 0, -1)`.\n\n```lua\nprint(Vector3.FromNormalId(Enum.NormalId.Right)) --> 1, 0, 0\nprint(Vector3.FromNormalId(Enum.NormalId.Left))  --> -1, 0, 0\n```\n",
+      "parameters": [
+        {
+          "name": "normal",
+          "type": "NormalId",
+          "default": null,
+          "summary": "The `Enum.NormalId` specifying the face direction to convert into a\nunit vector.\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

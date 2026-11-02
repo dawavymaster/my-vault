@@ -1,0 +1,52 @@
+{
+  "symbol_id": "classes/InputAction/methods/InputAction:Fire",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/InputAction.yaml",
+  "source_sha256": "e1a702e50dc89a197e2ac3758ee9907362bbf6f771422c1fa7abb7ffd9590e09",
+  "member_sha256": "e60582d5907ce81c9de2cb0e3e90959209fad2a2484570c326d2a28d02c86ca3",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "InputAction:Fire",
+      "summary": "Updates the `InputAction` to the given state and fires the appropriate\nsignals.\n",
+      "description": "Updates the `InputAction` to the given state and fires the appropriate\nsignals. This method is most useful for script‑triggered \"input\" where the\npassed `state` should trigger events like\n`Class.InputAction.Pressed|Pressed` or\n`Class.InputAction.StateChanged|StateChanged` regardless of whether the\nplayer triggered that state through normal inputs.\n\nThis method will only accept a `state` parameter that matches the\n`Class.InputAction.Type|Type` and attempting to call it with a mismatched\ntype will cause an error, for example passing a state of `0.5` when the\n`Class.InputAction.Type|Type` is `Enum.InputActionType|Bool`.\n\nNote that this method follows the conditions of\n`Class.InputAction.Pressed|Pressed`,\n`Class.InputAction.Released|Released`, and\n`Class.InputAction.StateChanged|StateChanged`. For example, if you make\nmultiple consecutive calls to `Fire()` with a state of `true`,\n`Class.InputAction.StateChanged|StateChanged` will only fire on the first\nstate change and the subsequent calls to `Fire()` will do nothing.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "state",
+          "type": "Variant",
+          "default": null,
+          "summary": ""
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "Use `Class.InputBinding:Fire()` with a `Enum.InputBindingType|Scriptable`\nbinding instead.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Input"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

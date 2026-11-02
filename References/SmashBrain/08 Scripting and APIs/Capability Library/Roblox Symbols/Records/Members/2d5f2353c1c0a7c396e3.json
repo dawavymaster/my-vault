@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/SoundService/properties/SoundService.AmbientReverb",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SoundService.yaml",
+  "source_sha256": "74139a1816b5901b0b2482b67e809a08c60563e474d579a6a4c6116f1d586355",
+  "member_sha256": "df3ff810a7e6a187abe8abcf4539ebc62071c493a3ff955ebcb35d0082fe69db",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "SoundService.AmbientReverb",
+      "summary": "The ambient sound environment preset applied to all `Class.Sound|Sounds`.\n",
+      "description": "A reverb preset that should be applied to all `Class.Sound|Sounds` in the\nexperience.\n\nEach `Enum.ReverbType` option for this property corresponds to a preset\navailable in the FMOD sound engine. For example, when\n`Class.SoundService.AmbientReverb|AmbientReverb` is set to\n`Enum.ReverbType.Hangar`, `Class.Sound|Sounds` will have reverb applied to\nsimulate being in a large enclosed space.\n\nNote that this only affects `Class.Sound|Sounds` and **not** instances in\nthe advanced audio system such as `Class.AudioPlayer|AudioPlayers` and\n`Class.AudioEmitter|AudioEmitters`. See `Class.AudioReverb` for a way to\napply reverb in that system.\n",
+      "code_samples": [],
+      "type": "ReverbType",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

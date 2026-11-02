@@ -1,0 +1,42 @@
+{
+  "symbol_id": "globals/Luau globals/functions/getfenv",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/globals/LuaGlobals.yaml",
+  "source_sha256": "8466a6059c989d8ebdbcfdfc15ee7737b53372af338866b7546f656f86e426ea",
+  "member_sha256": "1d0f1a589ef0c94972769f7a8b748fe87a1914645fdb963b22c7b99b7b312ff6",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "getfenv",
+      "summary": "Returns the current environment in use by the caller, as a dictionary.\n",
+      "description": "Returns the current environment in use by the caller, as a dictionary.\n\n- If provided with a function, the environment of the function will be\n  returned.\n- If provided with an integer, `Global.LuaGlobals.getfenv()` will provide\n  the environment of the function at the provided stack level: Level 1 is\n  the function calling `Global.LuaGlobals.getfenv()`. If `stack` is `0`,\n  `Global.LuaGlobals.getfenv()` returns the global environment of the\n  current script. When using `Global.LuaGlobals.getfenv()` to get the\n  current environment of a script, it will return the same table every\n  time within the specific thread.\n\n**WARNING:** This function allows uncontrolled change of the\nglobal/function environment and disables script optimizations. Changes to\nthe environment are not tracked by the script analysis tooling and may\nresult in missing or incorrect warnings. As a replacement, consider using\n`Library.debug.info()` instead.\n",
+      "parameters": [
+        {
+          "name": "stack",
+          "type": "Variant",
+          "default": 1,
+          "summary": "The stack level (int) of the environment to be returned; or the\nfunction whose environment will be returned.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "table",
+          "summary": "The environment table of the specified function or stack level.\n"
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "code_samples": [],
+      "deprecation_message": "This function allows uncontrolled change of the global/function\nenvironment and disables script optimizations. Changes to the environment\nare not tracked by the script analysis tooling and may result in missing\nor incorrect warnings. As a replacement, consider using\n`Library.debug.info()` instead.\n"
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "global",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

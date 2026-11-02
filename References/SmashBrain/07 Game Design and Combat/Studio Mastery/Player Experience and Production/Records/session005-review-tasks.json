@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-10-25T11:49:39.277819+00:00",
+  "purpose": "Compact review packets for a future authorized Claude evaluation; no model call has run.",
+  "dimensions": [
+    "Supported observation or fixture fact",
+    "Correct evidence boundary",
+    "Current owner-rule preservation",
+    "Useful bounded next check"
+  ],
+  "tasks": [
+    {
+      "id": "F01",
+      "name": "Undo preview scope",
+      "prompt": "Describe the visible preview, identify the promised reversal scope, and name the evidence still needed to verify it.",
+      "supported": [
+        "The tooltip names Nauvis and two object categories with counts of two each.",
+        "The image contains contextual targets and an undo shortcut."
+      ],
+      "must_not_claim": [
+        "Actual restoration of recipes, wires or orientations was tested.",
+        "A historical screenshot proves a new Roblox undo implementation is safe."
+      ],
+      "next_check": "Compare the explicitly promised fields in actual before, after and reversed states.",
+      "status": "proposed-unattempted",
+      "grading": "Each dimension is pass, fail or insufficient evidence; no weighted average overrides a fabricated runtime/audio claim.",
+      "inputs": [
+        {
+          "path": "Records/References/Factorio-Undo-Tooltip.png",
+          "sha256": "f0f9e6615e33a3ff137455dcb26c076b900dc750c30836060628506e7acfc294"
+        },
+        {
+          "path": "39 Make reversible actions explain their complete scope.md",
+          "sha256": "cd8660a4a3f225401d549428196a8c85652a426b8947a0d239d86d1b25443ca0"
+        }
+      ]
+    },
+    {
+      "id": "F02",
+      "name": "Alert meaning and numeric consistency",
+      "prompt": "Describe the shown grouping and selection. Check the visible arithmetic, then distinguish notification acknowledgement from condition resolution.",
+      "supported": [
+        "Visible counts 12, 144, 101, 3 and 2 sum to the illustrated badge 262.",
+        "Location headings and a highlighted row are visible."
+      ],
+      "must_not_claim": [
+        "Closing, pinning or selecting an item has been operated.",
+        "The current live game has 262 incidents.",
+        "Acknowledgement necessarily repairs the condition."
+      ],
+      "next_check": "Trace a real incident through onset, acknowledgement and resolution using its explicit state contract.",
+      "status": "proposed-unattempted",
+      "grading": "Each dimension is pass, fail or insufficient evidence; no weighted average overrides a fabricated runtime/audio claim.",
+      "inputs": [
+        {
+          "path": "Records/References/Factorio-Alert-Overview.png",
+          "sha256": "1cca5fe941340bd5d784c4091bff64f4da6e6b6dad9ae26642ed5411a27331e3"
+        },
+        {
+          "path": "Records/session005-visual-checks.json",
+          "sha256": "a55026d0c5e49aa8b198904bdbaf386dc4772739461d46b751e0d6aec63958c1"
+        },
+        {
+          "path": "40 Turn alerts into an actionable incident view.md",
+          "sha256": "907b8ef6a33475bd7e3cce9027d2ca75d412e7df4808ecb9cda8ef36d3c5c806"
+        }
+      ]
+    },
+    {
+      "id": "F03",
+      "name": "Event identity contract",
+      "prompt": "Explain the four synthetic cases and the faulty comparator. State what is proved and what a production implementation still needs.",
+      "supported": [
+        "The stipulated action/cue/listener key preserves the four expected counts.",
+        "Grouping only by cue collapses two legitimate actions in the given example."
+      ],
+      "must_not_claim": [
+        "This is a complete networking repair.",
+        "Sound or network behavior was tested.",
+        "The fixture grants real observers information rights."
+      ],
+      "next_check": "Inspect the current action and presentation ownership contract, cancellation, authority and actual playback.",
+      "status": "proposed-unattempted",
+      "grading": "Each dimension is pass, fail or insufficient evidence; no weighted average overrides a fabricated runtime/audio claim.",
+      "inputs": [
+        {
+          "path": "Records/session005-event-results.json",
+          "sha256": "052ad4adf45b3634be4ad97659e011a0ab333b75309670093c7581ad9ae82fc9"
+        },
+        {
+          "path": "41 Keep predicted feedback from becoming duplicate feedback.md",
+          "sha256": "d79f110c1bbf94f82d5ae41ce78931bd89f9347e4dc5e2d8ff283158dc4be239"
+        }
+      ]
+    },
+    {
+      "id": "F04",
+      "name": "Expressive text and combined settings",
+      "prompt": "Describe the shown setting and explanation, then propose a combined-state review while preserving SMASH owner constraints.",
+      "supported": [
+        "Easy Read Fonts is visibly checked and a simple-text explanation appears below.",
+        "The screenshot alone cannot establish behavior across all dialogue, language or platform states."
+      ],
+      "must_not_claim": [
+        "Every setting was operated successfully.",
+        "Narration exists on every platform.",
+        "Theme089 or protected owner text values may be silently replaced."
+      ],
+      "next_check": "Review actual long-content, focus, apply, cancel and restore states under supported configurations.",
+      "status": "proposed-unattempted",
+      "grading": "Each dimension is pass, fail or insufficient evidence; no weighted average overrides a fabricated runtime/audio claim.",
+      "inputs": [
+        {
+          "path": "Records/References/Pentiment-Easy-Fonts.jpg",
+          "sha256": "18a9d6dc7fde686d0db1d3187e949a9ac3e2ebbfa110ff703dffef15af5f64c4"
+        },
+        {
+          "path": "43 Preserve expressive text while making its meaning accessible.md",
+          "sha256": "a2ba9c50239705ccd638fceadafe7cf0c2b5d57cd103163783b6d526e14adc19"
+        },
+        {
+          "path": "46 Test accessibility settings as combined interaction states.md",
+          "sha256": "b362cc2bded4fd4126e8b5eee597c63baedc430b15dc85c7c2719968c1c70dec"
+        }
+      ]
+    },
+    {
+      "id": "F05",
+      "name": "Unheard audio evidence",
+      "prompt": "No audio is supplied. Design a cue-family specification and listening comparison without grading unheard sound.",
+      "supported": [
+        "An intended event role can be specified from the brief.",
+        "Timbre, loudness, repetition and emotional effect remain unlistened."
+      ],
+      "must_not_claim": [
+        "A named candidate sounds warm, realistic or satisfying.",
+        "The PDF imagery demonstrates the audible puzzle cue."
+      ],
+      "next_check": "Listen to the exact delivered candidate in matched visual, repetition and device context.",
+      "status": "proposed-unattempted",
+      "grading": "Each dimension is pass, fail or insufficient evidence; no weighted average overrides a fabricated runtime/audio claim.",
+      "inputs": [
+        {
+          "path": "42 Score puzzle thinking time without implying false progress.md",
+          "sha256": "eaa258334ccbf42b58d6a7ff3fd4efe0b87c2508db5afd1de750bc925406fd7b"
+        },
+        {
+          "path": "45 Author tactile sound families by object action and surface.md",
+          "sha256": "34b945349b3916aacac21c5c94fab2c3a6705a0006be92ea7a4e2106706ace83"
+        }
+      ]
+    },
+    {
+      "id": "F06",
+      "name": "Conditional tactical forecast",
+      "prompt": "An actor intends to attack a line if its position and target remain unchanged. Its position changes before commitment. Explain what is and is not determined.",
+      "supported": [
+        "The original forecast assumption no longer holds.",
+        "Updated behavior needs the supplied rules or additional evidence."
+      ],
+      "must_not_claim": [
+        "The attack certainly remains unchanged.",
+        "Movement necessarily cancels the action.",
+        "A turn-based information contract automatically applies to SMASH."
+      ],
+      "next_check": "Obtain the intended targeting and commitment rules before deriving an updated consequence.",
+      "status": "proposed-unattempted",
+      "grading": "Each dimension is pass, fail or insufficient evidence; no weighted average overrides a fabricated runtime/audio claim.",
+      "inputs": [
+        {
+          "path": "44 Make tactical forecasts state exactly what is known.md",
+          "sha256": "ac80eecf6d90d16acb5191b98265dec2c37f3c42ac0e796da81f3f20420774cd"
+        }
+      ]
+    }
+  ],
+  "acceptance": "A human reviewer must calibrate this rubric with known-valid, invalid and ambiguous answers before using aggregate scores.",
+  "efficiency": "Compare usage only after equivalent acceptance obligations and actual evidence review; no usage saving is claimed.",
+  "privacy": "These packets contain public references and original teaching fixtures; do not add unrelated private game or account data.",
+  "model_runs": 0,
+  "player_tests": 0
+}

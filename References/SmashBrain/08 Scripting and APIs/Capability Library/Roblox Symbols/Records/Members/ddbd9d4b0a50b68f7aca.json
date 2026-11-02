@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/MaterialVariant/properties/MaterialVariant.EmissiveStrength",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MaterialVariant.yaml",
+  "source_sha256": "c266db2c2517353f91e8f130a450b36eb3373fba4010dddae3be63ce4b98aae8",
+  "member_sha256": "45069577a69a38fb7d4de834c7799041e88896872cff8a33ffc6e95cb923bfe4",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "MaterialVariant.EmissiveStrength",
+      "summary": "Determines the strength of emissive contribution.\n",
+      "description": "This value is a multiplier to control how strong the emissive contribution\nis across the surface. If the final contribution of emissives goes beyond\nsupported dynamic range, it will get clamped; this could result in\nemissive contribution appearing all white when using large emissive\nstrength values. Since this value is a multiplier, the maximum value to\nprevent clamping depends on all of the other contributing values,\nincluding `Class.MaterialVariant.EmissiveTint|EmissiveTint`,\n`Class.MaterialVariant.ColorMap|ColorMap` and combined lighting\ncontribution.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Material"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

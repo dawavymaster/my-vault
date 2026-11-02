@@ -1,0 +1,43 @@
+{
+  "symbol_id": "classes/ProximityPrompt/events/ProximityPrompt.PromptButtonHoldBegan",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ProximityPrompt.yaml",
+  "source_sha256": "09c62ad4ba5cb22a8e8bbf23d6bc4e632a0a4221652e52d1a025788c46208fe0",
+  "member_sha256": "41d78a048d6d132521d61f7ebed6276bb08d526c409e92414144bb4de8494002",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "ProximityPrompt.PromptButtonHoldBegan",
+      "summary": "Triggered when a player begins holding down the\n`Class.ProximityPrompt.KeyboardKeyCode|key`/button connected to a prompt\nwith a non-zero `Class.ProximityPrompt.HoldDuration`.\n",
+      "description": "This event triggers when a player begins holding down the\n`Class.ProximityPrompt.KeyboardKeyCode|key`/button on a prompt with a\nnon-zero `Class.ProximityPrompt.HoldDuration`. One possible usage includes\nto animate a hold progress bar.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "playerWhoTriggered",
+          "type": "Player",
+          "default": null,
+          "summary": "The `Class.Player` who begins holding down the prompt button.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "UI",
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

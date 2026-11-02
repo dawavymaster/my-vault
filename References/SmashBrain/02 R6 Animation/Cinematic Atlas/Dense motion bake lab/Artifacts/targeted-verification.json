@@ -1,0 +1,71 @@
+{
+  "results": [
+    {
+      "variant": "planted",
+      "step": 0.125,
+      "frame": 21.3125,
+      "mode": "raw",
+      "maxError": 0.38843951635995905
+    },
+    {
+      "variant": "planted",
+      "step": 0.125,
+      "frame": 21.3125,
+      "mode": "compatible",
+      "maxError": 0.0007413314748637719
+    },
+    {
+      "variant": "planted",
+      "step": 0.25,
+      "frame": 21.406,
+      "mode": "raw",
+      "maxError": 0.35866069098762954
+    },
+    {
+      "variant": "planted",
+      "step": 0.25,
+      "frame": 21.406,
+      "mode": "compatible",
+      "maxError": 0.0014034879442717445
+    },
+    {
+      "variant": "following",
+      "step": 0.125,
+      "frame": 21.3125,
+      "mode": "raw",
+      "maxError": 0.38843951635995905
+    },
+    {
+      "variant": "following",
+      "step": 0.125,
+      "frame": 21.3125,
+      "mode": "compatible",
+      "maxError": 0.0007413314748637719
+    },
+    {
+      "variant": "following",
+      "step": 0.25,
+      "frame": 21.406,
+      "mode": "raw",
+      "maxError": 0.35866069098762954
+    },
+    {
+      "variant": "following",
+      "step": 0.25,
+      "frame": 21.406,
+      "mode": "compatible",
+      "maxError": 0.0014034879442717445
+    }
+  ],
+  "checks": [
+    {
+      "name": "raw discontinuities reproduced at targeted times",
+      "pass": true
+    },
+    {
+      "name": "compatible bakes remain below 0.002 at targeted times",
+      "pass": true
+    }
+  ],
+  "scope": "Fresh-process known-failure-time checks, additional to random sampling. No new source frames or media downloads."
+}

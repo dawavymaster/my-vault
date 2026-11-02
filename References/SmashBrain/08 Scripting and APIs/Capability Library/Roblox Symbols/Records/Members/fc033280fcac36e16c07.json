@@ -1,0 +1,63 @@
+{
+  "symbol_id": "classes/EditableMesh/methods/EditableMesh:SetFacsCorrectivePose",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/EditableMesh.yaml",
+  "source_sha256": "651ee351f71685090ff2cd1583c46a71bf7e7dc20bef423a7b9e349ff05b5576",
+  "member_sha256": "70ea2b39710656aaba17979120641554b4f13266fdb91162e8d2d902df5cd1cf",
+  "source_ordinals": [
+    84
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "EditableMesh:SetFacsCorrectivePose",
+      "summary": "Set pose for all bones in a specific FACS corrective pose.\n",
+      "description": "Sets all bone transforms for a FACS corrective pose, which overrides the\nblended result of 2 or 3 base poses when they are active simultaneously.\nThe `actions` array must contain exactly 2 or 3 `Enum.FacsActionUnit`\nvalues that identify the combination. All referenced bones must be\nvirtual. The `boneIds` and `cframes` arrays must be the same length; each\n`Datatype.CFrame` transforms the bone from the bind pose to the corrective\ntarget, in the mesh's local space. Throws if the action combination is not\na valid corrective.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "actions",
+          "type": "Array",
+          "default": null,
+          "summary": "Array or 2 or 3 `Enum.FacsActionUnit` values to apply as a corrective\npose.\n"
+        },
+        {
+          "name": "boneIds",
+          "type": "Array",
+          "default": null,
+          "summary": "Bones to set a `Datatype.CFrame` for this pose.\n"
+        },
+        {
+          "name": "cframes",
+          "type": "Array",
+          "default": null,
+          "summary": "`Datatype.CFrame` transforms for the bones in this corrective pose.\n\nEach bone `Datatype.CFrame` transforms the bone from the initial bone\n`Datatype.CFrame` in the bind pose of the mesh to the combined bone\n`Datatype.CFrame` for this pose. All `Datatype.CFrame|CFrames` are in\nthe mesh's local space.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

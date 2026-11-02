@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Lighting/properties/Lighting.Brightness",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Lighting.yaml",
+  "source_sha256": "cfb69e7518308d9da487d301f44decff24024501a16e5517006248df6a6a3378",
+  "member_sha256": "75aa9d04d5a4cb2f0c98a14ece5a918c4c2df4839bdd3a1478c5ab75b66a6868",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Lighting.Brightness",
+      "summary": "The intensity of illumination in the place.\n",
+      "description": "The intensity of illumination in the place.\n\nChanging this value will influence the impact of the light source (sun or\nmoon) on the place's lighting. Note that `Class.Lighting.Ambient|Ambient`\nand `Class.Lighting.OutdoorAmbient|OutdoorAmbient` can also be used to\ninfluence how bright a place appears. For example, setting\n`Class.Lighting.OutdoorAmbient|OutdoorAmbient` to <Typography\nnoWrap>`[255, 255, 255]`</Typography> will make the place appear brighter\nthan its default value of <Typography noWrap>`127, 127, 127`</Typography>\n(as it is more white).\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Environment"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

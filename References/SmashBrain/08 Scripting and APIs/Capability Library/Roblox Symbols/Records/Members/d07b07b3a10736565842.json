@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/SurfaceGui/properties/SurfaceGui.AlwaysOnTop",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SurfaceGui.yaml",
+  "source_sha256": "f81867f935a2f332b8688372ff6e6217ba85bd025c5b0868bd4072e7de2a7d6e",
+  "member_sha256": "d663d2e535402e09cdd3261e6c3248d7c00a1089f42af6326786369a230dd683",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "SurfaceGui.AlwaysOnTop",
+      "summary": "Determines whether the `Class.SurfaceGui` will always be rendered on top\nof other 3D objects.\n",
+      "description": "This property determines whether the `Class.SurfaceGui` will always render\non top of other 3D objects.\n\nWhen set to `false` (default), the `Class.SurfaceGui` renders like other\n3D content and is occluded by other 3D objects. When set to `true`, the\n`Class.SurfaceGui` always renders on top of 3D content and the appearance\nchanges significantly:\n\n- Colors match how they appear inside a `Class.ScreenGui`.\n- Text may appear sharper on high DPI devices.\n- `Class.SurfaceGui.LightInfluence|LightInfluence` is treated as though\n  it's `0`.\n- `Class.SurfaceGui.Brightness|Brightness` has no effect.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "SurfaceGuiBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

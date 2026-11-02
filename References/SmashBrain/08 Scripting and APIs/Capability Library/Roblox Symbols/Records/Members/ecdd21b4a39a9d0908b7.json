@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/HingeConstraint/properties/HingeConstraint.ServoMaxTorque",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/HingeConstraint.yaml",
+  "source_sha256": "1609f94884e9c4468e3cf05911fb215369158ef998725d4057d6c285865a1251",
+  "member_sha256": "3ff5e536a4578ea2b4a96417091b0d76aea491cc4a575bc6b20e3fbbc7ac9a2a",
+  "source_ordinals": [
+    11
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "HingeConstraint.ServoMaxTorque",
+      "summary": "The maximum torque a `Class.HingeConstraint` with\n`Class.HingeConstraint.ActuatorType|ActuatorType` set to\n`Enum.ActuatorType|Servo` can apply when trying to reach its desired\n`Class.HingeConstraint.TargetAngle|TargetAngle`.\n",
+      "description": "The maximum torque a `Class.HingeConstraint` with\n`Class.HingeConstraint.ActuatorType|ActuatorType` set to\n`Enum.ActuatorType|Servo` can apply when trying to reach its desired\n`Class.HingeConstraint.TargetAngle|TargetAngle`.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Servo",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

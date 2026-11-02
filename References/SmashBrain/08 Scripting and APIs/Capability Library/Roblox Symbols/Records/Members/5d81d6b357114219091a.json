@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/BasePart/properties/BasePart.FrontSurface",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BasePart.yaml",
+  "source_sha256": "f5d0f480c5d10d86fd1a197ce1594cc54e5f6308679975e1a28235704c4f4e1e",
+  "member_sha256": "34c1dccba98117a4c49b3cd6f012e8efa8ba386295b10aa1b10a0a2fefe18e19",
+  "source_ordinals": [
+    35
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BasePart.FrontSurface",
+      "summary": "Determines the type of surface for the front face of a part.\n",
+      "description": "The `FrontSurface` property determines the type of surface used for the\nnegative **Z** direction of a part. When two parts' faces are placed next\nto each other, they may create a joint between them.\n",
+      "code_samples": [],
+      "type": "SurfaceType",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Surface",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

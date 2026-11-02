@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/AccessoryDescription/properties/AccessoryDescription.Instance",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AccessoryDescription.yaml",
+  "source_sha256": "caae73baf2c795e8ce6d0a0418efbe78ef097e1cab639051c7e4678907c776c7",
+  "member_sha256": "7da3c995ad61d80d841e8d17cf4fb44b2aeff630504dbfb9f2fee567ad2e7018",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AccessoryDescription.Instance",
+      "summary": "A reference to the `Class.Instance` that should be applied when applying\nthis `Class.AccessoryDescription`.\n",
+      "description": "A reference to the `Class.Instance` that should be applied when applying\nthis `Class.AccessoryDescription`. This property can be used instead of\n`Class.AccessoryDescription.AssetId|AssetId` to apply accessories without\nuploading them to the platform.\n",
+      "code_samples": [],
+      "type": "Instance",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Sound/events/Sound.Played",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Sound.yaml",
+  "source_sha256": "fe7c51430f13386bb6cdeffddfcc4f910748f5f90e22cf7a1c75f8ab96698112",
+  "member_sha256": "1a9fa405eb34d53f89997f19b8162b7eaed1ac3f283e3776c123a89e744ed576",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Sound.Played",
+      "summary": "Fires whenever the `Class.Sound` is played using\n`Class.Sound:Play()|Play()`.\n",
+      "description": "Fires whenever the `Class.Sound` is played using\n`Class.Sound:Play()|Play()`. This event will **not** fire if the\n`Class.Sound` is played due to `Class.Sound.PlayOnRemove|PlayOnRemove`\nbeing set to `true` and the sound being destroyed.\n",
+      "code_samples": [
+        "Sound-Functions"
+      ],
+      "parameters": [
+        {
+          "name": "soundId",
+          "type": "string",
+          "default": null,
+          "summary": "The `Class.Sound.SoundId|SoundId` of the `Class.Sound` that was\nplayed.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "LegacySound"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

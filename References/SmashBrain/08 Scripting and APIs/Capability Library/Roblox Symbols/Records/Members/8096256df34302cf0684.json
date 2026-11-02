@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/AnimationClip/properties/AnimationClip.Priority",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AnimationClip.yaml",
+  "source_sha256": "165b2b7ecc1ec7e7d25270979fa7de357ff6aec3c8f736ef11b652c44440f08e",
+  "member_sha256": "0c90e546a2a59ad74598f08aa1f4c97f6f290e464a6485a1313656207d92b1d1",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AnimationClip.Priority",
+      "summary": "Determines which clip takes priority when multiple animations are playing\nsimultaneously.\n",
+      "description": "Determines which clip takes priority when multiple animations are playing\nsimultaneously. Multiple playing animations look to this property to\nfigure out which `Class.Keyframe` poses should be played over one another.\n\nNote that `Class.AnimationTrack` instances internally load an\n`Class.AnimationClip` when an `Class.Animation` is requested via its\n`Class.Animation.AnimationId|AnimationId`, and the\n`Class.AnimationTrack.Priority` property will default to the original\n`Class.AnimationClip` value. Note also that this value can be overwritten.\n",
+      "code_samples": [
+        "KeyframeSequence-Instantiation"
+      ],
+      "type": "AnimationPriority",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Animation"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

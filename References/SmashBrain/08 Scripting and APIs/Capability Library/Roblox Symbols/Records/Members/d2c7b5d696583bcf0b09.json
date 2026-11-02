@@ -1,0 +1,55 @@
+{
+  "symbol_id": "classes/ModerationService/methods/ModerationService:CreateReviewableContentAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ModerationService.yaml",
+  "source_sha256": "5e3fd04f440176f3cb8ac899c585e24bc6313f6947433a8745c37f1c8b6918e8",
+  "member_sha256": "1e6011e5628055e4bf5c42f4eb3b8ab5dfa9c8b07cbea3e5657f1006977801e0",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ModerationService:CreateReviewableContentAsync",
+      "summary": "Registers user-generated captures for moderation review and triggers the\nowning clients to upload them, returning the reviewable-content ID.\n",
+      "description": "Registers one or more captures as a single unit of reviewable content and\nstarts its moderation review. This is a yielding function that must be\ncalled on the server and is restricted to allow-listed universes; calling\nit from a universe that is not permitted to use this API raises an error.\n\nThe `config` table accepts:\n\n- `Id` — An optional caller-chosen ID for the reviewable content.\n  Supplying an ID that already exists raises an error.\n- `Ref` — An optional reference string echoed back on the events delivered\n  to processors bound with\n  `Class.ModerationService:BindReviewableContentEventProcessor()|BindReviewableContentEventProcessor()`.\n- `Content` — A list of items (currently limited to one), each containing\n  either an `Image` or a `Video` table with a `UserId` (the owning player)\n  and a `ContentKey` obtained from\n  `Class.ModerationService:CreateReviewableContentKey()|CreateReviewableContentKey()`.\n\nThe method registers the content with the backend and returns the\nreviewable content ID. Review results are later delivered to bound\nprocessors as the moderation review completes.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "config",
+          "type": "Dictionary",
+          "default": null,
+          "summary": "A table of parameters describing the content to review, including an\noptional `Id`, an optional `Ref`, and a `Content` list of image or\nvideo items.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "string",
+          "summary": "The ID of the created reviewable content.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Consequences"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

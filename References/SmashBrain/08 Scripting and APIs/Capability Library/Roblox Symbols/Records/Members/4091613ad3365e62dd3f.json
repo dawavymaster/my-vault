@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/Camera/properties/Camera.FieldOfViewMode",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Camera.yaml",
+  "source_sha256": "2a0c038e5cb21dbc34610adc5be64bbe604e8222a83edf2cc2b2b08c779c0ee6",
+  "member_sha256": "0c056036aa13517223eacdfe3b696280fa3d2540cdc9d274aa5e8d8c6b980ab5",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Camera.FieldOfViewMode",
+      "summary": "Determines the FOV value of the `Class.Camera` that's invariant under\nviewport size changes.\n",
+      "description": "The camera's `Class.Camera.FieldOfView|FieldOfView` (FOV) must be updated\nto reflect `Class.Camera.ViewportSize|ViewportSize` changes. The value of\n`FieldOfViewMode` determines which FOV value will be kept constant.\n\nFor example, when this property is set to `Enum.FieldOfViewMode.Vertical`,\nthe horizontal FOV is updated when the viewport is resized, but the\nvertical FOV is kept constant. If this property is set to\n`Enum.FieldOfViewMode.Diagonal`, both horizontal and vertical FOV might be\nchanged to keep the diagonal FOV constant.\n",
+      "code_samples": [],
+      "type": "FieldOfViewMode",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Camera",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,52 @@
+{
+  "symbol_id": "libraries/utf8/functions/utf8.graphemes",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/libraries/utf8.yaml",
+  "source_sha256": "11a244eabe27029423bc757e8e32ddb8e9e52d62181bc9abb914745a6f0a7ecd",
+  "member_sha256": "9ab35b0de7994822054c8ab17f1be0012e18154c8b47e7e7633b3568f7825653",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "utf8.graphemes",
+      "summary": "Returns an iterator function that iterates over the grapheme clusters of a\ngiven string.\n",
+      "description": "Returns an iterator function so that\n\n```lua\nfor first, last in utf8.graphemes(str) do\n\tlocal grapheme = s:sub(first, last)\n\t-- body\nend\n```\n\nwill iterate the grapheme clusters of the string.\n",
+      "parameters": [
+        {
+          "name": "str",
+          "type": "string",
+          "default": null,
+          "summary": "The UTF-8 encoded string to iterate over for grapheme clusters.\n"
+        },
+        {
+          "name": "i",
+          "type": "number",
+          "default": null,
+          "summary": "The starting byte position within the string. Negative values count\nfrom the end.\n"
+        },
+        {
+          "name": "j",
+          "type": "number",
+          "default": null,
+          "summary": "The ending byte position within the string. Negative values count from\nthe end.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "function",
+          "summary": "An iterator function that returns the start and end byte positions of\neach grapheme cluster.\n"
+        }
+      ],
+      "tags": [],
+      "code_samples": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "library",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

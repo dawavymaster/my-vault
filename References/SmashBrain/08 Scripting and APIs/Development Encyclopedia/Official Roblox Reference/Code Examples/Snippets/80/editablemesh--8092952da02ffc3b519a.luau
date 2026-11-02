@@ -1,0 +1,1 @@
+mesh:BatchRemove(faceIds)

@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Atmosphere/properties/Atmosphere.Decay",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Atmosphere.yaml",
+  "source_sha256": "09fb081c7babf97b4fc43b7bb09b8d31bc8e884a24ebd8919ee5883ee41841bf",
+  "member_sha256": "af11c140c50bc19d082d3b6529a0624197120ec62fc200a213f99baf304da084",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Atmosphere.Decay",
+      "summary": "When used with increased `Class.Atmosphere.Haze` and\n`Class.Atmosphere.Glare`, defines the hue of the `Class.Atmosphere` away\nfrom the sun, gradually falling off from `Class.Atmosphere.Color` towards\nthis value.\n",
+      "description": "Defines the hue of the `Class.Atmosphere` away from the sun, gradually\nfalling off from `Class.Atmosphere.Color` towards this value. Must be used\nwith `Class.Atmosphere.Haze` and `Class.Atmosphere.Glare` levels higher\nthan 0 to see any effect.\n",
+      "code_samples": [],
+      "type": "Color3",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Environment"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

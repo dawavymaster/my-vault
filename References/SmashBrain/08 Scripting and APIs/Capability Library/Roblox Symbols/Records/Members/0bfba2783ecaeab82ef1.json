@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/Team/properties/Team.AutoAssignable",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Team.yaml",
+  "source_sha256": "0874085ddc40ecbfb6b6bc37811842c9630492c3ccaa0206afa49598088d677b",
+  "member_sha256": "88f4637f409f4d634a675897107edfb2df38923bfe1478aea0c605e66a48fbb7",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Team.AutoAssignable",
+      "summary": "This property determines whether `Class.Player|Players` will be\nautomatically placed onto the `Class.Team` when joining. If multiple teams\nhave this property set to true, Roblox will attempt to even the teams out\nwhen `Class.Player|Players` are added.\n",
+      "description": "This property determines whether `Class.Player|Players` will be\nautomatically placed onto the `Class.Team` when joining. If multiple teams\nhave this property set to true, Roblox will attempt to even the teams out\nwhen `Class.Player|Players` are added.\n\nWhen a `Class.Player` joins a game they will be assigned to the\n`Class.Team` with `Class.Team.AutoAssignable` set to true that has the\nfewest players. If no such team is available, `Class.Player.Neutral` will\nbe set to true.\n\nNote while using this property will help even out teams when players are\nadded, it will not do anything when players are removed. For this reason\ndevelopers may wish to implement their own team balancing system.\n",
+      "code_samples": [
+        "Team-Rebalance"
+      ],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

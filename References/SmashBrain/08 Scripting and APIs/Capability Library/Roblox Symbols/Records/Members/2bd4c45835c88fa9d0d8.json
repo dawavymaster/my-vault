@@ -1,0 +1,59 @@
+{
+  "symbol_id": "classes/EditableMesh/methods/EditableMesh:BatchAdd",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/EditableMesh.yaml",
+  "source_sha256": "651ee351f71685090ff2cd1583c46a71bf7e7dc20bef423a7b9e349ff05b5576",
+  "member_sha256": "c87efcdfcc679c45a888d43b0e74158228e1b9b91b55a243db0fa921443f04a0",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "EditableMesh:BatchAdd",
+      "summary": "Creates new mesh elements of the given attribute type and returns their\nIDs.\n",
+      "description": "Creates new mesh elements of the given attribute type and returns their\nIDs in the same order as the input data. This method always requires an\nexplicit `Enum.MeshAttribute` because its input is raw values with no\nexisting IDs to inspect. Throws an error if the attribute type is invalid,\nthe data format does not match, or adding the elements would exceed mesh\nlimits.\n\n```lua\nlocal vIds = mesh:BatchAdd(Enum.MeshAttribute.Vertex, positions)     -- Positions: {Vector3}\nlocal nIds = mesh:BatchAdd(Enum.MeshAttribute.Normal, normals)       -- Normals: {Vector3}\nlocal uIds = mesh:BatchAdd(Enum.MeshAttribute.UV, uvs)               -- UVs: {Vector2}\nlocal cIds = mesh:BatchAdd(Enum.MeshAttribute.Color, colors, alphas) -- Colors: {Color3}, Alphas: {number}\nlocal fIds = mesh:BatchAdd(Enum.MeshAttribute.Face, {\n    {vIds[1], vIds[2], vIds[3]},\n    {vIds[1], vIds[3], vIds[4]},\n})\n```\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "attr",
+          "type": "MeshAttribute",
+          "default": null,
+          "summary": "The `Enum.MeshAttribute` type of element to create.\n"
+        },
+        {
+          "name": "data",
+          "type": "Array",
+          "default": null,
+          "summary": "Values to initialize the new elements. An array of `Datatype.Vector3`\nfor `Enum.MeshAttribute|Vertex` or `Enum.MeshAttribute|Normal`; an\narray of `Datatype.Vector2` for `Enum.MeshAttribute|UV`; an array of\n`Datatype.Color3` followed by a matching array of alpha numbers (same\nlength) for `Enum.MeshAttribute|Color`; a 2D array of vertex-ID arrays\nfor `Enum.MeshAttribute|Face`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "Ordered array of new element IDs matching the input order.\n"
+        }
+      ],
+      "tags": [
+        "CustomLuaState"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

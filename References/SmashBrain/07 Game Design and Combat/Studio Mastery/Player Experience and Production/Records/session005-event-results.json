@@ -1,0 +1,154 @@
+{
+  "executed_utc": "2026-10-25T11:40:44.996820+00:00",
+  "fixture": "Original synthetic event ledger with a deliberately stipulated identity contract",
+  "cases": [
+    {
+      "case": "same_contract_repeated",
+      "input": [
+        {
+          "action": "a1",
+          "cue": "begin",
+          "listener": "self",
+          "phase": "predicted"
+        },
+        {
+          "action": "a1",
+          "cue": "begin",
+          "listener": "self",
+          "phase": "confirmed"
+        }
+      ],
+      "accepted_presentations": [
+        {
+          "action": "a1",
+          "cue": "begin",
+          "listener": "self",
+          "phase": "predicted"
+        }
+      ],
+      "expected_count": 1,
+      "actual_count": 1,
+      "pass_check": true
+    },
+    {
+      "case": "two_legitimate_actions",
+      "input": [
+        {
+          "action": "a1",
+          "cue": "begin",
+          "listener": "self",
+          "phase": "predicted"
+        },
+        {
+          "action": "a2",
+          "cue": "begin",
+          "listener": "self",
+          "phase": "predicted"
+        }
+      ],
+      "accepted_presentations": [
+        {
+          "action": "a1",
+          "cue": "begin",
+          "listener": "self",
+          "phase": "predicted"
+        },
+        {
+          "action": "a2",
+          "cue": "begin",
+          "listener": "self",
+          "phase": "predicted"
+        }
+      ],
+      "expected_count": 2,
+      "actual_count": 2,
+      "pass_check": true
+    },
+    {
+      "case": "different_cue_same_action",
+      "input": [
+        {
+          "action": "a1",
+          "cue": "begin",
+          "listener": "self",
+          "phase": "predicted"
+        },
+        {
+          "action": "a1",
+          "cue": "impact",
+          "listener": "self",
+          "phase": "confirmed"
+        }
+      ],
+      "accepted_presentations": [
+        {
+          "action": "a1",
+          "cue": "begin",
+          "listener": "self",
+          "phase": "predicted"
+        },
+        {
+          "action": "a1",
+          "cue": "impact",
+          "listener": "self",
+          "phase": "confirmed"
+        }
+      ],
+      "expected_count": 2,
+      "actual_count": 2,
+      "pass_check": true
+    },
+    {
+      "case": "different_listener",
+      "input": [
+        {
+          "action": "a1",
+          "cue": "begin",
+          "listener": "self",
+          "phase": "predicted"
+        },
+        {
+          "action": "a1",
+          "cue": "begin",
+          "listener": "observer",
+          "phase": "confirmed"
+        }
+      ],
+      "accepted_presentations": [
+        {
+          "action": "a1",
+          "cue": "begin",
+          "listener": "self",
+          "phase": "predicted"
+        },
+        {
+          "action": "a1",
+          "cue": "begin",
+          "listener": "observer",
+          "phase": "confirmed"
+        }
+      ],
+      "expected_count": 2,
+      "actual_count": 2,
+      "pass_check": true
+    }
+  ],
+  "checks_passed": 4,
+  "known_bad_comparator": {
+    "rule": "merge by cue name only",
+    "case": "two_legitimate_actions",
+    "actual_count": 1,
+    "required_count": 2,
+    "loses_valid_action": true
+  },
+  "runtime_tested": false,
+  "network_simulated": false,
+  "audio_played": false,
+  "claude_trials": 0,
+  "limits": [
+    "This key is defined by the toy task, not recommended as a complete production implementation.",
+    "No clock, latency, ordering, cancellation, expiry, authority, privacy, connection state or resource cleanup is simulated.",
+    "The observer row is a permitted delivery in this fixture; it does not establish actual game information rights.",
+    "Counts establish the declared ledger behavior only, not audible or visual quality."
+  ]
+}

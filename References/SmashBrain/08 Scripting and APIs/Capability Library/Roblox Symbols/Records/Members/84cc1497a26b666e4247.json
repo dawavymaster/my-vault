@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/SoundService/properties/SoundService.ListenerObject",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SoundService.yaml",
+  "source_sha256": "74139a1816b5901b0b2482b67e809a08c60563e474d579a6a4c6116f1d586355",
+  "member_sha256": "75ca95f7a35414c6c19a456ffddb93552b36120dac82ad10ade301ab498207fd",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "SoundService.ListenerObject",
+      "summary": "The `Class.Instance` whose translation or coordinate frame is used as the\nlistener's position if `Class.SoundService.ListenerType|ListenerType` is\nset to `Enum.ListenerType.ObjectPosition` or\n`Enum.ListenerType.ObjectCFrame`.\n",
+      "description": "This property is only functional when\n`Class.SoundService.ListenerType|ListenerType` is set to\n`Enum.ListenerType.ObjectPosition` or `Enum.ListenerType.ObjectCFrame`. In\nthat scenario, this property determines which `Class.Instance` will be\nused to determine the position from which 3D `Class.Sound|Sounds` are\nheard by the player. This property can only be set to\n`Class.Instance|Instances` with a position, such as a `Class.BasePart` or\nan `Class.Attachment`. If it is set to `nil`, 3D `Class.Sound|Sounds` will\nnot be heard by the player.\n",
+      "code_samples": [],
+      "type": "Instance",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Listening",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

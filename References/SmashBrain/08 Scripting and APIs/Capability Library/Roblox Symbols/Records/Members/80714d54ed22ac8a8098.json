@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/EditableMesh/methods/EditableMesh:GetAdjacentVertices",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/EditableMesh.yaml",
+  "source_sha256": "651ee351f71685090ff2cd1583c46a71bf7e7dc20bef423a7b9e349ff05b5576",
+  "member_sha256": "deff72ade0665a914ad56b6517c3ca49da365cc8544ad979f063eef48a6cc5f9",
+  "source_ordinals": [
+    22
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "EditableMesh:GetAdjacentVertices",
+      "summary": "Returns a list of vertices adjacent to a given vertex.\n",
+      "description": "Given a vertex ID, returns a list of adjacent vertices.\n\n<img src=\"../../../assets/engine-api/classes/EditableMesh/GetAdjacentVertices.png\" alt=\"Adjacent vertices indicated around requested vertex\" width=\"120\" />\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "vertexId",
+          "type": "int64",
+          "default": null,
+          "summary": "Vertex ID around which to get adjacent vertices.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "List of IDs of adjacent vertices around the given vertex ID.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": [
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

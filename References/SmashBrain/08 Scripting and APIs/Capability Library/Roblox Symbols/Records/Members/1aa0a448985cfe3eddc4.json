@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/EditableMesh/methods/EditableMesh:SetVertexBoneWeights",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/EditableMesh.yaml",
+  "source_sha256": "651ee351f71685090ff2cd1583c46a71bf7e7dc20bef423a7b9e349ff05b5576",
+  "member_sha256": "bb20031cc38548791c05d57483e203071c4957803a5e82c2a83921344b68c4e7",
+  "source_ordinals": [
+    90
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "EditableMesh:SetVertexBoneWeights",
+      "summary": "Sets skinning blend weights for each bone associated with the vertex.\n",
+      "description": "Sets skinning blend weights for each bone associated with the vertex.\n\nCorresponds with the bone IDs used in\n`Class.EditableMesh:SetVertexBones()|SetVertexBones()`. In other words,\n`Class.EditableMesh:GetVertexBoneWeights()|GetVertexBoneWeights(vertexId)[i]`\nis the weight on this vertex for\n`Class.EditableMesh:GetVertexBones()|GetVertexBones(vertexId)[i]`.\n\nThis method should be called after calling\n`Class.EditableMesh:SetVertexBones()|SetVertexBones()`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "vertexId",
+          "type": "int64",
+          "default": null,
+          "summary": "Vertex ID on which to set skinning blend weights.\n"
+        },
+        {
+          "name": "boneWeights",
+          "type": "Array",
+          "default": null,
+          "summary": "Skinning blend weights to set on the vertex.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

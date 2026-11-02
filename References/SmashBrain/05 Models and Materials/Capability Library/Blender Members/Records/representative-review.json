@@ -1,0 +1,65 @@
+{
+  "reviewed_at_utc": "2026-10-18T01:26:38.618285+00:00",
+  "reviewer": "Codex research helper model",
+  "mode": "direct Markdown text and source JSON inspection, not rendered UI or human review",
+  "scope": "six representative conversion samples plus whole-archive automated field comparison",
+  "samples": [
+    {
+      "symbol_key": "FCurve:function:evaluate",
+      "path": "Types/FCurve/function-evaluate.md",
+      "output_sha256": "01ad0cf6b1329d38b5dd5c91acc57d9df04fc274d2c4a11d9f2be1bbe0cba0c2",
+      "source_record_sha256": "fdadc2b346469558c3facaf106842310b21b972cfc800e15b9ed3df47a334ad9",
+      "observation": "Input frame and output value retain order, FLOAT metadata, default1.0/0.0 and full float range; no invented invocation example.",
+      "result": "no conversion defect found"
+    },
+    {
+      "symbol_key": "Camera:property:sensor_fit",
+      "path": "Types/Camera/property-sensor_fit.md",
+      "output_sha256": "230d21e7ed28988de15418529c049e33d76b147c592773818343327698d940c3",
+      "source_record_sha256": "85f8fa84e899e022426a25f8276c24d03cecbea4d86127f7431d4187b5c81f60",
+      "observation": "Enum default AUTO and all three static choices/descriptions preserved; static scope visible.",
+      "result": "no conversion defect found"
+    },
+    {
+      "symbol_key": "PoseBone:property:matrix_basis",
+      "path": "Types/PoseBone/property-matrix_basis.md",
+      "output_sha256": "277a15643af70518020d82e7fbc90ed2dec0a5508aad09591ba8738cc009cd2e",
+      "source_record_sha256": "88f9221e2485e4593dd23543b1c9b82cfd7791c30faa4f2f1c3ae78a242c3f1b",
+      "observation": "Rest/parent-relative description, MATRIX subtype, dimensions4x4 and sixteen zero metadata defaults preserved without calling them an evaluated pose matrix.",
+      "result": "no conversion defect found"
+    },
+    {
+      "symbol_key": "AssetHandle:property:file_data",
+      "path": "Types/AssetHandle/property-file_data.md",
+      "output_sha256": "cabcc47123e5fa52754f5c4a8533a704ffcd53ab002a87e064a20c0971720727",
+      "source_record_sha256": "e3623632ee383ce096451dca12ce061b57bab604e78a89cb72b9b6fb0aea3a6f",
+      "observation": "TEMPORARY, DO NOT USE source warning remains prominent; FileSelectEntry relationship exists and no author recommendation overrides warning.",
+      "result": "no conversion defect found"
+    },
+    {
+      "symbol_key": "Scene:function:ray_cast",
+      "path": "Types/Scene/function-ray_cast.md",
+      "output_sha256": "652d11720646c6e9d0e2cf68230bb6d17f9ad80f87d7796076b61faae4cbe129",
+      "source_record_sha256": "4c2f3b02e6800ba30b730c0cd5da4131640fc30555c650474ded3e540d8ac703",
+      "observation": "World-space/evaluated-geometry description retained; ten parameters preserve input/output order, face-index caveat, object pointer and matrix array; empty descriptions remain absent.",
+      "result": "no conversion defect found"
+    },
+    {
+      "symbol_key": "RenderEngine:function:render",
+      "path": "Types/RenderEngine/function-render.md",
+      "output_sha256": "f362065bcbfe3b4c1a10c0da02334be8c93e8294675c959e1c24e32e38f072b1",
+      "source_record_sha256": "3c1893ae89b2142b83ef1b5e8f1d26ce33582a869a52535a1d4a8780f9388265",
+      "observation": "Registered/optional flags retained; required depsgraph parameter kept; no automatic call or tested callback behavior claimed. Kind-qualified path disambiguates the excluded blank-description property of same name.",
+      "result": "no conversion defect found"
+    }
+  ],
+  "source_version": "4.4.3",
+  "native_behavior_test": false,
+  "runtime_quality_claim": false,
+  "source_webpage_read": false,
+  "corrected_during_review": [
+    "Added date/status/implementation frontmatter and explicit Related line across all notes after parent review.",
+    "Replaced misleading human_conversion_spotcheck field name with representative_conversion_review."
+  ],
+  "remaining_limit": "Metadata fidelity does not validate a future automation or reveal context-dependent dynamic enum contents."
+}

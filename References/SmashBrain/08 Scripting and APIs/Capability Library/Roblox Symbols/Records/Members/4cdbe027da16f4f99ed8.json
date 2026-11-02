@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/Humanoid/properties/Humanoid.RootPart",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "ff83978782dfc12f0eb45dd772e37a96aeadf3c07ff917d61570fc384e063ed3",
+  "source_ordinals": [
+    28
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Humanoid.RootPart",
+      "summary": "A reference to the humanoid's `HumanoidRootPart` object.\n",
+      "description": "A reference to the humanoid's `HumanoidRootPart` object. The\n`HumanoidRootPart` is required for all assemblies that include a\n`Class.Humanoid` and is the primary driving part of the `Class.Humanoid`\nthat controls a humanoid's movement through the 3D world. This part is\nnormally invisible and typically resides in the local origin center of the\ncharacter model.\n\nThe `HumanoidRootPart` is included in all platform-wide avatar characters,\nand automatically created when a character model is imported into Studio.\nIt's possible to manually add a `HumanoidRootPart` to a model by adding a\n`Class.Part` named `HumanoidRootPart` and ensuring it's the root part of\nthe assembly.\n\nUse this property to reference the specific `HumanoidRootPart` without\nsearching the model hierarchy. You can get or set the `Class.CFrame` of\nthis part to change position or reorient the entire character model.\n\nFor R15 or higher-fidelity characters, the `Class.Model.PrimaryPart` of\nthe `Class.Player.Character` model is also set to `HumanoidRootPart`.\n\nWhile R6 characters also include a `HumanoidRootPart`, the R6 characters,\n`Class.Model.PrimaryPart` is set to the `Head` part.\n",
+      "code_samples": [],
+      "type": "BasePart",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarBehavior"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

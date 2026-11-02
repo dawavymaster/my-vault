@@ -1,0 +1,60 @@
+{
+  "symbol_id": "classes/TextChatService/methods/TextChatService:CanUsersChatAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextChatService.yaml",
+  "source_sha256": "303df4257784e0036ff24b2676c8f9e6e34e9084a995182c6daaa95212d50120",
+  "member_sha256": "d5a4f861bd7405d0bdee67dadbb0b7c3eec73b03e2a29f2d6b814fed272770e7",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "TextChatService:CanUsersChatAsync",
+      "summary": "Determines whether or not two users can receive messages from each other.\n",
+      "description": "Determines whether or not two users can receive messages from each other.\nBoth users must be in the current server, otherwise an error will occur.\n\nFactors such as incompatible parental control settings or blocked status\nmay prevent the delivery of messages between users\n(`Class.TextChannel|TextChannels` internally use this result to determine\nwhether to deliver messages between users). Note that this method is only\navailable for use in a `Class.Script` with\n`Class.Script.RunContext|RunContext` of `Enum.RunContext.Server` or\n`Enum.RunContext.Legacy`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "userIdFrom",
+          "type": "User",
+          "default": null,
+          "summary": "The `Class.Player.UserId` of the potential message sender.\n"
+        },
+        {
+          "name": "userIdTo",
+          "type": "User",
+          "default": null,
+          "summary": "The `Class.Player.UserId` of the potential message receiver.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": "A boolean indicating whether the two users can exchange messages.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

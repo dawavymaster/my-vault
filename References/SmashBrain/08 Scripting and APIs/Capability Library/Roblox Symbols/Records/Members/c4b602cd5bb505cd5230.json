@@ -1,0 +1,56 @@
+{
+  "symbol_id": "classes/SocialService/methods/SocialService:GetPlayersByPartyId",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SocialService.yaml",
+  "source_sha256": "574cd9b785d9d91e8688c0b7828cefe24475dc74083c43147d5b81b8284554a6",
+  "member_sha256": "2e18fa15845a466af131ce193c833f1b715f101dfa3139c37474c258d4ebad7e",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "SocialService:GetPlayersByPartyId",
+      "summary": "Returns a table of all presently connected `Class.Player` objects whose\n`Class.Player.PartyId` property matches the passed `partyId`.\n",
+      "description": "Returns a table of all presently connected `Class.Player` objects whose\n`Class.Player.PartyId` property matches the provided `partyId`. This\nmethod behaves similarly to `Class.Players:GetPlayers()` but filters the\nresults to include only those players belonging to the specified party.\n\nTo test this service in your experience, use the\n[Party Simulator](../../../studio/testing-modes.md#party-simulation) in\nRoblox Studio or publish the experience and play it in the Roblox\napplication.\n",
+      "code_samples": [
+        "SocialService-GetPlayersByPartyId",
+        "Party-Team-Integration"
+      ],
+      "parameters": [
+        {
+          "name": "partyId",
+          "type": "string",
+          "default": null,
+          "summary": "The unique identifier of the party to filter players by, corresponding\nto a `Class.Player.PartyId` value.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "List<Player>",
+          "summary": "A table of `Class.Player` objects whose `Class.Player.PartyId`\nproperty matches the passed `partyId`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Social"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/AlignOrientation/properties/AlignOrientation.SecondaryAxis",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AlignOrientation.yaml",
+  "source_sha256": "747e15c75eaebece0f6807b983e50fac48d58e02867590bb6c17f9870d755981",
+  "member_sha256": "5dc943432153fd37685df25cf8bd9ea1152fb6ec7a2d793b7a79a4061d18ed94",
+  "source_ordinals": [
+    11
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AlignOrientation.SecondaryAxis",
+      "summary": "The direction of the goal's **Y** axis, represented as a unit\n`Datatype.Vector3`.\n",
+      "description": "The direction of the goal's **Y** axis, represented as a unit\n`Datatype.Vector3`. Only used when `Class.AlignOrientation.Mode|Mode` is\n`Enum.OrientationAlignmentMode|OneAttachment`.\n",
+      "code_samples": [],
+      "type": "Vector3",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "TargetOrientation",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

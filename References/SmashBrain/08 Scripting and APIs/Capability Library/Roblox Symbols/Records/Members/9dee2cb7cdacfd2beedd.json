@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/VoiceChatService/methods/VoiceChatService:IsVoiceEnabledForUserIdAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VoiceChatService.yaml",
+  "source_sha256": "2663db4c7b90876b637ea0f740a9987084c7e8f17b8e8048d48c18bf0941dae8",
+  "member_sha256": "191068e40a7b6352781e323f2e7d3b64608f0ec2091c8d3e6f54aa197bc5d7fe",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "VoiceChatService:IsVoiceEnabledForUserIdAsync",
+      "summary": "Returns whether or not the given user has voice enabled.\n",
+      "description": "Returns whether or not the given user has voice enabled. On the\nclient-side, this can only be used to check the voice status of the local\nplayer. On the server-side, this can only check the voice status for\nplayers in that server.\n\nThis function can throw an error if the HTTP call fails.\n",
+      "code_samples": [
+        "VoiceChatService-IsVoiceEnabledForUserIdAsync"
+      ],
+      "parameters": [
+        {
+          "name": "userId",
+          "type": "User",
+          "default": null,
+          "summary": "The `Class.Player.UserId` to check.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": "If that user has voice enabled.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Audio",
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

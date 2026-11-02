@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/Humanoid/events/Humanoid.CustomStatusAdded",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "78b773cf1ea44b662511cd3b1816760968d17054f15c2d7f5c5839813f38fef4",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Humanoid.CustomStatusAdded",
+      "summary": "Fired when a status is added to the Humanoid.\n",
+      "description": "The CustomStatusAdded event fires when a status is added to the Humanoid\nvia the `Class.Humanoid:AddCustomStatus()` method.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "status",
+          "type": "string",
+          "default": null,
+          "summary": "The name of the custom status that was added.\n"
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This item is deprecated, as it was a part of the unfinished RbxStatus\nlibrary which would have allowed you to add conditions to a Humanoid. Do\nnot use it for new work.\n",
+      "security": "None",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

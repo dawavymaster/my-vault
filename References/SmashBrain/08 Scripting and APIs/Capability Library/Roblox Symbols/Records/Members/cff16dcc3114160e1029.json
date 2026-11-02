@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/PackageLink/properties/PackageLink.AutoUpdate",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PackageLink.yaml",
+  "source_sha256": "99e43bd75722c3c023fd4ee2a82eb686ac002e46e8788703b43bddf40d39a2e3",
+  "member_sha256": "66d60e05e3379837c71c80eab5b25a60b71bf590f3dedf6e4c24dfc8ce5ad38b",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "PackageLink.AutoUpdate",
+      "summary": "When this property is set to true, the package associated with the given\n`Class.PackageLink` automatically updates to the latest version.\n",
+      "description": "When this property is set to true, the package associated with the given\n`Class.PackageLink` will be automatically updated to the latest version.\nBy default, this property is false upon creation of a package.\n\nThis property lets you decide if a given package should be automatically\nupdated to the latest version when entering a given place. The game\nperiodically checks for new updates while a place is open.\n\nThis property is visible and configurable in the Properties window in\nStudio.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "RobloxScriptSecurity",
+        "write": "RobloxScriptSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Link",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AssetRead"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

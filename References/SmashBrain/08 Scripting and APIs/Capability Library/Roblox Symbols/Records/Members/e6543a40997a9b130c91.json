@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/Workspace/properties/Workspace.RenderingCacheOptimizations",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Workspace.yaml",
+  "source_sha256": "2b92adb3943e0ed523ad8df7289e83753da8421e71f469279cb8d0162197fc80",
+  "member_sha256": "aca4bbefc60c779d57445dce04d7398a8ac5baea3888f9442c07d0a500280635",
+  "source_ordinals": [
+    35
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Workspace.RenderingCacheOptimizations",
+      "summary": "Controls whether rendering cache optimizations are enabled.\n",
+      "description": "Controls whether the engine caches rendering state data to reduce\nredundant per-frame work. When enabled, the renderer can skip recomputing\nstate for static objects, improving frame rates in scenes with many parts.\n",
+      "code_samples": [],
+      "type": "RenderingCacheOptimizationMode",
+      "tags": [
+        "NotScriptable"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "WorldRoot"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

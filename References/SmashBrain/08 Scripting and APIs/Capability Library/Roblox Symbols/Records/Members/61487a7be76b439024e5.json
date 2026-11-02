@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/WorldRoot/methods/WorldRoot:IsRegion3EmptyWithIgnoreList",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/WorldRoot.yaml",
+  "source_sha256": "6f49529f617f2c423fc5d5c71028e68d8c181f3ef31ad6fb26a6a05e7c262f2b",
+  "member_sha256": "46bd16c42f0c762216fe26faee2824420410e54de8e9445f7396fbb1e16238bf",
+  "source_ordinals": [
+    21
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "WorldRoot:IsRegion3EmptyWithIgnoreList",
+      "summary": "Returns a boolean indicating whether there are no\n`Class.BasePart|BaseParts` within the given `Datatype.Region3`, ignoring\nany `Class.BasePart|BaseParts` that are descendants of the objects within\nthe given ignore list.\n",
+      "description": "Returns a boolean indicating whether there are no\n`Class.BasePart|BaseParts` within the given `Datatype.Region3`, ignoring\nany `Class.BasePart|BaseParts` that are descendants of the objects within\nthe given ignore list. If a `nil` value is given in the ignore list,\ninstances after this value will not be ignored.\n\nThis function only returns if a region is empty or not. Developers looking\nto find specific `Class.BasePart|BaseParts` in a region should use\n`Class.WorldRoot:FindPartsInRegion3WithIgnoreList()`.\n\nThis function is a variant of `Class.WorldRoot:IsRegion3Empty()` with the\naddition of an ignore list. In cases where an inclusion list is required\ninstead, developers should check to see if any parts are returned by\n`Class.WorldRoot:FindPartsinRegion3WithWhitelist()`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "region",
+          "type": "Region3",
+          "default": null,
+          "summary": "The `Datatype.Region3` to be checked.\n"
+        },
+        {
+          "name": "ignoreDescendentsTable",
+          "type": "Instances",
+          "default": null,
+          "summary": "An array of objects to be ignored.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": "True if the `Datatype.Region3` is empty.\n"
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This function has been deprecated. Use\n`Class.WorldRoot:GetPartBoundsInBox()` along with `Datatype.OverlapParams`\nfor new work.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Model"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

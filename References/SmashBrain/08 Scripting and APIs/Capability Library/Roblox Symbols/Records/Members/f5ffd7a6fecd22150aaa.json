@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/Humanoid/events/Humanoid.Ragdoll",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "e8e389d0874a5d31aaf40680125375dabd821b6b28817a586706d0bbe4e89ec5",
+  "source_ordinals": [
+    13
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Humanoid.Ragdoll",
+      "summary": "Fires when the `Class.Humanoid` enters or leaves the `Ragdoll`\n`Enum.HumanoidStateType`.\n",
+      "description": "This event fires when the `Class.Humanoid` enters or leaves the `Ragdoll`\n`Enum.HumanoidStateType`.\n\nThe `active` parameter will have the value `true` or `false` to indicate\nentering or leaving.\n\nUse `Class.Humanoid:SetStateEnabled()` to disable the GettingUp state to\nstay in the Ragdoll state.\n\nSee also:\n\n- `Class.Humanoid.FallingDown` for the `Class.Humanoid` event connected\n  with the `FallingDown` state, which behaves similarly to `Ragdoll`\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "active",
+          "type": "boolean",
+          "default": null,
+          "summary": "Whether the `Class.Humanoid` is entering or leaving the `Ragdoll`\n`Enum.HumanoidStateType`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "AvatarBehavior"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

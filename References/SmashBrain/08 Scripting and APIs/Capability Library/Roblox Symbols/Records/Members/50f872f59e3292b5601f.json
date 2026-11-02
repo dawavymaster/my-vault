@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Players/methods/Players:GetPlayers",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Players.yaml",
+  "source_sha256": "c7a3719b9687885cd322b592f941378d666b7dac7e6ffa475567b60820526362",
+  "member_sha256": "49739380a90b0c935f86788965b906c17829b29fc4adef13d91aafe841b53453",
+  "source_ordinals": [
+    17
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Players:GetPlayers",
+      "summary": "Returns a table of all presently connected `Class.Player` objects.\n",
+      "description": "This method returns a table of all presently connected `Class.Player`\nobjects. It functions the same way `Class.Instance:GetChildren()` would\nexcept that it only returns `Class.Player` objects found under\n`Class.Players`. When used with a `for` loop, it is useful for iterating\nover all players in an experience.\n\n```lua\nlocal Players = game:GetService(\"Players\")\n\nfor _, player in Players:GetPlayers() do\n\tprint(player.Name)\nend\n```\n\nScripts that connect to `Class.Players.PlayerAdded` are often trying to\nprocess every Player that connects to the experience. This method is\nuseful for iterating over already-connected players that wouldn't fire\n`Class.Players.PlayerAdded|PlayerAdded`. Using this method ensures that no\nplayer is missed!\n\n```lua\nlocal Players = game:GetService(\"Players\")\n\nlocal function onPlayerAdded(player)\n\tprint(\"Player: \" .. player.Name)\nend\n\nfor _, player in Players:GetPlayers() do\n\tonPlayerAdded(player)\nend\nPlayers.PlayerAdded:Connect(onPlayerAdded)\n```\n",
+      "code_samples": [
+        "Give-Sparkles-to-Everyone"
+      ],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "List<Player>",
+          "summary": "A table containing all the players in the server.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

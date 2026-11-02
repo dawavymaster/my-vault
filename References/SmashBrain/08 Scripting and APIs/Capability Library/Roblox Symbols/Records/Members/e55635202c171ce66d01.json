@@ -1,0 +1,75 @@
+{
+  "symbol_id": "datatypes/NumberSequence/constructors/NumberSequence.new",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/NumberSequence.yaml",
+  "source_sha256": "d0ff170379209a3c442519987911fbf6d5793f4a7e217549aeb46f1e5373ebfd",
+  "member_sha256": "43b56908b643f84ed0feb81c68e85bc116cc30e193acd87bb1fb94680bf79e71",
+  "source_ordinals": [
+    0,
+    1,
+    2
+  ],
+  "member_kind": "constructors",
+  "source_members": [
+    {
+      "name": "NumberSequence.new",
+      "summary": "Returns a `Datatype.NumberSequence` with the start and end values set to\nthe provided `n`.\n",
+      "description": "Returns a `Datatype.NumberSequence` with the start and end values set to\nthe provided `n`.\n\n```lua\nlocal numberSequence = NumberSequence.new(n)\n-- Equivalent to\nlocal numberSequence = NumberSequence.new{\n    NumberSequenceKeypoint.new(0, n),\n    NumberSequenceKeypoint.new(1, n)\n}\n```\n",
+      "parameters": [
+        {
+          "name": "n",
+          "type": "number",
+          "default": null,
+          "summary": "The constant value used for both the start and end keypoints of the\nsequence.\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    },
+    {
+      "name": "NumberSequence.new",
+      "summary": "Returns a `Datatype.NumberSequence` of two keypoints with `n0` as the\nstart value and `n1` as the end value.\n",
+      "description": "Returns a `Datatype.NumberSequence` of two keypoints with `n0` as the\nstart value and `n1` as the end value.\n\n```lua\nlocal numberSequence = NumberSequence.new(n0, n1)\n-- Equivalent to\nlocal numberSequence = NumberSequence.new{\n    NumberSequenceKeypoint.new(0, n0),\n    NumberSequenceKeypoint.new(1, n1)\n}\n```\n",
+      "parameters": [
+        {
+          "name": "n0",
+          "type": "number",
+          "default": null,
+          "summary": "The value at the start of the sequence (time 0).\n"
+        },
+        {
+          "name": "n1",
+          "type": "number",
+          "default": null,
+          "summary": "The value at the end of the sequence (time 1).\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    },
+    {
+      "name": "NumberSequence.new",
+      "summary": "Returns a `Datatype.NumberSequence` from an array of\n`Datatype.NumberSequenceKeypoint|NumberSequenceKeypoints`.\n",
+      "description": "Returns a `Datatype.NumberSequence` from an array of\n`Datatype.NumberSequenceKeypoint|NumberSequenceKeypoints`. The keypoints\nmust be provided in a non-descending time value order. At least two\nkeypoints must be provided, and they must have a time value of `0` (first)\nand `1` (last).\n\n```lua\nlocal numberSequence = NumberSequence.new{\n    NumberSequenceKeypoint.new(0, 0),\n    NumberSequenceKeypoint.new(0.5, 0.5, 0.25),\n    NumberSequenceKeypoint.new(1, 1)\n}\n```\n",
+      "parameters": [
+        {
+          "name": "Keypoints",
+          "type": "Array",
+          "default": null,
+          "summary": "An array of `Datatype.NumberSequenceKeypoint|NumberSequenceKeypoints`\nordered by non-descending time, starting at time 0 and ending at time\n1, with a maximum of 20 keypoints.\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

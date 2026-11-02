@@ -1,0 +1,52 @@
+{
+  "symbol_id": "classes/TextFilterTranslatedResult/methods/TextFilterTranslatedResult:GetTranslationForLocale",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextFilterTranslatedResult.yaml",
+  "source_sha256": "fc429e5462baabc2b5854a046c979553531d9ebb68ff3aa33c2b8d003e0b2ffd",
+  "member_sha256": "1a397fc41bbd728cd532746414357b0e6bac114a22da683e4327bb63a2b873d4",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "TextFilterTranslatedResult:GetTranslationForLocale",
+      "summary": "Returns the filtered translation of the source text for the given locale.\n",
+      "description": "Returns the filtered `Class.TextFilterResult` for the translation of the\nsource text into `locale`, or `nil` if the result contains no translation\nfor that locale. The `locale` argument is normalized to its language\nbefore lookup, so locale variants that share a language resolve to the\nsame translation.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "locale",
+          "type": "string",
+          "default": null,
+          "summary": "The locale identifier of the translation to retrieve.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "TextFilterResult",
+          "summary": "The filtered `Class.TextFilterResult` for the requested locale, or\n`nil` if the result contains no translation for it.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/EditableMesh/methods/EditableMesh:GetBoneCFrame",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/EditableMesh.yaml",
+  "source_sha256": "651ee351f71685090ff2cd1583c46a71bf7e7dc20bef423a7b9e349ff05b5576",
+  "member_sha256": "fb40755c3175b496ae1911b471b53bd6e14935ee60d0ae965ebe613d86398a6e",
+  "source_ordinals": [
+    24
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "EditableMesh:GetBoneCFrame",
+      "summary": "Returns the initial `Datatype.CFrame` of the bone in the bind pose of the\nmesh.\n",
+      "description": "Returns the initial `Datatype.CFrame` of the bone in the bind pose of the\nmesh, in the mesh's local space.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "boneId",
+          "type": "int64",
+          "default": null,
+          "summary": "Bone ID for which to get the `Datatype.CFrame`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "CFrame",
+          "summary": "Initial `Datatype.CFrame` of the bone in the bind pose of the mesh, in\nthe mesh's local space.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": [
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

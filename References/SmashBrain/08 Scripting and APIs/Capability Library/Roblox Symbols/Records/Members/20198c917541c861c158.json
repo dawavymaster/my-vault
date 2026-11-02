@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/Humanoid/properties/Humanoid.Torso",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "5e10a74cb5afc47187f4b6024895663d28d9bdb8a391ac82622dde2c64048fe9",
+  "source_ordinals": [
+    32
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Humanoid.Torso",
+      "summary": "A reference to a humanoid's root driving part.\n",
+      "description": "A reference to a humanoid's root driving part. Contrary to the name of\nthis property, it will only point to the Torso part if a humanoid doesn't\nhave a HumanoidRootPart.\n",
+      "code_samples": [],
+      "type": "BasePart",
+      "tags": [
+        "Hidden",
+        "NotReplicated",
+        "Deprecated"
+      ],
+      "deprecation_message": "This instance only works with the old R6 rig. It will not work with the\nR15 rig and should not be used in new work not using the R6 rig.\n",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": false
+      },
+      "capabilities": [
+        "AvatarBehavior"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

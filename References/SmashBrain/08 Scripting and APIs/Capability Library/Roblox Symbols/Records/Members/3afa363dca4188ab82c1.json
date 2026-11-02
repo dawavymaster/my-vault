@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Workspace/properties/Workspace.NextGenerationReplication",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Workspace.yaml",
+  "source_sha256": "2b92adb3943e0ed523ad8df7289e83753da8421e71f469279cb8d0162197fc80",
+  "member_sha256": "3aee80af1dacf20c9d4fd81e62d235801dfee2f21c66295be9b5474788a43c38",
+  "source_ordinals": [
+    25
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Workspace.NextGenerationReplication",
+      "summary": "When `true`, enables an alternate replication system that alters and\nimproves how properties are replicated under the hood.\n",
+      "description": "When `true`, enables an alternate replication system that alters and\nimproves how properties are replicated under the hood; note that when\n`true`, you should not rely on the ordering of property replication and\nremote events.\n",
+      "code_samples": [],
+      "type": "RolloutState",
+      "tags": [
+        "NotScriptable"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "WorldRoot"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

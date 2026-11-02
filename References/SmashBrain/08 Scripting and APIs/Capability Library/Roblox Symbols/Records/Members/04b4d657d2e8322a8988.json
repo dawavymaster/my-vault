@@ -1,0 +1,68 @@
+{
+  "symbol_id": "classes/GeometryService/methods/GeometryService:SubtractAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GeometryService.yaml",
+  "source_sha256": "716defe01b4825672cb75a0c0726184292832abee706f3ced39ccd342dcc96d6",
+  "member_sha256": "ac0c77ac4d5e40ea8240691115e08406dd5098f4cd0d6741cb67b5a63416cfda",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "GeometryService:SubtractAsync",
+      "summary": "Creates one or more `Class.PartOperation|PartOperations` or\n`Class.MeshPart|MeshParts` from one part minus the space occupied by other\nparts.\n",
+      "description": "Creates one or more `Class.PartOperation|PartOperations` or\n`Class.MeshPart|MeshParts` consisting of the space occupied by one part\nminus the space occupied by the other parts. Primitive `Class.Part|Parts`,\n`Class.PartOperation|PartOperations`, and `Class.MeshPart|MeshParts` are\nsupported as inputs, but not `Class.Terrain`.\n\nSimilarly to `Class.Instance:Clone()|Clone()`, the returned parts have no\nset `Class.Instance.Parent|Parent`. In most cases, you should parent the\nresults to the same place as the main part, then\n`Class.Instance.Destroy|Destroy()` the original parts.\n\nThis function replaces `Class.BasePart:SubtractAsync()`. Go to that page\nfor a description of the differences.\n\nFor more information and detailed examples, see\nhttps://create.roblox.com/docs/parts/solid-modeling#in-experience-solid-modeling.\n",
+      "code_samples": [
+        "GeometryService-SubtractAsync"
+      ],
+      "parameters": [
+        {
+          "name": "part",
+          "type": "Instance",
+          "default": null,
+          "summary": "Main `Class.Part`, `Class.PartOperation`, or `Class.MeshPart` to\noperate on.\n"
+        },
+        {
+          "name": "parts",
+          "type": "Array",
+          "default": null,
+          "summary": "Array of parts to subtract from the main part.\n"
+        },
+        {
+          "name": "options",
+          "type": "Dictionary",
+          "default": "nil",
+          "summary": "Options table containing all the controls for the method:\n\n- `CollisionFidelity` — The value of\n  `Class.TriangleMeshPart.CollisionFidelity|CollisionFidelity` in the\n  resulting parts.\n- `RenderFidelity` — The value of\n  `Class.PartOperation.RenderFidelity|RenderFidelity` or\n  `Class.MeshPart.RenderFidelity|RenderFidelity` in the resulting\n  parts.\n- `FluidFidelity` — The value of\n  `Class.TriangleMeshPart.FluidFidelity|FluidFidelity` in the\n  resulting parts.\n- `SplitApart` — Boolean controlling whether the objects should all be\n  kept together or properly split apart. Default is `true` (split).\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "One or more `Class.PartOperation|PartOperations` or\n`Class.MeshPart|MeshParts`. If the input contained any\n`Class.MeshPart|MeshParts`, then the results will always be\n`Class.MeshPart|MeshParts`.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "CSG"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

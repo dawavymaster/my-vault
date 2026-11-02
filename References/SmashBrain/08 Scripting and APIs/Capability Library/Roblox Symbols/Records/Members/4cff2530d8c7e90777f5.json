@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Wire/properties/Wire.TargetName",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Wire.yaml",
+  "source_sha256": "0925d97194d0f0c211e911ed32b98a15327dde12e891767ca080fac14191cbb5",
+  "member_sha256": "18d5bcf40408d8ae041b55dfdaeedb21ccf9cc2ac729d4bbb156d980c5bc32fa",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Wire.TargetName",
+      "summary": "The name of the pin on `Class.Wire.TargetInstance|TargetInstance` that is\nreceiving a stream.\n",
+      "description": "The name of the pin on `Class.Wire.TargetInstance|TargetInstance` that is\nreceiving a stream. At the moment, audio instances typically have an\n**Input** pin, but `Class.AudioCompressor` has an additional **Sidechain**\npin. This may expand in the future.\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Connections",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

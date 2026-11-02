@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/TriangleMeshPart/properties/TriangleMeshPart.FluidFidelity",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TriangleMeshPart.yaml",
+  "source_sha256": "ba418eb13e367621557b53df5ba89886e402a975a54443c3f8b29db740095333",
+  "member_sha256": "8cc8fa1d5a490c310a88768a7a0bc1da3d612c78b8f8ca4ffdc56786b239bd49",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TriangleMeshPart.FluidFidelity",
+      "summary": "Determines the geometric representation used to compute aerodynamic forces\nand torques.\n",
+      "description": "Controls which geometric representation the physics engine uses when it\ncomputes aerodynamic (fluid) forces and torques for the part. It defaults\nto `Enum.FluidFidelity.Automatic`, in which the engine selects a\nrepresentation on your behalf.\n\n- `Enum.FluidFidelity.Automatic` — the engine chooses the representation;\n  it currently evaluates fluid forces against the part's collision\n  geometry.\n- `Enum.FluidFidelity.UseCollisionGeometry` — fluid forces are evaluated\n  against the part's collision geometry, matching the shape used for\n  collision detection.\n- `Enum.FluidFidelity.UsePreciseGeometry` — fluid forces are evaluated\n  against the part's precise mesh geometry, producing more accurate forces\n  at a higher computational cost.\n\nBecause this property has plugin-level write security, it is configured in\nStudio rather than assigned by runtime scripts.\n\nThis setting only affects a part while fluid forces are active for the\nplace, which is governed by `Class.Workspace.FluidForces` (an\n`Enum.FluidForces` value that defaults to `Default`; setting it to\n`Experimental` enables the aerodynamic force model). When fluid forces are\nnot applied to the part, the chosen fidelity has no effect.\n",
+      "code_samples": [],
+      "type": "FluidFidelity",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": false
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "BasePart"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

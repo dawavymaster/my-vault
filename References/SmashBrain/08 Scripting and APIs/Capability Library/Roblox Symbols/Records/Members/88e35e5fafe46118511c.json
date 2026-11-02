@@ -1,0 +1,60 @@
+{
+  "symbol_id": "classes/AssetService/methods/AssetService:PromptImportAnimationClipFromVideoAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AssetService.yaml",
+  "source_sha256": "44605093ec1bbabbb7eecf9ffe139040bf3e4a77011fd78fe989f16e2b93c2c1",
+  "member_sha256": "7f92085cf224d7a74fb4c6c331a168a12182b839a076704249995b9b8694e7b3",
+  "source_ordinals": [
+    21
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AssetService:PromptImportAnimationClipFromVideoAsync",
+      "summary": "Prompts the specified player to select and upload a video, which is then\nconverted into an `Class.AnimationClip`.\n",
+      "description": "Prompts the given `player` to select and upload a video on their own\nclient, then converts the uploaded video into an `Class.AnimationClip` and\nreturns it. The player must grant consent through the prompt before the\nupload proceeds; if they decline or provide no input, the method resolves\nwith `Enum.AnimationClipFromVideoStatus.Cancelled` and no clip.\n\nThis method can only be called from the server. The returned\n`Enum.AnimationClipFromVideoStatus` reports success or the reason\nprocessing failed.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "player",
+          "type": "Player",
+          "default": null,
+          "summary": "The player who is prompted, on their own client, to select and upload\na video. The player's consent is required before the video is\nuploaded.\n"
+        },
+        {
+          "name": "progressCallback",
+          "type": "Function",
+          "default": null,
+          "summary": "A function that receives status updates (an\n`Enum.AnimationClipFromVideoStatus` value) while the video is uploaded\nand processed.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "A tuple containing an `Enum.AnimationClipFromVideoStatus` describing\nthe outcome and, on success, the resulting `Class.AnimationClip`\n(`nil` otherwise).\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AssetManagement"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,46 @@
+{
+  "symbol_id": "libraries/string/functions/string.gmatch",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/libraries/string.yaml",
+  "source_sha256": "38fa6717571966c688736e54bbb9fd5a60a95348cc7d361ce3f34cb313a41554",
+  "member_sha256": "7834bf4e942a33ae913d73429181e79a87b46ab5785e0a3cbd7a16467de7ce04",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "string.gmatch",
+      "summary": "Returns an iterator function that returns the next captures from pattern\nover the string `s` each time it's called.\n",
+      "description": "Returns an iterator function that, each time it is called, returns the\nnext captures from `pattern` over the string `s`. If the pattern has no\ncaptures, the whole match is returned on each call.\n\nThe iterator is typically used in a generic `for` loop. When the pattern\ncontains capture groups, each call returns the captured substrings as\nseparate values. An empty match (zero-width) advances past the current\nposition by one character to avoid an infinite loop.\n\n```lua\n-- Iterate over all words in a sentence\nfor word in string.gmatch(\"Hello Roblox world\", \"%a+\") do\n    print(word)\nend\n-- Hello\n-- Roblox\n-- world\n\n-- Extract key-value pairs using captures\nlocal t = {}\nfor key, value in string.gmatch(\"name=Roblox, version=1.0\", \"(%w+)=(%w[%w.]*)\") do\n    t[key] = value\nend\nprint(t.name, t.version) -- Roblox 1.0\n\n-- Collect all digits\nlocal digits = {}\nfor d in string.gmatch(\"abc123def456\", \"%d+\") do\n    table.insert(digits, d)\nend\nprint(table.concat(digits, \", \")) -- 123, 456\n```\n",
+      "parameters": [
+        {
+          "name": "s",
+          "type": "string",
+          "default": null,
+          "summary": "The string to search for pattern matches.\n"
+        },
+        {
+          "name": "pattern",
+          "type": "string",
+          "default": null,
+          "summary": "The pattern to match repeatedly against the string.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "function",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "code_samples": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "library",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

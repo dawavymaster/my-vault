@@ -1,0 +1,52 @@
+{
+  "symbol_id": "classes/Animator/methods/Animator:GetTrackByAnimationId",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Animator.yaml",
+  "source_sha256": "50007c07a12924dde194fcb57afdf95db1fab19d414b32b1e4c14338dfe6e46b",
+  "member_sha256": "ba79a45bfb4abbdae579f0959fcdccff6b30057c44c069b61057ab93c1e9cdca",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Animator:GetTrackByAnimationId",
+      "summary": "Returns an existing `Class.AnimationTrack` on this `Class.Animator` that\nwas loaded from an `Class.Animation` with the given animation ID. Unlike\n`Class.Animator:LoadAnimation()|LoadAnimation()`, this method does not\ncreate a new `Class.AnimationTrack` instance.\n",
+      "description": "Returns an existing `Class.AnimationTrack` on this `Class.Animator` that\nwas loaded from an `Class.Animation` with the given animation ID. Unlike\n`Class.Animator:LoadAnimation()|LoadAnimation()`, this method does **not**\ncreate a new `Class.AnimationTrack` instance; it only looks up a track\nthat was previously loaded.\n\nIf multiple tracks have been loaded for the same animation ID, this method\nreturns the first match. If no matching track exists, it returns `nil`.\n",
+      "code_samples": [
+        "Animator-GetTrackByAnimationId"
+      ],
+      "parameters": [
+        {
+          "name": "animationId",
+          "type": "ContentId",
+          "default": null,
+          "summary": "The asset ID of the `Class.Animation` whose loaded track should be\nretrieved.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "AnimationTrack?",
+          "summary": "The first `Class.AnimationTrack` on this `Animator` that was loaded\nfrom the given animation ID, or `nil` if none has been loaded.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Animation"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Workspace/properties/Workspace.ClientAnimatorThrottling",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Workspace.yaml",
+  "source_sha256": "2b92adb3943e0ed523ad8df7289e83753da8421e71f469279cb8d0162197fc80",
+  "member_sha256": "7cba00c17bda11cf3752d62a8fdc1fa529d0593f06cdd93989a4cb425487b5a6",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Workspace.ClientAnimatorThrottling",
+      "summary": "Specifies the animation throttling mode for the local client.\n",
+      "description": "Specifies the `Enum.ClientAnimatorThrottlingMode` to use for the local\nclient.\n\nWhen enabled, animations on remotely-simulated `Class.Model` instances\nwill begin to throttle. The throttler calculates throttling intensity\nusing:\n\n- Visibility of a `Class.Model` in relation to the `Class.Camera`\n- In-game FPS\n- Number of active animations\n",
+      "code_samples": [],
+      "type": "ClientAnimatorThrottlingMode",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Animation"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "WorldRoot"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

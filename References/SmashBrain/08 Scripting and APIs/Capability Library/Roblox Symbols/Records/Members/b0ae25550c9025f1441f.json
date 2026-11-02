@@ -1,0 +1,36 @@
+{
+  "symbol_id": "datatypes/Collection/methods/Collection:ForEach",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/Collection.yaml",
+  "source_sha256": "fd259432d4592c6d8e81f549e06d7ddd0ee68c7b6cc125ac93a8df3a51925dd4",
+  "member_sha256": "f95b3e06edbb760ceb9ed540bd9336479c71b3e1e0fbd9990cb4318d7d12344f",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Collection:ForEach",
+      "summary": "Invokes a function once for each instance currently in the collection.\n",
+      "description": "Iterates over the instances currently in the collection, calling\n`callback` with each one. `ForEach()` operates on a snapshot taken at call\ntime, so it is safe to add, remove, or destroy instances from within the\ncallback; instances that begin matching during iteration are not visited.\nCalling `ForEach()` after the collection has been destroyed raises an\nerror.\n",
+      "parameters": [
+        {
+          "name": "callback",
+          "type": "function",
+          "default": null,
+          "summary": "A function called with each instance currently in the collection.\n"
+        }
+      ],
+      "returns": [],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,41 @@
+{
+  "symbol_id": "datatypes/InstanceHandle/methods/InstanceHandle:Wait",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/InstanceHandle.yaml",
+  "source_sha256": "001fc6cf8ad79a863fe4a5826d775d6ffbc3af9a84967135312fb5cb60924596",
+  "member_sha256": "dfd779db542eb9d286fa7654eb507483e74df4449380f0a2247e928b0e38b9a4",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "InstanceHandle:Wait",
+      "summary": "Yields until the referenced `Class.Instance` is available locally, then\nreturns it.\n",
+      "description": "Returns `nil` if the handle is empty, the target is inaccessible to the\ncalling script, or `timeout` elapses first. `Wait()` returns immediately\nwhen the target is already available and when the handle is empty.\n\nPass a timeout whenever you can't guarantee that the target reaches the\ncaller. A target that's destroyed before it replicates leaves a handle\nthat never resolves, and a `Wait()` with no timeout never returns. A\npending wait can't be cancelled: `Library.task.cancel()` stops your\ncoroutine, but the wait isn't unregistered until the target arrives or the\ntimeout elapses.\n\n`timeout` must be a number greater than zero. Throws if `timeout` is zero,\nnegative, or not a number.\n",
+      "parameters": [
+        {
+          "name": "timeout",
+          "type": "number?",
+          "default": null,
+          "summary": "How long to wait, in seconds. Must be greater than zero. Waits\nindefinitely when omitted.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Instance?",
+          "summary": "The referenced instance, or `nil` if the handle is empty, the target\nis inaccessible to the calling script, or `timeout` elapses first.\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

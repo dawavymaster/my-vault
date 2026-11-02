@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/UserSettings/methods/UserSettings:IsUserFeatureEnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UserSettings.yaml",
+  "source_sha256": "a322616ee33f452a018a0ee65ca84519c520d7225b0d71f4c7d47af4b476c001",
+  "member_sha256": "c4ccf1a725b9b92210a9b16be4f7bb4d72551cba06cfbd395c2218e9d3b48407",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "UserSettings:IsUserFeatureEnabled",
+      "summary": "Returns true if the specified user feature is enabled. This will throw an\nerror if the user feature does not exist.\n",
+      "description": "Returns true if the specified user feature is enabled. This will throw an\nerror if the user feature does not exist.\n\nThis function checks user features whose names start with `\"User\"`. It is\nintended for Roblox-created scripts.\n",
+      "code_samples": [
+        "IsUserFeatureEnabled-Sample"
+      ],
+      "parameters": [
+        {
+          "name": "name",
+          "type": "string",
+          "default": null,
+          "summary": "The name of the user feature to check. Must begin with the `User`\nprefix.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": "`true` if the named user feature exists and is enabled; otherwise\n`false`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GenericSettings"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

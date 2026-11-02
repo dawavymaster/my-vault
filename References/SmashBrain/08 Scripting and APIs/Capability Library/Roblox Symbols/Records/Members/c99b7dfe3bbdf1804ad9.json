@@ -1,0 +1,52 @@
+{
+  "symbol_id": "classes/Humanoid/methods/Humanoid:GetStateEnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "66b80db1d53191a8c6048706f0f42a74a92cbb447a988b9ff1e95e396ce12e23",
+  "source_ordinals": [
+    18
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Humanoid:GetStateEnabled",
+      "summary": "Returns whether a `Enum.HumanoidStateType` is enabled for the\n`Class.Humanoid`.\n",
+      "description": "The GetStateEnabled method returns whether a `Enum.HumanoidStateType` is\nenabled for the `Class.Humanoid`.\n\nThe humanoid state describes the activity the humanoid is currently doing.\n\nWhen a particular `Enum.HumanoidStateType` is disabled, the humanoid can\nnever enter that state. This is true regardless if the attempt to change\nstate is made using `Class.Humanoid:ChangeState()` or Roblox internal\nhumanoid code.\n\nSee also:\n\n- For an event that fires when a humanoid state is enabled or disabled see\n  `Class.Humanoid.StateEnabledChanged`\n- To enable or disable a `Class.Humanoid` state use\n  `Class.Humanoid:SetStateEnabled()`\n",
+      "code_samples": [
+        "setting-and-getting-humanoid-states"
+      ],
+      "parameters": [
+        {
+          "name": "state",
+          "type": "HumanoidStateType",
+          "default": null,
+          "summary": "The given `Enum.HumanoidStateType`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": "Whether the given `Enum.HumanoidStateType` is enabled.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": [
+        "AvatarBehavior"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

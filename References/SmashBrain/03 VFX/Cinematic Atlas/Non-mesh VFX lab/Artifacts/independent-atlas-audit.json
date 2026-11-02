@@ -1,0 +1,79 @@
+{
+  "utc": "2026-10-16T08:32:19.291066+00:00",
+  "tests": [
+    {
+      "name": "v1 saved payload and gutter audit",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "name": "v1 swapped cells rejected",
+      "passed": true,
+      "errors": [
+        "frame1 payload/order mismatch",
+        "frame4 payload/order mismatch"
+      ]
+    },
+    {
+      "name": "v1 alpha in gutter rejected",
+      "passed": true,
+      "errors": [
+        "frame0 alpha gutter contamination"
+      ]
+    },
+    {
+      "name": "v1 truncated dimensions rejected",
+      "passed": true,
+      "errors": [
+        "atlas dimensions or channels invalid"
+      ]
+    },
+    {
+      "name": "v2 saved payload and gutter audit",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "name": "v2 swapped cells rejected",
+      "passed": true,
+      "errors": [
+        "frame1 payload/order mismatch",
+        "frame4 payload/order mismatch"
+      ]
+    },
+    {
+      "name": "v2 alpha in gutter rejected",
+      "passed": true,
+      "errors": [
+        "frame0 alpha gutter contamination"
+      ]
+    },
+    {
+      "name": "v2 truncated dimensions rejected",
+      "passed": true,
+      "errors": [
+        "atlas dimensions or channels invalid"
+      ]
+    },
+    {
+      "name": "straight versus premultiplied filter distinction observed",
+      "passed": true,
+      "details": {
+        "naiveContribution": [
+          0.025,
+          0.0875,
+          0.0375
+        ],
+        "premultipliedContribution": [
+          0.05,
+          0.175,
+          0.075
+        ],
+        "scope": "two-texel numeric example, not measured Roblox sampling"
+      }
+    }
+  ],
+  "passed": 9,
+  "total": 9,
+  "scope": "saved image layout/alpha checks and deliberate corrupt inputs; no GPU mip or device verification"
+}

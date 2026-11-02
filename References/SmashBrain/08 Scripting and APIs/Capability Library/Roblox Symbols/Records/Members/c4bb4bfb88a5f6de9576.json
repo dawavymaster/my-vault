@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/UIDragDetector/properties/UIDragDetector.DragAxis",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UIDragDetector.yaml",
+  "source_sha256": "63e9ff0dff42c110460a744693e3a765a2956315b8516c0a27a701b90ea8ffa1",
+  "member_sha256": "1a364b582cff9e2b561200bf3d17ee647d7178e43135c098b2771b9203a85d23",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UIDragDetector.DragAxis",
+      "summary": "The drag axis for the `Class.UIDragDetector` instance when\n`Class.UIDragDetector.DragStyle|DragStyle` is set to\n`Enum.UIDragDetectorDragStyle.TranslateLine`.\n",
+      "description": "`Datatype.Vector2` value that defines the axis of movement for the dragged\nobject when `Class.UIDragDetector.DragStyle|DragStyle` is set to\n`Enum.UIDragDetectorDragStyle.TranslateLine`. The axis is defined in the\nlocal space of the `Class.UIDragDetector` unless\n`Class.UIDragDetector.ReferenceUIInstance|ReferenceUIInstance` is defined,\nin which case the axis is defined in that instance's local space.\n",
+      "code_samples": [],
+      "type": "Vector2",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Drag Directions",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "UIComponent"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

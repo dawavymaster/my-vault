@@ -1,0 +1,2 @@
+   local lava = script.Parent
+   

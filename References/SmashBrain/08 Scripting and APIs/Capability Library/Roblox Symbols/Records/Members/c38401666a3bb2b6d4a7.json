@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/PlayerGui/events/PlayerGui.TopbarTransparencyChangedSignal",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PlayerGui.yaml",
+  "source_sha256": "3e8ad1df7c62ca930b57cf05b74b90f203021124952145c5e7fb66e585bb68ff",
+  "member_sha256": "35bce4669dd35a8590a01b31e31ae4803463e4ab5e51f4fef67cac50ae0c4bc4",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "PlayerGui.TopbarTransparencyChangedSignal",
+      "summary": "Fires when the transparency of the Topbar CoreGui changes.\n",
+      "description": "Fires whenever the transparency of the topbar `Class.CoreGui` changes,\nsuch as after a call to `Class.PlayerGui:SetTopbarTransparency()`. The\nevent passes the new transparency as its `transparency` argument, a value\nin the range `[0, 1]`. It only fires when the clamped transparency differs\nfrom the previous value, so setting the same value again does not re-fire\nit.\n",
+      "code_samples": [
+        "PlayerGui-TopbarTransparencyChangedSignal1"
+      ],
+      "parameters": [
+        {
+          "name": "transparency",
+          "type": "float",
+          "default": null,
+          "summary": "The new topbar transparency after the change, a number between 0\n(completely opaque) and 1 (completely transparent).\n"
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "PlayerReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "BasePlayerGui"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

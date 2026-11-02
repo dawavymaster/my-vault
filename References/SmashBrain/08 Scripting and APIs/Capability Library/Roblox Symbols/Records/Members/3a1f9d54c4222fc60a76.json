@@ -1,0 +1,69 @@
+{
+  "symbol_id": "classes/EditableImage/methods/EditableImage:SampleImageProjected",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/EditableImage.yaml",
+  "source_sha256": "3b0b5c47634272300b9c4cf9e547706057b1189de8871af167ed381569c99067",
+  "member_sha256": "5d35de3a2ad74fb4e2e9395c546d189f613a8593c932446f9df983fb36c9b82d",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "EditableImage:SampleImageProjected",
+      "summary": "Projects pixels from a texture into this `EditableImage` using an\n`Class.EditableMesh` or prepared `Class.WrapTextureTransfer`.\n",
+      "description": "Projects the pixels in `sourceTexture`, using the geometry and UV mapping\nof `projectionSource`, onto this `EditableImage`. `projectionSource`\naccepts an `Class.EditableMesh` or a `Class.WrapTextureTransfer`. This is\nthe inverse of\n`Class.EditableImage:DrawImageProjected()|DrawImageProjected()`: it reads\nfrom the mesh texture and writes the sampled pixels into this image in\nplace.\n\nOnly mesh surfaces facing the projector and within the projection volume\nare sampled. When multiple mesh surfaces project to the same destination\npixel, the closest surface is used. This makes the method suitable for\nsampling a brush-sized region, modifying it in place, and then using\n`Class.EditableImage:DrawImageProjected()|DrawImageProjected()` to write\nit back onto a texture.\n\nWhen passing a `Class.WrapTextureTransfer`, first call\n`Class.WrapTextureTransfer:PrepareProjectionMeshDataAsync()` and wait for\nit to complete successfully.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "projectionSource",
+          "type": "Object",
+          "default": null,
+          "summary": "The `Class.EditableMesh` or prepared `Class.WrapTextureTransfer` that\nmaps `sourceTexture` onto the surface being sampled.\n"
+        },
+        {
+          "name": "sourceTexture",
+          "type": "EditableImage",
+          "default": null,
+          "summary": "The `EditableImage` from which pixels are sampled.\n"
+        },
+        {
+          "name": "projectionConfig",
+          "type": "Dictionary",
+          "default": null,
+          "summary": "Projection configuration dictionary containing the following key-value\npairs:\n\n- `Direction` (`Datatype.Vector3`) where the projector is facing.\n- `Position` (`Datatype.Vector3`) as the projector position in local\n  space with respect to the mesh.\n- `Size` (`Datatype.Vector3`) as the size of the projector. The **X**\n  and **Y** components specify its dimensions, while the **Z**\n  component specifies the projection depth.\n- `Up` (`Datatype.Vector3`) as the up vector of the projector in local\n  space with respect to the mesh.\n"
+        },
+        {
+          "name": "brushConfig",
+          "type": "Dictionary",
+          "default": null,
+          "summary": "Brush configuration dictionary containing the following key-value\npairs:\n\n- `AlphaBlendType` (`Enum.ImageAlphaType`) which determines how the\n  sampled alpha values are blended.\n- `ColorBlendType` (`Enum.ImageCombineType`) which determines how the\n  sampled color values are blended.\n- `FadeAngle` (number) as the angle in degrees at which the projection\n  begins to fade based on the surface normal. A value of `180` applies\n  no normal-angle fade.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

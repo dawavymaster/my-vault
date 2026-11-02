@@ -1,0 +1,54 @@
+{
+  "symbol_id": "classes/CollectionService/methods/CollectionService:GetInstanceAddedSignal",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/CollectionService.yaml",
+  "source_sha256": "8525cc659c47d3365a705a7924698befbc3f52488ce84185c73b601a3c5e86a3",
+  "member_sha256": "5b683e30d270fba5c4283bf0c01d4292f8c1e463373af896ed33ddaead54a137",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "CollectionService:GetInstanceAddedSignal",
+      "summary": "Returns a signal that fires when a given tag is added to an instance.\n",
+      "description": "Given a tag (string), this method returns a signal which fires under two\nconditions:\n\n- The tag is assigned to an instance within the `Class.DataModel` using\n  `Class.CollectionService:AddTag()` or `Class.Instance:AddTag()`.\n\n- An instance with the given tag is added as a descendant of the\n  `Class.DataModel`, for example by setting `Class.Instance.Parent` or\n  similar.\n\nSubsequent calls to this method with the same tag return the same signal\nobject. Consider also calling\n`Class.CollectionService:GetTagged()|GetTagged()` to get a list of\ninstances that already have a tag (and thus won't fire the event if they\nalready are in the `Class.DataModel`).\n\nSee also\n`Class.CollectionService:GetInstanceRemovedSignal()|GetInstanceRemovedSignal()`\nwhich returns an event that fires under similar conditions.\n",
+      "code_samples": [
+        "Deadly-Bricks-using-CollectionService"
+      ],
+      "parameters": [
+        {
+          "name": "tag",
+          "type": "string",
+          "default": null,
+          "summary": "The tag to watch for.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "RBXScriptSignal",
+          "summary": "An event that fires when you add the tag to an instance.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/AudioGate/properties/AudioGate.Release",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioGate.yaml",
+  "source_sha256": "de134fe68892c6023e58bc6d856ede1db2106b39e8c435347a7b97de1c5d330d",
+  "member_sha256": "8c65f7225bd6c79b5909d117dd6c7ec3822432253c5024e6569dd08a5e8284b3",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AudioGate.Release",
+      "summary": "Controls how long it takes for the gate to close when the signal level\ndrops below the `Class.AudioGate.Threshold|Threshold`.\n",
+      "description": "The duration, in seconds, over which the gate will mute the audio stream\nwhen the signal level drops below the\n`Class.AudioGate.Threshold|Threshold`. Ranges from 0.001 to 5.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

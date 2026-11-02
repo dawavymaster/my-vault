@@ -1,0 +1,46 @@
+{
+  "symbol_id": "libraries/table/functions/table.remove",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/libraries/table.yaml",
+  "source_sha256": "bee24fdfe2789c10c9eda1c551ac4c75b2b9609d8e157a01f483660454c1b22a",
+  "member_sha256": "84eb055bf59894a1b1e1f16836083b17a8447fa7713d5e93f7fbb8d96195a4ec",
+  "source_ordinals": [
+    15
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "table.remove",
+      "summary": "Removes the specified element from the array, shifting later elements down\nto fill in the empty space if possible.\n",
+      "description": "Removes from array t the element at position pos, returning the value of\nthe removed element. When pos is an integer between `1` and `#t`, it\nshifts down the elements `t[pos+1], t[pos+2], ..., t[#t]` and erases\nelement `t[#t]`. If the pos parameter is not provided, pos defaults to the\nlength of the table removing the last element.\n",
+      "parameters": [
+        {
+          "name": "t",
+          "type": "Array",
+          "default": null,
+          "summary": "The table that is having an element removed.\n"
+        },
+        {
+          "name": "pos",
+          "type": "number",
+          "default": null,
+          "summary": "The index of the element being removed.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Variant",
+          "summary": "The value of the element that was removed, or nothing if the position\nis out of bounds.\n"
+        }
+      ],
+      "tags": [],
+      "code_samples": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "library",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

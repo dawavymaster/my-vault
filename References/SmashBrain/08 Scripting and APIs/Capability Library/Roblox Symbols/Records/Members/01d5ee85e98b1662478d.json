@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/LinearVelocity/properties/LinearVelocity.ReactionForceEnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/LinearVelocity.yaml",
+  "source_sha256": "29886288cf5ba8f66027e5a783675e0c0e8e7b5a4f83cea57589fabbf3f647ab",
+  "member_sha256": "7e05206189bd1a79561536df839dd6477596885b4d05df4dcbe5d62a1a726b4a",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "LinearVelocity.ReactionForceEnabled",
+      "summary": "Determines whether an equal and opposite reaction force is also applied to\nthe assembly of `Class.Constraint.Attachment1|Attachment1` when\n`Class.LinearVelocity.RelativeTo|RelativeTo` is\n`Enum.ActuatorRelativeTo|Attachment1`.\n",
+      "description": "Determines whether the constraint applies an equal and opposite reaction\nforce to the assembly of `Class.Constraint.Attachment1|Attachment1`.\nDefaults to `true`. This reaction force is relevant when\n`Class.LinearVelocity.RelativeTo|RelativeTo` is\n`Enum.ActuatorRelativeTo.Attachment1` — the mode in which the constraint\ndrives the `Attachment0` assembly's velocity relative to the `Attachment1`\nassembly. Because `RelativeTo` defaults to\n`Enum.ActuatorRelativeTo.World`, this property is typically only\nmeaningful once `RelativeTo` is set to `Attachment1`.\n\nWhen enabled in that mode, the constraint applies the reaction force to\nthe `Attachment1` assembly, coupling the two assemblies. When disabled,\nthe constraint applies force only to the `Attachment0` assembly; the\n`Attachment1` assembly receives no reaction force, though its pose and\nvelocity are still read as the reference frame for the target velocity.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Mode",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

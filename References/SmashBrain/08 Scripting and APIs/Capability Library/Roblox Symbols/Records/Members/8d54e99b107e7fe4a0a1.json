@@ -1,0 +1,61 @@
+{
+  "symbol_id": "classes/StudioTestService/methods/StudioTestService:ExecuteMultiplayerTestAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/StudioTestService.yaml",
+  "source_sha256": "f9ab56113a4e1bb820891a5d9740ba8635f7a15e4d4cb0b2ef575e70962a911e",
+  "member_sha256": "8b3a618b4bdd835d81df81ef59e86798caa3deb1e4998e7e57931e93f4814e8d",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "StudioTestService:ExecuteMultiplayerTestAsync",
+      "summary": "Launches a multiplayer test session and yields until it completes.\n",
+      "description": "Launches a multiplayer test session with one server and `numPlayers`\nclient DataModels. Yields until the test completes and returns the value\npassed to `EndTest` on the server.\n\nSupports up to 8 simulated clients per test session.\n\nThe optional `args` value is forwarded to scripts running inside the test\nsession and can be read via `GetTestArgs`. It can be any\nRoblox-serializable value, for example a string, a Color3, or a table.\nCommon uses include passing a test name, a timeout, or configuration\nflags.\n\nErrors if a test is already running. Errors if `numPlayers` is less than 1\nor exceeds 8.\n",
+      "code_samples": [
+        "StudioTestService-ExecuteMultiplayerTestAsync"
+      ],
+      "parameters": [
+        {
+          "name": "numPlayers",
+          "type": "int",
+          "default": null,
+          "summary": "The number of client DataModels to create. Must be between 1 and 8.\n"
+        },
+        {
+          "name": "args",
+          "type": "Variant",
+          "default": null,
+          "summary": "An optional Roblox-serializable value forwarded to scripts inside the\ntest session.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Variant",
+          "summary": "The value passed to `Class.StudioTestService:EndTest()`.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

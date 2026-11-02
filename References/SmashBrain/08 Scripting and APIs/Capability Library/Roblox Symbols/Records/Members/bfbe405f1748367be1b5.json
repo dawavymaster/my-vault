@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/BodyGyro/properties/BodyGyro.MaxTorque",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BodyGyro.yaml",
+  "source_sha256": "0cdc577067c8393c0cc37a663099f9b36ffe902a9e35183147e58c2e9e6acae0",
+  "member_sha256": "485f8bc7670df90b466f17221861454a9a99b4aa5c5aa586da4837d3ecc39c1b",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BodyGyro.MaxTorque",
+      "summary": "Determines the limit on how much torque that may be applied to each axis.\n",
+      "description": "This property determines the limit on the amount of torque that may be\napplied on each axis in reaching the goal orientation\n(`Class.BodyGyro.CFrame|CFrame`). If an assembly isn't moving, consider\nincreasing this value and also check that it is not\n`Class.BasePart.Anchored|Anchored` or attached to any anchored assemblies.\n",
+      "code_samples": [],
+      "type": "Vector3",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Goals",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "Deprecated"
+    ],
+    "deprecation_message": "This object is deprecated and should not be used for new work. Use\n`Class.AlignOrientation` instead, and see the\n[legacy conversion notes](../../../physics/mover-constraints.md#legacy-mover-conversion).\n",
+    "inherits": [
+      "BodyMover"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

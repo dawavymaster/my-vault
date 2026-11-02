@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/Sound/properties/Sound.Looped",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Sound.yaml",
+  "source_sha256": "fe7c51430f13386bb6cdeffddfcc4f910748f5f90e22cf7a1c75f8ab96698112",
+  "member_sha256": "3326da74bbd5fbca20c127e43e0632e3c0936e1a7b892798ce20a5c40a898994",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Sound.Looped",
+      "summary": "Sets whether or not the `Class.Sound` repeats once it has finished\nplaying.\n",
+      "description": "This sets whether or not the `Class.Sound` repeats once it has finished\nplaying. Looped sounds are suitable for a range of applications including\nmusic and background ambient sounds.\n\nThe `Class.Sound.DidLoop|DidLoop` event can be used to track the number of\ntimes as sound has looped.\n",
+      "code_samples": [
+        "Sound-Looping-2"
+      ],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Playback",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "LegacySound"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

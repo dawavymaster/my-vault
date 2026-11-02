@@ -1,0 +1,363 @@
+{
+  "title": "Directional impulse and delayed-contact experiment",
+  "dateUtc": "2026-10-16",
+  "laneStartedUtc": "2026-10-16T08:57:59Z",
+  "packagedUtc": "2026-10-16T09:08:32.737517+00:00",
+  "software": {
+    "Python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "Pillow": "12.3.0",
+    "NumPy": "2.5.3"
+  },
+  "originalAuthorship": "Original analytic B\u00e9zier streak, fixed contact accent and named aftermath trajectories; no downloaded assets or mesh generation",
+  "scope": "Executed offline RGBA authoring and analytic checks. No live engine, upload, Forge action, physical collision, performance test or runtime synchronization test.",
+  "change": {
+    "parameter": "contactAccentOnset",
+    "alignedSeconds": 0.45,
+    "delayedSeconds": 0.6,
+    "differenceSeconds": 0.15,
+    "allOtherDeclaredParametersIdentical": true
+  },
+  "artifactDescription": {
+    "nativeFramePixels": [
+      240,
+      240
+    ],
+    "framesPerVariant": 16,
+    "variants": [
+      "aligned",
+      "delayed"
+    ],
+    "atlasPixels": [
+      1024,
+      1024
+    ],
+    "paddingPixels": 8,
+    "sequenceSeconds": 1.2,
+    "sampleSpacingSeconds": 0.075,
+    "comparisonTimes": [
+      0.375,
+      0.45,
+      0.475,
+      0.525,
+      0.6,
+      0.675
+    ],
+    "previewPanelExportedInRGBA": false,
+    "resizingUsed": false
+  },
+  "testGroups": {
+    "authoringChecks": {
+      "passed": 15,
+      "total": 15
+    },
+    "independentSavedImageChecks": {
+      "passed": 8,
+      "total": 8
+    },
+    "freshProcessDecodedFrames": {
+      "matched": 32,
+      "total": 32
+    }
+  },
+  "sources": [
+    {
+      "url": "https://create.roblox.com/docs/effects/particle-emitters",
+      "scope": "Current guide read: representation/orientation, blending, flipbook packing and mip-spacing limits",
+      "retrievedDateUtc": "2026-10-16"
+    },
+    {
+      "url": "https://create.roblox.com/docs/workspace/raycasting",
+      "scope": "Current guide read: query distinction, returned position/normal, streaming limitation; no runtime query executed",
+      "retrievedDateUtc": "2026-10-16"
+    },
+    {
+      "url": "https://www.w3.org/TR/png-3/",
+      "scope": "Current PNG specification consulted for unassociated RGB and alpha storage; not read exhaustively",
+      "retrievedDateUtc": "2026-10-16"
+    }
+  ],
+  "sourceAttemptNotUsed": {
+    "url": "https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter",
+    "result": "Tool internal error in this pass; current particle guide used instead"
+  },
+  "visualReview": {
+    "reviewedUtc": "2026-10-16T09:08:32.731032+00:00",
+    "method": "Direct matched still inspection by author and independent parent reviewer; no continuous playback",
+    "observations": [
+      "Aligned accent reads as a compact contact star shortly after arrival",
+      "Delayed accent appears after orange aftermath and persists after cyan streak disappears, reading like a second event",
+      "Light background weakens gold accent and orange residue",
+      "Cyan streak remains parked against the boundary while fading; drawing remains icon-like"
+    ],
+    "decision": "Keep one-parameter comparison intact; no further revision mixed into this experiment"
+  },
+  "notes": [
+    {
+      "path": "03 VFX/Cinematic Atlas/Directional VFX lab/An authored contact plane gives the streak a destination.md",
+      "bodyWords": 481,
+      "sha256": "04ae31d7046c8849dc6430f9701214958a00c79cecfe50a5a48606d912d34ae3"
+    },
+    {
+      "path": "03 VFX/Cinematic Atlas/Directional VFX lab/A 150 millisecond accent delay can split one action into two events.md",
+      "bodyWords": 470,
+      "sha256": "3036d53dcac3da025f21c88ee08facf2439fe0646ad68fcbcdd95bb20fdd1ddd"
+    },
+    {
+      "path": "03 VFX/Cinematic Atlas/Directional VFX lab/Layer-isolated comparisons reveal what a timing revision changed.md",
+      "bodyWords": 468,
+      "sha256": "317bed94912996ccd80bb34693fb6ebd2e50b3e2cf52c7f3a2fd8bd15bf16a48"
+    },
+    {
+      "path": "03 VFX/Cinematic Atlas/Directional VFX lab/Aftermath uses a separate clock from the main streak.md",
+      "bodyWords": 487,
+      "sha256": "25de34ad236ab67594c7fded59ee5563c8d9fcd99c7925956052785d25417e06"
+    },
+    {
+      "path": "03 VFX/Cinematic Atlas/Directional VFX lab/Sparse flipbook cells can miss the event that justified the texture.md",
+      "bodyWords": 464,
+      "sha256": "9f166f48f0efd3a573aa3b0fca3145c38da218822e9b3bec05f7f9bcd3afddad"
+    },
+    {
+      "path": "03 VFX/Cinematic Atlas/Directional VFX lab/A contact-looking image is not a verified runtime hit.md",
+      "bodyWords": 510,
+      "sha256": "9cdaa0204314afaa3916df49462496c943f160d1b811a23a8eceff74438cfe46"
+    }
+  ],
+  "originalBodyWords": 2880,
+  "limitations": [
+    "Contact plane is authored image context, not a detected collision",
+    "Primary remains stationary at the wall while fading; no deformation or force response",
+    "Gold and orange lose contrast on the light diagnostic background",
+    "No continuous playback or audience study; timing read is from matched stills and cue data",
+    "Native 16-cell sampling does not preserve every fast accent phase",
+    "Base-level alpha/gutter checks do not establish GPU mip or playback quality",
+    "Same-machine determinism and common-time math are not runtime or network synchronization"
+  ],
+  "artifactFiles": [
+    {
+      "path": "aligned/000.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "aligned/001.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "aligned/002.png",
+      "bytes": 1632,
+      "sha256": "d7d2e460ab7009fa67b3468ab8500ea52d68ccea8cdf163bc08949b597081631"
+    },
+    {
+      "path": "aligned/003.png",
+      "bytes": 2057,
+      "sha256": "ffdf13a36e1d20a84eb75fc0dda6845f6b62f658b10d04e77ba00c4e5c5f1234"
+    },
+    {
+      "path": "aligned/004.png",
+      "bytes": 1755,
+      "sha256": "610248ac984ae5d4476ceb72772f54428c2071d2d07a82713bbb7d947dddd0c8"
+    },
+    {
+      "path": "aligned/005.png",
+      "bytes": 1368,
+      "sha256": "e50a844aeb4c7a31f9678ef5ba9f7982e4f03728b982dc4611b4047824654a19"
+    },
+    {
+      "path": "aligned/006.png",
+      "bytes": 1479,
+      "sha256": "2ea432eab9c4d4b75ca9b68bcbd9dd5bedabc6213c014f5e4b5738f97a5e593b"
+    },
+    {
+      "path": "aligned/007.png",
+      "bytes": 2357,
+      "sha256": "0b9e765fdd1afd8b74b71433ec545797855ff107777860d5d1c44d7fe1e35093"
+    },
+    {
+      "path": "aligned/008.png",
+      "bytes": 2371,
+      "sha256": "1af9804c7ec5f2043a1dfd63e1d210c9ca7ee4e7aa857530a6d3c2fffecb719e"
+    },
+    {
+      "path": "aligned/009.png",
+      "bytes": 851,
+      "sha256": "c0c9a1efa6eb015ecc02e67b695bbed6e691241cd85847dea0febdad4981d1e0"
+    },
+    {
+      "path": "aligned/010.png",
+      "bytes": 824,
+      "sha256": "280a2fe4c242aa4fdd406c03a4e68208ddbad575967f3bd69cc903ac76628e3b"
+    },
+    {
+      "path": "aligned/011.png",
+      "bytes": 431,
+      "sha256": "d56d0c57a98c64cd4cff1411395fc1b48da5a64f7e4e3422da9c369f004dde3c"
+    },
+    {
+      "path": "aligned/012.png",
+      "bytes": 387,
+      "sha256": "5d2aee899b26cbee0e5a348b5e24ba05cfbdf0af09dd33c2891ca2b884b7342e"
+    },
+    {
+      "path": "aligned/013.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "aligned/014.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "aligned/015.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "atlas-aligned.png",
+      "bytes": 16250,
+      "sha256": "c63e8138871e4f17a3e12fefedc6af033588056e77cdb658fe09a3efc141cf09"
+    },
+    {
+      "path": "atlas-delayed.png",
+      "bytes": 15926,
+      "sha256": "2e0981a7f78d655588b691d66a7560c67f304044b18f8e866e7d260b84b25030"
+    },
+    {
+      "path": "delayed/000.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "delayed/001.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "delayed/002.png",
+      "bytes": 1632,
+      "sha256": "d7d2e460ab7009fa67b3468ab8500ea52d68ccea8cdf163bc08949b597081631"
+    },
+    {
+      "path": "delayed/003.png",
+      "bytes": 2057,
+      "sha256": "ffdf13a36e1d20a84eb75fc0dda6845f6b62f658b10d04e77ba00c4e5c5f1234"
+    },
+    {
+      "path": "delayed/004.png",
+      "bytes": 1755,
+      "sha256": "610248ac984ae5d4476ceb72772f54428c2071d2d07a82713bbb7d947dddd0c8"
+    },
+    {
+      "path": "delayed/005.png",
+      "bytes": 1368,
+      "sha256": "e50a844aeb4c7a31f9678ef5ba9f7982e4f03728b982dc4611b4047824654a19"
+    },
+    {
+      "path": "delayed/006.png",
+      "bytes": 1479,
+      "sha256": "2ea432eab9c4d4b75ca9b68bcbd9dd5bedabc6213c014f5e4b5738f97a5e593b"
+    },
+    {
+      "path": "delayed/007.png",
+      "bytes": 1606,
+      "sha256": "50e2ca94e24054d1fd0aab9a6582768a8b0b9c53fa05343bbc5f719eb7f11851"
+    },
+    {
+      "path": "delayed/008.png",
+      "bytes": 1689,
+      "sha256": "255ff237e21f462b39e2863f18e45a4b8deecb8b07250ef1e52d549db6247eae"
+    },
+    {
+      "path": "delayed/009.png",
+      "bytes": 1501,
+      "sha256": "b48e2436cd598a9aaf6d20e15fb048b177fffdd89f24e5498d57e6f19a0fde7e"
+    },
+    {
+      "path": "delayed/010.png",
+      "bytes": 1414,
+      "sha256": "ec38c486017105effcb8624c76c18fd96b070eb56a66e07980a6275eddad0755"
+    },
+    {
+      "path": "delayed/011.png",
+      "bytes": 431,
+      "sha256": "d56d0c57a98c64cd4cff1411395fc1b48da5a64f7e4e3422da9c369f004dde3c"
+    },
+    {
+      "path": "delayed/012.png",
+      "bytes": 387,
+      "sha256": "5d2aee899b26cbee0e5a348b5e24ba05cfbdf0af09dd33c2891ca2b884b7342e"
+    },
+    {
+      "path": "delayed/013.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "delayed/014.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "delayed/015.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "directional_lab.py",
+      "bytes": 11537,
+      "sha256": "5c8a71644dc4157fda53aad6c350f467b63fef57e463168e1e8804492dad8963"
+    },
+    {
+      "path": "independent-audit.json",
+      "bytes": 5858,
+      "sha256": "1bc84ec64d6d7185509ce3408c9d99b49963463308c1ab0460cac0f5d9b62998"
+    },
+    {
+      "path": "independent_audit.py",
+      "bytes": 3100,
+      "sha256": "f7a0edac2c8cc53c65dce49218472fdca7c95af51a71ed4048f1e067b0ef4a25"
+    },
+    {
+      "path": "README.txt",
+      "bytes": 2453,
+      "sha256": "d45f2a8da6c6cb31cf4c2170990e0967a98c6380bc48671352577046fee7bbb3"
+    },
+    {
+      "path": "sequence-aligned.png",
+      "bytes": 29931,
+      "sha256": "df0ef985d5ea803fd040b3619297a3c84065ca4e7a4f2cf6958fa7bbbbc2197b"
+    },
+    {
+      "path": "sequence-delayed.png",
+      "bytes": 29886,
+      "sha256": "853d30c4a8e80790725c1df2f9ac181529a54125c3c577c409ec49ed18944a5b"
+    },
+    {
+      "path": "spec-aligned.json",
+      "bytes": 1710,
+      "sha256": "5833fa0baeda3dc76ba6f472f419f88b52e9233f341e01efec19b234512bd8e0"
+    },
+    {
+      "path": "spec-delayed.json",
+      "bytes": 1709,
+      "sha256": "0e3f516fb5f9f496218e785d683a5bfbb4aa41180984a65bc6f229c027442b45"
+    },
+    {
+      "path": "timeline-evidence.json",
+      "bytes": 70314,
+      "sha256": "5b148c1a12b2be63a5ea852b4625e8bd023d368c56e2f2e36e5ab257fd3ffe16"
+    },
+    {
+      "path": "timing-comparison.png",
+      "bytes": 54235,
+      "sha256": "779e11704af0a7433e6a4e6946dd13e964d51187884621f6356611a559478970"
+    },
+    {
+      "path": "validation.json",
+      "bytes": 10367,
+      "sha256": "2e741200d4164f88f0fa5b373aebb124b2b0c5ffd7e75ef9dd9c2aa17aab3ae7"
+    }
+  ]
+}

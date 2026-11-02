@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/BaseWrap/properties/BaseWrap.HSRAssetId",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BaseWrap.yaml",
+  "source_sha256": "0c248e8afdae717181ca8ec8d70ac0fdc50c14e5645958712b73e9ab9fa66675",
+  "member_sha256": "3d2f73b219683ec7fb85349daa72aa65965fce42a9a1ec7605142379c95a1a00",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BaseWrap.HSRAssetId",
+      "summary": "Asset ID for the hidden surface removal (HSR) data used by layered\nclothing.\n",
+      "description": "This property is not accessible through scripts but is viewable in the\nProperties window for any `Class.BaseWrap` object. It references\nprecomputed data that determines which mesh triangles are hidden when\nclothing layers overlap.\n",
+      "code_samples": [],
+      "type": "ContentId",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "RobloxScriptSecurity",
+        "write": "RobloxEngineSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

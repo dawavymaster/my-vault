@@ -1,0 +1,43 @@
+{
+  "symbol_id": "classes/ProximityPrompt/events/ProximityPrompt.PromptButtonHoldEnded",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ProximityPrompt.yaml",
+  "source_sha256": "09c62ad4ba5cb22a8e8bbf23d6bc4e632a0a4221652e52d1a025788c46208fe0",
+  "member_sha256": "b86ff3a89a7beb9547cb01a8ac1e7e6cd65f5a00e971d62b9141a269a69d5423",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "ProximityPrompt.PromptButtonHoldEnded",
+      "summary": "Triggers when the player ends holding down the button on a prompt with a\nnon-zero `Class.ProximityPrompt.HoldDuration`.\n",
+      "description": "This event triggers when the player ends holding down the button on a\nprompt with a non-zero `Class.ProximityPrompt.HoldDuration`. One possible\nusage includes to animate a hold progress bar.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "playerWhoTriggered",
+          "type": "Player",
+          "default": null,
+          "summary": "The player who ended the input hold.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "UI",
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

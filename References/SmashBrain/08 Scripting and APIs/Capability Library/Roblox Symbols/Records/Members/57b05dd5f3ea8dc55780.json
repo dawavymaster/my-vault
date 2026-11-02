@@ -1,0 +1,55 @@
+{
+  "symbol_id": "classes/FloatCurve/methods/FloatCurve:RemoveKeyAtIndex",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/FloatCurve.yaml",
+  "source_sha256": "f38abe4f742ced566e53e465a1644e6a7ce418c3fac1363b3cf51499f86f5e72",
+  "member_sha256": "6eb27b5d7b77e55b010189ff5912db8eabeebe53757f1a9048501bfc12ac2be5",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "FloatCurve:RemoveKeyAtIndex",
+      "summary": "Removes a given number of keys starting from a given index.\n",
+      "description": "Removes a given number (`count`) of keys starting from the `startingIndex`\nindex and returns the number of keys that were removed.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "startingIndex",
+          "type": "int",
+          "default": null,
+          "summary": "Starting index from which to remove keys.\n"
+        },
+        {
+          "name": "count",
+          "type": "int",
+          "default": 1,
+          "summary": "Number of keys to remove.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "int",
+          "summary": "Number of keys removed.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

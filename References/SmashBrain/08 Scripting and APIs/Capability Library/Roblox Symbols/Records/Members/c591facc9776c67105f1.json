@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/TextLabel/properties/TextLabel.TextTruncate",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextLabel.yaml",
+  "source_sha256": "2591bdc586ffd70b3792fa6705e26b5a64867446d9a155fed0c4b8e78d468991",
+  "member_sha256": "f3b701276b8a743981910fc52ffed6472650dc97ff9b13d82ad979a20c5c8c45",
+  "source_ordinals": [
+    21
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextLabel.TextTruncate",
+      "summary": "Controls the truncation of the text displayed in the `Class.TextLabel`.\n",
+      "description": "This property controls how the `Class.TextLabel` truncates text that is\ntoo large to fit within the element, using a value of the\n`Enum.TextTruncate` enum. It defaults to `Enum.TextTruncate.None`, which\nleaves text untruncated. `Enum.TextTruncate.AtEnd` truncates at word\nboundary and replaces the overflowing graphemes with an ellipsis (`...`),\nrespecting word boundaries where possible, while\n`Enum.TextTruncate.SplitWord` truncates inside a word when the line ends\nin the middle of one.\n\nThis property supports [styling](../../../ui/styling/index.md).\n",
+      "code_samples": [],
+      "type": "TextTruncate",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Text",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiLabel"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

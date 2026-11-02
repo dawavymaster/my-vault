@@ -1,0 +1,67 @@
+{
+  "symbol_id": "classes/HapticService/methods/HapticService:SetMotor",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/HapticService.yaml",
+  "source_sha256": "b4b09c7269552ecfb77cbfed82c049ef057ac398eb375a04a1edbc58e0bf26e6",
+  "member_sha256": "4f742de7831f361c61509ebf60ae3543d2d11e5fd23d481473641039f639b42b",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "HapticService:SetMotor",
+      "summary": "Sets the vibration intensity of the specified\n`Class.InputObject.UserInputType|UserInputType` and `Enum.VibrationMotor`.\n",
+      "description": "Sets the vibration intensity of the specified `inputType` and\n`vibrationMotor`. Note that almost all usage cases specify\n`Enum.UserInputType.Gamepad1` for `inputType` which is internally mapped\nto the device's respective hardware.\n",
+      "code_samples": [
+        "HapticService-SetMotor1"
+      ],
+      "parameters": [
+        {
+          "name": "inputType",
+          "type": "UserInputType",
+          "default": null,
+          "summary": "The specified `Enum.UserInputType`.\n"
+        },
+        {
+          "name": "vibrationMotor",
+          "type": "VibrationMotor",
+          "default": null,
+          "summary": "The specified `Enum.VibrationMotor`.\n"
+        },
+        {
+          "name": "vibrationValues",
+          "type": "Tuple",
+          "default": null,
+          "summary": "How intensely the motor should vibrate. Only uses the first value in\nthe tuple, which should be a number.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "This service has been superseded by `Class.HapticEffect`, a newer instance\nthat supports multiple haptic effect types, looped effects, and customizable\nhaptics.\n",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,59 @@
+{
+  "symbol_id": "classes/ModerationService/methods/ModerationService:BindReviewableContentEventProcessor",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ModerationService.yaml",
+  "source_sha256": "5e3fd04f440176f3cb8ac899c585e24bc6313f6947433a8745c37f1c8b6918e8",
+  "member_sha256": "306048d9cd5baeb6864b6ef999bf9ef75cd43af0978f0178fe2be5574b665a9b",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ModerationService:BindReviewableContentEventProcessor",
+      "summary": "Registers a server-side processor, ordered by `priority`, that is invoked\nfor each moderation review event on reviewable content.\n",
+      "description": "Binds a callback that the server invokes for each moderation review event\nproduced for content registered through\n`Class.ModerationService:CreateReviewableContentAsync()|CreateReviewableContentAsync()`.\n\nOnce at least one processor is bound, review events are delivered to the\nbound processors in `priority` order. The `callback` function receives a\nsingle table with the following fields:\n\n- `Id` — The reviewable-content ID the event refers to.\n- `State` — The review state (`ReviewableContentState`).\n- `Ref` — The optional caller-supplied reference string passed to\n  `Class.ModerationService:CreateReviewableContentAsync()|CreateReviewableContentAsync()`,\n  present only when one was supplied.\n- `ModerationResult` — Present when a moderation result is available, a\n  table with a `Category` (`ModerationResultCategory`) and, when a\n  violation is detected, a `Labels` array of `ModerationResultLabel`\n  values.\n\nProcessors run as a chain: if a processor returns `true`, the event is\nacknowledged, deleted from the backend, and removed from the pending set,\nand no further processors run for that event. If it returns `false` (or\ndoes not return a boolean), the next processor runs; if no processor\nreturns `true`, the event is left unacknowledged and redelivered on a\nlater poll.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "priority",
+          "type": "int",
+          "default": null,
+          "summary": "Determines the order in which this processor is invoked relative to\nother bound processors.\n"
+        },
+        {
+          "name": "callback",
+          "type": "Function",
+          "default": null,
+          "summary": "The function invoked for each reviewable-content event. It receives a\ntable describing the event and should return `true` to acknowledge the\nevent or `false` to leave it for redelivery.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "RBXScriptConnection",
+          "summary": "A connection that can be disconnected to unregister the processor.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Consequences"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

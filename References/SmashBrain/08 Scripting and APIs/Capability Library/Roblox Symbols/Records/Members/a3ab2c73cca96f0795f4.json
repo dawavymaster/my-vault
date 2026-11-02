@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/VectorForce/properties/VectorForce.ApplyAtCenterOfMass",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VectorForce.yaml",
+  "source_sha256": "c003b8cab38dfeb777bba8663c840ba9788299b1d34f553e1c8888f0fb4fb347",
+  "member_sha256": "0922ad70607eb481adaafa895c7655e3774ff872efc99e6822cd9c6e31d38c4f",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "VectorForce.ApplyAtCenterOfMass",
+      "summary": "Whether force is applied at the center of mass of the parent assembly.\n",
+      "description": "When `true`, force is applied at the center of mass of the parent assembly\nof `Class.VectorForce.Attachment0|Attachment0`. When `false`, force is\napplied at `Class.VectorForce.Attachment0|Attachment0`.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "VectorForce",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

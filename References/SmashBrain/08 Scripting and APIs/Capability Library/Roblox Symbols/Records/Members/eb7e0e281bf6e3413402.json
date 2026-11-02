@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/BodyGyro/properties/BodyGyro.CFrame",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BodyGyro.yaml",
+  "source_sha256": "0cdc577067c8393c0cc37a663099f9b36ffe902a9e35183147e58c2e9e6acae0",
+  "member_sha256": "b3fd0eafeb11c0eb530e162d2d43ec8c9e30b1d92885f37c9dfbe4de877449a5",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BodyGyro.CFrame",
+      "summary": "Determines the target orientation (translational component ignored).\n",
+      "description": "This property (not to be confused with `Class.BasePart.CFrame`) determines\nthe target orientation towards which torque will be exerted. Since\n`Class.BodyGyro` does not apply translational force, the\ntranslational/positional component of the `Datatype.CFrame` is ignored.\nConsider using one of the following CFrame constructors in setting this\nproperty: `Datatype.CFrame.fromAxisAngle()`,\n`Datatype.CFrame.fromEulerAnglesXYZ()`, or\n`Datatype.CFrame.fromEulerAnglesYXZ()`.\n",
+      "code_samples": [],
+      "type": "CFrame",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Goals",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "Deprecated"
+    ],
+    "deprecation_message": "This object is deprecated and should not be used for new work. Use\n`Class.AlignOrientation` instead, and see the\n[legacy conversion notes](../../../physics/mover-constraints.md#legacy-mover-conversion).\n",
+    "inherits": [
+      "BodyMover"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

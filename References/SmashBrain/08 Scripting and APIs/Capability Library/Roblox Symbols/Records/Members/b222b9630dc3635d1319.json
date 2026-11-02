@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Workspace/properties/Workspace.RejectCharacterDeletions",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Workspace.yaml",
+  "source_sha256": "2b92adb3943e0ed523ad8df7289e83753da8421e71f469279cb8d0162197fc80",
+  "member_sha256": "1e060b71b4fbc9058ae5a3075bd418a1458bbefd354919f71285d651321b5147",
+  "source_ordinals": [
+    34
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Workspace.RejectCharacterDeletions",
+      "summary": "Controls whether the server rejects attempts by clients to delete player\ncharacters from the workspace.\n",
+      "description": "When enabled, the server ignores client requests to delete player\n`Class.Model|character` objects from the workspace, preventing exploits\nthat attempt to abuse this replication path.\n`Enum.RejectCharacterDeletions|Default` is currently equivalent to\n`Enabled`.\n",
+      "code_samples": [],
+      "type": "RejectCharacterDeletions",
+      "tags": [
+        "NotScriptable"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Networking",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "WorldRoot"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,48 @@
+{
+  "symbol_id": "globals/Luau globals/functions/setmetatable",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/globals/LuaGlobals.yaml",
+  "source_sha256": "8466a6059c989d8ebdbcfdfc15ee7737b53372af338866b7546f656f86e426ea",
+  "member_sha256": "b2ad7114d23d99dc62ebde90eda8eb1f6b5255cf3f9aa2b62cb3f3ca186444ab",
+  "source_ordinals": [
+    20
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "setmetatable",
+      "summary": "Sets the given table's metatable.\n",
+      "description": "Sets the metatable for the given table `t` to `newMeta`. If `newMeta` is\n`nil`, the metatable of `t` is removed. Finally, this function returns the\ntable `t` which was passed to it. If `t` already has a metatable whose\n`__metatable` metamethod is set, calling this on `t` raises an error.\n",
+      "parameters": [
+        {
+          "name": "t",
+          "type": "table",
+          "default": null,
+          "summary": "The table to set the metatable of.\n"
+        },
+        {
+          "name": "newMeta",
+          "type": "Variant",
+          "default": null,
+          "summary": "If `nil`, the metatable of the given table `t` is removed. Otherwise,\nthe metatable to set for the given table `t`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "table",
+          "summary": "The table `t` that was passed in, with its metatable now set to\n`newMeta`.\n"
+        }
+      ],
+      "tags": [],
+      "code_samples": [
+        "LuaGlobals-setmetatable"
+      ],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "global",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

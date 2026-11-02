@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ScrollingFrame/properties/ScrollingFrame.ScrollingDirection",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ScrollingFrame.yaml",
+  "source_sha256": "e08dcfb8d9de984ff41e7dca14e4972958cc9a3d48c04b3c3c8b75774b674e1a",
+  "member_sha256": "fd849624a16f0c411c6e1ccff6a20c7e19271c4122705000580714748a010091",
+  "source_ordinals": [
+    14
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ScrollingFrame.ScrollingDirection",
+      "summary": "Determines the direction(s) in which scrolling is allowed.\n",
+      "description": "This property determines the direction(s) in which scrolling is allowed.\nIf scrolling is disallowed in a direction, the associated scroll bar will\nnot appear. Defaults to `Enum.ScrollingDirection.XY`.\n",
+      "code_samples": [],
+      "type": "ScrollingDirection",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Scrolling",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

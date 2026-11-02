@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ModuleScript/properties/ModuleScript.Source",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ModuleScript.yaml",
+  "source_sha256": "825f02f9025ffb852d76046db75bf1f67a7cf5cd7197c4a53a4072b1a596e472",
+  "member_sha256": "fbd5c5b117fa02fac26a1479637ac6914e276975793649c70bd16110421175fb",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ModuleScript.Source",
+      "summary": "The code to be executed.\n",
+      "description": "The code to be executed.\n\nIf you want to read or modify a script that the user has open, consider\nusing the `Class.ScriptEditorService` to interact with the Script Editor\ninstead.\n",
+      "code_samples": [],
+      "type": "ProtectedString",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "PluginOrOpenCloud"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "LuaSourceContainer"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

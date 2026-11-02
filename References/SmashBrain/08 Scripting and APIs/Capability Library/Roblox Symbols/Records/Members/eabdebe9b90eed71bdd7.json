@@ -1,0 +1,56 @@
+{
+  "symbol_id": "classes/MarketplaceService/methods/MarketplaceService:GetUsersPriceLevelsAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MarketplaceService.yaml",
+  "source_sha256": "c90a421df354f891085850ea4e96c8d489b34276bf221578179efe0bb074b86f",
+  "member_sha256": "7cbf9d558b860f30b9ea0ebf28381e5e4bdbd0788e1115450614682aa02fb873",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "MarketplaceService:GetUsersPriceLevelsAsync",
+      "summary": "Returns the regionalized price levels of users, representing the\nrecommended price for an item in each user's regional market.\n",
+      "description": "Returns the regionalized price levels of users, representing the\nrecommended price for an item in each user's regional market. For example,\na price level of 100 means that the suggested price for that user (based\non their region and purchasing power) is 100 Robux.\n\nSee\n[Protect your trades and gifts](../../../production/monetization/regional-pricing.md#protect-your-trades-and-gifts)\nfor more information.\n",
+      "code_samples": [
+        "MarketplaceService-GetUsersPriceLevelAsync"
+      ],
+      "parameters": [
+        {
+          "name": "userIds",
+          "type": "Array",
+          "default": null,
+          "summary": "An array of user IDs.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "List<PriceLevelInfo>",
+          "summary": "Returns an array of `PriceLevelInfo` objects with a dictionary where\nthe keys are user IDs (strings) and their values are the corresponding\nprice levels (integers between 1 and 1000).\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Monetization"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

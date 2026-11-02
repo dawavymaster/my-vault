@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/HandleAdornment/properties/HandleAdornment.SizeRelativeOffset",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/HandleAdornment.yaml",
+  "source_sha256": "01e670cfb8bccd916427517dffc1c35bf23a43e15b62157d5a3a2d78ac1dc6a7",
+  "member_sha256": "34c5f1ceb151f6a7f14321e1c175bdb06526e172509209f58ec4a2a689c8b9d1",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "HandleAdornment.SizeRelativeOffset",
+      "summary": "The positional offset of the adornment based on the adornee's\n`Class.BasePart.Size`.\n",
+      "description": "By default, an adornment draws in the center of its\n`Class.HandleAdornment.Adornee|Adornee`, but this property shifts the\nadornment's relative position based on the adornee's\n`Class.BasePart.Size`.\n\nNote that the units of\n`Class.HandleAdornment.SizeRelativeOffset|SizeRelativeOffset` are a\n**scale** based on the size of the adornee itself, such that a value of\n`1` will move the adornment to the corresponding edge of the adornee. For\nexample, a value of `Datatype.Vector3.new(0, 1, 0)` will shift the\nadornment to the exact top of its adornee.\n",
+      "code_samples": [],
+      "type": "Vector3",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic",
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVAdornment"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

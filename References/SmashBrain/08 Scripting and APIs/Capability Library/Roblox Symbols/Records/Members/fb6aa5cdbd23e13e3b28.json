@@ -1,0 +1,67 @@
+{
+  "symbol_id": "classes/DataStoreService/methods/DataStoreService:ListDataStoresAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DataStoreService.yaml",
+  "source_sha256": "0768b85f9ed8a2f627eab6a0415207795b47b263784730aefb311f2e312ecadb",
+  "member_sha256": "143d2c947cf7d7484dec7ec724ff935d48f51252f5d4e825ac8e950e96a66ad3",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "DataStoreService:ListDataStoresAsync",
+      "summary": "Returns a `Class.DataStoreListingPages` object for enumerating through all\nof the experience's data stores.\n",
+      "description": "Returns a `Class.DataStoreListingPages` object for enumerating through all\nof the experience's data stores. It accepts an optional `prefix` parameter\nto only locate data stores whose names start with the provided prefix.\n\nOnly data stores containing at least one object will be listed via this\nfunction.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "prefix",
+          "type": "string",
+          "default": null,
+          "summary": "**(Optional)** Prefix to enumerate data stores that start with the\ngiven prefix.\n"
+        },
+        {
+          "name": "pageSize",
+          "type": "int",
+          "default": 0,
+          "summary": "**(Optional)** Number of items to be returned in each page. If no\nvalue is given, the engine sends a default value of 0 to the data\nstore web service, which in turn defaults to 32 items per page.\n"
+        },
+        {
+          "name": "cursor",
+          "type": "string",
+          "default": null,
+          "summary": "**(Optional)** Cursor to continue iteration.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "DataStoreListingPages",
+          "summary": "`Class.DataStoreListingPages` instance containing\n`Class.DataStoreInfo` instances that provide details such as name,\ncreation time, and time last updated.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DataStore"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

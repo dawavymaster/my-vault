@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/DraggerService/properties/DraggerService.JointsEnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DraggerService.yaml",
+  "source_sha256": "9d4b43aac51e424ce3c4fb2b495782f14b2839d0b896d8d1bb261b27248a7238",
+  "member_sha256": "b8731cb6073a1498cbb195cfd3d83d29eb247ba619fda560c779ad763ddb43e5",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "DraggerService.JointsEnabled",
+      "summary": "Whether draggers create surface joints between touching parts when a drag\nends.\n",
+      "description": "When `true`, parts that come to rest against other surfaces during a drag\nare joined to them (for example, surface welds) when the drag finishes.\nWhen `false`, dragging does not create joints.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

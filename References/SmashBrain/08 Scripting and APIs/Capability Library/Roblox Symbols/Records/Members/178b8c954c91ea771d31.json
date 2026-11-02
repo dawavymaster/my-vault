@@ -1,0 +1,50 @@
+{
+  "symbol_id": "libraries/coroutine/functions/coroutine.resume",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/libraries/coroutine.yaml",
+  "source_sha256": "2bc211391a3c2202f2f559889849265267548e4359b94301af9688d55fce7e36",
+  "member_sha256": "6b51c2e6059f9759b92eefb41d9bf6799eaa16902a06c4d83e6ddcd5ad68d16f",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "coroutine.resume",
+      "summary": "Starts or continues the execution of coroutine `co`.\n",
+      "description": "Starts or continues the execution of coroutine `co`. The first time you\nresume a coroutine, it starts running its body. The values `...` are\npassed as the arguments to the body function. If the coroutine has\nyielded, resume restarts it; the values `...` are passed as the results\nfrom the yield. If the coroutine runs without any errors, resume returns\ntrue plus any values passed to yield (if the coroutine yields) or any\nvalues returned by the body function (if the coroutine terminates). If\nthere is any error, resume returns false plus the error message.\n",
+      "parameters": [
+        {
+          "name": "co",
+          "type": "thread",
+          "default": null,
+          "summary": "The coroutine thread to resume.\n"
+        },
+        {
+          "name": "...",
+          "type": "Variant",
+          "default": null,
+          "summary": "Arguments passed to the coroutine body function (on first resume) or\nreturned from `coroutine.yield()` inside the coroutine (on subsequent\nresumes).\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "bool",
+          "summary": "`true` if the coroutine ran without errors, `false` if an error\noccurred.\n"
+        },
+        {
+          "type": "Variant<Tuple, string>",
+          "summary": "The values passed to `coroutine.yield()` or returned by the body\nfunction on success, or the error message on failure.\n"
+        }
+      ],
+      "tags": [],
+      "code_samples": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "library",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

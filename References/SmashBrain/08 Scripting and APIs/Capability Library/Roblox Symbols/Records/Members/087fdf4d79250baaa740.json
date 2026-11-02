@@ -1,0 +1,59 @@
+{
+  "symbol_id": "classes/BasePart/methods/BasePart:AngularAccelerationToTorque",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BasePart.yaml",
+  "source_sha256": "f5d0f480c5d10d86fd1a197ce1594cc54e5f6308679975e1a28235704c4f4e1e",
+  "member_sha256": "a29b6ef3e533bec813e6f8e80cfcbacc2d24f773be8301fcbd6d150f45c6b7d3",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "BasePart:AngularAccelerationToTorque",
+      "summary": "Returns the torque needed to achieve a given angular acceleration on this\npart's assembly, optionally accounting for gyroscopic effects.\n",
+      "description": "Returns the world-space torque vector that must be applied to the part's\nassembly to achieve the specified angular acceleration. This result can be\nused to determine the torque that should be applied via a `Class.Torque`\ninstance or `Class.BasePart:ApplyAngularImpulse()`.\n\nThe calculation uses Euler's rotation equation where _I_ is the assembly's\nworld-space inertia tensor, _α_ is the desired angular acceleration, and\n_ω_ is the angular velocity.\n\n_τ = I · α + ω × (I · ω)_\n\nIf the part is not a descendant of `Class.Workspace`, this method returns\na vector of infinity. If the assembly is anchored, it similarly returns a\nvector of infinity.\n\n#### Gyroscopic Effects\n\nWhen a spinning assembly has an asymmetric inertia tensor, the torque\nrequired to achieve a specified angular acceerlation is augmented due to\nthe changing orientation of the body. The optional `angVelocity` parameter\naccounts for these gyroscopic effects. If omitted, these gyroscopic\neffects are omitted from the calculation.\n",
+      "code_samples": [
+        "BasePart-AngularAccelerationToTorque"
+      ],
+      "parameters": [
+        {
+          "name": "angAcceleration",
+          "type": "Vector3",
+          "default": null,
+          "summary": "The desired angular acceleration vector in world space.\n"
+        },
+        {
+          "name": "angVelocity",
+          "type": "Vector3",
+          "default": "0, 0, 0",
+          "summary": "The current angular velocity of the assembly in world space. Defaults\nto `(0, 0, 0)`. Supply the assembly's angular velocity to account for\ngyroscopic effects.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Vector3",
+          "summary": "A `Datatype.Vector3` representing the world-space torque required to\nproduce the specified angular acceleration.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

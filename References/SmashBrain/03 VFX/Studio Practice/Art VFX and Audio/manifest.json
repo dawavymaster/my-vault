@@ -1,0 +1,326 @@
+{
+  "schema_version": 1,
+  "campaign": "Studio Practice Expansion 2026-10-24",
+  "track": "Art VFX and Audio",
+  "created_utc": "2026-10-25T04:04:08.124430+00:00",
+  "study_count": 14,
+  "study_words": 10173,
+  "word_count_method": "Whitespace split of study body after YAML frontmatter removal; includes headings and link labels; excludes INDEX and source files.",
+  "originality": "Bounded factual evidence paragraphs with exact source links; procedures, worked SMASH examples and prompts are original proposed guidance. No verbatim source paragraphs copied into studies.",
+  "sources": [
+    {
+      "id": "S01",
+      "title": "Reference modeling guide",
+      "author": "ifBars / blender-agent-studio",
+      "url": "https://github.com/ifBars/blender-agent-studio/blob/main/docs/reference-modeling.md",
+      "evidence": "article-body-read",
+      "studies": [
+        "01",
+        "14"
+      ],
+      "limits": "Not installed or executed; implementation code not reviewed."
+    },
+    {
+      "id": "S02",
+      "title": "How Valve Connects Art Direction to Gameplay",
+      "author": "Moby Francke and Randy Lundeen / Valve",
+      "url": "https://steamcdn-a.akamaihd.net/apps/valve/2008/GameFest08_ArtInSource.pdf",
+      "evidence": "slide-text-read-and-selected-images-inspected",
+      "studies": [
+        "02",
+        "06"
+      ],
+      "limits": "Slide text extracted; only pages 51 and 52 visually inspected. Different framing means not a controlled lighting-only comparison."
+    },
+    {
+      "id": "S03",
+      "title": "Horizon Call of the Mountain - Environment Materials and Shaders",
+      "author": "Cameron Bichener",
+      "url": "https://cmrnrb.artstation.com/projects/LRwnDR",
+      "evidence": "article-body-read",
+      "studies": [
+        "03"
+      ],
+      "limits": "Embedded images and game not visually reviewed."
+    },
+    {
+      "id": "S04",
+      "title": "UV Editing",
+      "author": "Blender Manual",
+      "url": "https://docs.blender.org/manual/en/4.0/modeling/meshes/uv/editing.html",
+      "evidence": "retrieved-body-excerpt-only",
+      "studies": [
+        "04"
+      ],
+      "limits": "Search exposed Average Island Scale and Minimize Stretch body sections; direct retrieval failed with 402/403. Version-specific UI not tested."
+    },
+    {
+      "id": "S05",
+      "title": "UV Overlays",
+      "author": "Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/editors/uv/overlays.html",
+      "evidence": "retrieved-body-excerpt-only",
+      "studies": [
+        "04"
+      ],
+      "limits": "Search exposed angular/area stretch body sections; direct retrieval failed. No installed-version claim."
+    },
+    {
+      "id": "S06",
+      "title": "Stick to It - GDC 2025 presentation",
+      "author": "Chris Francis / Studio Gobo",
+      "url": "https://media.gdcvault.com/gdc2025/Slides/Francis_Chris_SticktoIt.pdf",
+      "evidence": "selected-slide-images-inspected",
+      "studies": [
+        "05"
+      ],
+      "limits": "Pages 23-25 visually inspected. PDF text extraction produced page headings only. Talk not watched."
+    },
+    {
+      "id": "S07",
+      "title": "Clarity in League",
+      "author": "bananaband1t / Riot Games",
+      "url": "https://www.leagueoflegends.com/en-us/news/dev/clarity-in-league/",
+      "evidence": "article-body-read",
+      "studies": [
+        "07",
+        "09"
+      ],
+      "limits": "Embedded video examples not watched."
+    },
+    {
+      "id": "S08",
+      "title": "Beams",
+      "author": "Roblox Creator documentation",
+      "url": "https://create.roblox.com/docs/effects/beams",
+      "evidence": "article-body-read",
+      "studies": [
+        "08"
+      ],
+      "limits": "No Studio instance, orbit capture or runtime verification."
+    },
+    {
+      "id": "S09",
+      "title": "Particle emitters",
+      "author": "Roblox Creator documentation",
+      "url": "https://create.roblox.com/docs/effects/particle-emitters",
+      "evidence": "article-body-read",
+      "studies": [
+        "09"
+      ],
+      "limits": "No device or memory benchmark; documentation constraints are not measured performance."
+    },
+    {
+      "id": "S10",
+      "title": "Trails",
+      "author": "Roblox Creator documentation",
+      "url": "https://create.roblox.com/docs/effects/trails",
+      "evidence": "article-body-read",
+      "studies": [
+        "10"
+      ],
+      "limits": "No Trail instance, animation or interruption test."
+    },
+    {
+      "id": "S11",
+      "title": "The Mix in The Last of Us",
+      "author": "Kenny Young interviewing Phillip Kovats and Jonathan Lanier / GANG",
+      "url": "https://www.audiogang.org/wp-content/uploads/2014/09/GANG-IESD-BEST-MIX-2013-INTERVIEW-NAUGHTY-DOG-THE-LAST-OF-US.pdf",
+      "evidence": "interview-text-read",
+      "studies": [
+        "11",
+        "12"
+      ],
+      "limits": "Focused text study of dynamic mix and pages 9-11 cinematic handoff; no audio listened."
+    },
+    {
+      "id": "S12",
+      "title": "Animation in the League of Legends Client",
+      "author": "Richard Ye / Riot Games",
+      "url": "https://www.riotgames.com/en/news/animation-league-legends-client",
+      "evidence": "article-body-read",
+      "studies": [
+        "13"
+      ],
+      "limits": "Authoring/handoff sections read; browser implementation observations not asserted to apply to Roblox."
+    }
+  ],
+  "studies": [
+    {
+      "file": "01 Reference-fit cameras before geometry.md",
+      "body_words_whitespace": 756,
+      "bytes": 5655,
+      "sha256": "b9bba8b5349dfe8d6bd25a67697345ac210890f24c5ebc5d8fd93cd50150f344"
+    },
+    {
+      "file": "02 Silhouette and interior shape reviews.md",
+      "body_words_whitespace": 753,
+      "bytes": 5672,
+      "sha256": "1998543e4429d7e62d58b95247b75f0adc6113e453559d05d94baed20aa12377"
+    },
+    {
+      "file": "03 Material proximity classes.md",
+      "body_words_whitespace": 739,
+      "bytes": 5583,
+      "sha256": "746d4fe285e105022c9c478a8ee31d86fec3922b18734f7699238ef5df2993f1"
+    },
+    {
+      "file": "04 UV and surface scale acceptance.md",
+      "body_words_whitespace": 721,
+      "bytes": 5459,
+      "sha256": "71cf743298b5246bd9722801cfcfca486cbbae2f78317f5b240704f94535cb03"
+    },
+    {
+      "file": "05 Stylization as a constraint system.md",
+      "body_words_whitespace": 705,
+      "bytes": 5376,
+      "sha256": "c92c6f545c43a0a3f6414a7f259eefb9f042c2e4adadf698871d8d96ef003ad7"
+    },
+    {
+      "file": "06 Lighting through controlled comparisons.md",
+      "body_words_whitespace": 733,
+      "bytes": 5377,
+      "sha256": "8d91b4eb5e4e22e5e2632db0a0f602ba8c9d5d1b3d3d4a5e23d8f63a83332445"
+    },
+    {
+      "file": "07 Shared attention budget.md",
+      "body_words_whitespace": 731,
+      "bytes": 5350,
+      "sha256": "d6182046231f3cf6de8fba8b4dcc632769f661c2ebd947ca0463608f69b13ce5"
+    },
+    {
+      "file": "08 Non-mesh depth under camera motion.md",
+      "body_words_whitespace": 729,
+      "bytes": 5382,
+      "sha256": "77f35e8d786a1a1d7250fe552451f41cb1e04327280958f0e68aa7945983614d"
+    },
+    {
+      "file": "09 VFX degradation that preserves meaning.md",
+      "body_words_whitespace": 713,
+      "bytes": 5515,
+      "sha256": "646969d0d271d2b1492dff56b0a201e22b0f25b1a42a63ed0eca3b4d74bdf7bb"
+    },
+    {
+      "file": "10 Trail language and temporal shape.md",
+      "body_words_whitespace": 734,
+      "bytes": 5319,
+      "sha256": "c27227097e6125aa0510eb93f051507fb9642e0c67ecfc8610af708772c07aaf"
+    },
+    {
+      "file": "11 Mix dramaturgy and threat tests.md",
+      "body_words_whitespace": 706,
+      "bytes": 5204,
+      "sha256": "39887ce4585fca3453cbcf08ed0057e58b25c946ecb62e51e008481c642942d4"
+    },
+    {
+      "file": "12 Gameplay cinematic and trailer audio handoff.md",
+      "body_words_whitespace": 724,
+      "bytes": 5414,
+      "sha256": "13262c7f302437631e39abccc65ac5dc7a2d624d030ffd2ee5ae225937b2477f"
+    },
+    {
+      "file": "13 Artist-to-engine motion handoff.md",
+      "body_words_whitespace": 705,
+      "bytes": 5436,
+      "sha256": "0fb9a412adabae56a248809e17f5ff9cff92b0ddcc8346b248e87e0bb1f589cd"
+    },
+    {
+      "file": "14 Claude art review contract.md",
+      "body_words_whitespace": 724,
+      "bytes": 5639,
+      "sha256": "929a29d025a43edde4a279cfede8ddf34f43a5e61c1477fa1169afe9acdd5f3e"
+    }
+  ],
+  "local_evidence_files": [
+    {
+      "file": "Sources/Gobo-23.png",
+      "bytes": 1168399,
+      "sha256": "595c4e08379883faf2cc75c70724cf517f496e6bc3ab1938b87abdf4562c88c1",
+      "kind": "inspected-slide"
+    },
+    {
+      "file": "Sources/Gobo-24.png",
+      "bytes": 1193166,
+      "sha256": "e9cf01ea6f181b651d4e0450c157b1d3bdf8a0042898b3de93823ce5933c3a36",
+      "kind": "inspected-slide"
+    },
+    {
+      "file": "Sources/Gobo-25.png",
+      "bytes": 779160,
+      "sha256": "8969e8e2c389ea4245b4079efd3f311b7b581e0445e6e5f8ba6b70034309fc1e",
+      "kind": "inspected-slide"
+    },
+    {
+      "file": "Sources/NaughtyDog_TLOU_AudioMix_2013.pdf",
+      "bytes": 899084,
+      "sha256": "971809659fe53361220772778331813b4b3a2e319fbabf795e2c4841b467e6c7",
+      "kind": "source-pdf"
+    },
+    {
+      "file": "Sources/NaughtyDog_TLOU_AudioMix_2013.txt",
+      "bytes": 48357,
+      "sha256": "e6d3bec08e302f7bab6b50ecb36f630d323745cd2f88e78aedf060e58f386e97",
+      "kind": "text-extraction"
+    },
+    {
+      "file": "Sources/StudioGobo_StickToIt_2025.pdf",
+      "bytes": 20941558,
+      "sha256": "cc6777369b6c2123cea8bbd7bef957f028abc9051b0c218e84b622ba9bbef5f9",
+      "kind": "source-pdf"
+    },
+    {
+      "file": "Sources/StudioGobo_StickToIt_2025.txt",
+      "bytes": 715,
+      "sha256": "a153571859ea94ce204a6c1b906efb0e70c3151a41c007c1026b3f81b2564694",
+      "kind": "text-extraction"
+    },
+    {
+      "file": "Sources/Valve-51.png",
+      "bytes": 809366,
+      "sha256": "ce9d569bd32818200bbcde6e463b36b6dc31247ed8bf8d4c9aa8dc39c8e72adc",
+      "kind": "inspected-slide"
+    },
+    {
+      "file": "Sources/Valve-52.png",
+      "bytes": 809376,
+      "sha256": "351154c7f188d5e515e38e68a17fe1f0fe1573aa2a3560e1f46cadacab67046e",
+      "kind": "inspected-slide"
+    },
+    {
+      "file": "Sources/Valve_GameFest08_ArtInSource.pdf",
+      "bytes": 6926826,
+      "sha256": "d674c130c7f1e9d8978e7c2ce01ee8c49d7c113dacbc0aeee348f0fa9eaeb809",
+      "kind": "source-pdf"
+    },
+    {
+      "file": "Sources/Valve_GameFest08_ArtInSource.txt",
+      "bytes": 6079,
+      "sha256": "0f31d8220f511bacea1012d871807690d0564547eb521acadc1e4b91b208c1f1",
+      "kind": "text-extraction"
+    }
+  ],
+  "evidence_totals": {
+    "visually_inspected_static_slides": 5,
+    "source_pdfs": 3,
+    "continuous_videos_viewed": 0,
+    "audio_reviewed": 0,
+    "tested_implementations": 0,
+    "installed_tools": 0,
+    "live_game_changes": 0
+  },
+  "constraints": [
+    "No shared indexes or Claude profiles edited by this helper",
+    "No E-RIDE work",
+    "Non-mesh effects except Green Lantern constructs; physical props and sets remain physical assets",
+    "Approved locomotion and Theme089/Inked Steel preserved",
+    "No source discovery, download or text reading represented as video viewing"
+  ],
+  "limits": [
+    "This batch does not double the vault",
+    "No Blender model, current plugin build or exported artifact evaluated",
+    "No audio listening or device benchmark",
+    "Blender UV sources only partially accessible",
+    "Source documents may describe historical pipelines; original adaptations require current project testing"
+  ],
+  "metadata_updated_utc": "2026-10-25T04:16:19.761841+00:00"
+}

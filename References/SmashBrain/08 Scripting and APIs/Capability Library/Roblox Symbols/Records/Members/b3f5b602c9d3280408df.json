@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/BasePart/properties/BasePart.Mass",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BasePart.yaml",
+  "source_sha256": "f5d0f480c5d10d86fd1a197ce1594cc54e5f6308679975e1a28235704c4f4e1e",
+  "member_sha256": "667d1349e988690150a288d95532334b22f4c63acd8288a9fde390d19e94b5aa",
+  "source_ordinals": [
+    43
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BasePart.Mass",
+      "summary": "Describes the mass of the part, the product of its density and volume.\n",
+      "description": "`Mass` is a read-only property that describes the product of a part's\nvolume and density. It is returned by the\n`Class.BasePart:GetMass()|GetMass()` function.\n\n- The volume of a part is determined by its `Class.BasePart.Size|Size` and\n  its `Class.Part.Shape|Shape`, which varies depending on the kind of\n  `Class.BasePart` used, such as `Class.WedgePart`.\n- The density of a part is determined by its\n  `Class.BasePart.Material|Material` or\n  `Class.BasePart.CustomPhysicalProperties|CustomPhysicalProperties`, if\n  specified.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Part",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

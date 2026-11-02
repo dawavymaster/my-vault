@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/Humanoid/methods/Humanoid:ApplyDescriptionAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "dd6451c2bc40f62ea4b943abbb5c1ed36011d5892c40f492d3432bd6921109bc",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Humanoid:ApplyDescriptionAsync",
+      "summary": "Makes the character's look match that of the passed in\n`Class.HumanoidDescription`. If `HumanoidDescription.UseAvatarSettings` is\ntrue, the Avatar Settings for the experience will also be applied to the\ncharacter.\n",
+      "description": "This yielding method makes the character's look match that of the passed\nin `Class.HumanoidDescription`. A copy of the passed\n`Class.HumanoidDescription` is cached as the `Class.HumanoidDescription`\nfor the `Class.Humanoid`.\n\nThis method is optimized through making the assumption that only this\nmethod is used to change the appearance of the character, and no changes\nare made through other means between calls. If changes are made to the\ncharacter between calls, then this method may not make the character\nreflect the passed in `Class.HumanoidDescription` accurately. If you want\nto use this method in conjunction with other means of updating the\ncharacter, `Class.Humanoid:ApplyDescriptionResetAsync()` will always\nensure the character reflects the passed in `Class.HumanoidDescription`.\n\n#### See Also\n\n- `Class.Humanoid:GetAppliedDescription()` which returns the\n  `Class.HumanoidDescription` currently applied to the humanoid.\n- `Class.Players:GetHumanoidDescriptionFromUserIdAsync()` which returns a\n  `Class.HumanoidDescription` describing the avatar for the passed in\n  user.\n- `Class.Players:GetHumanoidDescriptionFromOutfitIdAsync()` which returns\n  a `Class.HumanoidDescription` whose parameters are initialized to match\n  that of the passed in server-side outfit asset.\n- `Class.Player:LoadCharacterWithHumanoidDescriptionAsync()` which spawns\n  a player with the look from the passed in `Class.HumanoidDescription`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "humanoidDescription",
+          "type": "HumanoidDescription",
+          "default": null,
+          "summary": "The `Class.HumanoidDescription` instance which you want to set the\ncharacter to match.\n"
+        },
+        {
+          "name": "assetTypeVerification",
+          "type": "AssetTypeVerification",
+          "default": "Default",
+          "summary": "The asset type verification mode.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/Motor6D/properties/Motor6D.Transform",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Motor6D.yaml",
+  "source_sha256": "950d1c225a065ca5cea63a4c9c8b348a94c504a10ea4b5a148a30bd951a61683",
+  "member_sha256": "3a7d7070d5a0e31da94876a360f45ab58b9001ed0efd63a722da8daa3c622f1e",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Motor6D.Transform",
+      "summary": "Describes the current animation offset of the `Class.Motor6D` joint.\n",
+      "description": "The internal `Datatype.CFrame` that is manipulated when a `Class.Motor6D`\nis being animated. It is recommended to use this property for custom\nanimations rather than `Class.JointInstance.C0` and\n`Class.JointInstance.C1`.\n\n##### Timing\n\n`Class.Motor6D` transforms are not applied immediately, unlike updating\n`Class.JointInstance.C0|C0` and `Class.JointInstance.C1|C1`, but rather as\na batch in a parallel job after `Class.RunService.PreSimulation`,\nimmediately before physics steps. The deferred batch update is much more\nefficient than many immediate updates.\n\nIf the `Class.Motor6D` is part of an animated model with an\n`Class.Animator`, then `Class.Motor6D.Transform` will usually be\noverwritten every frame by the `Class.Animator` after\n`Class.RunService.PreAnimation` and before\n`Class.RunService.PreSimulation`.\n",
+      "code_samples": [],
+      "type": "CFrame",
+      "tags": [
+        "Hidden",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Motor"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -24,7 +24,7 @@ tags:
 - [[Server Authority and Validation|Server Authoritative Validation]]: Rule: the client sends intent, the server decides outcome.
 - [[Rate Limiting and Abuse Prevention|Rate Limiting]]: Token bucket per player per remote: refill r/s, burst b; drop (don't error) when empty.
 - [[Exploits and Anti-Cheat|Anti Cheat Patterns]]: Server-side heuristics > client anti-cheat (client code is fully readable/modifiable).
-- [[UnreliableRemoteEvent|UnreliableRemoteEvent]]: Unordered and may drop packets; ~900-byte payload limit.
+- [[References/LihFolk/57 API and Concept Atlas/UnreliableRemoteEvent|UnreliableRemoteEvent]]: Unordered and may drop packets; ~900-byte payload limit.
 
 ## Adjacent Hubs
 - [[MOC-Luau-Core]]

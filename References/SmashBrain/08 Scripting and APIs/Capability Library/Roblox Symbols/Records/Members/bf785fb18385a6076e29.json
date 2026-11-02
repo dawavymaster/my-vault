@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/SoundService/properties/SoundService.RolloffScale",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SoundService.yaml",
+  "source_sha256": "74139a1816b5901b0b2482b67e809a08c60563e474d579a6a4c6116f1d586355",
+  "member_sha256": "3d71ddd942ab766375d08fd8792024de649eb5e0e873de57f744330a623bcc91",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "SoundService.RolloffScale",
+      "summary": "Determines how fast the volume of a `Class.Sound` attenuates beyond its\n`Class.Sound.RollOffMinDistance`.\n",
+      "description": "Determines how fast the volume of a spatialized `Class.Sound` attenuates.\nThis impacts any `Class.Sound` parented to a `Class.BasePart` or\n`Class.Attachment`.\n\nA higher `Class.SoundService.RolloffScale|RolloffScale` means the volume\nof a `Class.Sound` will attenuate more rapidly as the distance between the\nlistener and the `Class.Sound|Sound` grows. More precisely, the volume of\nthe `Class.Sound` will still start attenuating at a distance equal to\n`Class.Sound.RollOffMinDistance`, but the attenuation curve will be\nsteeper or more gradual based on the value of\n`Class.SoundService.RolloffScale|RolloffScale`. Note that the\n`Class.Sound` will still be inaudible past its the\n`Class.Sound.RollOffMaxDistance` regardless of the value of\n`Class.SoundService.RolloffScale`.\n\nNote that this property does not affect the behavior of instances in the\nadvanced audio system, such as `Class.AudioEmitter`. See\n`Class.AudioEmitter:SetDistanceAttenuation` for a way to apply custom\nattenuation in that system.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

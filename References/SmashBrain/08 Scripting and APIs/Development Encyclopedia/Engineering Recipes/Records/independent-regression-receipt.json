@@ -1,0 +1,148 @@
+{
+  "utc": "2026-10-17T23:37:56.825760+00:00",
+  "runtime": "Lune 0.11.0",
+  "baselineCases": 14,
+  "addedRegressionCases": 4,
+  "suitePassed": 18,
+  "independentBefore": {
+    "checks": [
+      {
+        "detail": "passed",
+        "name": "zero-refill bucket remains exhausted",
+        "passed": true
+      },
+      {
+        "detail": "passed",
+        "name": "fractional costs preserve accounting",
+        "passed": true
+      },
+      {
+        "detail": "stdin:26: allowed=true; tokens=0",
+        "name": "finite extreme timestamp span at zero refill must not regenerate tokens",
+        "passed": false
+      },
+      {
+        "detail": "passed",
+        "name": "maximum retry attempt is finite and bounded",
+        "passed": true
+      },
+      {
+        "detail": "passed",
+        "name": "retry rejects noninteger attempt and negative randomness",
+        "passed": true
+      },
+      {
+        "detail": "passed",
+        "name": "revision rejects malformed numeric acknowledgement without marking clean",
+        "passed": true
+      },
+      {
+        "detail": "passed",
+        "name": "ring capacity one retains newest including empty record",
+        "passed": true
+      },
+      {
+        "detail": "passed",
+        "name": "ring UTF8 byte split is the documented limit",
+        "passed": true
+      },
+      {
+        "detail": "passed",
+        "name": "cue list order and duplicate IDs remain caller responsibilities",
+        "passed": true
+      },
+      {
+        "detail": "passed",
+        "name": "cue zero-start policy is explicit",
+        "passed": true
+      },
+      {
+        "detail": "passed",
+        "name": "stale cleanup rejection leaves caller ownership",
+        "passed": true
+      },
+      {
+        "detail": "stdin:67: closeReturned=false; remainingCleanupRan=false",
+        "name": "cleanup error formatting cannot abort remaining cleanups",
+        "passed": false
+      }
+    ],
+    "cleanupErrorReproduction": {
+      "closeReturned": false,
+      "remainingCleanupRan": false,
+      "secondCloseErrors": 0
+    }
+  },
+  "independentAfter": {
+    "checks": [
+      {
+        "detail": "passed",
+        "name": "zero-refill bucket remains exhausted",
+        "passed": true
+      },
+      {
+        "detail": "passed",
+        "name": "fractional costs preserve accounting",
+        "passed": true
+      },
+      {
+        "detail": "passed",
+        "name": "finite extreme timestamp span at zero refill must not regenerate tokens",
+        "passed": true
+      },
+      {
+        "detail": "passed",
+        "name": "maximum retry attempt is finite and bounded",
+        "passed": true
+      },
+      {
+        "detail": "passed",
+        "name": "retry rejects noninteger attempt and negative randomness",
+        "passed": true
+      },
+      {
+        "detail": "passed",
+        "name": "revision rejects malformed numeric acknowledgement without marking clean",
+        "passed": true
+      },
+      {
+        "detail": "passed",
+        "name": "ring capacity one retains newest including empty record",
+        "passed": true
+      },
+      {
+        "detail": "passed",
+        "name": "ring UTF8 byte split is the documented limit",
+        "passed": true
+      },
+      {
+        "detail": "passed",
+        "name": "cue list order and duplicate IDs remain caller responsibilities",
+        "passed": true
+      },
+      {
+        "detail": "passed",
+        "name": "cue zero-start policy is explicit",
+        "passed": true
+      },
+      {
+        "detail": "passed",
+        "name": "stale cleanup rejection leaves caller ownership",
+        "passed": true
+      },
+      {
+        "detail": "passed",
+        "name": "cleanup error formatting cannot abort remaining cleanups",
+        "passed": true
+      }
+    ],
+    "cleanupErrorReproduction": {
+      "closeReturned": true,
+      "remainingCleanupRan": true,
+      "secondCloseErrors": 0
+    }
+  },
+  "testedLayer": "Offline Luau arithmetic and callback ownership only",
+  "nativeRobloxTested": false,
+  "staticAnalyzerExecuted": false
+}

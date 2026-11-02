@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Beam/properties/Beam.FaceCamera",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Beam.yaml",
+  "source_sha256": "03ce2fcd3a4333a6cc0163551f9cfed3b4a4b51d66721d88c79e3416ce066296",
+  "member_sha256": "7c91bc0845d6c6d4b9e767d18ea9f29cc953caec3726b6b4575664d2e58f4c5b",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Beam.FaceCamera",
+      "summary": "Determines whether the `Class.Beam.Segments|Segments` of the beam will\nalways face the camera, regardless of its orientation.\n",
+      "description": "A `Class.Beam` is a 2D projection existing in 3D space, meaning that it\nmay not be visible from every angle. The **FaceCamera** property, when set\nto `true`, ensures that the beam always faces the\n`Class.Workspace.CurrentCamera|CurrentCamera`, regardless of its\norientation.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Shape",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

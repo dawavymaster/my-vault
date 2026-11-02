@@ -1,0 +1,1 @@
+StarterGui:SetCore("AvatarContextMenuTarget", nil)

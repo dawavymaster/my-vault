@@ -1,0 +1,59 @@
+{
+  "symbol_id": "classes/Player/methods/Player:SaveNumber",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "657cf5c5436c9ac75a8be257e161ed6c2c7649c35bbe0b495bff7a676e39b198",
+  "source_ordinals": [
+    45
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Player:SaveNumber",
+      "summary": "Saves a number value that can be loaded again at a later time using.\n",
+      "description": "This function was once used by an ancient data persistence method to save\na number value that can be loaded again at a later time using\n`Class.Player:LoadNumber()`.\n",
+      "code_samples": [
+        "Player-SaveNumber1"
+      ],
+      "parameters": [
+        {
+          "name": "key",
+          "type": "string",
+          "default": null,
+          "summary": "The string key to associate with the saved number value.\n"
+        },
+        {
+          "name": "value",
+          "type": "double",
+          "default": null,
+          "summary": "The number value to save.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This item is deprecated, as it may have been used for a now obsolete data\npersistence method. Please save and load player data using\n`Class.DataStoreService` for new work.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

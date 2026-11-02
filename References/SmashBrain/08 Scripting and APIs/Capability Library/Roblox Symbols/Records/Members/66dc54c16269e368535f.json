@@ -1,0 +1,67 @@
+{
+  "symbol_id": "classes/AvatarCreationService/methods/AvatarCreationService:PromptCreateMakeupAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AvatarCreationService.yaml",
+  "source_sha256": "8be8fc6c7812191145926b99f1b1db6f7a87ba558ee23fdfd3079287156ce863",
+  "member_sha256": "163e99569260b7c459e55017d04d15586feb05b5174074e2306539e2285e5cea",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AvatarCreationService:PromptCreateMakeupAsync",
+      "summary": "Prompts a `Class.Player` to create and publish a makeup look from multiple\nmakeup assets.\n",
+      "description": "Prompts a `Class.Player` to create and publish a makeup look from two to\nsix makeup assets. For example, an in-experience creation tool can use\nthis method to let a player publish lip and face makeup together as a\nsingle look. This method can only be called from the server and yields\nuntil the operation completes.\n\nEach asset requires a creation token for its asset type and the current\nexperience. See the\n[token creation](../../../production/monetization/avatar-creation-token.md)\nprocess. The input entries are checked before the prompt opens. Creation\ntoken and user-generated content validation run while the prompt is\nloading; the player can proceed with creation after validation succeeds.\n\nFor `FaceMakeup`, `LipMakeup`, and `EyeMakeup`, the asset instance must be\na `Class.Decal` whose `Class.Decal.TextureContent` references an\n`Class.EditableImage`, with exactly one `Class.WrapTextureTransfer` child.\n\nThe overall `Enum.PromptCreateOutfitResult` describes creation of the\nlook:\n\n- `Enum.PromptCreateOutfitResult.Success|Success` means all submitted\n  assets and the makeup look were created.\n- `Enum.PromptCreateOutfitResult.PartialSuccess|PartialSuccess` means at\n  least one asset was created, but another asset or the makeup look\n  composition failed. If the look was created, the second return value is\n  its outfit ID; if composition failed, it is an error message instead.\n- `Enum.PromptCreateOutfitResult.CreationFailure|CreationFailure` means no\n  assets were created, so no makeup look was created.\n\nInspect the per-asset results to determine which assets were created. Each\nentry contains `Enum.PromptCreateAssetResult.Success|Success` and an asset\nID, or `Enum.PromptCreateAssetResult.UploadFailed|UploadFailed` without an\nasset ID. If a failure occurs before asset uploads, the results array may\nbe empty.\n\nFor `Enum.PromptCreateOutfitResult.PermissionDenied|PermissionDenied`,\n`Enum.PromptCreateOutfitResult.Timeout|Timeout`, and\n`Enum.PromptCreateOutfitResult.NoUserInput|NoUserInput`, only the result\nenum is returned; variables assigned to the other return values receive\n`nil`.\n\nThis method can raise an error for invalid input, request throttling, or\nunexpected failures. Validation failures may raise an error or return\n`Enum.PromptCreateOutfitResult.UGCValidationFailed|UGCValidationFailed`\nwith an error message and an empty per-asset results array. Use `pcall()`\nto handle errors as well as checking the returned result enum.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "player",
+          "type": "Player",
+          "default": null,
+          "summary": "The `Class.Player` who receives the creation prompt and owns the\nuploaded makeup look.\n"
+        },
+        {
+          "name": "makeupAssetEntries",
+          "type": "Array",
+          "default": null,
+          "summary": "An array containing between two and six asset-entry dictionaries. Each\ndictionary contains:\n\n- `TokenId` (string) – The ID of a creation token valid for the\n  current experience and the entry's `AvatarAssetType`.\n- `Instance` (`Class.Instance`) – The makeup asset instance to upload.\n- `AvatarAssetType` (`Enum.AvatarAssetType`) – The asset type.\n  Supported types are `Enum.AvatarAssetType.FaceMakeup|FaceMakeup`,\n  `Enum.AvatarAssetType.LipMakeup|LipMakeup`,\n  `Enum.AvatarAssetType.EyeMakeup|EyeMakeup`,\n  `Enum.AvatarAssetType.EyebrowAccessory|EyebrowAccessory`, and\n  `Enum.AvatarAssetType.EyelashAccessory|EyelashAccessory`.\n- `SortOrder` (number) – The asset's ordering within the makeup look.\n"
+        },
+        {
+          "name": "thumbnailHeadColor",
+          "type": "Color3?",
+          "default": "nil",
+          "summary": "Optional `Datatype.Color3` for the head in the makeup look thumbnail.\nIf omitted, the default gray head color is used.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "A tuple containing, in order:\n\n- An `Enum.PromptCreateOutfitResult` indicating the overall creation\n  outcome.\n\n- A string containing the outfit ID when the makeup look is created,\n  or an error message otherwise. This value is not returned for\n  `PermissionDenied`, `Timeout`, or `NoUserInput`.\n\n- An array of per-asset result dictionaries in the same order as the\n  input entries. Each dictionary contains `Result`\n  (`Enum.PromptCreateAssetResult`) and, for successfully created\n  assets, `AssetId` (string). This value is not returned for\n  `PermissionDenied`, `Timeout`, or `NoUserInput`.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AssetCreateUpdate",
+        "Monetization"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

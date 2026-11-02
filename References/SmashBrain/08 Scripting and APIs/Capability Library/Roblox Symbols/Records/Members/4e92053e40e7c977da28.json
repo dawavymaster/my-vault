@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ReflectionMetadataItem/properties/ReflectionMetadataItem.ClientOnly",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ReflectionMetadataItem.yaml",
+  "source_sha256": "1a361046f1c7c41f4c94d2efe01222a761fabec48c901c84bd048fefedcf2ebc",
+  "member_sha256": "6def01f16ff1b2cf774a6b1690bad04e49de9b1fe3d22c2a766596f98d601d47",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ReflectionMetadataItem.ClientOnly",
+      "summary": "Whether this item is only meaningful on the client.\n",
+      "description": "When this value is true, this reflection item is only meaningful on the\nclient and shouldn't be read or set on the server. Defaults to false.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Reflection",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

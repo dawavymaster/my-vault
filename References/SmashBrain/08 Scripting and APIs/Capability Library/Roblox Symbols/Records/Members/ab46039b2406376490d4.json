@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/HandleAdornment/properties/HandleAdornment.AlwaysOnTop",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/HandleAdornment.yaml",
+  "source_sha256": "01e670cfb8bccd916427517dffc1c35bf23a43e15b62157d5a3a2d78ac1dc6a7",
+  "member_sha256": "069b25c3e03379cc1e809276e4816ba1b1c0566c424f079dbc457878bbf1e08f",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "HandleAdornment.AlwaysOnTop",
+      "summary": "Forces this adornment to render on top of all 3D objects in the workspace.\n",
+      "description": "If `true`, forces this adornment to render on top of all 3D objects in the\nworkspace. As an exception, setting `Class.HandleAdornment.ZIndex|ZIndex`\nto `-1` will override an `Class.HandleAdornment.AlwaysOnTop|AlwaysOnTop`\nvalue of `true` and cause the adornment to appear either in front of or\nbehind other adornments and objects based on their relative position in\nthe 3D space.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic",
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVAdornment"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

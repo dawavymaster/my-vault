@@ -1,0 +1,62 @@
+{
+  "symbol_id": "classes/MarketplaceService/methods/MarketplaceService:UserOwnsGamePassAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MarketplaceService.yaml",
+  "source_sha256": "c90a421df354f891085850ea4e96c8d489b34276bf221578179efe0bb074b86f",
+  "member_sha256": "037d36ecf52e0a0778171e40e41471f864476f4ba7a0c0eacd6ff1e4579ae093",
+  "source_ordinals": [
+    27
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "MarketplaceService:UserOwnsGamePassAsync",
+      "summary": "Returns true if the player with the given `Class.Player.UserId|UserId`\nowns the pass with the given `gamePassId`.\n",
+      "description": "Returns true if the user with the given `Class.Player.UserId|UserId` owns\nthe [pass](../../../production/monetization/passes.md) with the given\n`gamePassId` (not to be confused with an asset ID). You can use this\nmethod on both the client and the server.\n\n#### Caching Behavior\n\nThe results of this function are cached so that repeated calls are\nreturned faster. When the\n`Class.MarketplaceService.PromptGamePassPurchaseFinished|PromptGamePassPurchaseFinished`\nevent fires, the cache gets updated to reflect the latest ownership state\nof the associated game pass.\n\nIf the user purchases a game pass outside of the experience while\nremaining in the same session, the cache is eventually updated, but this\nprocess might take several minutes to propagate.\n\nWhen a user first enters a server after purchasing a game pass, this\nfunctions always returns true.\n\n#### Batching behavior\n\nThis method is **Transparent Batching capable**. If you spawn multiple\ncalls concurrently using `task.spawn`, the engine automatically combines\nthem into fewer HTTP requests behind the scenes. This is faster and helps\nyou avoid rate limits. See\n[Transparent Batching](../../../scripting/transparent-batching.md) for\ndetails.\n",
+      "code_samples": [
+        "MarketplaceService-UserOwnsGamePassAsync-TransparentBatching"
+      ],
+      "parameters": [
+        {
+          "name": "userId",
+          "type": "User",
+          "default": null,
+          "summary": "The `Class.Player.UserId|UserId` of the `Class.Player` whose inventory\nyou're checking.\n"
+        },
+        {
+          "name": "gamePassId",
+          "type": "int64",
+          "default": null,
+          "summary": "The pass ID you want to check for. Not to be confused with an asset\nID.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": "Whether the user owns the pass.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AssetRead"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

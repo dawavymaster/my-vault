@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Workspace/properties/Workspace.StreamingMinRadius",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Workspace.yaml",
+  "source_sha256": "2b92adb3943e0ed523ad8df7289e83753da8421e71f469279cb8d0162197fc80",
+  "member_sha256": "a1118ab3938ea0f96417cffce050ed7079224492f2e1a44a8157683f29f70f08",
+  "source_ordinals": [
+    44
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Workspace.StreamingMinRadius",
+      "summary": "Minimum distance that content will be streamed to players with high\npriority.\n",
+      "description": "This property indicates the radius around the player's character or the\ncurrent `Class.Player.ReplicationFocus|ReplicationFocus` in which content\nwill be streamed in at the highest priority. Defaults to 64 studs.\n\nCare should be taken when increasing the default minimum radius since\ndoing so will require more memory and more server bandwidth at the expense\nof other components.\n\n#### See also\n\n- `Class.Workspace.StreamingEnabled` which controls whether content\n  streaming is enabled\n- `Class.Workspace.StreamingTargetRadius`\n- `Class.Workspace.StreamingIntegrityMode`\n",
+      "code_samples": [],
+      "type": "int",
+      "tags": [
+        "NotScriptable"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Streaming",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "WorldRoot"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

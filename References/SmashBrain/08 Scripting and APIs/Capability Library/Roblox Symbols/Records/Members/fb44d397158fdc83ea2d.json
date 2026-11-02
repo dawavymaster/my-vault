@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/InstanceFileSyncService/methods/InstanceFileSyncService:GetStatus",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/InstanceFileSyncService.yaml",
+  "source_sha256": "28aa921bf50f8954da95ce10e1359ef0a1cba14eafd3d026657fafba5b0ed6c0",
+  "member_sha256": "0bb4ccac940a2481b5a6940950a411f573185ea97511a27e7e90780e60743570",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "InstanceFileSyncService:GetStatus",
+      "summary": "Returns the synchronization status of a specific instance.\n",
+      "description": "Returns the current `Enum.InstanceFileSyncStatus` of the provided\n`Class.Instance`. This indicates whether the instance is synced as a root,\nas a descendant, or if it is in an error state.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "instance",
+          "type": "Instance",
+          "default": null,
+          "summary": "The instance to check.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "InstanceFileSyncStatus",
+          "summary": "Returns the `Enum.InstanceFileSyncStatus` for the instance.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

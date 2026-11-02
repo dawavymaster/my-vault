@@ -1,0 +1,59 @@
+---
+title: Moderation — Roblox reference
+tags:
+- roblox-reference
+- imported-source
+- creator-guide
+date: '2026-10-17'
+status: imported-official-documentation
+reviewed: false
+implementation: false
+upstream_commit: 70a0110fee0c0900103e545fcaee69a8bd2a942f
+upstream_path: marketplace/moderation.md
+source: https://github.com/Roblox/creator-docs/blob/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/marketplace/moderation.md
+license: CC-BY-4.0 prose; MIT code samples
+---
+
+# Moderation
+
+> Official Roblox source snapshot — imported, not individually reviewed or runtime tested.
+> Attribution: Roblox and creator-docs contributors. Prose CC BY 4.0; sample code MIT. Adapted to Obsidian: YAML rendered, links rewritten, presentation components simplified; media stays upstream. Consult the pinned original for full formatting and update the snapshot before relying on changed platform behavior.
+
+[Pinned original](https://github.com/Roblox/creator-docs/blob/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/marketplace/moderation.md) · [Attribution and licenses](../../Attribution%20and%20licenses.md)
+
+When uploading an asset to the Marketplace, the Moderation team reviews the item before you can sell the item. This process can take up to 24 hours. After approval, Roblox sets your item as "Ready To Sell" in the Creator Dashboard or within Studio.
+
+To ensure that your asset has the best chance of successfully clearing moderation, make sure your asset adheres to the [Marketplace Policy](marketplace-policy.md) and that the metadata, such as the title and description, follow [general best practices](../production/publishing/publish-games-and-places.md#publish-games).
+
+Moderations can happen after the item passes initial moderation. If Roblox removes an item with sales, Roblox refunds anyone who purchased the item and cancels any pending payments for that item.
+
+If you believe your asset has been incorrectly moderated, you can [file an appeal](https://en.help.roblox.com/hc/en-us/articles/360000245263-Appeal-Your-Content-or-Account-Moderation) with our moderation staff.
+
+
+
+If you believe an asset is infringing on your IP, or that one of your assets has been incorrectly removed due to IP, submit an [IP infringement notice](../production/publishing/ip-guidelines.md).
+
+
+
+## Archive assets
+
+Archiving an asset allows you to remove an asset from the Marketplace. This process can be used to archive both 2D and 3D avatar items. Avatar items may only be archived if they were uploaded at least 180 days prior. At this time, archiving Limited items is not supported.
+
+If you archive an avatar item:
+
+- Your item will no longer be discoverable in Marketplace and additional users will not be able to acquire it.
+- Existing owners of your item will continue owning the item in the inventory and can equip it on their avatar.
+- The underlying development assets for the avatar item will continue to exist, and you can still insert the archived avatar item into Studio if the asset ID is known.
+- An archived item may still be the subject of an IP takedown report, but your decision to archive the item will be considered when applying any account penalties related to the IP report.
+
+To archive items:
+
+1. Navigate to **Creator Dashboard** ⟩ **Creations**.
+2. On the asset you intend to archive, click the **&ctdot;** icon on the thumbnail.
+3. Select **Archive in Marketplace**.
+
+
+
+This process is not a substitute for being vigilant about not infringing on the IP rights of others when creating and uploading content.
+
+Related: [Subject index](../../Indexes/marketplace.md) · [Reference home](../../INDEX.md)

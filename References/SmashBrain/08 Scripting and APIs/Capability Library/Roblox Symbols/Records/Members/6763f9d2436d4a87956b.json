@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/Camera/methods/Camera:TiltUnits",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Camera.yaml",
+  "source_sha256": "2a0c038e5cb21dbc34610adc5be64bbe604e8222a83edf2cc2b2b08c779c0ee6",
+  "member_sha256": "a659d25e37cb1b626038d10483568fe1909b58033935c10b0b8d21ec639fff02",
+  "source_ordinals": [
+    11
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Camera:TiltUnits",
+      "summary": "Tilts the `Class.Camera` around its `Class.Camera.Focus|Focus` in 10\ndegree increments around the camera's **X** axis.\n",
+      "description": "This method tilts the `Class.Camera` by rotating it around the\n`Class.Camera.Focus|Focus` around the camera's **X** axis by a given\nmultiple of 10 degrees.\n\nThe rotation is applied to the camera's `Class.Camera.CFrame|CFrame`\nproperty and is constrained between `-81.05` and `81.05` degrees.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "units",
+          "type": "int",
+          "default": null,
+          "summary": "The number of 10 degree units by which to tilt the `Class.Camera`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": "Whether the `Class.Camera` tilt applied was constrained.\n"
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This method was used for legacy camera controls and has been deprecated.\nDo not use in new work.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

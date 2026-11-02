@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/AudioTextToSpeech/methods/AudioTextToSpeech:LoadAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioTextToSpeech.yaml",
+  "source_sha256": "60bcb0d9c3ec3fc048d96b47318d410a9b668e27ca4d8d601714c2c63b6bd4f4",
+  "member_sha256": "945655a1729d07c319c9ddcc9b46b83d7f2b6868325f94436a67b455f6d98acf",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AudioTextToSpeech:LoadAsync",
+      "summary": "Generates speech audio.\n",
+      "description": "A blocking call that begins the generation of speech audio based on the\ncurrent parameters. It will yield until the speech generation either\ncompletes or fails. Status is returned by an AssetFetchStatus value.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "AssetFetchStatus",
+          "summary": "An `Enum.AssetFetchStatus` — `Enum.AssetFetchStatus.Success|Success`\nonce the speech audio has been generated, or\n`Enum.AssetFetchStatus.Failure|Failure` if generation could not be\ncompleted.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

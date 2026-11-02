@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/DataModel/methods/DataModel:GetJobsInfo",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DataModel.yaml",
+  "source_sha256": "6ccd3a610059f42a9384fddbb5fb2daa45fc687c813f83d168b5e0343d5503a5",
+  "member_sha256": "f83709238a1c8ba16e2f27a0cb96504fcf2ad028c591336efb968c9ba1c2c535",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "DataModel:GetJobsInfo",
+      "summary": "Returns a table containing basic information about the jobs performed by\nthe task scheduler.\n",
+      "description": "Returns a table containing basic information about the jobs performed by\nthe task scheduler.\n\nIn computing, a task scheduler is a system responsible for executing key\ntasks at the appropriate intervals.\n\nYou can also find live task scheduler statistics in the Task Scheduler\nwindow in Roblox Studio.\n\nThe first entry in the table returned is a reference dictionary containing\nthe statistics (or headings) available. It is in the following format:\n\n```lua\n{\n    [\"name\"] = \"name\",\n    [\"averageDutyCycle\"] = \"averageDutyCycle\",\n    [\"averageStepsPerSecond\"] = \"averageStepsPerSecond\",\n    [\"averageStepTime\"] = \"averageStepTime\",\n    [\"averageError\"] = \"averageError\",\n    [\"isRunning\"] = \"isRunning\",\n}\n```\n\nThe subsequent entries in the table returned are dictionaries containing\nthe above statistics for jobs performed by the task scheduler. For\nexample:\n\n```lua\n{\n    [\"name\"] = \"Heartbeat\",\n    [\"averageDutyCycle\"] = 0,\n    [\"averageStepsPerSecond\"] = 0,\n    [\"averageStepTime\"] = 0,\n    [\"averageError\"] = 0,\n    [\"isRunning\"] = false,\n}\n```\n\nSee also:\n\n- `Class.TaskScheduler`\n",
+      "code_samples": [
+        "DataModel-GetJobsInfo1"
+      ],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "A table containing information about the jobs performed by the task\nscheduler, see above for the format.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "ServiceProvider"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ParticleEmitter/properties/ParticleEmitter.Orientation",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ParticleEmitter.yaml",
+  "source_sha256": "d4c41ec398774118b8cf309ada64f4bf3b86525b03ec67edc577d205439ffefc",
+  "member_sha256": "cdf77cc86ccd0bac8aa0425e727695981160463a75e007f89f4cd9ad5aaaafa8",
+  "source_ordinals": [
+    19
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ParticleEmitter.Orientation",
+      "summary": "Specifies how to orient particles.\n",
+      "description": "The **Orientation** property determines which orientation mode to use for\nan emitter's particle geometry.\n\n<table>\n<thead>\n<tr>\n  <td>Orientation</td>\n  <td>Particle Behavior</td>\n</tr>\n</thead>\n<tbody>\n<tr>\n  <td><b>FacingCamera</b></td>\n  <td>Standard camera-facing billboard quad; default behavior.</td>\n</tr>\n<tr>\n  <td><b>FacingCameraWorldUp</b></td>\n  <td>Facing the camera, but rotating only on the vertical upward world <b>Y</b> axis.</td>\n</tr>\n<tr>\n  <td><b>VelocityParallel</b></td>\n  <td>Aligned parallel to their direction of movement.</td>\n</tr>\n<tr>\n  <td><b>VelocityPerpendicular</b></td>\n  <td>Aligned perpendicular to their direction movement.</td>\n</tr>\n</tbody>\n</table>\n",
+      "code_samples": [],
+      "type": "ParticleOrientation",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

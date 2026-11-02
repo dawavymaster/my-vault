@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/Explosion/properties/Explosion.BlastPressure",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Explosion.yaml",
+  "source_sha256": "7dbfbf638c1d190e0fbc8de99092b9ab43a01ee379166d357df8c7110fa67b05",
+  "member_sha256": "d4665025e7cfd8a8a6f776bbb486546e0564c56544e3c8271fc9644489f6999d",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Explosion.BlastPressure",
+      "summary": "Used to determine the amount of force applied to\n`Class.BasePart|BaseParts` caught in the `Class.Explosion.BlastRadius`.\n",
+      "description": "Used to determine the amount of force applied to\n`Class.BasePart|BaseParts` caught in the `Class.Explosion.BlastRadius`.\n\nCurrently this level of force applied does not vary based on distance from\n`Class.Explosion.Position`. Unanchored `BaseParts` will accelerate equally\naway from the origin regardless of distance provided they are within the\nblast radius.\n\nThe blast pressure determines the acceleration of parts due to an\nexplosion. It does not determine the degree to which joints are broken.\nWhen `Class.Explosion.DestroyJointRadiusPercent` is equal to 1 all joints\nbetween parts in the `Class.Explosion.BlastRadius` will be destroyed\nprovided BlastPressure is greater than 0.\n\nThe BlastPressure also does not determine the amount of damage given to\n`Class.Terrain`. Provided BlastPressure is greater than 0 and\n`Class.Explosion.ExplosionType` isn't set to Enum.ExplosionType.NoCraters\nthe size of the crater created is determined exclusively by the\n`Class.Explosion.BlastRadius`.\n\nSetting BlastPressure to 0 eliminates the effect of the explosion and is\nuseful when developers want to program their own custom behavior for\nexplosions using the `Class.Explosion.Hit` event.\n",
+      "code_samples": [
+        "Custom-Explosion"
+      ],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarBehavior"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

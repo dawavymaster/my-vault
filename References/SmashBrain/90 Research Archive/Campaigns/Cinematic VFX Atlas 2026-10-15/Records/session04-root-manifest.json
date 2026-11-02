@@ -1,0 +1,409 @@
+{
+  "notes": [
+    {
+      "path": "01 Cutscenes/Cinematic Atlas/Camera and motion lab/A contact coordinate does not certify a convincing performance.md",
+      "title": "A contact coordinate does not certify a convincing performance",
+      "bodyWords": 555,
+      "sha256": "5f8d324c4d140844c7436c06cef8b0bfafc9f2af733359259e65a9949c118c98"
+    },
+    {
+      "path": "01 Cutscenes/Cinematic Atlas/Camera and motion lab/Camera markers can invalidate a render comparison.md",
+      "title": "Camera markers can invalidate a render comparison",
+      "bodyWords": 519,
+      "sha256": "0b9aac78b6806f440cdcc00c9af64e119987ff4208e037de47d7bfa6cac19999"
+    },
+    {
+      "path": "01 Cutscenes/Cinematic Atlas/Camera and motion lab/Screen-order checks need a shot-intent review.md",
+      "title": "Screen-order checks need a shot-intent review",
+      "bodyWords": 527,
+      "sha256": "5b12261f22b9a00706e618102ad76279e28e164adc8ef98fe40cb1194a19fa03"
+    },
+    {
+      "path": "01 Cutscenes/Cinematic Atlas/Camera and motion lab/Visible centers can hide partially occluded bodies.md",
+      "title": "Visible centers can hide partially occluded bodies",
+      "bodyWords": 515,
+      "sha256": "4ffb5b8d217629f90754b5cc1085794a21bc8f6dc1aa2ff635982b646522e3a6"
+    },
+    {
+      "path": "01 Cutscenes/Cinematic Atlas/Camera and motion lab/Three shots need a usable ending.md",
+      "title": "Three shots need a usable ending",
+      "bodyWords": 535,
+      "sha256": "b15e3fe21282cb98b3443ccf6290b784a60d0cce41f985b960491c834226211c"
+    },
+    {
+      "path": "01 Cutscenes/Cinematic Atlas/Camera and motion lab/An AI blocking brief needs an executable evidence contract.md",
+      "title": "An AI blocking brief needs an executable evidence contract",
+      "bodyWords": 539,
+      "sha256": "a4073affadf99b64ef74c7d695dc31f874e15fc81d33331e0f234824b34d3005"
+    },
+    {
+      "path": "01 Cutscenes/Cinematic Atlas/Camera and motion lab/ARDY motion demos and a Roblox retargeting acceptance plan.md",
+      "title": "ARDY motion demos and a Roblox retargeting acceptance plan",
+      "bodyWords": 622,
+      "sha256": "40e1e0317a28fb82e46df00a891cb3d37037a7255858205b7b2300047623c8a6"
+    }
+  ],
+  "substantiveNotes": 7,
+  "bodyWords": 3812,
+  "cameraPackage": {
+    "timelineFrameCount": 72,
+    "nativePixels": [
+      640,
+      360
+    ],
+    "fps": 24,
+    "previewSeconds": 3,
+    "decodedPreviewFrames": 72,
+    "sourceReferenceVideos": 0,
+    "renderOperations": 91,
+    "renderBreakdown": {
+      "initialSameSide": 13,
+      "mislabeledControls": 3,
+      "correctedControls": 3,
+      "timeline": 72
+    },
+    "rootReviewSelectedFrames": [
+      1,
+      8,
+      12,
+      18,
+      23,
+      24,
+      28,
+      29,
+      30,
+      31,
+      36,
+      42,
+      47,
+      48,
+      54,
+      60,
+      66,
+      72
+    ],
+    "reviewState": "Root visually inspected 18 selected timeline positions in three contact sheets and three corrected controls in a comparison sheet; no continuous viewing or audio.",
+    "visibilityContactProbes": [
+      {
+        "frame": 30,
+        "camera": "01 Shared opening",
+        "actor": "A",
+        "firstHit": "A upper arm",
+        "cornerRayFirstHits": [
+          "A torso",
+          "A torso",
+          "A torso",
+          "A torso",
+          null,
+          "A torso",
+          null,
+          "A upper arm"
+        ],
+        "expectedTorso": "A torso",
+        "centerRayHitsOwnActor": true,
+        "allBoundsWithinFrame": true,
+        "bounds": [
+          0.41485312581062317,
+          0.279128760099411,
+          0.6118044853210449,
+          0.7782975435256958
+        ]
+      },
+      {
+        "frame": 30,
+        "camera": "01 Shared opening",
+        "actor": "B",
+        "firstHit": "B torso",
+        "cornerRayFirstHits": [
+          "B torso",
+          null,
+          null,
+          "B torso",
+          null,
+          "B torso",
+          null,
+          null
+        ],
+        "expectedTorso": "B torso",
+        "centerRayHitsOwnActor": true,
+        "allBoundsWithinFrame": true,
+        "bounds": [
+          0.5699487924575806,
+          0.2269653081893921,
+          0.6784502863883972,
+          0.758601725101471
+        ]
+      },
+      {
+        "frame": 30,
+        "camera": "02 Same-side contact",
+        "actor": "A",
+        "firstHit": "A torso",
+        "cornerRayFirstHits": [
+          "A torso",
+          "A torso",
+          null,
+          "A torso",
+          "A torso",
+          "A torso",
+          null,
+          "A torso"
+        ],
+        "expectedTorso": "A torso",
+        "centerRayHitsOwnActor": true,
+        "allBoundsWithinFrame": true,
+        "bounds": [
+          0.3068944215774536,
+          0.000547327334061265,
+          0.683215856552124,
+          0.8681764602661133
+        ]
+      },
+      {
+        "frame": 30,
+        "camera": "02 Same-side contact",
+        "actor": "B",
+        "firstHit": "B upper arm",
+        "cornerRayFirstHits": [
+          "B torso",
+          "B torso",
+          null,
+          null,
+          null,
+          null,
+          null,
+          "B torso"
+        ],
+        "expectedTorso": "B torso",
+        "centerRayHitsOwnActor": true,
+        "allBoundsWithinFrame": true,
+        "bounds": [
+          0.6192105412483215,
+          0.000547327334061265,
+          0.7683353424072266,
+          0.8681764602661133
+        ]
+      },
+      {
+        "frame": 30,
+        "camera": "Control opposite-side contact",
+        "actor": "A",
+        "firstHit": "A torso",
+        "cornerRayFirstHits": [
+          "A torso",
+          null,
+          "A torso",
+          "A torso",
+          "Vertical landmark 0",
+          "Vertical landmark 0",
+          "Vertical landmark 0",
+          "Vertical landmark 0"
+        ],
+        "expectedTorso": "A torso",
+        "centerRayHitsOwnActor": true,
+        "allBoundsWithinFrame": true,
+        "bounds": [
+          0.33373337984085083,
+          0.0005468566669151187,
+          0.6931056380271912,
+          0.8681759834289551
+        ]
+      },
+      {
+        "frame": 30,
+        "camera": "Control opposite-side contact",
+        "actor": "B",
+        "firstHit": "B torso",
+        "cornerRayFirstHits": [
+          null,
+          null,
+          "B torso",
+          "B torso",
+          "B torso",
+          null,
+          null,
+          null
+        ],
+        "expectedTorso": "B torso",
+        "centerRayHitsOwnActor": true,
+        "allBoundsWithinFrame": true,
+        "bounds": [
+          0.23166485130786896,
+          0.0005468566669151187,
+          0.39132460951805115,
+          0.8681759238243103
+        ]
+      }
+    ],
+    "previewBytes": 293211,
+    "previewSha256": "15da38e3bf48fb435c78ce09261ed652004708fd33a5be32a01af5de3084ab6c",
+    "initialExperimentStatus": "experiment.json is a superseded initial-stage record: its three crossed controls were actually rendered through the safe timeline-bound camera, and its 16-still review limit predates the timeline package. Use camera-repair.json, visibility-probes.json and this package for current evidence.",
+    "independentReview": "session04-camera-review.json verifies 19 image hashes and 72 decoded preview frames; no blocking correctness issue. Reporting corrections applied."
+  },
+  "newReferences": [
+    {
+      "id": "ardy-text_limp",
+      "title": "ARDY text limp",
+      "sourcePage": "https://research.nvidia.com/labs/sil/projects/ardy/",
+      "url": "https://research.nvidia.com/labs/sil/projects/ardy/assets/videos/text_limp.mp4",
+      "path": "01 Cutscenes/Cinematic Atlas/Camera and motion lab/Media/ardy-text_limp.mp4",
+      "bytes": 2888466,
+      "sha256": "154c828e70e89040c1c76db46f63b9f7442a789118ab08edd84a16af0403fac3",
+      "metadata": {
+        "ffmpeg_version": "7.1-essentials_build-www.gyan.dev built with gcc 14.2.0 (Rev1, Built by MSYS2 project)",
+        "codec": "h264",
+        "pix_fmt": "yuv420p(tv, bt709, progressive)",
+        "fps": 30.03,
+        "source_size": [
+          2358,
+          1322
+        ],
+        "size": [
+          2358,
+          1322
+        ],
+        "rotate": 0,
+        "duration": 11.09
+      },
+      "samples": [
+        {
+          "requestedSeconds": 0.0,
+          "path": "01 Cutscenes/Cinematic Atlas/Camera and motion lab/Evidence/ardy-text_limp/00.jpg"
+        },
+        {
+          "requestedSeconds": 0.924,
+          "path": "01 Cutscenes/Cinematic Atlas/Camera and motion lab/Evidence/ardy-text_limp/01.jpg"
+        },
+        {
+          "requestedSeconds": 1.848,
+          "path": "01 Cutscenes/Cinematic Atlas/Camera and motion lab/Evidence/ardy-text_limp/02.jpg"
+        },
+        {
+          "requestedSeconds": 2.772,
+          "path": "01 Cutscenes/Cinematic Atlas/Camera and motion lab/Evidence/ardy-text_limp/03.jpg"
+        },
+        {
+          "requestedSeconds": 3.697,
+          "path": "01 Cutscenes/Cinematic Atlas/Camera and motion lab/Evidence/ardy-text_limp/04.jpg"
+        },
+        {
+          "requestedSeconds": 4.621,
+          "path": "01 Cutscenes/Cinematic Atlas/Camera and motion lab/Evidence/ardy-text_limp/05.jpg"
+        },
+        {
+          "requestedSeconds": 5.545,
+          "path": "01 Cutscenes/Cinematic Atlas/Camera and motion lab/Evidence/ardy-text_limp/06.jpg"
+        },
+        {
+          "requestedSeconds": 6.469,
+          "path": "01 Cutscenes/Cinematic Atlas/Camera and motion lab/Evidence/ardy-text_limp/07.jpg"
+        },
+        {
+          "requestedSeconds": 7.393,
+          "path": "01 Cutscenes/Cinematic Atlas/Camera and motion lab/Evidence/ardy-text_limp/08.jpg"
+        },
+        {
+          "requestedSeconds": 8.318,
+          "path": "01 Cutscenes/Cinematic Atlas/Camera and motion lab/Evidence/ardy-text_limp/09.jpg"
+        },
+        {
+          "requestedSeconds": 9.242,
+          "path": "01 Cutscenes/Cinematic Atlas/Camera and motion lab/Evidence/ardy-text_limp/10.jpg"
+        },
+        {
+          "requestedSeconds": 10.166,
+          "path": "01 Cutscenes/Cinematic Atlas/Camera and motion lab/Evidence/ardy-text_limp/11.jpg"
+        }
+      ],
+      "contactSheet": "01 Cutscenes/Cinematic Atlas/Camera and motion lab/Evidence/ardy-text_limp-contact.jpg",
+      "review": "Root visually inspected all 12 requested positions in the contact sheet; sparse frame study only.",
+      "continuousViewing": false,
+      "audioReview": false,
+      "modelExecuted": false
+    },
+    {
+      "id": "ardy-constraint_traj1",
+      "title": "ARDY constraint traj1",
+      "sourcePage": "https://research.nvidia.com/labs/sil/projects/ardy/",
+      "url": "https://research.nvidia.com/labs/sil/projects/ardy/assets/videos/constraint_traj1.mp4",
+      "path": "01 Cutscenes/Cinematic Atlas/Camera and motion lab/Media/ardy-constraint_traj1.mp4",
+      "bytes": 2977090,
+      "sha256": "67adeef580395381ab8aa547b599714b7a147213a2790c073e4e60f3199e6e13",
+      "metadata": {
+        "ffmpeg_version": "7.1-essentials_build-www.gyan.dev built with gcc 14.2.0 (Rev1, Built by MSYS2 project)",
+        "codec": "h264",
+        "pix_fmt": "yuv420p(tv, bt709, progressive)",
+        "fps": 30.03,
+        "source_size": [
+          2168,
+          1320
+        ],
+        "size": [
+          2168,
+          1320
+        ],
+        "rotate": 0,
+        "duration": 10.69
+      },
+      "samples": [
+        {
+          "requestedSeconds": 0.0,
+          "path": "01 Cutscenes/Cinematic Atlas/Camera and motion lab/Evidence/ardy-constraint_traj1/00.jpg"
+        },
+        {
+          "requestedSeconds": 0.891,
+          "path": "01 Cutscenes/Cinematic Atlas/Camera and motion lab/Evidence/ardy-constraint_traj1/01.jpg"
+        },
+        {
+          "requestedSeconds": 1.782,
+          "path": "01 Cutscenes/Cinematic Atlas/Camera and motion lab/Evidence/ardy-constraint_traj1/02.jpg"
+        },
+        {
+          "requestedSeconds": 2.672,
+          "path": "01 Cutscenes/Cinematic Atlas/Camera and motion lab/Evidence/ardy-constraint_traj1/03.jpg"
+        },
+        {
+          "requestedSeconds": 3.563,
+          "path": "01 Cutscenes/Cinematic Atlas/Camera and motion lab/Evidence/ardy-constraint_traj1/04.jpg"
+        },
+        {
+          "requestedSeconds": 4.454,
+          "path": "01 Cutscenes/Cinematic Atlas/Camera and motion lab/Evidence/ardy-constraint_traj1/05.jpg"
+        },
+        {
+          "requestedSeconds": 5.345,
+          "path": "01 Cutscenes/Cinematic Atlas/Camera and motion lab/Evidence/ardy-constraint_traj1/06.jpg"
+        },
+        {
+          "requestedSeconds": 6.236,
+          "path": "01 Cutscenes/Cinematic Atlas/Camera and motion lab/Evidence/ardy-constraint_traj1/07.jpg"
+        },
+        {
+          "requestedSeconds": 7.127,
+          "path": "01 Cutscenes/Cinematic Atlas/Camera and motion lab/Evidence/ardy-constraint_traj1/08.jpg"
+        },
+        {
+          "requestedSeconds": 8.018,
+          "path": "01 Cutscenes/Cinematic Atlas/Camera and motion lab/Evidence/ardy-constraint_traj1/09.jpg"
+        },
+        {
+          "requestedSeconds": 8.908,
+          "path": "01 Cutscenes/Cinematic Atlas/Camera and motion lab/Evidence/ardy-constraint_traj1/10.jpg"
+        },
+        {
+          "requestedSeconds": 9.799,
+          "path": "01 Cutscenes/Cinematic Atlas/Camera and motion lab/Evidence/ardy-constraint_traj1/11.jpg"
+        }
+      ],
+      "contactSheet": "01 Cutscenes/Cinematic Atlas/Camera and motion lab/Evidence/ardy-constraint_traj1-contact.jpg",
+      "review": "Root visually inspected all 12 requested positions in the contact sheet; sparse frame study only.",
+      "continuousViewing": false,
+      "audioReview": false,
+      "modelExecuted": false
+    }
+  ],
+  "continuousSourceViewing": false,
+  "audioReview": false,
+  "modelExecution": false,
+  "liveGameChanges": 0
+}

@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Trail/properties/Trail.FaceCamera",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Trail.yaml",
+  "source_sha256": "ab793ac5eec5ddb20b1a08e4cdbd599e1a7d30146794c3064d2a37542ef161d9",
+  "member_sha256": "19b5fe5ce4e7b10effc2136510e437c0c88282c7d736f16dc60beb43a55b0cbf",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Trail.FaceCamera",
+      "summary": "Determines whether the trail will always face the camera, regardless of\nits orientation.\n",
+      "description": "A `Class.Trail` is a 2D projection existing in 3D space, meaning that it\nmay not be visible from every angle. The **FaceCamera** property, when set\nto `true`, ensures that the trail always faces the\n`Class.Workspace.CurrentCamera|CurrentCamera`, regardless of its\norientation.\n\nChanging this property immediately affects all existing and future trail\nsegments.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

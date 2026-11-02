@@ -1,0 +1,77 @@
+{
+  "symbol_id": "classes/AnalyticsService/methods/AnalyticsService:LogJourneyEvent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AnalyticsService.yaml",
+  "source_sha256": "6318b536d06d2e7c21550660d5c381680fdf72bf6ac76158c0eee2ef63f49123",
+  "member_sha256": "7a471c647de5163ee701cda08ccea23ece78fb78df275713d47644e9d5d48be3",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AnalyticsService:LogJourneyEvent",
+      "summary": "Logs a journey event used to track non-linear player paths through an\nexperience.\n",
+      "description": "Logs a journey event used to track non-linear player paths through an\nexperience. Unlike funnels, which track ordered sequential steps, journeys\ntrack graph-like player paths where players can move between named nodes\nin any order. Each call records that a player reached a specific node\nwithin a named journey. The resulting data is visualized as a Sankey\ndiagram in Creator Hub, showing how players distribute across paths in the\nexperience.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "player",
+          "type": "Player",
+          "default": null,
+          "summary": "The player who triggered the journey event.\n"
+        },
+        {
+          "name": "journeyName",
+          "type": "string",
+          "default": null,
+          "summary": "The name of the journey. This should be the same for all nodes in the\njourney. Cannot be empty and cannot contain a comma `,`, double quote\n`\"`, single quote `'`, or newline character.\n"
+        },
+        {
+          "name": "nodeName",
+          "type": "string",
+          "default": null,
+          "summary": "The name of the node the player reached in the journey. Cannot be\nempty, cannot contain a comma `,`, double quote `\"`, single quote `'`,\nor newline character, and cannot start with `__` (double underscore),\nwhich is reserved.\n"
+        },
+        {
+          "name": "journeySessionId",
+          "type": "string",
+          "default": null,
+          "summary": "Optional unique identifier for the journey session. This should be the\nsame for all nodes in a single session of the journey. If provided,\ncannot contain a comma `,`, double quote `\"`, single quote `'`, or\nnewline character.\n"
+        },
+        {
+          "name": "customFields",
+          "type": "Dictionary",
+          "default": "nil",
+          "summary": "Optional dictionary of custom fields that will provide breakdowns in\nRoblox-provided charts. Only specific keys, provided by\n`Enum.AnalyticsCustomFieldKeys`, will be used for these breakdowns.\nLimited to 8,000 unique combinations of values across the three custom\nfields per experience.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

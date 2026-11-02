@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/StarterPlayer/properties/StarterPlayer.CreateDefaultPlayerModule",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/StarterPlayer.yaml",
+  "source_sha256": "cf10175de35b815f3db69b18618dadc40e24d5ee8c4c7880dc7d6d06c043273a",
+  "member_sha256": "2876ca7622b769114e32628a10fdb7859f4965b7f6791a56320469891291d04c",
+  "source_ordinals": [
+    13
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "StarterPlayer.CreateDefaultPlayerModule",
+      "summary": "Controls how the default player module and related scripts are handled.\n",
+      "description": "This property is only visible when\n`Class.Workspace.PlayerScriptsUseInputActionSystem` is enabled. When set\nto `true` (default), the `PlayerModule` injection point occurs at\n`Class.StarterPlayer`. When set to `false`, the default camera and control\nscripts will not be added to the place.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "RobloxScriptSecurity",
+        "write": "RobloxScriptSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Controls",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

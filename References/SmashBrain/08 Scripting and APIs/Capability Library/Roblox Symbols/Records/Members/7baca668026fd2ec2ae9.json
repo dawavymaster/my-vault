@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/EditableMesh/methods/EditableMesh:SetBoneParent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/EditableMesh.yaml",
+  "source_sha256": "651ee351f71685090ff2cd1583c46a71bf7e7dc20bef423a7b9e349ff05b5576",
+  "member_sha256": "957e3bc4a05ea5d11bfbbb0e5a7ec70b48213c38ee3997004571cdb27cf35056",
+  "source_ordinals": [
+    76
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "EditableMesh:SetBoneParent",
+      "summary": "Set a parent for a bone.\n",
+      "description": "Sets the parent of a bone in the bone hierarchy. Pass a valid bone ID to\nparent the bone, or `0` to make it a root bone. The engine validates that\nthe new parent does not create a cycle in the bone hierarchy and throws an\nerror if the parent ID is invalid or would produce a circular dependency.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "boneId",
+          "type": "int64",
+          "default": null,
+          "summary": "Bone ID for which to set the parent.\n"
+        },
+        {
+          "name": "parentBoneId",
+          "type": "int64",
+          "default": null,
+          "summary": "Parent bone ID.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": 2,
+  "session": "005",
+  "status": "research-and-artifacts-complete-final-audit-follows",
+  "observed_start_utc": "2026-10-25T11:30:55+00:00",
+  "research_end_utc": "2026-10-25T11:45:18.152936+00:00",
+  "active_minutes_conservative": 14.39,
+  "idle_minutes_counted": 0,
+  "parent_campaign_start_context_utc": "2026-10-25T11:29:18Z",
+  "time_policy": "Parent owns campaign interval; parallel helper time is not added. Final audit follows.",
+  "new_studies": [
+    "EP35",
+    "EP36",
+    "EP37",
+    "EP38",
+    "EP39",
+    "EP40",
+    "EP41"
+  ],
+  "new_study_body_words": 5361,
+  "new_original_artifacts": [
+    "Tools/eclipse_sampling_witness.py",
+    "Tools/eclipse_curve_witness.py"
+  ],
+  "primary_source_records": 6,
+  "source_commit": "7a55be9f5cd29d6279c1fd65e05ae5777ee18c41",
+  "source_state": "Existing pinned implementation, newly inspected selected producer bodies; v1.5.16tag and README1.5.15 mismatch retained.",
+  "actual_execution": "Separate Blender4.4.3 background processes, AST-selected source functions, no addon registration/transport or interactive state.",
+  "producer_assertions_passed": 16,
+  "producer_assertions_total": 16,
+  "curve_assertions_passed": 7,
+  "curve_assertions_total": 7,
+  "retained_v1": "12passing diagnostic assertions; coarse elapsed timer replaced by independent perf_counter in v2, no upstream source edit.",
+  "reviewed": {
+    "new_studies": 7,
+    "images": 0,
+    "continuous_video": false,
+    "audio": false,
+    "installed_Eclipse": false,
+    "Studio": false
+  },
+  "findings": [
+    "Custom companion take differs from glTF; rich curve metadata and sampled transforms need separate checks.",
+    "Off-grid pulse missed in sampled transforms but raw key retained; destination loss unverified.",
+    "Driver-only output generates onlyframe0 in tested route despite nonzero scene range.",
+    "Reversed repeated NLA authored times match independent scene-time schedule.",
+    "Static lens changes FOV without changing selective digest; output-width control invalidates it.",
+    "Host scheduling clock resolution15.625ms exceeds nominal12ms checkpoint; independent timings and cleanup controls recorded.",
+    "Scalar crossing-handle, clipped and retimed metadata matches Blender at declared samples; modifier/NLA conditions omit exact-segment fields."
+  ],
+  "limits": [
+    "No installed Eclipse integration, transport, destination curve consumption or Studio test.",
+    "No production rig/body or artistic animation created.",
+    "No performance speedup or current game quality improvement claimed.",
+    "Seven curve assertions are scalar component evidence, not full pose fidelity.",
+    "Source snapshots normalized only in line endings/trailing newline; original blob identity and AST equality checked."
+  ]
+}

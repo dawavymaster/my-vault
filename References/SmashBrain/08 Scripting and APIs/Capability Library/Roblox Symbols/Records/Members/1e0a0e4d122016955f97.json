@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/AnimationConstraint/properties/AnimationConstraint.MaxForce",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AnimationConstraint.yaml",
+  "source_sha256": "ac6408c5217f72d1140fa4509eb54bf354fb3ee88c563e3509b918ab0067109c",
+  "member_sha256": "893e18fbc2d13f0cf462b7769773c85eaa7af4da6ca10abdbb7952c6a78b501b",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AnimationConstraint.MaxForce",
+      "summary": "Maximum force magnitude the constraint can apply to achieve its goal.\n",
+      "description": "Maximum force magnitude the constraint can apply to achieve its goal. Only\nused if `Class.AnimationConstraint.IsKinematic|IsKinematic` is `false`.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Compliance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics",
+        "Animation"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

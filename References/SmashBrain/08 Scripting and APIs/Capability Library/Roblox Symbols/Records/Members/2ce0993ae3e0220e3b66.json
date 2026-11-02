@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/ControllerPartSensor/properties/ControllerPartSensor.SensorMode",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ControllerPartSensor.yaml",
+  "source_sha256": "6cd9328aaac73e301c78cd4a08c9fe26bc4269b3e6ac50f556c32937205b05d0",
+  "member_sha256": "6d84784717099d6f62b4ca5c5c444415ce3998b89e83a4c116b17d33210047d7",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ControllerPartSensor.SensorMode",
+      "summary": "Determines what behavior this `Class.SensorBase` uses when sensing other\nparts.\n",
+      "description": "Determines what behavior this `Class.SensorBase` uses when sensing other\nparts.\n\nA setting of `Enum.SensorMode.Ladder` performs the same ladder detection\nlogic used by a `Class.Humanoid` to populate sensor output. It currently\nalways senses along the forward vector of its parent `Class.BasePart`.\n\nA setting of `Enum.SensorMode.Floor` performs the same floor detection\nlogic used by a `Class.Humanoid` to populate sensor output. It currently\nalways senses along the negative up vector of the world.\n",
+      "code_samples": [],
+      "type": "SensorMode",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Input",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "ControllerSensor"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

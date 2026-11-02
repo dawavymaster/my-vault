@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/InputBinding/properties/InputBinding.ReleasedThreshold",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/InputBinding.yaml",
+  "source_sha256": "d236f5bc710ba4009ca15c4f2bc23ceb01da59ec491deb0b0df064fa9461fdee",
+  "member_sha256": "5d02059d210d2c024ce4a91c09817ad2f381627c06176b11a966798d1132e0c2",
+  "source_ordinals": [
+    11
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "InputBinding.ReleasedThreshold",
+      "summary": "Numerical value below which to fire an `Class.InputAction` with a\n`Class.InputAction.Type|Type` of `Enum.InputActionType|Bool`.\n",
+      "description": "Numerical value below which to fire an `Class.InputAction` with a\n`Class.InputAction.Type|Type` of `Enum.InputActionType|Bool`, for example\nwhen a gamepad trigger such as `Enum.KeyCode.ButtonL2` falls below `0.5`\n(less than halfway pressed). Default is `0.2`.\n\nThis property must be less than or equal to\n`Class.InputBinding.PressedThreshold|PressedThreshold` or else it will be\nclamped to `Class.InputBinding.PressedThreshold|PressedThreshold`.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,62 @@
+{
+  "reviewed_utc": "2026-10-25 11:50:36 UTC",
+  "commit": "f3faf4f42ce4e87d9748c3ac4763e2cc039a0512",
+  "files": [
+    {
+      "path": "src/effects/beam.luau",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aef16f6adbd428d67489d82c14880a904fea80ac",
+      "size": 9057,
+      "url": "https://api.github.com/repos/zilibobi/forge-vfx/git/blobs/aef16f6adbd428d67489d82c14880a904fea80ac"
+    },
+    {
+      "path": "src/emitters.luau",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "79e8d8e43328d8329ca786b823cb16783bff5d2a",
+      "size": 10982,
+      "url": "https://api.github.com/repos/zilibobi/forge-vfx/git/blobs/79e8d8e43328d8329ca786b823cb16783bff5d2a"
+    },
+    {
+      "path": "src/init.luau",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "31ef2ec625b091422941963b84ade23ebca50a25",
+      "size": 8741,
+      "url": "https://api.github.com/repos/zilibobi/forge-vfx/git/blobs/31ef2ec625b091422941963b84ade23ebca50a25"
+    },
+    {
+      "path": "src/mod/attributes.luau",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d077c7b73fe402cc14688bab21a87e38963d331a",
+      "size": 4468,
+      "url": "https://api.github.com/repos/zilibobi/forge-vfx/git/blobs/d077c7b73fe402cc14688bab21a87e38963d331a"
+    },
+    {
+      "path": "src/schema.luau",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c14b6faddc8f1432426844e8dab5cbe1c7f6959",
+      "size": 5839,
+      "url": "https://api.github.com/repos/zilibobi/forge-vfx/git/blobs/0c14b6faddc8f1432426844e8dab5cbe1c7f6959"
+    }
+  ],
+  "method": "GitHub connector primary source bodies read; pinned tree identities verified. No Forge code installed, executed or distributed.",
+  "documentation": {
+    "url": "https://github.com/zilibobi/vfx-forge/blob/main/src/content/effects/beam.mdx",
+    "state": "body read, branch document not installed-plugin conformance"
+  },
+  "findings": [
+    "Scaled-length emitter wrapper clones attachments under original parents, not a shared new coordinate parent.",
+    "Attribute getter uses cache before instance attributes and can write default/current value in non-soft server context.",
+    "Equal curve-size endpoint branches in inspected beam file assign width; complete authoring initialization not traced.",
+    "Schema validation is data-oriented and initialization has context-specific behavior; neither was invoked."
+  ],
+  "limits": [
+    "Static source findings require a controlled authorized runtime reproduction.",
+    "Installed plugin and runtime were not inspected in session005.",
+    "No claim that public source behavior proves failure in the owner game."
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/ExperienceInviteOptions/properties/ExperienceInviteOptions.LaunchData",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ExperienceInviteOptions.yaml",
+  "source_sha256": "cd815239c3171b50f753a42b911e4ae05924ffefb2e679d4b747effebaabb8ee",
+  "member_sha256": "c19f9c3f7d37e1e33f097c439cb1b6b7af8a36bb9d9959c88daf57474eb69fd0",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ExperienceInviteOptions.LaunchData",
+      "summary": "Used to set a parameter in `Class.Player:GetJoinData()` when a friend\njoins from the invite notification.\n",
+      "description": "Used to set a parameter in `Class.Player:GetJoinData()` when a friend\njoins from the invite notification; maximum of 200 characters. See\n[Include launch data](../../../production/promotion/invite-prompts.md#include-launch-data)\nfor a usage example.\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Social"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

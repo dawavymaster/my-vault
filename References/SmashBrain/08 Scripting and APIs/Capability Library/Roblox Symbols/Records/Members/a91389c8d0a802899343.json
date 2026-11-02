@@ -1,0 +1,52 @@
+{
+  "symbol_id": "classes/Humanoid/methods/Humanoid:ChangeState",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "d2b862530f1f957535a790b8594d97b26d08bf8219e9bab1aa1c2434262940a8",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Humanoid:ChangeState",
+      "summary": "Sets the `Class.Humanoid` to enter the given `Enum.HumanoidStateType`.\n",
+      "description": "This method causes the `Class.Humanoid` to enter the given\n`Enum.HumanoidStateType`, describing the activity the `Class.Humanoid` is\ncurrently doing.\n\nPlease review the `Enum.HumanoidStateType` page for more information on\nthe particular states, as some have unintuitive names. For example,\n`Enum.HumanoidStateType.Running` describes a state where the humanoid's\nlegs are on the ground, including when stationary.\n\nDue to the default behavior of the `Class.Humanoid`, some states will\nautomatically be changed when set. For example:\n\n- Setting the state to `Enum.HumanoidStateType.Swimming` when the humanoid\n  is not in the water will cause it to be automatically set to\n  `Enum.HumanoidStateType.GettingUp`.\n- As it is unused, setting the state to\n  `Enum.HumanoidStateType.PlatformStanding` will cause the humanoid state\n  to be automatically set to `Enum.HumanoidStateType.Running`.\n\nNote that in order to set the `Class.Humanoid` state using this method,\nyou must do so from a `Class.LocalScript` and the client must have\n[network ownership](../../../physics/network-ownership.md) of the\n`Class.Player.Character`. Alternatively, you can call this method from a\nserver-side `Class.Script`, but the server must have network ownership of\nthe player character.\n\nSee also `Class.Humanoid:SetStateEnabled()` to enable or disable a\nparticular state, and `Class.Humanoid:GetState()` to get the current\nhumanoid state.\n",
+      "code_samples": [
+        "double-jump"
+      ],
+      "parameters": [
+        {
+          "name": "state",
+          "type": "HumanoidStateType",
+          "default": "None",
+          "summary": "The `Enum.HumanoidStateType` that the `Class.Humanoid` is to perform.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AvatarBehavior"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

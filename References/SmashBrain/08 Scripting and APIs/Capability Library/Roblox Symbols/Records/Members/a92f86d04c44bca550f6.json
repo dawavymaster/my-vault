@@ -1,0 +1,41 @@
+{
+  "symbol_id": "datatypes/SharedTable/functions/SharedTable.size",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/SharedTable.yaml",
+  "source_sha256": "6de6e4f90042d635f1a180f1560ccb7193c41cdde06cdde3aedc27516ef1c433",
+  "member_sha256": "f1c122ae737f71e48f656a0fe26b3ff5d68c01c491675bd2ab01e8b21a203ebd",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "SharedTable.size",
+      "summary": "Returns the number of elements stored in the `Datatype.SharedTable`.\n",
+      "description": "Returns the number of elements stored in the SharedTable. Note that if\nother scripts are concurrently modifying the SharedTable, the returned\nsize may no longer be correct after it is returned, since other scripts\nmay have added or removed elements from the SharedTable.\n\n```lua\nlocal st = SharedTable.new({\"a\", \"b\", \"c\"})\nassert(SharedTable.size(st) == 3)\n\nst[2] = nil\nassert(SharedTable.size(st) == 2)\n```\n",
+      "parameters": [
+        {
+          "name": "st",
+          "type": "SharedTable",
+          "default": null,
+          "summary": "The `Datatype.SharedTable` object whose size is to be queried.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "number",
+          "summary": ""
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

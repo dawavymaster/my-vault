@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/Players/properties/Players.UseStrafingAnimations",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Players.yaml",
+  "source_sha256": "c7a3719b9687885cd322b592f941378d666b7dac7e6ffa475567b60820526362",
+  "member_sha256": "8509e401dafd8511ee61e9f09603bb2343082087f5ceac797cc54673e65981e1",
+  "source_ordinals": [
+    11
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Players.UseStrafingAnimations",
+      "summary": "Determines whether R15 character models play directional strafing and\nbackpedaling animations instead of always turning to face their direction\nof movement.\n",
+      "description": "When enabled, R15 character `Class.Humanoid|Humanoids` play directional\nlocomotion animations, strafing sideways and backpedaling while keeping\ntheir current facing direction instead of rotating to face whichever\ndirection they move. When disabled, characters turn to face their\ndirection of movement. Defaults to `false`.\n\nThis property cannot be set through developer-facing Luau and must be set\nin Studio through the `Class.Players` properties window.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [
+        "NotScriptable"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

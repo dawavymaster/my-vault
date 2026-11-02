@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/AudioReverb/properties/AudioReverb.LowShelfFrequency",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioReverb.yaml",
+  "source_sha256": "69038b3e1d2357c739ea085ac57c7300a1c268da30ecb70c097d5da46c76e5f9",
+  "member_sha256": "ac3761f4196fbb7b09da60d2f09acbc7ba03760d41a7d5d5fd9819854351a958",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AudioReverb.LowShelfFrequency",
+      "summary": "Frequency below which audio can be boosted or reduced in the reverb.\n",
+      "description": "Frequency, in hertz, below which audio can be boosted or reduced in the\nreverb via `Class.AudioReverb.LowShelfGain|LowShelfGain`. Ranges from 20\nto 20,000.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

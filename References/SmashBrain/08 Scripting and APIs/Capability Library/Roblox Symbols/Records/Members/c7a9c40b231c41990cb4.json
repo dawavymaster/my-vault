@@ -1,0 +1,60 @@
+{
+  "symbol_id": "classes/CaptureService/methods/CaptureService:TakeScreenshotCaptureAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/CaptureService.yaml",
+  "source_sha256": "2de3ede844dee58542f0bb79049f4a3d815f21f9c771f8d9bffd70424de02461",
+  "member_sha256": "91fa7dc7be51b0c9eaad9fb510ccf8723b17a0ea139a23bab2a981a16b6f6115",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "CaptureService:TakeScreenshotCaptureAsync",
+      "summary": "Initiates a screenshot capture.\n",
+      "description": "This method initiates a screenshot capture. The `onCaptureReady` callback\ncan be used to prompt the user to save or share the screenshot capture.\n\nUse the `Enum.UICaptureMode` parameter in `captureParams` to specify\nwhether UI elements should be in the screenshot. By default, this is set\nto `Enum.UICaptureMode.None`.\n",
+      "code_samples": [
+        "CaptureService-TakeScreenshotCaptureAsync"
+      ],
+      "parameters": [
+        {
+          "name": "onCaptureReady",
+          "type": "Function",
+          "default": null,
+          "summary": "A callback function that is called on screenshot capture completion\nwith a `Enum.ScreenshotCaptureResult` and, if successful, a\n`Class.ScreenshotCapture`.\n"
+        },
+        {
+          "name": "captureParams",
+          "type": "Dictionary",
+          "default": "nil",
+          "summary": "A dictionary that modifies capture behavior.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Capture"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

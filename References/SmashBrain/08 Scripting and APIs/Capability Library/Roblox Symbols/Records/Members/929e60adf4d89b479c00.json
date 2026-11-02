@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/AudioAnalyzer/methods/AudioAnalyzer:GetInputPins",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioAnalyzer.yaml",
+  "source_sha256": "4caeadb809a5a83dd5a54d8860378521d5fcdf8d2822f71854a3e9a774aa9915",
+  "member_sha256": "295b32ce611b67cf0f1efcba4829f08dc5c6b0036fdd8aad3e6897c50e64c219",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AudioAnalyzer:GetInputPins",
+      "summary": "Gets the list of pins that `Class.Wire` can use in `Class.Wire.TargetName`\nto connect to this instance via its `Class.Wire.TargetInstance` property.\n",
+      "description": "Gets the list of pins that `Class.Wire` can use in `Class.Wire.TargetName`\nto connect to this instance via its `Class.Wire.TargetInstance` property.\n\nFor `Class.AudioAnalyzer`, this is `Input` only.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "An array of strings representing valid pin names.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

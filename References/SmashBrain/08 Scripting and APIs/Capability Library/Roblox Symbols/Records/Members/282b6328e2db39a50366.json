@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Humanoid/properties/Humanoid.PlatformStand",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "813123623b093fee2ea05a6608177806e34cde2c0fd0c87601dbc93d7e47a69d",
+  "source_ordinals": [
+    24
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Humanoid.PlatformStand",
+      "summary": "Determines whether the `Class.Humanoid` is currently in the\n`Enum.HumanoidStateType.PlatformStanding` state.\n",
+      "description": "Determines whether the `Class.Humanoid` is currently in the\n`Enum.HumanoidStateType.PlatformStanding` state. When true, the Humanoid\nis in a state where it is free-falling and cannot move. This state behaves\nsimilar to sitting, except that jumping does not free the humanoid from\nthe state.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Control",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "AvatarBehavior"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

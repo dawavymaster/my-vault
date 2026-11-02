@@ -1,0 +1,95 @@
+{
+  "sessionId": "06",
+  "startUTC": "2026-10-16T09:59:02.510868Z",
+  "status": "complete",
+  "focus": "Finished cinematic performances, dense motion bake validation, moving VFX, character-specific scene references",
+  "endUTC": "2026-10-16T10:28:11.264009Z",
+  "activeMinutes": 29.146,
+  "excludedIdleMinutes": 0,
+  "accounting": "Continuous root research, original experiments, visual review, writing, integration and audit interval. Parallel helper durations, source-video durations, idle gaps and repeated frames are not added.",
+  "outputs": {
+    "substantiveNotes": 22,
+    "performanceCinematicNotes": 6,
+    "animationBakeActingAndAINotes": 7,
+    "movingVfxNotes": 6,
+    "characterPerformanceNotes": 3,
+    "bodyWordCounts": {
+      "performanceCinematography": 3553,
+      "animationBakeActingAndAI": 3705,
+      "movingVfx": 3086,
+      "characterPerformance": 3979
+    },
+    "totalBodyWords": 14323,
+    "newReferenceVideos": 6,
+    "newVideoBytes": 107593472,
+    "campaignReferenceVideoCount": 33,
+    "campaignReferenceVideoBytes": 4498052777,
+    "newSamplePositions": 364,
+    "cumulativeSamplePositions": 1469,
+    "sampledSourceFiles": 33,
+    "continuousSourceVideoReviews": 0,
+    "sourceAudioReviews": 0,
+    "originalBlenderBakeVariants": 16,
+    "originalBlenderRenderOperations": 18,
+    "bakeEvidence": {
+      "nativePixels": [
+        640,
+        360
+      ],
+      "rawDensityRuns": 8,
+      "compatibleDensityRuns": 8,
+      "firstProbeTimesPerArtifact": 634,
+      "randomProbeTimesPerArtifact": 401,
+      "targetedFailureTimes": [
+        21.3125,
+        21.406
+      ],
+      "originalRenderOperations": 18,
+      "sourceVideoSampleCount": 0,
+      "referenceVideoDownloads": 0,
+      "rawAuthoringChecks": {
+        "passed": 2,
+        "total": 6
+      },
+      "compatibleAuthoringChecks": {
+        "passed": 6,
+        "total": 6
+      },
+      "randomValidationChecks": {
+        "passed": 8,
+        "total": 10
+      },
+      "targetedChecks": {
+        "passed": 2,
+        "total": 2
+      },
+      "importantFailure": "401 random times miss the narrow raw step0.125 discontinuity while finding raw step0.25 error. Retain both failed random expectations; targeted saved-scene probes reproduce the known step0.125 failure.",
+      "limits": "One source diagnostic, finite off-grid probes, no engine/export/skin/audio/continuous viewing. Scene-unit bounds are experimental choices, not production acceptance criteria."
+    },
+    "movingVfxValidation": {
+      "authoring": {
+        "passed": 15,
+        "total": 15
+      },
+      "independentSavedExportAndClock": {
+        "passed": 14,
+        "total": 14
+      },
+      "targetedStopClock": {
+        "passed": 3,
+        "total": 3
+      }
+    },
+    "originalRGBAFiles": 32,
+    "atlasVariants": 2,
+    "gameChanges": 0
+  },
+  "vaultTotals": {
+    "wholeVaultNotes": 1317,
+    "wholeVaultDirectedLinks": 8679,
+    "wholeVaultUndirectedPairs": 6029,
+    "wholeVaultComponents": 1,
+    "wholeVaultOrphans": 0,
+    "wholeVaultBrokenMarkdownTargets": 0
+  }
+}

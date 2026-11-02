@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/GuiObject/properties/GuiObject.SizeConstraint",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GuiObject.yaml",
+  "source_sha256": "bb493687dabcb35792764c2fc47b825ef0920c9bcf45717fb6e25ff2028d4075",
+  "member_sha256": "06583ecfcfca51e070746f304e4f5b8fc6b7b155439f57c2d802e4e177aeb996",
+  "source_ordinals": [
+    26
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "GuiObject.SizeConstraint",
+      "summary": "Sets the `Class.GuiObject.Size|Size` axes that the `Class.GuiObject` will\nbe based on, relative to the size of its parent.\n",
+      "description": "This property sets the `Class.GuiObject.Size|Size` axes that the\n`Class.GuiObject` will be based on, relative to the size of its parent.\n\nThis property is useful for creating GUI objects that are meant to scale\nwith either the width **or** height of a parent object, but not both,\neffectively preserving the aspect ratio of the object.\n",
+      "code_samples": [],
+      "type": "SizeConstraint",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiBase2d"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

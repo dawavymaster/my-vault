@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/Humanoid/properties/Humanoid.EvaluateStateMachine",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "001bfa771e32aa5a457f3aca3ae5e1dbca2acb0c4f8309931ebabe7e97f688c0",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Humanoid.EvaluateStateMachine",
+      "summary": "Used to disable the internal physics and state machine of the Humanoid.\n",
+      "description": "Used to disable the internal physics and state machine of the `Humanoid`.\n\n#### What does turning this off do?\n\n- **No forces** - The humanoid will not apply forces to any of its parts.\n  The humanoid will not move the character in any way.\n- **No sensors** - The humanoid will not run any spatial queries to detect\n  floors, ladders, or other obstacles (such as auto-jump).\n- **No collision changes** - The humanoid will not alter the collision\n  state of any of the character parts. By default, only the torso and head\n  have `Class.Part.CanCollide` enabled.\n- **No state transitions or replication** - The humanoid will not\n  automatically update its state. You can still set humanoid state with a\n  script, but it will not automatically replicate.\n\n#### What does turning this off **not** do?\n\n- **State events** - If manually setting humanoid states, the events for\n  each of the humanoid's states and\n  `Class.Humanoid.StateChanged|StateChanged` will still fire, which means\n  the Animate script will still receive them and animate the character\n  based on its current humanoid state.\n- **Appearance** - `Class.HumanoidDescription`, clothes, accessories and\n  other humanoid rendering behavior.\n- **Camera and player scripts** - The humanoid is still linked to\n  `Class.Players` and camera scripts, which ensures the camera will\n  continue to follow the `Class.Humanoid.RootPart`.\n- **Player input handling** - The `Class.Humanoid.MoveDirection` property\n  will still be updated via the `Class.Humanoid:Move()` function and\n  `Class.PlayerScripts` for input.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarBehavior"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

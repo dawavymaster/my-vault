@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Player/methods/Player:GetCameraState",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "52fad4a73476ebc29465b8d3759980fdfd60b1b9529d108d1489f808863c99d4",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Player:GetCameraState",
+      "summary": "Returns a dictionary containing the player's current camera state.\n",
+      "description": "Returns a dictionary containing information about the player's current\ncamera state. This method requires\n[Server Authority](../../../projects/server-authority/) to be enabled in\nthe game. The dictionary contains the following fields:\n\n<table>\n  <thead>\n    <tr>\n      <th>Key</th>\n      <th>Value Type</th>\n      <th>Description</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td><code>CFrame</code></td>\n      <td><code>Datatype.CFrame</code></td>\n      <td>The current <code>Class.Camera.CFrame|CFrame</code> of the player's camera.</td>\n    </tr>\n    <tr>\n      <td><code>FieldOfView</code></td>\n      <td>number</td>\n      <td>The current <code>Class.Camera.FieldOfView|FieldOfView</code> of the player's camera in degrees.</td>\n    </tr>\n    <tr>\n      <td><code>ViewportSize</code></td>\n      <td><code>Datatype.Vector2</code></td>\n      <td>The current <code>Class.Camera.ViewportSize|ViewportSize</code> of the player's camera in pixels.</td>\n    </tr>\n  </tbody>\n</table>\n\nOn the client, this method can only be called on the\n`Class.Players.LocalPlayer`. On the server, it can be called on any\n`Class.Player` object to retrieve their replicated camera state. Typical\nserver-side uses include aim and look-direction logic in\nserver-authoritative gameplay, and camera-aware content streaming.\n\nThe `CFrame` field is replicated as part of the player's input stream,\nmeaning it is synchronized with other inputs such as movement and actions.\nThe `FieldOfView` and `ViewportSize` fields use standard client-to-server\nproperty replication which is not synchronized with input and may update\nat a different cadence.\n",
+      "code_samples": [
+        "Player-GetCameraState"
+      ],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "CameraState",
+          "summary": "A dictionary containing `Class.Camera.CFrame|CFrame`,\n`Class.Camera.FieldOfView|FieldOfView`, and\n`Class.Camera.ViewportSize|ViewportSize` values.\n"
+        }
+      ],
+      "tags": [
+        "CustomLuaState"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": [
+        "Players"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,80 @@
+{
+  "utc": "2026-10-26T17:37:52.511161+00:00",
+  "definitions": [
+    {
+      "url": "https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Camera.yaml",
+      "sha256": "2a0c038e5cb21dbc34610adc5be64bbe604e8222a83edf2cc2b2b08c779c0ee6",
+      "name": "Camera.CameraSubject",
+      "description": "`CameraSubject` accepts a variety of `Class.Instance|Instances`. The\ndefault camera scripts respond differently to the available settings:\n\n- By default, the camera scripts follow the local character's\n  `Class.Humanoid`, factoring in the humanoid's current state and\n  `Class.Humanoid.CameraOffset`.\n\n- When set to a `Class.BasePart`, the camera scripts follow its position,\n  with a vertical offset in the case of `Class.VehicleSeat|VehicleSeats`.\n\n`CameraSubject` cannot be set to `nil`. Attempting to do so will revert it\nto its previous value.\n\nTo restore `CameraSubject` to its default value, set it to the local\ncharacter's `Class.Humanoid`:\n",
+      "summary": "The `Class.Humanoid` or `Class.BasePart` that is the `Class.Camera`\nsubject.\n",
+      "parameters": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Camera.yaml",
+      "sha256": "2a0c038e5cb21dbc34610adc5be64bbe604e8222a83edf2cc2b2b08c779c0ee6",
+      "name": "Camera.CameraType",
+      "description": "The default Roblox camera scripts have several built-in behaviors. Setting\nthis property toggles between the various `Enum.CameraType` behaviors.\nNote that some camera types require a valid\n`Class.Camera.CameraSubject|CameraSubject` to work correctly.\n\nThe default camera scripts will not move or update the camera if\n`CameraType` is set to `Enum.CameraType.Scriptable`. For more information\non positioning and orienting the camera manually, see\n`Class.Camera.CFrame|CFrame`.\n\nFor all `CameraType` settings **except** `Enum.CameraType.Scriptable`, the\n`Class.Camera.CameraSubject|CameraSubject` property represents the object\nwhose position the camera's `Class.Camera.Focus|Focus` is set to.\n",
+      "summary": "Specifies the `Enum.CameraType` to be read by the camera scripts.\n",
+      "parameters": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Camera.yaml",
+      "sha256": "2a0c038e5cb21dbc34610adc5be64bbe604e8222a83edf2cc2b2b08c779c0ee6",
+      "name": "Camera.Focus",
+      "description": "Certain graphical operations the engine performs, such as updating\nlighting, can take time or computational effort to complete. The camera's\n`Focus` property tells the engine which area in 3D space to prioritize\nwhen performing such operations. For example, dynamic lighting from\nobjects such as `Class.PointLight|PointLights` may not render at distances\nfar from the focus.\n\nThe default Roblox camera scripts automatically set `Focus` to follow the\n`Class.Camera.CameraSubject|CameraSubject` (usually a `Class.Humanoid`).\nHowever, `Focus` will **not** automatically update when\n`Class.Camera.CameraType|CameraType` is set to\n`Enum.CameraType.Scriptable` or when the default camera scripts are not\nbeing used. In these cases, you should update `Focus` every frame, using\n`Class.RunService:BindToRenderStep()` method at the\n`Enum.RenderPriority.Camera` priority.\n\n`Focus` has no bearing on the position or orientation of the camera; see\n`Class.Camera.CFrame|CFrame` for this.\n",
+      "summary": "Sets the area in 3D space that is prioritized by Roblox's graphical\nsystems.\n",
+      "parameters": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Player.yaml",
+      "sha256": "06ceec33c5ee169453dfbaeccb63db75415b5599b132777dc8ba743e191d7e9e",
+      "name": "Player:AddReplicationFocus",
+      "description": "This method adds an additional replication focus for the player in order\nto trigger streaming around the location of the specified `part`. In this\nmanner, streaming can occur around multiple locations, not just the\nlocation of `Class.Player.ReplicationFocus`. This has no effect in\nexperiences that are not streaming enabled.\n\nAdditional foci will use the same values of\n`Class.Workspace.StreamingMinRadius` and\n`Class.Workspace.StreamingTargetRadius` as are used by the primary focus.\n\nThis method should only be called on the server. It has no effect when\ncalled from a `Class.LocalScript`.\n",
+      "summary": "Adds an additional replication focus for the player.\n",
+      "parameters": [
+        {
+          "name": "part",
+          "type": "BasePart",
+          "default": null,
+          "summary": "The `Class.BasePart` to use as a new replication focus.\n"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Player.yaml",
+      "sha256": "06ceec33c5ee169453dfbaeccb63db75415b5599b132777dc8ba743e191d7e9e",
+      "name": "Player:RemoveReplicationFocus",
+      "description": "This method removes a replication focus previously added by\n`Class.Player:AddReplicationFocus()|AddReplicationFocus()`. Has no effect\nin experiences that are not streaming enabled.\n\nThis method should only be called on the server. It has no effect when\ncalled from a `Class.LocalScript`.\n",
+      "summary": "Removes a previously added replication focus.\n",
+      "parameters": [
+        {
+          "name": "part",
+          "type": "BasePart",
+          "default": null,
+          "summary": "The `Class.BasePart` to remove as a replication focus.\n"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Player.yaml",
+      "sha256": "06ceec33c5ee169453dfbaeccb63db75415b5599b132777dc8ba743e191d7e9e",
+      "name": "Player:RequestStreamAroundAsync",
+      "description": "For experiences where\n[instance streaming](../../../workspace/streaming/index.md) is enabled,\nrequests that the server stream to the player regions (parts and terrain)\naround the specified **X**, **Y**, **Z** location in the 3D world. It is\nuseful if the experience knows that the player's `Datatype.CFrame` will be\nset to the specified location in the near future. Without providing the\nlocation with this call, the player may not have streamed in content for\nthe destination, resulting in a streaming pause or other undesirable\nbehavior.\n\nThe effect of this call will be temporary and there are no guarantees of\nwhat will be streamed in around the specified location. Client memory\nlimits and network conditions may impact what will be available on the\nclient.\n",
+      "summary": "Requests that the server stream to the player around the specified\nlocation.\n",
+      "parameters": [
+        {
+          "name": "position",
+          "type": "Vector3",
+          "default": null,
+          "summary": "World location where streaming is requested.\n"
+        },
+        {
+          "name": "timeOut",
+          "type": "double",
+          "default": 0,
+          "summary": "Optional timeout for the request, the maximum duration that the engine\nattempts to stream regions around the `position` parameter before\nabandoning the request. If you don't specify a value, the timeout is\neffectively infinite. However, if the client is low on memory, the\nengine abandons all streaming requests, even those that are still\nwithin the timeout duration.\n"
+        }
+      ]
+    }
+  ]
+}

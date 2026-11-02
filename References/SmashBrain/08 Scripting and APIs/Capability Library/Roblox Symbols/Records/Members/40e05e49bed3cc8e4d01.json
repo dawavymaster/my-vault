@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Trail/properties/Trail.Brightness",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Trail.yaml",
+  "source_sha256": "ab793ac5eec5ddb20b1a08e4cdbd599e1a7d30146794c3064d2a37542ef161d9",
+  "member_sha256": "b701a4c45a303a461dc3aac1dd9ae1894e63dd07e88f181b815dab25de671c41",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Trail.Brightness",
+      "summary": "Scales the light emitted from the trail when\n`Class.Trail.LightInfluence|LightInfluence` is less than 1.\n",
+      "description": "Scales the light emitted from the trail when\n`Class.Trail.LightInfluence|LightInfluence` is less than 1. This property\nis 1 by default and can set to any number within the range of 0 to 10000.\nIncreasing the value of `Class.Trail.LightInfluence|LightInfluence`\ndecreases the effect of this property's value.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

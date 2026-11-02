@@ -1,0 +1,52 @@
+{
+  "symbol_id": "classes/ScriptDebuggerService/callbacks/ScriptDebuggerService.OnStopped",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ScriptDebuggerService.yaml",
+  "source_sha256": "e5f331e7e5ff5311f43326b6220346a312bad423c96d8e0345c708fc823d73d5",
+  "member_sha256": "312239cca771a6365178de534b1b41e2338627f8c2aea75923933a3e04a8fb16",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "callbacks",
+  "source_members": [
+    {
+      "name": "ScriptDebuggerService.OnStopped",
+      "summary": "The primary callback for reacting to debugger pauses. Returns a resume\naction.\n",
+      "description": "The primary mechanism for reacting to debugger pauses. Set this to a\nfunction that receives a `stopped` payload and returns a script resume\naction dictionary indicating how execution should continue.\n\nOnly one `OnStopped` per `Class.DataModel` is allowed; it is not inherited\nfrom the edit `Class.DataModel`.\n\nIf the callback returns nothing or throws,\n`Enum.DebuggerResumeType.Resume` is assumed. Avoid modifying the\n`Class.DataModel`, throwing unhandled errors, or calling async yielding\nfunctions inside this callback.\n\n#### Late-Set Behavior\n\nIf `OnStopped` is set while the `Class.DataModel` is already stopped at a\nbreakpoint and the previous value was `nil`, the callback runs\nimmediately.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "stopped",
+          "type": "Dictionary",
+          "default": null,
+          "summary": "Dictionary describing why the debugger paused. The following key-value\npairs are valid:\n\n- `Reason` — `Enum.ScriptStoppedReason` why the debugger paused.\n- `ThreadIds` — Array of thread identifiers that stopped.\n- `ExceptionText` — Error message present when `Reason` is\n  `Enum.ScriptStoppedReason.Exception`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "ScriptResumeAction",
+          "summary": "Dictionary specifying how to resume execution. Contains the following\nkey-value pairs:\n\n- `steppedType` — `Enum.DebuggerResumeType` describing how to resume.\n- `threadId` — Number indicating which thread to step. Required for\n  step actions.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": [],
+      "writeCapabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

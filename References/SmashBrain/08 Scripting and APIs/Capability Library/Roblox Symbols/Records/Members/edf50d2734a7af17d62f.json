@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/WrapTarget/properties/WrapTarget.Stiffness",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/WrapTarget.yaml",
+  "source_sha256": "4ac9dfa6a0e9a1d05e396d4abdff7630934bb73c8128f54e726dddc65ad1d43b",
+  "member_sha256": "4da9baa5fd37e888702308744f6ec7c7a3efcc671d6b9842e1de5e8233bb6ef5",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "WrapTarget.Stiffness",
+      "summary": "Defines how much the body mesh can be compressed by clothing.\n",
+      "description": "Defines how much the body mesh can be compressed by clothing. Super tight\nclothing may lead to an intersection between the clothing mesh and body\nmesh. To solve this visual artifact, the deformer can compress the body\nmesh slightly to solve possible intersections.\n\nValid range is 0 to 1. A value of 0 will compress the body mesh as much as\nnecessary to ensure that the intersections are eliminated (visible body\nparts might look a little bit deformed). A value of 1 will prevent the\nbody mesh from being compressed (may lead to visible intersections or\nZ-fighting). A value of 0.9 (default) is a reasonable default that solves\nmost of the intersections without introducing any significant body\ndeformation.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "PluginSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "BaseWrap"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

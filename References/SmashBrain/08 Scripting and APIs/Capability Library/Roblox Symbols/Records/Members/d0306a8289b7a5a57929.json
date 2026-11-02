@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/UIGridStyleLayout/properties/UIGridStyleLayout.FillDirection",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UIGridStyleLayout.yaml",
+  "source_sha256": "ddbf9e453f12aeecc622b1ecb28c34f4d2db281b1e7469d7aec3eb5ba0163443",
+  "member_sha256": "7ecff8a4d102e42c39a92d87f90f0d85c9434fab3b180545e5b2e710a914a7ad",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UIGridStyleLayout.FillDirection",
+      "summary": "Determines the axis in which UI objects are laid out.\n",
+      "description": "The **FillDirection** property determines the axis in which UI elements\nare laid out. `Enum.FillDirection.Horizontal` arranges objects from left\nto right, while `Enum.FillDirection.Vertical` arranges objects from top to\nbottom. To reverse elements, such as to arrange right to left, you'll need\nto reverse the sorting; for example by negating the child UI objects'\n`Class.GuiObject.LayoutOrder` values when\n`Class.UIGridStyleLayout.SortOrder` is set to\n`Enum.SortOrder.LayoutOrder`.\n\n<img src=\"../../../assets/engine-api/classes/UIListLayout/FillDirection.png\" width=\"720\" />\n",
+      "code_samples": [],
+      "type": "FillDirection",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "UILayout"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

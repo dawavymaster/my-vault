@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/BillboardGui/properties/BillboardGui.MaxDistance",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BillboardGui.yaml",
+  "source_sha256": "290164a76e3434042cf921e23f1f54b7b0a82de4a085dee7734408e363e33d16",
+  "member_sha256": "24d3e6946d2248a81da0bd475fae1d2b4b26fd9c76b36eb041fc07e316ed8cd6",
+  "source_ordinals": [
+    12
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BillboardGui.MaxDistance",
+      "summary": "Controls how far away the `Class.BillboardGui` can be displayed before it\nstops rendering.\n",
+      "description": "This property controls how far from the camera the `Class.BillboardGui`\nwill be displayed before it stops rendering. A value of `0` or `inf`\n(default) means there is no limit and it will render infinitely far away.\n\nFor `Class.BillboardGui|BillboardGuis` that appear outdoors, it's\nrecommended that `Class.BillboardGui.MaxDistance|MaxDistance` is high\nenough to ensure that the container's UI is sufficiently small on the\nscreen when it appears or disappears, minimizing the sudden pop‑in/out\neffect.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "LayerCollector"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

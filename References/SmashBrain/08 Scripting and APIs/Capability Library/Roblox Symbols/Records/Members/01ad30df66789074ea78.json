@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/SlidingBallConstraint/properties/SlidingBallConstraint.ActuatorType",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SlidingBallConstraint.yaml",
+  "source_sha256": "b5ce698df9ec28233b836b89864812d174b1af65ed873d6b232f808a5bef5a62",
+  "member_sha256": "679390a089498a5d3ee10d08f9df302e292432fb2052c2dcc5d06ad48c1692bb",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "SlidingBallConstraint.ActuatorType",
+      "summary": "Sets whether the translation of the `Class.SlidingBallConstraint` is\nactuated and, if so, what kind of actuation.\n",
+      "description": "Sets whether the translation of the `Class.SlidingBallConstraint` is\nactuated and, if so, what kind of actuation.\n\n- If `Class.SlidingBallConstraint|ActuatorType` is set to\n  `Enum.ActuatorType|None`, the joint can slide freely.\n\n- If `Class.SlidingBallConstraint|ActuatorType` is set to\n  `Enum.ActuatorType|Motor`, it attempts to translate the attachments with\n  the goal of reaching `Class.SlidingBallConstraint|Velocity`. You can\n  further control this translation through both\n  `Class.SlidingBallConstraint|MotorMaxAcceleration` and\n  `Class.SlidingBallConstraint|MotorMaxForce`.\n\n- If this constraint's `Class.SlidingBallConstraint|ActuatorType` is set\n  to `Enum.ActuatorType|Servo`, it attempts to translate the attachments\n  to a set separation specified by\n  `Class.SlidingBallConstraint|TargetPosition`. This translation is\n  controlled by `Class.SlidingBallConstraint|Speed`,\n  `Class.SlidingBallConstraint|LinearResponsiveness`, and\n  `Class.SlidingBallConstraint|ServoMaxForce`.\n",
+      "code_samples": [],
+      "type": "ActuatorType",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Slider",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

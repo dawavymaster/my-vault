@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/Tool/properties/Tool.GripRight",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Tool.yaml",
+  "source_sha256": "bc4b46bc647727b287b890a88a59937dded4091f574ab82b3337c6f2392bd3e0",
+  "member_sha256": "bd45f608ce00f7b9eaeaa4a494b108f249aa8ee8313eb0ddb78ef7cb619e7cdf",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Tool.GripRight",
+      "summary": "Represents the `R00`, `R10`, and `R20` values of the grip\n`Datatype.CFrame` rotation matrix.\n",
+      "description": "One of the properties that specifies a tool's orientation in a character's\nhand. This represents the `R00`, `R10`, and `R20` values of the grip\n`Datatype.CFrame` rotation matrix.\n\nOther tool properties that control how a character holds a tool include\n`Class.Tool.GripUp`, `Class.Tool.GripForward`, and `Class.Tool.GripPos`.\nAll of these properties are stored in a single `Datatype.CFrame` in the\n`Class.Tool.Grip` property.\n",
+      "code_samples": [
+        "grip-stick"
+      ],
+      "type": "Vector3",
+      "tags": [
+        "Hidden",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Transform",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "BackpackItem"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

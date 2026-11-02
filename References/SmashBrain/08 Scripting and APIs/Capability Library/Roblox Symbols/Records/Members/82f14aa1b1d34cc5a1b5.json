@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/WrapLayer/properties/WrapLayer.AutoSkin",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/WrapLayer.yaml",
+  "source_sha256": "e66fcfd6fbac17ffe2d0af4569f230cc2552e991ea1c2443b38785e60f9504e2",
+  "member_sha256": "1a45e70af441ded86a20290e30082f3eef809ddf3c84c4ca288694eca8fa052d",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "WrapLayer.AutoSkin",
+      "summary": "Determines whether this WrapLayer automatically transfers skinning data\nfrom the underlying body mesh to the clothing mesh.\n",
+      "description": "Determines whether this WrapLayer automatically transfers skinning data\nfrom the underlying body mesh to the clothing mesh. When set to\n`Enum.WrapLayerAutoSkin.EnabledOverride|EnabledOverride`, skinning is\napplied regardless of whether the clothing mesh already has skinning data.\nWhen set to `Enum.WrapLayerAutoSkin.EnabledPreserve|EnabledPreserve`,\nskinning is only applied if the mesh does not already have skinning data.\n\nThis property requires `Class.StarterPlayer.LoadCharacterLayeredClothing`\nto be set to `Enabled` (or `Default`) in order to function. When layered\nclothing is disabled, the auto-skinning pipeline does not run and this\nproperty has no effect.\n\nFor more information, see\n[Automatic Skinning Transfer](../../../avatar/automatic-skinning-transfer.md).\n",
+      "code_samples": [],
+      "type": "WrapLayerAutoSkin",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "BaseWrap"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

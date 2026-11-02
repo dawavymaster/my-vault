@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/Decal/properties/Decal.NormalMap",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Decal.yaml",
+  "source_sha256": "5a931ba7e9613256f6422df3e36e6de5643f7a13ac3312fa6a70a84b32c0f3aa",
+  "member_sha256": "1f44c7eaee75e06349d4fc7ae1f3f266ea10a276f67c15e019401af222133221",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Decal.NormalMap",
+      "summary": "Content ID that determines the normal map of the surface.\n",
+      "description": "This property takes a content ID that determines the normal map applied to\nthe surface. A normal map perturbs the surface normals used in lighting\ncalculations, adding the appearance of fine detail such as bumps and\ngrooves without changing the underlying geometry. It defaults to an empty\ncontent, in which case no normal map is applied.\n\nAssigning a normal, roughness, or metalness map makes the `Class.Decal` a\nphysically based rendering (PBR) surface. To assign this map from a\n`Datatype.Content` object, use\n`Class.Decal.NormalMapContent|NormalMapContent`.\n",
+      "code_samples": [],
+      "type": "ContentId",
+      "tags": [
+        "Hidden"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "PluginSecurity",
+        "write": "PluginSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "FaceInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

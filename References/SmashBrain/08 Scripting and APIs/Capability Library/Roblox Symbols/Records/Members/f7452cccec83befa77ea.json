@@ -1,0 +1,63 @@
+{
+  "symbol_id": "classes/GroupService/methods/GroupService:GetRolesInGroupAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GroupService.yaml",
+  "source_sha256": "2f281695005cad04452b33ad28af82aa0453869b6d2d0ec599326bc96b0c80cd",
+  "member_sha256": "99b3d71d0adf1bf5851640a02c456c3dbfe33331bbe223a318496281e6106316",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "GroupService:GetRolesInGroupAsync",
+      "summary": "Returns all roles held by the specified user in the specified group,\nsupporting multi-role group membership.\n",
+      "description": "Returns a table describing all roles the specified user holds in the\nspecified group. In a multi-role world, a user may belong to more than one\nrole simultaneously.\n\nThe returned table has the following structure:\n\n| Key      | Type    | Description                                                       |\n| -------- | ------- | ----------------------------------------------------------------- |\n| IsMember | boolean | `true` if the user is a member of the group                       |\n| Roles    | array   | Array of role tables (empty if not a member or no non-base roles) |\n\nEach entry in the `Roles` array has the following structure:\n\n| Key  | Type    | Description              |\n| ---- | ------- | ------------------------ |\n| Id   | integer | Unique role ID           |\n| Name | string  | Display name of the role |\n| Rank | integer | Rank value (0–255)       |\n\nThe `Roles` array is ordered from the highest role to the lowest role.\nOnly public roles are included. A role's `Rank` value is retained for\nbackwards compatibility, but does not determine its position in the role\nhierarchy. Use the stable `Id` to identify a role.\n\nThis method supersedes `Class.Player:GetRankInGroupAsync()` and\n`Class.Player:GetRoleInGroupAsync()`, which return only the member's\nhighest public role.\n\nThis call may not yield the most up-to-date information. Results are\ncached per user and group, so multiple calls with the same `userId` and\n`groupId` may yield the same result until the cache expires. The caching\nbehavior is on a per-peer basis: a server does not share the same cache as\na client.\n\nWhen a player joins a group in-experience due to a call to\n`Class.GroupService:PromptJoinAsync()`, any cached result for that player\nand group will be cleared on the client where the prompt was shown.\n",
+      "code_samples": [
+        "GroupService-GetRolesInGroupAsync"
+      ],
+      "parameters": [
+        {
+          "name": "userId",
+          "type": "User",
+          "default": null,
+          "summary": "The user's ID.\n"
+        },
+        {
+          "name": "groupId",
+          "type": "int64",
+          "default": null,
+          "summary": "The group's ID.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Variant",
+          "summary": "A table with two fields: `IsMember` (boolean) and `Roles` (array of\npublic role tables). Each role table contains `Id` (integer), `Name`\n(string), and `Rank` (integer). The array is ordered from highest to\nlowest role.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Groups"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

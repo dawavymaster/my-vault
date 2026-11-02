@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/CommerceService/events/CommerceService.PromptCommerceProductPurchaseFinished",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/CommerceService.yaml",
+  "source_sha256": "fb8a4b8ef0ba6be17a21876bd6a88fbd2b4d0aa4f6869a44e5e7232d474956a3",
+  "member_sha256": "f18ef22e11b429022c832e7ce5da70047d38a19f3e9aa107be563a05fe8acfde",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "CommerceService.PromptCommerceProductPurchaseFinished",
+      "summary": "Fires when commerce purchase webview has closed - not an indicator that a\npurchase was successful.\n",
+      "description": "Use this signal to detect when a user has completed the purchasing flow\nand the webview has closed to resume gameplay within the experience.\n**This signal does not indicate a successful purchase**, so do not grant\nvirtual items solely from this signal.\n\nWhile optional, it is recommended to use this signal to reorient your\nusers on Android, as the commerce purchasing flow will have forced them\ninto portrait mode.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "user",
+          "type": "Player",
+          "default": null,
+          "summary": "The `Class.Player` who was prompted with the purchase flow.\n"
+        },
+        {
+          "name": "productId",
+          "type": "string",
+          "default": null,
+          "summary": "The identifier of the commerce product whose purchase flow finished.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Monetization"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

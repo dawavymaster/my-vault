@@ -1,0 +1,62 @@
+{
+  "symbol_id": "classes/MarketplaceService/methods/MarketplaceService:GetUserSubscriptionPaymentHistoryAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MarketplaceService.yaml",
+  "source_sha256": "c90a421df354f891085850ea4e96c8d489b34276bf221578179efe0bb074b86f",
+  "member_sha256": "a7820ed5ecfe57024a8eb3f57ed0e05a9d83736772e4b8eda742ac4eacaefc98",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "MarketplaceService:GetUserSubscriptionPaymentHistoryAsync",
+      "summary": "Returns an `Library.table|Array` that contains up to one year of the\nuser's subscription payment history for the given `subscriptionId`.\n",
+      "description": "Returns an `Library.table|Array` that contains up to one year of the\nuser's subscription payment history for the given `subscriptionId`, sorted\nfrom the most recent status to the least recent. You can only call this\nmethod from a `Class.Script` with `Enum.RunContext.Server`.\n\nEach entry in the payment history `Library.table|Array` contains the\nfollowing keys:\n\n<table size=\"small\">\n\t<thead>\n\t  <tr>\n\t    <th>Key</th>\n\t    <th>Type</th>\n\t    <th>Description</th>\n\t  </tr>\n\t</thead>\n  <tbody>\n\t<tr>\n\t  <td><code>CycleStartTime</code></td>\n\t  <td><code>Datatype.DateTime</code></td>\n\t  <td><code>Datatype.DateTime</code> at the start of this particular subscription period.</td>\n  </tr>\n\t<tr>\n\t  <td><code>CycleEndTime</code></td>\n\t  <td><code>Datatype.DateTime</code></td>\n\t  <td><code>Datatype.DateTime</code> at the end of this particular subscription period.</td>\n  </tr>\n  <tr>\n\t  <td><code>PaymentStatus</code></td>\n\t  <td><code>Enum.SubscriptionPaymentStatus</code></td>\n\t  <td><code>Enum.SubscriptionPaymentStatus.Paid</code> if the user paid for this particular subscription period.\n    <code>Enum.SubscriptionPaymentStatus.Refunded</code> if the user refunded this particular subscription period.\n    </td>\n  </tr>\n  </tbody>\n</table>\n\n#### Payment History Length\n\nOnly creators affiliated with the subscription product can access up to\n**one year** worth of the user's subscription payment history.\nNon-associated creators can only get the user's **current** subscription\npayment status or an empty `Library.table|Array` if the user has no active\nsubscription.\n\n#### Grace Period\n\nSubscription renewal payments can have some processing time. Payment\nhistory doesn't return a table for this period. However, in order to\npreserve a user's subscription experience during the processing period,\n`Class.MarketplaceService.GetUserSubscriptionStatusAsync()|GetUserSubscriptionStatusAsync`\nreturns `IsSubscribed: true` for the given user. Don't grant durable items\nor currency type subscription benefits to the user until after payment has\nbeen confirmed for the current cycle.\n\nFor example, on August 31, 2023, User A's Subscription B is up for\nrenewal. On September 1, 2023, the payment has yet to be processed. If you\ncall\n`Class.MarketplaceService.GetUserSubscriptionPaymentHistoryAsync()|GetUserSubscriptionPaymentHistoryAsync`\non September 1, 2023 on User A for Subscription B, the first entry of the\nreturn value is:\n\n<table size=\"small\">\n\t<thead>\n\t  <tr>\n\t    <th>Key</th>\n\t    <th>Value</th>\n\t  </tr>\n\t</thead>\n  <tbody>\n\t<tr>\n\t  <td><code>CycleStartTime</code></td>\n\t  <td>...</td>\n  </tr>\n\t<tr>\n\t  <td><code>CycleEndTime</code></td>\n\t  <td>August 31, 2023</td>\n  </tr>\n  <tr>\n\t  <td><code>PaymentStatus</code></td>\n\t  <td><code>Enum.SubscriptionPaymentStatus.Paid</code></td>\n  </tr>\n  </tbody>\n</table>\n\nNote that since the user is within the grace period, the cycle they have\nyet to pay for (September 1, 2023) does not appear in the return value at\nall. This field only populates after the payment has been received and\nprocessed.\n\nAt the same time,\n`Class.MarketplaceService.GetUserSubscriptionStatusAsync()|GetUserSubscriptionStatusAsync`\nreturns the following result until the renewal payment process fails or\nthe user cancels:\n\n<table size=\"small\">\n\t<thead>\n\t  <tr>\n\t    <th>Key</th>\n\t    <th>Return</th>\n\t  </tr>\n\t</thead>\n  <tbody>\n\t<tr>\n\t  <td><code>IsSubscribed</code></td>\n\t  <td>True</td>\n  </tr>\n\t<tr>\n\t  <td><code>IsRenewing</code></td>\n\t  <td>True</td>\n  </tr>\n  </tbody>\n</table>\n",
+      "code_samples": [
+        "MarketplaceService-GetUserSubscriptionPaymentHistoryAsync1"
+      ],
+      "parameters": [
+        {
+          "name": "user",
+          "type": "Player",
+          "default": null,
+          "summary": "The `Class.Player` whose subscription payment history you want to\nretrieve.\n"
+        },
+        {
+          "name": "subscriptionId",
+          "type": "string",
+          "default": null,
+          "summary": "The ID of the subscription whose payment history you want to retrieve.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "An array of payment-history entries, ordered from most recent to least\nrecent, as described in the following table.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Monetization"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,47 @@
+{
+  "symbol_id": "datatypes/CFrame/constructors/CFrame.fromEulerAnglesYXZ",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/CFrame.yaml",
+  "source_sha256": "42e0818ffb5475328f8b91d624100cfb8edea75840648bf272bb4000c449c1fb",
+  "member_sha256": "608785b438a1f60820573aebef4e3902acbef51620b874bb2a68b4354fd3ba03",
+  "source_ordinals": [
+    11
+  ],
+  "member_kind": "constructors",
+  "source_members": [
+    {
+      "name": "CFrame.fromEulerAnglesYXZ",
+      "summary": "Returns a rotated `Datatype.CFrame` from angles `rx`, `ry`, and `rz` in\nradians using `Enum.RotationOrder.YXZ`.\n",
+      "description": "Returns a rotated `Datatype.CFrame` from angles `rx`, `ry`, and `rz` in\nradians using `Enum.RotationOrder.YXZ`, equivalent to:\n\n```lua\nlocal rx, ry, rz = math.rad(30), math.rad(45), math.rad(60)\nlocal cframe = CFrame.fromEulerAngles(0, ry, 0) -- Y\n               * CFrame.fromEulerAngles(rx, 0, 0) -- X\n               * CFrame.fromEulerAngles(0, 0, rz) -- Z\nlocal rx_out, ry_out, rz_out = cframe:ToEulerAnglesYXZ()\nprint(string.format(\"rx: %.2f, ry: %.2f, rz: %.2f\", math.deg(rx_out), math.deg(ry_out), math.deg(rz_out))) --> rx: 30.00, ry: 45.00, rz: 60.00\n```\n",
+      "parameters": [
+        {
+          "name": "rx",
+          "type": "number",
+          "default": null,
+          "summary": "Rotation angle around the X axis in radians.\n"
+        },
+        {
+          "name": "ry",
+          "type": "number",
+          "default": null,
+          "summary": "Rotation angle around the Y axis in radians.\n"
+        },
+        {
+          "name": "rz",
+          "type": "number",
+          "default": null,
+          "summary": "Rotation angle around the Z axis in radians.\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

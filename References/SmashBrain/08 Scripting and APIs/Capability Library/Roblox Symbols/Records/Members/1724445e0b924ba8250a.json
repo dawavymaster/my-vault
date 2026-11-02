@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/Player/properties/Player.PartyId",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "aa167a76f2d2640e2603beb3c7c68445b3c9c85b05e8bdaf8ec90fe3df25c885",
+  "source_ordinals": [
+    30
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Player.PartyId",
+      "summary": "A unique identifier of the party a `Class.Player` belongs to.\n",
+      "description": "A read-only string identifying the party the player currently belongs to\nwithin the experience. If the player is not in a party, this value is an\nempty string.\n\nThis property is essential for integrating with the Roblox Party feature.\nUse it in combination with `Class.SocialService:GetPlayersByPartyId()` and\n`Class.SocialService:GetPartyAsync()` to access information about a\nplayer's party and its members.\n\nTo test this service in your experience, use the\n[Party Simulator](../../../studio/testing-modes.md#party-simulation) in\nRoblox Studio or publish the experience and play it in the Roblox\napplication.\n",
+      "code_samples": [
+        "Player-PartyId"
+      ],
+      "type": "string",
+      "tags": [
+        "Hidden",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "RobloxEngineSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

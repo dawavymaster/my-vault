@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/BaseWrap/properties/BaseWrap.ImportOrigin",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BaseWrap.yaml",
+  "source_sha256": "0c248e8afdae717181ca8ec8d70ac0fdc50c14e5645958712b73e9ab9fa66675",
+  "member_sha256": "ec7b2f6f7c6b659ec118d394538033bd32b863e2c151feae42a38e1fe24a998d",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BaseWrap.ImportOrigin",
+      "summary": "Describes where a global zero was while authoring the cage mesh in an\nasset creation tool.\n",
+      "description": "This property is set up automatically by the 3D Importer.\n\nDescribes where a global zero was while authoring the cage mesh in an\nasset creation tool such as Blender or Maya. This property is not used by\nthe deformer but it is useful for tools/aligning scripts, for example\naligning two parts by matching their pivots as follows:\n",
+      "code_samples": [
+        "BaseWrap-ImportOrigin"
+      ],
+      "type": "CFrame",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "PluginSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

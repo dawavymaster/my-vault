@@ -1,0 +1,132 @@
+{
+  "section": "Spatial Non-mesh VFX",
+  "date": "2026-10-17",
+  "author_agent": "r6_anime_vfx_research",
+  "note_count": 12,
+  "body_words": 10862,
+  "minimum_note_words": 834,
+  "count_method": "YAML/headings/URLs/Related work excluded; link labels and ordinary body prose counted",
+  "notes": [
+    {
+      "path": "01 Camera orbit exposes billboard assumptions.md",
+      "body_words": 923,
+      "sha256": "77cd112afd8dabd53d19cc48e6356d35af4fbbc653cdd2471a6ad44798bdc692",
+      "source_urls": [
+        "https://devforum.roblox.com/t/how-particles-follow-the-camera/1329696",
+        "https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/ParticleOrientation.yaml"
+      ]
+    },
+    {
+      "path": "02 Build volume cues without claiming volume rendering.md",
+      "body_words": 944,
+      "sha256": "576621c0d5df91c80448f405981957ebbee1cc208bc7e8f01f6b1adeebb58a4f",
+      "source_urls": [
+        "https://devforum.roblox.com/t/new-procedural-particle-emitter-shapes/1517642",
+        "https://devforum.roblox.com/t/open-source-persistent-3d-sun-shafts-volumetric-light-system/4906553"
+      ]
+    },
+    {
+      "path": "03 Disconnected surfaces need separate emission domains.md",
+      "body_words": 938,
+      "sha256": "e4c1f97acb135b210f368b426737d0b1ea4e65b65ce892e3864f14527f5ecec4",
+      "source_urls": [
+        "https://create.roblox.com/docs/workspace/raycasting"
+      ]
+    },
+    {
+      "path": "04 Rotating supports require release-frame decisions.md",
+      "body_words": 941,
+      "sha256": "8329997ddd66ccf1bf59f7538ce32ecb7389ce59aea6656157dc891066835b0c",
+      "source_urls": [
+        "https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/BasePart.yaml"
+      ]
+    },
+    {
+      "path": "05 Late arrival reconstructs meaning before particles.md",
+      "body_words": 912,
+      "sha256": "ab03d3cfe4c278bf2c70d25764488a1e861e28a47574b19084c12e69f104ea85",
+      "source_urls": [
+        "https://devforum.roblox.com/t/allow-simulating-particleemitters-to-a-specific-time/4923758",
+        "https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/ParticleEmitter.yaml"
+      ]
+    },
+    {
+      "path": "06 Transparency stacks need background and overlap trials.md",
+      "body_words": 834,
+      "sha256": "34e88f33a963d56601cb8f1e27e64c23747b04a9be81a5a4752a916ec688b728",
+      "source_urls": [
+        "https://devforum.roblox.com/t/rendering-updates-april-2017/35340/1",
+        "https://devforum.roblox.com/t/rendering-updates-june-2017/41276",
+        "https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Beam.yaml"
+      ]
+    },
+    {
+      "path": "07 LOD should preserve phase and projected meaning.md",
+      "body_words": 891,
+      "sha256": "ef944eb0a670b7b73477be61988d648f5e42e8c900e7ea6cb1157a255ba46446",
+      "source_urls": [
+        "https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Camera.yaml"
+      ]
+    },
+    {
+      "path": "08 Curved projectiles need a stable visual frame.md",
+      "body_words": 920,
+      "sha256": "e3418e033aba4fd95f95ea69a906810eca46a79095b68c1125c9998fa82222f0",
+      "source_urls": [
+        "https://devforum.roblox.com/t/making-a-combat-game-with-ranged-weapons-fastcast-may-be-the-module-for-you/133474/1"
+      ]
+    },
+    {
+      "path": "09 Weather sectors need handoffs and edge witnesses.md",
+      "body_words": 871,
+      "sha256": "79832c3818f650a8b31c3e855e8f076e5439253a81a68f301b600b6cd89fcec6",
+      "source_urls": [
+        "https://devforum.roblox.com/t/optimized-raycast-rain-module/4835340",
+        "https://devforum.roblox.com/t/rain-module-plugin/157190"
+      ]
+    },
+    {
+      "path": "10 AI authoring needs editable semantics and versioned adapters.md",
+      "body_words": 864,
+      "sha256": "a14bd48fb862cb1e34494f257143d3cf8667dd085e12d5a181b2da41fc2fcecf",
+      "source_urls": [
+        "https://devforum.roblox.com/t/arc-a-vfx-animation-plugin/4903133/8",
+        "https://devforum.roblox.com/t/plugin-vfx-forge-an-advanced-custom-vfx-system/3867553",
+        "https://devforum.roblox.com/t/plugin-vfx-forge-an-advanced-custom-vfx-system/3867553?page=2"
+      ]
+    },
+    {
+      "path": "11 Curved ribbons expose sampling and twist errors.md",
+      "body_words": 902,
+      "sha256": "191be0e2e2c7c625d18de8503111dff15aaa5069d7b03566b6204e1625db0f83",
+      "source_urls": [
+        "https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Trail.yaml"
+      ]
+    },
+    {
+      "path": "12 Prove spatial claims with adversarial review views.md",
+      "body_words": 922,
+      "sha256": "8b567865f32e78a4308d502a42ab86cc13df1332725ec4fda13f04576d785b4a",
+      "source_urls": [
+        "https://devforum.roblox.com/t/open-source-persistent-3d-sun-shafts-volumetric-light-system/4906553",
+        "https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Beam.yaml"
+      ]
+    }
+  ],
+  "distinct_devforum_topics_evaluated": 11,
+  "official_api_sources": 7,
+  "saved_stills_inspected": 2,
+  "new_media_downloads": 0,
+  "continuous_playback": false,
+  "audio_review": false,
+  "native_tests": false,
+  "live_changes": false,
+  "plugin_installations": false,
+  "evidence_receipts": "source-receipts.json",
+  "limitations": [
+    "Original proposals require isolated native implementation and visual review",
+    "Tool capabilities are documented claims, not installed-version verification",
+    "Native performance and deterministic particle replay are not established"
+  ],
+  "generated_at_utc": "2026-10-17T22:48:36.657950+00:00"
+}

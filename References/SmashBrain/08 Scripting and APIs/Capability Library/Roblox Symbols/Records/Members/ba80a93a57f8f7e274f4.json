@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ParticleEmitter/properties/ParticleEmitter.TextureContent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ParticleEmitter.yaml",
+  "source_sha256": "d4c41ec398774118b8cf309ada64f4bf3b86525b03ec67edc577d205439ffefc",
+  "member_sha256": "81808e3be2049c4c062328ae2933010e1db192deb359b83a1cd2b1470a56b672",
+  "source_ordinals": [
+    32
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ParticleEmitter.TextureContent",
+      "summary": "The image rendered on particles. Supports\n[asset URIs](../../../projects/assets/index.md#asset-uris).\n",
+      "description": "The image rendered on particles. Supports\n[asset URIs](../../../projects/assets/index.md#asset-uris).\n\nThis property is the `Datatype.Content` equivalent of\n`Class.ParticleEmitter.Texture|Texture`. Assigning `TextureContent`\nupdates `Texture`. The appearance of the texture is influenced by\n`Class.ParticleEmitter.Color|Color`,\n`Class.ParticleEmitter.Transparency|Transparency`,\n`Class.ParticleEmitter.LightInfluence|LightInfluence`, and\n`Class.ParticleEmitter.LightEmission|LightEmission`.\n",
+      "code_samples": [],
+      "type": "Content",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,63 @@
+{
+  "symbol_id": "classes/SocialService/methods/SocialService:PromptLinkSharingAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SocialService.yaml",
+  "source_sha256": "574cd9b785d9d91e8688c0b7828cefe24475dc74083c43147d5b81b8284554a6",
+  "member_sha256": "2843ede3a8b5fa9b7b2bf654e0f9382978f0e6b044ca2bfbb0c064197a0a3b16",
+  "source_ordinals": [
+    11
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "SocialService:PromptLinkSharingAsync",
+      "summary": "Generates an expiring share link and prompts the given `Class.Player` with\nthe platform share sheet.\n",
+      "description": "This call is restricted to server scripts. After a link is successfully\ngenerated, the target player will either be prompted to open a share sheet\nwith the generated link, or the link will be copied directly to the\nclipboard if share sheet functionality is not available to the player.\n",
+      "code_samples": [
+        "SocialService-PromptLinkSharingAsync"
+      ],
+      "parameters": [
+        {
+          "name": "player",
+          "type": "Player",
+          "default": null,
+          "summary": "Prompts the given `Class.Player` with a Roblox platform-level share\nsheet with a generated share link.\n"
+        },
+        {
+          "name": "options",
+          "type": "Dictionary",
+          "default": "nil",
+          "summary": "`Dictionary` that specifies the configuration for the generated link.\nIt includes the following optional key-value pairs:\n\n- `FallbackLinkId` (string). Determines how this share link will\n  direct player to once expired. Default to experience join link.\n- `ExpirationSeconds` (number). Determines time to expiration once the\n  share link is created. Truncates to nearest integer. Defaults to\n  86,400.\n- `PreviewTitle` (string) Preview title of the share link.\n- `PreviewDescription` (string) Preview description of the share link.\n- `PreviewAssetId` (number) Image asset ID used for share link\n  preview.\n- `LaunchData` (string). Used to set a parameter in\n  `Class.Player:GetJoinData()` when a player joined using the\n  generated share link.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "A tuple containing an `Enum.PromptLinkSharingResult` indicating the\nresult of the link sharing prompt.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Social"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/BasePart/properties/BasePart.Massless",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BasePart.yaml",
+  "source_sha256": "f5d0f480c5d10d86fd1a197ce1594cc54e5f6308679975e1a28235704c4f4e1e",
+  "member_sha256": "444293ad3ff6b7884580837a4c7e84d8800eaeb7a18948eb3ce75ec2fc3f9c17",
+  "source_ordinals": [
+    44
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BasePart.Massless",
+      "summary": "Determines whether the part contributes to the total mass or inertia of\nits rigid body.\n",
+      "description": "If this property is enabled, the part will not contribute to the total\nmass or inertia of its assembly as long as it is welded to another part\nthat has mass.\n\nIf the part is its own root part according to\n`Class.BasePart.AssemblyRootPart|AssemblyRootPart`, this will be ignored\nfor that part, and it will still contribute mass and inertia to its\nassembly like a normal part. Parts that are massless should never become\nan assembly root part unless all other parts in the assembly are also\nmassless.\n\nThis might be useful for things like optional accessories on vehicles that\nyou don't want to affect the handling of the car or a massless render mesh\nwelded to a simpler collision mesh.\n\nSee also [Assemblies](../../../physics/assemblies.md), an article\ndocumenting what root parts are and how to use them.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Part",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

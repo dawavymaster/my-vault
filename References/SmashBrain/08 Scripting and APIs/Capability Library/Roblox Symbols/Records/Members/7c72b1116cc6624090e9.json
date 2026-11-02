@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/TextLabel/properties/TextLabel.TextYAlignment",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextLabel.yaml",
+  "source_sha256": "2591bdc586ffd70b3792fa6705e26b5a64867446d9a155fed0c4b8e78d468991",
+  "member_sha256": "61911b31983e3afbab03b9c4328e15d2e9c5212d89927a361ff7f85459b7aca4",
+  "source_ordinals": [
+    25
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextLabel.TextYAlignment",
+      "summary": "Determines the vertical alignment of rendered text.\n",
+      "description": "This property determines the vertical alignment of text rendered within\nthe object's space. It is used in conjunction with\n`Class.TextLabel.TextXAlignment|TextXAlignment` to fully determine text\nalignment on both axes.\n\nNote that this property won't affect the read-only properties\n`Class.TextLabel.TextBounds|TextBounds` and\n`Class.TextLabel.TextFits|TextFits`.\n",
+      "code_samples": [],
+      "type": "TextYAlignment",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Text",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiLabel"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

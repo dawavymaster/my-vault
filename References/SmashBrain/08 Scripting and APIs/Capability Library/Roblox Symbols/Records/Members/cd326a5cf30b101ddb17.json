@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/SkateboardController/events/SkateboardController.AxisChanged",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SkateboardController.yaml",
+  "source_sha256": "91b69834065dc7ab6c9da9eb25a8faef89f1cd6112d10f3084bfd18dfcfd4b40",
+  "member_sha256": "25ec65c219aee64f06e36451e45bca20e7ec2313d8a858e10e1ce1df4a31e166",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "SkateboardController.AxisChanged",
+      "summary": "Fired when any input state of the skateboard controller is updated.\n",
+      "description": "Fired when any input state of the skateboard controller is updated. The\n`axis` is fired with either `\"Throttle\"` if the throttle state of the\nskateboard was updated or `\"Steer\"` if the steering state of the\nskateboard was updated.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "axis",
+          "type": "string",
+          "default": null,
+          "summary": "A string, either `\"Throttle\"` or `\"Steer\"`, indicating which input\nstate of the skateboard controller changed.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Controller"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

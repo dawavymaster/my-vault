@@ -1,0 +1,69 @@
+{
+  "symbol_id": "classes/AnimationTrack/methods/AnimationTrack:Play",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AnimationTrack.yaml",
+  "source_sha256": "ec10cd0f8e13fc44e65dc673b504744493f8047b4c422f833f143931f7e5e899",
+  "member_sha256": "7a5547f0419748bc627d7e52e808b48795fb7d293fad1e3ad125cf577b90edcb",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AnimationTrack:Play",
+      "summary": "Plays the `Class.AnimationTrack`. Once called an `Class.AnimationTrack`\nwill play with the specified `fadeTime`, weight and speed.\n",
+      "description": "When `Class.AnimationTrack:Play()` is called the track's animation will\nbegin playing and the weight of the animation will increase from `0` to\nthe specified `weight` (defaults to `1`) over the specified `fadeTime`.\n\nThe speed the `Class.AnimationTrack` will play at is determined by the\nspeed parameter (defaults to `1`). When the speed is equal to `1` the\nnumber of seconds the track will take to complete is equal to the track's\n`Class.AnimationTrack.Length` property. For example, a speed of `2` will\ncause the track to play twice as fast.\n\nThe weight and speed of the animation can also be changed after the\nanimation has begun playing by using the\n`Class.AnimationTrack:AdjustWeight()` and\n`Class.AnimationTrack:AdjustSpeed()` methods.\n\nIf you want to start the animation at a specific point using\n`Class.AnimationTrack.TimePosition`, it's important the animation is\nplayed before this is done.\n",
+      "code_samples": [
+        "Animation-Speed-2",
+        "Animation-TimePosition"
+      ],
+      "parameters": [
+        {
+          "name": "fadeTime",
+          "type": "float",
+          "default": 0.100000001,
+          "summary": "The duration of time that the animation's weight should be faded in\nfor.\n"
+        },
+        {
+          "name": "weight",
+          "type": "float",
+          "default": 1,
+          "summary": "The weight the animation is to be played at.\n"
+        },
+        {
+          "name": "speed",
+          "type": "float",
+          "default": 1,
+          "summary": "The playback speed of the animation.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "CustomLuaState"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Animation"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

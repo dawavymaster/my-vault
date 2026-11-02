@@ -1,0 +1,1976 @@
+---
+title: "Godot 4.7 - EditorExportPlatformVisionOS"
+date: "2026-10-24"
+tags: ["godot", "imported-reference", "engine-architecture", "editor-tools"]
+note_kind: "class-reference"
+implementation_tested: false
+source_commit: "9adca4c1c72917bfe1b7be3108abed5ce26696a6"
+source_path: "classes/class_editorexportplatformvisionos.rst"
+license: "MIT"
+review_status: "automated-conversion-not-manually-studied"
+source_outdated: false
+---
+
+> **Imported reference — automated conversion, not manually studied.** Native Godot APIs and examples are not drop-in Roblox code. Source statements are preserved as reference, not certified by this import. Member links target their containing whole page; find the member name within that page.
+
+Attribution: Juan Linietsky, Ariel Manzur and the Godot community. [Original pinned source](https://github.com/godotengine/godot-docs/blob/9adca4c1c72917bfe1b7be3108abed5ce26696a6/classes/class_editorexportplatformvisionos.rst) · [Unmodified local source](../../Source%20Files/classes/class_editorexportplatformvisionos.rst) · [MIT license](../../Licenses/Godot-engine-MIT.txt). Converted from reStructuredText to Markdown; code and grid tables retained in fenced blocks, media linked to source, unsupported directives retained as raw reStructuredText.
+
+# EditorExportPlatformVisionOS
+
+
+**Inherits:** [EditorExportPlatformAppleEmbedded](https://docs.godotengine.org/en/4.7/classes/class_editorexportplatformappleembedded.html) **<** [EditorExportPlatform](class_editorexportplatform.md) **<** [RefCounted](class_refcounted.md) **<** [Object](class_object.md)
+
+Exporter for visionOS.
+
+
+
+## Tutorials
+
+
+- [Exporting for iOS](../tutorials/export/exporting_for_ios.md)
+
+- [iOS plugins documentation index](https://docs.godotengine.org/en/4.7/tutorials/platform/ios/index.html)
+
+
+
+## Properties
+
+
+
+
+```text
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`String<class_String>`                       | :ref:`application/additional_plist_content<class_EditorExportPlatformVisionOS_property_application/additional_plist_content>`                                                             |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`String<class_String>`                       | :ref:`application/app_store_team_id<class_EditorExportPlatformVisionOS_property_application/app_store_team_id>`                                                                           |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`String<class_String>`                       | :ref:`application/bundle_identifier<class_EditorExportPlatformVisionOS_property_application/bundle_identifier>`                                                                           |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`String<class_String>`                       | :ref:`application/code_sign_identity_debug<class_EditorExportPlatformVisionOS_property_application/code_sign_identity_debug>`                                                             |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`String<class_String>`                       | :ref:`application/code_sign_identity_release<class_EditorExportPlatformVisionOS_property_application/code_sign_identity_release>`                                                         |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`application/delete_old_export_files_unconditionally<class_EditorExportPlatformVisionOS_property_application/delete_old_export_files_unconditionally>`                               |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`int<class_int>`                             | :ref:`application/export_method_debug<class_EditorExportPlatformVisionOS_property_application/export_method_debug>`                                                                       |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`int<class_int>`                             | :ref:`application/export_method_release<class_EditorExportPlatformVisionOS_property_application/export_method_release>`                                                                   |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`application/export_project_only<class_EditorExportPlatformVisionOS_property_application/export_project_only>`                                                                       |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`int<class_int>`                             | :ref:`application/icon_interpolation<class_EditorExportPlatformVisionOS_property_application/icon_interpolation>`                                                                         |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`String<class_String>`                       | :ref:`application/min_visionos_version<class_EditorExportPlatformVisionOS_property_application/min_visionos_version>`                                                                     |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`String<class_String>`                       | :ref:`application/provisioning_profile_specifier_debug<class_EditorExportPlatformVisionOS_property_application/provisioning_profile_specifier_debug>`                                     |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`String<class_String>`                       | :ref:`application/provisioning_profile_specifier_release<class_EditorExportPlatformVisionOS_property_application/provisioning_profile_specifier_release>`                                 |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`String<class_String>`                       | :ref:`application/provisioning_profile_uuid_debug<class_EditorExportPlatformVisionOS_property_application/provisioning_profile_uuid_debug>`                                               |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`String<class_String>`                       | :ref:`application/provisioning_profile_uuid_release<class_EditorExportPlatformVisionOS_property_application/provisioning_profile_uuid_release>`                                           |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`String<class_String>`                       | :ref:`application/short_version<class_EditorExportPlatformVisionOS_property_application/short_version>`                                                                                   |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`String<class_String>`                       | :ref:`application/signature<class_EditorExportPlatformVisionOS_property_application/signature>`                                                                                           |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`String<class_String>`                       | :ref:`application/version<class_EditorExportPlatformVisionOS_property_application/version>`                                                                                               |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`architectures/arm64<class_EditorExportPlatformVisionOS_property_architectures/arm64>`                                                                                               |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`capabilities/access_wifi<class_EditorExportPlatformVisionOS_property_capabilities/access_wifi>`                                                                                     |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`PackedStringArray<class_PackedStringArray>` | :ref:`capabilities/additional<class_EditorExportPlatformVisionOS_property_capabilities/additional>`                                                                                       |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`capabilities/performance_a12<class_EditorExportPlatformVisionOS_property_capabilities/performance_a12>`                                                                             |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`capabilities/performance_gaming_tier<class_EditorExportPlatformVisionOS_property_capabilities/performance_gaming_tier>`                                                             |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`String<class_String>`                       | :ref:`custom_template/debug<class_EditorExportPlatformVisionOS_property_custom_template/debug>`                                                                                           |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`String<class_String>`                       | :ref:`custom_template/release<class_EditorExportPlatformVisionOS_property_custom_template/release>`                                                                                       |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`String<class_String>`                       | :ref:`entitlements/additional<class_EditorExportPlatformVisionOS_property_entitlements/additional>`                                                                                       |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`entitlements/game_center<class_EditorExportPlatformVisionOS_property_entitlements/game_center>`                                                                                     |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`entitlements/increased_memory_limit<class_EditorExportPlatformVisionOS_property_entitlements/increased_memory_limit>`                                                               |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`String<class_String>`                       | :ref:`entitlements/push_notifications<class_EditorExportPlatformVisionOS_property_entitlements/push_notifications>`                                                                       |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`String<class_String>`                       | :ref:`icons/icon_1024x1024<class_EditorExportPlatformVisionOS_property_icons/icon_1024x1024>`                                                                                             |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`String<class_String>`                       | :ref:`icons/icon_1024x1024_dark<class_EditorExportPlatformVisionOS_property_icons/icon_1024x1024_dark>`                                                                                   |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`String<class_String>`                       | :ref:`icons/icon_1024x1024_tinted<class_EditorExportPlatformVisionOS_property_icons/icon_1024x1024_tinted>`                                                                               |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`modules/camera<class_EditorExportPlatformVisionOS_property_modules/camera>`                                                                                                         |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`int<class_int>`                             | :ref:`privacy/active_keyboard_access_reasons<class_EditorExportPlatformVisionOS_property_privacy/active_keyboard_access_reasons>`                                                         |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`String<class_String>`                       | :ref:`privacy/camera_usage_description<class_EditorExportPlatformVisionOS_property_privacy/camera_usage_description>`                                                                     |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`Dictionary<class_Dictionary>`               | :ref:`privacy/camera_usage_description_localized<class_EditorExportPlatformVisionOS_property_privacy/camera_usage_description_localized>`                                                 |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/advertising_data/collected<class_EditorExportPlatformVisionOS_property_privacy/collected_data/advertising_data/collected>`                                   |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`int<class_int>`                             | :ref:`privacy/collected_data/advertising_data/collection_purposes<class_EditorExportPlatformVisionOS_property_privacy/collected_data/advertising_data/collection_purposes>`               |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/advertising_data/linked_to_user<class_EditorExportPlatformVisionOS_property_privacy/collected_data/advertising_data/linked_to_user>`                         |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/advertising_data/used_for_tracking<class_EditorExportPlatformVisionOS_property_privacy/collected_data/advertising_data/used_for_tracking>`                   |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/audio_data/collected<class_EditorExportPlatformVisionOS_property_privacy/collected_data/audio_data/collected>`                                               |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`int<class_int>`                             | :ref:`privacy/collected_data/audio_data/collection_purposes<class_EditorExportPlatformVisionOS_property_privacy/collected_data/audio_data/collection_purposes>`                           |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/audio_data/linked_to_user<class_EditorExportPlatformVisionOS_property_privacy/collected_data/audio_data/linked_to_user>`                                     |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/audio_data/used_for_tracking<class_EditorExportPlatformVisionOS_property_privacy/collected_data/audio_data/used_for_tracking>`                               |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/browsing_history/collected<class_EditorExportPlatformVisionOS_property_privacy/collected_data/browsing_history/collected>`                                   |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`int<class_int>`                             | :ref:`privacy/collected_data/browsing_history/collection_purposes<class_EditorExportPlatformVisionOS_property_privacy/collected_data/browsing_history/collection_purposes>`               |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/browsing_history/linked_to_user<class_EditorExportPlatformVisionOS_property_privacy/collected_data/browsing_history/linked_to_user>`                         |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/browsing_history/used_for_tracking<class_EditorExportPlatformVisionOS_property_privacy/collected_data/browsing_history/used_for_tracking>`                   |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/coarse_location/collected<class_EditorExportPlatformVisionOS_property_privacy/collected_data/coarse_location/collected>`                                     |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`int<class_int>`                             | :ref:`privacy/collected_data/coarse_location/collection_purposes<class_EditorExportPlatformVisionOS_property_privacy/collected_data/coarse_location/collection_purposes>`                 |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/coarse_location/linked_to_user<class_EditorExportPlatformVisionOS_property_privacy/collected_data/coarse_location/linked_to_user>`                           |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/coarse_location/used_for_tracking<class_EditorExportPlatformVisionOS_property_privacy/collected_data/coarse_location/used_for_tracking>`                     |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/contacts/collected<class_EditorExportPlatformVisionOS_property_privacy/collected_data/contacts/collected>`                                                   |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`int<class_int>`                             | :ref:`privacy/collected_data/contacts/collection_purposes<class_EditorExportPlatformVisionOS_property_privacy/collected_data/contacts/collection_purposes>`                               |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/contacts/linked_to_user<class_EditorExportPlatformVisionOS_property_privacy/collected_data/contacts/linked_to_user>`                                         |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/contacts/used_for_tracking<class_EditorExportPlatformVisionOS_property_privacy/collected_data/contacts/used_for_tracking>`                                   |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/crash_data/collected<class_EditorExportPlatformVisionOS_property_privacy/collected_data/crash_data/collected>`                                               |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`int<class_int>`                             | :ref:`privacy/collected_data/crash_data/collection_purposes<class_EditorExportPlatformVisionOS_property_privacy/collected_data/crash_data/collection_purposes>`                           |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/crash_data/linked_to_user<class_EditorExportPlatformVisionOS_property_privacy/collected_data/crash_data/linked_to_user>`                                     |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/crash_data/used_for_tracking<class_EditorExportPlatformVisionOS_property_privacy/collected_data/crash_data/used_for_tracking>`                               |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/credit_info/collected<class_EditorExportPlatformVisionOS_property_privacy/collected_data/credit_info/collected>`                                             |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`int<class_int>`                             | :ref:`privacy/collected_data/credit_info/collection_purposes<class_EditorExportPlatformVisionOS_property_privacy/collected_data/credit_info/collection_purposes>`                         |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/credit_info/linked_to_user<class_EditorExportPlatformVisionOS_property_privacy/collected_data/credit_info/linked_to_user>`                                   |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/credit_info/used_for_tracking<class_EditorExportPlatformVisionOS_property_privacy/collected_data/credit_info/used_for_tracking>`                             |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/customer_support/collected<class_EditorExportPlatformVisionOS_property_privacy/collected_data/customer_support/collected>`                                   |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`int<class_int>`                             | :ref:`privacy/collected_data/customer_support/collection_purposes<class_EditorExportPlatformVisionOS_property_privacy/collected_data/customer_support/collection_purposes>`               |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/customer_support/linked_to_user<class_EditorExportPlatformVisionOS_property_privacy/collected_data/customer_support/linked_to_user>`                         |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/customer_support/used_for_tracking<class_EditorExportPlatformVisionOS_property_privacy/collected_data/customer_support/used_for_tracking>`                   |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/device_id/collected<class_EditorExportPlatformVisionOS_property_privacy/collected_data/device_id/collected>`                                                 |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`int<class_int>`                             | :ref:`privacy/collected_data/device_id/collection_purposes<class_EditorExportPlatformVisionOS_property_privacy/collected_data/device_id/collection_purposes>`                             |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/device_id/linked_to_user<class_EditorExportPlatformVisionOS_property_privacy/collected_data/device_id/linked_to_user>`                                       |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/device_id/used_for_tracking<class_EditorExportPlatformVisionOS_property_privacy/collected_data/device_id/used_for_tracking>`                                 |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/email_address/collected<class_EditorExportPlatformVisionOS_property_privacy/collected_data/email_address/collected>`                                         |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`int<class_int>`                             | :ref:`privacy/collected_data/email_address/collection_purposes<class_EditorExportPlatformVisionOS_property_privacy/collected_data/email_address/collection_purposes>`                     |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/email_address/linked_to_user<class_EditorExportPlatformVisionOS_property_privacy/collected_data/email_address/linked_to_user>`                               |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/email_address/used_for_tracking<class_EditorExportPlatformVisionOS_property_privacy/collected_data/email_address/used_for_tracking>`                         |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/emails_or_text_messages/collected<class_EditorExportPlatformVisionOS_property_privacy/collected_data/emails_or_text_messages/collected>`                     |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`int<class_int>`                             | :ref:`privacy/collected_data/emails_or_text_messages/collection_purposes<class_EditorExportPlatformVisionOS_property_privacy/collected_data/emails_or_text_messages/collection_purposes>` |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/emails_or_text_messages/linked_to_user<class_EditorExportPlatformVisionOS_property_privacy/collected_data/emails_or_text_messages/linked_to_user>`           |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/emails_or_text_messages/used_for_tracking<class_EditorExportPlatformVisionOS_property_privacy/collected_data/emails_or_text_messages/used_for_tracking>`     |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/environment_scanning/collected<class_EditorExportPlatformVisionOS_property_privacy/collected_data/environment_scanning/collected>`                           |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`int<class_int>`                             | :ref:`privacy/collected_data/environment_scanning/collection_purposes<class_EditorExportPlatformVisionOS_property_privacy/collected_data/environment_scanning/collection_purposes>`       |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/environment_scanning/linked_to_user<class_EditorExportPlatformVisionOS_property_privacy/collected_data/environment_scanning/linked_to_user>`                 |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/environment_scanning/used_for_tracking<class_EditorExportPlatformVisionOS_property_privacy/collected_data/environment_scanning/used_for_tracking>`           |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/fitness/collected<class_EditorExportPlatformVisionOS_property_privacy/collected_data/fitness/collected>`                                                     |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`int<class_int>`                             | :ref:`privacy/collected_data/fitness/collection_purposes<class_EditorExportPlatformVisionOS_property_privacy/collected_data/fitness/collection_purposes>`                                 |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/fitness/linked_to_user<class_EditorExportPlatformVisionOS_property_privacy/collected_data/fitness/linked_to_user>`                                           |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/fitness/used_for_tracking<class_EditorExportPlatformVisionOS_property_privacy/collected_data/fitness/used_for_tracking>`                                     |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/gameplay_content/collected<class_EditorExportPlatformVisionOS_property_privacy/collected_data/gameplay_content/collected>`                                   |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`int<class_int>`                             | :ref:`privacy/collected_data/gameplay_content/collection_purposes<class_EditorExportPlatformVisionOS_property_privacy/collected_data/gameplay_content/collection_purposes>`               |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/gameplay_content/linked_to_user<class_EditorExportPlatformVisionOS_property_privacy/collected_data/gameplay_content/linked_to_user>`                         |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/gameplay_content/used_for_tracking<class_EditorExportPlatformVisionOS_property_privacy/collected_data/gameplay_content/used_for_tracking>`                   |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/hands/collected<class_EditorExportPlatformVisionOS_property_privacy/collected_data/hands/collected>`                                                         |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`int<class_int>`                             | :ref:`privacy/collected_data/hands/collection_purposes<class_EditorExportPlatformVisionOS_property_privacy/collected_data/hands/collection_purposes>`                                     |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/hands/linked_to_user<class_EditorExportPlatformVisionOS_property_privacy/collected_data/hands/linked_to_user>`                                               |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/hands/used_for_tracking<class_EditorExportPlatformVisionOS_property_privacy/collected_data/hands/used_for_tracking>`                                         |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/head/collected<class_EditorExportPlatformVisionOS_property_privacy/collected_data/head/collected>`                                                           |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`int<class_int>`                             | :ref:`privacy/collected_data/head/collection_purposes<class_EditorExportPlatformVisionOS_property_privacy/collected_data/head/collection_purposes>`                                       |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/head/linked_to_user<class_EditorExportPlatformVisionOS_property_privacy/collected_data/head/linked_to_user>`                                                 |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/head/used_for_tracking<class_EditorExportPlatformVisionOS_property_privacy/collected_data/head/used_for_tracking>`                                           |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/health/collected<class_EditorExportPlatformVisionOS_property_privacy/collected_data/health/collected>`                                                       |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`int<class_int>`                             | :ref:`privacy/collected_data/health/collection_purposes<class_EditorExportPlatformVisionOS_property_privacy/collected_data/health/collection_purposes>`                                   |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/health/linked_to_user<class_EditorExportPlatformVisionOS_property_privacy/collected_data/health/linked_to_user>`                                             |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/health/used_for_tracking<class_EditorExportPlatformVisionOS_property_privacy/collected_data/health/used_for_tracking>`                                       |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/name/collected<class_EditorExportPlatformVisionOS_property_privacy/collected_data/name/collected>`                                                           |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`int<class_int>`                             | :ref:`privacy/collected_data/name/collection_purposes<class_EditorExportPlatformVisionOS_property_privacy/collected_data/name/collection_purposes>`                                       |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/name/linked_to_user<class_EditorExportPlatformVisionOS_property_privacy/collected_data/name/linked_to_user>`                                                 |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/name/used_for_tracking<class_EditorExportPlatformVisionOS_property_privacy/collected_data/name/used_for_tracking>`                                           |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/other_contact_info/collected<class_EditorExportPlatformVisionOS_property_privacy/collected_data/other_contact_info/collected>`                               |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`int<class_int>`                             | :ref:`privacy/collected_data/other_contact_info/collection_purposes<class_EditorExportPlatformVisionOS_property_privacy/collected_data/other_contact_info/collection_purposes>`           |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/other_contact_info/linked_to_user<class_EditorExportPlatformVisionOS_property_privacy/collected_data/other_contact_info/linked_to_user>`                     |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/other_contact_info/used_for_tracking<class_EditorExportPlatformVisionOS_property_privacy/collected_data/other_contact_info/used_for_tracking>`               |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/other_data_types/collected<class_EditorExportPlatformVisionOS_property_privacy/collected_data/other_data_types/collected>`                                   |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`int<class_int>`                             | :ref:`privacy/collected_data/other_data_types/collection_purposes<class_EditorExportPlatformVisionOS_property_privacy/collected_data/other_data_types/collection_purposes>`               |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/other_data_types/linked_to_user<class_EditorExportPlatformVisionOS_property_privacy/collected_data/other_data_types/linked_to_user>`                         |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/other_data_types/used_for_tracking<class_EditorExportPlatformVisionOS_property_privacy/collected_data/other_data_types/used_for_tracking>`                   |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/other_diagnostic_data/collected<class_EditorExportPlatformVisionOS_property_privacy/collected_data/other_diagnostic_data/collected>`                         |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`int<class_int>`                             | :ref:`privacy/collected_data/other_diagnostic_data/collection_purposes<class_EditorExportPlatformVisionOS_property_privacy/collected_data/other_diagnostic_data/collection_purposes>`     |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/other_diagnostic_data/linked_to_user<class_EditorExportPlatformVisionOS_property_privacy/collected_data/other_diagnostic_data/linked_to_user>`               |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/other_diagnostic_data/used_for_tracking<class_EditorExportPlatformVisionOS_property_privacy/collected_data/other_diagnostic_data/used_for_tracking>`         |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/other_financial_info/collected<class_EditorExportPlatformVisionOS_property_privacy/collected_data/other_financial_info/collected>`                           |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`int<class_int>`                             | :ref:`privacy/collected_data/other_financial_info/collection_purposes<class_EditorExportPlatformVisionOS_property_privacy/collected_data/other_financial_info/collection_purposes>`       |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/other_financial_info/linked_to_user<class_EditorExportPlatformVisionOS_property_privacy/collected_data/other_financial_info/linked_to_user>`                 |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/other_financial_info/used_for_tracking<class_EditorExportPlatformVisionOS_property_privacy/collected_data/other_financial_info/used_for_tracking>`           |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/other_usage_data/collected<class_EditorExportPlatformVisionOS_property_privacy/collected_data/other_usage_data/collected>`                                   |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`int<class_int>`                             | :ref:`privacy/collected_data/other_usage_data/collection_purposes<class_EditorExportPlatformVisionOS_property_privacy/collected_data/other_usage_data/collection_purposes>`               |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/other_usage_data/linked_to_user<class_EditorExportPlatformVisionOS_property_privacy/collected_data/other_usage_data/linked_to_user>`                         |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/other_usage_data/used_for_tracking<class_EditorExportPlatformVisionOS_property_privacy/collected_data/other_usage_data/used_for_tracking>`                   |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/other_user_content/collected<class_EditorExportPlatformVisionOS_property_privacy/collected_data/other_user_content/collected>`                               |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`int<class_int>`                             | :ref:`privacy/collected_data/other_user_content/collection_purposes<class_EditorExportPlatformVisionOS_property_privacy/collected_data/other_user_content/collection_purposes>`           |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/other_user_content/linked_to_user<class_EditorExportPlatformVisionOS_property_privacy/collected_data/other_user_content/linked_to_user>`                     |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/other_user_content/used_for_tracking<class_EditorExportPlatformVisionOS_property_privacy/collected_data/other_user_content/used_for_tracking>`               |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/payment_info/collected<class_EditorExportPlatformVisionOS_property_privacy/collected_data/payment_info/collected>`                                           |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`int<class_int>`                             | :ref:`privacy/collected_data/payment_info/collection_purposes<class_EditorExportPlatformVisionOS_property_privacy/collected_data/payment_info/collection_purposes>`                       |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/payment_info/linked_to_user<class_EditorExportPlatformVisionOS_property_privacy/collected_data/payment_info/linked_to_user>`                                 |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/payment_info/used_for_tracking<class_EditorExportPlatformVisionOS_property_privacy/collected_data/payment_info/used_for_tracking>`                           |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/performance_data/collected<class_EditorExportPlatformVisionOS_property_privacy/collected_data/performance_data/collected>`                                   |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`int<class_int>`                             | :ref:`privacy/collected_data/performance_data/collection_purposes<class_EditorExportPlatformVisionOS_property_privacy/collected_data/performance_data/collection_purposes>`               |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/performance_data/linked_to_user<class_EditorExportPlatformVisionOS_property_privacy/collected_data/performance_data/linked_to_user>`                         |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/performance_data/used_for_tracking<class_EditorExportPlatformVisionOS_property_privacy/collected_data/performance_data/used_for_tracking>`                   |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/phone_number/collected<class_EditorExportPlatformVisionOS_property_privacy/collected_data/phone_number/collected>`                                           |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`int<class_int>`                             | :ref:`privacy/collected_data/phone_number/collection_purposes<class_EditorExportPlatformVisionOS_property_privacy/collected_data/phone_number/collection_purposes>`                       |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/phone_number/linked_to_user<class_EditorExportPlatformVisionOS_property_privacy/collected_data/phone_number/linked_to_user>`                                 |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/phone_number/used_for_tracking<class_EditorExportPlatformVisionOS_property_privacy/collected_data/phone_number/used_for_tracking>`                           |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/photos_or_videos/collected<class_EditorExportPlatformVisionOS_property_privacy/collected_data/photos_or_videos/collected>`                                   |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`int<class_int>`                             | :ref:`privacy/collected_data/photos_or_videos/collection_purposes<class_EditorExportPlatformVisionOS_property_privacy/collected_data/photos_or_videos/collection_purposes>`               |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/photos_or_videos/linked_to_user<class_EditorExportPlatformVisionOS_property_privacy/collected_data/photos_or_videos/linked_to_user>`                         |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/photos_or_videos/used_for_tracking<class_EditorExportPlatformVisionOS_property_privacy/collected_data/photos_or_videos/used_for_tracking>`                   |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/physical_address/collected<class_EditorExportPlatformVisionOS_property_privacy/collected_data/physical_address/collected>`                                   |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`int<class_int>`                             | :ref:`privacy/collected_data/physical_address/collection_purposes<class_EditorExportPlatformVisionOS_property_privacy/collected_data/physical_address/collection_purposes>`               |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/physical_address/linked_to_user<class_EditorExportPlatformVisionOS_property_privacy/collected_data/physical_address/linked_to_user>`                         |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/physical_address/used_for_tracking<class_EditorExportPlatformVisionOS_property_privacy/collected_data/physical_address/used_for_tracking>`                   |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/precise_location/collected<class_EditorExportPlatformVisionOS_property_privacy/collected_data/precise_location/collected>`                                   |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`int<class_int>`                             | :ref:`privacy/collected_data/precise_location/collection_purposes<class_EditorExportPlatformVisionOS_property_privacy/collected_data/precise_location/collection_purposes>`               |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/precise_location/linked_to_user<class_EditorExportPlatformVisionOS_property_privacy/collected_data/precise_location/linked_to_user>`                         |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/precise_location/used_for_tracking<class_EditorExportPlatformVisionOS_property_privacy/collected_data/precise_location/used_for_tracking>`                   |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/product_interaction/collected<class_EditorExportPlatformVisionOS_property_privacy/collected_data/product_interaction/collected>`                             |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`int<class_int>`                             | :ref:`privacy/collected_data/product_interaction/collection_purposes<class_EditorExportPlatformVisionOS_property_privacy/collected_data/product_interaction/collection_purposes>`         |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/product_interaction/linked_to_user<class_EditorExportPlatformVisionOS_property_privacy/collected_data/product_interaction/linked_to_user>`                   |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/product_interaction/used_for_tracking<class_EditorExportPlatformVisionOS_property_privacy/collected_data/product_interaction/used_for_tracking>`             |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/purchase_history/collected<class_EditorExportPlatformVisionOS_property_privacy/collected_data/purchase_history/collected>`                                   |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`int<class_int>`                             | :ref:`privacy/collected_data/purchase_history/collection_purposes<class_EditorExportPlatformVisionOS_property_privacy/collected_data/purchase_history/collection_purposes>`               |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/purchase_history/linked_to_user<class_EditorExportPlatformVisionOS_property_privacy/collected_data/purchase_history/linked_to_user>`                         |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/purchase_history/used_for_tracking<class_EditorExportPlatformVisionOS_property_privacy/collected_data/purchase_history/used_for_tracking>`                   |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/search_history/collected<class_EditorExportPlatformVisionOS_property_privacy/collected_data/search_history/collected>`                                       |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`int<class_int>`                             | :ref:`privacy/collected_data/search_history/collection_purposes<class_EditorExportPlatformVisionOS_property_privacy/collected_data/search_history/collection_purposes>`                   |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/search_history/linked_to_user<class_EditorExportPlatformVisionOS_property_privacy/collected_data/search_history/linked_to_user>`                             |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/search_history/used_for_tracking<class_EditorExportPlatformVisionOS_property_privacy/collected_data/search_history/used_for_tracking>`                       |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/sensitive_info/collected<class_EditorExportPlatformVisionOS_property_privacy/collected_data/sensitive_info/collected>`                                       |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`int<class_int>`                             | :ref:`privacy/collected_data/sensitive_info/collection_purposes<class_EditorExportPlatformVisionOS_property_privacy/collected_data/sensitive_info/collection_purposes>`                   |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/sensitive_info/linked_to_user<class_EditorExportPlatformVisionOS_property_privacy/collected_data/sensitive_info/linked_to_user>`                             |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/sensitive_info/used_for_tracking<class_EditorExportPlatformVisionOS_property_privacy/collected_data/sensitive_info/used_for_tracking>`                       |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/user_id/collected<class_EditorExportPlatformVisionOS_property_privacy/collected_data/user_id/collected>`                                                     |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`int<class_int>`                             | :ref:`privacy/collected_data/user_id/collection_purposes<class_EditorExportPlatformVisionOS_property_privacy/collected_data/user_id/collection_purposes>`                                 |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/user_id/linked_to_user<class_EditorExportPlatformVisionOS_property_privacy/collected_data/user_id/linked_to_user>`                                           |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/collected_data/user_id/used_for_tracking<class_EditorExportPlatformVisionOS_property_privacy/collected_data/user_id/used_for_tracking>`                                     |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`int<class_int>`                             | :ref:`privacy/disk_space_access_reasons<class_EditorExportPlatformVisionOS_property_privacy/disk_space_access_reasons>`                                                                   |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`int<class_int>`                             | :ref:`privacy/file_timestamp_access_reasons<class_EditorExportPlatformVisionOS_property_privacy/file_timestamp_access_reasons>`                                                           |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`String<class_String>`                       | :ref:`privacy/microphone_usage_description<class_EditorExportPlatformVisionOS_property_privacy/microphone_usage_description>`                                                             |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`Dictionary<class_Dictionary>`               | :ref:`privacy/microphone_usage_description_localized<class_EditorExportPlatformVisionOS_property_privacy/microphone_usage_description_localized>`                                         |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`String<class_String>`                       | :ref:`privacy/photolibrary_usage_description<class_EditorExportPlatformVisionOS_property_privacy/photolibrary_usage_description>`                                                         |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`Dictionary<class_Dictionary>`               | :ref:`privacy/photolibrary_usage_description_localized<class_EditorExportPlatformVisionOS_property_privacy/photolibrary_usage_description_localized>`                                     |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`int<class_int>`                             | :ref:`privacy/system_boot_time_access_reasons<class_EditorExportPlatformVisionOS_property_privacy/system_boot_time_access_reasons>`                                                       |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`PackedStringArray<class_PackedStringArray>` | :ref:`privacy/tracking_domains<class_EditorExportPlatformVisionOS_property_privacy/tracking_domains>`                                                                                     |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`privacy/tracking_enabled<class_EditorExportPlatformVisionOS_property_privacy/tracking_enabled>`                                                                                     |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`int<class_int>`                             | :ref:`privacy/user_defaults_access_reasons<class_EditorExportPlatformVisionOS_property_privacy/user_defaults_access_reasons>`                                                             |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`shader_baker/enabled<class_EditorExportPlatformVisionOS_property_shader_baker/enabled>`                                                                                             |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`user_data/accessible_from_files_app<class_EditorExportPlatformVisionOS_property_user_data/accessible_from_files_app>`                                                               |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| :ref:`bool<class_bool>`                           | :ref:`user_data/accessible_from_itunes_sharing<class_EditorExportPlatformVisionOS_property_user_data/accessible_from_itunes_sharing>`                                                     |
++---------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+```
+
+
+
+----
+
+
+
+## Property Descriptions
+
+
+
+
+
+Additional data added to the root `<dict>` section of the [Info.plist](https://developer.apple.com/documentation/bundleresources/information_property_list) file. The value should be an XML section with pairs of key-value elements, e.g.:
+
+
+```text
+<key>key_name</key>
+<string>value</string>
+```
+
+
+----
+
+
+
+
+Apple Team ID, unique 10-character string. To locate your Team ID check "Membership details" section in your Apple developer account dashboard, or "Organizational Unit" of your code signing certificate. See [Locate your Team ID](https://developer.apple.com/help/account/manage-your-team/locate-your-team-id).
+
+
+----
+
+
+
+
+Unique application identifier in a reverse-DNS format, can only contain alphanumeric characters (`A-Z`, `a-z`, and `0-9`), hyphens (`-`), and periods (`.`).
+
+
+----
+
+
+
+
+The "Full Name", "Common Name" or SHA-1 hash of the signing identity used for debug export.
+
+
+----
+
+
+
+
+The "Full Name", "Common Name" or SHA-1 hash of the signing identity used for release export.
+
+
+----
+
+
+
+
+If `true`, existing "project name" and "project name.xcodeproj" in the export destination directory will be unconditionally deleted during export.
+
+
+----
+
+
+
+
+Application distribution target (debug export).
+
+
+----
+
+
+
+
+Application distribution target (release export).
+
+
+----
+
+
+
+
+If `true`, exports iOS project files without building an XCArchive or `.ipa` file. If `false`, exports iOS project files and builds an XCArchive and `.ipa` file at the same time. When combining Godot with Fastlane or other build pipelines, you may want to set this to `true`.
+
+
+----
+
+
+
+
+Interpolation method used to resize application icon.
+
+
+----
+
+
+
+
+
+	There is currently no description for this property. Please help us by [contributing one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html)!
+
+
+----
+
+
+
+
+Name of the provisioning profile. Sets XCode PROVISIONING_PROFILE_SPECIFIER for debug. [Used for manual provisioning](https://developer.apple.com/documentation/xcode/build-settings-reference#Provisioning-Profile).
+
+Can be overridden with the environment variable `GODOT_APPLE_PLATFORM_PROFILE_SPECIFIER_DEBUG`.
+
+
+----
+
+
+
+
+Name of the provisioning profile. Sets XCode PROVISIONING_PROFILE_SPECIFIER for release. [Used for manual provisioning](https://developer.apple.com/documentation/xcode/build-settings-reference#Provisioning-Profile).
+
+Can be overridden with the environment variable `GODOT_APPLE_PLATFORM_PROFILE_SPECIFIER_RELEASE`.
+
+
+----
+
+
+
+
+UUID of the provisioning profile. If left empty, Xcode will download or create a provisioning profile automatically. See [Edit, download, or delete provisioning profiles](https://developer.apple.com/help/account/manage-profiles/edit-download-or-delete-profiles).
+
+Can be overridden with the environment variable `GODOT_APPLE_PLATFORM_PROVISIONING_PROFILE_UUID_DEBUG`.
+
+
+----
+
+
+
+
+UUID of the provisioning profile. If left empty, Xcode will download or create a provisioning profile automatically. See [Edit, download, or delete provisioning profiles](https://developer.apple.com/help/account/manage-profiles/edit-download-or-delete-profiles).
+
+Can be overridden with the environment variable `GODOT_APPLE_PLATFORM_PROVISIONING_PROFILE_UUID_RELEASE`.
+
+
+----
+
+
+
+
+Application version visible to the user. Can only contain numeric characters (`0-9`) and periods (`.`). Falls back to [ProjectSettings.application/config/version](class_projectsettings.md) if left empty.
+
+**Note:** This value is used for the *Identity > Version* value in the generated Xcode project.
+
+
+----
+
+
+
+
+A four-character creator code that is specific to the bundle. Optional.
+
+
+----
+
+
+
+
+Machine-readable application version in the `major.minor.patch` format. Can only contain numeric characters (`0-9`) and periods (`.`). This must be incremented with every new release pushed to the App Store. Falls back to [ProjectSettings.application/config/version](class_projectsettings.md) if left empty.
+
+**Note:** This value is used for the *Identity > Build* value in the generated Xcode project.
+
+
+----
+
+
+
+
+If `true`, `arm64` binaries are included into exported project.
+
+
+----
+
+
+
+
+If `true`, networking features related to Wi-Fi access are enabled. See [Required Device Capabilities](https://developer.apple.com/support/required-device-capabilities/).
+
+
+----
+
+
+
+
+Additional data added to the `UIRequiredDeviceCapabilities` array of the `Info.plist` file.
+
+**Note:** The returned array is *copied* and any changes to it will not update the original property value. See [PackedStringArray](class_packedstringarray.md) for more details.
+
+
+----
+
+
+
+
+Requires the graphics performance and features of the A12 Bionic and later chips (devices supporting all Vulkan renderer features).
+
+Enabling this option limits supported devices to: iPhone XS, iPhone XR, iPad Mini (5th gen.), iPad Air (3rd gen.), iPad (8th gen) and newer.
+
+
+----
+
+
+
+
+Requires the graphics performance and features of the A17 Pro and later chips.
+
+Enabling this option limits supported devices to: iPhone 15 Pro and newer.
+
+
+----
+
+
+
+
+Path to the custom export template. If left empty, default template is used.
+
+
+----
+
+
+
+
+Path to the custom export template. If left empty, default template is used.
+
+
+----
+
+
+
+
+Additional data added to the root `<dict>` section of the [.entitlements](https://developer.apple.com/documentation/bundleresources/entitlements) file. The value should be an XML section with pairs of key-value elements, for example:
+
+
+```text
+<key>key_name</key>
+<string>value</string>
+```
+
+
+----
+
+
+
+
+If `true`, allows access to Game Center features. See [com.apple.developer.game-center](https://developer.apple.com/documentation/bundleresources/entitlements/com_apple_developer_game-center).
+
+
+----
+
+
+
+
+If `true`, hints that the app might perform better with a higher memory limit. See [com.apple.developer.kernel.increased-memory-limit](https://developer.apple.com/documentation/bundleresources/entitlements/com_apple_developer_kernel_increased-memory-limit).
+
+
+----
+
+
+
+
+Environment for Apple Push Notification service. See [aps-environment](https://developer.apple.com/documentation/bundleresources/entitlements/aps-environment).
+
+
+----
+
+
+
+
+Base application icon used to generate other icons. If left empty, it will fallback to [ProjectSettings.application/config/icon](class_projectsettings.md). See [App icons](https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons).
+
+
+----
+
+
+
+
+Base application icon used to generate other icons, dark version. See [App icons](https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons).
+
+
+----
+
+
+
+
+Base application icon used to generate other icons, tinted version. See [App icons](https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons).
+
+
+----
+
+
+
+
+If `true`, [CameraServer](class_cameraserver.md) module is added to the exported project.
+
+
+----
+
+
+
+
+The reasons your app use active keyboard API. See [Describing use of required reason API](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_use_of_required_reason_api).
+
+
+----
+
+
+
+
+A message displayed when requesting access to the device's camera (in English).
+
+
+----
+
+
+
+
+A message displayed when requesting access to the device's camera (localized).
+
+
+----
+
+
+
+
+Indicates whether your app collects advertising data.
+
+
+----
+
+
+
+
+The reasons your app collects advertising data. See [Describing data use in privacy manifests](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_data_use_in_privacy_manifests).
+
+
+----
+
+
+
+
+Indicates whether your app links advertising data to the user's identity.
+
+
+----
+
+
+
+
+Indicates whether your app uses advertising data for tracking.
+
+
+----
+
+
+
+
+Indicates whether your app collects audio data.
+
+
+----
+
+
+
+
+The reasons your app collects audio data. See [Describing data use in privacy manifests](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_data_use_in_privacy_manifests).
+
+
+----
+
+
+
+
+Indicates whether your app links audio data to the user's identity.
+
+
+----
+
+
+
+
+Indicates whether your app uses audio data for tracking.
+
+
+----
+
+
+
+
+Indicates whether your app collects browsing history.
+
+
+----
+
+
+
+
+The reasons your app collects browsing history. See [Describing data use in privacy manifests](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_data_use_in_privacy_manifests).
+
+
+----
+
+
+
+
+Indicates whether your app links browsing history to the user's identity.
+
+
+----
+
+
+
+
+Indicates whether your app uses browsing history for tracking.
+
+
+----
+
+
+
+
+Indicates whether your app collects coarse location data.
+
+
+----
+
+
+
+
+The reasons your app collects coarse location data. See [Describing data use in privacy manifests](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_data_use_in_privacy_manifests).
+
+
+----
+
+
+
+
+Indicates whether your app links coarse location data to the user's identity.
+
+
+----
+
+
+
+
+Indicates whether your app uses coarse location data for tracking.
+
+
+----
+
+
+
+
+Indicates whether your app collects contacts.
+
+
+----
+
+
+
+
+The reasons your app collects contacts. See [Describing data use in privacy manifests](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_data_use_in_privacy_manifests).
+
+
+----
+
+
+
+
+Indicates whether your app links contacts to the user's identity.
+
+
+----
+
+
+
+
+Indicates whether your app uses contacts for tracking.
+
+
+----
+
+
+
+
+Indicates whether your app collects crash data.
+
+
+----
+
+
+
+
+The reasons your app collects crash data. See [Describing data use in privacy manifests](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_data_use_in_privacy_manifests).
+
+
+----
+
+
+
+
+Indicates whether your app links crash data to the user's identity.
+
+
+----
+
+
+
+
+Indicates whether your app uses crash data for tracking.
+
+
+----
+
+
+
+
+Indicates whether your app collects credit information.
+
+
+----
+
+
+
+
+The reasons your app collects credit information. See [Describing data use in privacy manifests](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_data_use_in_privacy_manifests).
+
+
+----
+
+
+
+
+Indicates whether your app links credit information to the user's identity.
+
+
+----
+
+
+
+
+Indicates whether your app uses credit information for tracking.
+
+
+----
+
+
+
+
+Indicates whether your app collects customer support data.
+
+
+----
+
+
+
+
+The reasons your app collects customer support data. See [Describing data use in privacy manifests](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_data_use_in_privacy_manifests).
+
+
+----
+
+
+
+
+Indicates whether your app links customer support data to the user's identity.
+
+
+----
+
+
+
+
+Indicates whether your app uses customer support data for tracking.
+
+
+----
+
+
+
+
+Indicates whether your app collects device IDs.
+
+
+----
+
+
+
+
+The reasons your app collects device IDs. See [Describing data use in privacy manifests](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_data_use_in_privacy_manifests).
+
+
+----
+
+
+
+
+Indicates whether your app links device IDs to the user's identity.
+
+
+----
+
+
+
+
+Indicates whether your app uses device IDs for tracking.
+
+
+----
+
+
+
+
+Indicates whether your app collects email address.
+
+
+----
+
+
+
+
+The reasons your app collects email address. See [Describing data use in privacy manifests](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_data_use_in_privacy_manifests).
+
+
+----
+
+
+
+
+Indicates whether your app links email address to the user's identity.
+
+
+----
+
+
+
+
+Indicates whether your app uses email address for tracking.
+
+
+----
+
+
+
+
+Indicates whether your app collects emails or text messages.
+
+
+----
+
+
+
+
+The reasons your app collects emails or text messages. See [Describing data use in privacy manifests](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_data_use_in_privacy_manifests).
+
+
+----
+
+
+
+
+Indicates whether your app links emails or text messages to the user's identity.
+
+
+----
+
+
+
+
+Indicates whether your app uses emails or text messages for tracking.
+
+
+----
+
+
+
+
+Indicates whether your app collects environment scanning data.
+
+
+----
+
+
+
+
+The reasons your app collects environment scanning data. See [Describing data use in privacy manifests](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_data_use_in_privacy_manifests).
+
+
+----
+
+
+
+
+Indicates whether your app links environment scanning data to the user's identity.
+
+
+----
+
+
+
+
+Indicates whether your app uses environment scanning data for tracking.
+
+
+----
+
+
+
+
+Indicates whether your app collects fitness and exercise data.
+
+
+----
+
+
+
+
+The reasons your app collects fitness and exercise data. See [Describing data use in privacy manifests](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_data_use_in_privacy_manifests).
+
+
+----
+
+
+
+
+Indicates whether your app links fitness and exercise data to the user's identity.
+
+
+----
+
+
+
+
+Indicates whether your app uses fitness and exercise data for tracking.
+
+
+----
+
+
+
+
+Indicates whether your app collects gameplay content.
+
+
+----
+
+
+
+
+The reasons your app collects gameplay content. See [Describing data use in privacy manifests](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_data_use_in_privacy_manifests).
+
+
+----
+
+
+
+
+Indicates whether your app links gameplay content to the user's identity.
+
+
+----
+
+
+
+
+Indicates whether your app uses gameplay content for tracking.
+
+
+----
+
+
+
+
+Indicates whether your app collects user's hand structure and hand movements.
+
+
+----
+
+
+
+
+The reasons your app collects user's hand structure and hand movements. See [Describing data use in privacy manifests](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_data_use_in_privacy_manifests).
+
+
+----
+
+
+
+
+Indicates whether your app links user's hand structure and hand movements to the user's identity.
+
+
+----
+
+
+
+
+Indicates whether your app uses user's hand structure and hand movements for tracking.
+
+
+----
+
+
+
+
+Indicates whether your app collects user's head movement.
+
+
+----
+
+
+
+
+The reasons your app collects user's head movement. See [Describing data use in privacy manifests](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_data_use_in_privacy_manifests).
+
+
+----
+
+
+
+
+Indicates whether your app links user's head movement to the user's identity.
+
+
+----
+
+
+
+
+Indicates whether your app uses user's head movement for tracking.
+
+
+----
+
+
+
+
+Indicates whether your app collects health and medical data.
+
+
+----
+
+
+
+
+The reasons your app collects health and medical data. See [Describing data use in privacy manifests](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_data_use_in_privacy_manifests).
+
+
+----
+
+
+
+
+Indicates whether your app links health and medical data to the user's identity.
+
+
+----
+
+
+
+
+Indicates whether your app uses health and medical data for tracking.
+
+
+----
+
+
+
+
+Indicates whether your app collects user's name.
+
+
+----
+
+
+
+
+The reasons your app collects user's name. See [Describing data use in privacy manifests](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_data_use_in_privacy_manifests).
+
+
+----
+
+
+
+
+Indicates whether your app links user's name to the user's identity.
+
+
+----
+
+
+
+
+Indicates whether your app uses user's name for tracking.
+
+
+----
+
+
+
+
+Indicates whether your app collects any other contact information.
+
+
+----
+
+
+
+
+The reasons your app collects any other contact information. See [Describing data use in privacy manifests](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_data_use_in_privacy_manifests).
+
+
+----
+
+
+
+
+Indicates whether your app links any other contact information to the user's identity.
+
+
+----
+
+
+
+
+Indicates whether your app uses any other contact information for tracking.
+
+
+----
+
+
+
+
+Indicates whether your app collects any other data.
+
+
+----
+
+
+
+
+The reasons your app collects any other data. See [Describing data use in privacy manifests](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_data_use_in_privacy_manifests).
+
+
+----
+
+
+
+
+Indicates whether your app links any other data to the user's identity.
+
+
+----
+
+
+
+
+Indicates whether your app uses any other data for tracking.
+
+
+----
+
+
+
+
+Indicates whether your app collects any other diagnostic data.
+
+
+----
+
+
+
+
+The reasons your app collects any other diagnostic data. See [Describing data use in privacy manifests](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_data_use_in_privacy_manifests).
+
+
+----
+
+
+
+
+Indicates whether your app links any other diagnostic data to the user's identity.
+
+
+----
+
+
+
+
+Indicates whether your app uses any other diagnostic data for tracking.
+
+
+----
+
+
+
+
+Indicates whether your app collects any other financial information.
+
+
+----
+
+
+
+
+The reasons your app collects any other financial information. See [Describing data use in privacy manifests](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_data_use_in_privacy_manifests).
+
+
+----
+
+
+
+
+Indicates whether your app links any other financial information to the user's identity.
+
+
+----
+
+
+
+
+Indicates whether your app uses any other financial information for tracking.
+
+
+----
+
+
+
+
+Indicates whether your app collects any other usage data.
+
+
+----
+
+
+
+
+The reasons your app collects any other usage data. See [Describing data use in privacy manifests](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_data_use_in_privacy_manifests).
+
+
+----
+
+
+
+
+Indicates whether your app links any other usage data to the user's identity.
+
+
+----
+
+
+
+
+Indicates whether your app uses any other usage data for tracking.
+
+
+----
+
+
+
+
+Indicates whether your app collects any other user generated content.
+
+
+----
+
+
+
+
+The reasons your app collects any other user generated content. See [Describing data use in privacy manifests](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_data_use_in_privacy_manifests).
+
+
+----
+
+
+
+
+Indicates whether your app links any other user generated content to the user's identity.
+
+
+----
+
+
+
+
+Indicates whether your app uses any other user generated content for tracking.
+
+
+----
+
+
+
+
+Indicates whether your app collects payment information.
+
+
+----
+
+
+
+
+The reasons your app collects payment information. See [Describing data use in privacy manifests](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_data_use_in_privacy_manifests).
+
+
+----
+
+
+
+
+Indicates whether your app links payment information to the user's identity.
+
+
+----
+
+
+
+
+Indicates whether your app uses payment information for tracking.
+
+
+----
+
+
+
+
+Indicates whether your app collects performance data.
+
+
+----
+
+
+
+
+The reasons your app collects performance data. See [Describing data use in privacy manifests](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_data_use_in_privacy_manifests).
+
+
+----
+
+
+
+
+Indicates whether your app links performance data to the user's identity.
+
+
+----
+
+
+
+
+Indicates whether your app uses performance data for tracking.
+
+
+----
+
+
+
+
+Indicates whether your app collects phone number.
+
+
+----
+
+
+
+
+The reasons your app collects phone number. See [Describing data use in privacy manifests](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_data_use_in_privacy_manifests).
+
+
+----
+
+
+
+
+Indicates whether your app links phone number to the user's identity.
+
+
+----
+
+
+
+
+Indicates whether your app uses phone number for tracking.
+
+
+----
+
+
+
+
+Indicates whether your app collects photos or videos.
+
+
+----
+
+
+
+
+The reasons your app collects photos or videos. See [Describing data use in privacy manifests](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_data_use_in_privacy_manifests).
+
+
+----
+
+
+
+
+Indicates whether your app links photos or videos to the user's identity.
+
+
+----
+
+
+
+
+Indicates whether your app uses photos or videos for tracking.
+
+
+----
+
+
+
+
+Indicates whether your app collects physical address.
+
+
+----
+
+
+
+
+The reasons your app collects physical address. See [Describing data use in privacy manifests](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_data_use_in_privacy_manifests).
+
+
+----
+
+
+
+
+Indicates whether your app links physical address to the user's identity.
+
+
+----
+
+
+
+
+Indicates whether your app uses physical address for tracking.
+
+
+----
+
+
+
+
+Indicates whether your app collects precise location data.
+
+
+----
+
+
+
+
+The reasons your app collects precise location data. See [Describing data use in privacy manifests](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_data_use_in_privacy_manifests).
+
+
+----
+
+
+
+
+Indicates whether your app links precise location data to the user's identity.
+
+
+----
+
+
+
+
+Indicates whether your app uses precise location data for tracking.
+
+
+----
+
+
+
+
+Indicates whether your app collects product interaction data.
+
+
+----
+
+
+
+
+The reasons your app collects product interaction data. See [Describing data use in privacy manifests](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_data_use_in_privacy_manifests).
+
+
+----
+
+
+
+
+Indicates whether your app links product interaction data to the user's identity.
+
+
+----
+
+
+
+
+Indicates whether your app uses product interaction data for tracking.
+
+
+----
+
+
+
+
+Indicates whether your app collects purchase history.
+
+
+----
+
+
+
+
+The reasons your app collects purchase history. See [Describing data use in privacy manifests](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_data_use_in_privacy_manifests).
+
+
+----
+
+
+
+
+Indicates whether your app links purchase history to the user's identity.
+
+
+----
+
+
+
+
+Indicates whether your app uses purchase history for tracking.
+
+
+----
+
+
+
+
+Indicates whether your app collects search history.
+
+
+----
+
+
+
+
+The reasons your app collects search history. See [Describing data use in privacy manifests](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_data_use_in_privacy_manifests).
+
+
+----
+
+
+
+
+Indicates whether your app links search history to the user's identity.
+
+
+----
+
+
+
+
+Indicates whether your app uses search history for tracking.
+
+
+----
+
+
+
+
+Indicates whether your app collects sensitive user information.
+
+
+----
+
+
+
+
+The reasons your app collects sensitive user information. See [Describing data use in privacy manifests](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_data_use_in_privacy_manifests).
+
+
+----
+
+
+
+
+Indicates whether your app links sensitive user information to the user's identity.
+
+
+----
+
+
+
+
+Indicates whether your app uses sensitive user information for tracking.
+
+
+----
+
+
+
+
+Indicates whether your app collects user IDs.
+
+
+----
+
+
+
+
+The reasons your app collects user IDs. See [Describing data use in privacy manifests](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_data_use_in_privacy_manifests).
+
+
+----
+
+
+
+
+Indicates whether your app links user IDs to the user's identity.
+
+
+----
+
+
+
+
+Indicates whether your app uses user IDs for tracking.
+
+
+----
+
+
+
+
+The reasons your app use free disk space API. See [Describing use of required reason API](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_use_of_required_reason_api).
+
+
+----
+
+
+
+
+The reasons your app use file timestamp/metadata API. See [Describing use of required reason API](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_use_of_required_reason_api).
+
+
+----
+
+
+
+
+A message displayed when requesting access to the device's microphone (in English).
+
+
+----
+
+
+
+
+A message displayed when requesting access to the device's microphone (localized).
+
+
+----
+
+
+
+
+A message displayed when requesting access to the user's photo library (in English).
+
+
+----
+
+
+
+
+A message displayed when requesting access to the user's photo library (localized).
+
+
+----
+
+
+
+
+The reasons your app use system boot time / absolute time API. See [Describing use of required reason API](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_use_of_required_reason_api).
+
+
+----
+
+
+
+
+The list of internet domains your app connects to that engage in tracking. See [Privacy manifest files](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files).
+
+**Note:** The returned array is *copied* and any changes to it will not update the original property value. See [PackedStringArray](class_packedstringarray.md) for more details.
+
+
+----
+
+
+
+
+Indicates whether your app uses data for tracking. See [Privacy manifest files](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files).
+
+
+----
+
+
+
+
+The reasons your app use user defaults API. See [Describing use of required reason API](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_use_of_required_reason_api).
+
+
+----
+
+
+
+
+If `true`, shaders will be compiled and embedded in the application. This option is only supported when using the Forward+ and Mobile renderers.
+
+**Note:** When exporting as a dedicated server, the shader baker is always disabled since no rendering is performed.
+
+
+----
+
+
+
+
+If `true`, the app "Documents" folder can be accessed via "Files" app. See [LSSupportsOpeningDocumentsInPlace](https://developer.apple.com/documentation/bundleresources/information_property_list/lssupportsopeningdocumentsinplace).
+
+
+----
+
+
+
+
+If `true`, the app "Documents" folder can be accessed via iTunes file sharing. See [UIFileSharingEnabled](https://developer.apple.com/documentation/bundleresources/information_property_list/uifilesharingenabled).
+
+Related: [Editor Tools hub](../../Topic%20Hubs/Editor%20Tools.md) · [Library index](../../INDEX.md) · [EditorExportPlatform](class_editorexportplatform.md) · [RefCounted](class_refcounted.md) · [Object](class_object.md) · [String](class_string.md) · [bool](class_bool.md) · [int](class_int.md) · [PackedStringArray](class_packedstringarray.md) · [Dictionary](class_dictionary.md) · [ProjectSettings](class_projectsettings.md) · [CameraServer](class_cameraserver.md) · [Exporting for iOS](../tutorials/export/exporting_for_ios.md)

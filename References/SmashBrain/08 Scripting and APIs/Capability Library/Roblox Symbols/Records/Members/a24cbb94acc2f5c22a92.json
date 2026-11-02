@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/ChatInputBarConfiguration/properties/ChatInputBarConfiguration.TargetTextChannel",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ChatInputBarConfiguration.yaml",
+  "source_sha256": "4f2b71f80be5509add972889c2e454da810fa526d131bc5d9c4da1a6f616ede2",
+  "member_sha256": "7be69ebe077f62a339aefab15741ddddae8e2c3ce857ca5c785a54a98c0654bf",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ChatInputBarConfiguration.TargetTextChannel",
+      "summary": "A reference to the target `Class.TextChannel`.\n",
+      "description": "Determines which `Class.TextChannel` to use when the user sends a message\nwith the default chat input bar.\n",
+      "code_samples": [],
+      "type": "TextChannel",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "TextChatConfigurations"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

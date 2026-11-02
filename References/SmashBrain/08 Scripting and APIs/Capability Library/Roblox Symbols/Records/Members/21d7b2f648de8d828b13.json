@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/Humanoid/methods/Humanoid:GetAppliedDescription",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "31485e7398c26cecd9a19a0efa99674f2aab01e7d0ab6f76c409ea0ad0cab44e",
+  "source_ordinals": [
+    11
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Humanoid:GetAppliedDescription",
+      "summary": "Returns a copy of the humanoid's cached `Class.HumanoidDescription` which\ndescribes its current look.\n",
+      "description": "This method returns a copy of the humanoid's cached\n`Class.HumanoidDescription` which describes its current look. This can be\nused to quickly determine a character's look and to assign their look to\nother characters using the `Class.Humanoid:ApplyDescriptionAsync()`\nmethod.\n\n#### See Also\n\n- `Class.Players:GetHumanoidDescriptionFromUserIdAsync()` which returns a\n  `Class.HumanoidDescription` describing the avatar for the passed in\n  user.\n- `Class.Players:GetHumanoidDescriptionFromOutfitIdAsync()` which returns\n  a `Class.HumanoidDescription` whose parameters are initialized to match\n  that of the passed in server-side outfit asset.\n- `Class.Player:LoadCharacterWithHumanoidDescriptionAsync()` which spawns\n  a player with the look from the passed in `Class.HumanoidDescription`.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "HumanoidDescription",
+          "summary": "A copy of the `Class.HumanoidDescription` currently applied to the\nhumanoid.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

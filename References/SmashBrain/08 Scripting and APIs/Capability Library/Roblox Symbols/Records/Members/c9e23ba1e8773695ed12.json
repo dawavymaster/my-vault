@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/Fire/properties/Fire.Enabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Fire.yaml",
+  "source_sha256": "2ffcbaf0a161a1c6d6910bca290eb76c5876830a7edd850223d19472be0bb4c3",
+  "member_sha256": "bdcae7ab06063bf84305b8aec044b8fdca38778e7392cc3e2cfd01785d54cfed",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Fire.Enabled",
+      "summary": "Determines whether flame particles are emit.\n",
+      "description": "This property, much like `Class.ParticleEmitter.Enabled`, determines\nwhether flame particles are emitted. Any particles already emitted will\ncontinue to render until their lifetime expires.\n\nSince all fire particles are destroyed when the `Class.Fire` object's\n`Class.Instance.Parent|Parent` is set to `nil`, this property is useful in\nallowing existing particles the opportunity to expire before destroying\nthe `Class.Fire` object altogether (see the code example below).\n",
+      "code_samples": [
+        "Fire-Enabled"
+      ],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

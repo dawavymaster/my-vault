@@ -1,0 +1,5 @@
+local a = setmetatable({}, {__eq = function() return true end})
+local b = setmetatable({}, {__eq = function() return true end})
+print(a == b) --> true (metamethod fires)
+print(rawequal(a, b)) --> false (different objects)
+print(rawequal(a, a)) --> true (same object)

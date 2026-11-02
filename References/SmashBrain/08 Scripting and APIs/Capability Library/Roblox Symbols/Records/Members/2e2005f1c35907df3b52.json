@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/EditableMesh/methods/EditableMesh:AddColor",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/EditableMesh.yaml",
+  "source_sha256": "651ee351f71685090ff2cd1583c46a71bf7e7dc20bef423a7b9e349ff05b5576",
+  "member_sha256": "c2ef11fb8288dac1d664408f97f2a8f29b21f6ff51983e5e2ff3f63343363ee5",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "EditableMesh:AddColor",
+      "summary": "Adds a new color to the geometry and returns a color ID.\n",
+      "description": "Adds a new vertex color attribute to the mesh and returns a color ID.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "color",
+          "type": "Color3",
+          "default": null,
+          "summary": "The new color.\n"
+        },
+        {
+          "name": "alpha",
+          "type": "float",
+          "default": null,
+          "summary": "The color alpha (transparency). `0` is fully transparent, and `1` is\nfully opaque.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "int64",
+          "summary": "Color ID of the new color.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

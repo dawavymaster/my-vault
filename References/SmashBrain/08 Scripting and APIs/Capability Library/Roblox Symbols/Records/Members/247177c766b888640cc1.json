@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/JointInstance/properties/JointInstance.Enabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/JointInstance.yaml",
+  "source_sha256": "7d47c6bab25bc8f5a517c2e3a29f0c176f5bf397c73218a86a66d806af28380c",
+  "member_sha256": "a8c007c23abb47e46b3a85358a008715708328559d2a8aa9bd1493f9752993bd",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "JointInstance.Enabled",
+      "summary": "Sets whether the joint is active or not.\n",
+      "description": "This property sets whether the joint is active or not.\n\nWhen this property is set to `true` and the joint's\n`Class.JointInstance.Part0|Part0` and `Class.JointInstance.Part1|Part1`\nproperties are set, the joint will ensure that its two parts will be\nconnected and behave according to joint type.\n\nSee also `Class.JointInstance.Active|Active` which determines if the joint\nis currently active in the world.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

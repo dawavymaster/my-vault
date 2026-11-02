@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/Plugin/methods/Plugin:GetSetting",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Plugin.yaml",
+  "source_sha256": "89a91bfee8b616b48648789c5cf32f4902d227d674ae37d1a1a1b1c20cc8d876",
+  "member_sha256": "588af27eb10dd8db78aad36d76b59c4786e155a5ff6485bff5a2bf825019307a",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Plugin:GetSetting",
+      "summary": "Retrieves a previously stored value with the given key, or `nil` if the\ngiven key doesn't exist.\n",
+      "description": "Retrieves a previously stored value with the given key, or `nil` if the\ngiven key doesn't exist.\n\nBecause multiple instances of the same plugin can run simultaneously (for\nexample, if multiple Studio windows are open), you shouldn't depend on\nthis value staying the same over time. The other plugin instances can\nupdate the setting at any time.\n\nThis call can silently fail and return `nil` if multiple instances of the\nsame plugin are actively reading and writing data. If your plugin expects\nto write to settings frequently, you should double-check the returned\nvalue from this call after a short while to distinguish between a setting\nbeing temporarily unavailable and a setting not existing.\n",
+      "code_samples": [
+        "Plugin-GetSetting1"
+      ],
+      "parameters": [
+        {
+          "name": "key",
+          "type": "string",
+          "default": null,
+          "summary": "The string key that was previously passed to\n`Class.Plugin:SetSetting()|SetSetting()`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Variant",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/AvatarCreationService/events/AvatarCreationService.AvatarOutfitModerationCompleted",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AvatarCreationService.yaml",
+  "source_sha256": "8be8fc6c7812191145926b99f1b1db6f7a87ba558ee23fdfd3079287156ce863",
+  "member_sha256": "dfd6e7e69653496625fca0b82af3c0b32917a262f3d4707dcfecc89ae473e6db",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "AvatarCreationService.AvatarOutfitModerationCompleted",
+      "summary": "Fires on the client when moderation completes for an in-experience-created\noutfit.\n",
+      "description": "Fires on the client when an in-experience-created outfit's moderation\nstatus changes from `Enum.ModerationStatus.NotReviewed|NotReviewed` to\nanother status. Use this event for any in-experience-created outfit type.\nCurrent outfit creation flows include\n`Class.AvatarCreationService:PromptCreateAvatarAsync()|PromptCreateAvatarAsync()`.\nFuture in-experience outfit types will use this event as well\n(`Class.AvatarCreationService.AvatarModerationCompleted|AvatarModerationCompleted`\nis deprecated).\n\nUse `outfitType` to determine the kind of outfit that completed\nmoderation. This event is informational: an outfit cannot be used until\nits moderation status permits it.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "outfitId",
+          "type": "int64",
+          "default": null,
+          "summary": "The outfit ID of the outfit that has completed moderation.\n"
+        },
+        {
+          "name": "moderationStatus",
+          "type": "ModerationStatus",
+          "default": null,
+          "summary": "The final `Enum.ModerationStatus` result after moderation completion.\n"
+        },
+        {
+          "name": "outfitType",
+          "type": "OutfitType",
+          "default": null,
+          "summary": "The `Enum.OutfitType` of the moderated outfit.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

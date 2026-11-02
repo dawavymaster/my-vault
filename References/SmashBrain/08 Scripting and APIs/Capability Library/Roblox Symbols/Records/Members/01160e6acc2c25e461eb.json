@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Players/properties/Players.RespawnTime",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Players.yaml",
+  "source_sha256": "c7a3719b9687885cd322b592f941378d666b7dac7e6ffa475567b60820526362",
+  "member_sha256": "0f46323452867a0c423388895d4ad8f41af295714473a6885ac86c84e1c1a52c",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Players.RespawnTime",
+      "summary": "Controls the amount of time taken for a players character to respawn.\n",
+      "description": "This property controls the time, in seconds, it takes for a player to\nrespawn when `Class.Players.CharacterAutoLoads` is true. It defaults to\n5.0 seconds.\n\nThis is useful when you want to change how long it takes to respawn based\non the type of your experience but don't want to handle spawning players\nindividually.\n\nAlthough this property can be set from within a `Class.Script`, you can\nmore easily set it directly on the `Class.Players` object in Studio's\n[Explorer](../../../studio/explorer.md) window.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

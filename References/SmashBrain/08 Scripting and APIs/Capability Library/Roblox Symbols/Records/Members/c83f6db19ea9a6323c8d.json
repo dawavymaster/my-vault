@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/ScriptContext/methods/ScriptContext:EnableCoverage",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ScriptContext.yaml",
+  "source_sha256": "782d4dfaaf89b7ae2eba67e4d020456fe0f26a96701ae6edb8c8614ad6ecb9a9",
+  "member_sha256": "81817e0e71726c5e3982a3a729813a15fa3c13dbc402b229b2097918e016eeff",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ScriptContext:EnableCoverage",
+      "summary": "Marks an instance and its descendant scripts for code-coverage tracking.\nRequires `PluginOrOpenCloud` security.\n",
+      "description": "Requires `PluginOrOpenCloud` security; not callable from game scripts.\nRegisters `instance` as a coverage root so the engine records per-line and\nper-function execution coverage for `instance` and every script descended\nfrom it. Retrieve the recorded data with\n`Class.ScriptContext:GetCoverageStats()`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "instance",
+          "type": "Instance",
+          "default": null,
+          "summary": "The instance to track; coverage is recorded for this instance and\nevery script descended from it.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "PluginOrOpenCloud"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

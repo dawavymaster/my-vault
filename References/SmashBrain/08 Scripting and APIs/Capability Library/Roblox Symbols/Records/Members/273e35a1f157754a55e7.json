@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ImageLabel/properties/ImageLabel.ScaleType",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ImageLabel.yaml",
+  "source_sha256": "c6d304503c990788624a92f8a2f389e2133a1b573748bbb8fa4a894aa43f33c5",
+  "member_sha256": "8ea42e93f3eb3922b6dbbb4b6eadefb537b168a31fed6f129164a1cf5357cc1a",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ImageLabel.ScaleType",
+      "summary": "Determines how an image will scale if displayed in a UI element whose size\ndiffers from the source image.\n",
+      "description": "This property determines in what way an `Class.ImageLabel.Image` is\nrendered when the UI element's absolute size differs from the source\nimage's size.\n\nBy default, this property is `Enum.ScaleType.Stretch` which will simply\nstretch/compact the image dimensions so it fits the UI element's space\nexactly. Since transparent pixels are set to black when uploading to\nRoblox, transparent images should apply alpha blending to avoid a blackish\noutline around scaled images.\n\nFor `Enum.ScaleType.Slice`, the `Class.ImageLabel.SliceCenter|SliceCenter`\nproperty will be revealed in the\n[Properties](../../../studio/properties.md) window. This is for nine-slice\nUI: when scaling up, the corners will remain the source image size. The\nedges of the image will stretch to the width/height of the image. Finally,\nthe center of the image will stretch to fill the center area of the image.\n\nFinally, for `Enum.ScaleType.Tile`, the\n`Class.ImageLabel.TileSize|TileSize` property will be revealed in the\n[Properties](../../../studio/properties.md) window. This is for tiled\nimages, where the size of each image tile is determined by the\n`Class.ImageLabel.TileSize|TileSize` property.\n",
+      "code_samples": [],
+      "type": "ScaleType",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Image",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiLabel"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

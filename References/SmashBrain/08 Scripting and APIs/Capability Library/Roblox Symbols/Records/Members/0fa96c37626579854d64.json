@@ -1,0 +1,49 @@
+{
+  "symbol_id": "datatypes/Font/constructors/Font.fromName",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/Font.yaml",
+  "source_sha256": "09fbf18483ff641fc11c32bf56d9b8cd19103aa30fa4e0e423ad81da911d3509",
+  "member_sha256": "b74b3dea96803281b28be2badc3db958c7c4a4394f35c26af7ae2f816e4b2e5c",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "constructors",
+  "source_members": [
+    {
+      "name": "Font.fromName",
+      "summary": "Creates a `Datatype.Font` from a name like `FredokaOne`.\n",
+      "description": "This is a convenience method for creating fonts from the content folder.\nThe name you pass in will be converted into an asset ID like\n`rbxasset://fonts/families/BuilderSans.json`.\n\nThe name can only contain alphabetical characters, digits, `_`\n(underscore), and `-` (hyphen). It can't contain any spaces.\n",
+      "parameters": [
+        {
+          "name": "name",
+          "type": "string",
+          "default": null,
+          "summary": "The name of the font.\n"
+        },
+        {
+          "name": "weight",
+          "type": "FontWeight",
+          "default": "Enum.FontWeight.Regular",
+          "summary": "How thick the text is.\n"
+        },
+        {
+          "name": "style",
+          "type": "FontStyle",
+          "default": "Enum.FontStyle.Normal",
+          "summary": "Whether the text is normal or italic.\n"
+        }
+      ],
+      "code_samples": [
+        "datatype-Font-fromName"
+      ],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

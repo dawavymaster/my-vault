@@ -1,0 +1,55 @@
+{
+  "symbol_id": "classes/Path2D/methods/Path2D:UpdateControlPoint",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Path2D.yaml",
+  "source_sha256": "b0394274e6fb7bae16d29896d4ce5d75e7a44bd101f62aa5263e0a74a1764e49",
+  "member_sha256": "a7d00d1443e8bf0868282154f87972aa6c845bf4c565431eb5acbe9859f34266",
+  "source_ordinals": [
+    12
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Path2D:UpdateControlPoint",
+      "summary": "Updates a control point at the given index.\n",
+      "description": "Updates the control point at the given index. Throws a warning if the\nindex is out of range.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "index",
+          "type": "int",
+          "default": null,
+          "summary": "The control point index to update.\n"
+        },
+        {
+          "name": "point",
+          "type": "Path2DControlPoint",
+          "default": null,
+          "summary": "The new `Datatype.Path2DControlPoint` value to store at the index.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

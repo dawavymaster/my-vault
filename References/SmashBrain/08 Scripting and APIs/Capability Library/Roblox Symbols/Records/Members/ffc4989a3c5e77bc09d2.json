@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ScrollingFrame/properties/ScrollingFrame.TopImageContent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ScrollingFrame.yaml",
+  "source_sha256": "e08dcfb8d9de984ff41e7dca14e4972958cc9a3d48c04b3c3c8b75774b674e1a",
+  "member_sha256": "3426da5580c18ad3865066b63780777047edc27091fac14aa9f4a671968605ab",
+  "source_ordinals": [
+    17
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ScrollingFrame.TopImageContent",
+      "summary": "The `Datatype.Content`-typed equivalent of\n`Class.ScrollingFrame.TopImage|TopImage`.\n",
+      "description": "Image which displays on the top of a vertical scroll bar, or the left of a\nhorizontal scroll bar (rotated 90&deg; counterclockwise for a horizontal\nscroll bar). Only supports asset URIs as textures. Defaults to the\nbuilt-in scroll bar top cap texture\n(`rbxasset://textures/ui/Scroll/scroll-top.png`).\n\n<img src=\"/assets/ui/ui-objects/ScrollingFrame-Scroll-Bar-Elements.png\" width=\"600\" alt=\"Diagram showing the three image asset elements which construct a scrolling frame's scroll bar.\" />\n",
+      "code_samples": [],
+      "type": "Content",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Scrolling",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

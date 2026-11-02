@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/ConfigService/methods/ConfigService:SetTestingValue",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ConfigService.yaml",
+  "source_sha256": "05f261a1f003ddbeb3fe56c5a989c8bc124cd60e160a3278e77ae52fa9959f31",
+  "member_sha256": "1018b1eb50b83221b38112a2b7063cbfde94ee999d1470808d4ab6dc79b5cc86",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ConfigService:SetTestingValue",
+      "summary": "Sets a testing override for the given key.\n",
+      "description": "Sets a testing override for the specified configuration key in the current\nserver instance. When a testing value is set, calls to\n`Class.ConfigSnapshot:GetValue()` for that key will return the testing\nvalue instead of the actual configured value.\n\nTesting values can be cleared by calling the\n`Class.ConfigService:ClearTestingValue()|ClearTestingValue()` function.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "key",
+          "type": "string",
+          "default": null,
+          "summary": "Key of the configuration to override with a testing value.\n"
+        },
+        {
+          "name": "value",
+          "type": "Variant",
+          "default": null,
+          "summary": "Value to set as the testing override.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/Sound/events/Sound.Ended",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Sound.yaml",
+  "source_sha256": "fe7c51430f13386bb6cdeffddfcc4f910748f5f90e22cf7a1c75f8ab96698112",
+  "member_sha256": "5901c5282bab0cd25fd01ee8d41e66ec9bc1930730352125e0af1ebde7d045a8",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Sound.Ended",
+      "summary": "Fires when the `Class.Sound` has completed playback and stopped.\n",
+      "description": "Fires when the `Class.Sound` has completed playback and stopped. This\nevent is often used to destroy a sound when it has completed playback:\n\n```\nsound:Play()\nsound.Ended:Wait()\nsound:Destroy()\n```\n\nNote that this event will **not** fire for sounds with\n`Class.Sound.Looped|Looped` set to `true`, as they continue playing upon\nreaching their end. This event will also **not** fire when the sound is\nstopped before playback has completed; for this use the\n`Class.Sound.Stopped|Stopped` event.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "soundId",
+          "type": "string",
+          "default": null,
+          "summary": "The `Class.Sound.SoundId|SoundId` of the `Class.Sound` that has ended.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "LegacySound"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

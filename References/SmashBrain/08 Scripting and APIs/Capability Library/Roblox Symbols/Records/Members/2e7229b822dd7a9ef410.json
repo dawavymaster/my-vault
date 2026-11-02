@@ -1,0 +1,40 @@
+{
+  "symbol_id": "classes/BindableEvent/events/BindableEvent.Event",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BindableEvent.yaml",
+  "source_sha256": "ea18f3980218f8c85432c69268b07306195be8b55e6116211519319cee6f470d",
+  "member_sha256": "8a8e1f2a4ff9c632b533f50f26c91d999ad4c18c6a55d5d43d2d54c8ac3e3efe",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "BindableEvent.Event",
+      "summary": "Fires when any script calls the `Class.BindableEvent:Fire()|Fire()` method\non the same `Class.BindableEvent` instance.\n",
+      "description": "Fires when any script calls the `Class.BindableEvent:Fire()|Fire()` method\non the same `Class.BindableEvent` instance, using the same arguments as\nparameters.\n\nSee [Bindable events and callbacks](../../../scripting/events/bindable.md)\nfor code samples and further details on `Class.BindableEvent.Event|Event`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "arguments",
+          "type": "Tuple",
+          "default": null,
+          "summary": "The parameters sent through `Class.BindableEvent:Fire()|Fire()`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

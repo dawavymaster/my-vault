@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/TriangleMeshPart/properties/TriangleMeshPart.CollisionPrecision",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TriangleMeshPart.yaml",
+  "source_sha256": "ba418eb13e367621557b53df5ba89886e402a975a54443c3f8b29db740095333",
+  "member_sha256": "c292a5f24c4bcec1a7b39e1b13f0a8d29ea6e0f8c972add7150fe4e4cf36f6ac",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TriangleMeshPart.CollisionPrecision",
+      "summary": "Quantifies how precise or performant a `Enum.CollisionFidelity.Tunable`\ncollision geometry is, from `0` to `1`.\n",
+      "description": "This property describes the precision-to-performance tradeoff of the\npart's collision geometry when `Class.TriangleMeshPart.CollisionFidelity`\nis set to `Enum.CollisionFidelity.Tunable`. A value of `0` favors maximum\nperformance with the simplest collision mesh, while a value of `1` favors\nmaximum precision with a collision mesh that closely matches the visual\nmesh.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "PluginSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Collision",
+      "serialization": {
+        "can_load": true,
+        "can_save": false
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "BasePart"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

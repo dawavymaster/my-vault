@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/DataModel/callbacks/DataModel.OnClose",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DataModel.yaml",
+  "source_sha256": "6ccd3a610059f42a9384fddbb5fb2daa45fc687c813f83d168b5e0343d5503a5",
+  "member_sha256": "c93ec9e67cacd3425c9440ae0ec06f3a794efb7a567e81c340be65bdf6bc0339",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "callbacks",
+  "source_members": [
+    {
+      "name": "DataModel.OnClose",
+      "summary": "Invoked before the game is shut down. When this callback returns, or the\ntimeout period is hit, the game finishes shutting down.\n",
+      "description": "Invoked before the game is shut down. When this callback returns, or the\ntimeout period is hit, the game finishes shutting down.\n",
+      "code_samples": [
+        "DataModel-OnClose1"
+      ],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This function is deprecated. It is recommended to use\n`Class.DataModel:BindToClose()` instead.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [],
+      "writeCapabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "ServiceProvider"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,139 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Tool.yaml",
+    "class": "Tool",
+    "utc": "2026-10-26T14:21:32.521488+00:00",
+    "members": [
+      {
+        "name": "Tool.Grip",
+        "summary": "Stores the tool's \"grip\" properties as one `Datatype.CFrame`.\n",
+        "description": "The `Grip` property stores the tool's \"grip\" properties as a single\n`Datatype.CFrame`. These properties position how the player holds the tool\nand include `Class.Tool.GripUp|GripUp`, `Class.Tool.GripRight|GripRight`,\n`Class.Tool.GripForward|GripForward`, and `Class.Tool.GripPos|GripPos`.\n",
+        "code_samples": [
+          "grip-stick"
+        ],
+        "type": "CFrame",
+        "tags": [],
+        "deprecation_message": "",
+        "security": {
+          "read": "None",
+          "write": "None"
+        },
+        "thread_safety": "ReadSafe",
+        "category": "Transform",
+        "serialization": {
+          "can_load": true,
+          "can_save": true
+        },
+        "capabilities": [
+          "Input"
+        ],
+        "simulationAccess": true
+      },
+      {
+        "name": "Tool.RequiresHandle",
+        "summary": "Determines whether a `Class.Tool` functions without a handle.\n",
+        "description": "This property determines whether a `Class.Tool` functions without a\nhandle.\n\nA tool has a handle when it contains a child part named **Handle**. Tools\nwith handles typically require the player equipping them to hold an object\nto use them, for instance weapons. Tools without handles typically don't\nrequire the player equipping them to hold anything to use them, for\ninstance \"fly\" or \"summon\" tools.\n\nWhen set to `true`, the tool will function only with a handle. When set to\n`false`, the tool will function even without a handle.\n",
+        "code_samples": [],
+        "type": "boolean",
+        "tags": [],
+        "deprecation_message": "",
+        "security": {
+          "read": "None",
+          "write": "None"
+        },
+        "thread_safety": "ReadSafe",
+        "category": "Behavior",
+        "serialization": {
+          "can_load": true,
+          "can_save": true
+        },
+        "capabilities": [
+          "Input"
+        ]
+      }
+    ],
+    "mode": "Primary source fetched and parsed; not executed"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Attachment.yaml",
+    "class": "Attachment",
+    "utc": "2026-10-26T14:21:32.533448+00:00",
+    "members": [
+      {
+        "name": "Attachment.CFrame",
+        "summary": "`Datatype.CFrame` offset of the attachment.\n",
+        "description": "The `Datatype.CFrame` offset of the attachment. Changes to this property\nwill reflect onto the `Class.Attachment.Position|Position` and\n`Class.Attachment.Rotation|Rotation` properties of this object. Similarly,\na change to either of those properties will reflect onto this property.\n",
+        "code_samples": [],
+        "type": "CFrame",
+        "tags": [],
+        "deprecation_message": "",
+        "security": {
+          "read": "None",
+          "write": "None"
+        },
+        "thread_safety": "ReadSafe",
+        "category": "Transform",
+        "serialization": {
+          "can_load": true,
+          "can_save": true
+        },
+        "capabilities": [
+          "Basic"
+        ],
+        "simulationAccess": true
+      },
+      {
+        "name": "Attachment.WorldCFrame",
+        "summary": "The exact `Datatype.CFrame` of the attachment in world space coordinates.\n",
+        "description": "The exact `Datatype.CFrame` of the attachment in world space coordinates,\nindependent of its parent. The value of this property is equivalent to\nmultiplying the `Datatype.CFrame` of the attachment's parent by its own\n`Datatype.CFrame`.\n",
+        "code_samples": [],
+        "type": "CFrame",
+        "tags": [
+          "NotReplicated"
+        ],
+        "deprecation_message": "",
+        "security": {
+          "read": "None",
+          "write": "None"
+        },
+        "thread_safety": "ReadSafe",
+        "category": "Derived World Data",
+        "serialization": {
+          "can_load": true,
+          "can_save": false
+        },
+        "capabilities": [
+          "Basic"
+        ],
+        "simulationAccess": true
+      },
+      {
+        "name": "Attachment.WorldPosition",
+        "summary": "Position of the attachment relative to the world rather than its own\nparent.\n",
+        "description": "Position of the attachment relative to the world rather than its own\nparent. This is the world-space equivalent of\n`Class.Attachment.Position|Position`, computed by transforming the local\noffset through the parent's `Datatype.CFrame`. Setting this property\nconverts the supplied position into the parent's local space and updates\n`Position` accordingly.\n",
+        "code_samples": [],
+        "type": "Vector3",
+        "tags": [
+          "Hidden",
+          "NotReplicated"
+        ],
+        "deprecation_message": "",
+        "security": {
+          "read": "None",
+          "write": "None"
+        },
+        "thread_safety": "ReadSafe",
+        "category": "Derived World Data",
+        "serialization": {
+          "can_load": false,
+          "can_save": false
+        },
+        "capabilities": [
+          "Basic"
+        ],
+        "simulationAccess": true
+      }
+    ],
+    "mode": "Primary source fetched and parsed; not executed"
+  }
+]

@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/BasePart/properties/BasePart.AssemblyCenterOfMass",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BasePart.yaml",
+  "source_sha256": "f5d0f480c5d10d86fd1a197ce1594cc54e5f6308679975e1a28235704c4f4e1e",
+  "member_sha256": "2ddf1501a48c236afb12855e0c724d7130e22014b7aad1e9cc6997f8460414d4",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BasePart.AssemblyCenterOfMass",
+      "summary": "The center of mass of the part's assembly in world space.\n",
+      "description": "A position calculated via the `Class.BasePart.Mass|Mass` and\n`Class.BasePart.Position|Position` of all the parts in the assembly.\n\nIf the assembly has an anchored part, that part's center of mass will be\nthe assembly's center of mass, and the assembly will have infinite mass.\n\nKnowing the center of mass can help the assembly maintain stability. A\nforce applied to the center of mass will not cause angular acceleration,\nonly linear. An assembly with a low center of mass will have a better time\nstaying upright under the effect of gravity.\n",
+      "code_samples": [],
+      "type": "Vector3",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Assembly",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

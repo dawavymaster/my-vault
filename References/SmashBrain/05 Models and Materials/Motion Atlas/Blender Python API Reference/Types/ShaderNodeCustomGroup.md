@@ -1,0 +1,74 @@
+---
+title: "bpy.types.ShaderNodeCustomGroup"
+tags: [blender-api, official-reference, imported-unreviewed]
+source_version: "4.4.3"
+source_commit: "802179c51ccc68b776e7a2fad23503b961577013"
+source_url: "https://docs.blender.org/api/4.4/bpy.types.ShaderNodeCustomGroup.html"
+evidence: "installed-rna-metadata-extracted-unreviewed"
+license: "GPL-3.0-or-later"
+tested_implementation: false
+---
+
+# bpy.types.ShaderNodeCustomGroup
+
+[Archive index](../INDEX.md) · [Subject route](../Subjects/Shader%20Nodes.md) · [License and attribution](../LICENSE-AND-PROVENANCE.md)
+
+**Version:** Blender 4.4.3, build `802179c51ccc`. **Status:** imported, unreviewed API metadata; no behavior or example execution certification. This is an RNA extraction, not a copy of the published HTML page.
+
+**Official class route:** [ShaderNodeCustomGroup](https://docs.blender.org/api/4.4/bpy.types.ShaderNodeCustomGroup.html). The published 4.4 site was inaccessible during acquisition; this link is a reference route, not a claimed page read.
+
+## Type identity
+
+- RNA identifier: `ShaderNodeCustomGroup`
+- Python name exposed in `bpy.types`: `ShaderNodeCustomGroup`
+- RNA display name: Shader Custom Group
+
+Custom Shader Group Node for Python nodes
+
+## Structural relationships
+
+RNA base: [ShaderNode](https://docs.blender.org/api/4.4/bpy.types.ShaderNode.html) (not archived as a standalone type).
+
+No exact literal `RNA_def_struct` declaration was located by the source mapper. The type is verified in the installed RNA snapshot; generated registrations and other source locations are not guessed. [Pinned complete upstream source tree](https://github.com/blender/blender/tree/802179c51ccc68b776e7a2fad23503b961577013).
+
+## Properties defined at this RNA level
+
+Selection compares member identifiers with the immediate RNA base. Same-name inherited overrides are not expanded by this extractor.
+
+### property node_tree
+
+_No description is exposed for this field in this RNA snapshot._
+
+- `type`: `"POINTER"`
+- `subtype`: `"NONE"`
+- `unit`: `"NONE"`
+- `is_readonly`: `false`
+- `is_required`: `false`
+- `is_never_none`: `false`
+- `is_output`: `false`
+- `is_enum_flag`: `false`
+- `is_animatable`: `false`
+- Referenced RNA type: [NodeTree](NodeTree.md)
+
+## Functions defined at this RNA level
+
+No additional functions are defined at this RNA level. See inherited members below.
+
+## Inherited member routes
+
+
+Inherited properties:
+
+- [Node](Node.md): `bl_description`, `bl_height_default`, `bl_height_max`, `bl_height_min`, `bl_icon`, `bl_idname`, `bl_label`, `bl_static_type`, `bl_width_default`, `bl_width_max`, `bl_width_min`, `color`, `color_tag`, `dimensions`, `height`, `hide`, `inputs`, `internal_links`, `label`, `location`, `location_absolute`, `mute`, `name`, `outputs`, `parent`, `select`, `show_options`, `show_preview`, `show_texture`, `type`, `use_custom_color`, `warning_propagation`, `width`.
+
+Inherited functions:
+
+- [Node](Node.md): `copy`, `debug_zone_body_lazy_function_graph`, `debug_zone_lazy_function_graph`, `draw_buttons`, `draw_buttons_ext`, `draw_label`, `free`, `init`, `insert_link`, `is_registered_node_type`, `poll`, `poll_instance`, `socket_value_update`, `update`.
+
+## Evidence and use limits
+
+Attribution: Blender Authors and the source contributors named in the preserved upstream files. This rearranged metadata reference is offered under GPL-3.0-or-later; original source files retain their individual license notices. See [license and provenance](../LICENSE-AND-PROVENANCE.md).
+
+Descriptions, flags, ranges and static enums are extracted documentation, not proof of runtime success. Dynamic enum items, context-sensitive behavior, Python-defined convenience methods, operator polling, evaluated-data lifetime and third-party add-ons are not fully represented. Use [reading and validation guidance](../READING-AND-VALIDATION.md) before authoring automation.
+
+The raw record for this identifier is retained in [the complete RNA snapshot](../Records/rna-snapshot.json); source/output hashes and exclusions are in [the manifest](../Records/manifest.json).

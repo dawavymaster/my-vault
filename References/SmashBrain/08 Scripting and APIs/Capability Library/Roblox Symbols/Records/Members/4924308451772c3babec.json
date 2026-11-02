@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/UITableLayout/properties/UITableLayout.FillEmptySpaceRows",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UITableLayout.yaml",
+  "source_sha256": "52a023ee16ca818ca55bdc01bceb3bd91a6d56f29be7a46091e2aa206beb6681",
+  "member_sha256": "95417f883579d6ad3471065570a5b99fb0bd3f3000dbdc2ea03a45df79d50ae0",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UITableLayout.FillEmptySpaceRows",
+      "summary": "Determines whether cells are sized such that they occupy the vertical\nspace of the parent UI element.\n",
+      "description": "FillEmptySpaceRows determines whether cells' Y size are set such that the\nentire vertical space of the parent UI element is used. Enabling this is\nuseful for making sure your table takes up a more easily predictable\namount of vertical space (the Y-axis size of the parent UI element). It is\nstill possible that a `Class.UISizeConstraint` applied to cells will cause\nunderflow/overflow.\n\nWhen enabling this property, the row heights will be approximately equal\nto the parent's `Class.GuiBase2d.AbsoluteSize`.Y component divided by the\nnumber of rows (not accounting for padding or other factors).\n",
+      "code_samples": [
+        "Build-UI-Table"
+      ],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "UIGridStyleLayout"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

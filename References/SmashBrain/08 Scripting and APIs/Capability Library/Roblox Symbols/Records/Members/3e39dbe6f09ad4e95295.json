@@ -1,0 +1,56 @@
+{
+  "symbol_id": "classes/Players/methods/Players:CreateHumanoidModelFromUserIdAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Players.yaml",
+  "source_sha256": "c7a3719b9687885cd322b592f941378d666b7dac7e6ffa475567b60820526362",
+  "member_sha256": "f5d542c0c6d4cb9ec3f0a8e4aeaf33ac7e2486c04e0629e66d478d0a4c3a1e38",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Players:CreateHumanoidModelFromUserIdAsync",
+      "summary": "Returns a character Model set-up with everything equipped to match the\navatar of the user specified by the passed in userId.\n",
+      "description": "Returns a character Model set-up with everything equipped to match the\navatar of the user specified by the passed in userId. This includes\nwhether that character is currently R6 or R15.\n",
+      "code_samples": [
+        "create-humanoid-model-from-userid"
+      ],
+      "parameters": [
+        {
+          "name": "userId",
+          "type": "User",
+          "default": null,
+          "summary": "The userId for a Roblox user. (The UserId is the number in the profile\nof the user e.g www.roblox.com/users/1/profile).\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Model",
+          "summary": "A Humanoid character Model.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/EditableMesh/methods/EditableMesh:AddVertex",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/EditableMesh.yaml",
+  "source_sha256": "651ee351f71685090ff2cd1583c46a71bf7e7dc20bef423a7b9e349ff05b5576",
+  "member_sha256": "48a9e91931f40975f7d5881bdf04074acac8e79c99b6eaebf103226be9dcacd6",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "EditableMesh:AddVertex",
+      "summary": "Adds a new vertex to the geometry and returns a vertex ID.\n",
+      "description": "Adds a new vertex to the mesh and returns a vertex ID. The position is\nspecified in the mesh's local object space. An error is thrown if the mesh\nalready contains 60,000 vertices.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "p",
+          "type": "Vector3",
+          "default": null,
+          "summary": "Position in the mesh's local object space.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "int64",
+          "summary": "Vertex ID of the new vertex.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

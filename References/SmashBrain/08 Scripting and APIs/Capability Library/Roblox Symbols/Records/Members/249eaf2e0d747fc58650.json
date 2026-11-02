@@ -1,0 +1,62 @@
+{
+  "symbol_id": "classes/VideoDisplay/events/VideoDisplay.WiringChanged",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VideoDisplay.yaml",
+  "source_sha256": "235aa61ab0595c445a8f0066abdcfaab9b51c975cf64bde2f23443bdc5b74ca0",
+  "member_sha256": "3b9d0a4a60adb894f58c1f4fb5447af960e577748b1ac54165996cb9a9bf90b1",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "VideoDisplay.WiringChanged",
+      "summary": "Fires when another instance is connected to or disconnected from the\n`Class.VideoDisplay` via a `Class.Wire`.\n",
+      "description": "Fires after a `Class.Wire` becomes connected or disconnected, and that\n`Class.Wire` is now or was previously connected to a pin on the\n`Class.VideoDisplay` and to some other wirable instance.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "connected",
+          "type": "boolean",
+          "default": null,
+          "summary": "Whether the instance got connected or disconnected.\n"
+        },
+        {
+          "name": "pin",
+          "type": "string",
+          "default": null,
+          "summary": "The pin on the `Class.VideoDisplay` that the `Class.Wire` targets.\n"
+        },
+        {
+          "name": "wire",
+          "type": "Wire",
+          "default": null,
+          "summary": "The `Class.Wire` between the `Class.VideoDisplay` and the other\ninstance.\n"
+        },
+        {
+          "name": "instance",
+          "type": "Instance",
+          "default": null,
+          "summary": "The other instance that is or was connected through the `Class.Wire`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

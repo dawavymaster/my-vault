@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/StarterPlayer/properties/StarterPlayer.AvatarJointUpgrade",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/StarterPlayer.yaml",
+  "source_sha256": "cf10175de35b815f3db69b18618dadc40e24d5ee8c4c7880dc7d6d06c043273a",
+  "member_sha256": "7d4dfc6b5c9e99dcc1bb4c91b9b3e247a3c8de88137f117d1ceff2a740058d3f",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "StarterPlayer.AvatarJointUpgrade",
+      "summary": "Controls whether avatars spawn with `Class.AnimationConstraint` joints for\nphysical simulation.\n",
+      "description": "This property controls the rollout state of new\n`Class.AnimationConstraint` joints in avatars. When disabled, avatars\nspawn with legacy `Class.Motor6D|Motor6Ds` connecting their limbs. When\nenabled, avatars spawn with\n`Class.AnimationConstraint|AnimationConstraints` and\n`Class.BallSocketConstraint|BallSocketConstraints` connecting their limbs.\nThis makes it easier to write scripts that enable physical simulation,\nlike arm strength and ragdoll falling down.\n",
+      "code_samples": [],
+      "type": "RolloutState",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "RobloxScriptSecurity",
+        "write": "RobloxScriptSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Character",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

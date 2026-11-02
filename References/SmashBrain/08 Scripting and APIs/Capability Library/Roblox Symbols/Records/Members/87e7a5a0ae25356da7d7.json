@@ -1,0 +1,37 @@
+{
+  "symbol_id": "classes/BodyPosition/events/BodyPosition.ReachedTarget",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BodyPosition.yaml",
+  "source_sha256": "84747b30a65a8b77746d3b590006eb81b3643651ed84dc9576eb05c095462a87",
+  "member_sha256": "e2bb22c2148af97df6a6dac4ebd0f5a7988efd679602db9ea2b86fd4be8c2eab",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "BodyPosition.ReachedTarget",
+      "summary": "Fired when the Parent of the BodyPosition reaches the desired\n`Class.BodyPosition.Position` (within .1 studs). Once this event fires it\nwill not fire again until `Class.BodyPosition.Position` is updated.\n",
+      "description": "Fired when the Parent of the BodyPosition reaches the desired\n`Class.BodyPosition.Position` (within .1 studs). Once this event fires it\nwill not fire again until `Class.BodyPosition.Position` is updated.\n",
+      "code_samples": [],
+      "parameters": [],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Physics"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "Deprecated"
+    ],
+    "deprecation_message": "This object is deprecated and should not be used for new work. Use\n`Class.AlignPosition` instead, and see the\n[legacy conversion notes](../../../physics/mover-constraints.md#legacy-mover-conversion).\n",
+    "inherits": [
+      "BodyMover"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

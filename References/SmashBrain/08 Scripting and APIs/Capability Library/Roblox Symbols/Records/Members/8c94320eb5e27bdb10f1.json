@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/AnimationNodeDefinition/properties/AnimationNodeDefinition.NodeType",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AnimationNodeDefinition.yaml",
+  "source_sha256": "034f80b12ab398ab91560a4d4c3aa664f67660bd850c6f41375330d7f978ee86",
+  "member_sha256": "75a4c243c36d9149e444bbb6cebc8e2fdfff2e62e330a627e1b0153edbda8276",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AnimationNodeDefinition.NodeType",
+      "summary": "The kind of node this definition represents within its animation graph.\n",
+      "description": "Determines how the node processes animation within the graph, for example\na clip source, an additive or overlay blend, a mask, or a speed adjustment\n(see `Enum.AnimationNodeType`). Defaults to\n`Enum.AnimationNodeType|InvalidNode`. Changing this value resets the\nnode's input pins to the default set defined for the new type.\n",
+      "code_samples": [],
+      "type": "AnimationNodeType",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Animation",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Animation"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

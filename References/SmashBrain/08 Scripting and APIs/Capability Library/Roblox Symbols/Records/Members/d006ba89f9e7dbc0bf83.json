@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/AdPortal/properties/AdPortal.Status",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AdPortal.yaml",
+  "source_sha256": "ea9ce8ec7ca55c79927c3cc9fd566f2688295d2f1e2cd5729ef317c7a5e677b6",
+  "member_sha256": "5187864e3f670b27151b0ce87e27377ebcfe6771b780dae4953b699b2b403bf8",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AdPortal.Status",
+      "summary": "Indicates whether the portal is currently active and able to teleport\nplayers.\n",
+      "description": "Reports the portal's current `Enum.AdUnitStatus`. The value is\n`Enum.AdUnitStatus.Active` only when the portal has passed validation and\nhas been served an ad with a valid destination place; in every other case\nit is `Enum.AdUnitStatus.Inactive`.\n\nA newly created portal reports `Enum.AdUnitStatus.Inactive`, because its\ndestination place is unset (`0`) until the ad service fills the portal\nwith an ad — the portal cannot become `Enum.AdUnitStatus.Active`, and\ntherefore cannot teleport, until that happens. This property is read-only.\n",
+      "code_samples": [],
+      "type": "AdUnitStatus",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Monetization"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

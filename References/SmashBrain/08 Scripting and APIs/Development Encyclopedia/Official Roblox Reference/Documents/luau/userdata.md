@@ -1,0 +1,26 @@
+---
+title: Userdata — Roblox reference
+tags:
+- roblox-reference
+- imported-source
+- creator-guide
+date: '2026-10-17'
+status: imported-official-documentation
+reviewed: false
+implementation: false
+upstream_commit: 70a0110fee0c0900103e545fcaee69a8bd2a942f
+upstream_path: luau/userdata.md
+source: https://github.com/Roblox/creator-docs/blob/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/luau/userdata.md
+license: CC-BY-4.0 prose; MIT code samples
+---
+
+# Userdata
+
+> Official Roblox source snapshot — imported, not individually reviewed or runtime tested.
+> Attribution: Roblox and creator-docs contributors. Prose CC BY 4.0; sample code MIT. Adapted to Obsidian: YAML rendered, links rewritten, presentation components simplified; media stays upstream. Consult the pinned original for full formatting and update the snapshot before relying on changed platform behavior.
+
+[Pinned original](https://github.com/Roblox/creator-docs/blob/70a0110fee0c0900103e545fcaee69a8bd2a942f/content/en-us/luau/userdata.md) · [Attribution and licenses](../../Attribution%20and%20licenses.md)
+
+Userdata is one of the basic types in Luau. Userdata represents arbitrary C/C++ data that exists in Luau. See [Userdata](https://www.lua.org/pil/28.1.html) for more information.
+
+Related: [Subject index](../../Indexes/luau.md) · [Reference home](../../INDEX.md)

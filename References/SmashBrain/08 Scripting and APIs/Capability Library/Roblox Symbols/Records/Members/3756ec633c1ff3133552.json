@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/GuiObject/properties/GuiObject.AutomaticSize",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GuiObject.yaml",
+  "source_sha256": "bb493687dabcb35792764c2fc47b825ef0920c9bcf45717fb6e25ff2028d4075",
+  "member_sha256": "cc2ad13e47ecc753cd11564b4af5c50c040acecbc783c8b8503bc790de0d8f89",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "GuiObject.AutomaticSize",
+      "summary": "Determines whether resizing occurs based on child content.\n",
+      "description": "This property is used to automatically size parent UI objects based on the\nsize of its descendants. You can use this property to dynamically add text\nand other content to a UI object at edit or run time, and the size will\nadjust to fit that content.\n\nWhen `Class.GuiObject.AutomaticSize|AutomaticSize` is set to an\n`Enum.AutomaticSize` value to anything other than\n`Enum.AutomaticSize|None`, this UI object may resize depending on its\nchild content.\n\nFor more information on how to use this property and how it works, please\nsee [here](../../../ui/size-modifiers.md#automatic-sizing).\n",
+      "code_samples": [
+        "automaticsize-uilistlayout"
+      ],
+      "type": "AutomaticSize",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiBase2d"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/ScriptDocument/methods/ScriptDocument:GetViewport",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ScriptDocument.yaml",
+  "source_sha256": "e2348a62542209186365286c08383c14d724063432e78f6bd9b78922e2a8940b",
+  "member_sha256": "4f1a228347599154a2b165fcc03c356a3ac2eb2392ba758bd607a0fe5211ac5d",
+  "source_ordinals": [
+    11
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ScriptDocument:GetViewport",
+      "summary": "Returns the currently displayed line numbers in the editor change.\n",
+      "description": "Returns the currently displayed line numbers in the editor change. The\neditor displays the lines between startLine and endLine, inclusive. The\nfirst and last line might only display partially. For example, only the\ntopmost pixel of the last line might be on screen. Furthermore, code\nfolding might hide lines between startLine and endLine.\n",
+      "code_samples": [
+        "ScriptDocument-GetViewport"
+      ],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "A tuple of (startLine, endLine) representing the 1-indexed range of\nlines currently visible in the editor.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

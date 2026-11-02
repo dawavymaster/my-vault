@@ -1,0 +1,55 @@
+{
+  "symbol_id": "classes/Selection/methods/Selection:Set",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Selection.yaml",
+  "source_sha256": "87c1d63ea5c1a6f547fc2f5d6888c7f8095a4825fcf050e1a2ec3fd9f0ab4bf3",
+  "member_sha256": "14badab37a7d2e4743eef66bd02695d7fcf21947bb8885652b2cbfbc498364ce",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Selection:Set",
+      "summary": "Sets the currently selected objects in Roblox Studio to\n`Class.Instance|Instances` in the given array.\n",
+      "description": "Sets the currently selected objects in Roblox Studio to\n`Class.Instance|Instances` in the given array.\n\nCalling this function will cause the `Class.Selection.SelectionChanged`\nevent to fire, unless the new selection set is identical to the previous\nselection.\n\nNote this function overwrites the existing selection. However, using\n`Class.Selection:Get()` an `Class.Instance` can be added to the existing\nselection like so:\n",
+      "code_samples": [
+        "SelectionSet1",
+        "Selection-Set"
+      ],
+      "parameters": [
+        {
+          "name": "selection",
+          "type": "Instances",
+          "default": null,
+          "summary": "An array of `Class.Instance|Instances` to set the current selection\nto.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,40 @@
+{
+  "symbol_id": "classes/PluginGui/events/PluginGui.WindowFocused",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PluginGui.yaml",
+  "source_sha256": "815948b74a97079822edb1f6d386c60363a18913b6c39d8bdcbdc69e883cc9d3",
+  "member_sha256": "40b6a250ef073753b77dd545bb1cee8500d0e93051502fe3dc1a2cb32244ff53",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "PluginGui.WindowFocused",
+      "summary": "Fires when the user begins interacting with the window of the PluginGui.\n",
+      "description": "**WindowFocused** fires immediately when the user starts interacting with\nthe PluginGui's window, usually by clicking on it. This functions works\nsimilarly to the similarly-named `Class.UserInputService.WindowFocused`\nevent. It fires before any `Class.GuiObject.InputBegan` events related to\nmouse buttons.\n\nIf another `Class.PluginGui` is in focus and the user focuses this\nPluginGui, then this event fires after the other's\n`Class.PluginGui.WindowFocusReleased|WindowFocusReleased` event. However,\nif the main game window was in focus, this event fires **after**\n`Class.UserInputService.WindowFocusReleased`.\n",
+      "code_samples": [
+        "plugingui-focus"
+      ],
+      "parameters": [],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "LayerCollector"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

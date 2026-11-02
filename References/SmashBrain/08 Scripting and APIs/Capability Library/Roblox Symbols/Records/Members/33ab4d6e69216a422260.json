@@ -1,0 +1,52 @@
+{
+  "symbol_id": "libraries/string/functions/string.sub",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/libraries/string.yaml",
+  "source_sha256": "38fa6717571966c688736e54bbb9fd5a60a95348cc7d361ce3f34cb313a41554",
+  "member_sha256": "813956d663697536e8f26bc241242fead91f38ce014b6e404f60a03784ca2d96",
+  "source_ordinals": [
+    14
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "string.sub",
+      "summary": "Returns the substring of `s` that starts at `i` and continues until and\nincluding `j`. `i` and `j` can be negative. `i` defaults to `1` and `j`\ndefaults to `-1`.\n",
+      "description": "Returns the substring of `s` that starts at byte position `i` and\ncontinues until and including byte position `j`. Both `i` and `j` can be\nnegative: `-1` refers to the last byte, `-2` to the second-to-last, and so\non. The default for `i` is `1` (the beginning) and `j` defaults to `-1`\n(the end).\n\nIf the resolved `i` is less than `1`, it is corrected to `1`. If `j`\nexceeds the string length, it is corrected to the string length. If after\nthese corrections `i` is greater than `j`, the function returns an empty\nstring.\n\n```lua\nlocal s = \"Hello, world!\"\nprint(string.sub(s, 1, 5))   -- Hello\nprint(string.sub(s, 8))      -- world!\nprint(string.sub(s, -6))     -- orld!\nprint(string.sub(s, -6, -2)) -- orld\n\n-- Extract file extension\nlocal filename = \"script.lua\"\nlocal dot = string.find(filename, \"%.\")\nprint(string.sub(filename, dot + 1)) -- lua\n\n-- Empty result when start > end\nprint(string.sub(\"abc\", 3, 1)) -- (empty string)\n```\n",
+      "parameters": [
+        {
+          "name": "s",
+          "type": "string",
+          "default": null,
+          "summary": "The source string to extract a substring from.\n"
+        },
+        {
+          "name": "i",
+          "type": "int",
+          "default": 1,
+          "summary": "The starting byte position of the substring (negative values count\nfrom the end).\n"
+        },
+        {
+          "name": "j",
+          "type": "int",
+          "default": -1,
+          "summary": "The ending byte position of the substring, inclusive (negative values\ncount from the end).\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "string",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "code_samples": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "library",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

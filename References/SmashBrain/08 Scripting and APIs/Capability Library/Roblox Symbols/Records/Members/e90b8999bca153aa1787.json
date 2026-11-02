@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/Player/properties/Player.CameraMode",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "50e60949f42b0787c636f09c6c4df395f70d30bdf5a9345bdf17bbcb87be58ba",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Player.CameraMode",
+      "summary": "Changes the camera's mode to either first or third person.\n",
+      "description": "This property sets the player's camera mode, defaulting to third person.\n\n#### Third Person\n\nIn the default third person mode (`Enum.CameraMode.Classic`), the\ncharacter can be seen in the camera. While in this mode, the default\nbehavior is:\n\n- Players can right-click and drag (mouse), tap and drag (mobile), use the\n  secondary thumbstick (gamepad), or press the left/right arrows\n  (keyboard) to rotate the camera around their character.\n- When a player moves their character, it faces in the corresponding\n  movement direction.\n- Players can zoom in and out freely, even to first person on full zoom\n  in.\n\n#### First Person\n\nIn first person mode (`Enum.CameraMode.LockFirstPerson`), the player's\ncamera is zoomed all the way in. Unless there is a visible GUI present\nwith the `Class.GuiButton.Modal` property set to `true`, moving the mouse,\ntap-dragging on mobile, or using the secondary thumbstick on a gamepad\nwill rotate the camera around the character.\n",
+      "code_samples": [
+        "playing-in-first-person"
+      ],
+      "type": "CameraMode",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Camera",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

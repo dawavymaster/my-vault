@@ -1,0 +1,54 @@
+{
+  "symbol_id": "classes/InsertService/methods/InsertService:Insert",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/InsertService.yaml",
+  "source_sha256": "4ca7ae2837769a8331a1f46bd9139470775fab88705a57c258e9c2fcdb1ded29",
+  "member_sha256": "46ea5c7817ad729d0473e0c981c55655bc46cc2d72b577a4c97cb315e885cf7c",
+  "source_ordinals": [
+    13
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "InsertService:Insert",
+      "summary": "Inserts `Class.Instance` into `Class.Workspace`.\n",
+      "description": "This function is a legacy method used to insert an `Class.Instance` into\n`Class.Workspace`.\n",
+      "code_samples": [
+        "InsertService-Insert1"
+      ],
+      "parameters": [
+        {
+          "name": "instance",
+          "type": "Instance",
+          "default": null,
+          "summary": "The `Class.Instance` to insert into `Class.Workspace`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This function has been superseded by `Class.InsertService:LoadAsset()`\nwhich should be used in all new work.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

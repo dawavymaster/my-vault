@@ -1,0 +1,53 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/AnimationTrack.yaml",
+    "name": "AnimationTrack.Priority",
+    "summary": "Sets the priority of an `Class.AnimationTrack`. Depending on what this is\nset to, playing multiple animations at once will look to this property to\nfigure out which `Class.Keyframe` `Class.Pose|Poses` should be played over\none another.\n",
+    "description": "This property sets the priority of an `Class.AnimationTrack`. Depending on\nwhat this is set to, playing multiple animations at once will look to this\nproperty to figure out which `Class.Keyframe` poses should be played over\none another. It uses `Enum.AnimationPriority` which has 7 priority levels:\n\n1. `Enum.AnimationPriority|Action4` (highest priority)\n2. `Enum.AnimationPriority|Action3`\n3. `Enum.AnimationPriority|Action2`\n4. `Enum.AnimationPriority|Action`\n5. `Enum.AnimationPriority|Movement`\n6. `Enum.AnimationPriority|Idle`\n7. `Enum.AnimationPriority|Core` (lowest priority)\n\nProperly set animation priorities, either through the\n[Animation Editor](../../../animation/editor.md) or through this property,\nallow multiple animations to be played without them clashing. Where two\nplaying animations direct the target to move the same limb in different\nways, the `Class.AnimationTrack` with the highest priority will show. If\nboth animations have the same priority, the weights of the tracks will be\nused to combine the animations.\n",
+    "tags": []
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/AnimationTrack.yaml",
+    "name": "AnimationTrack.WeightCurrent",
+    "summary": "Read-only property that gives the current weight of the\n`Class.AnimationTrack`.\n",
+    "description": "When weight is set in an `Class.AnimationTrack` it does not change\ninstantaneously but moves from `Class.AnimationTrack.WeightCurrent` to\n`Class.AnimationTrack.WeightTarget`. The time it takes to do this is\ndetermined by the `fadeTime` parameter given when the animation is played,\nor the weight is adjusted.\n\n`Class.AnimationTrack.WeightCurrent` can be checked against\n`Class.AnimationTrack.WeightTarget` to see if the desired weight has been\nreached. Note that these values should not be checked for equality with\nthe `==` operator, as both of these values are floats. To see if\n`Class.AnimationTrack.WeightCurrent` has reached the target weight, it is\nrecommended to see if the distance between those values is sufficiently\nsmall.\n",
+    "tags": [
+      "ReadOnly",
+      "NotReplicated"
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/AnimationTrack.yaml",
+    "name": "AnimationTrack.WeightTarget",
+    "summary": "Read-only property that gives the current weight of the\n`Class.AnimationTrack`.\n",
+    "description": "This read-only property gives the current weight of the\n`Class.AnimationTrack`. It has a default value of `1` and is set when\n`Class.AnimationTrack:Play()`, `Class.AnimationTrack:Stop()` or\n`Class.AnimationTrack:AdjustWeight()` is called. When weight is set in an\n`Class.AnimationTrack` it does not change instantaneously but moves from\n`Class.AnimationTrack.WeightCurrent` to\n`Class.AnimationTrack.WeightTarget`. The time it takes to do this is\ndetermined by the `fadeTime` parameter given when the animation is played,\nor the weight is adjusted.\n\n`Class.AnimationTrack.WeightCurrent` can be checked against\n`Class.AnimationTrack.WeightTarget` to see if the desired weight has been\nreached. Note that these values should not be checked for equality with\nthe `==` operator, as both of these values are floats. To see if\n`Class.AnimationTrack.WeightCurrent` has reached the target weight, it is\nrecommended to see if the distance between those values is sufficiently\nsmall.\n",
+    "tags": [
+      "ReadOnly",
+      "NotReplicated"
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/AnimationTrack.yaml",
+    "name": "AnimationTrack.Ended",
+    "summary": "Fires when the `Class.AnimationTrack` is completely done moving anything\nin the world.\n",
+    "description": "Fires when the `Class.AnimationTrack` is completely done moving anything\nin the world, meaning the animation has finished playing, the \"fade out\"\nis finished, and the subject is in a neutral pose.\n\nYou can use this to take action when the animation track's subject is back\nin a neutral pose that's unaffected by the `Class.AnimationTrack` or to\nclean up the `Class.AnimationTrack`.\n",
+    "tags": []
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/AnimationTrack.yaml",
+    "name": "AnimationTrack.Stopped",
+    "summary": "Fires when the `Class.AnimationTrack` finishes playing. The AnimationTrack\nmight still animate the subject while the animation \"fades out\". To catch\nwhen the AnimationTrack is completely done moving anything in the world,\nuse the `Class.AnimationTrack.Ended` event.\n",
+    "description": "Fires whenever the `Class.AnimationTrack` finishes playing.\n\nThis event has a number of uses. It can be used to wait until an\n`Class.AnimationTrack` has stopped before continuing (for example, if\nchaining a series of animations to play after each other). It can also be\nused to clean up any `Class.Instance|Instances` created during the\nanimation playback.\n",
+    "tags": []
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Motor6D.yaml",
+    "name": "Motor6D.Transform",
+    "summary": "Describes the current animation offset of the `Class.Motor6D` joint.\n",
+    "description": "The internal `Datatype.CFrame` that is manipulated when a `Class.Motor6D`\nis being animated. It is recommended to use this property for custom\nanimations rather than `Class.JointInstance.C0` and\n`Class.JointInstance.C1`.\n\n##### Timing\n\n`Class.Motor6D` transforms are not applied immediately, unlike updating\n`Class.JointInstance.C0|C0` and `Class.JointInstance.C1|C1`, but rather as\na batch in a parallel job after `Class.RunService.PreSimulation`,\nimmediately before physics steps. The deferred batch update is much more\nefficient than many immediate updates.\n\nIf the `Class.Motor6D` is part of an animated model with an\n`Class.Animator`, then `Class.Motor6D.Transform` will usually be\noverwritten every frame by the `Class.Animator` after\n`Class.RunService.PreAnimation` and before\n`Class.RunService.PreSimulation`.\n",
+    "tags": [
+      "Hidden",
+      "NotReplicated"
+    ]
+  }
+]

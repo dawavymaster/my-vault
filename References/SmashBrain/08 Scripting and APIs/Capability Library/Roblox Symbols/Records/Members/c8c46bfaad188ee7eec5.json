@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/ProceduralModel/properties/ProceduralModel.GenerationError",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ProceduralModel.yaml",
+  "source_sha256": "6adc3c89e3e483c92b269c57144e8e6afd6924f349671d1e892bcd405b7233f1",
+  "member_sha256": "2aa9c1d91cc2c842ce116e8910da0baf9bde482adced6abcc5299b546dbc2298",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ProceduralModel.GenerationError",
+      "summary": "Stores errors that the generator module might encounter during generation.\n",
+      "description": "If the generator module encounters an error during generation, the\ncontents of the `ProceduralModel` are replaced with an error state\nplaceholder. The error is stored in the `GenerationError` property to give\nyou visibility into why the generation failed.\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Model"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

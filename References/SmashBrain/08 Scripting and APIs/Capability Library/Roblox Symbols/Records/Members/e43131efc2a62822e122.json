@@ -1,0 +1,29 @@
+{
+  "symbol_id": "datatypes/CatalogSearchParams/properties/CatalogSearchParams.SortAggregation",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/CatalogSearchParams.yaml",
+  "source_sha256": "286d133117a96d8caba679b03658853c873fdd62200ac24dfe8e37ff28f54fed",
+  "member_sha256": "b62a515c18432c93beab366d5619bd0d94cc09a4644467a1deb3c2197f180936",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "CatalogSearchParams.SortAggregation",
+      "type": "Enum.CatalogSortAggregation",
+      "summary": "The time period to use to aggregate the sort results.\n",
+      "description": "The time period to use to aggregate the sort results by, represented by a\n`Enum.CatalogSortAggregation`. This only applies when the sort type is\n`Enum.CatalogSortType.MostFavorited` or\n`Enum.CatalogSortType.BestSelling`. It does not apply for other sort\ntypes.\n",
+      "default": "Enum.CatalogSortAggregation.AllTime",
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

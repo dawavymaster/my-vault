@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/AlignPosition/properties/AlignPosition.Mode",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AlignPosition.yaml",
+  "source_sha256": "383d1b2073cb2b6d13cdc3678c33077c0c0f4335aa86e8b8c4818b7dd3242770",
+  "member_sha256": "1ca9ef8e5d55b0996d5f699b2090c712999a53450dc85c996b0e0b974e489f7b",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AlignPosition.Mode",
+      "summary": "Whether the constraint uses one or two attachments in calculating its\ngoal.\n",
+      "description": "Whether the constraint uses **one** or **two** attachments in calculating\nits goal. By default, this is `Enum.PositionAlignmentMode|TwoAttachment`,\nmeaning that the constraint disregards\n`Class.AlignPosition.Position|Position` and attempts to move\n`Class.Constraint.Attachment0|Attachment0` to the position of\n`Class.Constraint.Attachment1|Attachment1`.\n\nIf set to `Enum.PositionAlignmentMode|OneAttachment`, the constraint\ndisregards `Class.Constraint.Attachment1|Attachment1` and attempts to move\n`Class.Constraint.Attachment0|Attachment0` to\n`Class.AlignPosition.Position|Position`.\n",
+      "code_samples": [],
+      "type": "PositionAlignmentMode",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "AlignmentMode",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

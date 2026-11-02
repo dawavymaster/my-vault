@@ -1,0 +1,86 @@
+{
+  "symbol_id": "datatypes/UDim2/constructors/UDim2.new",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/UDim2.yaml",
+  "source_sha256": "9ff6b95106a281360b35b1ac2092eabb6a19498c6ae2c759df175c726eac3273",
+  "member_sha256": "86cb3722f747b263bbb8b5dc284a1f783da1fb55d640ab7a8bdcbf15e89d3047",
+  "source_ordinals": [
+    0,
+    1,
+    2
+  ],
+  "member_kind": "constructors",
+  "source_members": [
+    {
+      "name": "UDim2.new",
+      "summary": "Returns a new `Datatype.UDim2` with the coordinates of two zero\n`Datatype.UDim` components representing each axis.\n",
+      "description": "Returns a new `Datatype.UDim2` with both dimensions set to zero —\nequivalent to `UDim2.new(0, 0, 0, 0)`. All four components (X scale, X\noffset, Y scale, Y offset) default to `0`.\n",
+      "parameters": [],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    },
+    {
+      "name": "UDim2.new",
+      "summary": "Returns a new `Datatype.UDim2` given the coordinates of the two\n`Datatype.UDim` components representing each axis.\n",
+      "description": "Returns a new `Datatype.UDim2` from four numbers that define both axes.\nEach pair of arguments defines one dimension: `xScale` and `xOffset` for\nthe horizontal (**X**) axis, then `yScale` and `yOffset` for the vertical\n(**Y**) axis. Scale is a relative fraction of the parent container's size\n(typically between `0` and `1`), while offset is an absolute logical pixel\nvalue added after scaling. All parameters default to `0`.\n\n```lua\n-- 50% width + 20 logical pixels padding, full height\nlocal size = UDim2.new(0.5, 20, 1, 0)\n```\n",
+      "parameters": [
+        {
+          "name": "xScale",
+          "type": "number",
+          "default": 0,
+          "summary": "The **X** dimension scale.\n"
+        },
+        {
+          "name": "xOffset",
+          "type": "number",
+          "default": 0,
+          "summary": "The **X** dimension offset.\n"
+        },
+        {
+          "name": "yScale",
+          "type": "number",
+          "default": 0,
+          "summary": "The **Y** dimension scale.\n"
+        },
+        {
+          "name": "yOffset",
+          "type": "number",
+          "default": 0,
+          "summary": "The **Y** dimension offset.\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    },
+    {
+      "name": "UDim2.new",
+      "summary": "Returns a new `Datatype.UDim2` from the given `Datatype.UDim` objects\nrepresenting the **X** and **Y** dimensions, respectively.\n",
+      "description": "Constructs a `Datatype.UDim2` by composing two `Datatype.UDim` values\ndirectly. The first argument becomes the horizontal dimension (accessible\nvia `.X` or `.Width`) and the second becomes the vertical dimension\n(accessible via `.Y` or `.Height`).\n\n```lua\nlocal x = UDim.new(0.5, 10)\nlocal y = UDim.new(1, 0)\nlocal size = UDim2.new(x, y)  -- equivalent to UDim2.new(0.5, 10, 1, 0)\n```\n",
+      "parameters": [
+        {
+          "name": "x",
+          "type": "UDim",
+          "default": null,
+          "summary": "The `Datatype.UDim` for the horizontal (**X**) axis.\n"
+        },
+        {
+          "name": "y",
+          "type": "UDim",
+          "default": null,
+          "summary": "The `Datatype.UDim` for the vertical (**Y**) axis.\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

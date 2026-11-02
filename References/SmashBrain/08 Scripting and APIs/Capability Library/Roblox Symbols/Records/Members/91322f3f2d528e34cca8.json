@@ -1,0 +1,75 @@
+{
+  "symbol_id": "classes/Plugin/methods/Plugin:CreatePluginAction",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Plugin.yaml",
+  "source_sha256": "89a91bfee8b616b48648789c5cf32f4902d227d674ae37d1a1a1b1c20cc8d876",
+  "member_sha256": "4688f7fa77087375b5bb92799cd6eca169a11af801607fcd6637137163159f97",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Plugin:CreatePluginAction",
+      "summary": "Creates a `Class.PluginAction` which represents a generic performable\naction in Studio with no directly‑associated `Class.PluginToolbarButton`.\n",
+      "description": "This method creates a `Class.PluginAction` which represents a generic\nperformable action in Studio with no directly‑associated\n`Class.PluginToolbarButton`.\n\nSee also `Class.Plugin:CreatePluginMenu()|CreatePluginMenu()` which\ncreates a Studio `Class.PluginMenu` that can display a list of\n`Class.PluginAction|PluginActions`.\n",
+      "code_samples": [
+        "creating-a-pluginaction"
+      ],
+      "parameters": [
+        {
+          "name": "actionId",
+          "type": "string",
+          "default": null,
+          "summary": "Must be a unique string that identifies this PluginAction from others.\n"
+        },
+        {
+          "name": "text",
+          "type": "string",
+          "default": null,
+          "summary": "The displayed name of the action.\n"
+        },
+        {
+          "name": "statusTip",
+          "type": "string",
+          "default": null,
+          "summary": "The displayed description of the action.\n"
+        },
+        {
+          "name": "iconName",
+          "type": "string",
+          "default": null,
+          "summary": "The name of the icon used to display the plugin.\n"
+        },
+        {
+          "name": "allowBinding",
+          "type": "boolean",
+          "default": true,
+          "summary": "Whether the `Class.PluginAction` will be hidden from Studio's\nshortcuts view. Useful for contextual actions. Defaults to true.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "PluginAction",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

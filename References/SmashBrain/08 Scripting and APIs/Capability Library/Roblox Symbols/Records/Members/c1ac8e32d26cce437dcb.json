@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Beam/properties/Beam.Attachment0",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Beam.yaml",
+  "source_sha256": "03ce2fcd3a4333a6cc0163551f9cfed3b4a4b51d66721d88c79e3416ce066296",
+  "member_sha256": "c23237fd9a973f2596b3c4f037c1e232a531a2d849f2b305f215d393f88edcdd",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Beam.Attachment0",
+      "summary": "The `Class.Attachment` the beam originates from.\n",
+      "description": "The `Class.Attachment` the beam originates from. This attachment is the\nfirst control point on the beam's cubic Bézier curve; its orientation,\nalongside the `Class.Beam.CurveSize0|CurveSize0` property, determines the\nposition of the second control point. See\n[Beams](../../../effects/beams.md#curve) for more details.\n\nFor the `Class.Attachment` where the beam ends, see\n`Class.Beam.Attachment1|Attachment1`.\n",
+      "code_samples": [],
+      "type": "Attachment",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Shape",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

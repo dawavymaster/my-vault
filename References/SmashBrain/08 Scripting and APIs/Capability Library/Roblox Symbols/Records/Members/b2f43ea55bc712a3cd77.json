@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/RunService/events/RunService.PreAnimation",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/RunService.yaml",
+  "source_sha256": "b522390159a1a4f16b748fd5db7c7d0d14973256d08ab3e26a4134f3d6d54adb",
+  "member_sha256": "1790a7dc379ee230776bfb1c2fbb45b91337ea1227c855557a6a9e4c14debb85",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "RunService.PreAnimation",
+      "summary": "Fires every frame, prior to the physics simulation but after rendering.\n",
+      "description": "The `PreAnimation` event fires every frame, prior to the physics\nsimulation but after rendering. The `deltaTimeSim` argument indicates the\ntime that the current frame has stepped animations.\n\nThis event is useful for modifying animation objects, such as adjusting\ntheir speed or priority. Once the `PreAnimation` event is complete, the\nengine proceeds to run these animations, updating the joint transforms\nwhich will later be used to update objects during the physics simulation.\n\nAfter animations are stepped, the engine triggers the\n`Class.RunService.PreSimulation|PreSimulation` event.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "deltaTimeSim",
+          "type": "double",
+          "default": null,
+          "summary": "The time (in seconds) that the current frame has stepped animations.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

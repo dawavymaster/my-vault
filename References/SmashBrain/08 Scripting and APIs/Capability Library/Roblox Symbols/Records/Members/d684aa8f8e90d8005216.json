@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/ChatInputBarConfiguration/properties/ChatInputBarConfiguration.IsFocused",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ChatInputBarConfiguration.yaml",
+  "source_sha256": "4f2b71f80be5509add972889c2e454da810fa526d131bc5d9c4da1a6f616ede2",
+  "member_sha256": "162f668235f5c8b4820d47d9f095a926988abc70c9c8fc4e2b3d4b823885c48b",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ChatInputBarConfiguration.IsFocused",
+      "summary": "Whether the default chat input bar is focused or not.\n",
+      "description": "Indicates whether the default chat input bar is focused or not. Useful for\nfiring property changed events so you can implement callback functions\nthat respond to changes in the input bar's focus state.\n",
+      "code_samples": [
+        "ChatInputBarConfiguration-Typing-Indicator"
+      ],
+      "type": "boolean",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "Unsafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "TextChatConfigurations"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

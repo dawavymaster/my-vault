@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/GuiBase2d/properties/GuiBase2d.SelectionGroup",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GuiBase2d.yaml",
+  "source_sha256": "5da436ca6688fe84c75b8858c08252049e0bff4a96f0c23b5c0bf60add711b28",
+  "member_sha256": "9126723aad893d7b56a8dece0a6569cac89c41b66ab586cc7efd841f15d37de3",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "GuiBase2d.SelectionGroup",
+      "summary": "Allows customization of gamepad selection movement.\n",
+      "description": "Allows for customization of how gamepad selection can move between\nbuttons, which are descendants of the selection group, leave the group,\nand select other buttons.\n\nSetting `Class.GuiBase2d.SelectionGroup|SelectionGroup` to `true` exposes\nthe `Class.GuiBase2d.SelectionBehaviorUp|SelectionBehaviorUp`,\n`Class.GuiBase2d.SelectionBehaviorDown|SelectionBehaviorDown`,\n`Class.GuiBase2d.SelectionBehaviorLeft|SelectionBehaviorLeft`, and\n`Class.GuiBase2d.SelectionBehaviorRight|SelectionBehaviorRight`\nproperties. For these selection behaviors, a setting of\n`Enum.SelectionBehavior.Escape` (default) means the gamepad selection\ntries to first find a selection within the selection group and only moves\noutside if it does not find a suitable button. Alternatively, a setting of\n`Enum.SelectionBehavior.Stop` means gamepad selection only looks within\nthe selection group and does not move outside of the group from the\nselection behavior direction.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Selection",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

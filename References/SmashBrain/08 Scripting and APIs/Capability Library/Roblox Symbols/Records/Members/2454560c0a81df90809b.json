@@ -1,0 +1,54 @@
+{
+  "symbol_id": "classes/AvatarEditorService/events/AvatarEditorService.PromptCreateOutfitCompleted",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AvatarEditorService.yaml",
+  "source_sha256": "16c9a7d3db295aee1822953bee2d5d516a2cb42e7c6e65e697c0fdbd72913064",
+  "member_sha256": "d4086394ac2507601d14615883bdb45aa3a9a969df29ff3c0d3a968fe0390ffe",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "AvatarEditorService.PromptCreateOutfitCompleted",
+      "summary": "Fires when the PromptSaveOutfit operation is completed.\n",
+      "description": "This event fires when the PromptSaveOutfit operation is completed. It\ngives a status `Enum.AvatarPromptResult|enum` indicating whether the\nprompt succeeded, failed or permission was not granted by the user.\n",
+      "code_samples": [
+        "AvatarEditorService-PromptCreateOutfitCompleted"
+      ],
+      "parameters": [
+        {
+          "name": "result",
+          "type": "AvatarPromptResult",
+          "default": null,
+          "summary": "The result of the prompt.\n"
+        },
+        {
+          "name": "failureType",
+          "type": "Variant",
+          "default": null,
+          "summary": "An `Enum.CreateOutfitFailure` value indicating the reason the outfit\ncreation failed, or `nil` on success.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Players",
+        "PlatformAvatarEditing"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

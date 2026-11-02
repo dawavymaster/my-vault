@@ -1,0 +1,55 @@
+{
+  "symbol_id": "classes/Players/methods/Players:GetBanHistoryAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Players.yaml",
+  "source_sha256": "c7a3719b9687885cd322b592f941378d666b7dac7e6ffa475567b60820526362",
+  "member_sha256": "f624c37cfc7a2edf113058df180d44aa4742c2f7a2dcf65da59d7d9af56eae6a",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Players:GetBanHistoryAsync",
+      "summary": "Retrieves the ban and unban history of any user within the experience's\nuniverse. This method is enabled and disabled by the\n`Class.Players.BanningEnabled` property, which you can toggle in Studio.\n",
+      "description": "Retrieves the ban and unban history of any user within the experience's\nuniverse. This method returns a `Class.BanHistoryPages` instance that\ninherits from `Class.Pages`. This method is enabled and disabled by the\n`Class.Players.BanningEnabled` property, which you can toggle in Studio.\n\nThis function call will only succeed on production servers and not on\nclient devices or in Studio.\n\nThis API uses the\n[User Restrictions Open Cloud API](/cloud/reference/UserRestriction). You\nwill be able to utilize these APIs to manage your bans in third party\napplications.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "userId",
+          "type": "User",
+          "default": null,
+          "summary": "The `Class.Player.UserId` of the player whose ban history to retrieve.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "BanHistoryPages",
+          "summary": "See `Class.BanHistoryPages` for return reference.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Players",
+        "Consequences"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

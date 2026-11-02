@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/VoiceChatService/properties/VoiceChatService.UseAudioApi",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VoiceChatService.yaml",
+  "source_sha256": "2663db4c7b90876b637ea0f740a9987084c7e8f17b8e8048d48c18bf0941dae8",
+  "member_sha256": "fa8362444d44b01f707d6b865c9e896c346604162f82d56c22eb2d0edc72afc5",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "VoiceChatService.UseAudioApi",
+      "summary": "Controls whether voice chat is represented and controlled by\n`Class.AudioDeviceInput` objects.\n",
+      "description": "If `Enum.AudioApiRollout|Enabled`, the voice chat setup is represented and\ncontrolled by `Class.AudioDeviceInput` objects. More specifically:\n\n- An `Class.AudioDeviceInput` will be created and parented to each\n  voice-eligible `Class.Player`.\n- An `Class.AudioEmitter` will be created and parented to each\n  voice-eligible player's `Class.Player.Character`.\n- An `Class.AudioListener` will be created and parented to\n  `Class.Workspace.CurrentCamera`.\n\nYou can disable the default setup by setting\n`Class.VoiceChatService.EnableDefaultVoice` to `false`.\n\nIf `Enum.AudioApiRollout|Disabled`, the voice chat setup is done through\nan internal-only system.\n\nCurrently, setting this to `Enum.AudioApiRollout|Automatic` has the same\nmeaning as `Enum.AudioApiRollout|Disabled`. However, in the future,\n`Enum.AudioApiRollout|Automatic` will become\n`Enum.AudioApiRollout|Enabled`, so that new experiences can achieve\ngreater customization over voice.\n",
+      "code_samples": [],
+      "type": "AudioApiRollout",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "PluginSecurity",
+        "write": "PluginSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio",
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

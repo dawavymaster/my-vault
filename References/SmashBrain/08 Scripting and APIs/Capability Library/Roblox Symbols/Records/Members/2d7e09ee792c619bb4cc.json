@@ -1,0 +1,54 @@
+{
+  "symbol_id": "classes/HttpService/methods/HttpService:JSONDecode",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/HttpService.yaml",
+  "source_sha256": "ad954b84482e5a4f7af6fbd112a17cf3b497dd97c8430756b97e05382d483ee6",
+  "member_sha256": "4f12e46967b4bd367af6796ddf1988793cf65b4d425023ca304e5e68405c016c",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "HttpService:JSONDecode",
+      "summary": "Decodes a JSON string into a Luau table.\n",
+      "description": "This method transforms a JSON object or array into a Luau\n[table](../../../luau/tables.md) with the following characteristics:\n\n- Keys of the table are strings or numbers but not both. If a JSON object\n  contains both, string keys are ignored.\n- An empty JSON object generates an empty Luau table (`{}`).\n- If the `input` string is not a valid JSON object, this method will throw\n  an error.\n\nTo encode a Luau table into a JSON object, use the\n`Class.HttpService:JSONEncode()` method.\n\nThis method can be used regardless of whether HTTP requests are enabled.\n",
+      "code_samples": [
+        "HttpService-JSONDecode"
+      ],
+      "parameters": [
+        {
+          "name": "input",
+          "type": "string",
+          "default": null,
+          "summary": "The JSON object being decoded.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Variant",
+          "summary": "The decoded JSON object as a Luau table.\n"
+        }
+      ],
+      "tags": [
+        "CustomLuaState"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

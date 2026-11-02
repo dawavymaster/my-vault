@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/TextLabel/properties/TextLabel.TextWrap",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextLabel.yaml",
+  "source_sha256": "2591bdc586ffd70b3792fa6705e26b5a64867446d9a155fed0c4b8e78d468991",
+  "member_sha256": "e5d49ff92f62faf2bb4771f02d169f495a8e8e783a8f4ec2735c16022bee8a16",
+  "source_ordinals": [
+    22
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextLabel.TextWrap",
+      "summary": "Determines whether or not text should wrap at the edges of the\n`Class.TextLabel` element's space.\n",
+      "description": "This property determines whether or not text should wrap at the edges of\nthe `Class.TextLabel` element's space.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [
+        "NotReplicated",
+        "Deprecated"
+      ],
+      "deprecation_message": "This property is simply an alias for `Class.TextLabel|TextWrapped`. Use\nthe past-tense version instead.\n",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Text",
+      "serialization": {
+        "can_load": true,
+        "can_save": false
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiLabel"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

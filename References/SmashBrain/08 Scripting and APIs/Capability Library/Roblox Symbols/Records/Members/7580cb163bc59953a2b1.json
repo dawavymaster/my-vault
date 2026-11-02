@@ -1,0 +1,58 @@
+{
+  "symbol_id": "classes/GroupService/methods/GroupService:GetEnemiesAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GroupService.yaml",
+  "source_sha256": "2f281695005cad04452b33ad28af82aa0453869b6d2d0ec599326bc96b0c80cd",
+  "member_sha256": "5c25046b4fedcc154df5a6d5ebab81e6d924970ede05cd1cc14a9f8716cffaf0",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "GroupService:GetEnemiesAsync",
+      "summary": "Returns a `Class.StandardPages` object including information on all of the\nspecified group's enemies.\n",
+      "description": "Returns a `Class.StandardPages` object including information on all of the\nspecified group's enemies.\n\nThis pages does not include a list of group IDs but instead a list of\ngroup information tables, mirroring the format of those returned by\n`Class.GroupService:GetGroupInfoAsync()`. See below for the structure of\nthese tables.\n\n```lua\ngroup = {\n    Name = \"Knights of the Seventh Sanctum\",\n    Id = 377251,\n    Owner = {\n        Name = \"Vilicus\",\n        Id = 23415609\n    },\n    EmblemUrl = \"http://www.roblox.com/asset/?id=60428602\",\n    Description = \"We fight alongside the balance to make sure no one becomes too powerful\",\n    Roles = {\n        [1] = {\n            Name = \"Apprentice\",\n            Rank = 1\n        },\n        [2] = {\n            Name = \"Warrior\",\n            Rank = 2\n        },\n        [3] = {\n            Name = \"Earth Walker\",\n            Rank = 255\n        }\n    }\n}\n```\n\nNote, as this function returns a `Class.StandardPages` object rather than\nan array, developers may wish to convert it to an array for ease of use\n(see examples).\n\nThis function has a number of useful applications, including detecting if\na player is a member of an enemy group.\n\nFor allies, use `Class.GroupService:GetAlliesAsync()`.\n",
+      "code_samples": [
+        "GroupService-GetEnemiesAsync1",
+        "Group-Ally-Enemy-Checker"
+      ],
+      "parameters": [
+        {
+          "name": "groupId",
+          "type": "int64",
+          "default": null,
+          "summary": "The group's ID.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "StandardPages",
+          "summary": "A `Class.StandardPages` object containing group information tables for\neach of the specified group's enemies.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Groups"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

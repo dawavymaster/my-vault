@@ -1,0 +1,52 @@
+{
+  "symbol_id": "classes/Selection/methods/Selection:Remove",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Selection.yaml",
+  "source_sha256": "87c1d63ea5c1a6f547fc2f5d6888c7f8095a4825fcf050e1a2ec3fd9f0ab4bf3",
+  "member_sha256": "db697aaca9405e9b6ffb7fa315badeb01dd9215026e804b84d22644addd73765",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Selection:Remove",
+      "summary": "Removes the given `Class.Instance|Instances` from the current selection in\nRoblox Studio.\n",
+      "description": "Removes the `Class.Instance|Instances` in the given array from the current\nselection. `Class.Instance|Instances` that are not currently selected are\nignored.\n\nCalling this function fires the `Class.Selection.SelectionChanged` event\nif any `Class.Instance|Instances` are removed from the selection.\n\nNote this function can only be used in `Class.Plugin|Plugins` or the\ncommand bar. For adding instances to the current selection, see\n`Class.Selection:Add()`. For replacing the selection entirely, see\n`Class.Selection:Set()`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "instancesToRemove",
+          "type": "Instances",
+          "default": null,
+          "summary": "An array of `Class.Instance|Instances` to remove from the current\nselection.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

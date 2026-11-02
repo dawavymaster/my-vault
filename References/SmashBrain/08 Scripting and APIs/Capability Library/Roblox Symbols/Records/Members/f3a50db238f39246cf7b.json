@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/Player/methods/Player:GetJoinData",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "e39edf67d7e16311f1963a316f155e8449b076656a8b3bbe695257c4bcfeba26",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Player:GetJoinData",
+      "summary": "Returns a dictionary containing information describing how the player\njoins the experience.\n",
+      "description": "Returns a dictionary containing information describing how the player\njoins the experience. The dictionary contains any of the following fields:\n\n<table>\n  <thead>\n    <tr>\n      <th>Key</th>\n      <th>Value Type</th>\n      <th>Description</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <th><code>SourceGameId</code></th>\n      <td>number</td>\n      <td>The <code>Class.DataModel.GameId</code> of the experience the <code>Player</code> teleported from. Only present if the player teleports to the current experience and if a server calls the teleport function.</td>\n    </tr>\n    <tr>\n      <th><code>SourcePlaceId</code></th>\n      <td>number</td>\n      <td>The <code>Class.DataModel.PlaceId</code> of the place the <code>Player</code> teleported from. Only present if the player teleports to the current place and a server calls the teleport function.</td>\n    </tr>\n    <tr>\n      <th><code>ReferredByPlayerId</code></th>\n      <td>number</td>\n      <td>The <code>Class.Player.UserId|UserId</code> of the player who invited the current player to the experience. Use this data to identify the referrer and trigger reward logic.</td>\n    </tr>\n    <tr>\n      <th><code>Members</code></th>\n      <td>array</td>\n      <td>An array containing the <code>Class.Player.UserId|UserId</code> numbers of the users teleported alongside the player. Only present if the player teleported as part of a group.</td>\n    </tr>\n    <tr>\n      <th><code>TeleportData</code></th>\n      <td>variant</td>\n      <td>Reflects the <code>teleportData</code> specified in the original teleport. Useful for sharing information between servers the player teleports to. Only present if <code>teleportData</code> was specified and a server calls the teleport function.</td>\n    </tr>\n    <tr>\n      <th><code>LaunchData</code></th>\n      <td>string</td>\n      <td>A plain or JSON encoded string that contains launch data specified in a <a href=\"../../../production/promotion/share-links.md\">share link</a> or\n      <code>Class.ExperienceInviteOptions.LaunchData</code>.</td>\n    </tr>\n    <tr>\n      <th><code>GameJoinContext</code></th>\n      <td>dictionary</td>\n      <td>\n        A dictionary that includes relevant information based on the context of the join. It contains the following keys:<br /><br />\n        <ul>\n          <li><code>JoinSource</code>: <code>Enum.JoinSource</code></li>\n          <li><code>ItemType</code>: optional <code>Enum.AvatarItemType</code></li>\n          <li><code>AssetId</code>: optional <code>string</code></li>\n          <li><code>OutfitId</code>: optional <code>string</code></li>\n          <li><code>AssetType</code>: optional <code>Enum.AssetType</code></li>\n        </ul>\n      </td>\n    </tr>\n  </tbody>\n</table>\n\nIf a server initiates the player's teleport, the dictionary that this\nmethod returns includes the player's teleport data. The\n`Class.Player:GetJoinData()|GetJoinData()` method can only be used to\nfetch teleport data on the server. To fetch the data on the client, use\n`Class.TeleportService:GetLocalPlayerTeleportData()`.\n\nUnlike `Class.TeleportService:GetLocalPlayerTeleportData()`,\n`Class.Player:GetJoinData()|GetJoinData()` only provides teleport data\nthat meets the following security criteria:\n\n- It's guaranteed to have been sent by a Roblox server in the past 48\n  hours.\n- It's guaranteed to have been sent with this `Class.Player`.\n- The `SourcePlaceId` and `SourceGameId` are guaranteed to be the place\n  and universe the data was sent from. This means you can verify the\n  teleport data came from an approved place.\n\nAs this data is transmitted by the client, it can still potentially be\nabused by an exploiter. Sensitive data such as player currency should be\ntransmitted via a secure solution like\n[Memory Stores](../../../cloud-services/memory-stores/index.md).\n",
+      "code_samples": [
+        "Player-GetJoinData-Tracking-Traffic-Sources",
+        "Player-GetJoinData-Referral-Url-Generator",
+        "Player-GetJoinData-Table-as-Launch-Data",
+        "Player-GetJoinData-Decoding-Json-Launch-Data",
+        "server-teleportdata-example"
+      ],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Dictionary",
+          "summary": "A dictionary containing PlaceId and UserId values (see table in\ndescription).\n"
+        }
+      ],
+      "tags": [
+        "CustomLuaState"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

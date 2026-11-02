@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/AudioPlayer/properties/AudioPlayer.IsPlaying",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioPlayer.yaml",
+  "source_sha256": "7bc31f6fb728b48e6e12b02b7fb1937f497f37fb6ecb408cea723dc6d79c56dc",
+  "member_sha256": "81f77ae45c7974acb118ed1ef64602b41a08aae24140f202c95d1baca7084f31",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AudioPlayer.IsPlaying",
+      "summary": "Denotes whether this `Class.AudioPlayer` is currently playing or planning\nto play.\n",
+      "description": "Denotes whether this `Class.AudioPlayer` is currently playing or planning\nto play. This property is read-only, but replicates. To play and stop an\n`Class.AudioPlayer` at runtime, use the `Class.AudioPlayer:Play()|Play()`\nand `Class.AudioPlayer:Stop()|Stop()` methods.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "RobloxEngineSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Playback",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

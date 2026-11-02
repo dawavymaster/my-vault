@@ -1,0 +1,63 @@
+{
+  "symbol_id": "classes/Terrain/methods/Terrain:FillWedge",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Terrain.yaml",
+  "source_sha256": "0ba0204989857705ff6955de82b2754f028903173ed42df3f1f5089db7459f77",
+  "member_sha256": "577f8fd21322a6df3ad5ddffa16ec6a64eb1c862ed6b8ae2fcd280315dcd8676",
+  "source_ordinals": [
+    12
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Terrain:FillWedge",
+      "summary": "Fills a wedge-shaped volume of terrain with the given `Enum.Material`.\n",
+      "description": "This method fills a wedge-shaped volume of `Class.Terrain` with the given\n`Enum.Material` and the area's `Datatype.CFrame` and size. The orientation\nof the wedge is the same as an equivalent `Class.WedgePart`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "cframe",
+          "type": "CFrame",
+          "default": null,
+          "summary": "The position and orientation of the wedge to fill.\n"
+        },
+        {
+          "name": "size",
+          "type": "Vector3",
+          "default": null,
+          "summary": "The size of the wedge to fill.\n"
+        },
+        {
+          "name": "material",
+          "type": "Material",
+          "default": null,
+          "summary": "The material with which the wedge will be filled.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Environment"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "BasePart"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

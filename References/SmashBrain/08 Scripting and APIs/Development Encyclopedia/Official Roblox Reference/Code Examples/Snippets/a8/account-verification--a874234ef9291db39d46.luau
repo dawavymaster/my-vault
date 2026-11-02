@@ -1,0 +1,11 @@
+local Players = game:GetService("Players")
+
+local function onPlayerAdded(player)
+	print(player:IsVerified())
+end
+
+for _, player in Players:GetPlayers() do
+	onPlayerAdded(player)
+end
+
+Players.PlayerAdded:Connect(onPlayerAdded)

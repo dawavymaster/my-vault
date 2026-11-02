@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Player/properties/Player.Neutral",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "7d4a33fdb755d6a7819fdbf0401ddc324503d892a4075210dfe7c9466652d221",
+  "source_ordinals": [
+    29
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Player.Neutral",
+      "summary": "Determines whether the player is on a specific team.\n",
+      "description": "This property determines whether the player is on a specific team.\n\n- When `true`, the player is not on a specific team. This also means that\n  the `Class.Player.Team|Team` property will be `nil` and the\n  `Class.Player.TeamColor|TeamColor` will be white.\n\n- When `false`, the player is on a specific team. The\n  `Class.Player.Team|Team` property will correspond to the `Class.Team`\n  that the player is on, as will the `Class.Player.TeamColor|TeamColor`.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Team",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

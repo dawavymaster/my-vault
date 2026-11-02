@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/Camera/properties/Camera.CameraType",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Camera.yaml",
+  "source_sha256": "2a0c038e5cb21dbc34610adc5be64bbe604e8222a83edf2cc2b2b08c779c0ee6",
+  "member_sha256": "289ed343cf2053f530d39c441850bf186c20469512d0cd423c77532ab52b2169",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Camera.CameraType",
+      "summary": "Specifies the `Enum.CameraType` to be read by the camera scripts.\n",
+      "description": "The default Roblox camera scripts have several built-in behaviors. Setting\nthis property toggles between the various `Enum.CameraType` behaviors.\nNote that some camera types require a valid\n`Class.Camera.CameraSubject|CameraSubject` to work correctly.\n\nThe default camera scripts will not move or update the camera if\n`CameraType` is set to `Enum.CameraType.Scriptable`. For more information\non positioning and orienting the camera manually, see\n`Class.Camera.CFrame|CFrame`.\n\nFor all `CameraType` settings **except** `Enum.CameraType.Scriptable`, the\n`Class.Camera.CameraSubject|CameraSubject` property represents the object\nwhose position the camera's `Class.Camera.Focus|Focus` is set to.\n",
+      "code_samples": [],
+      "type": "CameraType",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Camera",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/Players/properties/Players.CharacterAutoLoads",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Players.yaml",
+  "source_sha256": "c7a3719b9687885cd322b592f941378d666b7dac7e6ffa475567b60820526362",
+  "member_sha256": "a40e51b569c8d61d3d7a503ad6f3066bf23b61389560f7046654f133f74397bb",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Players.CharacterAutoLoads",
+      "summary": "Indicates whether `Class.Player.Character|characters` will respawn\nautomatically.\n",
+      "description": "This property indicates whether `Class.Player.Character|characters` will\nrespawn automatically. The default value is true.\n\nIf this property is disabled (false), player\n`Class.Player.Character|characters` will not spawn until the\n`Class.Player:LoadCharacterAsync()` function is called for each\n`Class.Player`, including when players join the experience.\n\nThis can be useful in experiences where players have finite lives, such as\ncompetitive experiences in which players do not respawn until a round\nends.\n",
+      "code_samples": [
+        "player-respawn-timer"
+      ],
+      "type": "boolean",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

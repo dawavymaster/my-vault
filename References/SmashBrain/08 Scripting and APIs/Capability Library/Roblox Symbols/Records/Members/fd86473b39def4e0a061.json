@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/EditableMesh/methods/EditableMesh:AddBone",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/EditableMesh.yaml",
+  "source_sha256": "651ee351f71685090ff2cd1583c46a71bf7e7dc20bef423a7b9e349ff05b5576",
+  "member_sha256": "721024f5258d92455e0cab37de2cbe698b5e2c300e1fef7b93f3a7b137022494",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "EditableMesh:AddBone",
+      "summary": "Adds a new bone and returns a bone ID.\n",
+      "description": "Adds a new bone to the mesh and returns a bone ID that persists across\ntopology changes. An error is thrown if the bone name is already in use,\nthe parent ID is invalid, or the mesh already contains the maximum number\nof bones.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "boneProperties",
+          "type": "Dictionary",
+          "default": null,
+          "summary": "Options table containing bone parameters:\n\n- `Name` — A string that specifies the bone name. Note that all bone\n  names in a mesh must be unique, and the maximum length is 100\n  characters.\n- `ParentId` — Optional bone ID of the new bone's parent.\n- `CFrame` — Initial `Datatype.CFrame` of the bone in the bind pose of\n  the mesh, in the mesh's local space.\n- `Virtual` — Boolean that specifies whether this bone is virtual.\n  Virtual bones can only be bound to a `Class.FaceControls` instance.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "int64",
+          "summary": "Bone ID of the new bone.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/InputBinding/properties/InputBinding.Type",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/InputBinding.yaml",
+  "source_sha256": "d236f5bc710ba4009ca15c4f2bc23ceb01da59ec491deb0b0df064fa9461fdee",
+  "member_sha256": "ce3e4d33b2cf5c46e98bff0123568de7ab5f06fff118d7e28075df0a88c1c869",
+  "source_ordinals": [
+    16
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "InputBinding.Type",
+      "summary": "Determines whether this binding is triggered by hardware input or\nprogrammatically via `Class.InputBinding:Fire()|Fire()`.\n",
+      "description": "Determines whether this `InputBinding` is triggered by hardware input\n(`Enum.InputBindingType|Automatic`) or programmatically via\n`Class.InputBinding:Fire()|Fire()` (`Enum.InputBindingType|Scriptable`).\n\nWhen set to `Enum.InputBindingType|Automatic` (default), the binding\nresponds to physical input devices (keyboard, mouse, gamepad, touch) based\non its `Class.InputBinding.KeyCode|KeyCode` or composite direction or UI\nbutton properties.\n\nWhen set to `Enum.InputBindingType|Scriptable`, the binding ignores\nhardware input and instead receives state updates exclusively through the\n`Class.InputBinding:Fire()|Fire()` method.\n",
+      "code_samples": [],
+      "type": "InputBindingType",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

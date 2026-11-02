@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/AudioEmitter/methods/AudioEmitter:GetAngleAttenuation",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioEmitter.yaml",
+  "source_sha256": "2acb50f8c17352436b2da58488ef4652200904c6df4dee68d3e01a2494e4db5c",
+  "member_sha256": "d036e370789f1ac55112f8d318781ed93285b180c10223247953b77f4913104e",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AudioEmitter:GetAngleAttenuation",
+      "summary": "Gets the angle attenuation curve that the `Class.AudioEmitter` is using,\nor an empty table if it's using the default curve.\n",
+      "description": "Returns a table mapping angle to volume. Keys are numbers between `0` and\n`180` (inclusive), while values are numbers between `0` and `1`\n(inclusive) describing how volume attenuates depending on direction. This\nmethod returns an empty table if the default angle attenuation curve is\nbeing used.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Dictionary",
+          "summary": "Table mapping angle to volume, as described above.\n"
+        }
+      ],
+      "tags": [
+        "CustomLuaState"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

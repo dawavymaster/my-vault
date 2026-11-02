@@ -1,0 +1,40 @@
+{
+  "symbol_id": "libraries/bit32/functions/bit32.byteswap",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/libraries/bit32.yaml",
+  "source_sha256": "c8db8c7c6266b97e54147b8093ed4bf0903f3dc3dad18c958b5c9a98e5772b6a",
+  "member_sha256": "c365dbf782c5ac354e727e5026430c1f20fd6ae525e12c584add6a0ed1cd4b17",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "bit32.byteswap",
+      "summary": "Returns the given number with the order of the bytes swapped.\n",
+      "description": "Reverses the byte order of the 32-bit unsigned integer representation of\n`x`. The four bytes are rearranged so that the most-significant byte\nbecomes the least-significant byte and vice versa, converting between\nbig-endian and little-endian representations.\n\n```lua\nprint(bit32.byteswap(0xAABBCCDD)) --> 0xDDCCBBAA\nprint(bit32.byteswap(0x00000001)) --> 0x01000000\n```\n\nThis is useful when reading or writing binary data that uses a different\nbyte order (endianness) than expected, such as network protocols or file\nformats that store multi-byte integers in big-endian order.\n",
+      "parameters": [
+        {
+          "name": "x",
+          "type": "number",
+          "default": null,
+          "summary": "The number whose bytes to swap.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "number",
+          "summary": "The number with its byte order reversed.\n"
+        }
+      ],
+      "tags": [],
+      "code_samples": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "library",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

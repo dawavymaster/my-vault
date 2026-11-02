@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ScrollingFrame/properties/ScrollingFrame.AutomaticCanvasSize",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ScrollingFrame.yaml",
+  "source_sha256": "e08dcfb8d9de984ff41e7dca14e4972958cc9a3d48c04b3c3c8b75774b674e1a",
+  "member_sha256": "9559d4b4a95a283ad0395787fe641a2068578fbd15c87bc1a3274d013fbe71a3",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ScrollingFrame.AutomaticCanvasSize",
+      "summary": "Determines whether `Class.ScrollingFrame.CanvasSize` is resized based on\nchild content.\n",
+      "description": "This property is used to automatically size parent UI objects based on the\nsize of its descendants. You can use this property to dynamically add text\nand other content to a `ScrollingFrame` at edit or run time and the size\nwill adjust to fit that content.\n\nWhen this property is set to an `Enum.AutomaticSize` value other than\n`Enum.AutomaticSize|None`,\n`Class.ScrollingFrame.AbsoluteCanvasSize|AbsoluteCanvasSize` may resize\ndepending on its child content.\n",
+      "code_samples": [],
+      "type": "AutomaticSize",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Scrolling",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

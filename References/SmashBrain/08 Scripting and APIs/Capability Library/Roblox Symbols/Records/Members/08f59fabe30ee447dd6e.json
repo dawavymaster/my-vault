@@ -1,0 +1,72 @@
+{
+  "symbol_id": "classes/CaptureService/methods/CaptureService:PromptShareCapture",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/CaptureService.yaml",
+  "source_sha256": "2de3ede844dee58542f0bb79049f4a3d815f21f9c771f8d9bffd70424de02461",
+  "member_sha256": "fcb8d560be7daf281370d75395217280dc6d16f983919f32d74fa90fb414bbf3",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "CaptureService:PromptShareCapture",
+      "summary": "Prompts the user to share a specified capture.\n",
+      "description": "This method prompts the user to share the capture identified by the\nprovided `contentId` or `Class.Capture` object using the native share\nsheet on their device.\n\nThe capture is shared along with an invite link to the experience when\nsupported. Not all devices support including both a screenshot or video\nand an invite link.\n\nThe `launchData` will be available in the `launchData` field for users who\njoin through the invite link.\n\nFor users or devices who are not eligible to use share sheets, this method\nprompts them to download the capture instead.\n",
+      "code_samples": [
+        "CaptureService-PromptShareCapture"
+      ],
+      "parameters": [
+        {
+          "name": "captureContent",
+          "type": "Content",
+          "default": null,
+          "summary": "A `Datatype.Content` containing a `contentId` or `Class.Capture`\nobject.\n"
+        },
+        {
+          "name": "launchData",
+          "type": "string",
+          "default": null,
+          "summary": "An optional string to include as launch data in the invite link.\n"
+        },
+        {
+          "name": "onAcceptedCallback",
+          "type": "Function",
+          "default": null,
+          "summary": "An optional callback function invoked if the user accepts sharing.\n"
+        },
+        {
+          "name": "onDeniedCallback",
+          "type": "Function",
+          "default": null,
+          "summary": "An optional callback function invoked if the user denies sharing.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Capture"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

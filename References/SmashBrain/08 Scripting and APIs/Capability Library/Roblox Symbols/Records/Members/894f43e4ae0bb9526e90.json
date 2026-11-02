@@ -1,0 +1,52 @@
+{
+  "symbol_id": "classes/VRService/properties/VRService.VREnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VRService.yaml",
+  "source_sha256": "07629e92ba587e91f84d7d6aa6852bbd6077dc7d819c42ed5fd30ea1c396e948",
+  "member_sha256": "9178f696bade913952f70e5e7f7587de21ada649b8f626825a75d31ebf038ebd",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "VRService.VREnabled",
+      "summary": "Describes whether the user is using a virtual reality device.\n",
+      "description": "This property describes whether the user is using a virtual reality (VR)\ndevice.\n\nIf a VR device is enabled, you can interact with its location and movement\nthrough methods such as `Class.UserInputService:GetUserCFrame()`. You can\nalso react to VR device movement using the\n`Class.UserInputService.UserCFrameChanged` event.\n\n```lua\nlocal UserInputService = game:GetService(\"UserInputService\")\n\nlocal isUsingVR = UserInputService.VREnabled\nif isUsingVR then\n\tprint(\"User is using a VR headset!\")\nelse\n\tprint(\"User is not using a VR headset!\")\nend\n```\n\nThis property can only be used in a `Class.LocalScript`.\n\n#### See Also\n\n- `Class.Camera.HeadLocked`\n- `Class.UserInputService:GetUserCFrame()`\n- `Class.UserInputService.UserCFrameChanged`\n",
+      "code_samples": [
+        "UserInputService-UserCFrameChanged"
+      ],
+      "type": "boolean",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

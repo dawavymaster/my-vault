@@ -1,0 +1,46 @@
+{
+  "symbol_id": "libraries/buffer/functions/buffer.readi8",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/libraries/buffer.yaml",
+  "source_sha256": "bb6ec48b6068c30d5876d2efacbe6318ac676521ae186c602f6658045084db8a",
+  "member_sha256": "8d9a120b093949b55468a97f2c02ad70a129a442acd22bbc3be0e2ddbf11dea6",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "buffer.readi8",
+      "summary": "Reads an 8-bit signed integer from the buffer.\n",
+      "description": "Reads the data from the buffer by reinterpreting bytes at the offset as an\n8-bit signed integer and converting it into a number.\n",
+      "parameters": [
+        {
+          "name": "b",
+          "type": "buffer",
+          "default": null,
+          "summary": "The buffer to read from.\n"
+        },
+        {
+          "name": "offset",
+          "type": "number",
+          "default": null,
+          "summary": "Offset from the beginning of the buffer memory, starting from `0`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "number",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "code_samples": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "library",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

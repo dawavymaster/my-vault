@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/IKControl/properties/IKControl.Target",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/IKControl.yaml",
+  "source_sha256": "8f691362d0960b58e6c1b481a13d1f419ce602e40a6695236794a3d23e06a9ab",
+  "member_sha256": "1fccba0d2c2af3f29c875499c95993a3288b0c44634291e2e78d43f4948cb804",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "IKControl.Target",
+      "summary": "The object that the `Class.IKControl.EndEffector|EndEffector` reaches for\nor points at. It can be anything that has a position in the world, such as\n`Class.BasePart`, `Class.Attachment`, `Class.Bone`, or `Class.Motor6D`.\n",
+      "description": "The `Class.IKControl.Target|Target` represents a point (`Datatype.CFrame`)\nin the world that you want your `Class.IKControl.EndEffector|EndEffector`\nto reach. The exact behavior of reaching can be set via the\n`Class.IKControl.Type|Type` property, and an additional\n`Class.IKControl.Offset|Offset` can be applied on top of it to modify it.\nIf you set a `Class.IKControl.Target|Target` that will be moved either by\nphysics or a script, at each frame the `Class.IKControl` will try to\nsatisfy it, automatically updating the point to reach.\n",
+      "code_samples": [],
+      "type": "Instance",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Animation"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

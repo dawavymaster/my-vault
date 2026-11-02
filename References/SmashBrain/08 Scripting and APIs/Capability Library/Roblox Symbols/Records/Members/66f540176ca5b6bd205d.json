@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/Players/events/Players.PlayerRemoving",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Players.yaml",
+  "source_sha256": "c7a3719b9687885cd322b592f941378d666b7dac7e6ffa475567b60820526362",
+  "member_sha256": "7ccc47173262935059516b31349c5957c4d939d19cf2183e718ca11d58df6fc9",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Players.PlayerRemoving",
+      "summary": "Fires when a player is about to leave the experience.\n",
+      "description": "This event fires right before a `Class.Player` leaves the experience,\nbefore `Class.Instance.ChildRemoved|ChildRemoved` fires on\n`Class.Players`, and behaves somewhat similarly to\n`Class.Instance.DescendantRemoving`. Since it fires before the actual\nremoval of a `Class.Player`, this event is useful for storing player data\nusing a `Class.GlobalDataStore`.\n\nThis can be used alongside the `Class.Player.PlayerAdded` event, which\nfires when a player joins the experience. For instance, to print a message\nevery time a new player joins or leaves:\n\n```lua\nlocal Players = game:GetService(\"Players\")\n\nPlayers.PlayerAdded:Connect(function(player)\n\tprint(player.Name .. \" joined the experience!\")\nend)\n\nPlayers.PlayerRemoving:Connect(function(player, exitReason)\n\tprint(player.Name .. \" left the experience! - Reason: \" .. tostring(exitReason))\nend)\n```\n\nIf you want to track when a player's character is added or removed from\nthe experience, such as when a player respawns or dies, you can use the\n`Class.Player.CharacterAdded` and `Class.Player.CharacterRemoving`\nfunctions.\n",
+      "code_samples": [
+        "Players-PlayerRemoving1"
+      ],
+      "parameters": [
+        {
+          "name": "player",
+          "type": "Player",
+          "default": null,
+          "summary": "An instance of the player that is leaving.\n"
+        },
+        {
+          "name": "reason",
+          "type": "PlayerExitReason",
+          "default": null,
+          "summary": "Enum.PlayerExitReason in attempt to inform why.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,72 @@
+{
+  "symbol_id": "classes/RecommendationService/methods/RecommendationService:LogImpressionEvent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/RecommendationService.yaml",
+  "source_sha256": "f6481bd332aba4450fa8796cd4c5363b4433ca2bdd8fc8eae5734a5537cc56a5",
+  "member_sha256": "434f9f8ba30289704f010ae88135273fe7bd5d426346ca4e9009c92e0743991f",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "RecommendationService:LogImpressionEvent",
+      "summary": "Logs an impression event, such as a user viewing a recommended item.\n",
+      "description": "This function logs an impression event, such as a user viewing a\nrecommended item. It requires the `itemId` and a `tracingId` to associate\nthe impression with the recommendation context. Details like view duration\nand position can be passed in the `impressionEventDetails` dictionary to\nprovide more context for the recommendation engine.\n\nLogging impressions, especially `Duration`, is critical for recommendation\nconfigurations that rank items based on view time.\n\nThis function can only be called from the **client**.\n\n**Note:** Only `LogImpressionEvent` calls in production actually log\nimpressions. Calling this function in Studio doesn't have any effect; you\ncan call it as many times as you want when testing.\n",
+      "code_samples": [
+        "LogImpressionEvent-example"
+      ],
+      "parameters": [
+        {
+          "name": "impressionType",
+          "type": "RecommendationImpressionType",
+          "default": null,
+          "summary": "The enum for the type of the impression.\n"
+        },
+        {
+          "name": "itemId",
+          "type": "string",
+          "default": null,
+          "summary": "The item ID returned from registration and\n`Class.RecommendationService.GenerateItemListAsync|GenerateItemListAsync`.\n"
+        },
+        {
+          "name": "tracingId",
+          "type": "string",
+          "default": null,
+          "summary": "The tracing ID returned from the\n`Class.RecommendationService.GenerateItemListAsync|GenerateItemListAsync`\nresponse. Each item has a `TracingId`.\n"
+        },
+        {
+          "name": "impressionEventDetails",
+          "type": "Dictionary",
+          "default": "nil",
+          "summary": "A dictionary containing the following fields:\n\n- `Duration` &mdash; The duration of the impression in seconds.\n- `Weight` &mdash; A number representing the weight of the impression.\n  Default is 1.\n- `ItemPosition` &mdash; The position of the item in the\n  recommendation list.\n- `DepartureIntent` &mdash; The `Enum.RecommendationDepartureIntent`\n  indicating the user's intent when leaving a view. For example,\n  `Positive` if the view is considered good.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": "No return value.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

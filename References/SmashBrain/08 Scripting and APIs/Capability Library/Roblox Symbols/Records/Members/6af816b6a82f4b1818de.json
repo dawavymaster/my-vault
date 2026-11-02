@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/SoundService/properties/SoundService.AcousticSimulationEnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SoundService.yaml",
+  "source_sha256": "74139a1816b5901b0b2482b67e809a08c60563e474d579a6a4c6116f1d586355",
+  "member_sha256": "6c62e09b8dc4dc825f91df36d817234d96964426b7fca9119bf79c5789fce79c",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "SoundService.AcousticSimulationEnabled",
+      "summary": "Determines whether acoustic simulation is enabled globally in the advanced\naudio system.\n",
+      "description": "Determines at a global level whether sound from\n`Class.AudioEmitter|AudioEmitters` and\n`Class.AudioListener|AudioListeners` should automatically implement\nfeatures of acoustic simulation, such as occlusion (being muffled through\nwalls), diffraction (bending around corners), and reverberation (echoing\noff of walls).\n\nIf set to `false`, these instances will not simulate these features,\nregardless of their individual\n`Class.AudioEmitter.AcousticSimulationEnabled|AcousticSimulationEnabled`\nsettings.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

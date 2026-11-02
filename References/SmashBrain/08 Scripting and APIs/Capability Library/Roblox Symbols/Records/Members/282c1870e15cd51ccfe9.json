@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/CharacterMesh/properties/CharacterMesh.OverlayTextureContent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/CharacterMesh.yaml",
+  "source_sha256": "42d14f62525ff19c994361cbf4138e32c683d1c735b5d92a49b7d6daeca630f2",
+  "member_sha256": "3ad15fcd08b62ea588063a6905bb01dd73ffed00df6b2ae2ec070ba9d22395ca",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "CharacterMesh.OverlayTextureContent",
+      "summary": "The overlay texture that covers Shirts, Pants, T-Shirts, and the base\ntexture, as a `Datatype.Content` value.\n",
+      "description": "The `Datatype.Content`-typed equivalent of\n`Class.CharacterMesh.OverlayTextureId`. The overlay covers Shirts, Pants,\nT-Shirts, and `Class.CharacterMesh.BaseTextureContent`. Supports\n[asset URIs](../../../projects/assets/index.md#asset-uris). Defaults to\nempty `Datatype.Content`.\n\nSetting either `OverlayTextureContent` or\n`Class.CharacterMesh.OverlayTextureId` updates the other; both reflect the\nsame texture. Like the rest of `Class.CharacterMesh`, it only affects R6\ncharacters.\n",
+      "code_samples": [],
+      "type": "Content",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "CharacterAppearance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

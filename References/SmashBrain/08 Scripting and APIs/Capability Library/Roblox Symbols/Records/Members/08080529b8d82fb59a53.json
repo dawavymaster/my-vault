@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/UserInputService/properties/UserInputService.OnScreenKeyboardSize",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UserInputService.yaml",
+  "source_sha256": "f0485ef80d6f5b5201b64a2d38a4c9e02a012a26a219068a0569c7b42bf81895",
+  "member_sha256": "f82b03b146e2790ed4d0c4d07889f943e42df5fb7adf9e61ddb8bedea7b38a14",
+  "source_ordinals": [
+    12
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UserInputService.OnScreenKeyboardSize",
+      "summary": "Determines the size of the on-screen keyboard.\n",
+      "description": "This property describes the size of the on-screen keyboard in pixels. The\nkeyboard's size is `Datatype.Vector2|Vector2.new(0, 0)` when it is not\nvisible.\n\nSee also\n`Class.UserInputService.OnScreenKeyboardVisible|OnScreenKeyboardVisible`\nand\n`Class.UserInputService.OnScreenKeyboardPosition|OnScreenKeyboardPosition`.\n",
+      "code_samples": [],
+      "type": "Vector2",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

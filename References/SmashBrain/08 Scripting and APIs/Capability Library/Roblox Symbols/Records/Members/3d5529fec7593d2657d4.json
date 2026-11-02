@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/AvatarEditorService/methods/AvatarEditorService:GetHeadShapesAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AvatarEditorService.yaml",
+  "source_sha256": "16c9a7d3db295aee1822953bee2d5d516a2cb42e7c6e65e697c0fdbd72913064",
+  "member_sha256": "3275a9d3505484dae6b65ef99bc68bd0cffd2a5b4cff91b73a88c75ad5504f1a",
+  "source_ordinals": [
+    12
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AvatarEditorService:GetHeadShapesAsync",
+      "summary": "Returns an array of head shape names that the `Class.Players.LocalPlayer`\nowns.\n",
+      "description": "Each head shape corresponds to a classic head owned by the user and can be\napplied to any Dynamic Head that supports shape swapping (see\n`Class.BodyPartDescription.HeadShape`).\n\nThis method requires the user to have accepted the\n`Class.AvatarEditorService:PromptAllowInventoryReadAccess()` prompt.\n",
+      "code_samples": [
+        "getting-owned-head-shapes"
+      ],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "An array of strings, each identifying a head shape owned by\n`Class.Players.LocalPlayer`. Possible values include: `\"Blockhead\"`,\n`\"Cheeks\"`, `\"Chiseled\"`, `\"ClassicFemaleV2\"`, `\"ClassicMaleV2\"`,\n`\"CoolThing\"`, `\"Default\"`, `\"EraserHead\"`, `\"FatHead\"`, `\"FlatTop\"`,\n`\"GoldenKorbloxGeneral\"`, `\"GoldenMrRobot\"`, `\"KnightOfChivalry\"`,\n`\"KnightOfCourage\"`, `\"ManHead\"`, `\"MercilessNinja\"`, `\"MrToilet\"`,\n`\"Narrow\"`, `\"NeoClassicFemaleV2\"`, `\"NeoClassicMaleV2\"`, `\"Paragon\"`,\n`\"Peabrain\"`, `\"Perfection\"`, `\"RobloxClassic\"`, `\"Roll\"`, `\"Roundy\"`,\n`\"RoxBox\"`, `\"StrongJaw\"`, `\"TheEngineer\"`, `\"Trim\"`, `\"WomanHead\"`.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Players",
+        "AssetRead"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

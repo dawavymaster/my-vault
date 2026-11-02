@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/Motor6D/properties/Motor6D.ChildName",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Motor6D.yaml",
+  "source_sha256": "950d1c225a065ca5cea63a4c9c8b348a94c504a10ea4b5a148a30bd951a61683",
+  "member_sha256": "71e0a292fee4710199c31729d1d94a22fb564aaed55af7cff0fd8ae30aed9f2c",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Motor6D.ChildName",
+      "summary": "Read-only name of the joint's child part, mirroring the\n`Class.Instance.Name|Name` of `Class.JointInstance.Part1|Part1`.\n",
+      "description": "A read-only string that reflects the `Class.Instance.Name|Name` of the\npart assigned to `Class.JointInstance.Part1|Part1` (the joint's child).\nThe value is derived from `Part1`, so writing to it has no effect. When\n`Class.JointInstance.Part1|Part1` is not set, this property is an empty\nstring.\n\nThe animation system uses this name to match the joint against the\ncorresponding pose channel in an animation, so a rig's part names must\nline up with the names authored in its animations.\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated",
+        "NotScriptable"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Animatable",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Physics"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Motor"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

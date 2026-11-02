@@ -1,0 +1,55 @@
+{
+  "symbol_id": "classes/Player/methods/Player:GetRankInGroupAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "1e516409881ae95739933951645e92ce17de4a30ee50acfbdecaebbb0a97bfc7",
+  "source_ordinals": [
+    12
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Player:GetRankInGroupAsync",
+      "summary": "Returns the player's rank in the group as an integer.\n",
+      "description": "This method returns the player's rank in the group as an integer between\n`0` and `255`, where `0` is a non-member and `255` is the group's owner.\nOnly public roles are considered.\n\nThis call may not yield the most up-to-date information. If a player\nleaves a group while they are in the experience, `GetRankInGroupAsync()`\nwill still think they're in that group until they leave. However, this\ndoes not happen when used with a `Class.LocalScript` because the method\ncaches results, so multiple calls of `GetRankInGroupAsync()` on the same\nplayer with the same group ID will yield the same result as when the\nmethod was first called with the given group ID. The caching behavior is\non a per-peer basis: a server does not share the same cache as a client.\n\nWhen a player joins a group in-experience due to a call to\n`Class.GroupService:PromptJoinAsync()`, any cached value for that player\nwill be cleared on the client where the prompt was shown.\n",
+      "code_samples": [
+        "Player-GetRankInGroup1"
+      ],
+      "parameters": [
+        {
+          "name": "groupId",
+          "type": "int64",
+          "default": null,
+          "summary": "The `groupId` of the specified group.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "int",
+          "summary": "The player's rank in the group.\n"
+        }
+      ],
+      "tags": [
+        "Yields",
+        "Deprecated"
+      ],
+      "deprecation_message": "This method returns only the rank value of the member's highest public\nrole. Use `Class.GroupService:GetRolesInGroupAsync()` instead, which\nreturns all public roles.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Players",
+        "Groups"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

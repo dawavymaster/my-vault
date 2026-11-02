@@ -1,0 +1,68 @@
+{
+  "symbol_id": "classes/PathfindingService/methods/PathfindingService:ComputeSmoothPathAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PathfindingService.yaml",
+  "source_sha256": "04354dfc9b854189540733bda58ca08760e487f82a74de280d9352178ff12be9",
+  "member_sha256": "1a48319a93330554c23537226816ea93a279e5f2a564f5c3cdecdd6fd88adc8c",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "PathfindingService:ComputeSmoothPathAsync",
+      "summary": "Computes and returns a smooth `Class.Path` between two\n`Datatype.Vector3|Vector3s`.\n",
+      "description": "This function computes and returns a smooth `Class.Path` between two\n`Datatype.Vector3|Vector3s`. This function fulfills the same purpose as\n`Class.PathfindingService:ComputeRawPathAsync()`, but creates a much\nsmoother path for an NPC to follow in comparison.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "start",
+          "type": "Vector3",
+          "default": null,
+          "summary": ""
+        },
+        {
+          "name": "finish",
+          "type": "Vector3",
+          "default": null,
+          "summary": ""
+        },
+        {
+          "name": "maxDistance",
+          "type": "float",
+          "default": null,
+          "summary": ""
+        }
+      ],
+      "returns": [
+        {
+          "type": "Path",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Yields",
+        "Deprecated"
+      ],
+      "deprecation_message": "This item has been superseded by\n`Class.PathfindingService:FindPathAsync()` which should be used in all new\nwork instead.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

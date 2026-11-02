@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/AudioEmitter/properties/AudioEmitter.DistanceAttenuation",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioEmitter.yaml",
+  "source_sha256": "2acb50f8c17352436b2da58488ef4652200904c6df4dee68d3e01a2494e4db5c",
+  "member_sha256": "26f82ff6dc981cb03799b255ac63468acf1a33739142ddc311ef9362b736e36c",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AudioEmitter.DistanceAttenuation",
+      "summary": "Represents how the perceived volume of the emitted sound changes as the\ndistance between a `Class.AudioListener` and the `Class.AudioEmitter`\nincreases.\n",
+      "description": "Represents a volume-over-distance curve that affects how loudly a\n`Class.AudioListener` will hear the `Class.AudioEmitter`, based on the\ndistance between them.\n\nThis property is internal and can't be accessed by scripts; it exists to\nsupport replication. See\n`Class.AudioEmitter:SetDistanceAttenuation()|SetDistanceAttenuation()` for\nusage details.\n",
+      "code_samples": [],
+      "type": "BinaryString",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "RobloxEngineSecurity",
+        "write": "RobloxEngineSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Emission",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

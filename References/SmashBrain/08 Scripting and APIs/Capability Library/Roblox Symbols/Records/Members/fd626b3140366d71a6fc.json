@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Humanoid/properties/Humanoid.WalkToPart",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "e26bce7e543773a071abbd06eb8a17f8b3aaeeda9d2d717653aef393e6c550ee",
+  "source_ordinals": [
+    35
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Humanoid.WalkToPart",
+      "summary": "A reference to a part whose position is trying to be reached by a\nhumanoid.\n",
+      "description": "`WalkToPart` is a reference to a `Class.BasePart` that the humanoid is\ntrying to reach, after having been prompted to do so via the\n`Class.Humanoid:MoveTo()|MoveTo()` method.\n\nWhen `WalkToPart` is set and a humanoid is actively trying to reach the\npart, it will keep updating its `Datatype.Vector3` goal to be the position\nof the part, plus the `Class.Humanoid.WalkToPoint|WalkToPoint` translated\nin object space relative to the rotation of the part. This can be\ndescribed in Luau as:\n\n```lua\ngoal = humanoid.WalkToPart.CFrame:PointToObjectSpace(humanoid.WalkToPoint)\n```\n\nNote that simply setting the value of `WalkToPart` is not sufficient to\nmake a humanoid start \"following\" a part. Call\n`Class.Humanoid:MoveTo()|MoveTo()` to initiate movement.\n",
+      "code_samples": [],
+      "type": "BasePart",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Control",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "AvatarBehavior"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

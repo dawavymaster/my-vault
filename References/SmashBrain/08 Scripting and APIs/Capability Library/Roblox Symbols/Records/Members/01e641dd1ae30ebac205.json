@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/StyleQuery/methods/StyleQuery:SetConditions",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/StyleQuery.yaml",
+  "source_sha256": "256431d737ec75e44cce3f0b9d3007c35a389381cc17d066d34957fb07523967",
+  "member_sha256": "2eaa6ffc465228e2ab7c17cac54dec6cf09b133cdd102ecaf1b6fd4791ebda7d",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "StyleQuery:SetConditions",
+      "summary": "Lets you declare and set multiple conditions of the `StyleQuery` at once.\n",
+      "description": "Similar to `Class.StyleQuery:SetCondition()|SetCondition()` but lets you\ndeclare and set multiple conditions of the `StyleQuery` at once. Each\n`name` parameter should be a valid condition of `StyleQuery`, and the\nassigned value should match the condition's value type, for example\n`Datatype.Vector2` for `MaxSize` or `Enum.PreferredInput` for\n`PreferredInput`.\n\nAttempts to assign invalid condition names such as `\"Size\"` or `\"Input\"`\nwill silently fail. Type mismatches such as `Datatype.UDim2` for `MaxSize`\nor `string` for `ReducedMotionEnabled` will also fail.\n\nTo set/update just one condition of a `StyleQuery`, see\n`Class.StyleQuery:SetCondition()|SetCondition()`.\n",
+      "code_samples": [
+        "StyleQuery-SetConditions"
+      ],
+      "parameters": [
+        {
+          "name": "conditions",
+          "type": "Dictionary",
+          "default": null,
+          "summary": "Dictionary of key-value pairs defining the conditions to set.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

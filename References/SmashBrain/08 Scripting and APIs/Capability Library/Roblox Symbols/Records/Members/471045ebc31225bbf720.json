@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/DataStoreKeyPages/properties/DataStoreKeyPages.Cursor",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DataStoreKeyPages.yaml",
+  "source_sha256": "13a9e6297eab35a6f1239fd099cceac07d6acebb05830051873127eea6c443e3",
+  "member_sha256": "cd5e59a6c0fb6709c1ec19e55520516d60529a874b2bdf7ddfd94dafa388203a",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "DataStoreKeyPages.Cursor",
+      "summary": "Marks the position from which the next page of keys is retrieved.\n",
+      "description": "A read-only pagination cursor that marks the position from which the next\npage of keys is retrieved. It defaults to an empty string.\n\nThe cursor advances as each page is retrieved. When you call\n`Class.Pages:AdvanceToNextPageAsync()`, a non-empty cursor is sent as the\nexclusive start key so the request returns the keys that follow the\ncurrent page; while it remains empty, the request fetches the first page.\nThe cursor is cleared once there are no more keys to return, at which\npoint `Class.Pages.IsFinished` becomes `true`.\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": [
+        "DataStore"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Pages"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

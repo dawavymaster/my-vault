@@ -1,0 +1,235 @@
+---
+title: MDN — `grid-column-end` CSS property
+date: '2026-10-24'
+tags:
+- research
+- studio-knowledge
+- mdn
+type: imported-reference
+source_url: https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/grid-column-end
+source_revision: c6a89971a820ca6b76479a7ffc1b32c09aae2415
+source_sha256: 00128d6ac76093256dd298d366564de1168a62aeb85f1a7e2f064c36705093fe
+review_status: automatically-converted; not individually manually studied
+implementation_status: examples not executed
+license: CC-BY-SA-2.5 prose; code terms depend on original date
+platform: Web APIs and studio tooling; not Roblox APIs
+source_prose_words: 383
+---
+
+# MDN — `grid-column-end` CSS property
+
+Related: [Topic index](INDEX.md) · [Scope and conversion guide](../READ%20ME.md) · [CSS: Cascading Style Sheets](Web-CSS--2f6ea8623d.md) · [Grid layout using line-based placement](Web-CSS-Guides-Grid_layout-Line-based_placement--5d70959501.md) · [`grid-column` CSS property](Web-CSS-Reference-Properties-grid-column--82eff410d2.md) · [`grid-column-start` CSS property](Web-CSS-Reference-Properties-grid-column-start--45b1abf320.md) · [`grid-row` CSS property](Web-CSS-Reference-Properties-grid-row--9323df9494.md) · [`grid-row-end` CSS property](Web-CSS-Reference-Properties-grid-row-end--46fc20b11e.md)
+
+> **Evidence:** licensed primary reference, automatically converted from a pinned source. Not a manual study or a tested SMASH implementation. Web-specific syntax must not be pasted into Luau.
+
+## Attribution and scope
+
+Original authors: **MDN contributors**. [Canonical page](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/grid-column-end) · [Pinned source](https://github.com/mdn/content/blob/c6a89971a820ca6b76479a7ffc1b32c09aae2415/files/en-us/web/css/reference/properties/grid-column-end/index.md) · [Contributor history](https://github.com/mdn/content/commits/c6a89971a820ca6b76479a7ffc1b32c09aae2415/files/en-us/web/css/reference/properties/grid-column-end/index.md).
+
+Prose and this converted prose derivative: [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/). Code examples have date-dependent CC0 or MIT terms; [complete upstream license](../Records/MDN-LICENSE.txt). Changes: local navigation, provenance metadata, template fallbacks and linked rather than copied media. Dynamic compatibility tables and executable samples are not bundled.
+
+- page-type: `css-property`
+- browser-compat: `css.properties.grid-column-end`
+
+## Reference text
+
+The **`grid-column-end`** [CSS](Web-CSS--2f6ea8623d.md) property specifies a grid item's end position within the grid column by contributing a line, a span, or nothing (automatic) to its grid placement, thereby specifying the block-end edge of its [grid area](https://developer.mozilla.org/en-US/docs/Glossary/grid%20areas).
+
+[MDN InteractiveExample — CSS Demo: grid-column-end](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/grid-column-end)
+
+```css interactive-example-choice
+grid-column-end: auto;
+```
+
+```css interactive-example-choice
+grid-column-end: 3;
+```
+
+```css interactive-example-choice
+grid-column-end: -1;
+```
+
+```css interactive-example-choice
+grid-column-end: span 3;
+```
+
+```html interactive-example
+<section class="default-example" id="default-example">
+  <div class="example-container">
+    <div class="transition-all" id="example-element">One</div>
+    <div>Two</div>
+    <div>Three</div>
+  </div>
+</section>
+```
+
+```css interactive-example
+.example-container {
+  border: 1px solid #c5c5c5;
+  display: grid;
+  grid-template-columns: 1fr 1.5fr 1fr;
+  grid-template-rows: repeat(3, minmax(40px, auto));
+  grid-gap: 10px;
+  width: 200px;
+}
+
+.example-container > div {
+  background-color: rgb(0 0 255 / 0.2);
+  border: 3px solid blue;
+}
+
+#example-element {
+  background-color: rgb(255 0 200 / 0.2);
+  border: 3px solid rebeccapurple;
+}
+```
+
+## Syntax
+
+```css
+/* Keyword value */
+grid-column-end: auto;
+
+/* <custom-ident> values */
+grid-column-end: some-grid-area;
+
+/* <integer> + <custom-ident> values */
+grid-column-end: 2;
+grid-column-end: some-grid-area 4;
+
+/* span + <integer> + <custom-ident> values */
+grid-column-end: span 3;
+grid-column-end: span some-grid-area;
+grid-column-end: 5 some-grid-area span;
+
+/* Global values */
+grid-column-end: inherit;
+grid-column-end: initial;
+grid-column-end: revert;
+grid-column-end: revert-layer;
+grid-column-end: unset;
+```
+
+### Values
+
+- `auto`
+  - : Contributes nothing to the grid item's placement, indicating auto-placement, an automatic span, or a default span of `1`. This is the default value.
+- `<custom-ident>`
+  - : Contributes the first line to the grid item's placement if there is a named line with the name `<custom-ident>-end`.
+
+    > [!NOTE]
+    > Named grid areas automatically generate implicit named lines of this form, so specifying `grid-column-end: foo;` will choose the end edge of that named grid area (unless another line named `foo-end` was explicitly specified before it).
+
+    Otherwise, this is treated as if the integer `1` had been specified along with the `<custom-ident>`.
+
+- `<integer> && <custom-ident>?`
+  - : Contributes the nth grid line to the grid item's placement. If a negative integer is given, it instead counts in reverse, starting from the end edge of the explicit grid.
+
+    If a name is given as a \<custom-ident>, only lines with that name are counted. If not enough lines with that name exist, all implicit grid lines are assumed to have that name for the purpose of finding this position.
+
+    An [integer](Web-CSS-Reference-Values-integer--909c18c811.md) value of `0` is invalid.
+
+- `span && [ <integer> || <custom-ident> ]`
+  - : Contributes a grid span to the grid item's placement such that the column end edge of the grid item's grid area is n lines from the start edge.
+
+    If a name is given as a \<custom-ident>, only lines with that name are counted. If not enough lines with that name exist, all implicit grid lines on the side of the explicit grid corresponding to the search direction are assumed to have that name for the purpose of counting this span.
+
+    If the \<integer> is omitted, it defaults to `1`. Negative integers or 0 are invalid.
+
+    The `<custom-ident>` cannot take the `span` and `auto` values.
+
+## Formal definition
+
+[MDN cssinfo](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/grid-column-end)
+
+## Formal syntax
+
+[MDN csssyntax](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/grid-column-end)
+
+## Examples
+
+### Setting column end for a grid item
+
+#### HTML
+
+```html
+<div class="wrapper">
+  <div class="box1">One</div>
+  <div class="box2">Two</div>
+  <div class="box3">Three</div>
+  <div class="box4">Four</div>
+  <div class="box5">Five</div>
+</div>
+```
+
+#### CSS
+
+```css
+.wrapper {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-auto-rows: 100px;
+}
+
+.box1 {
+  grid-column-start: 1;
+  grid-column-end: 4;
+  grid-row-start: 1;
+  grid-row-end: 3;
+}
+
+.box2 {
+  grid-column-start: 1;
+  grid-row-start: 3;
+  grid-row-end: 5;
+}
+```
+
+```css hidden
+* {
+  box-sizing: border-box;
+}
+
+.wrapper {
+  border: 2px solid #f76707;
+  border-radius: 5px;
+  background-color: #fff4e6;
+}
+
+.wrapper > div {
+  border: 2px solid #ffa94d;
+  border-radius: 5px;
+  background-color: #ffd8a8;
+  padding: 1em;
+  color: #d9480f;
+}
+
+.nested {
+  border: 2px solid #ffec99;
+  border-radius: 5px;
+  background-color: #fff9db;
+  padding: 1em;
+}
+```
+
+#### Result
+
+[Interactive live sample — open upstream](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/grid-column-end)
+
+## Specifications
+
+[Specification links — open upstream](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/grid-column-end)
+
+## Browser compatibility
+
+[Browser compatibility table — open upstream](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/grid-column-end)
+
+## See also
+
+- [grid-column-start](Web-CSS-Reference-Properties-grid-column-start--45b1abf320.md)
+- [grid-column](Web-CSS-Reference-Properties-grid-column--82eff410d2.md)
+- [grid-row-start](Web-CSS-Reference-Properties-grid-row-start--c1cf39fa51.md)
+- [grid-row-end](Web-CSS-Reference-Properties-grid-row-end--46fc20b11e.md)
+- [grid-row](Web-CSS-Reference-Properties-grid-row--9323df9494.md)
+- [Line-based placement with CSS grid](Web-CSS-Guides-Grid_layout-Line-based_placement--5d70959501.md)
+- Video: [Line-based placement](https://gridbyexample.com/video/series-line-based-placement/)

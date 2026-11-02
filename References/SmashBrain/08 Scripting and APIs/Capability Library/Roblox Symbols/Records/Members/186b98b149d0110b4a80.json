@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/EditableMesh/methods/EditableMesh:GetVertexFaceUV",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/EditableMesh.yaml",
+  "source_sha256": "651ee351f71685090ff2cd1583c46a71bf7e7dc20bef423a7b9e349ff05b5576",
+  "member_sha256": "d27e6659687fdda67593bc22286ac870868c1bc1cb621e7cf7dce45e266cf260",
+  "source_ordinals": [
+    58
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "EditableMesh:GetVertexFaceUV",
+      "summary": "Returns the UV ID of a vertex/face pair.\n",
+      "description": "Returns the UV ID assigned to a specific corner of a face, identified by\nthe vertex/face pair. This is useful when a vertex has a UV seam and you\nneed the UV for one particular face corner rather than all of them.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "vertexId",
+          "type": "int64",
+          "default": null,
+          "summary": "Vertex ID.\n"
+        },
+        {
+          "name": "faceId",
+          "type": "int64",
+          "default": null,
+          "summary": "Face ID.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "int64",
+          "summary": "UV ID of the vertex/face pair.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": [
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

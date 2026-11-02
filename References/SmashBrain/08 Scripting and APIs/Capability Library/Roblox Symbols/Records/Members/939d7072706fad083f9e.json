@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ParticleEmitter/properties/ParticleEmitter.Enabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ParticleEmitter.yaml",
+  "source_sha256": "d4c41ec398774118b8cf309ada64f4bf3b86525b03ec67edc577d205439ffefc",
+  "member_sha256": "64aea23eec7ea9ad16d9de0f03b50259f2f380238ddabc3bb191aca200e48103",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ParticleEmitter.Enabled",
+      "summary": "Determines if particles emit from the emitter.\n",
+      "description": "The **Enabled** property determines if particles emit from the emitter.\nSetting this to `false` stops further particles from spawning, but any\nexisting particles remain active until they expire. This property is\nuseful when you have a pre-made particle effect that you want to remain\ndisabled until you need it to emit particles.\n\nIf you want to clear all particles from a disabled emitter, call\n`Class.ParticleEmitter:Clear()|Clear()`. Then, if desired, call\n`Class.ParticleEmitter:Emit()|Emit()` on the emitter to emit and render\nparticles.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Emission",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

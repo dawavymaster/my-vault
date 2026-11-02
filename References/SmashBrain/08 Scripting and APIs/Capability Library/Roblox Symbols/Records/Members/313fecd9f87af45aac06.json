@@ -1,0 +1,55 @@
+{
+  "symbol_id": "classes/AnimationClipProvider/methods/AnimationClipProvider:GetClipEvaluatorAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AnimationClipProvider.yaml",
+  "source_sha256": "18ba037269e714a7518f393b54b4d539361951076ace77987f3277d9ee391430",
+  "member_sha256": "b9334a0762a1caee343f11fb5746ae0833ff5d49ec67de9255cf287aa1ad97d4",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AnimationClipProvider:GetClipEvaluatorAsync",
+      "summary": "Returns a `ClipEvaluator` for the `Class.AnimationClip` at the given\ncontent ID, loaded asynchronously.\n",
+      "description": "Fetches the `Class.AnimationClip` at the specified `assetId` and returns a\n`ClipEvaluator` that wraps it. A `ClipEvaluator` samples the clip at an\narbitrary time to produce an animation pose, so you can read animation\ndata directly instead of playing it back through an `Class.Animator`.\n\nThe `assetId` must be an animation asset on Roblox. Yields until the clip\nis loaded and should be wrapped in a `pcall`. Loads through the same path\nas\n`Class.AnimationClipProvider:GetAnimationClipAsync()|GetAnimationClipAsync`,\nat the local player animation priority.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "assetId",
+          "type": "ContentId",
+          "default": null,
+          "summary": "The content ID of the animation to load.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "ClipEvaluator",
+          "summary": "A `ClipEvaluator` that can sample the loaded `Class.AnimationClip`.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Animation"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

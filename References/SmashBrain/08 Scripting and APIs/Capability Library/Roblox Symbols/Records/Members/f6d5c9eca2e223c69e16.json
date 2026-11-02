@@ -1,0 +1,46 @@
+{
+  "symbol_id": "globals/Luau globals/functions/rawequal",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/globals/LuaGlobals.yaml",
+  "source_sha256": "8466a6059c989d8ebdbcfdfc15ee7737b53372af338866b7546f656f86e426ea",
+  "member_sha256": "a86b8192370907aa6d7b7d63c808b0c0e61ca287c8290e11a68405598bce716e",
+  "source_ordinals": [
+    13
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "rawequal",
+      "summary": "Returns whether `v1` is equal to `v2`, bypassing their metamethods.\n",
+      "description": "Checks whether `v1` is equal to `v2` without invoking the `__eq`\nmetamethod. The comparison uses primitive equality rules: values of\ndifferent types are never equal; `nil` equals only itself; numbers and\nvectors are compared by value; booleans are compared by value; and all\nreference types (tables, functions, threads, userdata) are compared by\nidentity (same object in memory).\n\nThis is useful when you need to compare two tables or userdata objects\nthat have an `__eq` metamethod and you want to test whether they are\nliterally the same object rather than semantically equal.\n\n```lua\nlocal a = setmetatable({}, {__eq = function() return true end})\nlocal b = setmetatable({}, {__eq = function() return true end})\nprint(a == b) --> true (metamethod fires)\nprint(rawequal(a, b)) --> false (different objects)\nprint(rawequal(a, a)) --> true (same object)\n```\n",
+      "parameters": [
+        {
+          "name": "v1",
+          "type": "Variant",
+          "default": null,
+          "summary": "The first variable to compare.\n"
+        },
+        {
+          "name": "v2",
+          "type": "Variant",
+          "default": null,
+          "summary": "The second variable to compare.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "bool",
+          "summary": "`true` if `v1` and `v2` are primitively equal without metamethod\ninvocation, `false` otherwise.\n"
+        }
+      ],
+      "tags": [],
+      "code_samples": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "global",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

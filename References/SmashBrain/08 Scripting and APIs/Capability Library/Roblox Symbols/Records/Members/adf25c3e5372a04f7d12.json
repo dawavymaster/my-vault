@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/CollectionService/events/CollectionService.TagRemoved",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/CollectionService.yaml",
+  "source_sha256": "8525cc659c47d3365a705a7924698befbc3f52488ce84185c73b601a3c5e86a3",
+  "member_sha256": "405719ac99585c0767992ad4a85bd17fb09cce626c8efd0c8d1681d5e684d48d",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "CollectionService.TagRemoved",
+      "summary": "Fires when a tag is removed from an instance and the removed tag is no\nlonger used anywhere in the place.\n",
+      "description": "This event fires when the last instance bearing a given tag leaves the\n`Class.DataModel` or has the tag removed, meaning no instance in the\n`Class.DataModel` still carries that tag. The event passes the tag name as\nits parameter.\n\n`TagRemoved` fires once per tag lifetime, not once per instance. To detect\nevery individual instance that loses a particular tag, use\n`Class.CollectionService:GetInstanceRemovedSignal()|GetInstanceRemovedSignal()`\ninstead.\n\nThe event fires asynchronously (deferred to the next resumption point),\nnot synchronously inside the removal operation that triggered it.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "tag",
+          "type": "string",
+          "default": null,
+          "summary": "The name of the tag that is no longer in use.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

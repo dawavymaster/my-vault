@@ -1,0 +1,63 @@
+{
+  "symbol_id": "classes/SocialService/methods/SocialService:CanSendGameInviteAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SocialService.yaml",
+  "source_sha256": "574cd9b785d9d91e8688c0b7828cefe24475dc74083c43147d5b81b8284554a6",
+  "member_sha256": "5e14e1f278834310ff0d4c2c11cc53d07612b5cfabab19ac20e093cd3c356113",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "SocialService:CanSendGameInviteAsync",
+      "summary": "Indicates whether the given `Class.Player` can invite other players.\n",
+      "description": "`Class.SocialService:CanSendGameInviteAsync()|CanSendGameInviteAsync()`\nreturns `true` if the given `Class.Player` can invite other players to the\ncurrent experience. You should always use the result of this method before\ncalling `Class.SocialService:PromptGameInvite()|PromptGameInvite()` since\nthe ability to invite players may vary depending on the platform or\nplayer.\n\nSee\n[Player Invite Prompts](../../../production/promotion/invite-prompts.md)\nfor more details on implementing player invite prompts, customizing\nprompts and notifications, and using launch data.\n",
+      "code_samples": [
+        "sending-a-game-invite"
+      ],
+      "parameters": [
+        {
+          "name": "player",
+          "type": "Instance",
+          "default": null,
+          "summary": "The `Class.Player` instance of the player potentially sending an\ninvite.\n"
+        },
+        {
+          "name": "recipientId",
+          "type": "User",
+          "default": "U1.AQAAAAAAAAAAAAAAAAAAAAA",
+          "summary": "Optional `Class.Player.UserId` of the potential **recipient**, used to\ncheck whether the sender can invite that specific recipient.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": "Whether the specified player can send an invite.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Social"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

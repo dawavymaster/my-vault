@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/UIGridLayout/properties/UIGridLayout.AbsoluteCellSize",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UIGridLayout.yaml",
+  "source_sha256": "d9a9cd4816984fd82bac3c05f1daff9a5034e927b9b72f6a1abda52e2a36af0e",
+  "member_sha256": "0536d181bb37dab8787bf111400b0e0f46c671deec5b79fd685b540fca12e965",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UIGridLayout.AbsoluteCellSize",
+      "summary": "The absolute size of each element in the grid.\n",
+      "description": "Provides the size of each element of the grid in offsets. Read-only. Not\naffected by any `Class.UIScale`, `Class.UISizeConstraint` or\n`Class.UIAspectRatioConstraint` applied to any individual element in the\ngrid.\n",
+      "code_samples": [],
+      "type": "Vector2",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "Unsafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "UIGridStyleLayout"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/BasePart/methods/BasePart:GetConnectedParts",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BasePart.yaml",
+  "source_sha256": "f5d0f480c5d10d86fd1a197ce1594cc54e5f6308679975e1a28235704c4f4e1e",
+  "member_sha256": "b4b09b88abf1f9bac63457b1af20b2b9ca87641500d76cab22ba4461cde96bc3",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "BasePart:GetConnectedParts",
+      "summary": "Returns a table of parts connected to the object by any kind of rigid\njoint.\n",
+      "description": "Returns a table of parts connected to the object by any kind of rigid\njoint.\n\nIf `recursive` is true this function will return all of the parts in the\nassembly rigidly connected to the BasePart.\n\n#### Rigid Joints\n\nWhen a joint connects two parts together `(Part0 → Part1)`, a joint is\n**rigid** if the physics of `Part1` are completely locked down by `Part0`.\nThis only applies to the following joint types:\n\n- `Class.Weld`\n- `Class.Snap`\n- `Class.ManualWeld`\n- `Class.Motor`\n- `Class.Motor6D`\n- `Class.WeldConstraint`\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "recursive",
+          "type": "boolean",
+          "default": false,
+          "summary": "A table of parts connected to the object by any kind of\n`Class.JointInstance|joint`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "List<BasePart>",
+          "summary": "An array of `Class.BasePart|BaseParts` connected to this part by rigid\njoints. If `recursive` is true, includes all parts in the assembly.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

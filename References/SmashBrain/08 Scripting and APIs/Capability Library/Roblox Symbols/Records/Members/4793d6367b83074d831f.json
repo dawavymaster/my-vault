@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ProceduralModel/properties/ProceduralModel.Size",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ProceduralModel.yaml",
+  "source_sha256": "6adc3c89e3e483c92b269c57144e8e6afd6924f349671d1e892bcd405b7233f1",
+  "member_sha256": "59e49431d02d5db3bdfc0960555059c6e18c29b60601eaa086c2861ef5c33828",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ProceduralModel.Size",
+      "summary": "Defines the bounding volume used for generation.\n",
+      "description": "The `Size` of a `ProceduralModel` defines the bounding volume used for\ngeneration.\n\nIn a standard model, size is a derived output value based on its contents\nand can be queried using `Class.Model:GetBoundingBox()|GetBoundingBox()`.\nA procedural model inverts this relationship: `Size` is an **input** that\ndetermines how generation occurs, and is explicitly set as a property.\n\nThe `Size` property represents the **physical** dimensions of the\n`ProceduralModel` and is affected by `Class.Model.ScaleTo|ScaleTo`. The\n`OnGenerate` function in a generator module doesn't need to account for\nposition or scaling: it produces a result of the specified `Size` around\nthe origin at a scale of 1, and the procedural model system automatically\nuses `Class.PVInstance:PivotTo()|PivotTo()` and\n`Class.Model:ScaleTo()|ScaleTo()` to place and scale the output in the\n`ProceduralModel`.\n",
+      "code_samples": [],
+      "type": "Vector3",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Transform",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Model"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

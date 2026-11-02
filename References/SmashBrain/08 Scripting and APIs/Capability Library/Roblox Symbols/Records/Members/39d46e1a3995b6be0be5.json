@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/StudioCaptureService/methods/StudioCaptureService:RequestScreenshotPermissionAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/StudioCaptureService.yaml",
+  "source_sha256": "915cb8ea15a506416657c68a0b90f9ba4fad76bf3c40a03ff9ae89e7c9acf544",
+  "member_sha256": "294b645431842161e6c97202d3b630584063da220528c07c132b7ef18df5c543",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "StudioCaptureService:RequestScreenshotPermissionAsync",
+      "summary": "Requests the user's permission for the plugin to capture screenshots from\nthe Studio 3D view.\n",
+      "description": "This yielding function asks the user to grant the plugin permission to\ncapture screenshots from their Studio 3D view, returning `true` if\npermission is granted and `false` otherwise. It can return immediately\nwithout prompting when the plugin's permission is already known from an\nearlier session, and it returns `false` without prompting when the global\nscreenshot setting is disabled.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": "A boolean that is `true` if the user granted permission and `false`\notherwise.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,29 @@
+{
+  "symbol_id": "datatypes/Vector3/properties/Vector3.Unit",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/Vector3.yaml",
+  "source_sha256": "99ed47e83a497cf71f7d4cd1fdb9149a276ea292d69b649959c0bdee34737971",
+  "member_sha256": "b71cd8b5e9300a7fa7f4c9201577ee376ec3681df94f6e060695330d125eed0e",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Vector3.Unit",
+      "type": "Vector3",
+      "summary": "A normalized copy of the `Datatype.Vector3` - one that has the same\ndirection as the original but a magnitude of `1`.\n",
+      "description": "A normalized copy of the `Datatype.Vector3` — one that has the same\ndirection as the original but a magnitude of `1`. This is useful when you\nneed only the direction of a vector without its length, for example to get\na movement direction regardless of speed.\n\nIf the vector has a magnitude of `0` (i.e. all components are zero), the\nresulting `Unit` vector will have `NaN` components. Check\n`Datatype.Vector3.Magnitude|Magnitude` before using `Unit` when the vector\nmay be zero-length.\n\n```lua\nlocal v = Vector3.new(3, 4, 0)\nprint(v.Unit)      --> 0.6, 0.8, 0\nprint(v.Unit.Magnitude) --> 1\n```\n",
+      "default": null,
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

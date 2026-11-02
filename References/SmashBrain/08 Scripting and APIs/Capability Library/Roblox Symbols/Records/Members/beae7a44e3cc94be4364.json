@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/BaseWrap/properties/BaseWrap.CageMeshContent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BaseWrap.yaml",
+  "source_sha256": "0c248e8afdae717181ca8ec8d70ac0fdc50c14e5645958712b73e9ab9fa66675",
+  "member_sha256": "7052bb10fad0b346cc202c549d3333aa86ae176e5f937e76984ffc2051de734a",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BaseWrap.CageMeshContent",
+      "summary": "The cage mesh this wrap uses to deform geometry, stored as a\n`Datatype.Content` value.\n",
+      "description": "The cage mesh this wrap uses to deform geometry, stored as a\n`Datatype.Content` value that can reference an uploaded mesh asset or an\nin-memory `Class.EditableMesh`. Set automatically by the Importer. It is\nthe backing store for `Class.BaseWrap.CageMeshId`: that property reads the\nmesh ID from this content, and setting either keeps both in sync and\nraises a change on both.\n\nDefaults to an empty `Datatype.Content`. Without a valid cage, the wrap\ncannot contribute to layered clothing deformation for `Class.WrapLayer` or\n`Class.WrapTarget`.\n",
+      "code_samples": [],
+      "type": "Content",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "PluginSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

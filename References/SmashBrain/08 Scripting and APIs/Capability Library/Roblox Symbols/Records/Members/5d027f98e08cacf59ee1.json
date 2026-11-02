@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/StyleSheet/methods/StyleSheet:SetDerives",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/StyleSheet.yaml",
+  "source_sha256": "f328028caa366209f1bf3d9a3cd3645eea28ca61f6a4fc0442922e102a5c4e3f",
+  "member_sha256": "21f56ae8ba4c03d8dea2a469597f5692be1277293f700b8eee7dbdd5314fbc28",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "StyleSheet:SetDerives",
+      "summary": "Sets the `StyleSheet` to derive `Class.StyleRule|StyleRules` and token\ndefinitions from one or more other `StyleSheets`.\n",
+      "description": "Sets the `StyleSheet` to derive `Class.StyleRule|StyleRules` and token\ndefinitions from one or more other `StyleSheets` in the order they are\nlisted. This method spawns the appropriate `Class.StyleDerive` instances\nand sets their priorities to establish the specified derivations.\n\n```lua\nlocal ReplicatedStorage = game:GetService(\"ReplicatedStorage\")\n\nlocal coreSheet = ReplicatedStorage:FindFirstChild(\"CoreSheet\")\n\n-- Create a tokens style sheet\nlocal tokensSheet = Instance.new(\"StyleSheet\")\ntokensSheet.Name = \"Tokens\"\ntokensSheet.Parent = ReplicatedStorage\n-- Set tokens (attributes) on tokens sheet\ntokensSheet:SetAttribute(\"LightGray\", Color3.new(0.9, 0.9, 0.9))\ntokensSheet:SetAttribute(\"DarkGray\", Color3.new(0.2, 0.2, 0.2))\n\n-- Create theme style sheets\nlocal lightThemeSheet = Instance.new(\"StyleSheet\")\nlightThemeSheet.Name = \"LightTheme\"\nlightThemeSheet:SetAttribute(\"Background\", \"$LightGray\")\nlightThemeSheet.Parent = ReplicatedStorage\nlocal darkThemeSheet = Instance.new(\"StyleSheet\")\ndarkThemeSheet.Name = \"DarkTheme\"\ndarkThemeSheet:SetAttribute(\"Background\", \"$DarkGray\")\ndarkThemeSheet.Parent = ReplicatedStorage\n\n-- Set theme sheets to derive from tokens sheet\nlightThemeSheet:SetDerives({ tokensSheet })\ndarkThemeSheet:SetDerives({ tokensSheet })\n\nlocal themeDerive = Instance.new(\"StyleDerive\")\nthemeDerive.Parent = coreSheet\nthemeDerive.StyleSheet = lightThemeSheet\n\n-- Function to dynamically change the derived theme for the core sheet\nlocal function changeTheme()\n\tif themeDerive.StyleSheet == lightThemeSheet then\n\t\tthemeDerive.StyleSheet = darkThemeSheet\n\telseif themeDerive.StyleSheet == darkThemeSheet then\n\t\tthemeDerive.StyleSheet = lightThemeSheet\n\tend\nend\n```\n\nNote that if you've created a design using the\n[Style Editor](../../../ui/styling/editor.md), the **StyleSheet** sheet in\nthe **Design** folder of `Class.ReplicatedStorage` will contain a\n`Class.StyleDerive` to the **BaseStyleSheet** also in the **Design**\nfolder. When setting derives with `SetDerives()`, be sure to include the\nbase style sheet in the spot of least priority in relation to other\n`StyleSheets` in the `derives` array.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "derives",
+          "type": "Instances",
+          "default": null,
+          "summary": "Array of other `StyleSheets` to derive `Class.StyleRule|StyleRules`\nand token definitions from.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "StyleBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

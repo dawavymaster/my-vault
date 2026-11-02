@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/DragDetector/properties/DragDetector.MaxDragTranslation",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DragDetector.yaml",
+  "source_sha256": "92e6c2d5dbaadfdfd750fa1a420fee657804cccc39d4c2a7c1543f0126eb133a",
+  "member_sha256": "b78e72e73bb04c5cb2c59fd316f6dfd857036be03b29e3822c01ee49f072e878",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "DragDetector.MaxDragTranslation",
+      "summary": "Along with `Class.DragDetector.MinDragTranslation|MinDragTranslation`,\nimpedes the drag detector's attempts to generate motion.\n",
+      "description": "In any dimension, if this is greater than\n`Class.DragDetector.MinDragTranslation|MinDragTranslation`, translation\nwill be clamped within that range.\n\nThis is not a constraint; it merely impedes the drag detector's attempts\nto generate motion in order to remain within limits. See\n`Class.DragDetector:AddConstraintFunction()|AddConstraintFunction()` to\nadd custom constraint to a drag.\n",
+      "code_samples": [],
+      "type": "Vector3",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Drag Limits",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics",
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "ClickDetector"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

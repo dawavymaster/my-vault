@@ -1,0 +1,54 @@
+{
+  "symbol_id": "classes/MLSession/methods/MLSession:ForwardAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MLSession.yaml",
+  "source_sha256": "944e68cc04872752a5d519c43dcab92e2eeb45532eb509c5cd98697b51cb60f9",
+  "member_sha256": "06bf0bebec4d8356bd3e595087e385473d4d3e798827c3dd9eaf92d3ddf16d40",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "MLSession:ForwardAsync",
+      "summary": "Runs the session's model on the given input and asynchronously returns the\nmodel's output.\n",
+      "description": "Runs inference for the session's loaded model.\n\nIf the model declares a dynamic output dimension, the call errors. Calling\nthis method on a session with no valid loaded model also errors.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "data",
+          "type": "Dictionary",
+          "default": null,
+          "summary": "A dictionary mapping each of the model's input names to that input's\ntensor, given as a nested array of numbers matching the input's shape.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Dictionary",
+          "summary": "A dictionary mapping each of the model's output names to that output's\ntensor, given as a nested array of numbers matching the output's\nshape.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

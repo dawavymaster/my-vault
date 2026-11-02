@@ -1,0 +1,28 @@
+{
+  "symbol_id": "datatypes/DateTime/constructors/DateTime.now",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/DateTime.yaml",
+  "source_sha256": "10c5543141c52c17a0b46ad001f0c9e8c73ae84281fa3e59938debde8a5e056c",
+  "member_sha256": "4e435e68ee263cc3d9cc6e12c2da481cb399c576b549e5ff442fca1592c14ca8",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "constructors",
+  "source_members": [
+    {
+      "name": "DateTime.now",
+      "summary": "Returns a `Datatype.DateTime` representing the current moment in time.\n",
+      "description": "Returns a new `Datatype.DateTime` representing the current moment in time,\nusing the device's local clock. Most operating systems automatically sync\ntheir local time against online time servers, so this should be within a\nfew hundred milliseconds. However, users can easily disable sync behavior\nand set the system time to anything they want; for synchronized time\nbetween client and server, use `Class.Workspace:GetServerTimeNow()`\ninstead.\n\nWhen you need to precisely measure the time elapsed between two points in\ntime, like when testing performance, use `Library.os.clock()` instead.\n",
+      "parameters": [],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

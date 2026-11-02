@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/TextChatService/callbacks/TextChatService.OnChatWindowAdded",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextChatService.yaml",
+  "source_sha256": "303df4257784e0036ff24b2676c8f9e6e34e9084a995182c6daaa95212d50120",
+  "member_sha256": "77be915927375b869e1c605c878074a2f64a68f709b1f2eed1a0fa8ca1dbb809",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "callbacks",
+  "source_members": [
+    {
+      "name": "TextChatService.OnChatWindowAdded",
+      "summary": "Called when a new message is about to be displayed in the chat window.\nThis can only be implemented on the client.\n",
+      "description": "Called when a new message is about to be displayed in the chat window.\nThis can only be implemented on the client.\n\nUse this to customize individual messages that appear in the chat window.\nIf this callback returns a `Class.ChatWindowMessageProperties`, those\nproperties will be applied to the associated message, overriding\n`Class.ChatWindowConfiguration` properties. If a `Class.UIGradient` is\nparented under `Class.ChatWindowMessageProperties`, it will also override\nthe `Class.ChatWindowConfiguration.TextColor3|TextColor3` property defined\nin `Class.ChatWindowConfiguration`.\n\nWhen bound to the client sending a message, this callback is run twice:\nfirst when the message is initially sent and received locally, then again\nwhen the client receives the result of the filtered message from the\nserver.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "message",
+          "type": "TextChatMessage",
+          "default": null,
+          "summary": "The incoming `Class.TextChatMessage`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "If a `Class.ChatWindowMessageProperties` is returned, its properties\noverride the `Class.ChatWindowConfiguration` properties.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Chat"
+      ],
+      "writeCapabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/StarterPlayer/properties/StarterPlayer.AllowCustomAnimations",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/StarterPlayer.yaml",
+  "source_sha256": "cf10175de35b815f3db69b18618dadc40e24d5ee8c4c7880dc7d6d06c043273a",
+  "member_sha256": "0623350350c26682ed7ad6db1f161e0fc6f5f8e5dbcc836d0817b0ab5ac935ef",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "StarterPlayer.AllowCustomAnimations",
+      "summary": "Describes the current game's permission levels regarding custom avatar\nanimations from the website.\n",
+      "description": "This property describes the current game's permission levels regarding\ncustom avatar `Class.Animation|Animations` from the website.\n\nAs such, this value cannot be changed from within the game. It can only be\nchanged by changing the game's permission levels within the game's\nsetting's page on the website.\n\nThis property is not intended for use in the game.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [
+        "Hidden"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "RobloxScriptSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Character",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

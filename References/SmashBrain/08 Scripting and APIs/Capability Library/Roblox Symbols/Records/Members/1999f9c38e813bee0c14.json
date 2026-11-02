@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/AudioAnalyzer/properties/AudioAnalyzer.SpectrumEnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioAnalyzer.yaml",
+  "source_sha256": "4caeadb809a5a83dd5a54d8860378521d5fcdf8d2822f71854a3e9a774aa9915",
+  "member_sha256": "a2be96ad468c92ed34b6726f72b2e7e872f82150bf919aff37e47654d18b517d",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AudioAnalyzer.SpectrumEnabled",
+      "summary": "Enables usage of `Class.AudioAnalyzer:GetSpectrum|GetSpectrum`.\n",
+      "description": "Enables usage of `Class.AudioAnalyzer:GetSpectrum|GetSpectrum()`. If\n`false`, `Class.AudioAnalyzer:GetSpectrum|GetSpectrum()` returns an empty\narray, but the CPU overhead of the `Class.AudioAnalyzer` is dramatically\nreduced. This means that if you are only analyzing the **volume** of an\naudio stream, you can disable this property to improve performance.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Metering",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

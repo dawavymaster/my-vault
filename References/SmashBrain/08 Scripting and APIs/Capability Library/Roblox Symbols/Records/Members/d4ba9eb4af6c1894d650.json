@@ -1,0 +1,52 @@
+{
+  "symbol_id": "classes/ScriptEditorService/events/ScriptEditorService.TextDocumentDidChange",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ScriptEditorService.yaml",
+  "source_sha256": "4e75d7381c94ecd73d41a2ae65055f13daaecf982b30b0c926b193248363f55e",
+  "member_sha256": "27405e310626fee4d9c8a5aa101d8e4b515e3a42c78fa682753ee032e6502c6e",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "ScriptEditorService.TextDocumentDidChange",
+      "summary": "Fires just after a `Class.ScriptDocument` changes.\n",
+      "description": "Fires just after a `Class.ScriptDocument` changes. The `textChanged` is an\narray of change structures of the format:\n\n`{ range : { start : { line : number, character : number }, end : { line : number, character : number } }, text: string }`\n",
+      "code_samples": [
+        "ScriptEditorService-TextDocumentDidChange"
+      ],
+      "parameters": [
+        {
+          "name": "document",
+          "type": "ScriptDocument",
+          "default": null,
+          "summary": "The `Class.ScriptDocument` that changed.\n"
+        },
+        {
+          "name": "changesArray",
+          "type": "Variant",
+          "default": null,
+          "summary": "An array of change structures, each describing a range that was\nreplaced and the new text.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

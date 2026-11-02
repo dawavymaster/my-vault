@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/JointInstance/properties/JointInstance.C1",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/JointInstance.yaml",
+  "source_sha256": "7d47c6bab25bc8f5a517c2e3a29f0c176f5bf397c73218a86a66d806af28380c",
+  "member_sha256": "2d84d558f88799efe36285daf3aa2c17fa8ec0051d31aca6d8f4ebc6d3a56136",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "JointInstance.C1",
+      "summary": "Subtracted from the `Class.JointInstance.C0|C0` property to create an\noffset point for `Class.JointInstance.Part1|Part1`.\n",
+      "description": "This property is subtracted from the `Class.JointInstance.C0|C0` property\nto create an offset point for `Class.JointInstance.Part1|Part1`.\n\nWhen animating a `Class.Motor6D`, it's recommended to tween its\n`Class.Motor6D.Transform|Transform` property instead of `C1`.\n",
+      "code_samples": [],
+      "type": "CFrame",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/Stats/properties/Stats.FrameTime",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Stats.yaml",
+  "source_sha256": "8a22b1eec1f9859a7ed1bca1216c63ba001e2bdf2d7f01c64c71a4f77176a156",
+  "member_sha256": "856acdfcaecb4f967e6a30559eefaebc887d1b53b8b255fb88e997b6a4095d10",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Stats.FrameTime",
+      "summary": "A measurement of how long it takes for the engine to process all tasks\nrequired to render a frame.\n",
+      "description": "This property is only available in client scripts and is a measurement of\nhow long it took to render the most-recent frame in seconds. Divide `1` by\nthis value to calculate an FPS value for the frame time. High frame times\nare indicative of performance problems on the device. Consider using the\n[MicroProfiler](/studio/microprofiler) to troubleshoot.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

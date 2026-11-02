@@ -1,0 +1,52 @@
+{
+  "symbol_id": "libraries/buffer/functions/buffer.writeu32",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/libraries/buffer.yaml",
+  "source_sha256": "bb6ec48b6068c30d5876d2efacbe6318ac676521ae186c602f6658045084db8a",
+  "member_sha256": "98e59b4f5e945d5127f89548102adeec4454fa7f870a6c32408347db24fd43e0",
+  "source_ordinals": [
+    19
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "buffer.writeu32",
+      "summary": "Writes a 32-bit unsigned integer to the buffer.\n",
+      "description": "Writes data to the buffer by converting the number into a 32-bit unsigned\ninteger and reinterpreting it as individual bytes.\n",
+      "parameters": [
+        {
+          "name": "b",
+          "type": "buffer",
+          "default": null,
+          "summary": "The buffer to write to.\n"
+        },
+        {
+          "name": "offset",
+          "type": "number",
+          "default": null,
+          "summary": "Offset from the beginning of the buffer memory, starting from `0`.\n"
+        },
+        {
+          "name": "value",
+          "type": "number",
+          "default": null,
+          "summary": "An integer number in range [0, 4,294,967,295].\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "code_samples": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "library",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

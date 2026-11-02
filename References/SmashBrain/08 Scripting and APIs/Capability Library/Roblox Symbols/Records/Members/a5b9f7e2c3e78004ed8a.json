@@ -1,0 +1,31 @@
+{
+  "symbol_id": "datatypes/UDim2/math_operations/-",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/UDim2.yaml",
+  "source_sha256": "9ff6b95106a281360b35b1ac2092eabb6a19498c6ae2c759df175c726eac3273",
+  "member_sha256": "4cdee339cfef3552b3bf17dc515f8dd907b22729092e4959aafb2cf130055841",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "math_operations",
+  "source_members": [
+    {
+      "name": "-",
+      "operation": "-",
+      "summary": "Produces a `Datatype.UDim2` with components that are the difference of the\nrespective components of the two `Datatype.UDim2` objects.\n",
+      "description": "Subtracts both the scale and offset of each axis independently: the\nresult's X scale is the first X scale minus the second, the result's X\noffset is the first X offset minus the second, and likewise for Y.\n\n```lua\nlocal a = UDim2.new(1, 100, 1, 50)\nlocal b = UDim2.new(0.5, 30, 0, 10)\nlocal c = a - b  -- UDim2.new(0.5, 70, 1, 40)\n```\n",
+      "type_a": "UDim2",
+      "type_b": "UDim2",
+      "return_type": "UDim2",
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

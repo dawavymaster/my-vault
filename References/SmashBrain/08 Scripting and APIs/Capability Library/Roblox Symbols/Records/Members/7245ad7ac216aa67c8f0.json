@@ -1,0 +1,29 @@
+{
+  "symbol_id": "datatypes/FloatCurveKey/properties/FloatCurveKey.Value",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/FloatCurveKey.yaml",
+  "source_sha256": "1a599859f632c49a9c5e1d42eb922e06435ccea2e23bc104496ac952588d4981",
+  "member_sha256": "a2355700355ace2eecbd21b865415c23b7385bd3d496a5b0a150846a2192eb3c",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "FloatCurveKey.Value",
+      "type": "number",
+      "summary": "The value of this `Datatype.FloatCurveKey`.\n",
+      "description": "The numerical output value at this key's position on the curve. The\ndefault value is `0`. When a `Class.FloatCurve` is sampled at this key's\n`Datatype.FloatCurveKey.Time|Time`, the curve evaluates to this value\n(subject to any interpolation with neighboring keys depending on the\nsampling time).\n",
+      "default": null,
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

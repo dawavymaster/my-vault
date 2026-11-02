@@ -1,0 +1,154 @@
+{
+  "track": "Engineering and Reliability",
+  "date": "2026-10-24",
+  "study_count": 12,
+  "study_body_words": 8674,
+  "primary_sources": 14,
+  "new_videos": 0,
+  "new_images": 0,
+  "implementation_tested": false,
+  "studies": [
+    {
+      "file": "01 Clock domains and contact evidence.md",
+      "title": "Clock domains and contact evidence",
+      "body_words": 711,
+      "sha256": "186544cc341135c6ac77db1e8ad67385f37f44ce6afe754990a8f77cc86a1bdc",
+      "source_ids": [
+        "riot-clock"
+      ],
+      "evidence": "primary-source text review plus original production guidance",
+      "runtime_tested": false
+    },
+    {
+      "file": "02 First divergence and causal journals.md",
+      "title": "First divergence and causal journals",
+      "body_words": 721,
+      "sha256": "f06e3f24ab2a9937051a00903f81946f719a921cb22ad4ca6be3fe7456d78d92",
+      "source_ids": [
+        "riot-determinism"
+      ],
+      "evidence": "primary-source text review plus original production guidance",
+      "runtime_tested": false
+    },
+    {
+      "file": "03 Prediction without false contact.md",
+      "title": "Prediction without false contact",
+      "body_words": 723,
+      "sha256": "0a47875b247358fceb6fb7caf2dc725fb5cca8deb2e6e32e7008d9eafc6325a0",
+      "source_ids": [
+        "riot-netcode"
+      ],
+      "evidence": "primary-source text review plus original production guidance",
+      "runtime_tested": false
+    },
+    {
+      "file": "04 Performance budgets and worst moments.md",
+      "title": "Performance budgets and worst moments",
+      "body_words": 727,
+      "sha256": "e9680e353ad214a57f4ad97baea868e51ad1d4b42f943da0adef453c4934ac16",
+      "source_ids": [
+        "riot-128"
+      ],
+      "evidence": "primary-source text review plus original production guidance",
+      "runtime_tested": false
+    },
+    {
+      "file": "05 Resource leases and stale callbacks.md",
+      "title": "Resource leases and stale callbacks",
+      "body_words": 736,
+      "sha256": "f3aad2a8582e200c0d71a9bc5573282e8e1e8f226ed9f3bbba3e5547d06bbb8b",
+      "source_ids": [
+        "roblox-improve"
+      ],
+      "evidence": "primary-source text review plus original production guidance",
+      "runtime_tested": false
+    },
+    {
+      "file": "06 Save fencing and durable awards.md",
+      "title": "Save fencing and durable awards",
+      "body_words": 690,
+      "sha256": "1ad9d7648bd01a5a931314114eb365e2ab06a77d18a816b30a2b080c864c3a79",
+      "source_ids": [
+        "roblox-data"
+      ],
+      "evidence": "primary-source text review plus original production guidance",
+      "runtime_tested": false
+    },
+    {
+      "file": "07 Remote validation and bounded evidence.md",
+      "title": "Remote validation and bounded evidence",
+      "body_words": 731,
+      "sha256": "c02f0b222b417409861f462f0162de17691a70e8e4f958b4e581b21a52855761",
+      "source_ids": [
+        "roblox-security"
+      ],
+      "evidence": "primary-source text review plus original production guidance",
+      "runtime_tested": false
+    },
+    {
+      "file": "08 Assembly physics and ownership transitions.md",
+      "title": "Assembly physics and ownership transitions",
+      "body_words": 692,
+      "sha256": "bef89dad320fc7cb5bc81cf7ddc13fd6522d039c27e13bef848713ab6aa67338",
+      "source_ids": [
+        "roblox-assemblies",
+        "roblox-ownership"
+      ],
+      "evidence": "primary-source text review plus original production guidance",
+      "runtime_tested": false
+    },
+    {
+      "file": "09 Scenario load tests and trustworthy gates.md",
+      "title": "Scenario load tests and trustworthy gates",
+      "body_words": 733,
+      "sha256": "14070494815455e08a9491eaaef7aa60145d08a03ebb232348605b4db6fec155",
+      "source_ids": [
+        "riot-load",
+        "riot-bvs"
+      ],
+      "evidence": "primary-source text review plus original production guidance",
+      "runtime_tested": false
+    },
+    {
+      "file": "10 Blender artifact identity and review gates.md",
+      "title": "Blender artifact identity and review gates",
+      "body_words": 725,
+      "sha256": "42e4375e4cc4244a7c9ce1f1dafb3084e98f2154661cae0446f757d7a530487e",
+      "source_ids": [
+        "riot-pipeline"
+      ],
+      "evidence": "primary-source text review plus original production guidance",
+      "runtime_tested": false
+    },
+    {
+      "file": "11 Streaming absence and cinematic readiness.md",
+      "title": "Streaming absence and cinematic readiness",
+      "body_words": 744,
+      "sha256": "5c82781de1fc88150c921465392b2e57d948340906b8e27354eb6bbecd998b75",
+      "source_ids": [
+        "roblox-streaming"
+      ],
+      "evidence": "primary-source text review plus original production guidance",
+      "runtime_tested": false
+    },
+    {
+      "file": "12 Accessibility as an input contract.md",
+      "title": "Accessibility as an input contract",
+      "body_words": 741,
+      "sha256": "49141efd6525c3353c24c0519ffcd0ba135a97e49c6f667a2a289afc5017d78d",
+      "source_ids": [
+        "xag107"
+      ],
+      "evidence": "primary-source text review plus original production guidance",
+      "runtime_tested": false
+    }
+  ],
+  "limitations": [
+    "No live-game or Blender implementation tests",
+    "No continuous video or audio review",
+    "No claim of doubling the full vault",
+    "No claim of permanent model training",
+    "Primary sources concentrated in Riot, Roblox and Microsoft; other studios not claimed"
+  ],
+  "source_registry": "source_registry.json"
+}

@@ -1,0 +1,68 @@
+{
+  "symbol_id": "classes/AvatarCreationService/methods/AvatarCreationService:AutoSetupAvatarAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AvatarCreationService.yaml",
+  "source_sha256": "8be8fc6c7812191145926b99f1b1db6f7a87ba558ee23fdfd3079287156ce863",
+  "member_sha256": "7a300f8008898ac622f63d437a24c058b9dea93c30bd180d2a3143e426c79b72",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AvatarCreationService:AutoSetupAvatarAsync",
+      "summary": "Automatically sets up a custom `Class.Model` and/or avatar accessories.\n",
+      "description": "Automatically sets up a custom `Class.Model` as an avatar asset. This\nmethod returns a `string` generation ID which can be passed to\n`Class.AvatarCreationService:LoadGeneratedAvatarAsync()|LoadGeneratedAvatarAsync()`\nto load the generated avatar and return a `Class.HumanoidDescription` with\nall the generated instances and properties. The load method can be called\non both the server and client, allowing the generated avatar to be loaded\nin both places (on the client for previewing, and on the server for saving\nthe generated avatar to the player's inventory using\n`Class.AvatarCreationService:PromptCreateAvatarAsync()|PromptCreateAvatarAsync()`).\n\nAuto-setup has specific model requirements and accepts certain\nconfigurations of models. For more information, see\n[Auto-setup requirements](../../../avatar-setup/auto-setup-requirements.md).\n\n**Note**: this API requires the `Enable Mesh / Image APIs` setting to be\nturned on under Content Settings for your experience.\n",
+      "code_samples": [
+        "AvatarCreationService-AutoSetupAvatarAsync"
+      ],
+      "parameters": [
+        {
+          "name": "player",
+          "type": "Player",
+          "default": null,
+          "summary": "The `Class.Player` that the avatar is being set up for.\n"
+        },
+        {
+          "name": "autoSetupParams",
+          "type": "Dictionary",
+          "default": null,
+          "summary": "A table containing the arguments. Type:\n`type AutoSetupAccessory = { AccessoryType: Enum.AccessoryType, IsLayered: bool, Instance: Model, } type AutoSetupParams = { Body: Model?, Accessories: {AutoSetupAccessory}, }`\n"
+        },
+        {
+          "name": "progressCallback",
+          "type": "Function?",
+          "default": null,
+          "summary": "Optional callback function that will be invoked periodically with a\nprogressInfo table with the overall progress (from 0 to 1). Type:\n`(progressInfo: { Progress: number }) -> ()`\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "string",
+          "summary": "A unique identifier for the generated avatar.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

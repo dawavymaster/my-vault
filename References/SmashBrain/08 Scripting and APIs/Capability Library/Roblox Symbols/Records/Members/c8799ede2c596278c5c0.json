@@ -1,0 +1,46 @@
+{
+  "symbol_id": "libraries/string/functions/string.format",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/libraries/string.yaml",
+  "source_sha256": "38fa6717571966c688736e54bbb9fd5a60a95348cc7d361ce3f34cb313a41554",
+  "member_sha256": "76306e052dc06f1e3ef78c3ab4613174b032c0e0c4236db5306fb12a6352fbcf",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "string.format",
+      "summary": "Returns a formatted version of its variable number of arguments following\nthe description given in its first argument, which must be a string.\n",
+      "description": "Returns a formatted version of its variable number of arguments following\nthe description given in its first argument, which must be a string.\n\nYou can convert variables into user-friendly strings of text using the\n`Library.string.format()` function. The function requires the following\nformat:\n\n`%[flags][width].[precision][specifier]`.\n\n#### Specifiers\n\nThe most important part of string formatting is the **specifiers**.\n\n<table>\n  <thead>\n    <tr>\n      <th>Specifier</th>\n      <th>Accepts</th>\n      <th>Outputs</th>\n      <th>Example Output</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td><code>c</code></td>\n      <td>integer</td>\n      <td></td>\n      <td><code>3</code></td>\n    </tr>\n    <tr>\n      <td><code>d</code> or <code>i</code></td>\n      <td>integer</td>\n      <td>Decimal representation.</td>\n      <td><code>321</code></td>\n    </tr>\n    <tr>\n      <td><code>e</code> or <code>E</code></td>\n      <td>float</td>\n      <td>Scientific notation using <code>e</code> or <code>E</code>.</td>\n      <td><code>3.296e2</code><br><code>3.296E2</code></td>\n    </tr>\n    <tr>\n      <td><code>f</code></td>\n      <td>float</td>\n      <td></td>\n      <td><code>3231.1231</code></td>\n    </tr>\n    <tr>\n      <td><code>g</code> or <code>G</code></td>\n      <td>float</td>\n      <td>The shorter of <code>e</code>/<code>E</code> and <code>f</code>.</td>\n      <td><code>3E14</code><br><code>3e14</code></td>\n    </tr>\n    <tr>\n      <td><code>o</code></td>\n      <td>integer</td>\n      <td>Octal representation.</td>\n      <td><code>610</code></td>\n    </tr>\n    <tr>\n      <td><code>q</code></td>\n      <td>string</td>\n      <td>String in a form suitable to be safely read back by the Luau interpreter. The string is written between double quotes and all double quotes, new lines, embedded zeros, and backslashes are correctly escaped.</td>\n      <td><code>\"print(\\\"Hi\\\")\"</code></td>\n    </tr>\n    <tr>\n      <td><code>s</code></td>\n      <td>string</td>\n      <td></td>\n      <td><code>Hello world!</code></td>\n    </tr>\n    <tr>\n      <td><code>u</code></td>\n      <td>integer</td>\n      <td>Decimal representation.</td>\n      <td><code>3131</code></td>\n    </tr>\n    <tr>\n      <td><code>x</code> or <code>X</code></td>\n      <td>integer</td>\n      <td>Hexadecimal representation.</td>\n      <td><code>7fa</code><br><code>7FA</code></td>\n    </tr>\n    <tr>\n      <td><code>*</code></td>\n      <td>any</td>\n      <td>Equivalent to <code>s</code> but accepts any variable by converting it to a string using <code>Global.LuaGlobals.tostring()</code>.</td>\n      <td><code>table: 0x0123456789abcdef</code></td>\n    </tr>\n    <tr>\n      <td><code>%</code></td>\n      <td></td>\n      <td><code>%</code> followed by another <code>%</code> will return the <code>%</code> sign itself.</td>\n      <td><code>%</code></td>\n    </tr>\n  </tbody>\n</table>\n\n```lua\nlocal str = \"The magic word is %s\"\nprint(string.format(str, \"Roblox\"))\n-- The magic word is Roblox\n\nlocal str = \"The magic word is %q\"\nprint(string.format(str, \"Roblox\"))\n-- The magic word is \"Roblox\"\n\nlocal str = \"Skip to \\na new line and \\nanother new line!\"\nprint(string.format(str, \"%q\"))\n--[[ Output:\nSkip to\na new line and\nanother new line!\n]]\n```\n\n#### Flags\n\n<table>\n<thead>\n  <tr>\n    <th>Flag</th>\n    <th>Description</th>\n  </tr>\n</thead>\n<tbody>\n  <tr>\n    <td><code>-</code></td>\n    <td>Left-justify the given field width (see <b>Width</b> below). Right justification is the default.</td>\n  </tr>\n  <tr>\n    <td><code>+</code></td>\n    <td>Forces a <code>+</code> sign to precede a number. Has no effect on negative numbers.</td>\n  </tr>\n  <tr>\n    <td>(space)</td>\n    <td>One blank space is inserted before a positive number, while negative numbers are unaffected. This is useful for making positive and negative numbers vertically align in a visual stacked list.</td>\n  </tr>\n  <tr>\n    <td><code>#</code></td>\n    <td>When used with <code>o</code> and <code>x</code>/<code>X</code>, writes a <code>0</code> (octal) or <code>0x</code>/<code>0X</code> (hex) before values other than zero.<br>When used with <code>e</code>/<code>E</code> and <code>f</code>, forces the output to contain a decimal point, even if no digits would follow (by default, no decimal point is written if no digits follow).<br>When used with <code>g</code> or <code>G</code>, the result is the same as with <code>e</code> or <code>E</code> but trailing zeros are not removed.</td>\n  </tr>\n  <tr>\n    <td><code>0</code></td>\n    <td>Left-pads the number with zeros instead of empty spaces (see <b>Width</b> below).</td>\n  </tr>\n</tbody>\n</table>\n\n```lua\nlocal str = \"%-10d\"\nprint(string.format(str, 300) .. \"]\")\n-- 300       ]\n-- There are 7 spaces between '300' and ']'\n\nlocal str = \"%+i versus %+i\"\nprint(string.format(str, 300, -300)) -- +300 versus -300\n\nlocal str = \"There is a% i%% chance of rain in Seattle today.\"\nprint(string.format(str, 100))\n-- There is a 100% chance of rain in Seattle today.\n```\n\n#### Width\n\n<table>\n  <thead>\n    <tr>\n      <th>Width</th>\n      <th>Description</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td>(number)</td>\n      <td>Minimum number of characters to return. If the number of characters to be formatted is less than this number, the result is padded with blank spaces.</td>\n    </tr>\n  </tbody>\n</table>\n\n```lua\nlocal str = \"%012i\"\nprint(\"Score: \" .. string.format(str, 15000))\n-- Output: Score: 000000015000\n-- The output has 12 digits total, left-padded with zeros\n```\n\n#### Precision\n\nThe default precision is <code>1</code>. If you give a period without a\nvalue, the default is <code>0</code>.\n\n<table>\n  <thead>\n    <tr>\n      <th>Precision</th>\n      <th>Description</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td><code>.</code>(number)</td>\n      <td>For integer specifiers (<code>d</code>, <code>i</code>, <code>o</code>, <code>u</code>, <code>x</code>/<code>X</code>), precision specifies the minimum number of digits to be returned. If the value to be formatted is shorter than this number, the result is padded with leading zeros. A precision of <code>0</code> means that no character is written for the value <code>0</code>.<br>For <code>e</code>/<code>E</code> and <code>f</code> specifiers, this is the number of digits to be printed after the decimal point.<br>For <code>g</code>/<code>G</code> specifiers, this is the maximum number of digits (before the <code>e</code>/<code>E</code>, if present).<br>For <code>s</code>, this is the maximum number of characters to be returned.<br>For <code>c</code> and <code>q</code>, this has no effect.</td>\n    </tr>\n  </tbody>\n</table>\n\n```lua\n-- Add decimal with precision of 2 for a currency output\nlocal str = \"$%.2f\"\nprint(string.format(str, 300)) -- Output: $300.00\n\n-- Return first 6 letters of a string\nlocal str = \"%.6s\"\nprint(string.format(str, \"Robloxian\")) -- Output: Roblox\n\nlocal str = \"Once upon a time, there was a dragon named %s and it had %.8f horns.\"\nprint(string.format(str, \"Pi\", math.pi))\n-- Output: Once upon a time, there was a dragon named Pi and it had 3.14159265 horns.\n```\n",
+      "parameters": [
+        {
+          "name": "formatstring",
+          "type": "string",
+          "default": null,
+          "summary": "A string containing format specifiers that control how subsequent\narguments are formatted.\n"
+        },
+        {
+          "name": "...",
+          "type": "string",
+          "default": null,
+          "summary": "Values to be formatted according to the specifiers in the format\nstring.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "string",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "code_samples": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "library",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

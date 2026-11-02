@@ -1,0 +1,54 @@
+{
+  "symbol_id": "classes/Players/methods/Players:TeamChat",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Players.yaml",
+  "source_sha256": "c7a3719b9687885cd322b592f941378d666b7dac7e6ffa475567b60820526362",
+  "member_sha256": "7b3579f3fb0038d60ed8a7423c6a16b090deafc369c483a93a653a1afa01b458",
+  "source_ordinals": [
+    25
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Players:TeamChat",
+      "summary": "Makes the local player chat the given message, which will only be viewable\nby users on the same team.\n",
+      "description": "This function makes the `Class.Players.LocalPlayer` chat the given\nmessage, which will only be viewable by users on the same team. Since this\nitem is protected, attempting to use it in a `Class.Script` or\n`Class.LocalScript` will cause an error.\n\nThis function is used internally when the `Class.Players.LocalPlayer`\nsends a message to their team.\n",
+      "code_samples": [
+        "sending-team-chat"
+      ],
+      "parameters": [
+        {
+          "name": "message",
+          "type": "string",
+          "default": null,
+          "summary": "The message being chatted.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

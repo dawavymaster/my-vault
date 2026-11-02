@@ -1,0 +1,76 @@
+{
+  "symbol_id": "classes/ScriptDocument/methods/ScriptDocument:EditTextAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ScriptDocument.yaml",
+  "source_sha256": "e2348a62542209186365286c08383c14d724063432e78f6bd9b78922e2a8940b",
+  "member_sha256": "dbb3f3bc272e236451301181368004bf547fe8fa225e1bbf09e180a5d4169bd1",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ScriptDocument:EditTextAsync",
+      "summary": "Replaces the text in the specified range from (`startLine`, `startColumn`)\nto (`endLine`, `endColumn`) with newText.\n",
+      "description": "Replaces the text in the specified range from (`startLine`, `startColumn`)\nto (`endLine`, `endColumn`) with `newText`. If the range is empty, then\nthe function inserts the text at (`startLine`, `startColumn`). If the text\ncursor is within the specified range, the cursor moves to the end position\nof the edit. Otherwise, the text cursor doesn't move. This function yields\nthe current thread until it receives a reply from the editor about the\nedit.\n\nIf the function succeeds, it returns (`true`, `nil`).\n\nThe function throws an error if:\n\n- The range is invalid.\n- The range would slice one Unicode character, for example replace only\n  some of the bytes of the unicode character.\n- The `newText` itself contains invalid UTF-8.\n\nIf the function fails, it returns (false, string). The string is a\ndescription of the problem. The most common failure type is a version\nmismatch. This occurs when you try to call `EditTextAsync` during the time\nwhen the `Class.ScriptDocument` is out of sync with the contents of the\neditor. If this happens, you can retry the edit.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "newText",
+          "type": "string",
+          "default": null,
+          "summary": "The replacement string to insert into the specified range.\n"
+        },
+        {
+          "name": "startLine",
+          "type": "int",
+          "default": null,
+          "summary": "The 1-indexed line number where the replacement range begins.\n"
+        },
+        {
+          "name": "startCharacter",
+          "type": "int",
+          "default": null,
+          "summary": "The 1-indexed UTF-8 byte offset within `startLine` where the\nreplacement range begins.\n"
+        },
+        {
+          "name": "endLine",
+          "type": "int",
+          "default": null,
+          "summary": "The 1-indexed line number where the replacement range ends\n(exclusive).\n"
+        },
+        {
+          "name": "endCharacter",
+          "type": "int",
+          "default": null,
+          "summary": "The 1-indexed UTF-8 byte offset within `endLine` where the replacement\nrange ends (exclusive).\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "A tuple where the first element is `true` if the edit was applied\nsuccessfully, or `false` followed by a string describing the failure\nreason.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/ContextActionService/events/ContextActionService.LocalToolEquipped",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ContextActionService.yaml",
+  "source_sha256": "38278733faeb7c90400e8832a3c9533fc150b7c6d886de1ae35d80b8efe1f215",
+  "member_sha256": "f02365079c74160e4e352aa85fc31e4aed09b002e1d53a48cdef7364fbbde469",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "ContextActionService.LocalToolEquipped",
+      "summary": "Fires when the current player equips a `Class.Tool`.\n",
+      "description": "Fires when a `Class.Tool` is added as a child of the local player's\n`Class.Player.Character|Character` model, which occurs when the player\nequips the tool. The `toolEquipped` parameter is the `Class.Tool` instance\nthat was equipped.\n\nThis event fires only for `Class.Tool` children added to the character, so\nit does not fire for non-Tool children. The connection is re-established\neach time the player's character respawns.\n\nThis event is useful for updating contextual action bindings when a tool\nis equipped. For example, you can call\n`Class.ContextActionService:BindAction()|BindAction` inside a handler\nconnected to this event to set up tool-specific input, then call\n`Class.ContextActionService:UnbindAction()|UnbindAction` in the\ncorresponding `Class.ContextActionService.LocalToolUnequipped` handler.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "toolEquipped",
+          "type": "Instance",
+          "default": null,
+          "summary": "The `Class.Tool` instance that was equipped.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

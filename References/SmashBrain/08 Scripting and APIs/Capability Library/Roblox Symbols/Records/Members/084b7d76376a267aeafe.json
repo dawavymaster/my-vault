@@ -1,0 +1,55 @@
+{
+  "symbol_id": "classes/DataStoreService/methods/DataStoreService:GetRequestBudgetForRequestType",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DataStoreService.yaml",
+  "source_sha256": "0768b85f9ed8a2f627eab6a0415207795b47b263784730aefb311f2e312ecadb",
+  "member_sha256": "bc666a3373947a0b7aabafc99f1debe72cb149e6f0ed109373fc6d1163453784",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "DataStoreService:GetRequestBudgetForRequestType",
+      "summary": "Returns the number of requests that can be made by the given request type.\n",
+      "description": "This function returns the number of data store requests that the current\nplace can make based on the given `Enum.DataStoreRequestType`. Any\nrequests made that exceed this budget are subject to throttling.\nMonitoring and adjusting the frequency of data store requests using this\nfunction is recommended.\n",
+      "code_samples": [
+        "DataStoreService-GetRequestBudgetForRequestType1"
+      ],
+      "parameters": [
+        {
+          "name": "requestType",
+          "type": "DataStoreRequestType",
+          "default": null,
+          "summary": "The `Enum.DataStoreRequestType` to check the budget for.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "int",
+          "summary": "The number of data store requests that can currently be made for the\nspecified request type.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DataStore"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

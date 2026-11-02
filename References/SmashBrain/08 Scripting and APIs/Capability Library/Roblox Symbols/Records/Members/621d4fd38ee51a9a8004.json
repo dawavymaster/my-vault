@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/Terrain/methods/Terrain:CopyRegion",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Terrain.yaml",
+  "source_sha256": "0ba0204989857705ff6955de82b2754f028903173ed42df3f1f5089db7459f77",
+  "member_sha256": "84d827cdb2cc25d7d91752d1063dadd989d57b9eed4b05049a34064e09a5d44f",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Terrain:CopyRegion",
+      "summary": "Stores a chunk of terrain into a `Class.TerrainRegion` object so it can be\nloaded back later.\n",
+      "description": "Stores a chunk of terrain into a `Class.TerrainRegion` object so it can be\nloaded back later. Note that `Class.TerrainRegion` data does not replicate\nbetween server and client.\n",
+      "code_samples": [
+        "Terrain-CopyRegion1"
+      ],
+      "parameters": [
+        {
+          "name": "region",
+          "type": "Region3int16",
+          "default": null,
+          "summary": "The `Datatype.Region3int16` defining the area of terrain to copy, in\ncell coordinates.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "TerrainRegion",
+          "summary": "A `Class.TerrainRegion` containing the copied voxel data from the\nspecified region.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Environment"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "BasePart"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

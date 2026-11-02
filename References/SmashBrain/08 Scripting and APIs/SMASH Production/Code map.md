@@ -1,0 +1,204 @@
+---
+title: Code map
+tags: [code, architecture]
+---
+# Code map
+
+Every script exported from ServerScriptService, StarterPlayerScripts and ReplicatedFirst (source: `Blender/Cine189/src2`). Purposes come from each script's header comment unless rewritten for clarity. The modules in `ReplicatedStorage.SpiderCombat` are listed at the end.
+
+## ReplicatedFirst
+- `LoadingScreen182`: 182: join loading screen. Replaces the default one, preloads every asset the client can see
+
+## ServerScriptService
+- `Admin134`: Owner authority stays on the server. The GUI and replicated attributes confer no permissions.
+- `AdminNPC155`: Owner tools call this after server authorization. All attacks use Combat.Action.
+- `BlenderVisuals086`: Imported cosmetic meshes. Original costumes, combat collision and cameras are retained.
+- `BotProfiles155`: Tactical ability ranges that bots use.
+- `CampaignProgress162`: Server-only campaign persistence. No remote can supply XP, points, or a result.
+- `CampaignService162`: Server-owned campaign orchestration. Clients choose intent; only duel outcomes award XP.
+- `CampaignStage162`: Five authored story arenas. The server's XY fight lane stays clear at local Z=0.
+- `CityCharacterController`: Server movement controller; applies the SpeedPolicy135 speeds.
+- `CityDestruction`: Destructible city pieces: Damage and Blast API, fine chunking, Dirty179 marking.
+- `CityDestructionBridge`: Routes DamageEnvironment and BlastEnvironment events and Explosions into CityDestruction.
+- `CityTrainingAI`: Spawns the Training AI bot (PASSIVE, SPARRING, GUARD) near the city's north spawn.
+- `ClockSync150`: Read-only time handshake. Client packets never write a gameplay timestamp.
+- `CombatAssist088`: Server-owned soft acquisition and continuous projectile/character intersection.
+- `CopyIdentity133`: Only the validated Sharingan cast sets this server-owned capability.
+- `CopyNative133`: Copy-ability runtime (Sharingan copies); also enforces no saber trails.
+- `Costume084`: Purpose not stated in the script header.
+- `Costume084Assets`: Inert mesh and clothing reference data for costumes.
+- `Costume087`: Baked geometry retains the R6 collision rig and existing weapon mesh imports.
+- `Costume089`: Server wardrobe adapter. Genuine inert accessories, classic clothing and mesh armor
+- `Costume097`: Roster097 wardrobe. R6 silhouettes, inert detail, shared continuous mesh cape physics.
+- `Costume151`: Sanitized mesh costumes on the existing R6 rig. No imported code or collision.
+- `CostumeFit181`: 181: head coverings (masks, cowls, hoods, helmets) are often authored as ~1.25-stud balls, the same width as the
+- `DarthVader`: Darth Vader's server kit.
+- `DuelBoot170`: DuelBoot170: switches the side-view duel onto the 2D move engine (DuelMoves170).
+- `DuelChallenges163`: Invitations grant no combat or inventory authority. Both fighters are rechecked on acceptance.
+- `DuelMoves170`: DuelMoves170: server-authoritative 2D move engine for the side-view duel (DuelService158).
+- `DuelService158`: Separate, server-authoritative 2D combat. Arena abilities never run in a duel.
+- `DuelSpecials165`: Injustice-style specials for Duel158 (server-authoritative): Super Move (4 bars) and Clash (wager 0-3 bars).
+- `DuelStage158`: Builds the side-view duel arena.
+- `ExpansionCombat089`: Purpose not stated in the script header.
+- `ExpansionRuntime089`: Shared server runtime for expansion hero kits (hit, area, team and cover checks).
+- `FemaleBody151`: 151: female heroes (Wonder Woman, Supergirl, Scarlet Witch) wear the classic curved "Woman"
+- `FemaleBody181`: 181: female heroes get the slim-waist R6 body (ServerStorage.FemaleBody181, Blender) welded over Torso/arms.
+- `FitAssets157`: Edit-time conversion. Only geometry, textures and classic clothing are retained.
+- `Flash`: The Flash's speed-force boost and kit.
+- `Flight097`: Toggle flight. The server owns speed, collision and cleanup.
+- `Gojo`: Purpose not stated in the script header.
+- `GojoRework089`: Purpose not stated in the script header.
+- `GothamArena175`: Narrows179: physics mirrors Blender architecture; doorways are actual gaps.
+- `GreenLantern`: Purpose not stated in the script header.
+- `GreenLanternVisual103`: Tailored, shallow suit detailing over the existing authored Lantern clothing.
+- `GunsServer135`: 136: server side of the automatic firearms (specs in ReplicatedStorage Guns135).
+- `Isagi`: Purpose not stated in the script header.
+- `Kit135`: 135: server-side ability kit for the reworked heroes. Wraps the shared runtime
+- `Kratos`: Purpose not stated in the script header.
+- `LanternCorpsConstructs115`: 115: Lantern Corps construct geometry (White, Red, Black, Blue, Indigo, Violet).
+- `LanternCorpsSuit115`: 115: Lantern Corps suits for Green Lantern. Cosmetic only: every piece is massless,
+- `LanternSkinConstructs096`: Cosmetic construct geometry for saved Lantern skins; gameplay remains in GreenLantern.
+- `Leaderboards187`: Leaderboards187: Hall of Legends boards (Top Knockouts / Top Wins / Top Earners).
+- `Martian097`: Martian Manhunter: server-owned telepathy, morphing and density combat.
+- `Monorail188Server`: Server side of the monorail on the map (generated from a template).
+- `NPCSpawn155`: Shared placement for owner-spawned enemies. Never place inside geometry or in the lobby.
+- `NewHeroes084`: Purpose not stated in the script header.
+- `Pack133A`: Seven authored combat kits. Server authority stays in ExpansionRuntime089.
+- `Pack133B`: Six character-specific server kits. Damage flows exclusively through Runtime.Hit/Area.
+- `Pack133C`: Seven server-authoritative combat kits. No imported code is ever executed.
+- `Pack134A`: Twelve server-owned kits. Shared Runtime owns target/team/cover checks,
+- `Pack134B`: Distinct server-authoritative kits; all contacts use Runtime team/cover checks.
+- `Pack134C`: Eleven server-authoritative kits. All damage/team/guard decisions go through R.
+- `Pack135`: Server kit for the 135 rework base batch.
+- `Pack135A`: 135A: reworked server kits for Green Arrow, Itachi, Black Panther, Obito,
+- `Pack135B`: 135B: reworked server kits (Batch B). Atrocitus: Rage Charge, Napalm Vomit, Blood-Nado,
+- `Pack135C`: 135C: reworked server kits (Batch C): Supergirl, Wonder Woman, Godzilla, Yoda, Luke
+- `Pack135D`: 135D: reworked server kits (Batch D): Ash Ketchum (Pikachu does the fighting), Aang,
+- `Pack135E`: 135E: reworked server kits (Batch E): Sonic, Shadow, Knuckles, Mario, Bowser and
+- `Pack135F`: 135F: reworked server kits (Batch F): Reverse-Flash, Doomsday, Sinestro, Bane, Venom and
+- `Pack135G`: 135G: reworked server kits (Batch G): Black Adam, Shazam, Moon Knight, A-Train, Lex Luthor
+- `Pack135H`: 135H: reworked server kits (Batch H): John Wick, the Terminator, Darth Maul, Hades,
+- `Pack135I`: 135I: reworked server kits (Batch I): Magneto, Storm, Cyclops, Loki and Ghost Rider.
+- `Pack135J`: 135J: reworked server kits (Batch J): Daredevil, the Punisher, Doctor Octopus, Carnage and
+- `Pack135K`: 135K: reworked server kits (Batch K): Raven, Starfire, Beast Boy, Cyborg, Blue Beetle and
+- `Pack135L`: 135L: reworked server kits (Batch L): Red Hood, Harley Quinn, Poison Ivy, John Constantine
+- `Pack135M`: 135M: reworked server kits (Batch M): Sasuke, Madara, Pain, Minato and Gaara. Timings
+- `Pack135N`: 135N: reworked server kits (Batch N): Ichigo, Aizen, Tatsumaki, Saitama and Garou.
+- `Pack135O`: 135O: reworked server kits (Batch O): Eren, Levi, Scorpion, Sub-Zero, Raiden (Mortal
+- `Pack156`: Server kits for the build 156 heroes.
+- `Pack157`: Server kits for the build 157 heroes.
+- `PackA089`: Universe 089 / original, server-authoritative themed combat performances.
+- `PackB089`: Expansion B. Server-only, bounded constructs; no client supplied damage or targets.
+- `Performers097`: Roster097 performers: server-authoritative, bounded VFX; no external audio.
+- `PolishRuntime090`: Polished ability handlers runtime (build 090).
+- `PrepareVisual157`: Edit-time preparation of build 157 costume visuals.
+- `PrimeKit180`: 180: Superboy-Prime kit. All damage, ranges, movement, launches and crater placement are server-owned;
+- `Rework116`: Rework116: server-authoritative ability reworks from the 116 feedback pass.
+- `Rework116A`: Rework116A: Darkseid, Thanos, Homelander, Soldier Boy, Captain America,
+- `Rework116B`: Rework116B: Elon Musk, Stormtrooper, George Washington, Napoleon, Kunigami,
+- `Rework116C`: Rework116C: Michael Jackson, Arman Tsarukyan, Sebastian's Cataclysm (H),
+- `Rework116D`: Rework116D: NewHeroes roster - Minecraft Steve, Light Yagami, Walter White,
+- `RosterMeshData`: Mesh data table for roster costumes.
+- `RosterWardrobe`: Purpose not stated in the script header.
+- `Sebastian097`: A deliberately powerful sun deity; summons and weather stay bounded and map-local.
+- `ServerProbe147`: 147: diagnostics for the live-only freeze (server side). Prints to the Server log (F9 > Server):
+- `SinestroAvatar183`: Standard R6 Sinestro uniform: no replacement skeleton or hidden limbs.
+- `SinestroAvatar184`: Uses authored classic clothing and fitted mesh hair on the normal R6 rig.
+- `Skin089`: Cosmetic-only variants. Reuses inert source clothing/meshes; never alters combat stats.
+- `Skin133`: Fitted cosmetic variants. Marketplace source credits are stored on templates.
+- `Skin134`: Eighteen fitted alternate outfits. Source credits are stored on each inert template.
+- `Skin153`: Eighteen fitted alternate outfits. Source credits are stored on each inert template.
+- `SpiderAerial`: Purpose not stated in the script header.
+- `SpiderCombat`: Purpose not stated in the script header.
+- `SpiderCombatServer`: Wires SpiderCombat.Request to the combat service and registers characters.
+- `Superman`: Superman's suit and kit.
+- `Survival153`: Zombies wave mode.
+- `SurvivalConfig153`: Server-owned difficulty tables. The client cannot select a wave or award credits.
+- `TeamMatches091`: Round-scoped teams; queues and results are owned by the server.
+- `UltimateCharge172`: Charge is earned only from confirmed server damage, never from client input.
+- `UltimateServer101`: Older ultimate server script (UltimateService101 is current).
+- `UltimateService101`: Ultimate charge, activation checks and server damage at DamageAt.
+- `UniverseRounds`: Match loop, map vote, modes, rewards, SkinService, Economy and DataStore profiles, lobby statues.
+- `Wardrobe133A`: Creator Store provenance (all free; imported in Edit and sanitized immediately).
+- `Wardrobe133B`: Real imported costume templates. All templates were inserted into ServerStorage,
+- `Wardrobe133C`: Asset provenance (free Creator Store models, inspected and sanitized 2026-09-29):
+- `Wardrobe134A`: Uses fitted, code-free Creator Store templates built by Prepare134A in Edit.
+- `Wardrobe134B`: Free CreatorStore sources and creators are recorded in Prepare134B.luau.
+- `Wardrobe134C`: Wardrobes use only fitted, sanitized source geometry from Prepare134C.
+- `Wardrobe135`: Inert Creator Store references: coldesor 135658025161294 (Aiku),
+- `Wardrobe156`: Fitted R6 mechanical shells. Four articulated assemblies unfold during casts.
+- `Wardrobe157`: Build 157 hero wardrobes.
+- `WatchtowerDoors095`: Watchtower proximity airlocks. The leaves retain authored local pivots.
+- `YellowBatman099`: Yellow Lantern Batman: fitted Corps uniform and cosmetic construct treatment.
+- `ZombieBoss156`: 156: PATIENT ZERO, the boss that closes wave 100. Survival153 hands every AI tick for a
+- `ZombieLooks156`: 156: dresses every zombie when it spawns. The body stays the R6 rig the animator drives;
+- `__MCP_CommandListener`: Studio MCP plugin listener used by Claude for live editing; not gameplay.
+- `Update144` to `Update164` folders (Update144, Update145, Update146, Update147, Update148, Update149, Update150, Update151, Update152, Update153, Update158, Update159, Update160, Update161, Update162, Update163, Update164): installer packages from past updates. Each holds an `Install` script plus copies of the modules and patches it applied; these are history, not live code.
+
+## StarterPlayer.StarterPlayerScripts
+- `AdminClient134`: Purpose not stated in the script header.
+- `AdminSpawnUI155`: Extends the existing owner panel and uses its authenticated Command remote.
+- `AikuEffects135`: Client effects for Oliver Aiku.
+- `CampaignClient162`: Campaign collection and chapter presentation. All progression is server owned.
+- `CapePhysics089`: One continuous mesh per cape, shoulder-pivot spring dynamics. No gameplay physics.
+- `CityDirectionalAnimation`: Unified R6 animation controller with animation level of detail.
+- `CityShoulderCamera`: Over-the-shoulder camera, zoom, lobby RMB look and the controls help line.
+- `CombatFX090`: Local-only presentation, bounded by distance, age and an instance budget.
+- `CyborgFX156`: Client-only transient sonic surfaces: server retains every hit and cooldown.
+- `DuelClient158`: Side-view fighting presentation, revision 158. Server owns every combat decision.
+- `DuelFX170`: DuelFX170: plays the side-view duel move effects (see Duel170Kit). Local only.
+- `DuelFriends163`: Client UI for duel challenges between friends.
+- `FX135Client`: 135: plays the reworked heroes' effects. Server cues arrive on the shared FX
+- `FlightClient097`: Purpose not stated in the script header.
+- `GothamClient175`: Purpose not stated in the script header.
+- `HoloEarth188`: HoloEarth188: animated holographic Earth over the Round Table projector (client-only visual, built from parts; no uploaded images).
+- `IsagiClient`: Purpose not stated in the script header.
+- `KratosVisuals`: Purpose not stated in the script header.
+- `LanternCorpsFX115`: 115: client-rendered Lantern construct impacts. The server fires one event per
+- `LobbyLighting188`: LobbyLighting188: softer, more realistic light while the local player is inside the Hall of Justice grounds (client-only).
+- `MapLoadClient179`: 179: tell the server once this client has the whole arena (every part replicated and its
+- `MemoryProbe145`: Purpose not stated in the script header.
+- `MetroScreens186`: MetroScreens186: animated Times-Square style screens on the Metropolis map (client only, local visuals).
+- `MetroScreens188`: Animated screens on the Metropolis map (replaces MetroScreens186).
+- `Monorail188Client`: Client monorail motion and visuals.
+- `Presentation087`: Client presentation of hero abilities (build 087).
+- `PrimeFX180`: 180: Superboy-Prime client presentation. Geometry-built effects (neon/glass/slate parts, native particles),
+- `RosterFX157`: Client-only presentation. A single bounded animation loop; no client damage authority.
+- `SeismicFX088`: Purpose not stated in the script header.
+- `SpiderClient`: Main arena combat client: input, poses and HUD.
+- `SurvivalClient153`: 156: zombie presentation on the client: procedural animation (ZombieMotion156), health
+- `SurvivalLocators155`: Last-five locators use total remaining (alive + still to spawn), never alive alone.
+- `UltimateClient101`: Ultimate input and the per-hero cutscene directors on the client.
+- `UniverseMenu`: Front-end menu: PLAY, HEROES, SHOP, COLLECTION, PROFILE, SETTINGS; matchmaking and spectating.
+- `VFXClient181`: 181: hooks the textured VFX presets (SpiderCombat.VFX181, played through VFX Forge) onto every hero.
+- `WatchtowerEnvironment095`: Space lighting belongs to the local view, so lobby players keep their daylight.
+- `WeaponVisuals175`: Cosmetics only: retains server grips, hitboxes, visibility and combat timings.
+- `WeatherClient097`: Purpose not stated in the script header.
+- `ZZPrimeUltTest184`: TEMPORARY Studio-only QA driver for the Prime ultimate (remove after testing).
+- `ZZUltTest188`: Purpose not stated in the script header.
+
+## Shared modules (`ReplicatedStorage.SpiderCombat`, exported to `Blender/Cine189/src`)
+- Config: base combat keys and numbers.
+- UltimateConfig101: ultimate timing and damage.
+- SpeedPolicy135: speed tiers and flight time.
+- GameClock150, GameClockCore150: synced clock.
+- FX135, VFX181, VFXTextures165/181, Sound135: effects and sound.
+- Cues135A..O: hero move cues and looks.
+- Catalog*, HeroCatalog084, RosterCatalog097: hero data.
+- Motion*, MotionKit135: poses.
+- `<Hero>Director/Choreography/FX/Set/Stage/Sound<NNN>`: cutscenes.
+- CineSet132, CinematicStaging127, CineRig122, CinemaPost132, PrimeActor184: cutscene kits.
+- DuelCatalog158, Duel170Core, Duel170Kit, Duel170H*: duel movesets.
+- DuelVFX165, DuelAtmosphere165, DuelHype165: duel presentation.
+- Campaign*: story data.
+- Theme089, PlayModes172, CombatStyle172, CampaignStyle173, ComicSpeech118: UI.
+- GothamArena175, GothamGeometry175, GothamLayout175, GothamBakeIndex185, CarKit132, MetroScreenArt186/188: map building helpers.
+- Guns135, Serpent135, FoxSpirit132, ThanosDust107: special hero helpers.
+
+## Other instances
+- `ReplicatedStorage.EmitModule` (VFX Forge runtime), `VFXLibrary165`, `ProjectileProps166`, `UniverseRound`, `CityCharacterSystem`, `OwnerAdmin134`.
+- `ServerStorage.UniverseMaps`, `UltimateBackups`, `QAUlt188`, `LeaderboardEvent187`.
+
+StarterGui and StarterCharacterScripts held no scripts in this export.
+
+Related: [Remotes and events](../../09%20Physics%20and%20Networking/SMASH%20Production/Remotes%20and%20events.md), [Data and persistence](../../09%20Physics%20and%20Networking/SMASH%20Production/Data%20and%20persistence.md), [Ultimates and cutscenes system](../../01%20Cutscenes/SMASH%20Production/Ultimates%20and%20cutscenes%20system.md), [VFX pipeline](../../03%20VFX/SMASH%20Production/VFX%20pipeline.md), [Game overview](../../07%20Game%20Design%20and%20Combat/SMASH%20Systems/INDEX.md)

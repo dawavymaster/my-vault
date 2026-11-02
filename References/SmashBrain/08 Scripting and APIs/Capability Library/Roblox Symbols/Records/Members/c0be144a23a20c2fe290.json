@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/Stats/properties/Stats.ShadowsDrawcallCount",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Stats.yaml",
+  "source_sha256": "8a22b1eec1f9859a7ed1bca1216c63ba001e2bdf2d7f01c64c71a4f77176a156",
+  "member_sha256": "f0f1913c1e06ab31e1e2974940bb01c6ca1b10b6629072f0af1e42cca54339be",
+  "source_ordinals": [
+    18
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Stats.ShadowsDrawcallCount",
+      "summary": "A measurement of the number of draw calls being made for shadows by the\ngame's current scene.\n",
+      "description": "This property is a measurement of the number of draw calls being made for\nshadows by the game's current scene. A high count means more shadows are\nbeing created by the amount of rendered objects in a scene.\n",
+      "code_samples": [],
+      "type": "int",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

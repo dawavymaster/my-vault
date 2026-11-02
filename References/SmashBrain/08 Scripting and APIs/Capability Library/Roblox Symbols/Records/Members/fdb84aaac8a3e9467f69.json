@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/HingeConstraint/properties/HingeConstraint.ActuatorType",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/HingeConstraint.yaml",
+  "source_sha256": "1609f94884e9c4468e3cf05911fb215369158ef998725d4057d6c285865a1251",
+  "member_sha256": "97915d9acdce132bbf12972280202d999aff2a51750916525a51e060bdfb7c90",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "HingeConstraint.ActuatorType",
+      "summary": "Sets whether the rotation of the `Class.HingeConstraint` is actuated and,\nif so, what kind of actuation it uses.\n",
+      "description": "Sets whether the rotation of the `Class.HingeConstraint` is actuated and,\nif so, what kind of actuation.\n\n- If `Class.HingeConstraint.ActuatorType|ActuatorType` is set to\n  `Enum.ActuatorType|Motor`, the hinge will attempt to rotate the\n  attachments with the goal of reaching\n  `Class.HingeConstraint.AngularVelocity|AngularVelocity`. This rotation\n  is limited by both\n  `Class.HingeConstraint.MotorMaxAcceleration|MotorMaxAcceleration` and\n  `Class.HingeConstraint.MotorMaxTorque|MotorMaxTorque`.\n- If `Class.HingeConstraint.ActuatorType|ActuatorType` is set to\n  `Enum.ActuatorType|Servo`, the hinge will attempt to rotate to an angle\n  specified by `Class.HingeConstraint.TargetAngle|TargetAngle`. This\n  rotation is limited by both\n  `Class.HingeConstraint.AngularSpeed|AngularSpeed` and\n  `Class.HingeConstraint.ServoMaxTorque|ServoMaxTorque`.\n\nNote that both actuated and free spinning rotation can be limited by\nsetting `Class.HingeConstraint.LimitsEnabled|LimitsEnabled` to true.\n",
+      "code_samples": [],
+      "type": "ActuatorType",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Hinge",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/Stats/methods/Stats:ResetHarmonyMemoryTarget",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Stats.yaml",
+  "source_sha256": "8a22b1eec1f9859a7ed1bca1216c63ba001e2bdf2d7f01c64c71a4f77176a156",
+  "member_sha256": "52ca6a03e233697d4ae2cd3458d9819bf71ebc5cf1d68c366fe4f41bfacc1a5b",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Stats:ResetHarmonyMemoryTarget",
+      "summary": "Internal-only. Restores the performance-control system's memory budget to\nthe values in effect before `Class.Stats:SetHarmonyMemoryTarget()` was\ncalled.\n",
+      "description": "Requires the `InternalTest` security capability; not callable from\nordinary scripts. Reverts the artificial memory budget applied by\n`Class.Stats:SetHarmonyMemoryTarget()`, restoring the memory-override\nenable state and limit that were captured before the first call to\n`SetHarmonyMemoryTarget()`. After this call, the performance-control\nsystem resumes using the device's real available memory when making\ndynamic-quality decisions.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "InternalTest"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

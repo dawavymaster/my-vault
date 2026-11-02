@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Pants/properties/Pants.PantsTemplateContent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Pants.yaml",
+  "source_sha256": "fe223bb2631e09d72eb52c3c9ef4cd08689111cc41ff2466cfea4e4ab2cb3d56",
+  "member_sha256": "45d757d9e1121a104c130dcda397515ff707cafcb3995198f147b2a47454d654",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Pants.PantsTemplateContent",
+      "summary": "Specifies the asset URI of the pants texture.\n",
+      "description": "Specifies the pants texture using an\n[asset URI](../../../projects/assets/index.md#asset-uris). Although this\nproperty uses Datatype.Content, it does not support `Class.EditableImage`\nobjects.\n\nSetting either `PantsTemplateContent` or `Class.Pants.PantsTemplate`\nupdates the other; both reflect the same texture.\n",
+      "code_samples": [],
+      "type": "Content",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Clothing"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

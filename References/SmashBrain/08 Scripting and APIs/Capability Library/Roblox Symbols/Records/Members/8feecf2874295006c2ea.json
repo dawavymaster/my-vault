@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/UIStroke/properties/UIStroke.Thickness",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UIStroke.yaml",
+  "source_sha256": "d005a1fe415e053d991d27e1034f4a31f9fe0f703434ba1c6bab775019c2856f",
+  "member_sha256": "4782e982f4297b6c51e3e6b437b1d51d5987dff7b155c2841204d6d3439a461a",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UIStroke.Thickness",
+      "summary": "Determines the stroke's thickness.\n",
+      "description": "This property determines the stroke's thickness, measured in pixels\n(default) or scaled relative to the parent, depending on\n`Class.UIStroke.StrokeSizingMode|StrokeSizingMode`.\n\n<figure>\n<img src=\"../../../assets/ui/ui-objects/UIStroke-Thickness-4.png\" width=\"376\" />\n<figcaption><code>Thickness</code> = <code>4</code></figcaption>\n</figure>\n<figure>\n<img src=\"../../../assets/ui/ui-objects/UIStroke-Thickness-12.png\" width=\"376\" />\n<figcaption><code>Thickness</code> = <code>12</code></figcaption>\n</figure>\n\nBe mindful of [tweening](../../../ui/animation.md) this `Class.UIStroke`\nproperty when applied to text objects. This renders and stores many glyph\nsizes each frame, potentially causing performance issues or text\nflickering.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "UIComponent"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

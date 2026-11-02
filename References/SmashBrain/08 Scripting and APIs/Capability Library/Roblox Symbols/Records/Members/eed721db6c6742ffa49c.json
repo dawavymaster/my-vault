@@ -1,0 +1,60 @@
+{
+  "symbol_id": "classes/Debris/methods/Debris:AddItem",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Debris.yaml",
+  "source_sha256": "bca16536dd332f2b93cb6c887b40e428d1038d2058673ebfdf75118ae22a91c5",
+  "member_sha256": "0e39d2257ae53eee3b94442d7f47365234c2b200d7f4d128fa08fea6fab58210",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Debris:AddItem",
+      "summary": "Schedules a given `Class.Instance` for destruction within the specified\nlifetime.\n",
+      "description": "Schedules a given `Class.Instance` for destruction within the specified\nlifetime. After the `lifetime` argument has elapsed, the object is\ndestroyed in the same manner as `Class.Instance:Destroy()`. Note that the\n`lifetime` argument is optional and defaults to 10 seconds.\n\nNote that `Class.Debris` has a hardcoded maximum of 1,000 objects, so if\nmore than 1,000 items are added, the oldest debris will be destroyed\ninstantly to make room for new debris. This means you should treat the\n`lifetime` parameter as a **maximum** lifetime, not an exact lifetime.\n",
+      "code_samples": [
+        "Debris-AddItem"
+      ],
+      "parameters": [
+        {
+          "name": "item",
+          "type": "Instance",
+          "default": null,
+          "summary": "The `Class.Instance` to add to `Class.Debris`.\n"
+        },
+        {
+          "name": "lifetime",
+          "type": "double",
+          "default": 10,
+          "summary": "Number of seconds before the `Class.Instance` should be destroyed.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

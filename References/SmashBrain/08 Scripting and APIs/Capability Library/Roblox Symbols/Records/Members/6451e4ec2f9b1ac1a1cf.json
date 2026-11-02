@@ -1,0 +1,54 @@
+{
+  "symbol_id": "classes/AvatarEditorService/methods/AvatarEditorService:GetRecommendedBundlesAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AvatarEditorService.yaml",
+  "source_sha256": "16c9a7d3db295aee1822953bee2d5d516a2cb42e7c6e65e697c0fdbd72913064",
+  "member_sha256": "1e406df02d9dcfb18dd068716a019df21ef3c758cfce2b1fdc6307770c6ca2ee",
+  "source_ordinals": [
+    24
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AvatarEditorService:GetRecommendedBundlesAsync",
+      "summary": "Returns a list of recommended bundles for a given bundle id.\n",
+      "description": "This function returns a list of recommended bundles for a given bundle id.\n\nData is in the format:\n\n```lua\n[\n    {\n      \"Id\": 0,\n      \"Name\": \"string\",\n      \"Description\": \"string\",\n      \"BundleType\": \"string\",\n      \"Items\": [\n        {\n          \"Owned\": true,\n          \"Id\": 0,\n          \"Name\": \"string\",\n          \"Type\": \"string\",\n          \"AssetType\": \"string\",\n          \"SupportsHeadShapes\": false\n        }\n      ],\n      \"Creator\": {\n        \"Id\": 0,\n        \"Name\": \"string\",\n        \"Type\": \"string\"\n      },\n      \"Product\": {\n        \"Id\": 0,\n        \"Type\": \"string\",\n        \"IsPublicDomain\": true,\n        \"IsForSale\": true,\n        \"PriceInRobux\": 0,\n        \"PremiumPricing\": {\n          \"PremiumDiscountPercentage\": 0,\n          \"PremiumPriceInRobux\": 0\n        }\n      }\n    }\n]\n```\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "bundleId",
+          "type": "int64",
+          "default": null,
+          "summary": "A list of recommended bundles.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "The bundle ID that the recommended bundles will be returned for.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AssetRead"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

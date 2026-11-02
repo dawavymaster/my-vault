@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/Stats/methods/Stats:GetHarmonyQualityLevel",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Stats.yaml",
+  "source_sha256": "8a22b1eec1f9859a7ed1bca1216c63ba001e2bdf2d7f01c64c71a4f77176a156",
+  "member_sha256": "b9ca8630d7fb218b943c99bc769a87bd7c2a1f912b18e478d6a638efb2ec93d6",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Stats:GetHarmonyQualityLevel",
+      "summary": "Internal-only. Returns the engine's current dynamic-quality level as a\nscore normalized from `0` to `100`.\n",
+      "description": "Requires the `InternalTest` security capability; not callable from\nordinary scripts. Returns the current quality level selected by the\nengine's dynamic performance-control system, expressed as a score\nnormalized between `0` (the lowest-quality configuration) and `100` (the\nhighest). The score reflects how the system is currently balancing visual\nquality against resource usage such as memory and frame time.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "int",
+          "summary": "The current dynamic-quality level, normalized from `0` (lowest\nquality) to `100` (highest quality).\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "InternalTest"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

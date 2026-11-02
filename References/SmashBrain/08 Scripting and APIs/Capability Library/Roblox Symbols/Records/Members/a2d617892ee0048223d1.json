@@ -1,0 +1,61 @@
+{
+  "symbol_id": "classes/AvatarEditorService/methods/AvatarEditorService:GetBatchItemDetails",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AvatarEditorService.yaml",
+  "source_sha256": "16c9a7d3db295aee1822953bee2d5d516a2cb42e7c6e65e697c0fdbd72913064",
+  "member_sha256": "effba96108d62841a8bbc47a60bbc2a92cfdd18883b4d8d711f9072098537145",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AvatarEditorService:GetBatchItemDetails",
+      "summary": "Gets the item details for a list of items at once.\n",
+      "description": "Deprecated in favor of\n`Class.AvatarEditorService:GetBatchItemDetailsAsync()`. This method has\nthe same behavior: it gets the item details for a list of items at once\nand returns an array of item details in the Item Details Response format.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "itemIds",
+          "type": "Array",
+          "default": null,
+          "summary": "The list of item ids to get details of.\n"
+        },
+        {
+          "name": "itemType",
+          "type": "AvatarItemType",
+          "default": null,
+          "summary": "The type of the item ids provided.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "Returns an array of item details. See\n`Class.AvatarEditorService:GetBatchItemDetailsAsync()` for the\nresponse format.\n"
+        }
+      ],
+      "tags": [
+        "Yields",
+        "Deprecated"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AssetRead"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

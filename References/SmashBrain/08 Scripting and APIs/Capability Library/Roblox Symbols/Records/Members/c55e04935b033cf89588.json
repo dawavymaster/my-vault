@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/BoxHandleAdornment/properties/BoxHandleAdornment.Shading",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BoxHandleAdornment.yaml",
+  "source_sha256": "85753daaf427766183de2410257c9cc3d97cf429dd5b8e4bde9cec444e5a35de",
+  "member_sha256": "d75c7110e350b2293ff0834c402e9b7e4dbb72a394c8dd55692cea7692d29c39",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BoxHandleAdornment.Shading",
+      "summary": "Determines how the box adornment is shaded and whether it draws through\ngeometry that would otherwise occlude it.\n",
+      "description": "`Shading` selects the material and render pass used to draw the box, using\na value of the `Enum.AdornShading` enum. It defaults to\n`Enum.AdornShading|Default`, which draws the box unlit and occluded by\nscene geometry like an ordinary world object.\n\n`Enum.AdornShading|Shaded` and `Enum.AdornShading|XRayShaded` light the\nbox with the scene's lighting instead of drawing it unlit, while\n`Enum.AdornShading|XRay` and `Enum.AdornShading|XRayShaded` draw the box\nthrough geometry that would otherwise occlude it.\n`Enum.AdornShading|AlwaysOnTop` draws the box on top of everything else\nwith no depth testing.\n\nThe legacy `Class.HandleAdornment.AlwaysOnTop` property only takes effect\nwhile `Shading` is `Enum.AdornShading|Default`; any other `Shading` value\ndetermines the render pass on its own.\n",
+      "code_samples": [],
+      "type": "AdornShading",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic",
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "HandleAdornment"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

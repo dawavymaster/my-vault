@@ -1,0 +1,52 @@
+{
+  "symbol_id": "classes/AvatarEditorService/events/AvatarEditorService.PromptSaveAvatarCompleted",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AvatarEditorService.yaml",
+  "source_sha256": "16c9a7d3db295aee1822953bee2d5d516a2cb42e7c6e65e697c0fdbd72913064",
+  "member_sha256": "6a9859484681f0c378b40a342da7d17125b27654d2ec0b0144005a10aeacdc6e",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "AvatarEditorService.PromptSaveAvatarCompleted",
+      "summary": "Fires when the `Class.AvatarEditorService:PromptSaveAvatar()` operation is\ncompleted.\n",
+      "description": "This event fires when the `Class.AvatarEditorService:PromptSaveAvatar()`\noperation is completed. It gives a status `Enum.AvatarPromptResult|enum`\nindicating whether the prompt succeeded, failed or permission was not\ngranted by the user.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "result",
+          "type": "AvatarPromptResult",
+          "default": null,
+          "summary": "The result of the prompt.\n"
+        },
+        {
+          "name": "humanoidDescription",
+          "type": "HumanoidDescription",
+          "default": null,
+          "summary": "The `Class.HumanoidDescription` that was saved (or attempted to be\nsaved) to the platform avatar.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Players",
+        "PlatformAvatarEditing"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

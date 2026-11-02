@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/EulerRotationCurve/methods/EulerRotationCurve:GetAnglesAtTime",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/EulerRotationCurve.yaml",
+  "source_sha256": "ab54f754e0f091c794af7b4468c2946024932a0a37358153780205250d620ed5",
+  "member_sha256": "a2a1d6a481fb6cb41dc4b0fabed7ecc3855acedcc870e55a9c6584f074c2465d",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "EulerRotationCurve:GetAnglesAtTime",
+      "summary": "Samples the three `Class.FloatCurve|FloatCurves` (`X`, `Y`, `Z`) at the\npassed `time` argument and returns the result as three Euler angles.\n",
+      "description": "Samples the three `Class.FloatCurve|FloatCurves` (`X`, `Y`, `Z`) at the\npassed `time` argument and returns the result as three Euler angles. If a\nchannel curve is missing or no key is found in the curve, the channel is\nevaluated as `nil`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "time",
+          "type": "float",
+          "default": null,
+          "summary": "The time, in seconds, at which to sample the three channel curves.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "An array of three values holding the sampled `X`, `Y`, and `Z` Euler\nangles; any channel whose curve is missing or has no key at `time` is\nreturned as `nil`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

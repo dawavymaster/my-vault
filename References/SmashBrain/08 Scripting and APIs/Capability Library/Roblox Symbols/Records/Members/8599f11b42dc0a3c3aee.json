@@ -1,0 +1,97 @@
+{
+  "symbol_id": "classes/AnalyticsService/methods/AnalyticsService:LogEconomyEvent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AnalyticsService.yaml",
+  "source_sha256": "6318b536d06d2e7c21550660d5c381680fdf72bf6ac76158c0eee2ef63f49123",
+  "member_sha256": "84238564499be3369c2ecdaf4f5cdfaeab0d9e138dfb61f22599bdc321f71218",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AnalyticsService:LogEconomyEvent",
+      "summary": "Logs an event used to track player actions related in experience.\n",
+      "description": "Logs an event used to track player actions related in experience. For more\ninformation, see\n[Economy events](../../../production/analytics/economy-events.md).\n",
+      "code_samples": [
+        "AnalyticsService-LogEconomyEvent-IAP"
+      ],
+      "parameters": [
+        {
+          "name": "player",
+          "type": "Player",
+          "default": null,
+          "summary": "The user who triggered the event.\n"
+        },
+        {
+          "name": "flowType",
+          "type": "AnalyticsEconomyFlowType",
+          "default": null,
+          "summary": "Should specify the direction that currency is flowing using\n`Enum.AnalyticsEconomyFlowType`.\n"
+        },
+        {
+          "name": "currencyType",
+          "type": "string",
+          "default": null,
+          "summary": "The name of the currency being added or removed, for example `\"gold\"`,\n`\"gems\"`, or `\"energy\"`. Limited to 5 unique currency types per\nexperience.\n"
+        },
+        {
+          "name": "amount",
+          "type": "float",
+          "default": null,
+          "summary": "The amount of currency being added or removed. This value should\nalways be positive.\n"
+        },
+        {
+          "name": "endingBalance",
+          "type": "float",
+          "default": null,
+          "summary": "The user's balance after the currency has been added or removed. This\nvalue should always be greater than or equal to `0`.\n"
+        },
+        {
+          "name": "transactionType",
+          "type": "string",
+          "default": null,
+          "summary": "The type of transaction that occurred. While you're free to use any\ntransaction type, it's recommended to use the provided types from\n`Enum.AnalyticsEconomyTransactionType` such as `\"IAP\"` or\n`\"ContextualPurchase\"` to enable future insights from Roblox tools and\ncharts.\n\nBecause this field type is a string, you'll need to pass the `Name`\nvalue of the enum. For example\n`Enum.AnalyticsEconomyTransactionType|Enum.AnalyticsEconomyTransactionType.IAP.Name`.\n\nLimited to 20 unique types per experience.\n"
+        },
+        {
+          "name": "itemSku",
+          "type": "string",
+          "default": null,
+          "summary": "Optional SKU of the item or bundle being purchased. This is a unique\nidentifier for the item being purchased. Limited to 100 unique SKUs\nper experience.\n"
+        },
+        {
+          "name": "customFields",
+          "type": "Dictionary",
+          "default": "nil",
+          "summary": "Optional dictionary of custom fields that will provide breakdowns in\nRoblox-provided charts. Only specific keys, provided by\n`Enum.AnalyticsCustomFieldKeys`, will be used for these breakdowns.\nLimited to 8,000 unique combinations of values across the three custom\nfields per experience.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

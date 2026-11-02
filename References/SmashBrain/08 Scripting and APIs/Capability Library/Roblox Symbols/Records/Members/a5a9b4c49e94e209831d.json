@@ -1,0 +1,40 @@
+{
+  "symbol_id": "libraries/vector/functions/vector.max",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/libraries/vector.yaml",
+  "source_sha256": "283c2df8c017abb82dd77bac84261a9cebef9672f85314f97348c3660e221601",
+  "member_sha256": "780f9cb5bb110dd8669438bc6f2fc0814170504d7b3c93c14978f9b120e185ed",
+  "source_ordinals": [
+    12
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "vector.max",
+      "summary": "Applies `Library.math.max()` to the corresponding components of the input\nvectors.\n",
+      "description": "Returns a new vector where each component is the maximum of the\ncorresponding components across all input vectors. Accepts a variadic\nnumber of vectors (at least one). When a component is `nan` in one vector\nbut a valid number in another, the valid number is used.\n",
+      "parameters": [
+        {
+          "name": "...",
+          "type": "vector",
+          "default": null,
+          "summary": "One or more vectors to compare component-wise.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "vector",
+          "summary": "A new vector where each component is the maximum of the corresponding\ncomponents across all inputs.\n"
+        }
+      ],
+      "tags": [],
+      "code_samples": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "library",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

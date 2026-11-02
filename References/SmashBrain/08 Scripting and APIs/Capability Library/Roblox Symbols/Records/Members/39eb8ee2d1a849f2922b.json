@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/VideoDisplay/properties/VideoDisplay.ScaleType",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VideoDisplay.yaml",
+  "source_sha256": "235aa61ab0595c445a8f0066abdcfaab9b51c975cf64bde2f23443bdc5b74ca0",
+  "member_sha256": "02d1b8daa54a631f5f23f409182e289e9444b9584af0573f96e4d8c6a7150a8f",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "VideoDisplay.ScaleType",
+      "summary": "Determines how a video will scale if displayed in a UI element whose\naspect ratio differs from the source video.\n",
+      "description": "Determines how a video texture is rendered when the UI element's aspect\nratio differs from the source video's aspect ratio.\n\nBy default, this property is `Enum.ScaleType.Stretch` which will simply\nstretch/compact the video texture dimensions so it fits the UI element's\nspace exactly.\n",
+      "code_samples": [],
+      "type": "ScaleType",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Video",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

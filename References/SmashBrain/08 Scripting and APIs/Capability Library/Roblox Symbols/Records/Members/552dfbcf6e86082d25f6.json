@@ -1,0 +1,54 @@
+{
+  "symbol_id": "classes/GlobalDataStore/methods/GlobalDataStore:RemoveAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GlobalDataStore.yaml",
+  "source_sha256": "4f28b79752c064460478df8c3a8256b8da22dee605b78e8a0b697f95225cecf7",
+  "member_sha256": "785b10485165a19a678733ac716ae40e04e6caf39e1963adc884ce6164cd89ff",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "GlobalDataStore:RemoveAsync",
+      "summary": "Removes the specified key while also retaining an accessible version.\n",
+      "description": "This function marks the specified key as deleted by creating a new\n\"tombstone\" version of the key. Prior to this, it returns the latest\nversion prior to the remove call.\n\nAfter a key is removed via this function,\n`Class.GlobalDataStore:GetAsync()` calls for the key will return `nil`.\nOlder versions of the key remain accessible through\n`Class.DataStore:ListVersionsAsync()` and\n`Class.DataStore:GetVersionAsync()`, assuming they have not expired.\n\n`Class.OrderedDataStore` does not support versioning, so calling\n`Class.GlobalDataStore:RemoveAsync()|RemoveAsync()` on an\n`Class.OrderedDataStore` key will permanently delete it.\n\nRemoved objects will be deleted permanently after 30 days.\n\nIf the previous values were already deleted via\n`Class.GlobalDataStore:RemoveAsync()` or\n`Class.DataStore:RemoveVersionAsync()`, the function will return `nil`,\n`nil` for value and `Class.DataStoreKeyInfo` respectively.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "key",
+          "type": "string",
+          "default": null,
+          "summary": "Key name to be removed. If `Class.DataStoreOptions.AllScopes` was set\nto true when accessing the data store through\n`Class.DataStoreService:GetDataStore()`, this key name must be\nprepended with the original scope as in \"scope/key\".\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "The value of the data store prior to deletion and a\n`Class.DataStoreKeyInfo` instance that includes the version number,\ndate and time the version was created, and functions to retrieve\n`Class.Player.UserId|UserIds` and metadata.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DataStore"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

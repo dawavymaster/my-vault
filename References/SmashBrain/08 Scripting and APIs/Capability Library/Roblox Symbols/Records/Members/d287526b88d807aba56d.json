@@ -1,0 +1,41 @@
+{
+  "symbol_id": "datatypes/ColorSequenceKeypoint/constructors/ColorSequenceKeypoint.new",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/ColorSequenceKeypoint.yaml",
+  "source_sha256": "22664fa7887b18fd68249f55c108b9b9f6aad3549047b357f08788ef67020116",
+  "member_sha256": "d6f8f81576952c7741d52ec7bb235476cc2f2c9ae032644ac763fc016caa1f6d",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "constructors",
+  "source_members": [
+    {
+      "name": "ColorSequenceKeypoint.new",
+      "summary": "Returns a ColorSequenceKeypoint from the given time and color.\n",
+      "description": "Returns a `Datatype.ColorSequenceKeypoint` with the given `time` and\n`color`. The `time` parameter should be a number between 0 and 1, where 0\nrepresents the beginning of the sequence and 1 represents the end. The\n`color` parameter is a `Datatype.Color3` whose components must each be\nbetween 0 and 1.\n",
+      "parameters": [
+        {
+          "name": "time",
+          "type": "number",
+          "default": null,
+          "summary": "The position of the keypoint along the sequence, a number between 0\nand 1.\n"
+        },
+        {
+          "name": "color",
+          "type": "Color3",
+          "default": null,
+          "summary": "The color value at this keypoint.\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

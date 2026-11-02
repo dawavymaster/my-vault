@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/GuiService/properties/GuiService.ViewportDisplaySize",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GuiService.yaml",
+  "source_sha256": "581011d8695bc9b8bc85908f82313432abd58504462bbe128b41b7efac77269e",
+  "member_sha256": "35bd8b9a22f69554a1ed47ee7251d3d4ff6d3b0a5fe13168a3a8e2024e264186",
+  "source_ordinals": [
+    12
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "GuiService.ViewportDisplaySize",
+      "summary": "Read-only property which represents the physical rendering size of the\nviewport.\n",
+      "description": "Read-only property which represents the physical rendering size of the\nviewport:\n\n- `Enum.DisplaySize.Small` — Most tablet/mobile/handheld devices\n- `Enum.DisplaySize.Medium` — Most laptops and monitors\n- `Enum.DisplaySize.Large` — Most TVs or larger\n\nYou can listen for changes to this property through the\n`Class.Object:GetPropertyChangedSignal()|GetPropertyChangedSignal()`\nmethod to adapt UI to various display sizes.\n",
+      "code_samples": [
+        "GuiService-ViewportDisplaySize"
+      ],
+      "type": "DisplaySize",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

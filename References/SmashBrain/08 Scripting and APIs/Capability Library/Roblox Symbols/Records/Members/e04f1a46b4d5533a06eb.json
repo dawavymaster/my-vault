@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/PluginGui/events/PluginGui.PluginDragLeft",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PluginGui.yaml",
+  "source_sha256": "815948b74a97079822edb1f6d386c60363a18913b6c39d8bdcbdc69e883cc9d3",
+  "member_sha256": "5c57d07306f7fb67709310bb0f0756f434c844dbe8b980ab8fff7488078fbf91",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "PluginGui.PluginDragLeft",
+      "summary": "Fires when the user's mouse leaves a PluginGui during a drag operation\nstarted by `Class.Plugin:StartDrag()`.\n",
+      "description": "**PluginDragLeft** fires when the user's mouse leaves a `Class.PluginGui`\nduring a drag operation started by `Class.Plugin:StartDrag()`.\n\nThis event and `Class.PluginGui.PluginDragDropped|PluginDragDropped` are\nuseful for hiding a \"Drop Here\" UI on PluginGuis where a drag operation\ncan be dropped. Such a UI should be shown when either\n`Class.PluginGui.PluginDragEntered|PluginDragEntered` fires.\n\nSee also:\n\n- `Class.PluginGui.PluginDragEntered`\n- `Class.PluginGui.PluginDragMoved`\n- `Class.PluginGui.PluginDragDropped`\n",
+      "code_samples": [
+        "plugin-drag-and-drop"
+      ],
+      "parameters": [
+        {
+          "name": "dragData",
+          "type": "Dictionary",
+          "default": null,
+          "summary": "A copy of the data originally passed to `Class.Plugin:StartDrag()`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "LayerCollector"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

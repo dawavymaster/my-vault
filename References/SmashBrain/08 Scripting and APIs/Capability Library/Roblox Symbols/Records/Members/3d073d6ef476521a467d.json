@@ -1,0 +1,54 @@
+{
+  "symbol_id": "classes/Player/methods/Player:GetFriendsOnlineAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "5dd804d99e4423879eb9c82e7f8bb4976e0694df1cfe6eafd4705950354db135",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Player:GetFriendsOnlineAsync",
+      "summary": "Returns a dictionary of online friends.\n",
+      "description": "This function returns a dictionary array of online friends, using a 30\nsecond cache. In the returned array, some fields are only present for\ncertain location types; for example, `PlaceId` won't be present when\n`LocationType` is `0` (mobile website).\n\n<table>\n    <thead>\n        <tr>\n            <th>Name</th>\n            <th>Type</th>\n            <th>Description</th>\n        </tr>\n    </thead>\n    <tbody>\n        <tr>\n            <td><code>VisitorId</code></td>\n            <td>number</td>\n            <td>The <code>Class.Player.UserId|UserId</code> of the friend.</td>\n        </tr>\n        <tr>\n            <td><code>UserName</code></td>\n            <td>string</td>\n            <td>The username of the friend.</td>\n        </tr>\n        <tr>\n            <td><code>DisplayName</code></td>\n            <td>string</td>\n            <td>The <code>Class.Player.DisplayName|DisplayName</code> of the friend.</td>\n        </tr>\n        <tr>\n            <td><code>LastOnline</code></td>\n            <td>string</td>\n            <td>When the friend was last online.</td>\n        </tr>\n        <tr>\n            <td><code>IsOnline</code></td>\n            <td>boolean</td>\n            <td>If the friend is currently online.</td>\n        </tr>\n        <tr>\n            <td><code>LastLocation</code></td>\n            <td>string</td>\n            <td>The name of the friend's current location.</td>\n        </tr>\n        <tr>\n            <td><code>PlaceId</code></td>\n            <td>number</td>\n            <td>The place ID of the friend's last location.</td>\n        </tr>\n        <tr>\n            <td><code>GameId</code></td>\n            <td>string</td>\n            <td>The <code>Class.DataModel.JobId</code> of the friend's last location.</td>\n        </tr>\n        <tr>\n            <td><code>LocationType</code></td>\n            <td>number</td>\n            <td>The location type of the friend's last location.</td>\n        </tr>\n    </tbody>\n</table>\n",
+      "code_samples": [
+        "how-to-get-a-list-of-online-friends"
+      ],
+      "parameters": [
+        {
+          "name": "maxFriends",
+          "type": "int",
+          "default": 200,
+          "summary": "The maximum number of online friends to return.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "A dictionary of online friends (see the table above).\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Players",
+        "Social"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,33 @@
+{
+  "symbol_id": "libraries/coroutine/functions/coroutine.running",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/libraries/coroutine.yaml",
+  "source_sha256": "2bc211391a3c2202f2f559889849265267548e4359b94301af9688d55fce7e36",
+  "member_sha256": "e532685ba0b92e5eedc4c37ee148cc4e77d67a517d8bd7710f1904075b646185",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "coroutine.running",
+      "summary": "Returns the running coroutine.\n",
+      "description": "Returns the currently running coroutine as a `thread` value, or `nil` if\ncalled from the main thread. The main thread is not considered a\ncoroutine, so only threads created by `Library.coroutine.create()` or\n`Library.coroutine.wrap()` are returned by this function.\n",
+      "parameters": [],
+      "returns": [
+        {
+          "type": "thread",
+          "summary": "The currently running coroutine, or `nil` if called from the main\nthread.\n"
+        }
+      ],
+      "tags": [],
+      "code_samples": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "library",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

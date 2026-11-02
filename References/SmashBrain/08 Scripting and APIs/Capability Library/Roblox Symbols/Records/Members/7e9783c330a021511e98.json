@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/Decal/properties/Decal.RoughnessMap",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Decal.yaml",
+  "source_sha256": "5a931ba7e9613256f6422df3e36e6de5643f7a13ac3312fa6a70a84b32c0f3aa",
+  "member_sha256": "ce273b676184a5ed7a2f421cf3b194d6b70408173140e54767dc0ad5e3405e56",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Decal.RoughnessMap",
+      "summary": "Content ID that determines the roughness map of the surface.\n",
+      "description": "This property takes a content ID that determines the roughness map applied\nto the surface. A roughness map controls how rough or smooth the surface\nappears at each point, which in turn determines how sharp or blurry its\nreflections are. It defaults to an empty content, in which case no\nroughness map is applied.\n\nAssigning a normal, roughness, or metalness map makes the `Class.Decal` a\nphysically based rendering (PBR) surface. To assign this map from a\n`Datatype.Content` object, use\n`Class.Decal.RoughnessMapContent|RoughnessMapContent`.\n",
+      "code_samples": [],
+      "type": "ContentId",
+      "tags": [
+        "Hidden"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "PluginSecurity",
+        "write": "PluginSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "FaceInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

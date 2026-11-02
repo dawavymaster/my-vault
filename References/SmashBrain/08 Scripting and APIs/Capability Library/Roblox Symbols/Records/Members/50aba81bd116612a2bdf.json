@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ParticleEmitter/properties/ParticleEmitter.Size",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ParticleEmitter.yaml",
+  "source_sha256": "d4c41ec398774118b8cf309ada64f4bf3b86525b03ec67edc577d205439ffefc",
+  "member_sha256": "293ce13aa960df22d75ca1934c61aa7389f431bbb2a03f7532d06ab9462bb712",
+  "source_ordinals": [
+    27
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ParticleEmitter.Size",
+      "summary": "Determines the world size over individual particles' lifetimes.\n",
+      "description": "The **Size** property determines the world size of all active particles\nover their individual lifetimes. This property represents the dimensions\nof the square `Class.ParticleEmitter.Texture|Texture` for each particle.\nIt is a `Datatype.NumberSequence` that works similarly to\n`Class.ParticleEmitter.Transparency|Transparency`.\n\nA particle's present size is determined by linearly interpolating on this\nsequence using the particle's age and its total lifetime. For example, if\na particle spawned 2 seconds ago and has a 4 second lifetime, the size\nwill be whatever is 50% of the way through the `Datatype.NumberSequence`.\nFor any `Datatype.NumberSequenceKeypoint` with a non-zero envelope value,\na random value in the envelope range is chosen for each keypoint for each\nparticle when it emits.\n",
+      "code_samples": [],
+      "type": "NumberSequence",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

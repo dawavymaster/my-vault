@@ -1,0 +1,172 @@
+{
+  "executed_utc": "2026-10-20T05:55:14.520278+00:00",
+  "blender": "4.4.3",
+  "source_commit": "7a55be9f5cd29d6279c1fd65e05ae5777ee18c41",
+  "scope": "Offline synthetic TakeWriter action creation and evaluation. Same source functions generate input packets. No Studio transport, installed UI, real character, or production animation tested.",
+  "checks": [
+    {
+      "name": "created-and-assigned-armature-action",
+      "passed": true
+    },
+    {
+      "name": "preexisting-action-retained-with-fake-user",
+      "passed": true
+    },
+    {
+      "name": "source-60fps-samples-write-to-24fps",
+      "passed": true
+    },
+    {
+      "name": "camera-data-action-and-vertical-fit",
+      "passed": true
+    },
+    {
+      "name": "static-parent-camera-at-0.0",
+      "passed": true,
+      "max_matrix_error": 6.556510925292969e-07
+    },
+    {
+      "name": "Torso-pose-at-0.0",
+      "passed": true,
+      "max_matrix_error": 3.0174851417541504e-07
+    },
+    {
+      "name": "Left Arm-pose-at-0.0",
+      "passed": true,
+      "max_matrix_error": 4.172325134277344e-07
+    },
+    {
+      "name": "vertical-fov-at-0.0",
+      "passed": true,
+      "degrees": 70.00000357076803
+    },
+    {
+      "name": "static-parent-camera-at-8.0",
+      "passed": true,
+      "max_matrix_error": 5.960464477539063e-08
+    },
+    {
+      "name": "Torso-pose-at-8.0",
+      "passed": true,
+      "max_matrix_error": 8.742277657347586e-08
+    },
+    {
+      "name": "Left Arm-pose-at-8.0",
+      "passed": true,
+      "max_matrix_error": 4.172325134277344e-07
+    },
+    {
+      "name": "vertical-fov-at-8.0",
+      "passed": true,
+      "degrees": 70.00000357076803
+    },
+    {
+      "name": "static-parent-camera-at-16.0",
+      "passed": true,
+      "max_matrix_error": 4.76837158203125e-07
+    },
+    {
+      "name": "Torso-pose-at-16.0",
+      "passed": true,
+      "max_matrix_error": 2.384185791015625e-07
+    },
+    {
+      "name": "Left Arm-pose-at-16.0",
+      "passed": true,
+      "max_matrix_error": 3.5762786865234375e-07
+    },
+    {
+      "name": "vertical-fov-at-16.0",
+      "passed": true,
+      "degrees": 70.00000357076803
+    },
+    {
+      "name": "static-parent-camera-at-24.0",
+      "passed": true,
+      "max_matrix_error": 4.76837158203125e-07
+    },
+    {
+      "name": "Torso-pose-at-24.0",
+      "passed": true,
+      "max_matrix_error": 2.123415470123291e-07
+    },
+    {
+      "name": "Left Arm-pose-at-24.0",
+      "passed": true,
+      "max_matrix_error": 2.384185791015625e-07
+    },
+    {
+      "name": "vertical-fov-at-24.0",
+      "passed": true,
+      "degrees": 70.00000357076803
+    },
+    {
+      "name": "sampled-full-spin-euler-winding",
+      "passed": true,
+      "unwrapped_degrees": [
+        0.0,
+        120.00000333930423,
+        240.00000667860846,
+        360.00001001791264
+      ]
+    },
+    {
+      "name": "179-to-182-crossing-quaternion-sign-continuity",
+      "passed": true,
+      "consecutive_dots": [
+        0.9999619126319885,
+        0.9999619126319885,
+        0.9999619160371367
+      ]
+    },
+    {
+      "name": "mid-interval-euler-spin-evaluates",
+      "passed": true,
+      "degrees": 60.000001669652114
+    },
+    {
+      "name": "mid-interval-camera-translation-evaluates",
+      "passed": true,
+      "world_x": 0.5000004768371582
+    },
+    {
+      "name": "fractional-fps-receiver-keeps-one-second",
+      "passed": true,
+      "last_frame": 23.976022856742713,
+      "stored_fps_base": 1.0010000467300415,
+      "requested_base_seconds_error": -4.668335606972107e-08,
+      "scope": "TakeWriter channel generation; not a second finished action; expectation uses Blender stored FPS, not exact decimal 1.001"
+    },
+    {
+      "name": "animated-parent-camera-world-parity",
+      "passed": false,
+      "measurements": [
+        {
+          "frame": 0,
+          "expected_x": 0,
+          "actual_x": -4.0,
+          "error": 4.0
+        },
+        {
+          "frame": 12,
+          "expected_x": 1,
+          "actual_x": -1.0,
+          "error": 2.0
+        },
+        {
+          "frame": 24,
+          "expected_x": 2,
+          "actual_x": 2.0,
+          "error": 0.0
+        }
+      ],
+      "scope": "Synthetic camera with an independently animated parent; authoring-time parent evaluation is a limitation candidate, not proof of installed plugin behavior"
+    }
+  ],
+  "passed": 25,
+  "total": 26,
+  "muted": {
+    "constraints": 0,
+    "drivers": 0
+  }
+}

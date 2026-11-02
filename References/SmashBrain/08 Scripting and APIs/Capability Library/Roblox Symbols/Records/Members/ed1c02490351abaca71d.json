@@ -1,0 +1,58 @@
+{
+  "symbol_id": "classes/Plugin/methods/Plugin:ImportFbxAnimation",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Plugin.yaml",
+  "source_sha256": "89a91bfee8b616b48648789c5cf32f4902d227d674ae37d1a1a1b1c20cc8d876",
+  "member_sha256": "6df7614709e0adf08231f3b4d310e7bdc08ce9fb29c5fef7635d0c3e0d840679",
+  "source_ordinals": [
+    12
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Plugin:ImportFbxAnimation",
+      "summary": "Prompts the user to open a `.fbx` animation file that can be loaded onto\nthe `rigModel`, then proceeds to insert the animation as a\n`Class.KeyframeSequence` in the `Class.Workspace`.\n",
+      "description": "This method prompts the user to open a `.fbx` animation file that can be\nloaded onto the `rigModel`, then proceeds to insert the animation as a\n`Class.KeyframeSequence` named \"ImportedAnimation\" in the\n`Class.Workspace`. The `isR15` parameter determines whether the file is\ninterpreted as an R15 rig and defaults to `true`.\n\nReturns the resulting `Class.KeyframeSequence` instance. Errors if\n`rigModel` is `nil` or if the user cancels the file dialog without\nselecting a file.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "rigModel",
+          "type": "Instance",
+          "default": null,
+          "summary": "The rig model that the imported animation will be applied to.\n"
+        },
+        {
+          "name": "isR15",
+          "type": "boolean",
+          "default": true,
+          "summary": "Whether the animation file should be interpreted as an R15 rig.\nDefaults to `true`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Instance",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Yields",
+        "Deprecated"
+      ],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

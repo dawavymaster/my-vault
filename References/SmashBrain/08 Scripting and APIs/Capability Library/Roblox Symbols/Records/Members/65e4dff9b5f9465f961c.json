@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/SoundService/properties/SoundService.ListenerCFrame",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SoundService.yaml",
+  "source_sha256": "74139a1816b5901b0b2482b67e809a08c60563e474d579a6a4c6116f1d586355",
+  "member_sha256": "a31d05078ef2c603d8bdfd1c8adbfa60f4cfbfb93ed7cb2a6ce382602548e991",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "SoundService.ListenerCFrame",
+      "summary": "The `Datatype.CFrame` that is used as the listener's position if\n`Class.SoundService.ListenerType|ListenerType` is set to\n`Enum.ListenerType.CFrame`.\n",
+      "description": "This property is only functional when\n`Class.SoundService.ListenerType|ListenerType` is set to\n`Enum.ListenerType.CFrame`. In that scenario, this property determines the\nworld space position from which 3D `Class.Sound|Sounds` are heard by the\nplayer.\n",
+      "code_samples": [],
+      "type": "CFrame",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Listening",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

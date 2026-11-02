@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Model/properties/Model.WorldPivot",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Model.yaml",
+  "source_sha256": "6ea8ce0636606aae5a5e8f11f0f746d5d2f9e5fce3c932fce63469f8ce601dee",
+  "member_sha256": "4e6ad350c7f3a7fc89f798e288255f3a81be8749340080c32ade03cdee3fc8fa",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Model.WorldPivot",
+      "summary": "Determines where the pivot of a `Class.Model` which does **not** have a\nset `Class.Model.PrimaryPart` is located.\n",
+      "description": "This property determines where the pivot of a `Class.Model` which does\n**not** have a set `Class.Model.PrimaryPart` is located. If the\n`Class.Model` **does** have a `Class.Model.PrimaryPart|PrimaryPart`, the\npivot of the `Class.Model` is equal to the pivot of that primary part\ninstead, and this `Class.Model.WorldPivot|WorldPivot` property is ignored.\n\nFor a newly created `Class.Model`, its pivot will be treated as the center\nof the bounding box of its contents until the **first time** its\n`Class.Model.WorldPivot` property is set. Once the world pivot is set for\nthe first time, it is impossible to restore this initial behavior.\n\nMost commonly, moving the model with the Studio tools, or with model\nmovement functions such as `Class.PVInstance:PivotTo()` and\n`Class.Model:MoveTo()`, will set the world pivot and thus end this new\nmodel behavior.\n\nThe purpose of this behavior is to allow Luau code to get a sensible pivot\nsimply by creating a new model and parenting objects to it, avoiding the\nneed to explicitly set `Class.Model.WorldPivot` every time you create a\nmodel in code.\n",
+      "code_samples": [
+        "reset-pivot",
+        "Model-WorldPivot"
+      ],
+      "type": "CFrame",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Pivot",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

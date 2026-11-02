@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/AudioListener/methods/AudioListener:GetAudibilityFor",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioListener.yaml",
+  "source_sha256": "32f3d8c20916c9f91c2487c3b677d95240282c59f7aeaa961c99fba0791ac538",
+  "member_sha256": "f13b6257238c251cc999ced79dcccba64320504d45c2a51f0a693de14e875db5",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AudioListener:GetAudibilityFor",
+      "summary": "Calculates how audible an `Class.AudioEmitter` is for this listener\n",
+      "description": "Calculates how audible an `Class.AudioEmitter` is for this listener. The\nresulting volume, ranging from `0` to `1`, accounts for distance and angle\nattenuation on both the emitter and listener. Use this to drive game logic\nthat depends on perceived loudness, such as proximity UI indicators or\nmechanics that scale with how clearly a sound source is heard.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "emitter",
+          "type": "AudioEmitter",
+          "default": null,
+          "summary": "The `Class.AudioEmitter` whose audibility should be calculated\nrelative to this listener.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "float",
+          "summary": "A number between 0 and 1 representing the combined volume after\ndistance and angle attenuation from both the emitter and listener.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

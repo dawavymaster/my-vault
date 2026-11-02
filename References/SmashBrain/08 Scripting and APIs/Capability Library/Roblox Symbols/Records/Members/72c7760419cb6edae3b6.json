@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Plugin/properties/Plugin.GridSize",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Plugin.yaml",
+  "source_sha256": "89a91bfee8b616b48648789c5cf32f4902d227d674ae37d1a1a1b1c20cc8d876",
+  "member_sha256": "62387b50fec82f8d95e4c55098699676d215650e7f7f2d01e5da10e8aa6d5c28",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Plugin.GridSize",
+      "summary": "Returns the grid snapping size the user has set in Studio.\n",
+      "description": "Returns the grid snapping size the user has set in Studio's toolbar. Note\nthat this property may have slight rounding errors; for example it may be\n`0.0099999997764826` for a user setting of `0.01`, or `0.4000000059604645`\nfor a user setting of `0.4`.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

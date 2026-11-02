@@ -1,0 +1,44 @@
+{
+  "symbol_id": "datatypes/Vector2int16/math_operations/*",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/Vector2int16.yaml",
+  "source_sha256": "668642168aa78f4e65b17ba83110be7f021e2bd6db531b021bd5f135fdc16d3c",
+  "member_sha256": "1bd8c0fc8b781a7b2a6c4bb96f5b14e9a5b62df5516d68c7793b6fb9a131ce80",
+  "source_ordinals": [
+    2,
+    4
+  ],
+  "member_kind": "math_operations",
+  "source_members": [
+    {
+      "name": "*",
+      "operation": "*",
+      "summary": "Produces a `Datatype.Vector2int16` whose components are the product of the\noperands' respective components.\n",
+      "description": "Produces a `Datatype.Vector2int16` whose components are the product of the\noperands' respective components. Be mindful of the bounds associated with\nsigned 16-bit integers, described earlier.\n",
+      "type_a": "Vector2int16",
+      "type_b": "Vector2int16",
+      "return_type": "Vector2int16",
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    },
+    {
+      "name": "*",
+      "operation": "*",
+      "summary": "Produces a `Datatype.Vector2int16` whose components are the product of the\nrespective `Datatype.Vector2int16` components and the number (factor).\n",
+      "description": "Produces a `Datatype.Vector2int16` whose components are the product of the\nrespective `Datatype.Vector2int16` components and the number (factor).\nThis operation is commutative. Be mindful of the bounds associated with\nsigned 16-bit integers, described earlier.\n",
+      "type_a": "Vector2int16",
+      "type_b": "number",
+      "return_type": "Vector2int16",
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

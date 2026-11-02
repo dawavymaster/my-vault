@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/BasePart/properties/BasePart.RotVelocity",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BasePart.yaml",
+  "source_sha256": "f5d0f480c5d10d86fd1a197ce1594cc54e5f6308679975e1a28235704c4f4e1e",
+  "member_sha256": "448aa859ee9929ad4591addb95b228760b777b723034c5fbc3a76c20d6bcae08",
+  "source_ordinals": [
+    60
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BasePart.RotVelocity",
+      "summary": "Determines a part's change in orientation over time.\n",
+      "description": "The `RotVelocity` of a `Class.BasePart|part` describes how its\n`Class.BasePart.Orientation` is presently changing. In other words, this\nproperty describes how the fast part is rotating. The part only rotates if\nit is not anchored.\n\nThe unit of this property is **radians per second**.\n\nUsing this in conjunction with `Class.AlignOrientation` allows for aligned\nparts to have matching RotVelocity and Orientation values.\n",
+      "code_samples": [
+        "rotating-a-part-with-rotvelocity"
+      ],
+      "type": "Vector3",
+      "tags": [
+        "Hidden",
+        "Deprecated"
+      ],
+      "deprecation_message": "This property is deprecated. Use `AssemblyAngularVelocity` instead.\n",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

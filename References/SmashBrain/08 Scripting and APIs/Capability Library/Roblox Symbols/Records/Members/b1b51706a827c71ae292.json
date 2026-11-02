@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/Humanoid/events/Humanoid.PlatformStanding",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "4c16eefc49e3f563ad8adc02cc063279fb99e967452169257d8482b4814054c7",
+  "source_ordinals": [
+    12
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Humanoid.PlatformStanding",
+      "summary": "Fires when the `Class.Humanoid` enters or leaves the `PlatformStanding`\n`Enum.HumanoidStateType`.\n",
+      "description": "This event fires when the `Class.Humanoid` enters or leaves the\n`PlatformStanding` `Enum.HumanoidStateType`.\n\nWhilst the `Class.Humanoid` is in the `PlatformStanding` state, the\n`Class.Humanoid.PlatformStand` property will be _true_.\n\nWhilst `Class.Humanoid.PlatformStand` is set to _true_, the\n`Class.Humanoid` will be unable to move. For more information please see\nthe page for `Class.Humanoid.PlatformStand`.\n\nThe PlatformStand `Enum.HumanoidStateType` was associated with the now\ndisabled `Class.Platform` part. Despite this, it can still be used by\ndevelopers.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "active",
+          "type": "boolean",
+          "default": null,
+          "summary": "Whether the `Class.Humanoid` is entering or leaving the\n`PlatformStanding` `Enum.HumanoidStateType`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "AvatarBehavior"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

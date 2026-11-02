@@ -1,0 +1,61 @@
+{
+  "symbol_id": "classes/RunService/events/RunService.Misprediction",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/RunService.yaml",
+  "source_sha256": "b522390159a1a4f16b748fd5db7c7d0d14973256d08ab3e26a4134f3d6d54adb",
+  "member_sha256": "a534730d11093ea697a4a44da10393be38fe0972d2c5663b48ad36980967377c",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "RunService.Misprediction",
+      "summary": "In the server authority model, fires during prediction when the engine\ndetects that the client has diverged from the server's authoritative\nstate. Intended for plugin-based debugging.\n",
+      "description": "With server authority enabled, the Misprediction event fires when a\nreceived server state differs from the predicted state.\n\nUse this event to build debugging tools that inspect misprediction data\nprogrammatically. For example, a plugin could listen for this event and\ntrack which instances are frequently mispredicting, what properties are\ndiverging, and by how much.\n\n##### Instances Array\n\nEach entry in the `instances` array is a table with the following\nstructure:\n\n<table size=\"small\">\n  <thead>\n    <tr>\n      <th>Field</th>\n      <th>Type</th>\n      <th>Description</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td><code>Instance</code></td>\n      <td><code>Instance</code></td>\n      <td>The instance that was mispredicted.</td>\n    </tr>\n    <tr>\n      <td><code>Properties</code></td>\n      <td><code>dictionary?</code></td>\n      <td>Properties that were mispredicted. Each key is a property name\nmapping to a table with the client's <code>Predicted</code> and\nowner's/server's <code>Authoritative</code> values as captured on the\nstep when the client first mispredicted the owner's value. Only\npresent if there are property mismatches.</td>\n    </tr>\n    <tr>\n      <td><code>Attributes</code></td>\n      <td><code>dictionary?</code></td>\n      <td>Attributes that were mispredicted. Each key is a property name\nmapping to a table with the client's <code>Predicted</code> and\nowner's/server's <code>Authoritative</code> values as captured on the\nstep when the client first mispredicted the owner's value. Only\npresent if there are attribute mismatches.</td>\n    </tr>\n  </tbody>\n</table>\n\n##### Stats Dictionary\n\nThe `stats` dictionary contains the following fields:\n\n<table size=\"small\">\n  <thead>\n    <tr>\n      <th>Field</th>\n      <th>Type</th>\n      <th>Description</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td><code>ResimulationTime</code></td>\n      <td>number</td>\n      <td>The time spent during resimulation (or the amount of time rolled\nback).</td>\n    </tr>\n  </tbody>\n</table>\n\n##### Code Sample\n",
+      "code_samples": [
+        "RunService-Misprediction"
+      ],
+      "parameters": [
+        {
+          "name": "time",
+          "type": "double",
+          "default": null,
+          "summary": "The time (in seconds) from the start of simulation at which the\nclient's predicted state first diverged from the server's\nauthoritative state.\n"
+        },
+        {
+          "name": "instances",
+          "type": "Array",
+          "default": null,
+          "summary": "An array of tables, each describing an `Class.Instance` that was\nmispredicted. See below for the structure of each entry.\n"
+        },
+        {
+          "name": "stats",
+          "type": "Dictionary",
+          "default": null,
+          "summary": "A dictionary of statistics about the misprediction. See below for the\nstructure.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Basic",
+        "PluginOrOpenCloud"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

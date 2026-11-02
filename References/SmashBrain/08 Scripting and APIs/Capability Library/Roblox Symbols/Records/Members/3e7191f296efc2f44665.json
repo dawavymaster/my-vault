@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/HttpService/properties/HttpService.HttpEnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/HttpService.yaml",
+  "source_sha256": "ad954b84482e5a4f7af6fbd112a17cf3b497dd97c8430756b97e05382d483ee6",
+  "member_sha256": "fe6586700823614e4048dd703db8e3c3caf7b8c345f02f7b63c0b067755a8979",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "HttpService.HttpEnabled",
+      "summary": "Indicates whether HTTP requests can be sent to external websites.\n",
+      "description": "When set to `true`, allows scripts to send requests to websites using\n`Class.HttpService:GetAsync()`, `Class.HttpService:PostAsync()`, and\n`Class.HttpService:RequestAsync()`.\n\nThis property must be toggled on for **unpublished** experiences by\nsetting this property to `true` using the\n[Command Bar](../../../studio/ui-overview.md#command-bar):\n\n`game:GetService(\"HttpService\").HttpEnabled = true`\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "LocalUserSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Network"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

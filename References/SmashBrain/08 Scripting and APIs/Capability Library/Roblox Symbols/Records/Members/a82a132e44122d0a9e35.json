@@ -1,0 +1,72 @@
+{
+  "symbol_id": "classes/ContextActionService/methods/ContextActionService:BindActionToInputTypes",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ContextActionService.yaml",
+  "source_sha256": "38278733faeb7c90400e8832a3c9533fc150b7c6d886de1ae35d80b8efe1f215",
+  "member_sha256": "a71f8732699b379ff47bf452d76745091974835b5ad390d1cfcbdc3bee74a03e",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ContextActionService:BindActionToInputTypes",
+      "summary": "Binds _functionToBind_ to input events such as key presses, mouse\nmovement, or controller input.\n",
+      "description": "This function binds _functionToBind_ to input events such as key presses,\nmouse movement, or controller input. The specific input types the engine\nlistens for are listed as parameters of BindAction. Whenever a player uses\nany of these input types, the Roblox Engine calls \"functionToBind\".\nBindAction sets the priorityLevel via `Enum.ContextActionPriority` to\nDefault.Value, which is 2000. Use `Class.ContextActionService:GetButton()`\nto control the priority of bound events.\n\nIn addition to input types, BindAction has a createTouchButton parameter.\nWhen this is set to true it creates an `Class.ImageButton` on any device\nwith a touchscreen. A `Class.ScreenGui` is also created to put the context\nbuttons into named ContextActionGui and is parented to `Class.PlayerGui`.\nThe created ImageButton is parented to this ContextActionGui. GetButton\ncan be used to retrieve the button that was created.\n\nIf an input has more than one function bound to it, each function will be\nplaced on a stack. A stack obeys the principle of last in first out. So\nthe first object placed on the stack will be on the top. The next object\nplaced on the stack becomes the top and the previous object moves one\nposition down (like a stack of books). When the input is triggered, the\nfunction at the top of the stack is called. If the function returns\n`Enum.ContextActionResult`.Pass this will continue down the stack. To\nremove a function from being called by all input that it was bound by use\n`Class.ContextActionService:UnbindAction()`.\n\nBindAction allows control over whether or not a bound action should be\nprocessed by other actions on the stack using `Enum.ContextActionResult`.\nIf `Enum.ContextActionResult.Pass` is returned in the callback function,\nevery action below it in the stack (last function called gets executed\nfirst) will get a chance to process it. Anything other than Pass will be\ntreated as `Enum.ContextActionResult.Sink`, including `nil`. It will also\nsink if the callback is yielded.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "actionName",
+          "type": "string",
+          "default": null,
+          "summary": ""
+        },
+        {
+          "name": "functionToBind",
+          "type": "Function",
+          "default": null,
+          "summary": ""
+        },
+        {
+          "name": "createTouchButton",
+          "type": "boolean",
+          "default": null,
+          "summary": ""
+        },
+        {
+          "name": "inputTypes",
+          "type": "Tuple",
+          "default": null,
+          "summary": ""
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This item has been superseded by `Class.ContextActionService:BindAction()`\nwhich should be used in all new work.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

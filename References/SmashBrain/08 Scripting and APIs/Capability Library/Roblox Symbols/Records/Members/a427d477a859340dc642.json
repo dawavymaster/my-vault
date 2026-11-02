@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/UIPageLayout/methods/UIPageLayout:Previous",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UIPageLayout.yaml",
+  "source_sha256": "e56a0c574c6c8519c3a8527ef8de18e5aef0c1224d6ea214ab0f63421f489034",
+  "member_sha256": "014375b5cfe0b72f295e98ba0249dfbb5b8fbd9292f89b6dac17f17726c906e8",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "UIPageLayout:Previous",
+      "summary": "Sets `Class.UIPageLayout.CurrentPage` to the page before the current page\nand animates to it, or does nothing if there isn't a previous page.\n",
+      "description": "Moves `Class.UIPageLayout.CurrentPage` to the previous page in layout\norder and animates the transition (or jumps instantly if\n`Class.UIPageLayout.Animated` is false). If the current page is already\nthe first page and `Class.UIPageLayout.Circular` is false, this method\ndoes nothing. If `Class.UIPageLayout.Circular` is true, it wraps from the\nfirst page to the last.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "UIGridStyleLayout"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

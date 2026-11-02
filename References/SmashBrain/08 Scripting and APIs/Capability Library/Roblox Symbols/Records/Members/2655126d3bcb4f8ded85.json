@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Lighting/properties/Lighting.ColorShift_Bottom",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Lighting.yaml",
+  "source_sha256": "cfb69e7518308d9da487d301f44decff24024501a16e5517006248df6a6a3378",
+  "member_sha256": "3dc7ec2becf8b2c9d4f1d3714be680f30d55fabd4ccca0604620ba65a9c09154",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Lighting.ColorShift_Bottom",
+      "summary": "The hue represented in light reflected in the opposite surfaces to those\nfacing the sun or moon.\n",
+      "description": "The hue represented in light reflected in the opposite surfaces to those\nfacing the sun or moon.\n\nThe surfaces of a `Class.BasePart` influenced by `ColorShift_Bottom`\ndepends on the position and orientation of the `Class.BasePart` relative\nto the sun or moon's position. Where the sun is directly overhead a\n`Class.BasePart`, the shift in color will only apply to the bottom\nsurface.\n\nThis effect can be increased or reduced by altering\n`Class.Lighting.Brightness|Brightness`.\n\nNote that `Class.Lighting.ColorShift_Top|ColorShift_Top` and\n`ColorShift_Bottom` will interact with the\n`Class.Lighting.Ambient|Ambient` and\n`Class.Lighting.OutdoorAmbient|OutdoorAmbient` properties if they are\ngreater than <Typography noWrap>`[0, 0, 0]`</Typography>. Also note that\nthe influence of `ColorShift_Bottom` can be very hard to identify when\n`Class.Lighting.GlobalShadows|GlobalShadows` is enabled (default).\n",
+      "code_samples": [],
+      "type": "Color3",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Environment"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

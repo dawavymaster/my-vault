@@ -1,0 +1,29 @@
+{
+  "symbol_id": "datatypes/ColorSequenceKeypoint/properties/ColorSequenceKeypoint.Value",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/ColorSequenceKeypoint.yaml",
+  "source_sha256": "22664fa7887b18fd68249f55c108b9b9f6aad3549047b357f08788ef67020116",
+  "member_sha256": "cea46bc445b213ef576ea46a01b55c6cc9a3ce12dd0d1d5bd045a5bfe988b25b",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ColorSequenceKeypoint.Value",
+      "type": "Color3",
+      "summary": "The Color3 value of the keypoint.\n",
+      "description": "The `Datatype.Color3` color value at this keypoint's position in the\nsequence. When the engine evaluates a `Datatype.ColorSequence`, it\nlinearly interpolates between adjacent keypoints' color values in RGB\ncolor space based on time. Each component of the color (red, green, blue)\nmust be between 0 and 1. Defaults to (0, 0, 0) (black).\n",
+      "default": null,
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

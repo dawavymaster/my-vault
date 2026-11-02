@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/AudioListener/properties/AudioListener.AngleAttenuation",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioListener.yaml",
+  "source_sha256": "32f3d8c20916c9f91c2487c3b677d95240282c59f7aeaa961c99fba0791ac538",
+  "member_sha256": "b208d3a5ca896cf620f43a9610cd3d7d1095f042d3e5fea93e46613e9a3eba22",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AudioListener.AngleAttenuation",
+      "summary": "Represents how the perceived volume of the emitted sound changes based on\nthe angle between a `Class.AudioEmitter` and the\n`Datatype.CFrame.LookVector|LookVector` associated with the\n`Class.AudioListener`.\n",
+      "description": "Represents a volume-over-angle curve that affects how loudly a\n`Class.AudioListener` will hear the `Class.AudioEmitter`, based on the\nangle between them and the `Datatype.CFrame.LookVector|LookVector`\nassociated with the `Class.AudioListener`.\n\nThis property is internal and can't be accessed by scripts; it exists to\nsupport replication. See\n`Class.AudioListener:SetAngleAttenuation()|SetAngleAttenuation()` for\nusage details.\n",
+      "code_samples": [],
+      "type": "BinaryString",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "RobloxEngineSecurity",
+        "write": "RobloxEngineSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Listening",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

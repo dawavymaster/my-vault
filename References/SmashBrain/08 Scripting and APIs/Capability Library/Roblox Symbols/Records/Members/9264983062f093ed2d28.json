@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/VideoPlayer/properties/VideoPlayer.VideoContent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VideoPlayer.yaml",
+  "source_sha256": "1a55c7438f7faf773f9f2727cea9a7643435e77100bd5e731be195b9a1de67a7",
+  "member_sha256": "c40d2868dc7433d02761489301062373ca0ff3cb31740a39339ab4bb5e0e0c1f",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "VideoPlayer.VideoContent",
+      "summary": "The asset to be loaded into the `Class.VideoPlayer`.\n",
+      "description": "The content ID of the video file a `Class.VideoPlayer` object is\nassociated with. To save resources and improve performance, call the\n`Class.VideoPlayer:Unload()|Unload()` method to unload the\n`Class.VideoPlayer.VideoContent|VideoContent` when the `Class.VideoPlayer`\nis not visible or in use.\n",
+      "code_samples": [],
+      "type": "Content",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Asset",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio",
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

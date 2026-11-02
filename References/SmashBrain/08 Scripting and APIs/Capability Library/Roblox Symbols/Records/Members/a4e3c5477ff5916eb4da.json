@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/AudioFlanger/properties/AudioFlanger.Depth",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioFlanger.yaml",
+  "source_sha256": "168b08358d72a4f608ddc2905e9fe60b3029c5fbde8dba39d86706e3baffc1b2",
+  "member_sha256": "afdac68587d17a2f735fc14932ebd464751faa19c15f779fb967ad2bd2dead5c",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AudioFlanger.Depth",
+      "summary": "Controls how strong the pitch modulation of the flanger is.\n",
+      "description": "Controls how strong the pitch modulation of the flanger is. Ranges from\n0.01 to 1 which determines the maximum delay time of the modulated signal.\nA value of 1 corresponds to 10 milliseconds of maximum delay; beyond this,\nthe modulated signal would begin to sound more like an echo than a flange.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

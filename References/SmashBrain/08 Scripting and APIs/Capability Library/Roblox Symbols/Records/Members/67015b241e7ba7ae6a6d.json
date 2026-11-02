@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/BillboardGui/properties/BillboardGui.CurrentDistance",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BillboardGui.yaml",
+  "source_sha256": "290164a76e3434042cf921e23f1f54b7b0a82de4a085dee7734408e363e33d16",
+  "member_sha256": "1778b4793d356be08992d84a4ac89f464c6bf8caeb9803c05b005709c05de445",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BillboardGui.CurrentDistance",
+      "summary": "The current distance in studs that the `Class.BillboardGui` is from the\nplayer's camera.\n",
+      "description": "The current distance in studs that the `Class.BillboardGui` is from the\nplayer's camera. A changed event does not fire for this property unless\n`Class.BillboardGui.DistanceStep|DistanceStep` is more than `0`.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "LayerCollector"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

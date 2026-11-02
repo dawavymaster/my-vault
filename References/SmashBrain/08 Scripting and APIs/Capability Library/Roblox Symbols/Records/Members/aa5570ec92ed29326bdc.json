@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Player/properties/Player.CharacterAppearanceId",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "97ac551368f40bf23357c3ce2672e759759225342daf87facd2519621baa068d",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Player.CharacterAppearanceId",
+      "summary": "Determines the user ID of the account whose character appearance is used\nfor a player's `Class.Player.Character|Character`.\n",
+      "description": "This property determines the user ID of the account whose character\nappearance is used for a player's `Class.Player.Character|Character`. By\ndefault, this property is the `Class.Player.UserId|UserId`, which uses the\nplayer's avatar as they have created it on Roblox.\n\nChanging this property to the user ID of another account will cause the\nplayer to spawn with that account's appearance.\n\nYou can also toggle whether or not a player's character appearance is\nloaded in experience by changing the\n`Class.StarterPlayer.LoadCharacterAppearance` property.\n",
+      "code_samples": [],
+      "type": "int64",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

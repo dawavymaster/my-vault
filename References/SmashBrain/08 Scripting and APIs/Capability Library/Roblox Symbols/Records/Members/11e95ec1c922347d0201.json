@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ParticleEmitter/properties/ParticleEmitter.Acceleration",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ParticleEmitter.yaml",
+  "source_sha256": "d4c41ec398774118b8cf309ada64f4bf3b86525b03ec67edc577d205439ffefc",
+  "member_sha256": "e6cd406b0ddd91d9955849717156d8ef7e887281fa73d9acbb7d68ad5cc77369",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ParticleEmitter.Acceleration",
+      "summary": "Determines the global-axis acceleration of all active particles, measured\nin studs per second squared.\n",
+      "description": "The **Acceleration** property determines how the\n`Class.ParticleEmitter.Speed|Speed` of particles changes over their\nlifetime. It is defined using a `Datatype.Vector3` to determine the\nacceleration on the global **X**/**Y**/**Z** axes and is measured in studs\nper second squared. When changed, this property affects all particles\nemitted by the emitter, both current and future.\n\nAcceleration will slow particles down if the vector points in the opposite\n`Class.ParticleEmitter.EmissionDirection|EmissionDirection` in which they\nare emitted. Otherwise, it will speed them up.\n",
+      "code_samples": [],
+      "type": "Vector3",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Motion",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

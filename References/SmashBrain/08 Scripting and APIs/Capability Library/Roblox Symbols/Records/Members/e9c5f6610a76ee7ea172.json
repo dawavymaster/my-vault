@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/LocalizationTable/methods/LocalizationTable:RemoveTargetLocale",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/LocalizationTable.yaml",
+  "source_sha256": "9741b04e4211ff4f0e66f33bed85a80eb000fb56075efa9312234999c6d3be78",
+  "member_sha256": "d7fb980f998558506513559e1706252440be60066bd29d81933fdcf9dc5e817a",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "LocalizationTable:RemoveTargetLocale",
+      "summary": "Removes all translations from the LocalizationTable with the specified\nlocaleId.\n",
+      "description": "Removes all translations from the LocalizationTable with the specified\n`localeId`.\n\nThis is a bulk operation that iterates every entry in the table and erases\nthe translation for `localeId` from each one. Entries themselves are not\nremoved even if they have no remaining translations after this call. To\nremove a single translation from one specific entry, use\n`Class.LocalizationTable:RemoveEntryValue()` instead.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "localeId",
+          "type": "string",
+          "default": null,
+          "summary": "A Roblox locale identifier (for example, \"fr-fr\") specifying which\nlanguage's translations to remove from all entries.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

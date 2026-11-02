@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/FileMesh/properties/FileMesh.MeshContent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/FileMesh.yaml",
+  "source_sha256": "2d13af74cdcae150851a2e543ba0ea1bcd7fa632d6bbd0d2ebbb8ce12c0a4cd9",
+  "member_sha256": "3592d9bbb15865a46ec92bf70b62588a40d8f0f8e2c426e83d786f1722b12411",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "FileMesh.MeshContent",
+      "summary": "The mesh content applied to the parent `Class.BasePart`, supporting asset\nURIs and `Class.EditableMesh` objects.\n",
+      "description": "The mesh content applied to the parent `Class.BasePart`. This property\naccepts `Datatype.Content` values including\n[asset URIs](../../../projects/assets/index.md#asset-uris) and\n`Class.EditableMesh` objects.\n\nMeshContent is the underlying storage for `Class.FileMesh.MeshId`. Setting\n`Class.FileMesh.MeshId` writes through to this property, and reading\n`Class.FileMesh.MeshId` derives its value from this property. When\nMeshContent is set to `Datatype.Content.none`, no mesh is displayed.\n\nThis property is inherited by `Class.SpecialMesh`.\n",
+      "code_samples": [],
+      "type": "Content",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "DataModelMesh"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

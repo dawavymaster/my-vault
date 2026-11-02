@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/UserGameSettings/events/UserGameSettings.FullscreenChanged",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UserGameSettings.yaml",
+  "source_sha256": "0c686f4545fdc9227f517647cf511eedde7414fe72317db2ef56213058757f39",
+  "member_sha256": "03ace1c37284cdf661d36eb3d758439b2e36e855d5747de97a59b09babd9826f",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "UserGameSettings.FullscreenChanged",
+      "summary": "Fires if the user's full screen mode is changed.\n",
+      "description": "Fires if the user's full screen mode is changed. The event will only fire\non desktop devices that can toggle full screen mode. The game will always\nbe in full screen on mobile devices and consoles.\n",
+      "code_samples": [
+        "Full-Screen-Mode-Detection"
+      ],
+      "parameters": [
+        {
+          "name": "isFullscreen",
+          "type": "boolean",
+          "default": null,
+          "summary": "Whether the user's Roblox window is now in full screen mode.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

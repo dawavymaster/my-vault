@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/Studio/properties/Studio.Theme",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Studio.yaml",
+  "source_sha256": "f46214517c57f4bf1ea4b7f9b0ad7f235c935eb5f352fa25168911fb6071b676",
+  "member_sha256": "9e19773d438cc1887bdcca2e46bce594e05e97a46aea810531fa5186cebb8bf3",
+  "source_ordinals": [
+    171
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Studio.Theme",
+      "summary": "Used to get/set current `Class.StudioTheme|theme` used by Studio.\n",
+      "description": "The Theme property is used to get/set the current `Class.StudioTheme` used\nby `Class.Studio`.\n\nThis is intended for use within `Class.Plugin|Plugins`, but will also\nexecute in the Command Line. You can access the function via:\n\n```lua\nsettings().Studio.Theme\n```\n\nFor instance, if you would like to print the current Studio theme:\n\n```lua\nprint(\"The current Studio theme is:\", settings().Studio.Theme)\n```\n",
+      "code_samples": [],
+      "type": "Instance",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "PluginSecurity",
+        "write": "PluginSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "General",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

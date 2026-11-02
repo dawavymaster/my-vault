@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Sound/properties/Sound.RollOffMaxDistance",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Sound.yaml",
+  "source_sha256": "fe7c51430f13386bb6cdeffddfcc4f910748f5f90e22cf7a1c75f8ab96698112",
+  "member_sha256": "0d4305ac2b347e35b5bc22f878619119f9b57292f155ee2e2d26f916409f0e9d",
+  "source_ordinals": [
+    17
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Sound.RollOffMaxDistance",
+      "summary": "The maximum distance, in studs, a client's listener can be from the\nsound's origin and still hear it. Only applies to `Class.Sound|Sounds`\nparented to a `Class.BasePart` or `Class.Attachment`.\n",
+      "description": "The maximum distance, in studs, a client's listener can be from the\nsound's origin and still hear it. Only applies to `Class.Sound|Sounds`\nparented to a `Class.BasePart` or `Class.Attachment`.\n\nHow `Class.Sound.RollOffMaxDistance|RollOffMaxDistance` impacts the\nattenuation of a sound (manner in which it fades out) is dependent on the\n`Class.Sound.RollOffMode|RollOffMode` property.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Emitter",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "LegacySound"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

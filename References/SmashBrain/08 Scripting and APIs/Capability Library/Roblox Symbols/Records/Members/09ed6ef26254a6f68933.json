@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/Camera/properties/Camera.FieldOfView",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Camera.yaml",
+  "source_sha256": "2a0c038e5cb21dbc34610adc5be64bbe604e8222a83edf2cc2b2b08c779c0ee6",
+  "member_sha256": "ab0fdae3d52878be8ca3e66f4ec866389f6704a751db2d64d7c75f5b87f86d03",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Camera.FieldOfView",
+      "summary": "Sets the angle of the camera's vertical field of view.\n",
+      "description": "The `FieldOfView` (FOV) property sets how many degrees in the vertical\ndirection the camera can view. This property is clamped between `1` and\n`120` degrees and defaults at `70`. Very low or very high fields of view\nare not recommended as they can be disorientating to players.\n\nNote that uniform scaling is enforced, meaning the vertical and horizontal\nfield of view are always related by the aspect ratio of the screen.\n\nSuggested uses for `FieldOfView` include:\n\n- Reducing FOV to give the impression of magnification, for example when\n  using binoculars.\n- Increasing FOV when the player is \"sprinting\" to give the impression of\n  a lack of control.\n\nNote that `FieldOfView` represents the field of view that is visible by\nthe `Class.Camera` rendering into the fullscreen area which may be\noccluded by notches or screen cutouts on some devices. See\n`Class.Camera.ViewportSize|ViewportSize` for more information.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Camera",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

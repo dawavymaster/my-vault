@@ -1,0 +1,44 @@
+{
+  "symbol_id": "datatypes/CFrame/math_operations/*",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/CFrame.yaml",
+  "source_sha256": "42e0818ffb5475328f8b91d624100cfb8edea75840648bf272bb4000c449c1fb",
+  "member_sha256": "4fc258b599ac2165f5ceb816371329d923f267f332c5f5079fc7be1c5dc1d9c1",
+  "source_ordinals": [
+    0,
+    1
+  ],
+  "member_kind": "math_operations",
+  "source_members": [
+    {
+      "name": "*",
+      "operation": "*",
+      "summary": "Produces a new `Datatype.CFrame` representing the composition of the two\n`Datatype.CFrame|CFrames`.\n",
+      "description": "Composes two `Datatype.CFrame` transformations, producing a new\n`Datatype.CFrame` that applies the right operand's transform in the left\noperand's local space. This is equivalent to\n`Datatype.CFrame:ToWorldSpace()` and is the standard way to combine\ntranslations and rotations.\n",
+      "type_a": "CFrame",
+      "type_b": "CFrame",
+      "return_type": "CFrame",
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    },
+    {
+      "name": "*",
+      "operation": "*",
+      "summary": "Produces a `Datatype.Vector3` transformed from object to world\ncoordinates.\n",
+      "description": "Transforms a `Datatype.Vector3` from the `Datatype.CFrame` object's local\n(object) space into world space, applying both rotation and translation.\nEquivalent to `Datatype.CFrame:PointToWorldSpace()`.\n",
+      "type_a": "CFrame",
+      "type_b": "Vector3",
+      "return_type": "Vector3",
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/Instance/methods/Instance:ResetPropertyToDefault",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Instance.yaml",
+  "source_sha256": "c33d7492848cbfc84df6e94edae30c3dbe128ed8a3303fffb33cf6a05b22731e",
+  "member_sha256": "7d24ea211259b4f25e4333fed428e6eee6899a96b8b4729e5ec4b35d9482f47c",
+  "source_ordinals": [
+    36
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Instance:ResetPropertyToDefault",
+      "summary": "Resets a property to its default value.\n",
+      "description": "Resets a property to its default value. For example, calling\n`ResetPropertyToDefault(\"Rotation\")` on a `Class.TextLabel` is equivalent\nto setting its `Class.TextLabel.Rotation|Rotation` to `0` (the property's\ndefault value). This method can be used to ensure styling will override\nthis property's default value.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "property",
+          "type": "string",
+          "default": null,
+          "summary": "Name of the property to reset.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

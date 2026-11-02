@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/AnimationConstraint/properties/AnimationConstraint.LinearDamping",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AnimationConstraint.yaml",
+  "source_sha256": "ac6408c5217f72d1140fa4509eb54bf354fb3ee88c563e3509b918ab0067109c",
+  "member_sha256": "b000c6cbb2a328607a6f663af1b799267bb1d166719ed137deba49e74308285b",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AnimationConstraint.LinearDamping",
+      "summary": "Damping ratio for the translational part of the constraint. Higher values\nreduce oscillation around the target position.\n",
+      "description": "The damping ratio (ζ) applied to the translational part of the constraint.\nOnly used if `Class.AnimationConstraint.IsKinematic|IsKinematic` is\n`false`.\n\nA value of `1` corresponds to **critical damping**, where the constraint\nreaches its target position as fast as possible without overshoot in the\nabsence of other forces or constraints. Values less than `1` are\nunder-damped and oscillate around the target before settling. Values\ngreater than `1` are over-damped and approach the target more slowly\nwithout oscillation. A value of `0` applies no linear damping, causing the\nconstraint to oscillate.\n\n`LinearDamping` has no effect when\n`Class.AnimationConstraint.LinearStrength|LinearStrength` is `0`.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Compliance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics",
+        "Animation"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

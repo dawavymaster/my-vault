@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ScrollingFrame/properties/ScrollingFrame.ScrollBarImageColor3",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ScrollingFrame.yaml",
+  "source_sha256": "e08dcfb8d9de984ff41e7dca14e4972958cc9a3d48c04b3c3c8b75774b674e1a",
+  "member_sha256": "09bb919410d55ef4b6d4efe94bff77f3b29920cd6298970db09e54813ea5c7ee",
+  "source_ordinals": [
+    11
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ScrollingFrame.ScrollBarImageColor3",
+      "summary": "Determines how the rendered scroll bar images are colorized.\n",
+      "description": "Determines how the scroll bar images\n(`Class.ScrollingFrame.TopImage|TopImage`,\n`Class.ScrollingFrame.MidImage|MidImage`,\n`Class.ScrollingFrame.BottomImage|BottomImage`) are colorized. When set to\nwhite, no colorization occurs. This property is useful for reusing image\nassets; if the source images are completely white with transparency, you\ncan set the color of the entire scroll bar at once.\n",
+      "code_samples": [],
+      "type": "Color3",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Scrolling",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

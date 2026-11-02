@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/PlayerGui/properties/PlayerGui.ScreenOrientation",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PlayerGui.yaml",
+  "source_sha256": "3e8ad1df7c62ca930b57cf05b74b90f203021124952145c5e7fb66e585bb68ff",
+  "member_sha256": "dc513f3eb84c48f5ba0a53f6475a29de69de69539bf956dd516bce59d99b6595",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "PlayerGui.ScreenOrientation",
+      "summary": "Sets the preferred screen orientation mode for this player, if on a mobile\ndevice.\n",
+      "description": "Sets the preferred screen orientation mode for this player when on a\nmobile device, expressed as an `Enum.ScreenOrientation` value. Changing it\nrequests that the device lock to, or follow, a particular orientation (for\nexample `Enum.ScreenOrientation|Portrait` or\n`Enum.ScreenOrientation|LandscapeSensor`). The orientation the device is\nactually displaying is reported separately by the read-only\n`Class.PlayerGui.CurrentScreenOrientation` property. This property\ndefaults to `Enum.ScreenOrientation|LandscapeSensor`.\n",
+      "code_samples": [],
+      "type": "ScreenOrientation",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "PlayerReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "BasePlayerGui"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Model/methods/Model:ScaleTo",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Model.yaml",
+  "source_sha256": "6ea8ce0636606aae5a5e8f11f0f746d5d2f9e5fce3c932fce63469f8ce601dee",
+  "member_sha256": "cf60c9ba1f6acc27f9c75bdcabc1acfd2f94493afba5fa3fafc78e69703c5343",
+  "source_ordinals": [
+    17
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Model:ScaleTo",
+      "summary": "Sets the scale factor of the model, adjusting the sizing and location of\nall descendant Instances such that they have that scale factor relative to\ntheir initial sizes and locations when scale factor was 1.\n",
+      "description": "Models contain a persistent canonical scale factor, which starts out at 1\nfor newly created models. This function scales the model, around the pivot\nlocation, relative to how it would look at a scale factor of 1. To\naccomplish this it does two things:\n\n- Sets the current scale factor of the model to the specified value\n- Resizes and repositions all descendant Instances accordingly\n\nThe scaling of locations is done around the pivot location.\n\nAll \"geometric\" properties of descendant Instances will be scaled. That\nobviously includes the sizes of parts, but here are some other examples of\nproperties which are scaled:\n\n- The length of joints like `Class.WeldConstraint|WeldConstraints`, and\n  `Class.RopeConstraint`\n- Physical velocities and forces like `Class.HingeConstraint`\n- Visual properties like sizes of particle emitters\n- Other length properties like `Class.Sound.RollOffMinDistance`\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "newScaleFactor",
+          "type": "float",
+          "default": null,
+          "summary": "The new scale factor for the model, which must be a positive non-zero\nnumber. A value of 1 represents the model's original size.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

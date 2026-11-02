@@ -1,0 +1,56 @@
+{
+  "symbol_id": "classes/UserService/methods/UserService:GetUserFromGlobalUserIdAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UserService.yaml",
+  "source_sha256": "ca00a13b14166154b9aaf7e53ae9b38c129f5b77f9e30f18d1d79459034d4342",
+  "member_sha256": "5c2383d5d38f1885de439bd8beace033dc8260cb223adc14f2ab5cbb83381e8e",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "UserService:GetUserFromGlobalUserIdAsync",
+      "summary": "Returns a `Datatype.User` for the given global user ID within the current\nexperience.\n",
+      "description": "Resolves a global user ID to a `Datatype.User` for the current experience\ndomain. Use this when you have a legacy global user ID (for example, one\npreviously saved in a data store) and need the corresponding\n`Datatype.User` value.\n\nThis is a server-only yielding call.\n",
+      "code_samples": [
+        "UserService-GetUserFromGlobalUserIdAsync"
+      ],
+      "parameters": [
+        {
+          "name": "userId",
+          "type": "int64",
+          "default": null,
+          "summary": "The global user ID to resolve.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "User",
+          "summary": "User: The `Datatype.User` representing the resolved domain-scoped\nidentity.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,37 @@
+{
+  "symbol_id": "classes/Mouse/events/Mouse.Button2Up",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Mouse.yaml",
+  "source_sha256": "2dfbc823e52dd6c65f1c81a3051eaef895627098ad45d971ddd6f081210c1da4",
+  "member_sha256": "40f12099ed56f5217fe35e0bbd2025b213766518b578d149fe762456dec1968c",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Mouse.Button2Up",
+      "summary": "Fired when the right mouse button is released.\n",
+      "description": "This event fires when the player releases their right mouse button. Note\nthat this can be accessed from a `Class.Tool`; for example, when placed in\na `Class.LocalScript`, the code below prints `Button2Up` whenever the\nright mouse button is released.\n\n```lua\nlocal tool = script.Parent  -- Make sure this is a Tool object\n\ntool.Equipped:Connect(function(mouse)\n\tmouse.Button2Up:Connect(function()\n\t\tprint(\"Button2Up\")\n\tend)\nend)\n```\n\nYou can find out the position of the mouse in world space and if it's\npointing at any `Class.BasePart` using the `Class.Mouse.Hit|Hit` and\n`Class.Mouse.Target|Target` properties.\n",
+      "code_samples": [],
+      "parameters": [],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

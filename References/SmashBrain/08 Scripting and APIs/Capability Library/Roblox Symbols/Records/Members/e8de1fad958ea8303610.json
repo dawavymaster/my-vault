@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/AudioListener/properties/AudioListener.PositionInstance",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioListener.yaml",
+  "source_sha256": "32f3d8c20916c9f91c2487c3b677d95240282c59f7aeaa961c99fba0791ac538",
+  "member_sha256": "8390097ae10f0d8d689782a5dd8cd9770263e3eaed24e93fd580167120a09bb7",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AudioListener.PositionInstance",
+      "summary": "The `Class.Instance` whose position and orientation is used as the\nlistener's position if `Class.AudioListener.PositionType|PositionType` is\nset to `Enum.ListenerPositionType.Instance`.\n",
+      "description": "This property is only functional when\n`Class.AudioListener.PositionType|PositionType` is set to\n`Enum.ListenerPositionType.Instance`. In that scenario, this property\ndetermines which `Class.Instance` will be used to determine the position\nof the `Class.AudioListener` when hearing spatial audio from\n`Class.AudioEmitter|AudioEmitters`.\n\nIf set to an instance without a position or `nil`, the\n`Class.AudioListener` will not hear anything.\n",
+      "code_samples": [],
+      "type": "Instance",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Listening",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

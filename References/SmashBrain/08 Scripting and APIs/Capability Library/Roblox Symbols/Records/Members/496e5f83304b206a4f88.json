@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/VideoFrame/properties/VideoFrame.TimePosition",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VideoFrame.yaml",
+  "source_sha256": "0a1984d9b1148bddea21705f52789d59eeadbc381d9bb29b2f1b4486bd751c67",
+  "member_sha256": "e4243727d85a859c5cbec7a9d79e19a9ab47471689a6f43ed48d13f130be364b",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "VideoFrame.TimePosition",
+      "summary": "Indicates the progress in seconds of the `Class.VideoFrame.Video`.\n",
+      "description": "This property indicates the progress in seconds of the\n`Class.VideoFrame.Video`. It can be changed to move the playback position\nof the video both before and during playback.\n",
+      "code_samples": [],
+      "type": "double",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Video",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio",
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

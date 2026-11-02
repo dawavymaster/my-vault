@@ -1,0 +1,29 @@
+{
+  "symbol_id": "datatypes/CFrame/properties/CFrame.XVector",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/CFrame.yaml",
+  "source_sha256": "42e0818ffb5475328f8b91d624100cfb8edea75840648bf272bb4000c449c1fb",
+  "member_sha256": "85c35f2127c769a2121bf0f8ccdb9f448563b4da89c741135bddbf9ea7f33b10",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "CFrame.XVector",
+      "type": "Vector3",
+      "summary": "Equivalent to `Datatype.CFrame.RightVector|RightVector`.\n",
+      "description": "The X component of the `Datatype.CFrame` object's orientation. Equivalent\nto `Datatype.CFrame.RightVector|RightVector` or the first column of the\nrotation matrix.\n\n```lua\nlocal cf = CFrame.new(0, 0, 0)\nlocal x, y, z, R00, R01, R02, R10, R11, R12, R20, R21, R22 = cf:GetComponents()\n\nprint(cf.XVector)      --> (1, 0, 0)\nprint(cf.RightVector)  --> (1, 0, 0)\nprint(R00, R10, R20)   --> (1 0 0)\n```\n",
+      "default": null,
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

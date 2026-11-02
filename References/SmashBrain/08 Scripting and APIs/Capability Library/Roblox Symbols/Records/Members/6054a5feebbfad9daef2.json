@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/Lighting/properties/Lighting.ExtendLightRangeTo120",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Lighting.yaml",
+  "source_sha256": "cfb69e7518308d9da487d301f44decff24024501a16e5517006248df6a6a3378",
+  "member_sha256": "5cd94ad622367fb1c8fb2fd7b6461e4475d23a9946f8d2d4aabd094737593d03",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Lighting.ExtendLightRangeTo120",
+      "summary": "Unused. Light `Class.PointLight.Range|Range` is always clamped to 120\nstuds.\n",
+      "description": "Unused. The maximum `Class.PointLight.Range|Range` of `Class.PointLight`,\n`Class.SpotLight`, and `Class.SurfaceLight` objects is always 120 studs;\nthis property does not change that clamp.\n\nThis property is typed as `Enum.RolloutState`. It is non-scriptable and\nhidden in the Studio Properties window.\n",
+      "code_samples": [],
+      "type": "RolloutState",
+      "tags": [
+        "NotScriptable"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Environment"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

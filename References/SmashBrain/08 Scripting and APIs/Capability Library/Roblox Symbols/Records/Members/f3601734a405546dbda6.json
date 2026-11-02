@@ -1,0 +1,63 @@
+{
+  "symbol_id": "classes/Camera/methods/Camera:ScreenPointToRay",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Camera.yaml",
+  "source_sha256": "2a0c038e5cb21dbc34610adc5be64bbe604e8222a83edf2cc2b2b08c779c0ee6",
+  "member_sha256": "b6fb08ea21818de0723ace68323240ebe7e2e0a3f0b13fd01cd9e1a9b702b59d",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Camera:ScreenPointToRay",
+      "summary": "Creates a unit `Datatype.Ray` from a position on the screen (in pixels),\nat a set depth from the `Class.Camera` orientated in the camera's\ndirection. Accounts for the GUI inset.\n",
+      "description": "This method creates a unit `Datatype.Ray` from a 2D position on the screen\n(defined in pixels), accounting for the GUI inset. The `Datatype.Ray`\noriginates from the `Datatype.Vector3` equivalent of the 2D position in\nthe world at the given depth (in studs) away from the `Class.Camera`.\n\nAs this method acknowledges the GUI inset, the offset applied to GUI\nelements (such as from the top bar) is accounted for. This means the\nscreen position specified will start in the top left corner below the top\nbar. For an otherwise identical method that does not account for the GUI\noffset, use `Class.Camera:ViewportPointToRay()|ViewportPointToRay()`.\n\nAs the `Datatype.Ray` created is a unit ray, it is only one stud long. To\ncreate a longer ray, you can do the following:\n\n```lua\nlocal camera = workspace.CurrentCamera\nlocal length = 500\nlocal unitRay = camera:ScreenPointToRay(100, 100)\nlocal extendedRay = Ray.new(unitRay.Origin, unitRay.Direction * length)\n```\n\nThis method only works for the current `Class.Workspace` camera. Other\ncameras, such as those you create for a `Class.ViewportFrame`, have an\ninitial viewport size of <Typography noWrap>`(1, 1)`</Typography> and are\nonly updated after you set them to `Class.Workspace.CurrentCamera`. The\nmismatch in viewport size causes the camera to return a ray with an\nincorrect `Datatype.Ray.Direction`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "x",
+          "type": "float",
+          "default": null,
+          "summary": "The position on the **X** axis, in pixels, of the screen point at\nwhich to originate the `Datatype.Ray`. This position accounts for the\nGUI inset.\n"
+        },
+        {
+          "name": "y",
+          "type": "float",
+          "default": null,
+          "summary": "The position on the **Y** axis, in pixels, of the screen point at\nwhich to originate the `Datatype.Ray`. This position accounts for the\nGUI inset.\n"
+        },
+        {
+          "name": "depth",
+          "type": "float",
+          "default": 0,
+          "summary": "The depth from the `Class.Camera`, in studs, from which to offset the\norigin of the `Datatype.Ray`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Ray",
+          "summary": "A unit `Datatype.Ray`, originating from the equivalent\n`Datatype.Vector3` world position of the given screen coordinates at\nthe given depth away from the `Class.Camera`. This ray is orientated\nin the direction of the `Class.Camera`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

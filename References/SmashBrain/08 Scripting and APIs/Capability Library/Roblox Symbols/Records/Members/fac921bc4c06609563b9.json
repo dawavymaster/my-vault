@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/UIGradient/properties/UIGradient.Transparency",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UIGradient.yaml",
+  "source_sha256": "2565dcc0332e28e383d4ed988ecb8dc394d519478c134e9f88252347266d9d31",
+  "member_sha256": "85497c5e06ed8ec6e337da59449fc1f471440af8d83c8d1aebba7273820a5eb6",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UIGradient.Transparency",
+      "summary": "Determines how much the parent `Class.GuiObject` can be seen through along\nthe length of the gradient.\n",
+      "description": "This property describes how opaque the parent UI element will be along the\nprovided `Datatype.NumberSequence`. This property works in a similar\nmanner to `Class.Beam.Transparency` or `Class.Trail.Transparency`, except\nthat it applies over a distance determined by the\n`Class.UIGradient.Offset|Offset` and `Class.UIGradient.Rotation|Rotation`.\n\nNote that the envelope values of the\n`Datatype.NumberSequenceKeypoint|NumberSequenceKeypoints` are ignored.\n",
+      "code_samples": [],
+      "type": "NumberSequence",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "UIComponent"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

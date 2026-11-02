@@ -1,0 +1,81 @@
+{
+  "symbol_id": "classes/EditableImage/methods/EditableImage:DrawCircle",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/EditableImage.yaml",
+  "source_sha256": "3b0b5c47634272300b9c4cf9e547706057b1189de8871af167ed381569c99067",
+  "member_sha256": "77cd7b08269c8fc4644adcd2b3c304a22bc86f513bd0bcc8f2a3a566e398bccd",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "EditableImage:DrawCircle",
+      "summary": "Draws a circle at the specified point.\n",
+      "description": "Draws a circle at the specified point on the `EditableImage`. If the\ncircle is semi-transparent, it will be blended with the pixels behind it\nusing source over blending.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "center",
+          "type": "Vector2",
+          "default": null,
+          "summary": "Center of the circle, relative to the top-left corner of the\n`EditableImage`. Positions outside the canvas bounds are allowed.\n"
+        },
+        {
+          "name": "radius",
+          "type": "int",
+          "default": null,
+          "summary": "Radius of the circle in pixels.\n"
+        },
+        {
+          "name": "color",
+          "type": "Color3",
+          "default": null,
+          "summary": "Color of the circle.\n"
+        },
+        {
+          "name": "transparency",
+          "type": "float",
+          "default": null,
+          "summary": "Transparency of the circle with 0 being fully opaque and 1 being fully\ntransparent.\n"
+        },
+        {
+          "name": "combineType",
+          "type": "ImageCombineType",
+          "default": null,
+          "summary": "How the drawn pixels (source) are combined with the existing pixels of\nthis image (destination).\n"
+        },
+        {
+          "name": "antiAliasing",
+          "type": "AntiAliasing",
+          "default": "Enabled",
+          "summary": "Determines whether anti-aliasing is applied to the circle. When set to\n`Enum.AntiAliasing.Enabled`, circle edges are soft. When set to\n`Enum.AntiAliasing.Disabled`, circle edges are hard.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

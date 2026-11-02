@@ -1,0 +1,91 @@
+{
+  "utc": "2026-10-26T13:54:06.074094+00:00",
+  "type": "offline synthetic mathematical exercise",
+  "passed": 9,
+  "total": 9,
+  "checks": [
+    {
+      "name": "center maps to viewport center",
+      "passed": true
+    },
+    {
+      "name": "side actor fits wide aspect",
+      "passed": true
+    },
+    {
+      "name": "same actor is cropped in portrait",
+      "passed": true
+    },
+    {
+      "name": "negative depth is rejected",
+      "passed": true
+    },
+    {
+      "name": "point above vertical field is rejected",
+      "passed": true
+    },
+    {
+      "name": "in-frame never certifies visibility",
+      "passed": true
+    },
+    {
+      "name": "center can fit while an extent is cropped",
+      "passed": true
+    },
+    {
+      "name": "point samples never certify whole mesh",
+      "passed": true
+    },
+    {
+      "name": "invalid aspect rejected",
+      "passed": true
+    }
+  ],
+  "examples": {
+    "wide_side_actor": {
+      "in_frame": true,
+      "uv": [
+        0.7922835737772481,
+        0.5
+      ],
+      "occlusion": "unverified"
+    },
+    "portrait_side_actor": {
+      "in_frame": false,
+      "uv": [
+        1.4237604307034013,
+        0.5
+      ],
+      "occlusion": "unverified"
+    },
+    "sampled_extent": {
+      "all_sampled_points_in_frame": false,
+      "points": [
+        {
+          "in_frame": true,
+          "uv": [
+            0.5,
+            0.5
+          ],
+          "occlusion": "unverified"
+        },
+        {
+          "in_frame": false,
+          "uv": [
+            1.0358532185916216,
+            0.5
+          ],
+          "occlusion": "unverified"
+        }
+      ],
+      "whole_mesh_visible": null
+    }
+  },
+  "limits": [
+    "No Roblox, Eclipse or Blender execution",
+    "Positive-Z forward convention requires an explicitly tested adapter",
+    "No occlusion, camera collision, temporal continuity, character bounds or latency simulation",
+    "No performance optimization result",
+    "These are point-projection checks, not a production acceptance system"
+  ]
+}

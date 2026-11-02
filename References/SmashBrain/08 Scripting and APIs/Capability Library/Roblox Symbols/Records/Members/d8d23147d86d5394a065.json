@@ -1,0 +1,60 @@
+{
+  "symbol_id": "classes/AudioSpeechToText/events/AudioSpeechToText.WiringChanged",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioSpeechToText.yaml",
+  "source_sha256": "0e80c695ad13acda1312b4ff71e6420aa69673c0e1b638ebc1331e22a0bd9bcc",
+  "member_sha256": "f02c88a68447bc5d268dc4e5646588217230739a7c5e371c0108bd7a54de4aa6",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "AudioSpeechToText.WiringChanged",
+      "summary": "Fires when another instance is connected to or disconnected from the\n`Class.AudioSpeechToText` via a `Class.Wire`.\n",
+      "description": "Event that fires after a `Class.Wire` becomes connected or disconnected,\nand that `Class.Wire` is now or was previously connected to a pin on the\n`Class.AudioSpeechToText` and to some other wirable instance.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "connected",
+          "type": "boolean",
+          "default": null,
+          "summary": "Whether the instance got connected or disconnected.\n"
+        },
+        {
+          "name": "pin",
+          "type": "string",
+          "default": null,
+          "summary": "The pin on the `Class.AudioSpeechToText` that the `Class.Wire`\ntargets.\n"
+        },
+        {
+          "name": "wire",
+          "type": "Wire",
+          "default": null,
+          "summary": "The `Class.Wire` between the `Class.AudioSpeechToText` and the other\ninstance.\n"
+        },
+        {
+          "name": "instance",
+          "type": "Instance",
+          "default": null,
+          "summary": "The other instance that is or was connected through the `Class.Wire`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

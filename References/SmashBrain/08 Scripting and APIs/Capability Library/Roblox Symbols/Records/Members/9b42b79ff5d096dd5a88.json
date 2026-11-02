@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/HumanoidDescription/properties/HumanoidDescription.Torso",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/HumanoidDescription.yaml",
+  "source_sha256": "931298b3b1c184fdb779a64e5e7ffd98f9dd0b972033f6a35265867d30df0a4e",
+  "member_sha256": "3e4f296215c2459b7a61789e858aebb2b6b65afe5857dac2314e7a6805728335",
+  "source_ordinals": [
+    35
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "HumanoidDescription.Torso",
+      "summary": "Determines the asset ID of the Torso to be applied to the\n`Class.Humanoid`.\n",
+      "description": "**Torso** determines the asset ID of the Torso to be\n`Class.Humanoid:ApplyDescriptionAsync()|applied` to a `Class.Humanoid`.\n\nSee also:\n\n- [HumanoidDescription System](../../../characters/appearance.md#humanoiddescription),\n  for more information on `Class.HumanoidDescription`.\n- `Class.HumanoidDescription.Head|Head`,\n  `Class.HumanoidDescription.RightArm|RightArm`,\n  `Class.HumanoidDescription.LeftArm|LeftArm`,\n  `Class.HumanoidDescription.RightLeg|RightLeg` and\n  `Class.HumanoidDescription.LeftLeg|LeftLeg`, which are similar\n  properties that also control body part\n- `Class.HumanoidDescription.TorsoColor|TorsoColor`, which controls the\n  color of this limb\n",
+      "code_samples": [],
+      "type": "int64",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Body Parts",
+      "serialization": {
+        "can_load": true,
+        "can_save": false
+      },
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

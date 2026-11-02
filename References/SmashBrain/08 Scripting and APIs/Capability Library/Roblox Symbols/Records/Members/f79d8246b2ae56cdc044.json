@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/PlayerGui/methods/PlayerGui:SetTopbarTransparency",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PlayerGui.yaml",
+  "source_sha256": "3e8ad1df7c62ca930b57cf05b74b90f203021124952145c5e7fb66e585bb68ff",
+  "member_sha256": "248fd6f4ff6ef5d9851cbcab4eac43c02b7360dee385534ba891ddc6cbcfa73b",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "PlayerGui:SetTopbarTransparency",
+      "summary": "Sets the transparency of the top bar.\n",
+      "description": "This method sets the transparency of the top bar `Class.CoreGui`. A value\nof `0` is completely opaque and a value of `1` is completely transparent.\nValues outside of the range `[0, 1]` are clamped. The default transparency\nof the topbar is `0.5`.\n\nUsing the `Class.StarterGui:SetCore()` method with the `\"TopbarEnabled\"`\noption allows you to enable/disable the entire topbar and all of its\nfeatures (player list, health, etc). By contrast, this method only affects\nhow the top bar is displayed.\n",
+      "code_samples": [
+        "PlayerGui-SetTopbarTransparency1",
+        "custom-topbar-style"
+      ],
+      "parameters": [
+        {
+          "name": "transparency",
+          "type": "float",
+          "default": null,
+          "summary": "A number between 0 (completely opaque) and 1 (completely transparent).\nValues outside this range are clamped.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "PlayerReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "BasePlayerGui"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

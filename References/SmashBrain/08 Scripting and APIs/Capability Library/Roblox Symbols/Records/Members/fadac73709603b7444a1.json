@@ -1,0 +1,59 @@
+{
+  "symbol_id": "classes/EditableMesh/methods/EditableMesh:RaycastLocal",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/EditableMesh.yaml",
+  "source_sha256": "651ee351f71685090ff2cd1583c46a71bf7e7dc20bef423a7b9e349ff05b5576",
+  "member_sha256": "cdadaae2b81e8a9b3acb16af11a31ccf4b4c9c1adc0fe3983e5b8fdc46eabde5",
+  "source_ordinals": [
+    68
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "EditableMesh:RaycastLocal",
+      "summary": "Casts a ray and returns the intersection point, face ID, and barycentric\ncoordinates.\n",
+      "description": "Casts a ray and returns the face ID, point of intersection, barycentric\ncoordinates, and the 3 vertex IDs that the barycentric coordinates\ncorrespond to. The inputs and outputs of this method are in the mesh's\nlocal object space. When the mesh is skinned, this raycast operates\nagainst the bind-pose geometry, not the deformed mesh as it appears at\nruntime.\n\nA **barycentric coordinate** is a way of specifying a point within a\ntriangle as a weighted combination of the triangle's 3 vertices. This is\nuseful as a general way of blending vertex attributes. See this method's\ncode sample as an illustration.\n\nBecause a barycentric coordinate is defined over exactly 3 vertices, when\nthe hit face is a quad, the coordinate and the returned vertex IDs refer\nto 3 of the quad's 4 vertices forming the corners of the sub-triangle that\nwas hit. Use the returned vertex IDs, rather than the face's full vertex\nlist, to identify which vertices the weights apply to.\n",
+      "code_samples": [
+        "EditableMesh-RaycastLocal"
+      ],
+      "parameters": [
+        {
+          "name": "origin",
+          "type": "Vector3",
+          "default": null,
+          "summary": "Origin of the ray in the mesh's local object space.\n"
+        },
+        {
+          "name": "direction",
+          "type": "Vector3",
+          "default": null,
+          "summary": "Direction of the ray.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "Tuple of the face ID, point of intersection, barycentric coordinates,\nand the 3 vertex IDs that the barycentric coordinates weight.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": [
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

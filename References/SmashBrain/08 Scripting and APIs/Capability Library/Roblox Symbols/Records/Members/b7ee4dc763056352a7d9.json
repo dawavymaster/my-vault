@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Trail/properties/Trail.Enabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Trail.yaml",
+  "source_sha256": "ab793ac5eec5ddb20b1a08e4cdbd599e1a7d30146794c3064d2a37542ef161d9",
+  "member_sha256": "67e85cd788eecfb933221742b92287776cf1c58ccb6759c1f508f17bf806420f",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Trail.Enabled",
+      "summary": "Determines whether the trail will be drawn or not.\n",
+      "description": "This property determines whether the trail will be drawn or not.\n\nIf set to `false` while a trail is drawing, no new segments will be drawn,\nbut any existing segments will be cleaned up naturally when they reach the\nend of their `Class.Trail.Lifetime|Lifetime`. To forcibly clean up\nexisting segments, call the `Class.Trail:Clear()|Clear()` method at the\nsame time.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Emission",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

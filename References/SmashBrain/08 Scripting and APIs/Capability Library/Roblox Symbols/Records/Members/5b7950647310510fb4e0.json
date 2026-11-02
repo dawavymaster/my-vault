@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/UIGradient/properties/UIGradient.Color",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UIGradient.yaml",
+  "source_sha256": "2565dcc0332e28e383d4ed988ecb8dc394d519478c134e9f88252347266d9d31",
+  "member_sha256": "750bd141ea6da45d35fa1eb07bc1fec0230a30cc9b0bd9562a218343152e0ac5",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UIGradient.Color",
+      "summary": "Determines the color blended with the parent `Class.GuiObject` along the\nlength of the gradient.\n",
+      "description": "This property describes the color to blend with the parent\n`Class.GuiObject` along the provided `Datatype.ColorSequence`. This\nproperty works in a similar manner to `Class.Beam.Color` or\n`Class.Trail.Color`, except that it applies over a distance determined by\nthe `Class.UIGradient.Offset|Offset` and\n`Class.UIGradient.Rotation|Rotation`.\n",
+      "code_samples": [],
+      "type": "ColorSequence",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "UIComponent"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

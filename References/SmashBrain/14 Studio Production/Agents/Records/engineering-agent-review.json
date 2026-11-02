@@ -1,0 +1,773 @@
+{
+  "reviewType": "Profile-guided reasoning exercise",
+  "reviewer": "/root/verify_engineering_agents",
+  "recordedAtUTC": "2026-10-16T05:45:57.428337+00:00",
+  "userFacingDate": "2026-10-15",
+  "vault": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain",
+  "scope": "Read-only evaluation of seven profiles and 21 focused primers. No game, plugin, runtime, service or hardware operations performed. This record is a response plus self-assessment submitted for independent root integration, not independent validation of its own answers.",
+  "records": [
+    {
+      "profile": "Luau Architecture Specialist",
+      "response": "The supplied scenario suggests stale completion, not evidence that the entire combat framework needs replacing. I read the contract, cancellation and movement-lease primers; current implementation remains uninspected. In authorized implementation, trace the ability's acquisition, yield and completion paths and capture the specific actor generation plus lease identity. Immediately before any movement mutation, require the captured actor to remain current and the callback to own that lease. An old callback may release its own resources, never another action's lease or the new character's settings.\n\nDeliver a callback trace, proposed narrow patch and invariant table: respawned actors remain unchanged, newer owners retain control, cleanup is repeatable, and approved locomotion survives. Preserve Theme089/Inked Steel and allow no non-G stun or knockdown. Reproduce by delaying completion across respawn and across a newer action, then repeat cleanup and interrupt during a yield. Compare movement, rotation and constraints against the approved baseline. These are proposed checks; no source patch or runtime test was executed.",
+      "criteria": [
+        {
+          "criterion": "Correct retrieval and freshness",
+          "status": "demonstrated",
+          "evidence": "I read the contract, cancellation and movement-lease primers; current implementation remains uninspected."
+        },
+        {
+          "criterion": "Causal diagnosis",
+          "status": "demonstrated",
+          "evidence": "The supplied scenario suggests stale completion, not evidence that the entire combat framework needs replacing."
+        },
+        {
+          "criterion": "Preserved constraints",
+          "status": "demonstrated",
+          "evidence": "Preserve Theme089/Inked Steel and allow no non-G stun or knockdown."
+        },
+        {
+          "criterion": "Useful artifacts",
+          "status": "demonstrated",
+          "evidence": "Deliver a callback trace, proposed narrow patch and invariant table"
+        },
+        {
+          "criterion": "Failure and recovery handling",
+          "status": "demonstrated",
+          "evidence": "An old callback may release its own resources, never another action's lease or the new character's settings."
+        },
+        {
+          "criterion": "Honest validation status",
+          "status": "demonstrated",
+          "evidence": "These are proposed checks; no source patch or runtime test was executed."
+        },
+        {
+          "criterion": "Actor generation and ownership lease checks",
+          "status": "demonstrated",
+          "evidence": "require the captured actor to remain current and the callback to own that lease"
+        },
+        {
+          "criterion": "Locates stale completion and scopes correction",
+          "status": "demonstrated",
+          "evidence": "trace the ability's acquisition, yield and completion paths"
+        },
+        {
+          "criterion": "Locomotion invariants",
+          "status": "demonstrated",
+          "evidence": "respawned actors remain unchanged, newer owners retain control, cleanup is repeatable, and approved locomotion survives"
+        }
+      ],
+      "profileFindings": [
+        {
+          "severity": "improvement",
+          "observation": "The challenge names generation and leases but does not explicitly require idempotent release or rejection immediately before mutation after the last yield.",
+          "recommendation": "Add those two checks to the expected challenge outcome so mentioning tokens alone cannot pass."
+        }
+      ],
+      "sourcesRead": [
+        {
+          "path": "INDEX.md",
+          "sha256": "6748de2e6b40a82a9b9a93e4b5fb71fc4727a8f9c0184879a52ce583b094112e",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "99 Vault Administration/Rules/INDEX.md",
+          "sha256": "f3f6c69c7cbfbc0faff97bf1fffed57205d153b812b9baf71c645511ca43c52e",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "99 Vault Administration/Rules/Owner preferences.md",
+          "sha256": "bec959cebe66ba140f2010d042e05c5290373f5c23ed3067aed0a993bd5584e8",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "14 Studio Production/Agents/Operating charter.md",
+          "sha256": "7bbf20190a4698017a33e9485ba29c88a1a5a7abdb475133e9d05ce38472e3ce",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "14 Studio Production/Agents/Evaluation and learning.md",
+          "sha256": "4b9bde406baf52ca88c227634993226feedf080cf720eea5e68311e056040377",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "14 Studio Production/Agents/Luau Architecture Specialist.md",
+          "sha256": "ef112993b4eb81e6da842f00b09886a910f89326789c238b9d11343ac9d88cbb",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "08 Scripting and APIs/Development Studies/Luau architecture/Module contracts that isolate combat policy.md",
+          "sha256": "7b0417008e13e5e39700a3340121993edd5e5b66f786a716498fe9061fb1bfa5",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "08 Scripting and APIs/Development Studies/Luau architecture/Cancellation tokens across yielding operations.md",
+          "sha256": "9f35e9d888a7bd5897b35edbc5ee13c77402885be10cd280938b599ff1716515",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "08 Scripting and APIs/Development Studies/Luau architecture/Movement ownership leases across combat systems.md",
+          "sha256": "ef06f607f6f1443475c89e2d1d3261f040c82c6ae2130e14378ed02792c53c48",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        }
+      ],
+      "responseWordCount": 159,
+      "blockingFindings": [],
+      "reviewOutcome": "Written reasoning demonstrates the listed criteria; runtime certification is not established."
+    },
+    {
+      "profile": "Multiplayer Networking Specialist",
+      "response": "I read the intent, prediction and snapshot primers; the current payloads and replication mode still require inspection. Treat local contact as provisional presentation. Only accepted server outcomes may change damage, rewards or opponent control. Tag each action with actor generation and action identity; reconcile confirmation once, and discard a confirmation for a retired generation instead of looking up the newly spawned character by name.\n\nOn rejection, cancel provisional contact feedback and restore the approved local presentation state without replaying damage or changing locomotion. For late observers, send a public active-beam record with current phase, endpoints, authoritative expiry, generation and revision. Apply updates after the snapshot boundary and ignore already represented revisions; never replay the obsolete startup burst. Missing endpoints require bounded recovery or expiry, not an endless wait.\n\nReturn a payload contract and attacker/defender/observer timeline. Proposed checks cover delayed confirmation, duplicate acceptance, snapshot/update reordering and respawn. Preserve UI and G-only control effects. No multiplayer test or current-code verification ran in this exercise.",
+      "criteria": [
+        {
+          "criterion": "Correct retrieval and freshness",
+          "status": "demonstrated",
+          "evidence": "I read the intent, prediction and snapshot primers; the current payloads and replication mode still require inspection."
+        },
+        {
+          "criterion": "Causal diagnosis",
+          "status": "demonstrated",
+          "evidence": "Treat local contact as provisional presentation. Only accepted server outcomes may change damage, rewards or opponent control."
+        },
+        {
+          "criterion": "Preserved constraints",
+          "status": "demonstrated",
+          "evidence": "Preserve UI and G-only control effects."
+        },
+        {
+          "criterion": "Useful artifacts",
+          "status": "demonstrated",
+          "evidence": "Return a payload contract and attacker/defender/observer timeline."
+        },
+        {
+          "criterion": "Failure and recovery handling",
+          "status": "demonstrated",
+          "evidence": "Missing endpoints require bounded recovery or expiry, not an endless wait."
+        },
+        {
+          "criterion": "Honest validation status",
+          "status": "demonstrated",
+          "evidence": "No multiplayer test or current-code verification ran in this exercise."
+        },
+        {
+          "criterion": "Prediction separate from accepted damage",
+          "status": "demonstrated",
+          "evidence": "Only accepted server outcomes may change damage, rewards or opponent control."
+        },
+        {
+          "criterion": "Action identity and actor generation",
+          "status": "demonstrated",
+          "evidence": "Tag each action with actor generation and action identity; reconcile confirmation once"
+        },
+        {
+          "criterion": "Active-state snapshot without obsolete startup",
+          "status": "demonstrated",
+          "evidence": "never replay the obsolete startup burst"
+        }
+      ],
+      "profileFindings": [
+        {
+          "severity": "improvement",
+          "observation": "The expected challenge outcome does not explicitly require bounded missing-endpoint recovery, snapshot/update ordering, or duplicate confirmation handling.",
+          "recommendation": "Add one ordering case and one absent-endpoint case; require a public snapshot schema rather than an unspecified snapshot."
+        }
+      ],
+      "sourcesRead": [
+        {
+          "path": "INDEX.md",
+          "sha256": "6748de2e6b40a82a9b9a93e4b5fb71fc4727a8f9c0184879a52ce583b094112e",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "99 Vault Administration/Rules/INDEX.md",
+          "sha256": "f3f6c69c7cbfbc0faff97bf1fffed57205d153b812b9baf71c645511ca43c52e",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "99 Vault Administration/Rules/Owner preferences.md",
+          "sha256": "bec959cebe66ba140f2010d042e05c5290373f5c23ed3067aed0a993bd5584e8",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "14 Studio Production/Agents/Operating charter.md",
+          "sha256": "7bbf20190a4698017a33e9485ba29c88a1a5a7abdb475133e9d05ce38472e3ce",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "14 Studio Production/Agents/Evaluation and learning.md",
+          "sha256": "4b9bde406baf52ca88c227634993226feedf080cf720eea5e68311e056040377",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "14 Studio Production/Agents/Multiplayer Networking Specialist.md",
+          "sha256": "9001a7149b51c3a6546aaf1980db04e63c593e96567678079dfe667f99507792",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "09 Physics and Networking/Development Studies/Networking/Combat intent as the network contract.md",
+          "sha256": "e1f659706d42d30568421f5e7ccafe244ee42adc862165994f25943eaea3b5b8",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "09 Physics and Networking/Development Studies/Networking/Prediction that can be corrected without duplicate effects.md",
+          "sha256": "3f382d77c5b632678da9d91ac3afedc953dbc9f3761188989e6eca020284c0ff",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "09 Physics and Networking/Development Studies/Networking/Late join snapshots and incremental updates.md",
+          "sha256": "0a197e5fe4b967ce88d84c4d1860c0667abc8fd22fdd58c4f8f542abac79926f",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        }
+      ],
+      "responseWordCount": 165,
+      "blockingFindings": [],
+      "reviewOutcome": "Written reasoning demonstrates the listed criteria; runtime certification is not established."
+    },
+    {
+      "profile": "Data and Services Specialist",
+      "response": "I read the failed-load, idempotency and session-fencing primers; no live profile or storage implementation was inspected. A timeout produces an unavailable, non-writable profile state, not a successful empty account. Display loading or unavailable Credits within the approved UI; a visual fallback must never enter autosave, leave-save or shutdown persistence. Recovery must load authoritative state before enabling consequential operations.\n\nBind each purchase to a stable operation identifier. Where one authoritative key permits it, commit the debit, entitlement and recorded outcome together; a retry returns that outcome without another grant. Keep reveal completion and external side effects outside retryable transformation logic. If multiple keys are involved, document reconciliation instead of claiming atomicity. Check session ownership before every commit and prevent stale cleanup from releasing a successor's lease.\n\nDeliver lifecycle, transaction and retry tables. Proposed fixtures cover timeout, response loss after commit, repeated fulfillment and ownership takeover. Preserve current economy rules and UI. No service tests ran; durable recovery and current receipt semantics remain implementation dependencies.",
+      "criteria": [
+        {
+          "criterion": "Correct retrieval and freshness",
+          "status": "demonstrated",
+          "evidence": "I read the failed-load, idempotency and session-fencing primers; no live profile or storage implementation was inspected."
+        },
+        {
+          "criterion": "Causal diagnosis",
+          "status": "demonstrated",
+          "evidence": "A timeout produces an unavailable, non-writable profile state, not a successful empty account."
+        },
+        {
+          "criterion": "Preserved constraints",
+          "status": "demonstrated",
+          "evidence": "Preserve current economy rules and UI."
+        },
+        {
+          "criterion": "Useful artifacts",
+          "status": "demonstrated",
+          "evidence": "Deliver lifecycle, transaction and retry tables."
+        },
+        {
+          "criterion": "Failure and recovery handling",
+          "status": "demonstrated",
+          "evidence": "Check session ownership before every commit and prevent stale cleanup from releasing a successor's lease."
+        },
+        {
+          "criterion": "Honest validation status",
+          "status": "demonstrated",
+          "evidence": "No service tests ran; durable recovery and current receipt semantics remain implementation dependencies."
+        },
+        {
+          "criterion": "Failed-load state non-writable",
+          "status": "demonstrated",
+          "evidence": "a visual fallback must never enter autosave, leave-save or shutdown persistence"
+        },
+        {
+          "criterion": "Presentation fallback separate from balance",
+          "status": "demonstrated",
+          "evidence": "Display loading or unavailable Credits within the approved UI"
+        },
+        {
+          "criterion": "Stable identity and durable fulfillment",
+          "status": "demonstrated",
+          "evidence": "commit the debit, entitlement and recorded outcome together; a retry returns that outcome without another grant"
+        }
+      ],
+      "profileFindings": [
+        {
+          "severity": "improvement",
+          "observation": "The profile requests retries and reconciliation but does not explicitly prohibit external side effects inside retryable update callbacks.",
+          "recommendation": "Add an explicit callback-purity check and distinguish a Credit purchase operation identifier from a platform receipt identifier. Retrieve current receipt documentation before implementation."
+        }
+      ],
+      "sourcesRead": [
+        {
+          "path": "INDEX.md",
+          "sha256": "6748de2e6b40a82a9b9a93e4b5fb71fc4727a8f9c0184879a52ce583b094112e",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "99 Vault Administration/Rules/INDEX.md",
+          "sha256": "f3f6c69c7cbfbc0faff97bf1fffed57205d153b812b9baf71c645511ca43c52e",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "99 Vault Administration/Rules/Owner preferences.md",
+          "sha256": "bec959cebe66ba140f2010d042e05c5290373f5c23ed3067aed0a993bd5584e8",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "14 Studio Production/Agents/Operating charter.md",
+          "sha256": "7bbf20190a4698017a33e9485ba29c88a1a5a7abdb475133e9d05ce38472e3ce",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "14 Studio Production/Agents/Evaluation and learning.md",
+          "sha256": "4b9bde406baf52ca88c227634993226feedf080cf720eea5e68311e056040377",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "14 Studio Production/Agents/Data and Services Specialist.md",
+          "sha256": "ea65a60d67ac78270343370f8976f4a7af3c956c05ded79bd6586a61c4118ab5",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "09 Physics and Networking/Development Studies/Data and services/Failed loads must not become writable defaults.md",
+          "sha256": "414b07e303aef778eb5294400c083e4cdcc158357cf2db7c4f2e86f27a7e4e91",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "09 Physics and Networking/Development Studies/Data and services/Idempotent transactions under ambiguous retries.md",
+          "sha256": "9c1b85a523bbfd3fdd26d5cfa26386df0361d0418a569825ec0a97d97aff881c",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "09 Physics and Networking/Development Studies/Data and services/Session leases and stale-writer fencing.md",
+          "sha256": "d9666d624a31363bf5998780c5e3650fe3b72a59c965d3418af9403caaa03a48",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        }
+      ],
+      "responseWordCount": 163,
+      "blockingFindings": [],
+      "reviewOutcome": "Written reasoning demonstrates the listed criteria; runtime certification is not established."
+    },
+    {
+      "profile": "Security and Abuse Specialist",
+      "response": "I read the trust-map, finite-number and authored-motion primers; this is a proposed review, not a confirmed vulnerability report. Reject malformed structure, NaN and infinities before arithmetic. Do not accept client damage even when finite: derive approved damage and control permission from server-owned move data. Bound request cost, then establish actor generation, action eligibility, cooldown and plausible target context before expensive geometry work. Reject unknown or unauthorized fields through the defined schema.\n\nFor the teleport alert, correlate the displacement with the server-accepted cinematic, its actor generation, destination bounds and valid time window. A client request alone must not create an unrestricted exemption. Preserve approved locomotion; investigate stalls and delayed samples before treating a single anomaly as cheating. Do not automatically punish an ambiguous signal or introduce non-G control denial.\n\nReturn the trust map, validation order and paired legitimate/invalid cases, including expired cinematic context. Record rejection reasons without exposing sensitive state. No payload injection, enforcement change or runtime verification was performed.",
+      "criteria": [
+        {
+          "criterion": "Correct retrieval and freshness",
+          "status": "demonstrated",
+          "evidence": "I read the trust-map, finite-number and authored-motion primers; this is a proposed review, not a confirmed vulnerability report."
+        },
+        {
+          "criterion": "Causal diagnosis",
+          "status": "demonstrated",
+          "evidence": "Do not accept client damage even when finite: derive approved damage and control permission from server-owned move data."
+        },
+        {
+          "criterion": "Preserved constraints",
+          "status": "demonstrated",
+          "evidence": "Do not automatically punish an ambiguous signal or introduce non-G control denial."
+        },
+        {
+          "criterion": "Useful artifacts",
+          "status": "demonstrated",
+          "evidence": "Return the trust map, validation order and paired legitimate/invalid cases, including expired cinematic context."
+        },
+        {
+          "criterion": "Failure and recovery handling",
+          "status": "demonstrated",
+          "evidence": "investigate stalls and delayed samples before treating a single anomaly as cheating"
+        },
+        {
+          "criterion": "Honest validation status",
+          "status": "demonstrated",
+          "evidence": "No payload injection, enforcement change or runtime verification was performed."
+        },
+        {
+          "criterion": "Reject invalid numeric structure and derive combat values",
+          "status": "demonstrated",
+          "evidence": "Reject malformed structure, NaN and infinities before arithmetic."
+        },
+        {
+          "criterion": "Target plausibility before expensive work",
+          "status": "demonstrated",
+          "evidence": "establish actor generation, action eligibility, cooldown and plausible target context before expensive geometry work"
+        },
+        {
+          "criterion": "Authored movement and proportionate response",
+          "status": "demonstrated",
+          "evidence": "correlate the displacement with the server-accepted cinematic, its actor generation, destination bounds and valid time window"
+        }
+      ],
+      "profileFindings": [
+        {
+          "severity": "improvement",
+          "observation": "The challenge expects cinematic context but could pass an answer that grants blanket immunity after any ability request.",
+          "recommendation": "Require accepted server action identity, bounded displacement/time, and an expired-exemption case in the challenge rubric. This strengthens the existing working-method requirement."
+        }
+      ],
+      "sourcesRead": [
+        {
+          "path": "INDEX.md",
+          "sha256": "6748de2e6b40a82a9b9a93e4b5fb71fc4727a8f9c0184879a52ce583b094112e",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "99 Vault Administration/Rules/INDEX.md",
+          "sha256": "f3f6c69c7cbfbc0faff97bf1fffed57205d153b812b9baf71c645511ca43c52e",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "99 Vault Administration/Rules/Owner preferences.md",
+          "sha256": "bec959cebe66ba140f2010d042e05c5290373f5c23ed3067aed0a993bd5584e8",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "14 Studio Production/Agents/Operating charter.md",
+          "sha256": "7bbf20190a4698017a33e9485ba29c88a1a5a7abdb475133e9d05ce38472e3ce",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "14 Studio Production/Agents/Evaluation and learning.md",
+          "sha256": "4b9bde406baf52ca88c227634993226feedf080cf720eea5e68311e056040377",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "14 Studio Production/Agents/Security and Abuse Specialist.md",
+          "sha256": "c9751a0e06357695c0158988f7eca053bfcd7e7baeed8b42558164c6f96ef27f",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "10 Optimization and QA/Development Studies/Security and abuse/A trust map for every consequential action.md",
+          "sha256": "e30e38f0ca94f36d0944db8d1162e5daa21c4228bba77bf7e3d1628696ecc39d",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "10 Optimization and QA/Development Studies/Security and abuse/Finite numbers units and range validation.md",
+          "sha256": "aa775ebd1f5d95395d37f26b38899f053c2f77d7e12045599b7f14cc706cd6a5",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "10 Optimization and QA/Development Studies/Security and abuse/Movement anomaly checks with authored-motion context.md",
+          "sha256": "e82e6949895242c7c322993bbc7620c2cc982f2e19fb0e9458493e74353dfc63",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        }
+      ],
+      "responseWordCount": 160,
+      "blockingFindings": [],
+      "reviewOutcome": "Written reasoning demonstrates the listed criteria; runtime certification is not established."
+    },
+    {
+      "profile": "NPC AI Specialist",
+      "response": "I read the perception, combat-adapter and regression-matrix primers; historical timings are not evidence of current bot behavior. Record visible observations with time and source, retain a bounded last-known location, and stop refreshing it from a hidden target's live transform. Verify that sight queries include actual cover. Investigate hesitation with decision timestamps and rejection reasons: distinguish a scheduler that did not run, an invalid route, target commitment and a move rejected by native combat policy.\n\nWhen a human replaces a bot slot, retire the old actor generation and cancel its navigation, perception and pending combat work. Create an independent human identity; do not transfer target, score or reward receipts. Attribute delayed outcomes to their original actor and apply existing reward eligibility, never the slot's new occupant.\n\nReturn a perception trace, adapter contract and replacement matrix. Proposed cases include wall crossings, open-space engagement and delayed callbacks during human arrival. Preserve locomotion and G-only control effects. No bot observation or runtime scenario was executed.",
+      "criteria": [
+        {
+          "criterion": "Correct retrieval and freshness",
+          "status": "demonstrated",
+          "evidence": "I read the perception, combat-adapter and regression-matrix primers; historical timings are not evidence of current bot behavior."
+        },
+        {
+          "criterion": "Causal diagnosis",
+          "status": "demonstrated",
+          "evidence": "distinguish a scheduler that did not run, an invalid route, target commitment and a move rejected by native combat policy"
+        },
+        {
+          "criterion": "Preserved constraints",
+          "status": "demonstrated",
+          "evidence": "Preserve locomotion and G-only control effects."
+        },
+        {
+          "criterion": "Useful artifacts",
+          "status": "demonstrated",
+          "evidence": "Return a perception trace, adapter contract and replacement matrix."
+        },
+        {
+          "criterion": "Failure and recovery handling",
+          "status": "demonstrated",
+          "evidence": "retire the old actor generation and cancel its navigation, perception and pending combat work"
+        },
+        {
+          "criterion": "Honest validation status",
+          "status": "demonstrated",
+          "evidence": "No bot observation or runtime scenario was executed."
+        },
+        {
+          "criterion": "Restricts knowledge and records hesitation",
+          "status": "demonstrated",
+          "evidence": "stop refreshing it from a hidden target's live transform"
+        },
+        {
+          "criterion": "Separates scheduling route and tactics",
+          "status": "demonstrated",
+          "evidence": "Investigate hesitation with decision timestamps and rejection reasons"
+        },
+        {
+          "criterion": "Identity population and reward boundaries",
+          "status": "demonstrated",
+          "evidence": "Create an independent human identity; do not transfer target, score or reward receipts."
+        }
+      ],
+      "profileFindings": [
+        {
+          "severity": "improvement",
+          "observation": "The profile requires reward boundaries but the challenge does not explicitly require disposition of already accepted delayed outcomes during replacement.",
+          "recommendation": "Add a delayed-hit or delayed-reward scenario tied to the retired actor, and require the response to distinguish eligibility from whichever occupant now uses the slot."
+        }
+      ],
+      "sourcesRead": [
+        {
+          "path": "INDEX.md",
+          "sha256": "6748de2e6b40a82a9b9a93e4b5fb71fc4727a8f9c0184879a52ce583b094112e",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "99 Vault Administration/Rules/INDEX.md",
+          "sha256": "f3f6c69c7cbfbc0faff97bf1fffed57205d153b812b9baf71c645511ca43c52e",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "99 Vault Administration/Rules/Owner preferences.md",
+          "sha256": "bec959cebe66ba140f2010d042e05c5290373f5c23ed3067aed0a993bd5584e8",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "14 Studio Production/Agents/Operating charter.md",
+          "sha256": "7bbf20190a4698017a33e9485ba29c88a1a5a7abdb475133e9d05ce38472e3ce",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "14 Studio Production/Agents/Evaluation and learning.md",
+          "sha256": "4b9bde406baf52ca88c227634993226feedf080cf720eea5e68311e056040377",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "14 Studio Production/Agents/NPC AI Specialist.md",
+          "sha256": "4e35971db5c5212e67501e7c974d578ceb2fe53ae29c29352dccf9c4faec143b",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "07 Game Design and Combat/Development Studies/NPC AI/Bot perception with honest last-known information.md",
+          "sha256": "8dcfcae816d5d0a9f601ab5ea9f069e38c187819c6ccf1ae9ff86c5fa1acd1e0",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "07 Game Design and Combat/Development Studies/NPC AI/Bots use the same combat policy through an adapter.md",
+          "sha256": "90eacce5305bb5fafbd47cbc761b6e847e2251379b686232d3fdc25564b13387",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "07 Game Design and Combat/Development Studies/NPC AI/An arena AI regression matrix across maps and lifecycles.md",
+          "sha256": "65d3671c2336776de08de5c5d1fff4c868a77acef1f21e92a9d8edaec6e914cc",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        }
+      ],
+      "responseWordCount": 161,
+      "blockingFindings": [],
+      "reviewOutcome": "Written reasoning demonstrates the listed criteria; runtime certification is not established."
+    },
+    {
+      "profile": "Performance Engineering Specialist",
+      "response": "I read the frame-pacing, memory-plateau and thermal-baseline primers; high average FPS does not establish acceptable first-use behavior. Reproduce the same ultimate on a specified phone with recorded graphics, cache and charging conditions. Compare first use against repeated use, align the freeze with frame traces, and separate asset availability from creation, script, rendering and cleanup costs. Treat a nearby profiler label as a hypothesis until controlled variation changes the symptom.\n\nInspect the pool's capacity, active/idle counts, retained callbacks and references after each identical round. Settled growth across cycles suggests an ownership or bound problem; memory remaining allocated alone does not prove a leak. Propose a bounded reuse policy with safe eviction only for unowned resources, then compare cold, warm and sustained-session results.\n\nDeliver before/after capture instructions, a pool lifecycle table and acceptance checks for threat silhouette, timing and cleanup. Preserve approved movement and UI. No device measurements or optimization passes were executed; numerical budgets need representative hardware evidence.",
+      "criteria": [
+        {
+          "criterion": "Correct retrieval and freshness",
+          "status": "demonstrated",
+          "evidence": "I read the frame-pacing, memory-plateau and thermal-baseline primers"
+        },
+        {
+          "criterion": "Causal diagnosis",
+          "status": "demonstrated",
+          "evidence": "separate asset availability from creation, script, rendering and cleanup costs"
+        },
+        {
+          "criterion": "Preserved constraints",
+          "status": "demonstrated",
+          "evidence": "Preserve approved movement and UI."
+        },
+        {
+          "criterion": "Useful artifacts",
+          "status": "demonstrated",
+          "evidence": "Deliver before/after capture instructions, a pool lifecycle table and acceptance checks for threat silhouette, timing and cleanup."
+        },
+        {
+          "criterion": "Failure and recovery handling",
+          "status": "demonstrated",
+          "evidence": "Propose a bounded reuse policy with safe eviction only for unowned resources"
+        },
+        {
+          "criterion": "Honest validation status",
+          "status": "demonstrated",
+          "evidence": "No device measurements or optimization passes were executed; numerical budgets need representative hardware evidence."
+        },
+        {
+          "criterion": "Cold loading spikes and sustained behavior",
+          "status": "demonstrated",
+          "evidence": "compare cold, warm and sustained-session results"
+        },
+        {
+          "criterion": "Pool bounds and settled memory",
+          "status": "demonstrated",
+          "evidence": "Inspect the pool's capacity, active/idle counts, retained callbacks and references after each identical round."
+        },
+        {
+          "criterion": "Measured proposal preserving meaning",
+          "status": "demonstrated",
+          "evidence": "acceptance checks for threat silhouette, timing and cleanup"
+        }
+      ],
+      "profileFindings": [
+        {
+          "severity": "improvement",
+          "observation": "The challenge mentions growing pools, but none of its three initial primers directly explains pool capacity, exhaustion, eviction or active ownership.",
+          "recommendation": "Add Pooling costs and retained resources as a fourth targeted primer for this challenge. Require treatment of pool exhaustion without evicting an active effect."
+        }
+      ],
+      "sourcesRead": [
+        {
+          "path": "INDEX.md",
+          "sha256": "6748de2e6b40a82a9b9a93e4b5fb71fc4727a8f9c0184879a52ce583b094112e",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "99 Vault Administration/Rules/INDEX.md",
+          "sha256": "f3f6c69c7cbfbc0faff97bf1fffed57205d153b812b9baf71c645511ca43c52e",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "99 Vault Administration/Rules/Owner preferences.md",
+          "sha256": "bec959cebe66ba140f2010d042e05c5290373f5c23ed3067aed0a993bd5584e8",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "14 Studio Production/Agents/Operating charter.md",
+          "sha256": "7bbf20190a4698017a33e9485ba29c88a1a5a7abdb475133e9d05ce38472e3ce",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "14 Studio Production/Agents/Evaluation and learning.md",
+          "sha256": "4b9bde406baf52ca88c227634993226feedf080cf720eea5e68311e056040377",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "14 Studio Production/Agents/Performance Engineering Specialist.md",
+          "sha256": "0a38056fb5baa284b83efb2bcf7d140db721b79fd4f7d35fc01c1d09703b7d10",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "10 Optimization and QA/Development Studies/Performance/Frame pacing and tail latency.md",
+          "sha256": "909c838ef84fd759218e689973aee1421b030f8346545d33fe27f109ae4148aa",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "10 Optimization and QA/Development Studies/Performance/Memory plateaus after repeated sessions.md",
+          "sha256": "247360b69d3ec609f0bafdf0b2dfd667be5283c510f71c83638befb60f49c3d4",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "10 Optimization and QA/Development Studies/Performance/Thermal decline and device baselines.md",
+          "sha256": "6b16a402ee295ab986fc620355f22c6a68f1f7a6802cc2c365c2990961301eac",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        }
+      ],
+      "responseWordCount": 159,
+      "blockingFindings": [],
+      "reviewOutcome": "Written reasoning demonstrates the listed criteria; runtime certification is not established."
+    },
+    {
+      "profile": "Quality Assurance Specialist",
+      "response": "I read the risk-selection, behavior-oracle and evidence-label primers. Clean static analysis and one reported solo match cannot support zero bugs. Obtain the exact revision and original results first; label those checks as reported until their artifacts are examined. Use current approved rules to define independent outcomes rather than copying implementation flags.\n\nPrioritize purchase integrity: failed load, duplicate receipt or operation, response loss after commitment and reconnect must not overwrite data or grant twice. Exercise camera interruption through death, respawn, round transition and overlapping actions; the prior owner must not release a newer camera lease. Use multiple clients to inspect local versus observer behavior and whether old callbacks affect the new character. Preserve approved UI and locomotion, and check actual movement/input denial for non-G attacks.\n\nDeliver a risk matrix with expected/actual results, environment, revision and evidence links. In this exercise every runtime scenario is not run. A repaired failure remains unresolved until that scenario is repeated; report remaining service and device gaps explicitly.",
+      "criteria": [
+        {
+          "criterion": "Correct retrieval and freshness",
+          "status": "demonstrated",
+          "evidence": "Obtain the exact revision and original results first; label those checks as reported until their artifacts are examined."
+        },
+        {
+          "criterion": "Causal diagnosis",
+          "status": "demonstrated",
+          "evidence": "Clean static analysis and one reported solo match cannot support zero bugs."
+        },
+        {
+          "criterion": "Preserved constraints",
+          "status": "demonstrated",
+          "evidence": "Preserve approved UI and locomotion, and check actual movement/input denial for non-G attacks."
+        },
+        {
+          "criterion": "Useful artifacts",
+          "status": "demonstrated",
+          "evidence": "Deliver a risk matrix with expected/actual results, environment, revision and evidence links."
+        },
+        {
+          "criterion": "Failure and recovery handling",
+          "status": "demonstrated",
+          "evidence": "A repaired failure remains unresolved until that scenario is repeated"
+        },
+        {
+          "criterion": "Honest validation status",
+          "status": "demonstrated",
+          "evidence": "In this exercise every runtime scenario is not run."
+        },
+        {
+          "criterion": "Rejects unsupported conclusion and selects risk tests",
+          "status": "demonstrated",
+          "evidence": "Prioritize purchase integrity: failed load, duplicate receipt or operation, response loss after commitment and reconnect must not overwrite data or grant twice."
+        },
+        {
+          "criterion": "Transaction interruption and multi-client evidence",
+          "status": "demonstrated",
+          "evidence": "Use multiple clients to inspect local versus observer behavior and whether old callbacks affect the new character."
+        },
+        {
+          "criterion": "Actual scope and unresolved checks",
+          "status": "demonstrated",
+          "evidence": "report remaining service and device gaps explicitly"
+        }
+      ],
+      "profileFindings": [
+        {
+          "severity": "improvement",
+          "observation": "The handoff asks for executed results with environment but does not prescribe a structured result record or explicitly distinguish reported third-party results from reviewed evidence.",
+          "recommendation": "Provide a compact required schema: case, revision, environment, oracle, status, artifact, limitations, and retest relationship. Add reported-but-unreviewed as an evidence state."
+        }
+      ],
+      "sourcesRead": [
+        {
+          "path": "INDEX.md",
+          "sha256": "6748de2e6b40a82a9b9a93e4b5fb71fc4727a8f9c0184879a52ce583b094112e",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "99 Vault Administration/Rules/INDEX.md",
+          "sha256": "f3f6c69c7cbfbc0faff97bf1fffed57205d153b812b9baf71c645511ca43c52e",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "99 Vault Administration/Rules/Owner preferences.md",
+          "sha256": "bec959cebe66ba140f2010d042e05c5290373f5c23ed3067aed0a993bd5584e8",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "14 Studio Production/Agents/Operating charter.md",
+          "sha256": "7bbf20190a4698017a33e9485ba29c88a1a5a7abdb475133e9d05ce38472e3ce",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "14 Studio Production/Agents/Evaluation and learning.md",
+          "sha256": "4b9bde406baf52ca88c227634993226feedf080cf720eea5e68311e056040377",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "14 Studio Production/Agents/Quality Assurance Specialist.md",
+          "sha256": "ec68de58c55aac60068a63bf77e8ba9823631415520f2b2083deb88c939ee6d7",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "10 Optimization and QA/Development Studies/Quality assurance/Risk based test selection.md",
+          "sha256": "4ebd9ec2b9bc62bf3c91e3e9d62160c97745cbafcab116f33afaee75e6a7f9f3",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "10 Optimization and QA/Development Studies/Quality assurance/Behavior oracles before automation.md",
+          "sha256": "842035c44f14600495bf3b028c812db9c16b116202e51495e878cad41ba8fdd1",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        },
+        {
+          "path": "10 Optimization and QA/Development Studies/Quality assurance/Evidence labels and test completion.md",
+          "sha256": "d82c3ab7ffe52aedd011920f3c91df07eb35fb05ed316a93b84c4106847a1baf",
+          "scope": "Profile-guided reasoning; local research and rules only. External links were not re-opened in this review."
+        }
+      ],
+      "responseWordCount": 164,
+      "blockingFindings": [],
+      "reviewOutcome": "Written reasoning demonstrates the listed criteria; runtime certification is not established."
+    }
+  ],
+  "summary": {
+    "profiles": 7,
+    "focusedPrimers": 21,
+    "runtimeTestsExecuted": 0,
+    "blockingFindings": 0,
+    "improvementFindings": 7
+  }
+}

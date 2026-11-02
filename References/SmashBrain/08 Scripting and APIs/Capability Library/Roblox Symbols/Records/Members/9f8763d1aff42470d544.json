@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/Camera/properties/Camera.ViewportSize",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Camera.yaml",
+  "source_sha256": "2a0c038e5cb21dbc34610adc5be64bbe604e8222a83edf2cc2b2b08c779c0ee6",
+  "member_sha256": "8d4a99bc595a1eaebded2108d73a2c1446b2a374c84b050af9fb83dd9ed3ec24",
+  "source_ordinals": [
+    13
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Camera.ViewportSize",
+      "summary": "The dimensions of the device safe area on a Roblox client.\n",
+      "description": "`ViewportSize` returns the dimensions of the device safe area on the\ncurrent screen. This area is a rectangle which includes the Roblox top bar\narea but does not include any device notches or screen cutouts. The units\nof `ViewportSize` are Roblox UI offset units which may be different from\nnative display pixels.\n\n<img src=\"../../../assets/engine-api/classes/Camera/DeviceSafeAreaVsFullscreen.png\" width=\"840\" alt=\"Mobile device screen with cutout showing device safe area.\" />\n\nAs noted above, `ViewportSize` is not equal to the fullscreen area size on\ndisplays with cutouts or notches. To obtain the fullscreen area size on\nall displays, you can query the\n`Class.ScreenGui.AbsoluteSize|AbsoluteSize` property of a\n`Class.ScreenGui` with `Class.ScreenGui.ScreenInsets|ScreenInsets` set to\n`Enum.ScreenInsets.None|None`. See `Enum.ScreenInsets` for a more\ninformation about how screen areas are defined.\n\nFinally, note that `ViewportSize` is not the actual viewport size the\ncamera uses for rendering (the camera renders in the fullscreen area).\nAlso, the `Class.Camera.FieldOfView|FieldOfView` and\n`Class.Camera.DiagonalFieldOfView|DiagonalFieldOfView` properties are\nbased on the fullscreen area, not `ViewportSize`.\n\n##### Camera Updates\n\nOnly the `Class.Camera` currently referred to by\n`Class.Workspace.CurrentCamera` has its `ViewportSize` updated each frame\nduring the `Class.RunService.PreRender|PreRender` step. The `ViewportSize`\nof all other cameras in your experience won't be updated, including those\nused for `Class.ViewportFrame|ViewportFrames`.\n",
+      "code_samples": [],
+      "type": "Vector2",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

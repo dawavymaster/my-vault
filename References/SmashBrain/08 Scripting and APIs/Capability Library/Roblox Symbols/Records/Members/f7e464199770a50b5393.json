@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/EchoSoundEffect/properties/EchoSoundEffect.Delay",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/EchoSoundEffect.yaml",
+  "source_sha256": "6a3862a5b53cfd7d59bf42e588d5771fb160072f4bd9249f30cf176647df1856",
+  "member_sha256": "076a1a4c5ce5d2aac3524b4f3774b83e5480b112d2d8ca4c667a3e01c10f457f",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "EchoSoundEffect.Delay",
+      "summary": "The amount of time between echoes.\n",
+      "description": "Range: 0.01 to 5 (default 1) The amount of time between echoes. Measured\nin seconds.\n\nIf a EchoSoundEffect is applied to a singular sound instead of a sound\ngroup, if the sound stops playing before the delay causes an echo, the\necho will not play. Because of this, it is recommended to apply echo\neffects to SoundGroups and not Sounds.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "LegacySound"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "SoundEffect"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

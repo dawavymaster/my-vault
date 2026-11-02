@@ -1,0 +1,67 @@
+{
+  "symbol_id": "classes/Terrain/methods/Terrain:WriteVoxelChannels",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Terrain.yaml",
+  "source_sha256": "0ba0204989857705ff6955de82b2754f028903173ed42df3f1f5089db7459f77",
+  "member_sha256": "fb6b79b239b89083b100504f66e6692ef6ce4f5ae371d78028d9c0eb34099817",
+  "source_ordinals": [
+    27
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Terrain:WriteVoxelChannels",
+      "summary": "Sets a region of terrain using a dictionary of voxel channel data.\n",
+      "description": "Sets a region of terrain using a dictionary of per-channel voxel data, the\ninverse of `Class.Terrain:ReadVoxelChannels()|ReadVoxelChannels()`. The\n`channels` dictionary maps channel ID strings (`SolidMaterial`,\n`SolidOccupancy`, and/or `LiquidOccupancy`) to their respective 3D data\narrays. You may write one or more channels in a single call. The `region`\nmust be aligned to the voxel grid, `resolution` must be `4`, and the\nregion cannot exceed 4,194,304 voxels.\n",
+      "code_samples": [
+        "terrain-writevoxelchannels-example"
+      ],
+      "parameters": [
+        {
+          "name": "region",
+          "type": "Region3",
+          "default": null,
+          "summary": "Target region to write to. Must be aligned to the voxel grid. Will\nthrow an error if region is too large; limit is currently 4194304\nvoxels&sup3;.\n"
+        },
+        {
+          "name": "resolution",
+          "type": "float",
+          "default": null,
+          "summary": "Voxel resolution. Must be `4`.\n"
+        },
+        {
+          "name": "channels",
+          "type": "Dictionary",
+          "default": null,
+          "summary": "Dictionary of voxel data similar to the return value of\n`Class.Terrain:ReadVoxelChannels()|ReadVoxelChannels()`. Keys\nrepresent each channel ID with their respective value as an array of\n3D data. The dictionary can support single or multiple channel inputs.\n\n- `SolidMaterial` — The `Enum.Material` material of the voxel. Note\n  that `Enum.Material|Water` is not supported anymore; instead, a\n  voxel that contains only water should be entered as\n  `SolidMaterial = Enum.Material.Air, LiquidOccupancy = x`, where `x`\n  is a number between `0` (exclusive) and `1` (inclusive).\n- `SolidOccupancy` — The occupancy of the voxel's material as\n  specified in the `SolidMaterial` channel. This should be a value\n  between `0` (empty) and `1` (full).\n- `LiquidOccupancy` — Specifies the occupancy of the\n  `Enum.Material|Water` material in a voxel as a value between `0` (no\n  water) and `1` (full of water). If the `SolidOccupancy` is 1 and the\n  `SolidMaterial` is not `Enum.Material|Air`, this will be `0`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "CustomLuaState"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Environment"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "BasePart"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

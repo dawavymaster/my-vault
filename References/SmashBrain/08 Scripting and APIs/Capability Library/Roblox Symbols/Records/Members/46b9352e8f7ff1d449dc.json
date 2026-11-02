@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ParticleEmitter/properties/ParticleEmitter.ZOffset",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ParticleEmitter.yaml",
+  "source_sha256": "d4c41ec398774118b8cf309ada64f4bf3b86525b03ec67edc577d205439ffefc",
+  "member_sha256": "98dc0d8bec317de3fb296f6211cdd6bac3c8d9c667bb8ab60ee0eb9ccef9a53d",
+  "source_ordinals": [
+    38
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ParticleEmitter.ZOffset",
+      "summary": "Determines the forward-backward render position of particles; used to\ncontrol what particles render on top/bottom.\n",
+      "description": "The **ZOffset** property determines the forward-backward render position\nof particles, in studs, without changing their size on the screen. When\nchanged, this property affects both current and future particles. Note\nthat this property accepts fractional values; it is not like\n`Class.GuiObject.ZIndex` (an integer).\n\nPositive values move particles closer to the camera and negative values\nmove particles away. Sufficiently negative values can cause particles to\nrender inside or behind the parent part.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

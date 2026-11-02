@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/CustomEventReceiver/events/CustomEventReceiver.EventDisconnected",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/CustomEventReceiver.yaml",
+  "source_sha256": "e310eb18110b3080800e9564fe5bad84d4c71ba6d03ba6c6f2379ea014408a2b",
+  "member_sha256": "9c6cab3e19d816b7d6090c6509073af60d7ce4f8cd49c9f073f9b70c630bda61",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "CustomEventReceiver.EventDisconnected",
+      "summary": "Fires when the receiver is attached to a different `Class.CustomEvent`\ninstance when the `Class.CustomEventReceiver.Source` property is changed.\n",
+      "description": "This event fires when the receiver is attached to a different\n`Class.CustomEvent`, when the `Class.CustomEventReceiver.Source` property\nis changed.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "event",
+          "type": "Instance",
+          "default": null,
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "`Class.CustomEvent|CustomEvents` have been superseded by\n`Class.BindableEvent|BindableEvents` and should not be used in new work.\n",
+      "security": "None",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "Deprecated"
+    ],
+    "deprecation_message": "`Class.CustomEvent|CustomEvents` have been superseded by\n`Class.BindableEvent|BindableEvents` and should not be used in new work.\n",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/AudioFilter/properties/AudioFilter.Frequency",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioFilter.yaml",
+  "source_sha256": "e4ce512846e961acfeef9df2d27b447a7366811f2b3cbd2873a25f7d4b3e19eb",
+  "member_sha256": "4781ac1f808df25fa7009d59e3374c2f74ef7b0f71e468fe61d923d74c389149",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AudioFilter.Frequency",
+      "summary": "The central frequency that the filter acts around.\n",
+      "description": "The central frequency in hertz of the curve represented by the filter.\nGenerally, adjusting this value up or down corresponds to a horizontal\nshift in the overall frequency curve. Ranges from 20 to 22000.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

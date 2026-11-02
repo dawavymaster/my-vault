@@ -1,0 +1,25 @@
+{
+  "blender_version": "4.4.3",
+  "purpose": "Same front silhouette can hide severe depth error. Synthetic original fixture, not a hero asset.",
+  "cases": [
+    {
+      "variant": "reference",
+      "head_depth": 1.2,
+      "source": "reference.blend",
+      "sha256": "24bb0c6a8efb26551597277f149ce001201db320e6a7158c8411fcf3d89805b4",
+      "capture": "reference\\capture.json"
+    },
+    {
+      "variant": "shallow_candidate",
+      "head_depth": 0.15,
+      "source": "shallow_candidate.blend",
+      "sha256": "4368c153bf5672f9279295c6010c98f50f49c0b4c160c7f544f02b0cb430a9cb",
+      "capture": "shallow_candidate\\capture.json"
+    }
+  ],
+  "visual_review": "comparison sheet visually inspected: front identical; side and oblique expose shallow head",
+  "live_game_test": false,
+  "eclipse_roundtrip": false,
+  "reviewed_utc": "2026-10-25T10:22:29.445302+00:00",
+  "reviewer": "/root"
+}

@@ -1,0 +1,29 @@
+{
+  "symbol_id": "datatypes/UDim/properties/UDim.Scale",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/UDim.yaml",
+  "source_sha256": "fd549a1e59da10cfc9759ea61bdb34a10166ff29e68f82ee5803e4ca633e08bf",
+  "member_sha256": "2d5e7c8e2007e1e7367112beb1d7b0d7534969689a9a646e6c265df81571b488",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UDim.Scale",
+      "type": "number",
+      "summary": "The relative scale component of the `Datatype.UDim`.\n",
+      "description": "The relative scale component of the `Datatype.UDim`, expressed as a\nfraction of a reference measurement (typically the corresponding axis of a\nparent `Class.GuiObject`). A value of `1` represents the full reference\nmeasurement, `0.5` represents half, and `0` means the scale contributes\nnothing to the resolved pixel value. Defaults to `0` when not specified in\nthe constructor. This property is read-only.\n",
+      "default": null,
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

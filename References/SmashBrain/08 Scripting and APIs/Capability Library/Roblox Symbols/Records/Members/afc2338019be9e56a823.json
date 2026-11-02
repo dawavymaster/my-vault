@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/DataModel/properties/DataModel.RunService",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DataModel.yaml",
+  "source_sha256": "6ccd3a610059f42a9384fddbb5fb2daa45fc687c813f83d168b5e0343d5503a5",
+  "member_sha256": "d6d297d319a9e4f8f6b2355735bec0c178be4c9971bbf8afe6ece60159f5aaa3",
+  "source_ordinals": [
+    12
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "DataModel.RunService",
+      "summary": "A reference to the `Class.RunService` service.\n",
+      "description": "A reference to the `Class.RunService` service. Always points to\n`Class.RunService` and is never `nil`. You can also retrieve it with\n`Class.ServiceProvider:GetService()|GetService()`, for example\n`game:GetService(\"RunService\")`.\n",
+      "code_samples": [],
+      "type": "RunService",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "ServiceProvider"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

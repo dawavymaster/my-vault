@@ -1,0 +1,52 @@
+{
+  "symbol_id": "libraries/math/functions/math.noise",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/libraries/math.yaml",
+  "source_sha256": "c572ebb5479b204829bdbad0f3eb17f28c74ab0a8e47589fd8f22f52720dc9fb",
+  "member_sha256": "177c438ccb57a7e3401ec018e6998345bec4caefebe5e1b27ab795bf54abe1bd",
+  "source_ordinals": [
+    25
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "math.noise",
+      "summary": "Returns a Perlin noise value.\n",
+      "description": "Returns a Perlin noise value. The returned value is most often between the\nrange of `-1` to `1` (inclusive) but sometimes may be outside that range;\nif the interval is critical to you, use `Library.math.clamp(noise, -1, 1)`\non the output.\n\nIf you leave arguments out, they will be interpreted as zero, so\n`Library.math.noise(1.158)` is equivalent to\n`Library.math.noise(1.158, 0, 0)` and `Library.math.noise(1.158, 5.723)`\nis equivalent to `Library.math.noise(1.158, 5.723, 0)`.\n\nNote that this function uses a Perlin noise algorithm to assign fixed\nvalues to coordinates. For example, `Library.math.noise(1.158, 5.723)`\nwill always return `0.48397532105446` and `Library.math.noise(1.158, 6)`\nwill always return `0.15315161645412`.\n\nIf `x`, `y`, and `z` are all integers, the return value will be `0`. For\nfractional values of `x`, `y`, and `z`, the return value will gradually\nfluctuate between `-0.5` and `0.5`. For coordinates that are close to each\nother, the return values will also be close to each other.\n\nThe noise repeats with a period of `256` on each axis, so\n`Library.math.noise(x, y, z)` and `Library.math.noise(x + 256, y, z)`\nreturn identical values.\n",
+      "parameters": [
+        {
+          "name": "x",
+          "type": "number",
+          "default": null,
+          "summary": "The **X** coordinate of the sample point.\n"
+        },
+        {
+          "name": "y",
+          "type": "number",
+          "default": 0,
+          "summary": "The **Y** coordinate of the sample point.\n"
+        },
+        {
+          "name": "z",
+          "type": "number",
+          "default": 0,
+          "summary": "The **Z** coordinate of the sample point.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "number",
+          "summary": "A Perlin noise value, typically between `-1` and `1`.\n"
+        }
+      ],
+      "tags": [],
+      "code_samples": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "library",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

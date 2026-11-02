@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/PluginConnection/properties/PluginConnection.Type",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PluginConnection.yaml",
+  "source_sha256": "ce3295256d6e94dab8f35945ab8b935da7175794eb53db60d5634da3f3fe422b",
+  "member_sha256": "eb7a21a0599cc041b4d5f5d529f91eb977582216eeeec9ed6b30f2f7546ecec9",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "PluginConnection.Type",
+      "summary": "This `Enum.PluginConnectionTargetType` describes the relationship of the\ntarget data model to the current one.\n",
+      "description": "This `Enum.PluginConnectionTargetType` describes the relationship of the\ntarget data model to the current data model. For example, a value of\n`Enum.PluginConnectionTargetType.Test` means that the target data model is\na playtest data model spawned from this data model. Alternatively, a value\nof `Enum.PluginConnectionTargetType.Edit` means the target data model is\nthe edit session which spawned this test data model. This property is\nimmutable.\n",
+      "code_samples": [],
+      "type": "PluginConnectionTargetType",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "PluginSecurity",
+        "write": "PluginSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

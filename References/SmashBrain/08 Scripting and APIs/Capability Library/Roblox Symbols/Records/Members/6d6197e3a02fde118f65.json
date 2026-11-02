@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/DragDetector/methods/DragDetector:SetDragStyleFunction",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DragDetector.yaml",
+  "source_sha256": "92e6c2d5dbaadfdfd750fa1a420fee657804cccc39d4c2a7c1543f0126eb133a",
+  "member_sha256": "9cb41481f6f6ddf36054c9c24a640c43355f9b2500ffac96b2ab50c9569239e0",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "DragDetector:SetDragStyleFunction",
+      "summary": "Passes a function to be used if and only if\n`Class.DragDetector.DragStyle|DragStyle` is set to\n`Enum.DragDetectorDragStyle.Scriptable`.\n",
+      "description": "Passes a function to be used if and only if\n`Class.DragDetector.DragStyle|DragStyle` is set to\n`Enum.DragDetectorDragStyle.Scriptable`. The given function is called when\nresponding to a `Class.DragDetector.DragContinue|DragContinue` signal, it\nreceives the signal's world space cursor ray with type `Datatype.Ray`, and\nit returns a `Datatype.CFrame` containing the desired location and\norientation of the pivot in world space.\n\nIf the function returns `nil`, the object will not be moved. This is\nuseful if the script has not yet collected all the information it needs to\ngive the correct answer, or in temporary cases where you want the object\nto stay where it is.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "function",
+          "type": "Function",
+          "default": null,
+          "summary": "Function for monitoring `Class.DragDetector.DragContinue|DragContinue`\nsignals. This function receives the signal's world space cursor ray\nand it returns a `Datatype.CFrame` containing the desired location and\norientation of the pivot in world space. If this function returns\n`nil`, the object will not be moved.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Physics",
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "ClickDetector"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

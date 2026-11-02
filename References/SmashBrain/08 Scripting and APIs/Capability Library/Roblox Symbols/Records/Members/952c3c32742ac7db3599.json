@@ -1,0 +1,76 @@
+{
+  "symbol_id": "classes/TeleportService/methods/TeleportService:TeleportPartyAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TeleportService.yaml",
+  "source_sha256": "fdacac99effcc96d2b524aa9a7773827b4bdc64caa3255dcfd380d004f44eb97",
+  "member_sha256": "42ef3b59c2497fb1de7bd998393282da11275bba0f2a08937d431483bfd52c6d",
+  "source_ordinals": [
+    11
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "TeleportService:TeleportPartyAsync",
+      "summary": "Teleports a group of `Class.Player|Players` to the same server of the\nplace with the given `Class.DataModel.PlaceId|PlaceId`, returning the\n`Class.DataModel.JobId|JobId` of the server instance they were teleported\nto.\n",
+      "description": "This method should not be used for new work; the numerous teleport\nfunctions have been combined into a single method,\n`Class.TeleportService:TeleportAsync()|TeleportAsync()`, which should be\nused instead.\n",
+      "code_samples": [
+        "teleport-all-players-in-the-server"
+      ],
+      "parameters": [
+        {
+          "name": "placeId",
+          "type": "int64",
+          "default": null,
+          "summary": "The ID of the place to teleport to.\n"
+        },
+        {
+          "name": "players",
+          "type": "Instances",
+          "default": null,
+          "summary": "An array containing the `Class.Player|Players` to teleport.\n"
+        },
+        {
+          "name": "teleportData",
+          "type": "Variant",
+          "default": null,
+          "summary": "Optional data to be passed to the destination place. Can be retrieved\nusing `Class.TeleportService:GetLocalPlayerTeleportData()`.\n"
+        },
+        {
+          "name": "customLoadingScreen",
+          "type": "Instance",
+          "default": "nil",
+          "summary": "Optional custom loading screen to be placed in the `Class.CoreGui` at\nthe destination place. Can be retrieved using\n`Class.TeleportService:GetArrivingTeleportGui()`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "string",
+          "summary": "The `Class.DataModel.JobId` of the server instance the\n`Class.Player|Players` were teleported to.\n"
+        }
+      ],
+      "tags": [
+        "Yields",
+        "Deprecated"
+      ],
+      "deprecation_message": "Use `Class.TeleportService:TeleportAsync()|TeleportAsync()` instead. For a\nmigration guide, see\n[Teleport between places](../../../projects/teleport.md#migrate-to-secure-teleports).\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "UI",
+        "Teleport"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

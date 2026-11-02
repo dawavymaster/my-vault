@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/TextGenerator/properties/TextGenerator.Temperature",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextGenerator.yaml",
+  "source_sha256": "2a3b33761b7b208a8c430a8f42ce539d652e609f408003d07f1661a46dca5909",
+  "member_sha256": "93f318efb17f1d3e6e293e80e5dadb00e40c189d537a28b7296636149bf47df2",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextGenerator.Temperature",
+      "summary": "Controls the \"creativity\" or randomness of the model's responses.\n",
+      "description": "Controls the \"creativity\" or randomness of the model's responses. Values\ncloser to `1` increase randomness, while values closer to `0` make the\nresponses more focused and deterministic. Values outside the accepted\nrange are clamped to the range of `[0.4, 1.0]`. Default is `0.7`.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

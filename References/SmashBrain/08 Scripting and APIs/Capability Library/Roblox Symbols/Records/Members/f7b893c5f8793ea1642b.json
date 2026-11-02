@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/StudioScreenshotCapture/properties/StudioScreenshotCapture.Resolution",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/StudioScreenshotCapture.yaml",
+  "source_sha256": "51c9bc7e6aea671f170c0a1be58a67d788267d2d9c668d5e0f99d3e7661c47da",
+  "member_sha256": "dc91f73d7e5a1f69e06b3d868ebac27f83def2905deac897ef42a330e5fe77d9",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "StudioScreenshotCapture.Resolution",
+      "summary": "The pixel dimensions of the captured image.\n",
+      "description": "The width and height, in pixels, of the encoded image held by the capture.\nIt is set once the image has been captured and encoded (when\n`Class.StudioScreenshotCapture.BufferStatus|BufferStatus` becomes\n`Enum.StudioCaptureBufferStatus.Ready`), and for a capture produced by\n`Class.StudioScreenshotCapture:ScaleAsync()|ScaleAsync()` it equals the\nrequested output size. This property is read-only.\n",
+      "code_samples": [],
+      "type": "Vector2",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "PluginSecurity",
+        "write": "PluginSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

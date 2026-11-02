@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/AudioListener/methods/AudioListener:SetAngleAttenuation",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioListener.yaml",
+  "source_sha256": "32f3d8c20916c9f91c2487c3b677d95240282c59f7aeaa961c99fba0791ac538",
+  "member_sha256": "b3fc2478e1b0650d9c0851fdefde4e88400334676703970e8b5c7980625bb64e",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AudioListener:SetAngleAttenuation",
+      "summary": "Sets the angle attenuation curve that the `Class.AudioListener` should\nuse, or uses a constant curve of volume `1` if none is provided.\n",
+      "description": "Sets a volume-over-angle curve that affects how loudly a\n`Class.AudioListener` will hear the `Class.AudioEmitter`, based on the\nangle between them and the `Datatype.CFrame.LookVector|LookVector`\nassociated with the `Class.AudioListener`.\n\nThe curve is represented by a table mapping angle keys to volume values.\nKeys are expected to be unique numbers between `0` and `180` (inclusive),\nwhile values are expected to be numbers between `0` and `1` (inclusive).\nTables containing up to 400 key-value pairs are supported.\n\nThe volume of a `Class.AudioEmitter` from the perspective of the\n`Class.AudioListener` at an angle `a` is determined by linearly\ninterpolating between the volume levels for the points on the curve whose\nangle values are directly above and below `a`. If there is either no point\nbelow `a` or no point above `a`, the volume level of the other point is\nchosen. Essentially, the curve is a sequence of points connected by\nstraight lines, and beyond its left and right endpoints the curve extends\noutward at their respective volume levels.\n\nThis volume will be multiplied with the volumes from all other attenuation\ncurves (including the ones on the sending `Class.AudioEmitter`) to obtain\nthe final audibility.\n\nIf the table is empty or `nil`, the `Class.AudioListener` defaults to\nusing an angle attenuation curve with the constant volume value of `1`.\n",
+      "code_samples": [
+        "audio-wiring---directional-listener"
+      ],
+      "parameters": [
+        {
+          "name": "curve",
+          "type": "Dictionary",
+          "default": null,
+          "summary": "A table mapping angle keys (0 to 180) to volume values (0 to 1), or an\nempty/nil table to use the default constant volume of 1.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "CustomLuaState"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

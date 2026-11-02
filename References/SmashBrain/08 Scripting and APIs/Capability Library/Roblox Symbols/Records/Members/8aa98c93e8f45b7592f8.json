@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/DataStoreInfo/properties/DataStoreInfo.DataStoreName",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DataStoreInfo.yaml",
+  "source_sha256": "e1f0454f045dadecd36f0f68ba0516530022f624b4bf9e14fb64bfbdd96e9944",
+  "member_sha256": "e8a36e11501ce03e8209cb2fd91531772f9e811cfba9b3ced25f482fa3e4384e",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "DataStoreInfo.DataStoreName",
+      "summary": "The name of the data store.\n",
+      "description": "This property indicates the name of the data store. It is used as a unique\nidentifier to retrieve a data store instance with\n`Class.DataStoreService:GetDataStore()`.\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": [
+        "DataStore"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

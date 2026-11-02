@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/Player/properties/Player.GameplayPaused",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "685a41d5fec90f72c53e5557cc2a60e19159beb0581a910c767e1c5f4665417b",
+  "source_ordinals": [
+    21
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Player.GameplayPaused",
+      "summary": "Whether player client-side gameplay is currently paused.\n",
+      "description": "This property indicates if the player is currently in a pause state in a\nplace with `Class.Workspace.StreamingEnabled|StreamingEnabled` activated.\nIt is set on the client but replicated to the server.\n\n#### See Also\n\n- `Class.Workspace.StreamingEnabled` which controls whether content\n  streaming is enabled\n- `Class.Workspace.StreamingIntegrityMode` and\n  `Enum.StreamingIntegrityMode` for more details on when gameplay is\n  paused.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [
+        "Hidden"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "NotAccessibleSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

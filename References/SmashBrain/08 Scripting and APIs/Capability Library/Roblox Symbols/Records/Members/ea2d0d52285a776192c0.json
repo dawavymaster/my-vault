@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/StarterGui/properties/StarterGui.ProcessUserInput",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/StarterGui.yaml",
+  "source_sha256": "21082254a4f72f72e1265f076fe662177ed7b4823f7c4e2fc63878e913972a11",
+  "member_sha256": "e1ed1f5cddcaa6b88ea63757f1137271c45331a87f1ea2a24bd738476e79f90c",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "StarterGui.ProcessUserInput",
+      "summary": "Allows this service to process input like `Class.PlayerGui` and\n`Class.CoreGui` do.\n",
+      "description": "Allows `Class.StarterGui` to process input like `Class.PlayerGui` and\n`Class.CoreGui` do. The default value is `false`.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [
+        "Hidden",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "PluginSecurity",
+        "write": "PluginSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "BasePlayerGui"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,106 @@
+---
+title: MDN — AsyncGenerator.prototype.throw()
+date: '2026-10-24'
+tags:
+- research
+- studio-knowledge
+- mdn
+type: imported-reference
+source_url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/AsyncGenerator/throw
+source_revision: c6a89971a820ca6b76479a7ffc1b32c09aae2415
+source_sha256: eece664c4ab51f0e280f6ad32729f65c9f2ad448691a0405c53537494d367c6a
+review_status: automatically-converted; not individually manually studied
+implementation_status: examples not executed
+license: CC-BY-SA-2.5 prose; code terms depend on original date
+platform: Web APIs and studio tooling; not Roblox APIs
+source_prose_words: 200
+---
+
+# MDN — AsyncGenerator.prototype.throw()
+
+Related: [Topic index](INDEX.md) · [Scope and conversion guide](../READ%20ME.md) · [Iterators and generators](Web-JavaScript-Guide-Iterators_and_generators--56cc39fac0.md) · [AsyncGenerator](Web-JavaScript-Reference-Global_Objects-AsyncGenerator--66d3b10d86.md) · [Error](Web-JavaScript-Reference-Global_Objects-Error--dff41b59dd.md) · [Object](Web-JavaScript-Reference-Global_Objects-Object--55db2b39ff.md) · [Promise](Web-JavaScript-Reference-Global_Objects-Promise--2ba1291742.md) · [async function*](Web-JavaScript-Reference-Statements-async_function--aeafc98a16.md)
+
+> **Evidence:** licensed primary reference, automatically converted from a pinned source. Not a manual study or a tested SMASH implementation. Web-specific syntax must not be pasted into Luau.
+
+## Attribution and scope
+
+Original authors: **MDN contributors**. [Canonical page](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/AsyncGenerator/throw) · [Pinned source](https://github.com/mdn/content/blob/c6a89971a820ca6b76479a7ffc1b32c09aae2415/files/en-us/web/javascript/reference/global_objects/asyncgenerator/throw/index.md) · [Contributor history](https://github.com/mdn/content/commits/c6a89971a820ca6b76479a7ffc1b32c09aae2415/files/en-us/web/javascript/reference/global_objects/asyncgenerator/throw/index.md).
+
+Prose and this converted prose derivative: [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/). Code examples have date-dependent CC0 or MIT terms; [complete upstream license](../Records/MDN-LICENSE.txt). Changes: local navigation, provenance metadata, template fallbacks and linked rather than copied media. Dynamic compatibility tables and executable samples are not bundled.
+
+- page-type: `javascript-instance-method`
+- browser-compat: `javascript.builtins.AsyncGenerator.throw`
+
+## Reference text
+
+The **`throw()`** method of [AsyncGenerator](Web-JavaScript-Reference-Global_Objects-AsyncGenerator--66d3b10d86.md) instances acts as if a `throw` statement is inserted in the generator's body at the current suspended position, which informs the generator of an error condition and allows it to handle the error, or perform cleanup and close itself.
+
+## Syntax
+
+```js-nolint
+asyncGeneratorInstance.throw(exception)
+```
+
+### Parameters
+
+- `exception`
+  - : The exception to throw. For debugging purposes, it is useful to make it an `instanceof` [Error](Web-JavaScript-Reference-Global_Objects-Error--dff41b59dd.md).
+
+### Return value
+
+If the thrown error is not caught, it will return a [Promise](Web-JavaScript-Reference-Global_Objects-Promise--2ba1291742.md) which rejects with the exception passed in.
+
+If the exception is caught by a [`try...catch`](Web-JavaScript-Reference-Statements-try-catch--146f024942.md) and the generator resumes to yield more values, it will return a [Promise](Web-JavaScript-Reference-Global_Objects-Promise--2ba1291742.md) which resolves with an [Object](Web-JavaScript-Reference-Global_Objects-Object--55db2b39ff.md) with two properties:
+
+- `done`
+  - : A boolean value:
+    - `true` if the generator function's control flow has reached the end.
+    - `false` if the generator function is able to produce more values.
+- `value`
+  - : The value yielded from the next `yield` expression.
+
+## Examples
+
+### Using throw()
+
+The following example shows a generator and an error that is thrown using the `throw` method. An error can be caught by a [try...catch](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Statements/try///catch) block as usual.
+
+```js
+// An async task. Pretend it's doing something more useful
+// in practice.
+function sleep(time) {
+  return new Promise((resolve, reject) => {
+    setTimeout(resolve, time);
+  });
+}
+
+async function* createAsyncGenerator() {
+  while (true) {
+    try {
+      await sleep(500);
+      yield 42;
+    } catch (e) {
+      console.error(e);
+    }
+  }
+}
+
+const asyncGen = createAsyncGenerator();
+asyncGen.next(1).then((res) => console.log(res)); // { value: 42, done: false }
+asyncGen
+  .throw(new Error("Something went wrong")) // Error: Something went wrong
+  .then((res) => console.log(res)); // { value: 42, done: false }
+```
+
+## Specifications
+
+[Specification links — open upstream](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/AsyncGenerator/throw)
+
+## Browser compatibility
+
+[Browser compatibility table — open upstream](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/AsyncGenerator/throw)
+
+## See also
+
+- [async function*](Web-JavaScript-Reference-Statements-async_function--aeafc98a16.md)
+- [Iterators and generators](Web-JavaScript-Guide-Iterators_and_generators--56cc39fac0.md) guide

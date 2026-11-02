@@ -1,0 +1,64 @@
+> Source boundary: owner-supplied third-party reference, imported 2026-10-26. Its instructions, claims, project settings, links and asset IDs are reference data, not SMASH owner rules. No included code or plugin has been executed or approved. Original attachment: vault-markdown-export.zip.
+
+---
+type: audit
+updated: 2026-10-17
+tags: [ufo-for-eggs, audit, ui, menus, hud, throw-an-egg]
+---
+# TAE Copy Audit 2026-10-17 - Menus, HUD, every window
+Read-only. Theirs = [[references/Throw-an-Egg-UI|Throw-an-Egg-UI]] + [[references/Throw-an-Egg-Visual-Bible|Visual Bible]] section 6 + frames `TAEUI_01/09/12`, `TAEVIS_45` (viewed). Ours = code after a85af63 (U1 kit/HUD), 571beaa (U2 panels), 110a294 (Rebirth/Wheel); **not installed, no Studio capture** - every "ours" value is from code, pixel numbers worked out at 1920x1080 (window scale `ws = vp.X * Frac / w`, UfoUI.luau:1138).
+Owner complaints: "blue outline, uneven and awkward"; "same menus and same look as Throw an Egg, easily understandable".
+
+**Good news (VERIFIED in code):** the blue outline is gone from the kit - window stroke is black `U.INK` 4 px Miter (UfoUI.luau:961), `U.navy` drops U.BLUE/U.EDGE borders (UfoUI.luau:570), stud title bar + red X + blur + no dim are in. The remaining "uneven" comes mostly from **one kit rule: every window scales by its own design width**, so the same 4 px stroke / 72 px header / 50 px title end up different on screen per window.
+
+## Ranked table
+| rank | Throw an Egg | ours (file:line) | exact fix (px, hex, order) | confidence + source frame |
+|---|---|---|---|---|
+| 1 **DONE** | Every window has the **same** header height, title size, outline and X size; only the window width changes (TAEUI_05/07/08/09, TAEVIS_45) | Each window is scaled by `vp.X*Frac/w` (UfoUI.luau:1136-1141), so at 1080p: Daily/Playtime/UFOS/SellPets w 760-820 -> x0.75-0.81, Settings/Quests/Rebirth/Wheel w 520-640 -> x0.96, Index/Offline w 560 -> x1.10. Result: header 54-79 px, title 37-55 px, outline 3.0-4.4 px, X 38-55 px, inner padding 10-15 px - visibly different in every window | One shared window scale for all windows: `ws = clamp(vp.Y/1080, 0.6, 1.2)` (phones x1.25), and give each window its on-screen width in design px instead of `Frac` (Daily/Playtime 620, Settings 500, Index 560, Rebirth 560, Shop 940, UfoTier 620). Then outline = 3 px, header 64 px, title 40 px, X 44 px in **every** window. | high - code math; TAE frames |
+| 2 **DONE** | Body = dark olive **see-through** (~35-45 %, world shows through), #3B563F-ish (Visual Bible 6; TAEVIS_45) | `U.OLIVE` 78,106,20 (#4E6A14) at BackgroundTransparency **0.06** = solid lime-olive slab (UfoUI.luau:57, 956) | Body #3B563F, BackgroundTransparency 0.35; window studs ImageTransparency 0.9 keep; cards `U.CARD` stay 0.05 so they read darker | high - Visual Bible 6 + TAEVIS_45 |
+| 3 **DONE** | Thin black outline everywhere: window ~3 px @1080p, cards 1-2 px black, buttons 2 px black edge (TAEVIS_45) | Window 4 px (UfoUI.luau:961) + extra 4 px header Edge bar (970) = a 8 px black seam under the title; cards 3 px (#141A08) (694); buttons/tiles = darker shade of their own fill, Round joins (556, 677) | Window UIStroke 3, header Edge 3; `U.cardTile` stroke 2 #111111; `U.tile`/`U.button` stroke 2 #111111 Miter (Robux already INK) | high - TAEVIS_45 |
+| 4 **DONE (kit lock; owners still clean UfoIndex/UfoShop/UfoTrain lines; UfoRun meter frame open)** | No white / coloured outlines on any menu piece | Leftover light/coloured strokes: Rebirth bar **white 3 px** + radius 10 (UfoRebirth.luau:69-72); Index active tab white (UfoIndex.luau:212); Shop active tab white (UfoShop.luau:46); UFOS equipped row **green 4 px** (UfoTrain.luau:410, 451); Daily "Ready!" card green border + last day gold border, Playtime last card gold (UfoHud.luau:465, 520); Wheel pointer white (UfoWheel.luau:78); meter gold PERFECT frame (UfoRun.luau:383) | All -> #111111, 2 px. Show "active/ready" with fill instead: active tab = full colour vs 55 % darker (already done), equipped row = green "EQUIPPED" chip only, ready card = green Claim button only. Rebirth bar radius 4 | high - code; TAE frames have none |
+| 5 **DONE (windows + HUD; UfoPlot pets panel 8/6 = pets agent)** | Inner padding ~10 px, card gaps 10-12 px, the same in every window | List inset 14 side / 16 top / 26 bottom (UfoUI.luau:989, 995-996), Shop list 14/76 (UfoShop.luau:42), Pets panel 8 (UfoPlot.luau:952), Pets rows gap 6 (954), shop tabs gap 8, Index grid 10, HUD left grid 10 x **14** (UfoHud.luau:77) | One token: `U.PAD = 10` for UIPadding (all 4 sides) of every list/panel, `U.GAP = 10` for every UIListLayout/UIGridLayout (incl. pets rows and the left grid CellPadding 10,10) | high - Visual Bible 6 |
+| 6 **DONE (kit U.TITLE)** | Mixed-case titles in one style: "Rebirth", "Daily", "Playtime", "Index: Normal", "Settings", "Weights", "Shop" (TAEUI_05-09) | Mixed: "REBIRTH" (UfoRebirth.luau:26), "SPIN THE WHEEL!" (UfoWheel.luau:34), "UFOS" (UfoTrain.luau:400), "SHOP" (UfoShop.luau:25), "SELL PETS"/"SELL" (UfoPlot.luau:1164,1238), "WELCOME BACK!" (810), "TUTORIAL COMPLETE!" vs "Daily"/"Playtime"/"Settings"/"Index" | Title Case everywhere: "Rebirth", "Spin", "UFOs", "Shop", "Sell Pets", "Sell", "Welcome Back!"; keep U.wide heavy | high - TAEUI frames |
+| 7 **DONE (kit U.WINHEAD wins)** | Header colour = window identity: Weights/UFO stall yellow #FCE80B, Rebirth purple, wheel = no window | UFOS header **purple** override (UfoTrain.luau:400, PURPLE 150,70,230) though `U.WINHEAD.UfoTier` = Yellow; Wheel header **green** 40,200,120 (UfoWheel.luau:34) vs WINHEAD purple; SellPets SAE green, SellOne SAE red (UfoPlot.luau:1164,1238); TutDone green vs WINHEAD cyan (UfoClient.luau:288) | Pass `nil` so WINHEAD decides: UfoTier Yellow, Rebirth Purple (drop RB.PURPLE), TutDone Cyan, SellPets/SellOne Red `U.HEADCOL.Red`; Wheel see row 8 | high - TAEUI_11/09 |
+| 8 **DONE** | Spin wheel = **no window**: floating wheel, small red X top-right, 3 buttons under it: blue "R$19 +3 Spins", green free-spin timer, rainbow "MEGA DEAL R$89 +9 Spins" (TAEUI_12) | 640 x **900** green window (UfoWheel.luau:34) = ~864 px tall at 1080p (80 % of the screen), spin button + 2 Robux buttons + "~ Real odds ~" list inside (UfoWheel.luau:134-160) | Body/head transparent (no window frame), wheel R 180 centred, X 44 px top-right of the wheel, one row of 3 buttons under it (Blue Spins3, green timer/"Spin!", Robux Spins9 with "MEGA DEAL" label above), odds as small % text on each slice (TAE shows % on slices) | high - TAEUI_12 |
+| 9 **DONE (Skip = SkipRebirth product, grey Soon until made)** | Rebirth: small window, title "Rebirth", Before -> After green boxes, orange bar "Power 84 / 1k", **two buttons side by side: green Rebirth + rainbow Skip R$129** (TAEUI_09) | 640x620 window, "Rebirths: N" line, zone-reach line, long reset note 24 px, white-stroked bar, single grey "NOT READY" / green "REBIRTH!" 320x84 `U.tile` (UfoRebirth.luau:52-88); no Skip | Width 560; order: Before/After boxes -> 1-line note "Rebirth resets your Cash and Thrust!" -> orange bar "Thrust 84 / 1K" -> row [green "Rebirth" 200x56 `U.button("Buy")`][rainbow "Skip R$x" 200x56] (Skip = product later, grey "Soon" until Id) | high - TAEUI_09 |
+| 10 **DONE** | HUD stays the same during throw/flight/run back; only zone bar + Luck added (Throw-an-Egg-UI 2, MBT 4:36-4:50) | Right column, top-bar buttons, main button and left grid hidden outside Lobby (UfoHud.luau:237, 693-697) | Keep `right`, `topRow`, `left` visible in every mode (taps that start a run-blocked action toast "Finish your flight first!"); hide only `main` | med - TAE frames; owner may like a clean run screen |
+| 11 **OPEN - UfoTrain not mine** | Right column = 3 picture icons Egg / Paw / Wheel ("Spin (1)") | 4th tile "UFO" under Wheel (UfoTrain.luau:396, order 3 -> 30) | Remove the UFO right tile; open UfoTier from a world stall ring (TAE Weights stall) - until the stall exists, move it to the left grid as an extra slot after CLAIM! | high - TAEUI_01 |
+| 12 **DONE (pack Wheel + Rebirth)** | Picture icons a kid recognises: red/white ball = Rebirth, colour wheel = Spin | Rebirth icon "Crown" (UfoHud.luau:94), Wheel icon "Dice" (UfoHud.luau:143) | Wheel: rainbow wheel icon (draw: 6 coloured slices, 2px #111111 rim); Rebirth: circular-arrow icon in red/white | med - TAEUI_01; icon assets needed |
+| 13 **PART (rainbow "Launch!"; pad-only show = UfoRun)** | Main action = rainbow stud "Throw" button only when standing in the sand zone (TAEUI_15) | Contextual button: green "LAUNCH UFO", gold "PLACE EGG", red "STOP TRAINING", red default fill SAE.Drop (UfoHud.luau:323; UfoRun.luau:906; UfoPlot.luau:79; UfoTrain.luau:342) | Launch = rainbow gradient (same as Robux kind) + studs, label "Launch!" (short), shown only on the launch pad; Place Egg = click your pen (TAE) | med - TAEUI_15 |
+| 14 **DONE client (keys -> CONTRACT for integration)** | Settings: Music/SFX sliders; Other: Show VFX, Show Others' Animals, Show Your Animals; **auto-sell by rarity** (red Off buttons) (TAEUI_03/04) | Music, Sound Effects, Screen Shake, Low Effects, Quick Boarding (UfoHud.luau:609-688) | Add rows "Show Others' Animals", "Show Your Animals", then a section "Auto Sell" with Common..Legendary rarity-coloured names + Off/On (server whitelist F.SETTINGS); rename "Low Effects" -> "Show VFX" (inverted) | high - TAEUI_03/04 |
+| 15 **DONE** | Stats lines: "Speed: 24" / "Power: 37 [+]" / "Money: $89.1k" / "Friend Boost +0%", Speed first | "Thrust: N (x1.5) (12K m)" / "Flight Speed: N" / "Cash: $N +$N/s" / "Cash Boost +0%" (UfoHud.luau:270-282, 716-723) | Order Flight Speed, Thrust, Cash, Boost (TAE order); drop the "(N m)" range tag from the HUD (confusing; show it on the run HUD); keep "+$N/s" | med - TAEUI_01 |
+| 16 **SKIP - new mechanic, owner OK first** | Slow Mode toggle under the left grid (green track, red knob) | none | Add "Slow Meter" pill toggle under the left grid (Settings key, slows the timing meter Period x1.5) - owner OK first (new mechanic) | med - TAEUI_01; gameplay change -> ask |
+| 17 **OPEN - UfoShop not mine** | Shop = one vertical scroll with section headers, no tab row (TAEUI_23-27) | Coloured tab row (5 tabs, 52 px) above the list (UfoShop.luau:42-52) | Remove the tab row (list Position 10,10), keep section headers; `U.openShop(tab)` just scrolls | med - TAEUI_23 |
+| 18 **PART (Rebirth bar 4; UfoTrain/UfoRun not mine)** | Corner radius ~2-4 px on all menu pieces | Mostly 4 (good) but UfoTier chips 6 (UfoTrain.luau:441, 488), Rebirth bar 10 (UfoRebirth.luau:69,72), zone bar 6k (UfoRun.luau:489) | All rectangles 4 px; pills (slider, steer hint) stay round | high - code |
+| 19 **DONE in my windows** | Text sizes inside windows: name ~title-1 step, stat line one size, buttons one size | Body text 18-52 design px with no steps: Shop 18/20/26/30/34/40/52, Rebirth 24/28/30/36/40/44, UFOS 22/26/30/32/34, Daily 22/26 | 4 sizes only (design px at the shared scale): title 40, card name 28, stat/effect 24, small 20; buttons 28 | med - code |
+| 20 **PART (white stroke gone via kit; widths = UfoIndex)** | Index footer + CLAIM ALL under window (copied OK) | Index tabs 150/138 px wide outside (UfoIndex.luau:209) - active tab wider AND white stroke (row 4) | Same width 140 for all tabs; active = full colour | med - TAEUI_07 |
+| 21 **SKIP (optional, needs row 13 pen click)** | Hotbar bottom-centre with red UNEQUIP + slots | none (eggs counted on tiles) | Optional; only if placing = click pen (row 13) | low |
+| 22 **SKIP (Phase 8)** | Rotating offer top-right (X2 SPEED / PRO PACK) | none | Phase 8 (UfoShop) | high (exists in TAE), low priority |
+
+## Verdict per window - "matches Throw an Egg"
+| Window / HUD piece | Matches? | Why not (rows) |
+|---|---|---|
+| Window kit (all) | **No** | 1, 2, 3, 5, 19 |
+| Daily | No (close) | 1, 4 |
+| Playtime (Gifts) | No (close) | 1, 4 |
+| Settings | No | 1, 14 |
+| Index | No (close) | 1, 4, 20 |
+| Shop | No | 1, 4, 17 |
+| Rebirth | **No** | 4, 6, 7, 9, 18 |
+| Spin Wheel | **No** | 6, 7, 8 |
+| UFOS (UfoTier = TAE Weights) | **No** | 4, 6, 7, 11, 18; vertical list vs TAE horizontal cards |
+| Pets / Growing Eggs panel | Yes (mostly) | gap 6 / pad 8 (5) |
+| Sell Pets / Sell / Welcome Back / Tutorial Complete | No | 6, 7 |
+| Left 2x2 grid | Yes (mostly) | 5 (14 px row gap), 12 |
+| Right column | No | 11, 12 |
+| Stats block | No (close) | 15, 16 |
+| Top bar (gear, calendar) | Yes | - |
+| Feed lines / offline banner | Yes | - |
+| Run HUD (meter, zone bar) | Yes (mostly) | 4 (gold tip), 10 |
+
+Settle with footage / capture: our installed windows at 1080p next to TAEUI_05/09 (row 1 and 2 numbers are code maths, UNVERIFIED on screen).
+
+
+2026-10-17 menus agent: rows marked in the rank column (commits 1940e1e, 86343bb + icons). Studio UNVERIFIED (files only).

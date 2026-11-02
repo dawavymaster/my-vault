@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/TextSource/properties/TextSource.UserId",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextSource.yaml",
+  "source_sha256": "3c129d93edaf605ea1128cdb7c01ab321f8c8f652854b6e3932e97c1ec860ef9",
+  "member_sha256": "91eb49ff114fd3d264a04d4d6a4454331672d9070c1c318a5998f531dcd7b61d",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextSource.UserId",
+      "summary": "UserId of the user represented by the `Class.TextSource`.\n",
+      "description": "UserId of the user represented by the `Class.TextSource`.\n\nSupport for non-user entities may be added in the future via passing in\nnegative numbers for this property.\n",
+      "code_samples": [],
+      "type": "int64",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

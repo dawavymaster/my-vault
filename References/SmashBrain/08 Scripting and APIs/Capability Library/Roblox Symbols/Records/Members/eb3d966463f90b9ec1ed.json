@@ -1,0 +1,58 @@
+{
+  "symbol_id": "classes/MarketplaceService/methods/MarketplaceService:PromptCancelSubscription",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MarketplaceService.yaml",
+  "source_sha256": "c90a421df354f891085850ea4e96c8d489b34276bf221578179efe0bb074b86f",
+  "member_sha256": "3525c6c8e06ce8ebd3d0032a1344d83858081b96f9f1c310f02a732effb6d8e2",
+  "source_ordinals": [
+    17
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "MarketplaceService:PromptCancelSubscription",
+      "summary": "Prompts a user to cancel a subscription for the given `subscriptionId`.\n",
+      "description": "Prompts a user to cancel a subscription for the given `subscriptionId`.\nOnce the user successfully cancels the subscription, the\n`Class.Players.UserSubscriptionStatusChanged` event fires.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "user",
+          "type": "Player",
+          "default": null,
+          "summary": "The `Class.Player` to prompt.\n"
+        },
+        {
+          "name": "subscriptionId",
+          "type": "string",
+          "default": null,
+          "summary": "The ID of the subscription to cancel.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "PromptExternalPurchase"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

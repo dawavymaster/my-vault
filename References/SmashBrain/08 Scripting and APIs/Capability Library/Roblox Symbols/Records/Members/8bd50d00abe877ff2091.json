@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ReflectionMetadataItem/properties/ReflectionMetadataItem.SliderScaling",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ReflectionMetadataItem.yaml",
+  "source_sha256": "1a361046f1c7c41f4c94d2efe01222a761fabec48c901c84bd048fefedcf2ebc",
+  "member_sha256": "d152275673c943ce7ab00213444835568e5dfedc87d2338c12e70ed3b94e0c87",
+  "source_ordinals": [
+    12
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ReflectionMetadataItem.SliderScaling",
+      "summary": "The scaling mode for this property's slider bar in the Properties window.\n",
+      "description": "Determines how the Properties-window slider maps tick positions to values\nbetween `Class.ReflectionMetadataItem.UIMinimum` and\n`Class.ReflectionMetadataItem.UIMaximum`. When set to \"Square\", the slider\nuses a quadratic mapping so that ticks near the minimum give finer\ncontrol; any other value, including the default empty string, uses a\nlinear mapping. The slider only takes effect when its range is configured\nthrough `Class.ReflectionMetadataItem.UIMinimum`,\n`Class.ReflectionMetadataItem.UIMaximum`, and\n`Class.ReflectionMetadataItem.UINumTicks`, which all default to 0.\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Reflection",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

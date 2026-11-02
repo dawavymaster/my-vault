@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/GroundController/properties/GroundController.BalanceMaxTorque",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GroundController.yaml",
+  "source_sha256": "826414fd66c305d6d0b98466d514f9ae14f5cfb887cb52780207ac643f82a27c",
+  "member_sha256": "8dfa69f3f8f683de0891b5e1f36ef71a45435c0c23dbf8193ef7bee0c2efc0f3",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "GroundController.BalanceMaxTorque",
+      "summary": "The maximum torque used to keep the `Class.ControllerManager.RootPart`\naligned upright.\n",
+      "description": "The maximum torque used to keep the `Class.ControllerManager.RootPart`\naligned upright. When misaligned, this amount of torque is applied to\nreach the `Class.GroundController.BalanceSpeed|BalanceSpeed` and realign\nthe root part. A higher torque means more force is required to cause the\nroot part to tilt. A lower torque means it's easer for the root part to\nget knocked over when running into things. This property is hidden and has\nno effect when `Class.ControllerBase.BalanceRigidityEnabled` is true.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Balance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "ControllerBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

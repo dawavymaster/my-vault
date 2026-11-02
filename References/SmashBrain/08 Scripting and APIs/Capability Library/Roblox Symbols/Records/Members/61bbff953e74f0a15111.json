@@ -1,0 +1,43 @@
+{
+  "symbol_id": "classes/ServiceProvider/events/ServiceProvider.ServiceAdded",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ServiceProvider.yaml",
+  "source_sha256": "9d69cf395ce1a1921d0983b3a856d084a5280d675fd8de146cfb0b72bf25e6b6",
+  "member_sha256": "853b67bab18cab8a91df1379c43e60c5e8dcb8ac82e55c75feea8b1ab5d0ed83",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "ServiceProvider.ServiceAdded",
+      "summary": "Fired when a service is created.\n",
+      "description": "Fires after a service is added to the DataModel. The `service` parameter\nis the `Class.Instance` of the newly added service. Because services are\ncreated lazily (the first time `Class.ServiceProvider:GetService()` is\ncalled for them), this event lets you react to a service becoming\navailable without polling for it.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "service",
+          "type": "Instance",
+          "default": null,
+          "summary": "The instance of the service that was added.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

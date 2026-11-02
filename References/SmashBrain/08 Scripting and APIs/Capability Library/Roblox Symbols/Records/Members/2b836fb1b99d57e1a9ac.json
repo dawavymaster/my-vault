@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ParticleEmitter/properties/ParticleEmitter.Speed",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ParticleEmitter.yaml",
+  "source_sha256": "d4c41ec398774118b8cf309ada64f4bf3b86525b03ec67edc577d205439ffefc",
+  "member_sha256": "3ba56d9151d637dbe360301a6bf625be731500437cee5f63375a24ad7c9223d5",
+  "source_ordinals": [
+    28
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ParticleEmitter.Speed",
+      "summary": "Determines a random range of velocities (minimum to maximum) at which new\nparticles will emit, measured in studs per second.\n",
+      "description": "The **Speed** property determines a random range of velocities (minimum to\nmaximum) at which new particles will emit, measured in studs per second.\nEach particle's velocity is chosen upon emission and it applies in the\n`Class.ParticleEmitter.EmissionDirection|EmissionDirection`. Negative\nvalues cause particles to travel in reverse.\n\nNote that changing `Class.ParticleEmitter.Speed|Speed` does not affect\nactive particles and they retain whatever speed they already have.\nHowever, `Class.ParticleEmitter.Acceleration|Acceleration`,\n`Class.ParticleEmitter.Drag|Drag`, and\n`Class.ParticleEmitter.VelocityInheritance|VelocityInheritance` can be\nused to affect the speed of active particles over their lifetime.\n",
+      "code_samples": [],
+      "type": "NumberRange",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Emission",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

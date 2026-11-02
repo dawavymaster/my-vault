@@ -1,0 +1,54 @@
+{
+  "symbol_id": "classes/AdService/methods/AdService:GetAdAvailabilityNowAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AdService.yaml",
+  "source_sha256": "eebcb9e2bbd330e58daadfe5e8288cec40b73d8c0520272541c9e740be44da81",
+  "member_sha256": "b44734fb263beffb182a94bcf4870095a7a061e13155645e4f74dfe9815661a2",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AdService:GetAdAvailabilityNowAsync",
+      "summary": "Checks if an ad with the specified format is available to be shown to the\n`Class.Players.LocalPlayer|LocalPlayer`.\n",
+      "description": "This method may only be called from a `Class.Script` with\n`Enum.RunContext.Client`.\n\nNote that you should call this method as close as possible to the moment\nyou plan to show the ad. For example, if you have a \"Watch video ad to get\na reward\" button in a shop menu, only call this method when the user opens\nthe shop menu. This approach improves performance by preventing ads from\nunnecessarily being held in memory, and it benefits CPM (cost-per-thousand\nimpressions) and earnings by optimizing the ad fill rate.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "adFormat",
+          "type": "AdFormat",
+          "default": null,
+          "summary": "The format of the requested ad. For example,\n`Enum.AdFormat.RewardedVideo`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "GetAdAvailabilityNowResult",
+          "summary": "A dictionary that looks like\n`{ AdAvailabilityResult: Enum.AdAvailabilityResult }`.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Monetization"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

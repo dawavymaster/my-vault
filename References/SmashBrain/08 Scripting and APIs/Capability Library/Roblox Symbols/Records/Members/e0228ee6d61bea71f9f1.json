@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/AudioCompressor/methods/AudioCompressor:GetInputPins",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioCompressor.yaml",
+  "source_sha256": "2d66d2af0428248a7b79e1880667769532ddc40d1a27153b7ec4fe8a4bbd1645",
+  "member_sha256": "59ef68c869814a86c98f7b3592857f47d5af897fe580ea85a758a1be0e4cf9f0",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AudioCompressor:GetInputPins",
+      "summary": "Gets the list of pins that `Class.Wire` can use in `Class.Wire.TargetName`\nto connect to this instance via its `Class.Wire.TargetInstance` property.\n",
+      "description": "Gets the list of pins that `Class.Wire` can use in `Class.Wire.TargetName`\nto connect to this instance via its `Class.Wire.TargetInstance` property.\n\nFor `Class.AudioCompressor`, these are:\n\n- `Input`\n- `Sidechain`\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "An array of strings representing valid pin names.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

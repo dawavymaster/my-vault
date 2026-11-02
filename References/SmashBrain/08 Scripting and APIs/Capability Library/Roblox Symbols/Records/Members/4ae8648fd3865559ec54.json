@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/AudioListener/properties/AudioListener.PositionType",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioListener.yaml",
+  "source_sha256": "32f3d8c20916c9f91c2487c3b677d95240282c59f7aeaa961c99fba0791ac538",
+  "member_sha256": "ae9a8650d96c1415ba20edc18704eb199d0143a5f5290478ab40b824d18f6abe",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AudioListener.PositionType",
+      "summary": "Determines how the `Class.AudioListener` determines its 3D location.\n",
+      "description": "The method by which the `Class.AudioListener` determines its 3D location\n(the point from which any nearby `Class.AudioEmitter|AudioEmitters` can be\nheard). Defaults to `Enum.ListenerPositionType.Parent`.\n",
+      "code_samples": [],
+      "type": "ListenerPositionType",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Listening",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

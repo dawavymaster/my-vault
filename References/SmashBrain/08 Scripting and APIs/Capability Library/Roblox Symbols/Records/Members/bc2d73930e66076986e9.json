@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/SpawnLocation/properties/SpawnLocation.Neutral",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SpawnLocation.yaml",
+  "source_sha256": "615e7c2d7b714235679e113c0216bb71fbfd24c03a0595e4b4a17d5a31c9748d",
+  "member_sha256": "37f1f7946332183c2ea026de04232095e1e20b625dc8ae6547a9729b079dc1d8",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "SpawnLocation.Neutral",
+      "summary": "Whether or not a `Class.SpawnLocation` is affiliated with a specific team.\nThis means that any `Class.Player`, of any `Class.Team`, can spawn on it\nif this property is set to true.\n",
+      "description": "Whether or not a spawn is affiliated with a specific team. This means that\nany `Class.Player`, of any `Class.Team`, can spawn on it if this property\nis set to true.\n\nIf Neutral is set to false, only players whose `Class.Player.TeamColor` is\nequal to `Class.SpawnLocation.TeamColor` can use the\n`Class.SpawnLocation`.\n\nIf `Class.SpawnLocation.AllowTeamChangeOnTouch` is true\n`Class.Player.Neutral` will be set to this property upon contact with the\nspawn.\n",
+      "code_samples": [
+        "SpawnLocation-Checkpoints"
+      ],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Teams",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic",
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Part"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

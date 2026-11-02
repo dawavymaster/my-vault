@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ChorusSoundEffect/properties/ChorusSoundEffect.Mix",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ChorusSoundEffect.yaml",
+  "source_sha256": "cecb918302a6633dcab463bd01bb9c12155efadc24ea32309c27d42c08d715e4",
+  "member_sha256": "e4f4ee7426597f52be17c1ef26f993459d18f3eb2851bba2f359de0e85206da8",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ChorusSoundEffect.Mix",
+      "summary": "Percentage of the original sound that will be applied to the filter.\n",
+      "description": "Range: 0 to 1 (default 0.5) Percentage of the original sound that will be\napplied to the filter. Raising this value will make the effect sound\nlouder and be more apparent.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "LegacySound"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "SoundEffect"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

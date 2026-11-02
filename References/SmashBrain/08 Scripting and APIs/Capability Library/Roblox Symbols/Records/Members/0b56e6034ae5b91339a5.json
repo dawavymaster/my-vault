@@ -1,0 +1,62 @@
+{
+  "symbol_id": "classes/TextChatService/methods/TextChatService:CanUsersDirectChatAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextChatService.yaml",
+  "source_sha256": "303df4257784e0036ff24b2676c8f9e6e34e9084a995182c6daaa95212d50120",
+  "member_sha256": "165c55b95fa1a193b025ca0aaf81f5193637707f7c3f45b0b5f295f627121ed0",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "TextChatService:CanUsersDirectChatAsync",
+      "summary": "Determines whether a user has permission to chat directly with other users\nin experiences based on factors such as their parental control settings.\n",
+      "description": "Determines whether a user has permission to chat directly with other users\nin experiences based on their parental control settings, such as a whisper\nchannel between two users. To be used when:\n\n- The line of communication is user-initiated (not developer- or\n  gameplay-initiated).\n- Access to the communication is closed and limited.\n\nYou may use this method to gate certain features in your experience\ndepending on the result.\n\nWhen creating a `Class.TextChannel` for a direct chat, use\n`Class.TextChannel:SetDirectChatRequester` to set the `requesterUserId` so\nthat the channel can determine whether to deliver messages between users.\nWhen `Class.TextChannel.DirectChatRequester` is non-`nil`,\n`Class.TextChannel|TextChannels` internally use this result to determine\nwhether to deliver messages between users.\n\nNote that this method is only available for use in a `Class.Script` with\n`Class.Script.RunContext|RunContext` of `Enum.RunContext.Server` or\n`Enum.RunContext.Legacy`.\n",
+      "code_samples": [
+        "TextChatService-User-Chat"
+      ],
+      "parameters": [
+        {
+          "name": "requesterUserId",
+          "type": "User",
+          "default": null,
+          "summary": "The user who would have initiated the direct chat request. If the user\nis not in the current server, this method will error.\n"
+        },
+        {
+          "name": "userIds",
+          "type": "Array",
+          "default": null,
+          "summary": "A list of users who the `requesterUserId` would like to chat with\ndirectly. Users not in the current server are ignored.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "A list of users who could participate in the direct chat request. If\nnone of the users can direct chat with the `requesterUserId`, the\nresult is an empty array.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

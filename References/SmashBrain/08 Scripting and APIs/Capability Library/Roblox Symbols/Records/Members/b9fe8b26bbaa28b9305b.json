@@ -1,0 +1,37 @@
+{
+  "symbol_id": "classes/TextBox/events/TextBox.Focused",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextBox.yaml",
+  "source_sha256": "e6397a7a79a5c19b410e14132381523c7414d30522977899c982816ad457e842",
+  "member_sha256": "94d57a6b72d2785f3ed92166d77b0177d9348a16985f7fa8073919f9b6003755",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "TextBox.Focused",
+      "summary": "Fires when the `TextBox` gains focus.\n",
+      "description": "This event fires when the `TextBox` gains focus, typically when a player\nclicks/taps on the `TextBox` to begin text entry. Also fires if `TextBox`\nfocus is forced through `Class.TextBox:CaptureFocus()|CaptureFocus()`.\n\nThis event can be used alongside `Class.TextBox.FocusLost|FocusLost` to\ntrack when a `TextBox` both gains and loses focus.\n",
+      "code_samples": [
+        "TextBox-Focus"
+      ],
+      "parameters": [],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

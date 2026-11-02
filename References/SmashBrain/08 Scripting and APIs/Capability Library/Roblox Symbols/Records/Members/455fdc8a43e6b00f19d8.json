@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/UIGradient/properties/UIGradient.Offset",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UIGradient.yaml",
+  "source_sha256": "2565dcc0332e28e383d4ed988ecb8dc394d519478c134e9f88252347266d9d31",
+  "member_sha256": "7c2b405445d04ad0955a008efe2ed2586920aa40a2750d6649b3935a8ae409de",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UIGradient.Offset",
+      "summary": "Determines the scalar translation of the gradient from the center of the\nparent `Class.GuiObject`.\n",
+      "description": "This property determines the scalar translation of the gradient from the\ncenter of the parent `Class.GuiObject`. It is a scalar translation,\nmeaning that the actual pixel offset is determined by the\n`Class.GuiBase2d.AbsoluteSize|AbsoluteSize` of the parent\n`Class.GuiObject`. For example, a value of `(1, 0)` shifts the gradient\nhorizontally to the right by a distance equal to the parent object's size.\nDepending on the `Class.UIGradient.Rotation|Rotation`, this may cause the\ngradient to be partially visible or not visible at all.\n\nAlso see `Class.UIGradient.Rotation|Rotation` which also affects the\ngeometry of the applied gradient.\n",
+      "code_samples": [],
+      "type": "Vector2",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "UIComponent"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

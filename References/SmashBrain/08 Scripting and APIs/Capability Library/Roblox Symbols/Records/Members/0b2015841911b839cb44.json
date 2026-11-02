@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/TextButton/properties/TextButton.TextStrokeTransparency",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextButton.yaml",
+  "source_sha256": "78a835bd47cfc8726c7152d603bec802a1ad1621b295647917c3a221a1088328",
+  "member_sha256": "8c48719b19668dd09ab939cefe4d35540d188cb21eb57a78861ec92272d2df9a",
+  "source_ordinals": [
+    19
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextButton.TextStrokeTransparency",
+      "summary": "Determines the transparency of the text stroke (outline).\n",
+      "description": "This property sets the transparency of the stroke, or outline, of rendered\ntext. Along with `Class.TextButton.TextStrokeColor3|TextStrokeColor3`, it\ndetermines the final visual appearance of the text stroke.\n\nNote that text stroke is multiple renderings of the same transparency, so\nthis property is essentially multiplicative on itself four times over.\nTherefore, it's recommended to set\n`Class.TextButton.TextStrokeTransparency|TextStrokeTransparency` to a\nvalue in the range of `0.75` to `1` for more a more subtle effect.\n\nAs a powerful alternative which supports color gradients, see\n`Class.UIStroke`.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Text",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiButton"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

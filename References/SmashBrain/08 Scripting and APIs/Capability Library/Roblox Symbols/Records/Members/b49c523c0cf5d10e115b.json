@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/Color3Value/events/Color3Value.Changed",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Color3Value.yaml",
+  "source_sha256": "81b3af37200d682b968d5138982f56fd3891484117bc9e58de51d3d9588548d3",
+  "member_sha256": "f8ff25eb88e999b052c7996c5ff5a511b1167002f8072edbc20b9c3a7d5b5d63",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Color3Value.Changed",
+      "summary": "Fired whenever the `Class.Color3Value.Value` is changed.\n",
+      "description": "Fired whenever the `Class.Color3Value.Value` of the `Class.Color3Value` is\nchanged. It will run with the new value being stored in the argument\nobject, instead of a string representing the property being changed.\n\nThis event, like other changed events, can be used to track when an\nColor3Value changes and to track the different values that it may change\nto.\n\nFor instance, this may be useful in games that rely on Color3Values to\ntrack values such as colors for games using customizable outfits or items.\n\nEquivalent changed events exist for similar objects, such as\n`Class.NumberValue` and `Class.StringValue`, depending on what object type\nbest suits the need.\n",
+      "code_samples": [
+        "how-to-use-color3value-changed"
+      ],
+      "parameters": [
+        {
+          "name": "value",
+          "type": "Color3",
+          "default": null,
+          "summary": "The new value after the change.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "ValueBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

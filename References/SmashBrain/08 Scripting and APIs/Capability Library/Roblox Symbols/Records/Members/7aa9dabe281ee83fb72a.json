@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/Smoke/properties/Smoke.Opacity",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Smoke.yaml",
+  "source_sha256": "21816e30108a250581646e7a9740929d957cb9f68ff63e8473a6bfcc7e5d9cc1",
+  "member_sha256": "28a54dbcbd18621bfc2aa70f4b898ecf2b23d913ce72f3246090119f77cab9b8",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Smoke.Opacity",
+      "summary": "Determines how opaque smoke particles render.\n",
+      "description": "Opacity determines the opaqueness of the smoke particles. It must be in\nthe range [0, 1]. This property works **inversely** in comparison to a\npart's `Class.BasePart.Transparency` or ParticleEmitter's\n`Class.ParticleEmitter.Transparency`: a value of 0 is completely\ninvisible, 1 is completely visible.\n\nThe texture that Roblox uses for `Class.Smoke` particles is partially\ntransparent, so setting this property to 1 still yields transparency in\nrendered smoke.\n",
+      "code_samples": [
+        "Add-Smoke-to-Fire"
+      ],
+      "type": "float",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": false
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/KeyframeSequence/methods/KeyframeSequence:AddKeyframe",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/KeyframeSequence.yaml",
+  "source_sha256": "56dc6ecf47087e71229941f6e3407edf1a613bfc778a233108c913ade0a3f046",
+  "member_sha256": "04c82917275aaf4a675a8ca15ce4420ef513047d20409d1695b6f464535dedda",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "KeyframeSequence:AddKeyframe",
+      "summary": "Adds a `Class.Keyframe` to the `Class.KeyframeSequence` by parenting it to\nthe `Class.KeyframeSequence`.\n",
+      "description": "This method adds a `Class.Keyframe` to the `Class.KeyframeSequence` by\nparenting it to the `Class.KeyframeSequence`. It is functionally identical\nto setting the keyframe's `Class.Instance.Parent` to the\n`Class.KeyframeSequence`.\n\nNote that this method will not error when called with an instance other\nthan a `Class.Keyframe` as the `keyframe` parameter and will parent it\nsuccessfully.\n",
+      "code_samples": [
+        "KeyframeSequence-Instantiation"
+      ],
+      "parameters": [
+        {
+          "name": "keyframe",
+          "type": "Instance",
+          "default": null,
+          "summary": "The `Class.Keyframe` to be added.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Animation"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "AnimationClip"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

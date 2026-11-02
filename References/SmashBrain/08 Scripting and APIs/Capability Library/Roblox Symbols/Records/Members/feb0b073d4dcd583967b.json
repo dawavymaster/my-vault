@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/DataModel/properties/DataModel.Genre",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DataModel.yaml",
+  "source_sha256": "6ccd3a610059f42a9384fddbb5fb2daa45fc687c813f83d168b5e0343d5503a5",
+  "member_sha256": "fe270eb827455847a9007410f2e88ca8a60129550cabbab41a197952fe1531ac",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "DataModel.Genre",
+      "summary": "Not functional. Historically described the `Enum.Genre` of the place as\nset on the Roblox website.\n",
+      "description": "This property is broken and should not be used.\n\nThis property historically described the `Enum.Genre` of the place as set\non the Roblox website.\n\nThis property, along with `Class.DataModel.GearGenreSetting`, no longer\nfunctions correctly due to genres existing on the Roblox website that are\nnot reflected in the `Enum.Genre` enum. As a result, attempting to read\nthis property may throw an error.\n",
+      "code_samples": [],
+      "type": "Genre",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "This property is deprecated and is no longer functional. It should not be\nused.\n",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "ServiceProvider"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

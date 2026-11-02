@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/GuiButton/properties/GuiButton.AutoButtonColor",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GuiButton.yaml",
+  "source_sha256": "1fae0c2cfe6022e3ee9481123ba03bc34f7136667f3b2a1890df7430deef89f7",
+  "member_sha256": "21d13c29c9a4396cd1d6c6d53cbac8c69707cc7b1b00f6ca015fd7348ffcb2dc",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "GuiButton.AutoButtonColor",
+      "summary": "Determines whether the button automatically changes color when the mouse\nhovers over or clicks on it.\n",
+      "description": "This property determines whether the button automatically changes color\nwhen the user's `Class.Mouse` hovers over or clicks on it. If `true`, the\nbutton will automatically change color when the mouse hovers over or\nclicks on it. If `false`, the button will not change.\n\nIf you would like to customize how a button changes when the user's mouse\nhovers over or clicks on it, consider using an `Class.ImageButton` and\nchanging the element's `Class.ImageButton.HoverImage|HoverImage` and\n`Class.ImageButton.PressedImage|PressedImage`.\n\nPlease note that this property will not have an effect on an\n`Class.ImageButton` if its `Class.ImageButton.Image|Image` property is set\nto an image. Additionally, this property will not affect an\n`Class.ImageButton` on mouse hover when its\n`Class.ImageButton.HoverImage|HoverImage` is not `nil`, nor on mouse click\nif its `Class.ImageButton.PressedImage|PressedImage` is not `nil`.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

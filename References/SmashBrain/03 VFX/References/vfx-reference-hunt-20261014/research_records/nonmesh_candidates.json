@@ -1,0 +1,284 @@
+{
+  "scope": "Twelve new prioritized creator references; notes only, no game edits. Parent maintains separate download and visual-review evidence.",
+  "research_started_utc": "2026-10-15 02:38:39",
+  "candidates": [
+    {
+      "id": "marina_smoke",
+      "title": "Born from Ash / Stylized Smoke Texture",
+      "creator": "Marina VFX",
+      "url": "https://realtimevfx.com/t/stylized-smoke-texture-substance-designer-breakdown/30038",
+      "youtube_id": "UrQTx-1JzXI",
+      "engine": "Substance Designer texture; Unity demonstration",
+      "focus_tags": [
+        "smoke",
+        "non-mesh authoring",
+        "texture variants"
+      ],
+      "evidence_level": "Creator article read; eight GIF frames sampled; YouTube metadata/thumbnail reviewed, not full playback.",
+      "visual_observation": "Four grayscale puffs develop broken bright ridges and dark internal pockets. Their silhouettes differ, which is useful for avoiding a field of identical cotton balls.",
+      "creator_stated_technique": "The creator builds four smoke variants with noise, warp, blur, silhouette shaping, and a separately controlled highlight pass. The article describes a 2x2 arrangement; these are variants, not evidence of a chronological four-frame animation.",
+      "original_transfer_proposal": "Author a small family of original puffs, then compare distinct body and edge layers. Preserve broad readable masses before adding wisps; assess against both bright and dark map backgrounds.",
+      "limitations": "Do not label this a fluid simulation or runtime volume. Substance nodes and Unity material setup are not Roblox API instructions. The sampled GIF shows texture construction, not an in-game performance test.",
+      "suggested_review_window": null,
+      "related_urls": [
+        "https://www.youtube.com/watch?v=UrQTx-1JzXI"
+      ],
+      "new_vs_prepass_library": true
+    },
+    {
+      "id": "simon_ribbons",
+      "title": "One Circle Texture / Fire Ribbons",
+      "creator": "Simon Trümpler / UnrealSimon",
+      "url": "https://simont.artstation.com/projects/2xyxzK",
+      "youtube_id": "jWxdEhz9Zmo",
+      "engine": "Unreal Engine",
+      "focus_tags": [
+        "ribbons",
+        "negative space",
+        "flipbook",
+        "non-mesh source design"
+      ],
+      "evidence_level": "Creator ArtStation page and RTVFX explanation read; twelve GIF frames sampled; tutorial metadata reviewed.",
+      "visual_observation": "Three colored fire tongues sweep around small light sources. Large clean heads narrow into torn tails, with gaps that preserve the arc instead of making solid glowing noodles.",
+      "creator_stated_technique": "The creator cuts away parts of a source particle composition using circular shapes, captures the result into a flipbook, then displays it on planes or ribbon particles. The described capture is an Unreal runtime workflow.",
+      "original_transfer_proposal": "Recreate the shape-design lesson offline: subtract moving round masks from a broad flame silhouette and export an original atlas. Compare a short textured trail with several authored planes for camera-angle readability.",
+      "limitations": "Roblox runtime render-to-texture equivalence is not established. The proposed offline atlas is an adaptation, not a claim that the original Blueprint or ribbon material transfers directly.",
+      "suggested_review_window": null,
+      "related_urls": [
+        "https://realtimevfx.com/t/simon-trumpler-sketch-20-wip/7654",
+        "https://www.youtube.com/watch?v=jWxdEhz9Zmo"
+      ],
+      "new_vs_prepass_library": true
+    },
+    {
+      "id": "geri_red_slash",
+      "title": "Electric Red Slash + Venom Slash breakdown",
+      "creator": "Geri",
+      "url": "https://realtimevfx.com/t/electric-red-slash/18973",
+      "youtube_id": null,
+      "engine": "Unity / All In 1 Vfx Toolkit",
+      "focus_tags": [
+        "red slash",
+        "hybrid",
+        "dissolve"
+      ],
+      "evidence_level": "Creator red-variant and base-effect posts read; eight red GIF frames sampled.",
+      "visual_observation": "A white-hot red crescent resolves into sparse red crackles. The brief strong blade silhouette remains understandable without filling the entire screen.",
+      "creator_stated_technique": "The linked base effect uses a static ring mesh, an alpha mask, multiplied textures with scrolling noise, a color ramp, glow, and randomized splash atlas elements with dissolve.",
+      "original_transfer_proposal": "Treat the arc as the primary silhouette and delay small residual crackles until it clears. Compare a compact authored arc mesh against a native beam-based approximation rather than assuming one method must win.",
+      "limitations": "This is explicitly hybrid, not a mesh-free effect. The Unity shader and toolkit features are not native Roblox capabilities. Sparse sampling cannot establish exact peak timing.",
+      "suggested_review_window": null,
+      "related_urls": [
+        "https://realtimevfx.com/t/venom-slash-breakdown-of-the-effect-included/18903"
+      ],
+      "new_vs_prepass_library": true
+    },
+    {
+      "id": "atif_explosion",
+      "title": "Stylized Frag Launcher Explosion",
+      "creator": "Atif",
+      "url": "https://realtimevfx.com/t/stylized-frag-launcher-explosion-overwatch-inspiration-breakdown-posted/1894",
+      "youtube_id": null,
+      "engine": "Creator particle editor / custom shader workflow",
+      "focus_tags": [
+        "shockwave",
+        "explosion",
+        "layer timing"
+      ],
+      "evidence_level": "Creator thread and breakdown post 21 read; eight original GIF frames sampled.",
+      "visual_observation": "A bright compact center opens into an uneven expanding ring; sparks and a darker smoke remainder survive after the brightest body. The later frames show far less screen coverage.",
+      "creator_stated_technique": "The breakdown groups eighteen layers into shockwave, smoke, flash, burst ring, burst core, and sparks. It distinguishes a shader-masked ring from a flipbook and emphasizes small start-time offsets.",
+      "original_transfer_proposal": "Build a timing chart with one silhouette layer per stage before adding detail. Compare staggered bright core, perimeter, and smoke decay against all layers fading together.",
+      "limitations": "The reviewed GIF is the original example, while later posts revise speed and timing. Its 1.53-second capture is not a universal recommended ability duration. Custom pixel-shader masking needs a different implementation in Roblox.",
+      "suggested_review_window": null,
+      "related_urls": [
+        "https://realtimevfx.com/t/stylized-frag-launcher-explosion-overwatch-inspiration-breakdown-posted/1894/21",
+        "https://vimeo.com/207095575"
+      ],
+      "new_vs_prepass_library": true
+    },
+    {
+      "id": "sirhaian_portal",
+      "title": "Sketch #2 — Portal WIP 03",
+      "creator": "Kevin Leroy / Sirhaian",
+      "url": "https://realtimevfx.com/t/kevin-leroy-sketch-2-wip-portal/1249",
+      "youtube_id": "KZKT9zOU8Bc",
+      "engine": "Unity / Shader Forge",
+      "focus_tags": [
+        "portal",
+        "hybrid",
+        "layered depth"
+      ],
+      "evidence_level": "Creator construction replies read; YouTube metadata and thumbnail reviewed; motion not reviewed by this lane.",
+      "visual_observation": "The thumbnail presents a blue rim around a dark recessed center, with secondary shards outside the dominant oval.",
+      "creator_stated_technique": "Creator replies describe shaped meshes, panning caustic textures, a cylinder tunnel, and separate camera/layer rendering. This is a staged illusion of depth.",
+      "original_transfer_proposal": "Borrow the separation of bright boundary, dark aperture, and distant interior. Test the aperture from the actual combat camera before increasing decorative particles.",
+      "limitations": "Several old Gfycat embeds may be dead; the creator YouTube upload remains available. Unity multi-camera compositing and shader effects are not promised in Roblox.",
+      "suggested_review_window": "00:00–00:24 showcase pending full review",
+      "related_urls": [
+        "https://www.youtube.com/watch?v=KZKT9zOU8Bc"
+      ],
+      "new_vs_prepass_library": true
+    },
+    {
+      "id": "twist_lightning",
+      "title": "How to Make a Lightning Strike Effect | Roblox Studio",
+      "creator": "Twist VFX",
+      "url": "https://www.youtube.com/watch?v=GlDhWYsR05s",
+      "youtube_id": "GlDhWYsR05s",
+      "engine": "Roblox Studio",
+      "focus_tags": [
+        "lightning",
+        "native-engine tutorial",
+        "particles"
+      ],
+      "evidence_level": "Creator metadata, chapter list, and thumbnail reviewed; tutorial not watched end to end.",
+      "visual_observation": "The thumbnail combines a narrow bright vertical strike with angular secondary branches and a quieter ground impact.",
+      "creator_stated_technique": "Creator chapters identify Particles at 00:11 and Scripting at 27:51, with Outro at 45:07.",
+      "original_transfer_proposal": "Prioritize the particle construction and trigger sequencing for an engine-specific follow-up, then compare bolt legibility with and without the ground dust.",
+      "limitations": "Title and chapters do not prove every implementation detail or performance claim. Reproduction requires reviewing the actual relevant steps.",
+      "suggested_review_window": "00:11–27:51 particles; 27:51–45:07 scripting",
+      "related_urls": [],
+      "new_vs_prepass_library": true
+    },
+    {
+      "id": "beanman_beam",
+      "title": "Lightning beam game VFX showcase and mini breakdown",
+      "creator": "the beanman",
+      "url": "https://www.youtube.com/watch?v=yLebnMhq0Mk",
+      "youtube_id": "yLebnMhq0Mk",
+      "engine": "Engine not established by metadata",
+      "focus_tags": [
+        "beam",
+        "rings",
+        "breakdown"
+      ],
+      "evidence_level": "Creator metadata, chapters, and thumbnail reviewed; parent separately sampled the downloaded video.",
+      "visual_observation": "Thumbnail shows a thin electric column connecting clearly separated circular forms above and below it.",
+      "creator_stated_technique": "Creator marks 00:00 Showcase and 00:19 Breakdown; description credits inspiration to Eric Wang.",
+      "original_transfer_proposal": "Use the breakdown to separate the anchoring end shapes from the connecting beam. Preserve negative space between them so the beam direction reads immediately.",
+      "limitations": "Do not infer a particular engine or implementation from a visually familiar interface. Exact layer counts remain unverified by this lane.",
+      "suggested_review_window": "00:19–00:34 mini breakdown",
+      "related_urls": [],
+      "new_vs_prepass_library": true
+    },
+    {
+      "id": "divergent_portal",
+      "title": "Dimension Portal | Roblox VFX",
+      "creator": "Divergent Vfx",
+      "url": "https://www.youtube.com/watch?v=wzcGEQYEERM",
+      "youtube_id": "wzcGEQYEERM",
+      "engine": "Roblox Studio per creator",
+      "focus_tags": [
+        "purple",
+        "portal",
+        "smoke silhouette"
+      ],
+      "evidence_level": "Creator metadata and thumbnail reviewed; full motion review pending.",
+      "visual_observation": "A tight violet ring sits within much larger dark violet wisps. The bright opening is readable because the outer mass is comparatively subdued.",
+      "creator_stated_technique": "Creator description identifies a portal effect made in Roblox; no implementation breakdown is supplied.",
+      "original_transfer_proposal": "Study bright aperture versus dark outer silhouette. Prototype separate onset and decay timings so a portal can open decisively and then settle.",
+      "limitations": "Whether the wisps are sprites, meshes, or a hybrid cannot be established from the thumbnail.",
+      "suggested_review_window": "00:00–00:08 showcase",
+      "related_urls": [],
+      "new_vs_prepass_library": true
+    },
+    {
+      "id": "milkcup_beams",
+      "title": "Beams VFX | Showcase",
+      "creator": "MilkCup-VFX",
+      "url": "https://www.youtube.com/watch?v=3mBxqOO8C3c",
+      "youtube_id": "3mBxqOO8C3c",
+      "engine": "Roblox Studio per creator title",
+      "focus_tags": [
+        "beam",
+        "color variants",
+        "black-red"
+      ],
+      "evidence_level": "Creator metadata and thumbnail reviewed; parent separately sampled the downloaded video.",
+      "visual_observation": "The thumbnail juxtaposes cyan, red, and dark-red beams. Similar vertical layouts make their different edge treatment and endpoint masses easy to compare.",
+      "creator_stated_technique": "The upload identifies itself as a Roblox beam showcase; the description does not provide a technical breakdown.",
+      "original_transfer_proposal": "Make a controlled material-language comparison: hold duration and reach constant while changing only core width, edge breakup, and endpoint accents.",
+      "limitations": "Do not convert the word beams in the title into proof that only Beam instances were used.",
+      "suggested_review_window": "00:00–00:25 showcase",
+      "related_urls": [],
+      "new_vs_prepass_library": true
+    },
+    {
+      "id": "purple_thunder",
+      "title": "Purple Thunder — Roblox VFX",
+      "creator": "rt_ie",
+      "url": "https://www.youtube.com/watch?v=fQ5Ggfj2WGU",
+      "youtube_id": "fQ5Ggfj2WGU",
+      "engine": "Roblox Studio per title",
+      "focus_tags": [
+        "purple",
+        "lightning",
+        "ground burst"
+      ],
+      "evidence_level": "Creator metadata and thumbnail reviewed; parent separately sampled the downloaded video.",
+      "visual_observation": "The thumbnail couples a pink-violet descending strike to a broad purple ground burst with scattered bright fragments.",
+      "creator_stated_technique": "Creator presents a showcase and offers a future tutorial; no tutorial procedure is claimed here.",
+      "original_transfer_proposal": "Study the ratio of narrow incoming force to broad impact area. Keep the strike path readable even when the ground event is large.",
+      "limitations": "Camera shake, postprocessing, and individual emitters require the actual footage and cannot be inferred confidently from one image.",
+      "suggested_review_window": "00:00–00:47 showcase",
+      "related_urls": [],
+      "new_vs_prepass_library": true
+    },
+    {
+      "id": "danut_slashes",
+      "title": "[Roblox Studio] Red Slashes",
+      "creator": "DanutJMK",
+      "url": "https://www.youtube.com/watch?v=tfc93R2sGgw",
+      "youtube_id": "tfc93R2sGgw",
+      "engine": "Roblox Studio per title",
+      "focus_tags": [
+        "red",
+        "slash",
+        "impact star"
+      ],
+      "evidence_level": "Creator metadata and thumbnail reviewed; parent separately sampled the downloaded video.",
+      "visual_observation": "Thin sweeping red lines wrap around a more concentrated white-red impact star; the silhouette is predominantly directional rather than a circular fog.",
+      "creator_stated_technique": "Creator describes this as learning more about slashes; no technique breakdown is stated.",
+      "original_transfer_proposal": "Contrast the cut path with the contact point: make one elongated and the other compact, then evaluate the frame where both overlap.",
+      "limitations": "Texture, mesh, and beam composition remain unverified by this lane.",
+      "suggested_review_window": "00:00–00:23 showcase",
+      "related_urls": [],
+      "new_vs_prepass_library": true
+    },
+    {
+      "id": "xander_blood",
+      "title": "Gyutaro Blood Slashes — VFX Showcase",
+      "creator": "xandervfx",
+      "url": "https://www.youtube.com/watch?v=O4HsffGHArw",
+      "youtube_id": "O4HsffGHArw",
+      "engine": "Roblox-context creator showcase",
+      "focus_tags": [
+        "black-red",
+        "slash",
+        "orbital arcs"
+      ],
+      "evidence_level": "Creator metadata and thumbnail reviewed; parent separately sampled the downloaded video.",
+      "visual_observation": "Red crescent strips surround a dark center, with several long protrusions extending beyond the central circular mass.",
+      "creator_stated_technique": "Creator supplies a showcase title and portfolio links, without implementation steps.",
+      "original_transfer_proposal": "Use as a black-red value study: maintain a dark body and a narrow saturated rim. Limit simultaneous arcs until the intended attack direction remains clear.",
+      "limitations": "This is a visual candidate, not proof of native non-mesh construction. No gore technique is needed to study the graphic shape.",
+      "suggested_review_window": "00:00–00:10 showcase",
+      "related_urls": [],
+      "new_vs_prepass_library": true
+    }
+  ],
+  "artist_media_manifest": "C:\\Users\\hayks\\OneDrive\\Documents\\ChatGPT\\Roblox Studio\\outputs\\vfx_reference_hunt_20261014\\artist_media\\source_manifest.json",
+  "reserve_candidates": [
+    {
+      "url": "https://www.youtube.com/watch?v=dPJQuD93-Ks",
+      "creator": "Gabriel Aguiar Prod.",
+      "reason": "Strong hard-edge smoke morphology study, but explicitly a mesh/shader hybrid in Unity, not native non-mesh Roblox. Eight GIF samples reviewed. Creator chapters: 04:27 Smoke 3D Model; 07:00 animated erosion; 08:00 VFX Graph."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=rQyGII_pt30",
+      "creator": "Bread",
+      "reason": "Purple X impact thumbnail is compelling; creator names Roblox Studio and After Effects, so engine-native appearance must be separated from editing."
+    }
+  ]
+}

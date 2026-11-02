@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/GuiObject/properties/GuiObject.SelectionOrder",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GuiObject.yaml",
+  "source_sha256": "bb493687dabcb35792764c2fc47b825ef0920c9bcf45717fb6e25ff2028d4075",
+  "member_sha256": "190e50e80606b9f9fd22fa91d2842120db42727fca7ca5ff2bb9852367aba6ac",
+  "source_ordinals": [
+    24
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "GuiObject.SelectionOrder",
+      "summary": "The order of `Class.GuiObject|GuiObjects` selected by the gamepad UI\nselection.\n",
+      "description": "GuiObjects with a lower SelectionOrder are selected earlier than\nGuiObjects with a higher SelectionOrder when starting the gamepad\nselection or calling `Class.GuiService:Select()` on an ancestor. This\nproperty does not affect directional navigation. Default value is 0.\n",
+      "code_samples": [],
+      "type": "int",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Selection",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiBase2d"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

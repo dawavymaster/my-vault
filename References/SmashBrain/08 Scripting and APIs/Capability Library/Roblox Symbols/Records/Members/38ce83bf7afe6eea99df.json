@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/AudioEqualizer/properties/AudioEqualizer.MidRange",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioEqualizer.yaml",
+  "source_sha256": "5a90ffe9445c7e3f39cc27516048ecf7316d591f7771e0164a77a6bd45728c0c",
+  "member_sha256": "8c8f2258d4b3c87cbc014a5b39a16b70b71823aa3f992c4b270e3dea0a513589",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AudioEqualizer.MidRange",
+      "summary": "The frequency range of the band influenced by\n`Class.AudioEqualizer.MidGain|MidGain`.\n",
+      "description": "The frequency range in hertz of the band influenced by\n`Class.AudioEqualizer.MidGain|MidGain`. The lower value of the range\ndetermines the crossover frequency between the low and mid bands. The\nhigher value of the range determines the crossover frequency between the\nmid and high bands. Both crossover frequencies range from 200 to 20,000.\n",
+      "code_samples": [],
+      "type": "NumberRange",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

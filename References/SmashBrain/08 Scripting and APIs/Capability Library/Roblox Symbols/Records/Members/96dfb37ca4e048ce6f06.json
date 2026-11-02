@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/TeleportService/methods/TeleportService:GetLocalPlayerTeleportData",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TeleportService.yaml",
+  "source_sha256": "fdacac99effcc96d2b524aa9a7773827b4bdc64caa3255dcfd380d004f44eb97",
+  "member_sha256": "edbfe0fee90938bf6b5b19b0472ba0147c2a59a034acb7c0932d89bc84588dd4",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "TeleportService:GetLocalPlayerTeleportData",
+      "summary": "Returns the _teleportData_ the `Class.Players.LocalPlayer` arrived into\nthe place with.\n",
+      "description": "This function returns the teleport data the `Class.Players.LocalPlayer`\narrived with. It can only be called from the client.\n\nExploiters can spoof teleport data. Send secure data such as player\ncurrency through a server-side service such as `Class.DataStoreService` to\nprevent tampering.\n",
+      "code_samples": [
+        "getting-LocalPlayer-teleport-data"
+      ],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Variant",
+          "summary": "The teleport data the `Class.Players.LocalPlayer` arrived into the\nplace with.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Teleport"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

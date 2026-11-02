@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/AnimationTrack/properties/AnimationTrack.Animation",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AnimationTrack.yaml",
+  "source_sha256": "ec10cd0f8e13fc44e65dc673b504744493f8047b4c422f833f143931f7e5e899",
+  "member_sha256": "3c52158fb53caee942c50d13d8f21eaa770570c2249b6a1c51285cc08d6e0476",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AnimationTrack.Animation",
+      "summary": "The `Class.Animation` object that was used to create this\n`Class.AnimationTrack`.\n",
+      "description": "The `Class.Animation` object that was used to create this\n`Class.AnimationTrack`. To create an `Class.AnimationTrack`, you must load\nan `Class.Animation` object onto an `Class.Animator` using the\n`Class.Animator:LoadAnimation()` method.\n",
+      "code_samples": [
+        "AnimationPlayed"
+      ],
+      "type": "Animation",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Animation"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

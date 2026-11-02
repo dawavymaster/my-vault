@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/WeldConstraint/properties/WeldConstraint.Part0",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/WeldConstraint.yaml",
+  "source_sha256": "344f634a90c8e7d414d6b5bf448e4c86b2d3d2124285d4fad99a5c4cddcd2b8c",
+  "member_sha256": "df2734d130ab9a246e69220bc2b23f4e18c2d028bef17cb71e466bec050e84dc",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "WeldConstraint.Part0",
+      "summary": "The first part connected by the constraint.\n",
+      "description": "The `Part0` and `Class.WeldConstraint.Part1` properties of a\n`Class.WeldConstraint` set which two `Class.BasePart` the weld connects.\nAs soon as both properties are set and the weld is\n`Class.WeldConstraint.Enabled`, the weld will lock the two parts together.\n\nIf `Part0` or `Part1` are ever set to new parts, then the `WeldConstraint`\nwill instantly link the new part. The old part will no longer be\nconstrained.\n",
+      "code_samples": [
+        "WeldConstraint-Part0"
+      ],
+      "type": "BasePart",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Parts",
+      "serialization": {
+        "can_load": true,
+        "can_save": false
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

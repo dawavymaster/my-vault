@@ -1,0 +1,58 @@
+{
+  "symbol_id": "classes/WorldRoot/methods/WorldRoot:CollisionGroupsAreCollidable",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/WorldRoot.yaml",
+  "source_sha256": "6f49529f617f2c423fc5d5c71028e68d8c181f3ef31ad6fb26a6a05e7c262f2b",
+  "member_sha256": "0f489f9a1a379a9cec8638090986a32a0f28bfe955ff35db32319e9202760302",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "WorldRoot:CollisionGroupsAreCollidable",
+      "summary": "Returns whether the two groups will collide in this world.\n",
+      "description": "Returns whether the two specified collision groups will collide in this\nworld. This method will also return `true` if either of the groups are\nunregistered in this world, as the default collision mask collides with\nall groups.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "name1",
+          "type": "string",
+          "default": null,
+          "summary": ""
+        },
+        {
+          "name": "name2",
+          "type": "string",
+          "default": null,
+          "summary": ""
+        }
+      ],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Model"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

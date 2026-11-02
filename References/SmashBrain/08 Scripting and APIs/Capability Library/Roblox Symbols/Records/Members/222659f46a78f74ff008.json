@@ -1,0 +1,62 @@
+{
+  "symbol_id": "classes/MarketplaceService/methods/MarketplaceService:PlayerOwnsAssetAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MarketplaceService.yaml",
+  "source_sha256": "c90a421df354f891085850ea4e96c8d489b34276bf221578179efe0bb074b86f",
+  "member_sha256": "4b4c966c863772113eadb6ec3655b25ab5c6c244f30e0a0e34a69423c95705d2",
+  "source_ordinals": [
+    12
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "MarketplaceService:PlayerOwnsAssetAsync",
+      "summary": "Returns whether the given user has the given asset.\n",
+      "description": "Returns whether the inventory of a specific user contains an asset, based\non the asset ID. This method throws an error if the query fails, so you\nshould wrap calls to this method in `pcall()`.\n\n- This method should **not** be used for\n  [passes](../../../production/monetization/passes.md) since they use a\n  separate ID system. Legacy passes that still depend on an asset ID\n  should use\n  `Class.MarketplaceService:UserOwnsGamePassAsync()|UserOwnsGamePassAsync()`\n  instead of this method.\n- This method cannot be used to check for\n  [developer products](../../../production/monetization/developer-products.md)\n  since they can be purchased multiple times but not owned themselves.\n  Instead, use a [data store](../../../cloud-services/data-stores) to save\n  when a user buys a developer product.\n",
+      "code_samples": [
+        "MarketplaceService-PlayerOwnsAsset1"
+      ],
+      "parameters": [
+        {
+          "name": "player",
+          "type": "Instance",
+          "default": null,
+          "summary": "The `Class.Player` whose inventory is tested for ownership of the\ngiven asset.\n"
+        },
+        {
+          "name": "assetId",
+          "type": "int64",
+          "default": null,
+          "summary": "The asset ID for which the given player's inventory is tested.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": "Indicates whether the given player's inventory contains the given\nasset.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AssetRead"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

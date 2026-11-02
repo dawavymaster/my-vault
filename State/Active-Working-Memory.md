@@ -28,8 +28,8 @@ A short snapshot of **what the agent is doing right now**: current task, files i
 | **Active task** | — (idle) |
 | **Backlog item** | Last closed: `T-045` |
 | **Files in play** | — |
-| **Last command** | Vault upgrade: `System/tools/lint.js`, §8 optional keys, Luau-Architecture + Blender-Roblox MOCs, Remote-Registry, Asset-Registry.base, 2 templates; SQL note → `References/`; graphify refreshed (912 nodes) |
-| **Last result** | pass: `lint.js` 0 errors / 79 TL;DR warnings (pre-existing) |
+| **Last command** | Imported SmashBrain notes → `References/SmashBrain/` (text only; images gitignored; media left in `D:\24243\SmashBrain.rar`); SB `Economy` → `SB-Economy`; 38 own links pinned to LihFolk paths |
+| **Last result** | pass: `lint.js` 46,928 notes, 0 errors / 79 warnings |
 | **Next step** | Backfill `## TL;DR` on the 79 notes `node System/tools/lint.js` flags (GDD/Core-Loop first) |
 
 ### Decisions This Task

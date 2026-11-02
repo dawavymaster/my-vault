@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/MeshPart/properties/MeshPart.TextureContent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MeshPart.yaml",
+  "source_sha256": "b8d4dabea775a6de8916eed16d88304fdf4c3bb3225f7548b45eab18d7c71052",
+  "member_sha256": "bc6a16d1f47e7b1bc10e353ea6287a1df6c8195f70944b067172de4dd257b4bd",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "MeshPart.TextureContent",
+      "summary": "The texture applied to the `Class.MeshPart`. Supports\n[asset URIs](../../../projects/assets/index.md#asset-uris) and\n`Class.EditableImage` objects.\n",
+      "description": "The texture applied to the `Class.MeshPart`. Supports\n[asset URIs](../../../projects/assets/index.md#asset-uris) and\n`Class.EditableImage` objects.\n\nWhen this property is set to `Datatype.Content.none`, no texture will be\napplied to the mesh.\n\n```\nlocal Workspace = game:GetService(\"Workspace\")\n\nlocal meshPart = Workspace.MeshPart\nmeshPart.TextureContent = Content.none  -- No texture\n```\n\nNote that the `Class.MeshPart.MeshContent|MeshContent` property cannot be\ndirectly changed during runtime but the texture can.\n\n##### Changing a Mesh Texture\n\nUsing the `Class.MeshPart.TextureContent|TextureContent` property, the\ntexture of a mesh can be changed without having to re-upload the mesh. To\ndo this, a new image can be uploaded to Roblox with the desired texture.\nThe original texture image file can be obtained by exporting the mesh\nusing the **Export Selection** option in Studio. The image file will be\nsaved alongside the exported `.obj` file.\n\nThe new texture can then be uploaded to Roblox as a decal and its\n[asset URI](../../../projects/assets/index.md#asset-uris) can be applied\nto the mesh using the `Class.MeshPart.TextureContent|TextureContent` or\n`Class.MeshPart.TextureID|TextureID` property.\n\n`Class.MeshPart.TextureContent|TextureContent` can also be set to\nreference an `Class.EditableImage` that has not been published yet.\n\n```\nlocal AssetService = game:GetService(\"AssetService\")\nlocal Workspace = game:GetService(\"Workspace\")\n\nlocal meshPart = Workspace.MeshPart\n\nlocal editableImage = AssetService:CreateEditableImageAsync(meshPart.TextureContent)\nmeshPart.TextureContent = Content.fromObject(editableImage)  -- Live updates\n```\n\nWhen `Class.MeshPart.TextureContent|TextureContent` references an\n`Class.EditableImage`, the texture will live update with any edits to the\n`Class.EditableImage` object.\n\n##### Making a Textured Mesh\n\nA mesh can only be textured if the mesh has been UV mapped, referring to\nthe practice of projecting a texture map onto a mesh. This cannot be done\nusing Roblox Studio and must be done using an external 3D modeling\napplication such as [Blender](https://www.blender.org/).\n",
+      "code_samples": [],
+      "type": "Content",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "TriangleMeshPart"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,442 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-10-15T05:08:51.318646+00:00",
+  "task_date_local": "2026-10-14",
+  "scope": "Official plugin/tool package downloads only; no enablement, installation, execution, purchases, or game changes.",
+  "excluded_existing_tools": [
+    "Figma",
+    "Blender integration",
+    "GitHub integration",
+    "VFX Forge",
+    "Rojo"
+  ],
+  "summary": {
+    "tool_records": 9,
+    "downloaded_package_files": 7,
+    "downloaded_bytes": 12217320,
+    "installed_or_enabled": 0,
+    "executed_downloaded_code": 0,
+    "existing_cached_package_files": 1,
+    "existing_cached_bytes": 436978,
+    "total_archived_package_files": 8,
+    "total_archived_package_bytes": 12654298
+  },
+  "items": [
+    {
+      "name": "Add Camera Rigs",
+      "publisher": "Wayne Dixon and Dalai Felinto",
+      "version": "1.9.1",
+      "source_url": "https://extensions.blender.org/add-ons/add-camera-rigs/",
+      "license": {
+        "spdx": [
+          "GPL-3.0-or-later"
+        ],
+        "evidence": "Publisher extension manifest in downloaded ZIP"
+      },
+      "status": "downloaded_not_installed",
+      "compatibility": {
+        "declared_blender_min": "4.2.0",
+        "declared_blender_max": null,
+        "target": "Blender 4.4",
+        "assessment": "Declared minimum includes project Blender 4.4; no runtime, rig-generation, or export test performed.",
+        "dependency": null
+      },
+      "artifacts": [
+        {
+          "path": "Packages/add-on-add-camera-rigs-v1.9.1.zip",
+          "source_url": "https://extensions.blender.org/download/sha256:a1942f7cbe96077f46b2b16155329d1e98fa3cf5278c091641c05a2e97a88a4c/add-on-add-camera-rigs-v1.9.1.zip?repository=%2Fapi%2Fv1%2Fextensions%2F&blender_version_min=4.2.0",
+          "resolved_download_host": "extensions.blender.org",
+          "bytes": 15057,
+          "sha256": "a1942f7cbe96077f46b2b16155329d1e98fa3cf5278c091641c05a2e97a88a4c",
+          "publisher_hash_verified": true,
+          "publisher_size_verified": false,
+          "validation": {
+            "zip_crc": "passed",
+            "member_count": 8,
+            "members": [
+              "blender_manifest.toml",
+              "composition_guides_menu.py",
+              "build_rigs.py",
+              "operators.py",
+              "create_widgets.py",
+              "__init__.py",
+              "ui_panels.py",
+              "prefs.py"
+            ],
+            "blender_manifest": {
+              "schema_version": "1.0.0",
+              "id": "add_camera_rigs",
+              "name": "Add Camera Rigs",
+              "version": "1.9.1",
+              "tagline": "Adds a Camera Rig with UI",
+              "maintainer": "Wayne Dixon <waylowinternet@gmail.com>",
+              "type": "add-on",
+              "tags": [
+                "Camera"
+              ],
+              "blender_version_min": "4.2.0",
+              "license": [
+                "SPDX:GPL-3.0-or-later"
+              ],
+              "website": "https://github.com/waylow/add_camera_rigs",
+              "copyright": [
+                "2024 Wayne Dixon",
+                "2024 Brian Raschko",
+                "2024 Kris Wittig",
+                "2024 Damien Picard",
+                "2024 Flavio Perez",
+                "2026 Spencer Magnusson"
+              ],
+              "build": {
+                "paths_exclude_pattern": [
+                  "/.git/",
+                  "__pycache__/",
+                  "images/",
+                  ".*",
+                  "*.blend",
+                  "*.blend[0123456789]",
+                  "*.md",
+                  "*.zip",
+                  "tests/"
+                ]
+              }
+            },
+            "executed": false
+          },
+          "downloaded_utc": "2026-10-15T05:08:51.318646+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Rigi-All",
+      "publisher": "hisanimations / hisprofile",
+      "version": "1.6.0",
+      "source_url": "https://extensions.blender.org/add-ons/rigi-all/",
+      "license": {
+        "spdx": [
+          "GPL-3.0-or-later"
+        ],
+        "evidence": "Publisher extension manifest in downloaded ZIP"
+      },
+      "status": "downloaded_not_installed",
+      "compatibility": {
+        "declared_blender_min": "4.2.0",
+        "declared_blender_max": null,
+        "target": "Blender 4.4",
+        "assessment": "Declared minimum includes project Blender 4.4; no runtime, rig-generation, or export test performed.",
+        "dependency": "Rigify must be enabled for rigging tools."
+      },
+      "artifacts": [
+        {
+          "path": "Packages/add-on-rigi-all-v1.6.0.zip",
+          "source_url": "https://extensions.blender.org/download/sha256:f8cc4ee95bbb5e9d028459e6f381e7f1255708c5d38b490cf9e754e5f269ecbd/add-on-rigi-all-v1.6.0.zip?repository=%2Fapi%2Fv1%2Fextensions%2F&blender_version_min=4.2.0",
+          "resolved_download_host": "extensions.blender.org",
+          "bytes": 154196,
+          "sha256": "f8cc4ee95bbb5e9d028459e6f381e7f1255708c5d38b490cf9e754e5f269ecbd",
+          "publisher_hash_verified": true,
+          "publisher_size_verified": false,
+          "validation": {
+            "zip_crc": "passed",
+            "member_count": 13,
+            "members": [
+              "rigi-all/",
+              "rigi-all/assets/",
+              "rigi-all/assets/FINALIZE_SCRIPT.py",
+              "rigi-all/assets/make_bones_renderable_wire_to_curve.blend",
+              "rigi-all/__init__.py",
+              "rigi-all/blender_manifest.toml",
+              "rigi-all/LICENSE",
+              "rigi-all/main.py",
+              "rigi-all/operators.py",
+              "rigi-all/operators_ambidextrous.py",
+              "rigi-all/operators_cleanup.py",
+              "rigi-all/operators_miscellaneous.py",
+              "rigi-all/panel.py"
+            ],
+            "blender_manifest": {
+              "schema_version": "1.0.0",
+              "id": "rigi_all",
+              "version": "1.6.0",
+              "name": "Rigi-All",
+              "tagline": "Speeds up the Rigify process",
+              "maintainer": "hisanimations <hisprofile029@gmail.com>",
+              "type": "add-on",
+              "website": "https://github.com/hisprofile/rigi-all",
+              "tags": [
+                "Rigging"
+              ],
+              "blender_version_min": "4.2.0",
+              "license": [
+                "SPDX:GPL-3.0-or-later"
+              ]
+            },
+            "executed": false
+          },
+          "downloaded_utc": "2026-10-15T05:08:51.318646+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Luau Language Server",
+      "publisher": "JohnnyMorganz",
+      "version": "1.70.1",
+      "source_url": "https://github.com/JohnnyMorganz/luau-lsp/releases/tag/1.70.1",
+      "published_utc": "2026-09-27T18:41:20Z",
+      "license": {
+        "spdx": "MIT",
+        "source_url": "https://github.com/JohnnyMorganz/luau-lsp/blob/1.70.1/LICENSE.md",
+        "local_copy": "Records/luau_LICENSE.txt",
+        "verification": "Downloaded from exact release tag, not mutable default branch."
+      },
+      "status": "downloaded_not_installed",
+      "compatibility": {
+        "target": "Windows x64",
+        "assessment": "Publisher Windows x64 release selected; executable not run. Blender compatibility is not applicable.",
+        "integration_note": "Studio bridge is optional and archived only; it was not inserted, installed, or enabled."
+      },
+      "artifacts": [
+        {
+          "path": "Packages/luau-lsp-1.70.1-win64.zip",
+          "source_url": "https://github.com/JohnnyMorganz/luau-lsp/releases/download/1.70.1/luau-lsp-win64.zip",
+          "resolved_download_host": "release-assets.githubusercontent.com",
+          "bytes": 5358589,
+          "sha256": "64225b9738102a30de6ee09fb28e5a3827edc402ecf2a6364af570312468159f",
+          "publisher_hash_verified": true,
+          "publisher_size_verified": true,
+          "validation": {
+            "zip_crc": "passed",
+            "member_count": 1,
+            "members": [
+              "luau-lsp.exe"
+            ],
+            "executed": false
+          },
+          "downloaded_utc": "2026-10-15T05:08:51.318646+00:00"
+        },
+        {
+          "path": "Packages/luau-lsp-1.70.1-Studio-bridge.rbxm",
+          "source_url": "https://github.com/JohnnyMorganz/luau-lsp/releases/download/1.70.1/Luau.rbxm",
+          "resolved_download_host": "release-assets.githubusercontent.com",
+          "bytes": 18992,
+          "sha256": "1f0e163a865e24d14f29c86bc7dc79e70e9904a72236551f608fd8049bdda1b4",
+          "publisher_hash_verified": true,
+          "publisher_size_verified": true,
+          "validation": {
+            "roblox_binary_header": "recognized; not executed"
+          },
+          "downloaded_utc": "2026-10-15T05:08:51.318646+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Wally",
+      "publisher": "Uplift Games",
+      "version": "v0.3.2",
+      "source_url": "https://github.com/UpliftGames/wally/releases/tag/v0.3.2",
+      "published_utc": "2023-06-05T19:00:14Z",
+      "license": {
+        "spdx": "MPL-2.0",
+        "source_url": "https://github.com/UpliftGames/wally/blob/v0.3.2/LICENSE.txt",
+        "local_copy": "Records/wally_LICENSE.txt",
+        "verification": "Downloaded from exact release tag, not mutable default branch."
+      },
+      "status": "downloaded_not_installed",
+      "compatibility": {
+        "target": "Windows x64",
+        "assessment": "Publisher Windows x64 release selected; executable not run. Blender compatibility is not applicable.",
+        "integration_note": "No package dependencies installed and no lockfiles or project configuration changed."
+      },
+      "artifacts": [
+        {
+          "path": "Packages/wally-v0.3.2-win64.zip",
+          "source_url": "https://github.com/UpliftGames/wally/releases/download/v0.3.2/wally-v0.3.2-win64.zip",
+          "resolved_download_host": "release-assets.githubusercontent.com",
+          "bytes": 4151168,
+          "sha256": "957dd85c1f0626007018a252cf099b75e1e23d9a181c4830b66cf298707d8fb7",
+          "publisher_hash_verified": false,
+          "publisher_size_verified": true,
+          "validation": {
+            "zip_crc": "passed",
+            "member_count": 1,
+            "members": [
+              "wally.exe"
+            ],
+            "executed": false
+          },
+          "downloaded_utc": "2026-10-15T05:08:51.318646+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Building Tools by F3X",
+      "publisher": "F3X Team / GigsD4X",
+      "version": "v2.2.0 (legacy official release)",
+      "source_url": "https://github.com/F3XTeam/RBX-Building-Tools/releases/tag/v2.2.0",
+      "published_utc": "2017-06-24T02:05:28Z",
+      "current_store_url": "https://create.roblox.com/store/asset/144950355/Building-Tools-by-F3X-Plugin",
+      "license": {
+        "spdx": null,
+        "status": "No repository-wide license found in inspected repository root or package.json. Do not infer redistribution rights from public availability; bundled components may have their own notices."
+      },
+      "status": "legacy_release_downloaded_current_store_auth_blocked",
+      "compatibility": {
+        "target": "Roblox Studio",
+        "assessment": "Legacy publisher release archived for reference; not represented as latest Store build or validated with current Studio.",
+        "current_store_updated_utc": "2026-06-09T23:31:06.945Z"
+      },
+      "artifacts": [
+        {
+          "path": "Packages/BT-Import-Plugin-2.2.0.rbxmx",
+          "source_url": "https://github.com/F3XTeam/RBX-Building-Tools/releases/download/v2.2.0/BT-Import-Plugin-2.2.0.rbxmx",
+          "resolved_download_host": "release-assets.githubusercontent.com",
+          "bytes": 64413,
+          "sha256": "c643c0dd856c81f0e54475920a33a2728867afd72c610cc05cc2f29ed528e5e7",
+          "publisher_hash_verified": false,
+          "publisher_size_verified": true,
+          "validation": {
+            "roblox_xml": "parsed; not executed",
+            "root_version": "4"
+          },
+          "downloaded_utc": "2026-10-15T05:08:51.318646+00:00"
+        },
+        {
+          "path": "Packages/BT-Plugin-2.2.0.rbxmx",
+          "source_url": "https://github.com/F3XTeam/RBX-Building-Tools/releases/download/v2.2.0/BT-Plugin-2.2.0.rbxmx",
+          "resolved_download_host": "release-assets.githubusercontent.com",
+          "bytes": 2454905,
+          "sha256": "3b7c5d215358e28f3cd826e96e3aba35e22d119e6879877d65baf20904a334b4",
+          "publisher_hash_verified": false,
+          "publisher_size_verified": true,
+          "validation": {
+            "roblox_xml": "parsed; not executed",
+            "root_version": "4"
+          },
+          "downloaded_utc": "2026-10-15T05:08:51.318646+00:00"
+        }
+      ],
+      "blocker": "Official current asset delivery returns Authentication required to access Asset. No authenticated browser surface available; no credentials accessed."
+    },
+    {
+      "name": "Rigify dependency",
+      "publisher": "Blender Foundation; Nathan Vegdahl, Lucio Rossi, Ivan Cappiello, Alexander Gavrilov",
+      "version": "0.6.10, bundled with installed Blender 4.4",
+      "source_url": "https://docs.blender.org/manual/en/4.4/addons/rigging/rigify/index.html",
+      "license": {
+        "spdx": "GPL-2.0-or-later",
+        "evidence": "SPDX header of installed bundled __init__.py"
+      },
+      "status": "already_bundled_no_download_needed",
+      "compatibility": {
+        "target": "Blender 4.4",
+        "assessment": "Bundled dependency physically present in project Blender 4.4 installation; enabled state and runtime not checked or changed."
+      },
+      "existing_dependency": {
+        "path": "C:\\Program Files\\Blender Foundation\\Blender 4.4\\4.4\\scripts\\addons_core\\rigify",
+        "file_count": 88,
+        "bytes": 1791338,
+        "entrypoint_sha256": "d1e16c8f9fe7b383b070d7baa15ba1d60ad764a424b1e7c42075145fbf893183",
+        "tree_hash_manifest": "Records/rigify_existing_dependency.json"
+      },
+      "artifacts": []
+    },
+    {
+      "name": "Archimedes 3",
+      "publisher": "Scriptos",
+      "version": "3.1.9 (official Store name)",
+      "source_url": "https://create.roblox.com/store/asset/144938633/Archimedes-v319",
+      "creator_documentation": "https://devforum.roblox.com/t/introducing-archimedes-3-a-building-plugin/1610366",
+      "license": {
+        "spdx": null,
+        "status": "Roblox Creator Store distribution; independent software license not verified. IsPublicDomain API flag is not treated as a legal license."
+      },
+      "status": "download_blocked_authentication",
+      "bytes": 0,
+      "sha256": null,
+      "blocker": "Official asset delivery responds Authentication required to access Asset. No authenticated browser available and no separately published creator archive verified.",
+      "compatibility": {
+        "target": "Roblox Studio",
+        "assessment": "Not downloaded, installed, or tested."
+      },
+      "artifacts": []
+    },
+    {
+      "name": "Moon Animator 2",
+      "publisher": "xsixx / six",
+      "version": "Latest LastWriteTime cached copy selected; semantic version unverified",
+      "source_url": "https://create.roblox.com/store/asset/4725618216/Moon-Animator-2-sale",
+      "creator_documentation": "https://www.roblox.com/communities/5677095/Moon-Animator",
+      "license": {
+        "spdx": null,
+        "status": "Paid Creator Store plugin; applicable purchase/license terms not retrieved."
+      },
+      "status": "existing_official_id_cache_archived_current_entitlement_unverified",
+      "bytes": 436978,
+      "sha256": "ad5616fc9243871280196e69d2dd5005f034a26fa7c6cdfc66d4bd408ff91ead",
+      "blocker": "Fresh paid Store download/current entitlement still unverified; existing local installed cache was archived without purchase or credential access.",
+      "compatibility": {
+        "target": "Roblox Studio",
+        "assessment": "Existing locally cached Roblox binary archived only. Current Studio compatibility, latest published version, and present paid entitlement were not tested; no code executed or enabled."
+      },
+      "artifacts": [
+        {
+          "path": "Packages/Moon-Animator-2-existing-cache-30135687872035.rbxm",
+          "source_kind": "existing_local_InstalledPlugins_cache",
+          "source_path": "C:\\Users\\hayks\\AppData\\Local\\Roblox\\93069364\\InstalledPlugins\\4725618216\\30135687872035\\Plugin.rbxm",
+          "official_identity_url": "https://create.roblox.com/store/asset/4725618216/Moon-Animator-2-sale",
+          "official_asset_id": 4725618216,
+          "cache_version_directory": "30135687872035",
+          "version_status": "Opaque local cache identifier; semantic version and currency against the current Store build unverified.",
+          "bytes": 436978,
+          "sha256": "ad5616fc9243871280196e69d2dd5005f034a26fa7c6cdfc66d4bd408ff91ead",
+          "source_modified_utc": "2026-10-04T00:33:33.940440+00:00",
+          "archived_utc": "2026-10-15T05:17:31.897311+00:00",
+          "validation": {
+            "binary_header": "recognized Roblox model",
+            "copy_sha256_match": true,
+            "executed": false
+          }
+        }
+      ],
+      "identity_evidence": {
+        "verified_official_asset_id": 4725618216,
+        "local_cache_directory": "C:\\Users\\hayks\\AppData\\Local\\Roblox\\93069364\\InstalledPlugins\\4725618216",
+        "metadata_observed": [
+          "MoonAnimator2Activated_2=true",
+          "MoonAnimator2-specific settings keys"
+        ],
+        "metadata_not_copied": "User settings and general Studio settings were not copied into archive.",
+        "limitations": "Matching official asset-ID cache path plus Moon-specific metadata supports local installed-package identity; not cryptographic publisher attestation or proof of current paid entitlement.",
+        "cache_inventory": "Records/moon_local_cache_inventory.json",
+        "selection": "Newest LastWriteTime: 2026-10-04T00:33:33.940440+00:00; not a claim of newest published release."
+      }
+    },
+    {
+      "name": "Den_S Blender rig exporter / animation importer",
+      "publisher": "Den_S",
+      "version": "Creator post links a legacy Blender 2.80/2.82/2.91/2.93+ add-on; Blender 4.4 support unverified",
+      "source_url": "https://devforum.roblox.com/t/blender-rig-exporteranimation-importer/34729",
+      "official_store_url": "https://create.roblox.com/store/asset/716953901/Blender-rig-exporter-animation-importer",
+      "creator_linked_addon_url": "https://pastebin.com/raw/V5aBemWL",
+      "license": {
+        "spdx": null,
+        "status": "Not inspected because conditional bridge was not downloaded."
+      },
+      "status": "conditional_not_downloaded_need_not_established",
+      "bytes": 0,
+      "sha256": null,
+      "reason": "Task authorizes this only if it is a necessary bridge. Existing Blender pipeline does not establish that necessity; no new runtime/export test requested. Creator explicitly excludes skinned meshes/bones and points to built-in FBX for those.",
+      "compatibility": {
+        "target": "Blender 4.4 / Roblox Motor6D rigs",
+        "assessment": "Legacy compatibility claims do not establish Blender 4.4 support. Do not replace the working bridge or enable this speculatively."
+      },
+      "artifacts": []
+    }
+  ],
+  "local_cache_review": {
+    "utc": "2026-10-15T05:17:31.901298+00:00",
+    "inspected_scope": "Numeric-account InstalledPlugins directories under Local/Roblox; exact verified official asset IDs; top-level local Plugins inventory. No cookies, credentials, WebView2 storage, or authentication databases read.",
+    "moon": "Four matching cached binaries identified; newest LastWriteTime copy archived; remaining copies recorded by path/hash only; none executed.",
+    "archimedes": "No matching asset ID 144938633 directory present in inspected InstalledPlugins folders.",
+    "f3x": "No matching asset ID 144950355 directory present in inspected InstalledPlugins folders."
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/KeyframeSequenceProvider/methods/KeyframeSequenceProvider:GetKeyframeSequenceAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/KeyframeSequenceProvider.yaml",
+  "source_sha256": "23f143ae727d525d47f1488a0a1dd9b1380ff7b51cc121ff31c296d1612a7d70",
+  "member_sha256": "6291e450769443c67301800c91a60bc01910c3b0f2c0e5d0b6edb442e6d5c93a",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "KeyframeSequenceProvider:GetKeyframeSequenceAsync",
+      "summary": "Returns a KeyframeSequence based on the specified assetId asynchronously.\n",
+      "description": "GetKeyframeSequenceAsync returns a `Class.KeyframeSequence` based on the\nspecified assetId. The assetId must correspond to an animation. The\nfunction will yield until the `Class.KeyframeSequence` is loaded from the\nwebsite. Because this is a webcall it should wrapped in a pcall.\n",
+      "code_samples": [
+        "KeyframeSequenceProvider-GetKeyframeSequenceAsync1"
+      ],
+      "parameters": [
+        {
+          "name": "assetId",
+          "type": "ContentId",
+          "default": null,
+          "summary": "The content ID of the animation.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Instance",
+          "summary": "The `Class.KeyframeSequence` found.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Animation"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "This service is deprecated and does not support the newer\n`Class.AnimationClip`. It's recommended to use `Class.AnimationClipProvider`\ninstead.\n",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

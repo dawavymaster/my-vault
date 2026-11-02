@@ -1,0 +1,63 @@
+{
+  "symbol_id": "classes/MessagingService/methods/MessagingService:SubscribeAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MessagingService.yaml",
+  "source_sha256": "0a6e85c9d734e1f53934e450e21a527256e9fcbbdb4a8e0f5e8eb128ddf4a03e",
+  "member_sha256": "acea11f32fff39111251fe979197c9a2688bc894ddb6f7515aa5beb6e6991544",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "MessagingService:SubscribeAsync",
+      "summary": "Begins listening to the given topic.\n",
+      "description": "This function registers a callback to begin listening to the given topic.\nThe callback is invoked when a topic receives a message. It can be called\nmultiple times for the same topic.\n\n#### Callback\n\nThe callback is invoked with a single argument, a table with the following\nentries:\n\n<table>\n\t<thead>\n\t\t<tr>\n\t\t\t<th>Field</th>\n\t\t\t<th>Summary</th>\n\t\t</tr>\n\t</thead>\n\t<tbody>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t\t<b>Data</b>\n\t\t\t</td>\n\t\t\t<td>\n\t\t\t\tDeveloper supplied payload\n\t\t\t</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t\t<b>Sent</b>\n\t\t\t</td>\n\t\t\t<td>\n\t\t\t\tUnix time in seconds at which the message was sent\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n\nIt yields until the subscription is properly registered and returns a\nconnection object.\n\nTo unsubscribe, call `Datatype.RBXScriptConnection|Disconnect()` on the\nreturned object. Once called, the callback should never be invoked.\nKilling the script containing the connections also causes the underlying\nconnect to be unsubscribed.\n\nSee also `Class.MessagingService:PublishAsync()` which sends the provided\nmessage to all subscribers to the topic, triggering their registered\ncallbacks to be invoked.\n",
+      "code_samples": [
+        "subscribing-to-cross-server-messages"
+      ],
+      "parameters": [
+        {
+          "name": "topic",
+          "type": "string",
+          "default": null,
+          "summary": "Determines where to listen for messages.\n"
+        },
+        {
+          "name": "callback",
+          "type": "Function",
+          "default": null,
+          "summary": "Function to be invoked whenever a message is received.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "RBXScriptConnection",
+          "summary": "Connection that can be used to unsubscribe from the topic.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "ServerCommunication"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

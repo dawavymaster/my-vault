@@ -1,0 +1,69 @@
+{
+  "symbol_id": "classes/Terrain/methods/Terrain:FillCylinder",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Terrain.yaml",
+  "source_sha256": "0ba0204989857705ff6955de82b2754f028903173ed42df3f1f5089db7459f77",
+  "member_sha256": "951485499a99348c2a661fbe710dc65403019e4a4e62ff198e56567738ec29ab",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Terrain:FillCylinder",
+      "summary": "Fills a cylinder of smooth terrain in a given space.\n",
+      "description": "Fills a cylinder of smooth terrain in a given space. The space is defined\nusing a `Datatype.CFrame`, height, and radius.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "cframe",
+          "type": "CFrame",
+          "default": null,
+          "summary": "The position and orientation of the terrain cylinder.\n"
+        },
+        {
+          "name": "height",
+          "type": "float",
+          "default": null,
+          "summary": "The height in studs of the terrain cylinder.\n"
+        },
+        {
+          "name": "radius",
+          "type": "float",
+          "default": null,
+          "summary": "The radius in studs of the terrain cylinder.\n"
+        },
+        {
+          "name": "material",
+          "type": "Material",
+          "default": null,
+          "summary": "The `Enum.Material` of the terrain cylinder.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Environment"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "BasePart"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

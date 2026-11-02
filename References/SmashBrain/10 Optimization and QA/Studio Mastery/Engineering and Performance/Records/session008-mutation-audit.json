@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "started_utc": "2026-10-25T13:15:41.145690+00:00",
+  "finished_utc": "2026-10-25T13:15:41.446512+00:00",
+  "scope": "Controlled negative variants of original Python witness only; no production or upstream code changed",
+  "base_model_sha256": "e6a6b724817a3ec4149eb8f1397307216e28c8bc2f4abcd94507716ef3251fe3",
+  "base_test_sha256": "fcdb983eb52b9b08877d3bc65987b1389b8889e817248cff02f81cf963ba2031",
+  "mutants": [
+    {
+      "name": "older-release-restores-baseline",
+      "meaning": "Older cleanup overwrites a still-active newer camera layer.",
+      "exit_code": 1,
+      "reached_25_method_suite": true,
+      "detected": true,
+      "failing_test_methods": [
+        "test_newer_release_returns_to_live_older_owner",
+        "test_older_release_cannot_restore_over_newer_shot",
+        "test_three_owner_schedules_with_external_replacement_against_history_oracle"
+      ],
+      "model_path": "Records/session008-mutations/older-release-restores-baseline/lifecycle_span_witness.py",
+      "model_sha256": "c027352065a6650f8321af477fd362d259ae8d937794b27f50a2c5d1a506a8e9",
+      "test_path": "Records/session008-mutations/older-release-restores-baseline/test_lifecycle_span_witness.py",
+      "test_sha256": "7e23f51312278649691b9e2dd78cd5a8a11d5cec6170a5e2736efbe01bb5553c",
+      "log_path": "Records/session008-mutations/older-release-restores-baseline/test-output.txt",
+      "log_sha256": "480b97b4a227ddad369cafc52f13bf974181a3cbaeb2894d91c9cbc2456af74d"
+    },
+    {
+      "name": "cleanup-aborts-on-first-error",
+      "meaning": "A throwing disposer prevents remaining cleanup and error aggregation.",
+      "exit_code": 1,
+      "reached_25_method_suite": true,
+      "detected": true,
+      "failing_test_methods": [
+        "test_closed_scope_does_not_claim_failed_resource_was_released",
+        "test_one_disposer_failure_does_not_skip_remaining_resources"
+      ],
+      "model_path": "Records/session008-mutations/cleanup-aborts-on-first-error/lifecycle_span_witness.py",
+      "model_sha256": "961c51e2d3de2b8ab575b9efc5c45d92db75355885050365da3c7d6caad95279",
+      "test_path": "Records/session008-mutations/cleanup-aborts-on-first-error/test_lifecycle_span_witness.py",
+      "test_sha256": "7e23f51312278649691b9e2dd78cd5a8a11d5cec6170a5e2736efbe01bb5553c",
+      "log_path": "Records/session008-mutations/cleanup-aborts-on-first-error/test-output.txt",
+      "log_sha256": "b472a20fe5db1dd76c288fb56645292c5ea122cb461dfb918f311ece7a2851f7"
+    },
+    {
+      "name": "late-adoption-silently-dropped",
+      "meaning": "A resource arriving after scope closure is neither adopted nor disposed.",
+      "exit_code": 1,
+      "reached_25_method_suite": true,
+      "detected": true,
+      "failing_test_methods": [
+        "test_cleanup_reentrancy_cannot_add_unowned_resource",
+        "test_late_preparation_is_disposed_instead_of_adopted"
+      ],
+      "model_path": "Records/session008-mutations/late-adoption-silently-dropped/lifecycle_span_witness.py",
+      "model_sha256": "3209356ccdbf80b069171c79aedc3cd5f0d3c16cbc293df65dad4c17ee6f32b0",
+      "test_path": "Records/session008-mutations/late-adoption-silently-dropped/test_lifecycle_span_witness.py",
+      "test_sha256": "7e23f51312278649691b9e2dd78cd5a8a11d5cec6170a5e2736efbe01bb5553c",
+      "log_path": "Records/session008-mutations/late-adoption-silently-dropped/test-output.txt",
+      "log_sha256": "b24136cbb5d230fb0168580fb852adaa0b424daa0ebed845a4888356e81c2209"
+    },
+    {
+      "name": "destroy-erases-pending-callback",
+      "meaning": "Model contract mismatch: source destruction incorrectly behaves like explicit disconnection.",
+      "exit_code": 1,
+      "reached_25_method_suite": true,
+      "detected": true,
+      "failing_test_methods": [
+        "test_destroy_negative_control_retains_previously_queued_callback"
+      ],
+      "model_path": "Records/session008-mutations/destroy-erases-pending-callback/lifecycle_span_witness.py",
+      "model_sha256": "7324ed691e86dbaeac98c5595099a289c6ea64e986c17da7c3405bdf036ea4eb",
+      "test_path": "Records/session008-mutations/destroy-erases-pending-callback/test_lifecycle_span_witness.py",
+      "test_sha256": "7e23f51312278649691b9e2dd78cd5a8a11d5cec6170a5e2736efbe01bb5553c",
+      "log_path": "Records/session008-mutations/destroy-erases-pending-callback/test-output.txt",
+      "log_sha256": "c019d121f5f45d30a02cce3d80749021f57d42c634e7bcebe7d083de7496da76"
+    },
+    {
+      "name": "inclusive-sum-called-wall-time",
+      "meaning": "Nested and parallel work double-counted as elapsed observed coverage.",
+      "exit_code": 1,
+      "reached_25_method_suite": true,
+      "detected": true,
+      "failing_test_methods": [
+        "test_nested_work_is_not_added_twice_to_elapsed_time",
+        "test_parallel_thread_work_is_not_frame_duration"
+      ],
+      "model_path": "Records/session008-mutations/inclusive-sum-called-wall-time/lifecycle_span_witness.py",
+      "model_sha256": "fa1818a777d1078840d91179aefe5a2d551bb947bb58beb939111bd4a687b623",
+      "test_path": "Records/session008-mutations/inclusive-sum-called-wall-time/test_lifecycle_span_witness.py",
+      "test_sha256": "7e23f51312278649691b9e2dd78cd5a8a11d5cec6170a5e2736efbe01bb5553c",
+      "log_path": "Records/session008-mutations/inclusive-sum-called-wall-time/test-output.txt",
+      "log_sha256": "5840341110aeb16becc8a9399d299a36e348228131347dd524f4aa8db21794a1"
+    }
+  ],
+  "mutation_checks": 5,
+  "detected": 5,
+  "success": true,
+  "counting": "Five mutation checks reuse the same 25 method identities; they are not 125 new tests.",
+  "limits": [
+    "Deliberate selected defects only; not complete mutation coverage or an engine test.",
+    "The deferred-destruction variant tests source-contract fidelity, not a proposed production optimization.",
+    "Original model and test bytes are unchanged."
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/Vector3Curve/methods/Vector3Curve:GetValueAtTime",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Vector3Curve.yaml",
+  "source_sha256": "875291983f7aa5c05ce6552d5b77890e387e96891f8dfc06bf1b58885d79a6e9",
+  "member_sha256": "9280186fe417a8518958ab2ebcde60eb0c19c55fa0cd57f3ed5fedac34577f97",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Vector3Curve:GetValueAtTime",
+      "summary": "Returns the three `Class.FloatCurve|FloatCurves` (X, Y, Z) at the passed\ntime argument.\n",
+      "description": "Returns the three `Class.FloatCurve|FloatCurves` (X, Y, Z) at the passed\ntime argument as an array of three numbers. If a channel curve is missing\nor no key is found in the curve, the channel is evaluated as `nil`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "time",
+          "type": "float",
+          "default": null,
+          "summary": "Time at which to get the value.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "The three `Class.FloatCurve|FloatCurves` (X, Y, Z) at the passed time\nargument.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

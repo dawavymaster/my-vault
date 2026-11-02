@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/EditableMesh/methods/EditableMesh:GetFaceVertices",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/EditableMesh.yaml",
+  "source_sha256": "651ee351f71685090ff2cd1583c46a71bf7e7dc20bef423a7b9e349ff05b5576",
+  "member_sha256": "69402d274d70adab6747971c13d5f0604b1fc57061604c1d63a70c040bf34ee9",
+  "source_ordinals": [
+    41
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "EditableMesh:GetFaceVertices",
+      "summary": "Returns the face's vertex IDs.\n",
+      "description": "Returns an array of vertex IDs that define the corners of the given face,\nin the same order used when the face was created.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "faceId",
+          "type": "int64",
+          "default": null,
+          "summary": "Face ID for which to get the vertex IDs.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "List of vertex IDs around the given face.\n"
+        }
+      ],
+      "tags": [
+        "CustomLuaState"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": [
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

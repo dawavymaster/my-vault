@@ -1,0 +1,62 @@
+{
+  "symbol_id": "classes/MarketplaceService/methods/MarketplaceService:PlayerOwnsBundleAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MarketplaceService.yaml",
+  "source_sha256": "c90a421df354f891085850ea4e96c8d489b34276bf221578179efe0bb074b86f",
+  "member_sha256": "1dda2f7021a5511221ff6814ffb7b2cad0d66c8f496df3ffdfef919a7e5eb465",
+  "source_ordinals": [
+    14
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "MarketplaceService:PlayerOwnsBundleAsync",
+      "summary": "Returns whether the given player owns the given bundle.\n",
+      "description": "Returns whether the inventory of a specific user contains a bundle, based\non the bundle ID. This method throws an error if the query fails, so you\nshould wrap calls to this method in `pcall()`.\n",
+      "code_samples": [
+        "MarketplaceService-PlayerOwnsBundle1"
+      ],
+      "parameters": [
+        {
+          "name": "player",
+          "type": "Player",
+          "default": null,
+          "summary": "The `Class.Player` whose inventory is tested for ownership of the\ngiven bundle.\n"
+        },
+        {
+          "name": "bundleId",
+          "type": "int64",
+          "default": null,
+          "summary": "The bundle ID for which the given player's inventory is tested.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": "Indicates whether the given player's inventory contains the given\nbundle.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AssetRead"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

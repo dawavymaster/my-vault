@@ -1,0 +1,146 @@
+{
+  "reviewedAtUtc": "2026-10-16T09:26:45.529708+00:00",
+  "reviewer": "verify_engineering_agents",
+  "scope": "Independent read-only claims and packaging review of seven Camera and motion lab notes, INDEX and session04-root-manifest.json. No rerender, new download, model installation or runtime execution.",
+  "verdict": "No concrete correctness or evidence-boundary issue found in the reviewed notes. Prior camera reporting corrections are present.",
+  "findings": [],
+  "notes": [
+    {
+      "path": "01 Cutscenes/Cinematic Atlas/Camera and motion lab/A contact coordinate does not certify a convincing performance.md",
+      "sha256": "5f8d324c4d140844c7436c06cef8b0bfafc9f2af733359259e65a9949c118c98",
+      "hashMatches": true,
+      "bodyWords": 555,
+      "wordCountMatches": true
+    },
+    {
+      "path": "01 Cutscenes/Cinematic Atlas/Camera and motion lab/Camera markers can invalidate a render comparison.md",
+      "sha256": "0b9aac78b6806f440cdcc00c9af64e119987ff4208e037de47d7bfa6cac19999",
+      "hashMatches": true,
+      "bodyWords": 519,
+      "wordCountMatches": true
+    },
+    {
+      "path": "01 Cutscenes/Cinematic Atlas/Camera and motion lab/Screen-order checks need a shot-intent review.md",
+      "sha256": "5b12261f22b9a00706e618102ad76279e28e164adc8ef98fe40cb1194a19fa03",
+      "hashMatches": true,
+      "bodyWords": 527,
+      "wordCountMatches": true
+    },
+    {
+      "path": "01 Cutscenes/Cinematic Atlas/Camera and motion lab/Visible centers can hide partially occluded bodies.md",
+      "sha256": "4ffb5b8d217629f90754b5cc1085794a21bc8f6dc1aa2ff635982b646522e3a6",
+      "hashMatches": true,
+      "bodyWords": 515,
+      "wordCountMatches": true
+    },
+    {
+      "path": "01 Cutscenes/Cinematic Atlas/Camera and motion lab/Three shots need a usable ending.md",
+      "sha256": "b15e3fe21282cb98b3443ccf6290b784a60d0cce41f985b960491c834226211c",
+      "hashMatches": true,
+      "bodyWords": 535,
+      "wordCountMatches": true
+    },
+    {
+      "path": "01 Cutscenes/Cinematic Atlas/Camera and motion lab/An AI blocking brief needs an executable evidence contract.md",
+      "sha256": "a4073affadf99b64ef74c7d695dc31f874e15fc81d33331e0f234824b34d3005",
+      "hashMatches": true,
+      "bodyWords": 539,
+      "wordCountMatches": true
+    },
+    {
+      "path": "01 Cutscenes/Cinematic Atlas/Camera and motion lab/ARDY motion demos and a Roblox retargeting acceptance plan.md",
+      "sha256": "40e1e0317a28fb82e46df00a891cb3d37037a7255858205b7b2300047623c8a6",
+      "hashMatches": true,
+      "bodyWords": 622,
+      "wordCountMatches": true
+    }
+  ],
+  "counts": {
+    "substantiveNotes": 7,
+    "bodyWords": 3812,
+    "localLinksChecked": 71,
+    "brokenLinks": 0,
+    "sourceVideos": 2,
+    "sourceBytes": 5865556,
+    "sampledARDYPositionsInspected": 24
+  },
+  "validation": {
+    "allNoteHashesMatch": true,
+    "allWordCountsMatch": true,
+    "missingLinks": [],
+    "media": [
+      {
+        "id": "ardy-text_limp",
+        "hashMatches": true,
+        "bytesMatch": true,
+        "samplesPresent": 12,
+        "sheetPresent": true
+      },
+      {
+        "id": "ardy-constraint_traj1",
+        "hashMatches": true,
+        "bytesMatch": true,
+        "samplesPresent": 12,
+        "sheetPresent": true
+      }
+    ],
+    "sourceCopies": [
+      {
+        "file": "session04-ardy-README.txt",
+        "matchesExternal": true
+      },
+      {
+        "file": "session04-ardy-version.json",
+        "matchesExternal": true
+      },
+      {
+        "file": "session04-ardy-manifest.json",
+        "matchesExternal": true
+      }
+    ],
+    "packageMatchesManifest": true,
+    "previewHashMatches": true,
+    "timelinePNGCount": 72
+  },
+  "evidenceChecks": [
+    {
+      "claim": "ARDY capability and setup reading is pinned source evidence, not a local execution.",
+      "result": "Supported",
+      "evidence": "Pinned README e706e27acc88070918308a10922b8f7174d0825e describes autoregressive interactive motion with text and spatial constraints (line 9); Ubuntu 22.04 / RTX 4090 setup (line 14); gated Llama encoder (line 42); skeleton and frame-rate configurations; optional foot-skate correction (line 177); NPZ joint/root data (around line 232). Note repeatedly states checkpoints, model and dependencies were not installed or executed and retargeting was not implemented."
+    },
+    {
+      "claim": "ARDY demo visual observations are limited to sparse sampled poses.",
+      "result": "Supported",
+      "evidence": "Independently inspected both 12-position contact sheets. Visible blue-gray figure on white grid changes pose and facing; trajectory clip contains the red point path and turning poses. The note declines to infer continuous gait quality, path-following error, latency, UI text or reliable foot-slide estimates. No continuous viewing or audio performed in this review."
+    },
+    {
+      "claim": "The three initial opposite-side controls were invalid and retained as superseded evidence.",
+      "result": "Supported",
+      "evidence": "Camera markers note explicitly explains marker override and distinguishes crossed-v2 files; package.json and Artifacts/README.txt now flag experiment.json as superseded. Previous independent camera review confirmed original control pixels matched safe renders and three corrected controls differed."
+    },
+    {
+      "claim": "Visibility probes show partial torso occlusion, without proving center blockage or frame clipping.",
+      "result": "Supported",
+      "evidence": "At frame 30, opposite camera / actor A center first hit is A torso, while four of eight corner rays first hit Vertical landmark 0. All 30 records at five sampled frames report bounds inside the frame; minimum normalized lower Y is about 0.0005468567. Notes reject center-block and clipping hypotheses and do not generalize these probes to every frame or pixel."
+    },
+    {
+      "claim": "Offline numeric passes do not certify finished animation, cinematic quality or Roblox gameplay behavior.",
+      "result": "Supported",
+      "evidence": "Notes disclose primitive stretched limbs, sliding feet, weak strike performance, only 18 selected timeline poses reviewed, 72 preview frames decoded without continuous viewing, and the opposite-view pillar confound. Proposed contact witnesses, retargeting and camera ownership are clearly future work. G-only control and approved locomotion/UI remain protected."
+    }
+  ],
+  "priorReview": {
+    "path": "outputs\\SmashBrainCinematicAtlas\\session04-camera-review.json",
+    "reusedEvidence": "Prior independent script/artifact inspection, 19 image-hash checks, 72 decoded preview frames and four camera contact sheets; not rerun or falsely counted as new rendering.",
+    "resolvedReportingFindings": [
+      "package reviewState now records completed sparse visual inspection rather than pending review.",
+      "package and README explicitly identify initial experiment/control records as superseded."
+    ]
+  },
+  "limits": [
+    "Source and model behavior were not independently reproduced.",
+    "Link validation establishes local file existence, not external URL availability or every destination content claim.",
+    "Hash checks establish the reviewed file identity; they do not establish motion realism, engine compatibility or runtime synchronization.",
+    "No live Studio, Blender UI, game, account or installation state was changed."
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/Player/methods/Player:Kick",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "d92bc81c15a400b413b03988412dc0fcb0ec1af466f00ae9ba315abd22ef8be2",
+  "source_ordinals": [
+    23
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Player:Kick",
+      "summary": "Forcibly disconnect a player from the experience, optionally providing a\nmessage.\n",
+      "description": "This method allows an experience to gracefully disconnect a client and\noptionally provide a message to the disconnected user. This is useful for\nmoderating abusive users. You should only allow specific users whom you\ntrust to trigger this method on other users.\n\nCalling this method on a `Class.Player` with no arguments disconnects the\nuser from the server and provides a default notice message. Calling this\nmethod on a `Class.Player` along with a string as the first argument\nreplaces the default message with the provided string.\n\nWhen using this method from a `Class.LocalScript`, only the local user's\nclient can be kicked.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "message",
+          "type": "string",
+          "default": null,
+          "summary": "The message to show the user upon kicking.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Players",
+        "Consequences"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

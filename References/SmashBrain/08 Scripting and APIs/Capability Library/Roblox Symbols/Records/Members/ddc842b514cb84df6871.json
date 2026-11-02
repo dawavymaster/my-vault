@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/Player/methods/Player:SetSuperSafeChat",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "84cde65ea0e0157e516848131e6906673e3ee8f0afb82415dc971ecbe8fd3604",
+  "source_ordinals": [
+    50
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Player:SetSuperSafeChat",
+      "summary": "Sets whether or not the player sees filtered chats, rather than normal\nchats.\n",
+      "description": "This method sets whether or not the player sees chat filtered by\n`Class.TextService:FilterStringAsync()` rather than normal chats.\n\n```lua\nlocal Players = game:GetService(\"Players\")\n\nlocal player = Players.LocalPlayer\nplayer:SetSuperSafeChat(true)\n```\n\nRegardless of whether a player has filtered chat enabled, all chat should\nbe filtered by `Class.TextService` when broadcast to other players or on\nthe player's own screen. `Class.TextService:FilterStringAsync()` returns a\n`Class.TextFilterResult` object that can be filtered differently according\nto the message's intended use.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "value",
+          "type": "boolean",
+          "default": null,
+          "summary": "A boolean indicating whether or not the player sees filtered chat.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ShirtGraphic/properties/ShirtGraphic.Color3",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ShirtGraphic.yaml",
+  "source_sha256": "9feeaaab7ea21bbdb71c40005b8c3a02f076eb016b2ead96589ef58d49d14587",
+  "member_sha256": "bac1feb7bd6caf7a747bac6635d51861f5d63be8fccfaeefb8da6f3f96fc2a83",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ShirtGraphic.Color3",
+      "summary": "Determines the colorization to be applied to the `Class.ShirtGraphic`\ntexture.\n",
+      "description": "This property determines the colorization to be applied to the\n`Class.ShirtGraphic` texture. It functions similarly to\n`Class.ImageLabel.ImageColor3` except that it is applied to\n`Class.ShirtGraphic` textures. This is useful for creating shirt graphics\nthat have many different color variations but share the same basic look.\n\nSee also:\n\n- `Class.Clothing.Color3` which determines the colorization to be applied\n  to the `Class.Clothing` texture\n",
+      "code_samples": [],
+      "type": "Color3",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "CharacterAppearance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

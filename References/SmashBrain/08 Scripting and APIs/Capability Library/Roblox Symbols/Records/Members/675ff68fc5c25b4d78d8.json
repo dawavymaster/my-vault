@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/SoundService/methods/SoundService:GetListener",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SoundService.yaml",
+  "source_sha256": "74139a1816b5901b0b2482b67e809a08c60563e474d579a6a4c6116f1d586355",
+  "member_sha256": "2b18fd9d562e9f6343a2b27fb689c86717ae8716e6de74e6ebaf4951b3938e3a",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "SoundService:GetListener",
+      "summary": "Returns the current listener type used by `Class.Sound|Sounds`, as well as\nwhat that listener is currently set to.\n",
+      "description": "Returns the current listener type used by `Class.Sound|Sounds` and what\nobject or position that listener is currently set to. This is the point\nfrom which `Class.Sound` audio in the experience is heard by the player.\nBy default, the listener is set to `Class.Workspace.CurrentCamera`. The\nlistener can be changed using\n`Class.SoundService:SetListener()|SetListener()`.\n\nNote that this does not affect the listener location when using the\nadvanced audio system. See `Class.AudioListener` for a way to set the\nlistener location in that system.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "A table containing two results. The first result is the listener's\n`Enum.ListenerType` and the second result is dependent on that type:\n\n<table>\n      <thead>\n\t  <tr>\n\t      <th>Listener Type</th>\n\t      <th>Description</th>\n\t  </tr>\n      </thead>\n      <tbody>\n\t  <tr>\n\t      <td><code>Enum.ListenerType.Camera</code></td>\n\t      <td>Does not return a listener object as <code>Class.Workspace.CurrentCamera|CurrentCamera</code> is always used.</td>\n\t  </tr>\n\t  <tr>\n\t      <td><code>Enum.ListenerType.CFrame</code></td>\n\t      <td>Returns the <code>Datatype.CFrame</code> used in <code>Class.SoundService:SetListener()|SetListener()</code>.</td>\n\t  </tr>\n\t  <tr>\n\t      <td><code>Enum.ListenerType.ObjectPosition</code></td>\n\t      <td>Returns the <code>Class.BasePart</code> used in <code>Class.SoundService:SetListener()|SetListener()</code>.</td>\n\t  </tr>\n\t  <tr>\n\t      <td><code>Enum.ListenerType.ObjectCFrame</code></td>\n\t      <td>Returns the <code>Class.BasePart</code> used in <code>Class.SoundService:SetListener()|SetListener()</code>.</td>\n\t  </tr>\n      </tbody>\n</table>\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

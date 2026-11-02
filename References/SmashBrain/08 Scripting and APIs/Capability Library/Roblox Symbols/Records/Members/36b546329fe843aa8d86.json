@@ -1,0 +1,54 @@
+{
+  "symbol_id": "classes/AvatarEditorService/methods/AvatarEditorService:GetOutfitDetailsAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AvatarEditorService.yaml",
+  "source_sha256": "16c9a7d3db295aee1822953bee2d5d516a2cb42e7c6e65e697c0fdbd72913064",
+  "member_sha256": "70e5e67ed326c1d7a62c538d819dcf497eecaea732caaf2b8274d05e348a3824",
+  "source_ordinals": [
+    18
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AvatarEditorService:GetOutfitDetailsAsync",
+      "summary": "Returns the outfit details for the given outfit.\n",
+      "description": "This function returns the outfit details for the given outfit. It accepts\none parameter: the ID of the outfit.\n\nData returns in the following format:\n\n```lua\n{\n  \"Assets\": [\n    {\n      \"AssetType\": {\n        \"Id\": 31,\n        \"Name\": \"RightLeg\"\n      },\n      \"CurrentVersionId\": 16447385805,\n      \"Id\": 11584239464,\n      \"Name\": \"Anime Female - Right Leg\",\n      \"SupportsHeadShapes\": false\n    }\n  ],\n  \"BodyColors\": {\n    \"HeadColor\": Color3(204, 142, 105),\n    \"LeftArmColor\": Color3(204, 142, 105),\n    \"LeftLegColor\": Color3(204, 142, 105),\n    \"RightArmColor\": Color3(204, 142, 105),\n    \"RightLegColor\": Color3(204, 142, 105),\n    \"TorsoColor\": Color3(204, 142, 105)\n  },\n  \"Id\": 14703770624,\n  \"IsEditable\": true,\n  \"Name\": \"Your Costume\",\n  \"OutfitType\": \"Avatar\",\n  \"PlayerAvatarType\": \"R15\",\n  \"Scale\": {\n    \"BodyType\": 0,\n    \"Depth\": 1,\n    \"Head\": 1,\n    \"Height\": 1,\n    \"Proportion\": 0,\n    \"Width\": 1\n  },\n}\n```\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "outfitId",
+          "type": "int64",
+          "default": null,
+          "summary": "The ID of the outfit whose details are being retrieved.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Dictionary",
+          "summary": "A table containing the outfit info for the retrieved outfit. See above\nfor a sample table.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AssetRead"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

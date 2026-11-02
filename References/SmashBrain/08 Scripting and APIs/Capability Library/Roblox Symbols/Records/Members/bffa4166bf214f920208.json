@@ -1,0 +1,29 @@
+{
+  "symbol_id": "datatypes/Region3/properties/Region3.Size",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/Region3.yaml",
+  "source_sha256": "043aa7d9f82308af8dcae17a898e5b53fb02fac11cc192a4b9ce8250cdd8c4a4",
+  "member_sha256": "0322a7750bfc6cb22c79a388b33f89ca2ee2029cf69bc17084dc2f4c059c7bd0",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Region3.Size",
+      "type": "Vector3",
+      "summary": "The 3D size of the `Datatype.Region3`.\n",
+      "description": "The size of the `Datatype.Region3` as a `Datatype.Vector3`, equal to\n`max - min` from the constructor arguments. Individual components may be\n**negative** if the corresponding component of `min` is greater than `max`\nin the call to `Datatype.Region3.new()`. This property is read-only.\n",
+      "default": null,
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

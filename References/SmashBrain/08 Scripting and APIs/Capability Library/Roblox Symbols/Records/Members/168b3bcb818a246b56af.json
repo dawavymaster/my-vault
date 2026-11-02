@@ -1,0 +1,61 @@
+{
+  "symbol_id": "classes/ScriptEditorService/methods/ScriptEditorService:UpdateSourceAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ScriptEditorService.yaml",
+  "source_sha256": "4e75d7381c94ecd73d41a2ae65055f13daaecf982b30b0c926b193248363f55e",
+  "member_sha256": "2cf1eb59e38c58f21eca864ae72f1061a5b08175715698b61f8998183991f98b",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ScriptEditorService:UpdateSourceAsync",
+      "summary": "Generates new content from the old script and updates the script editor if\nit's open, or the `Class.Script` instance if the script editor is closed.\n",
+      "description": "Returns the edit-time `Class.Script.Source` for the given script.\n\nThis function calls the passed callback using the old contents of the\nscript to calculate the new contents of the script.\n\nIf the script is open in the\n[Script Editor](../../../studio/script-editor.md), then it issues a\nrequest to the editor to update its source. The editor may reject this\nupdate if the `Class.Script.Source` property was out of date with the\nuser's version of the script when this function was called, in which case\nthe callback will be re-invoked and the attempt will be repeated.\n\nThe callback may not yield. If the callback returns `nil`, the operation\nis cancelled. This function yields until the operation is cancelled or\nsucceeds.\n\nIf the script is not open in the editor, the new content updates to the\nscript source, which is the text the editor would display if it is opened.\n",
+      "code_samples": [
+        "ScriptEditorService-UpdateSourceAsync"
+      ],
+      "parameters": [
+        {
+          "name": "script",
+          "type": "LuaSourceContainer",
+          "default": null,
+          "summary": "Script instance to be updated.\n"
+        },
+        {
+          "name": "callback",
+          "type": "Function",
+          "default": null,
+          "summary": "The function to return new script content.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

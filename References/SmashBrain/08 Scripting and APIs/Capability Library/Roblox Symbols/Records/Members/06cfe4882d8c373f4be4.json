@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Pose/properties/Pose.CFrame",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Pose.yaml",
+  "source_sha256": "663ea1eac1c1ebefee93d926170391320e23d484527d9b90073f6562bbf7837e",
+  "member_sha256": "0e18d6586f7ec88092cc0c99604c00c1d5c91e61dad5ac213224d4f5c923d2b5",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Pose.CFrame",
+      "summary": "This `Datatype.CFrame` applies to the `Class.Motor6D` corresponding with\nthe `Class.Pose` when the `Class.Motor6D.Transform` is changed.\n",
+      "description": "This `Datatype.CFrame` applies to the `Class.Motor6D` corresponding with\nthe `Class.Pose` when the `Class.Motor6D.Transform` is changed. The\noriginal `Class.Motor6D.C0` and `Class.Motor6D.C1` values are not changed.\n\n`Class.Pose` objects are arranged in a `Class.Keyframe` based on joint\nhierarchy. This means, that the `Class.Pose.CFrame` is applied to the\nmotor connecting the part associated with the pose to the part associated\nwith the pose's parent.\n",
+      "code_samples": [],
+      "type": "CFrame",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Animation"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "PoseBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

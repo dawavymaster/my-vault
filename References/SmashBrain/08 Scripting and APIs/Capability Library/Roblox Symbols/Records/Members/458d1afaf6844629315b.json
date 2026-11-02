@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/ValueCurve/methods/ValueCurve:SetKeys",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ValueCurve.yaml",
+  "source_sha256": "e55d88483d95d3d9af92172c5c6fec3beb73271e57f286bce15bce1974b4253b",
+  "member_sha256": "a78e9a453490c1e07364200b65076efce7e8c835eac4e895227bf6c4da193713",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ValueCurve:SetKeys",
+      "summary": "Resets this curve's keys using the `Datatype.ValueCurveKey` array passed\nas an argument.\n",
+      "description": "Resets this curve's keys using the `Datatype.ValueCurveKey` array passed\nas an argument. Keys in the `keys` array are sorted in ascending time\norder before insertion, and keys at duplicated times are removed in a\nstable manner.\n\nReturns the number of keys actually inserted. Keys previously stored in\nthis curve are removed before the keys passed as arguments are added.\n\nThe keys must all contain values of the same type. And that type must\nmatch any existing keys. Otherwise a message is printed, the keys are not\nadded, and `0` is returned.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "keys",
+          "type": "Array",
+          "default": null,
+          "summary": "Array of `Datatype.ValueCurveKey|ValueCurveKeys`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "int",
+          "summary": "Number of keys inserted.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

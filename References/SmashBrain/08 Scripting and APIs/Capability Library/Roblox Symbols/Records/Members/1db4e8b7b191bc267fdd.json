@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/HumanoidDescription/properties/HumanoidDescription.HeightScale",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/HumanoidDescription.yaml",
+  "source_sha256": "931298b3b1c184fdb779a64e5e7ffd98f9dd0b972033f6a35265867d30df0a4e",
+  "member_sha256": "73dce0d88cb391abc64fbb2b65e4118ddb68a144dee2d36bcc9bf7c7acc84b95",
+  "source_ordinals": [
+    15
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "HumanoidDescription.HeightScale",
+      "summary": "Determines by what factor the height (top-to-bottom distance) of a\n`Class.Humanoid` is scaled, as well as all accessories not attached to its\nhead.\n",
+      "description": "**HeightScale** determines by what factor the height (top-to-bottom\ndistance) of a `Class.Humanoid` is scaled, as well as all accessories not\nattached to its head. When the description is applied through\n`Class.Humanoid:ApplyDescriptionAsync()`, this value maps to a\n**BodyHeightScale** `Class.NumberValue` within the `Class.Humanoid`.\n\n#### See Also\n\n- [HumanoidDescription System](../../../characters/appearance.md#humanoiddescription),\n  for more information on `Class.HumanoidDescription`.\n- `Class.HumanoidDescription.BodyTypeScale|BodyTypeScale` and\n  `Class.HumanoidDescription.ProportionScale|ProportionScale`, which can\n  provide more realistic rig proportions\n- `Class.HumanoidDescription.HeightScale|WidthScale` and\n  `Class.HumanoidDescription.DepthScale|DepthScale`\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Scale",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

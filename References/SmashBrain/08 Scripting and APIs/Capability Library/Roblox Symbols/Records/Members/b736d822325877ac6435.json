@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/Logger/properties/Logger.Name",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Logger.yaml",
+  "source_sha256": "5d56135ad1324decf146e35b649168687fa893eba79b8339169486fd4d1beffb",
+  "member_sha256": "7bcfe30c667f02357fe2a5bad9ff6eb4b0b74ba7301449f6530e0a7041006bab",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Logger.Name",
+      "summary": "The name segment of this logger within its parent.\n",
+      "description": "The name of this logger as supplied to `Class.LogService:GetLogger()` or\n`Class.Logger:GetLogger()`. This is a single path segment and never\ncontains a `.` character. Use `Class.Logger.FullPath` for the complete\ndot-joined path.\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": [
+        "Logging"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

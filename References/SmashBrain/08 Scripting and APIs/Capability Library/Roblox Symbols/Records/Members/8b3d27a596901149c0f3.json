@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/Chat/properties/Chat.LoadDefaultChat",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Chat.yaml",
+  "source_sha256": "70b615fb1893329c848d77a859dd7c597e713ec9df67fc335f9fd28c81ef72b9",
+  "member_sha256": "cbea7a280e129e15e3a25e68c448a40bf66c7bc222933034bde70798024e467c",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Chat.LoadDefaultChat",
+      "summary": "Toggles whether the default chat framework should be automatically loaded\nwhen the game runs.\n",
+      "description": "When set to `true` (the default), the engine inserts the default Luau chat\nsystem scripts (such as `ChatScript` and `BubbleChat`) into the `Chat`\nservice at runtime. Setting this to `false` prevents the legacy chat\nframework from loading, which is useful if you are replacing it with a\ncustom chat implementation or migrating to `Class.TextChatService`.\n\nThis property defaults to `true`. It is not writable by scripts at\nruntime.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "NotAccessibleSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "This class is deprecated. Use `Class.TextChatService` instead.\n",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

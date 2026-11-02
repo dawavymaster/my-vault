@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/SoundService/properties/SoundService.CharacterSoundsUseNewApi",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SoundService.yaml",
+  "source_sha256": "74139a1816b5901b0b2482b67e809a08c60563e474d579a6a4c6116f1d586355",
+  "member_sha256": "e4479ac399d86646b9681dc4c6bfef57896f4c3049e31dd2c6e117ec51a32e86",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "SoundService.CharacterSoundsUseNewApi",
+      "summary": "Determines whether the default character sounds will use instances in the\nadvanced audio system vs. `Class.Sound|Sounds`.\n",
+      "description": "Determines which set of instances core scripts will use to create default\ncharacter sounds. If set to `Enum.RolloutState.Enabled`, it will use\ninstances in the advanced audio system such as\n`Class.AudioPlayer|AudioPlayers` and `Class.AudioEmitter|AudioEmitters`.\nIf set to `Enum.RolloutState.Disabled`, it will use instances in the\nlegacy sound system such as `Class.Sound|Sounds`.\n",
+      "code_samples": [],
+      "type": "RolloutState",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "PluginSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

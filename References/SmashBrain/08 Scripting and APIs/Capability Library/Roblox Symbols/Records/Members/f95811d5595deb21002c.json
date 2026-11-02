@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/EditableMesh/methods/EditableMesh:SetBoneName",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/EditableMesh.yaml",
+  "source_sha256": "651ee351f71685090ff2cd1583c46a71bf7e7dc20bef423a7b9e349ff05b5576",
+  "member_sha256": "9e8773541c43bf00f832e23cb67b64c772170369b9908ca2aa6b8d4c9e32bb11",
+  "source_ordinals": [
+    75
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "EditableMesh:SetBoneName",
+      "summary": "Sets the name for a bone.\n",
+      "description": "Sets the name for a bone. Bone names can be 100 characters long and must\nbe unique in the mesh.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "boneId",
+          "type": "int64",
+          "default": null,
+          "summary": "Bone ID for which to set the name.\n"
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "default": null,
+          "summary": "Bone name to set.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

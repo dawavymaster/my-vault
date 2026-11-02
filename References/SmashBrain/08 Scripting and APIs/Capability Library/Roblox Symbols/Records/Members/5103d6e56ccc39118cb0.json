@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/AnimationConstraint/properties/AnimationConstraint.LinearStrength",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AnimationConstraint.yaml",
+  "source_sha256": "ac6408c5217f72d1140fa4509eb54bf354fb3ee88c563e3509b918ab0067109c",
+  "member_sha256": "726deb3ddda56430e18b55a20d34fd1342106bb1f210d027cf1b04e96528a85c",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AnimationConstraint.LinearStrength",
+      "summary": "Controls how rigidly the constraint enforces the translational part of its\ntarget `Class.AnimationConstraint.Transform|Transform`. Higher values\ntrack the target position more stiffly.\n",
+      "description": "Controls how rigidly the constraint enforces the translational part of its\ntarget `Class.AnimationConstraint.Transform|Transform`. Only used if\n`Class.AnimationConstraint.IsKinematic|IsKinematic` is `false`. The\nresulting force is capped by\n`Class.AnimationConstraint.MaxForce|MaxForce`.\n\n`LinearStrength` uses the same normalized natural frequency definition as\n`Class.AnimationConstraint.AngularStrength|AngularStrength`,\n`LinearStrength = f / 60`, where `f` is the target natural frequency in\nHz. The default value of `1` corresponds to a target frequency of 60 Hz\nand produces strong tracking of the target position. A value of `0`\napplies no force. Values less than `1` produce a softer, more compliant\npositional response, and values greater than `1` produce a stiffer\nresponse.\n\nSplitting angular and linear parameters lets you make orientation tracking\nstiff while keeping positional tracking soft, or vice-versa. As with\n`Class.AnimationConstraint.AngularStrength|AngularStrength`, use values\nsignificantly greater than `1` with caution, as they may cause the\nsimulation to become unstable.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Compliance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics",
+        "Animation"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

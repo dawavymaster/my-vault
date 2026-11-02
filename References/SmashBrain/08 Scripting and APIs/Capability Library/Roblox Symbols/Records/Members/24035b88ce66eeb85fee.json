@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/Stats/properties/Stats.ShadowsTriangleCount",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Stats.yaml",
+  "source_sha256": "8a22b1eec1f9859a7ed1bca1216c63ba001e2bdf2d7f01c64c71a4f77176a156",
+  "member_sha256": "9c026fec298e92cf0bec088b103b52fe85934b838a2da273e7d2af929fb18189",
+  "source_ordinals": [
+    19
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Stats.ShadowsTriangleCount",
+      "summary": "A measurement of the number of triangles rendered as shadows in the game's\ncurrent scene.\n",
+      "description": "This property is a measurement of the number of triangles rendered as\nshadows in the game's current scene. A high count means there are a lot of\ntriangles used to cast shadows, which can hinder performance.\n",
+      "code_samples": [],
+      "type": "int",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,59 @@
+{
+  "symbol_id": "classes/BasePlayerGui/methods/BasePlayerGui:GetGuiObjectsAtPosition",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BasePlayerGui.yaml",
+  "source_sha256": "455883988efbde26017f4dbad494997ab126a7d021a2628634e600ae3926d1f8",
+  "member_sha256": "f9421c7a421621ff6e769ef0968f9dba85c9e015e0f59093d2818faeb5e19bd4",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "BasePlayerGui:GetGuiObjectsAtPosition",
+      "summary": "Returns a list of all `Class.GuiObject` instances occupying the given\n",
+      "description": "Takes a screen position and returns a list of all the `Class.GuiObject`\ninstances which are occupying that screen position, sorted in the order\nthey appear on screen from top to bottom as the first and last index,\nrespectively. The main use case is to get GUI objects under the player's\nmouse or touch inputs to allow for selection or highlighting.\n\nSince the child classes of `Class.BasePlayerGui` inherit this function, it\ncan be fired by container classes such as `Class.PlayerGui` and\n`Class.StarterGui`.\n",
+      "code_samples": [
+        "selecting-guis-at-a-position"
+      ],
+      "parameters": [
+        {
+          "name": "x",
+          "type": "int",
+          "default": null,
+          "summary": "The **X** position on the screen relative to the top-left corner after\nthe GUI inset is applied (see `Class.GuiService:GetGuiInset()`).\n"
+        },
+        {
+          "name": "y",
+          "type": "int",
+          "default": null,
+          "summary": "The **Y** position on the screen relative to the top-left corner after\nthe GUI inset is applied (see `Class.GuiService:GetGuiInset()`).\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Instances",
+          "summary": "A table of the `Class.GuiObject` instances that occupy the given\nscreen space.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

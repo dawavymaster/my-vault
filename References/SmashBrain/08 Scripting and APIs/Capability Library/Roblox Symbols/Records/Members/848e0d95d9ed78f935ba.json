@@ -1,0 +1,43 @@
+{
+  "symbol_id": "classes/ChangeHistoryService/methods/ChangeHistoryService:GetCanUndo",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ChangeHistoryService.yaml",
+  "source_sha256": "95fe52effe8142a5d802bd8855da4d1046b0742b2e8bbe4a0366c78fe0567520",
+  "member_sha256": "c61afe0eb320561692d3cbef798a88488b2b9a68077763cdd231e2759b6120e9",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ChangeHistoryService:GetCanUndo",
+      "summary": "Returns whether there is an action available to undo and, if so, the name\nof that action.\n",
+      "description": "Reports whether `Class.ChangeHistoryService:Undo()|Undo()` currently has\nan action available to revert. It returns a boolean that is `true` when an\nundoable waypoint exists at the current position in the undo/redo history;\nwhen that boolean is `true`, it also returns the name of the waypoint that\nthe next undo would revert.\n\nThe boolean is `false`, with no name returned, when the undo stack is\nempty because the position is already at the base waypoint, or when the\nservice is disabled (which is always the case at runtime).\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "`true` followed by the name of the action that would be undone when an\nundo is available; otherwise `false`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

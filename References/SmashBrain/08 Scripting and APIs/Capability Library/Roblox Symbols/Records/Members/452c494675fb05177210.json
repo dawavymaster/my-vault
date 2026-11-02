@@ -1,0 +1,54 @@
+{
+  "symbol_id": "classes/VideoSampler/methods/VideoSampler:GetSamplesAtTimesAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VideoSampler.yaml",
+  "source_sha256": "552bff26c67b9b6ea16afdb0613a7462d6ddd71155068cb31c04cb67a37f5573",
+  "member_sha256": "c8398e9e9b03fff802783bb89873545c9aaf88a5ab9ec794b9f3ac75416fc866",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "VideoSampler:GetSamplesAtTimesAsync",
+      "summary": "Gets image frames at the specified timestamps.\n",
+      "description": "This method allows you to get a set of image frames from a video at\nspecified timestamps as image `Datatype.Content` objects.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "times",
+          "type": "Array",
+          "default": null,
+          "summary": "An array of requested timestamps in seconds for which to retrieve\nimage frames. Each timestamp should be a number between `0` and\n`Class.VideoSampler.TimeLength|TimeLength`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "List<VideoSample>",
+          "summary": "An array of dictionary or nil values for each requested timestamp. If\na requested timestamp is out of range or the `Class.VideoSampler` was\nunable to produce a sample, the corresponding entry in the returned\narray will be nil.\n\nEach dictionary contains the following keys:\n\n- `Time` (number): The timestamp of the returned image frame in\n  seconds. This value may differ slightly from the requested\n  timestamp.\n- `Image` (`Datatype.Content`): A `Datatype.Content` with a\n  `Datatype.Content.SourceType|SourceType` of\n  `Enum.ContentSourceType.Opaque` containing the image frame at the\n  corresponding timestamp.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,115 @@
+{
+  "scope": "pure numeric construction tests only",
+  "tests": [
+    {
+      "name": "same seed and inputs repeat numeric geometry",
+      "passed": true,
+      "details": {
+        "sha256": "a9a541df629fe6d2331e1f43c544534cfbccbbd3bfbbcb97669c98d421921c2b"
+      }
+    },
+    {
+      "name": "optional element insertion and order preserve named geometry",
+      "passed": true,
+      "details": {
+        "identity": "arc-primary"
+      }
+    },
+    {
+      "name": "changed seed changes internal geometry",
+      "passed": true,
+      "details": {
+        "seedPair": [
+          7341,
+          7342
+        ]
+      }
+    },
+    {
+      "name": "full path endpoints exact for all identities",
+      "passed": true,
+      "details": {
+        "source": [
+          -2.0,
+          0.0,
+          1.15
+        ],
+        "target": [
+          2.0,
+          0.0,
+          1.15
+        ]
+      }
+    },
+    {
+      "name": "24 and 60 Hz samples agree at common absolute times",
+      "passed": true,
+      "details": {
+        "commonTimes": 16,
+        "variants": 3,
+        "maximumCoordinateDelta": 0,
+        "notClaimed": "equal interpolation or rasterization between common times"
+      }
+    },
+    {
+      "name": "linear progression is bounded and monotonic",
+      "passed": true,
+      "details": {
+        "samples": 301
+      }
+    },
+    {
+      "name": "linear has exact inactive start and clean ending",
+      "passed": true,
+      "details": {
+        "endingProgress": 1.0,
+        "endingWidth": 0.0
+      }
+    },
+    {
+      "name": "ease-in-out progression is bounded and monotonic",
+      "passed": true,
+      "details": {
+        "samples": 301
+      }
+    },
+    {
+      "name": "ease-in-out has exact inactive start and clean ending",
+      "passed": true,
+      "details": {
+        "endingProgress": 1.0,
+        "endingWidth": 0.0
+      }
+    },
+    {
+      "name": "snap-release progression is bounded and monotonic",
+      "passed": true,
+      "details": {
+        "samples": 301
+      }
+    },
+    {
+      "name": "snap-release has exact inactive start and clean ending",
+      "passed": true,
+      "details": {
+        "endingProgress": 1.0,
+        "endingWidth": 0.0
+      }
+    },
+    {
+      "name": "render-sample geometry is finite",
+      "passed": true,
+      "details": {
+        "variants": 3,
+        "timesPerVariant": 16
+      }
+    },
+    {
+      "name": "unsupported timing variant rejects",
+      "passed": true,
+      "details": {}
+    }
+  ],
+  "passed": 13,
+  "total": 13
+}

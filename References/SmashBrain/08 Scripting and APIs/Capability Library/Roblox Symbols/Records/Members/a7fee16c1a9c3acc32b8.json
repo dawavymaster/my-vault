@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/PhysicsSettings/properties/PhysicsSettings.AreContactPointsShown",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PhysicsSettings.yaml",
+  "source_sha256": "3f70ca05a428f1619143494658d2a2a550ee0434c16d3650f01ba520984ac711",
+  "member_sha256": "a234869a8847659003861d9c8aae452e9483e9524f2e14b5c7cd7d3db8da4eef",
+  "source_ordinals": [
+    11
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "PhysicsSettings.AreContactPointsShown",
+      "summary": "When set to true, sphere adorns will be drawn at the contact points of\neach part where physics interactions are occurring.\n",
+      "description": "When set to true, sphere adorns will be drawn at the contact points of\neach part where physics interactions are occurring. Each sphere also has\nan arrow drawn in 3D, facing the surface that the contact point is\ndetecting.\n\n#### Solver Variations\n\nThe behavior of this property varies depending on whether Roblox's physics\nengine is using the `PGS Physics Solver`, or the `Spring Physics Solver`.\n\nThis is controlled by the `Class.Workspace.PGSPhysicsSolverEnabled`\nproperty.\n\n##### Spring Physics Solver\n\nWhen `Class.Workspace.PGSPhysicsSolverEnabled` is set to false, the\ncontact points are color coded as listed below. The length of the arrow\nextruding from the sphere depends on how much force the contact point is\nexerting, and what the contact type is.\n\n<table>\n\t<tbody><tr>\n\t\t<th width=\"50\">Color</th>\n\t\t<th width=\"200\">Contact Type</th>\n\t\t<th>Description</th>\n\t</tr>\n\t<tr>\n\t\t<td bgcolor=\"#CCCC00\"></td>\n\t\t<td>Normal Contact</td>\n\t\t<td>Contact point with no special conditions.</td>\n\t</tr>\n\t<tr>\n\t\t<td bgcolor=\"#656500\"></td>\n\t\t<td>Resting Contact</td>\n\t\t<td>Contact point that has been active for at least 4 frames.</td>\n\t</tr>\n\t<tr>\n\t\t<td bgcolor=\"#CC0000\"></td>\n\t\t<td>Second Pass Contact</td>\n\t\t<td>Contact point that was made by a kernel joint going through a second pass. Rarely seen.</td>\n\t</tr>\n\t<tr>\n\t\t<td bgcolor=\"#CC6500\"></td>\n\t\t<td>Real-Time Contact</td>\n\t\t<td>Contact point that was made with a real-time physics body. This applies to tripped <code>Class.Humanoid</code>.</td>\n\t</tr>\n\t<tr>\n\t\t<td bgcolor=\"#0000CC\"></td>\n\t\t<td>Joint Contact</td>\n\t\t<td>Contact point that was made under the context of a physically simulated joint. This applies to Motors and Hinges.</td>\n\t</tr>\n</tbody></table>\n<b>PGS Physics Solver</b>\n\nWhen `Class.Workspace.PGSPhysicsSolverEnabled` is set to true, the contact\npoints are always colored **RED**, and the length of the arrow will always\nbe 1 stud. There are no special conditions tracked, because the PGS solver\ndoes not keep specific lookup tables for the states listed in the Spring\nSolver.\n\n<table>\n\t<tbody><tr>\n\t\t<th width=\"50\">Color</th>\n\t\t<th width=\"200\">Contact Type</th>\n\t\t<th>Description</th>\n\t</tr>\n\t<tr>\n\t\t<td bgcolor=\"#CC0000\"></td>\n\t\t<td>Normal Contact</td>\n\t\t<td>Contact point with no special conditions.</td>\n\t</tr>\n</tbody></table>\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "PluginSecurity",
+        "write": "PluginSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Display",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

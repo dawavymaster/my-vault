@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/SurfaceGuiBase/properties/SurfaceGuiBase.Active",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SurfaceGuiBase.yaml",
+  "source_sha256": "7c76b8ca6e4daf85d67a976643f27f56d887fd5e841fe99ed3eb947397438b90",
+  "member_sha256": "3ccbd5b6a8822a8f3d325b871d6d05a26c29982437453ff6d660094e00b454e0",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "SurfaceGuiBase.Active",
+      "summary": "Determines whether the `Class.SurfaceGui` sinks user input; `true` by\ndefault.\n",
+      "description": "This property determines whether the `Class.SurfaceGui` will sink input,\nfor example if the parent or `Class.SurfaceGuiBase.Adornee|Adornee` part\ncontains a `Class.ClickDetector` class like `Class.DragDetector`.\n\nNote that interactive UI elements like `Class.ImageButton|ImageButtons`\nand `Class.TextButton|TextButtons` inside a `Class.SurfaceGui` will only\nreceive user input if they are parented to the `Class.PlayerGui` (the\n`Class.SurfaceGui.Adorneee` property can be used to target a part in the\n3D world while the `Class.SurfaceGui` itself remains in the\n`Class.PlayerGui`). Additionally, the part's\n`Class.BasePart.CanQuery|CanQuery` property must be `true` for the\ninteractive UI element to receive input.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "LayerCollector"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

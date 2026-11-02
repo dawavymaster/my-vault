@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/Player/methods/Player:LoadInstance",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "305364f22d7e521b8d9fc5345a5e3bd46cbdf40cd45413293db71a2836bcc3f0",
+  "source_ordinals": [
+    31
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Player:LoadInstance",
+      "summary": "Returns an instance that was previously saved to the player with\n`Class.Player:SaveInstance()` with the same key.\n",
+      "description": "This function returns an instance that was previously saved to the player\nwith `Class.Player:SaveInstance()` with the same key. Returns `nil` if the\nkey doesn't exist.\n",
+      "code_samples": [
+        "Player-LoadInstance1"
+      ],
+      "parameters": [
+        {
+          "name": "key",
+          "type": "string",
+          "default": null,
+          "summary": "The string key under which the instance was previously saved.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Instance",
+          "summary": "The saved `Class.Instance`, or `nil` if the key does not exist.\n"
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This item is deprecated, as it may have been used for a now obsolete data\npersistence method. Please save and load player data using\n`Class.DataStoreService` for new work.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ColorCorrectionEffect/properties/ColorCorrectionEffect.Saturation",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ColorCorrectionEffect.yaml",
+  "source_sha256": "2f10ff99c7cde52a4d329d0f011be963a317710ff0ca2afd1d27e43ece9f77c1",
+  "member_sha256": "5f59b6d17e929ee0d494ccf9b4b5d3163fb5f1588a42c3fe80bae028597f28f8",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ColorCorrectionEffect.Saturation",
+      "summary": "Determines the change in intensity of colors.\n",
+      "description": "This property determines the change in intensity of pixel colors. Values\nabove `1` will cause colors to be more vivid while values below `0` will\nmake colors more dull, eventually reaching full desaturation at `-1`.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Environment"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "PostEffect"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

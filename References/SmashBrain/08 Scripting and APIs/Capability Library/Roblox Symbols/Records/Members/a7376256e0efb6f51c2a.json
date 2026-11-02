@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/Smoke/properties/Smoke.Size",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Smoke.yaml",
+  "source_sha256": "21816e30108a250581646e7a9740929d957cb9f68ff63e8473a6bfcc7e5d9cc1",
+  "member_sha256": "50e258c6f18f1145f7e7cf406aba4b875ffa2cd0a119d7ada803cfabb2b82b3e",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Smoke.Size",
+      "summary": "Determines the size of newly emit smoke particles.\n",
+      "description": "The Size property of `Class.Smoke` determines the size of the newly emit\nsmoke particles. Unlike `Class.Smoke.Color`, this property will not change\nthe size of existing particles. It must be in the range [0.1, 100]. Unlike\n`Class.ParticleEmitter.Size`, this property is only a number (not a\n`Datatype.NumberSequence`). Also note also that the size of the particles\nis not 1-to-1 with studs; in fact, the size of the smoke particle is more\nthan twice as large. At the largest size, smoke particles can render\nlarger than 200 studs wide!\n",
+      "code_samples": [
+        "Add-Smoke-to-Fire"
+      ],
+      "type": "float",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": false
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

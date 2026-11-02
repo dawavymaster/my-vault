@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/GuiService/methods/GuiService:GetGameplayPausedNotificationEnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GuiService.yaml",
+  "source_sha256": "581011d8695bc9b8bc85908f82313432abd58504462bbe128b41b7efac77269e",
+  "member_sha256": "324f25d61063dacadb4ec429fd11016d7f3920c5286a2639b65edacba5aa7975",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "GuiService:GetGameplayPausedNotificationEnabled",
+      "summary": "Returns whether or not the `Class.Player.GameplayPaused` notification has\nbeen disabled.\n",
+      "description": "This method returns whether or not the `Class.Player.GameplayPaused`\nnotification has been disabled through\n`Class.GuiService:SetGameplayPausedNotificationEnabled()|SetGameplayPausedNotificationEnabled()`.\n\nSee also `Class.Workspace.StreamingIntegrityMode` and\n`Enum.StreamingIntegrityMode` for more details on when gameplay is paused.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": "Whether or not the `Class.Player.GameplayPaused` notification has been\ndisabled.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

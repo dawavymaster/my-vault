@@ -1,0 +1,69 @@
+{
+  "symbol_id": "classes/RunService/methods/RunService:BindToRenderStep",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/RunService.yaml",
+  "source_sha256": "b522390159a1a4f16b748fd5db7c7d0d14973256d08ab3e26a4134f3d6d54adb",
+  "member_sha256": "c0920f5613dc8f69552c97f93886cdd0865c6ba858a6ee847729d2f6da8f520e",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "RunService:BindToRenderStep",
+      "summary": "Given a string name of a function and a priority, this method binds the\nfunction to `Class.RunService.PreRender`.\n",
+      "description": "The `BindToRenderStep()` function binds a custom function to be called at\na specific time during the render step. There are three main arguments:\n`name`, `priority`, and what `function` to call.\n\nAs it is linked to the client's rendering process, `BindToRenderStep()`\ncan only be called on the client.\n\n##### Name\n\nThe `name` parameter is a label for the binding and can be used with\n`Class.RunService:UnbindFromRenderStep()` if the binding is no longer\nneeded.\n\n```lua\nlocal RunService = game:GetService(\"RunService\")\n\nlocal function functionToBind() end\n\n-- Bind the function above to the binding named \"tempBinding\"\nRunService:BindToRenderStep(\"tempBinding\", 1, functionToBind)\n-- Unbind the function bound to \"tempBinding\"\nRunService:UnbindFromRenderStep(\"tempBinding\")\n```\n\n##### Priority\n\nThe `priority` of the binding is an integer; it determines when during the\nrender step to call the custom function. The lower this number, the sooner\nthe custom function will be called. If two bindings have the same\npriority, the engine will randomly pick one to run first. The default\ncontrol scripts run with these specific priorities:\n\n- Player Input: `100`\n- Camera Controls: `200` For convenience; the `Enum.RenderPriority` enum\n  can be used to determine the integer value to set a binding. For\n  example, to make a binding right before the default camera update,\n  simply subtract `1` from the camera priority level.\n\nWhen using `Enum.RenderPriority`, remember to use `.Value` at the end of\nthe desired enum. `Class.RunService:BindToRenderStep()` will not work if\njust the enum is used on its own.\n\n```lua\nlocal RunService = game:GetService(\"RunService\")\n\nlocal function beforeCamera(delta)\n\t-- Code in here will run before the default camera script\nend\n\nRunService:BindToRenderStep(\"Before camera\", Enum.RenderPriority.Camera.Value - 1, beforeCamera)\n```\n\n##### Custom Function and Delta Time\n\nThe last argument (`function`) is the custom function to call. This\nfunction will be passed one parameter called `deltaTime` which shows how\nmuch time passed between the beginning of the previous render step and the\nbeginning of the current render step.\n\nAll rendering updates will wait until the code in the render step\nfinishes. Make sure that any code called by `BindToRenderStep()` runs\nquickly and efficiently; if code takes too long, the experience visuals\nwill be choppy.\n",
+      "code_samples": [
+        "RunService-BindToRenderStep",
+        "runservice-custom-function",
+        "runservice-unbindfromrenderstep"
+      ],
+      "parameters": [
+        {
+          "name": "name",
+          "type": "string",
+          "default": null,
+          "summary": "Label for the binding which can be used with\n`Class.RunService.Unbind|Unbind` if the binding is no longer needed.\n"
+        },
+        {
+          "name": "priority",
+          "type": "int",
+          "default": null,
+          "summary": "Priority of the binding as an integer; it determines when during the\nrender step to call the custom function. The lower this number, the\nsooner the custom function will be called. If two bindings have the\nsame priority, the engine will randomly pick one to run first.\n"
+        },
+        {
+          "name": "function",
+          "type": "Function",
+          "default": null,
+          "summary": "The custom function being bound.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

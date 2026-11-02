@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/PlayerScripts/methods/PlayerScripts:RegisterComputerMovementMode",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PlayerScripts.yaml",
+  "source_sha256": "08b37908721a1a699ad704da197e613a9f0b2393473e59b066c7b8b08f5542c9",
+  "member_sha256": "f01dd1497a3c3c17b4c28ecfdf20e3d320e251b3d70cc79315152c55efe44617",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "PlayerScripts:RegisterComputerMovementMode",
+      "summary": "Registers that a computer movement mode is available to be selected from\nthe game menu.\n",
+      "description": "Adds `movementMode` to the set of `Enum.ComputerMovementMode` options a\nplayer can select in the in-experience settings menu on mouse-and-keyboard\ndevices. A new `Class.PlayerScripts` instance is pre-populated with the\ndefault computer movement modes (`Enum.ComputerMovementMode.Default`,\n`Enum.ComputerMovementMode.KeyboardMouse`, and\n`Enum.ComputerMovementMode.ClickToMove`); the first call to this method\nclears that default set so that only the modes you explicitly register are\noffered, and each later call adds one more. Registering a mode notifies\nthe settings menu so its list of movement options updates.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "movementMode",
+          "type": "ComputerMovementMode",
+          "default": null,
+          "summary": "The `Enum.ComputerMovementMode` to add to the selectable options in\nthe settings menu.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Input",
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

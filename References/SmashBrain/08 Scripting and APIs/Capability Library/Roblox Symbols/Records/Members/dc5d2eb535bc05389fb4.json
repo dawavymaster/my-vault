@@ -1,0 +1,54 @@
+{
+  "symbol_id": "classes/CaptureService/methods/CaptureService:StartUploadCaptureAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/CaptureService.yaml",
+  "source_sha256": "2de3ede844dee58542f0bb79049f4a3d815f21f9c771f8d9bffd70424de02461",
+  "member_sha256": "cfe3f67e86220ce56328420acfe7f466fd81f01366ddbadd86a032962beaf00a",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "CaptureService:StartUploadCaptureAsync",
+      "summary": "Begins uploading a capture to the asset system and returns a token used to\npoll the upload's status.\n",
+      "description": "Client-side function that begins uploading a `Class.Capture` (for example,\none from\n`Class.CaptureService:ReadCapturesFromGalleryAsync()|ReadCapturesFromGalleryAsync()`)\nto the asset system. Unlike\n`Class.CaptureService:UploadCaptureAsync()|UploadCaptureAsync()`, which\nblocks until the asset is created, this returns as soon as the upload\nstarts with a tuple of `Enum.UploadCaptureResult` and a `token` string.\nUse this when the user might leave before the upload finishes; a pending\n`UploadCaptureAsync` is lost if the player leaves. Pass the token to\n`Class.CaptureService:CheckUploadCaptureStatusAsync()|CheckUploadCaptureStatusAsync()`\nto poll for completion and the resulting asset ID.\n\nThe user must grant gallery access through\n`Class.CaptureService:PromptCaptureGalleryPermissionAsync()|PromptCaptureGalleryPermissionAsync()`;\nwithout it, the result is `Enum.UploadCaptureResult.NeedPermission`. The\ncapture must be eligible and present in the gallery. Uploads are\nrate-limited per user and return\n`Enum.UploadCaptureResult.UploadQuotaReached` when exceeded.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "capture",
+          "type": "Capture",
+          "default": null,
+          "summary": "The `Class.Capture` to upload.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "Tuple of (result: `Enum.UploadCaptureResult`, token: `string`)\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Capture"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

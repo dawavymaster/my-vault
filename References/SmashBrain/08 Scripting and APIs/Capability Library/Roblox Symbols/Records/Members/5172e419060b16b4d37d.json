@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/SpawnLocation/properties/SpawnLocation.TeamColor",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SpawnLocation.yaml",
+  "source_sha256": "615e7c2d7b714235679e113c0216bb71fbfd24c03a0595e4b4a17d5a31c9748d",
+  "member_sha256": "0dce6f997b857fc9ea8c124d66290e677ce90132a9e813b8fcfa925e795afaf2",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "SpawnLocation.TeamColor",
+      "summary": "Sets what team the `Class.SpawnLocation` is affiliated to. If\n`Class.SpawnLocation.Neutral` property is false, only\n`Class.Player|Players` with the same `Class.Player.TeamColor` as the\nspawn's TeamColor will be able to spawn there.\n",
+      "description": "The TeamColor property sets what team the `Class.SpawnLocation` is\naffiliated to. If `Class.SpawnLocation.Neutral` property is false, only\n`Class.Player|Players` with the same `Class.Player.TeamColor` as the\nspawn's TeamColor will be able to spawn there.\n\nIf `Class.SpawnLocation.AllowTeamChangeOnTouch` is true\n`Class.Player.Neutral` will be set to this property upon contact with the\nspawn.\n",
+      "code_samples": [
+        "SpawnLocation-Checkpoints"
+      ],
+      "type": "BrickColor",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Teams",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic",
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Part"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

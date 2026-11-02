@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/Player/events/Player.Idled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "dece1540d6c1fac400f0416435c69ddd6fa03da751e7a340a07dab7c3532eb9c",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Player.Idled",
+      "summary": "This event fires approximately two minutes after the engine classifies the\nplayer as idle. Time is the number of seconds that have elapsed since that\npoint.\n",
+      "description": "This event fires approximately two minutes after the engine classifies the\nplayer as idle. Time is the number of seconds that have elapsed since that\npoint. The event continues to fire every 30 seconds for as long as the\nplayer remains idle.\n\nOnce the player becomes active again, `Idled` stops firing and the elapsed\nidle time resets. There is no separate event for the transition back to\nactivity. If the player goes idle again later, `Idled` waits the same ~2\nminutes before firing again.\n\nThis event only fires in client scripts, not server scripts; use a\n`Class.RemoteEvent` to notify the server of idle players.\n\nRoblox automatically disconnects players that have been idle for at least\n20 minutes, so this event is useful for warning players that they will be\ndisconnected soon, disconnecting players prior to those 20 minutes, or\nother away from keyboard (AFK) features.\n\nTo track how often automatic disconnects occur, try correlating this event\nwith occurrences of `Class.Players.PlayerRemoving`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "time",
+          "type": "double",
+          "default": null,
+          "summary": "The time in seconds the player has been idle.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

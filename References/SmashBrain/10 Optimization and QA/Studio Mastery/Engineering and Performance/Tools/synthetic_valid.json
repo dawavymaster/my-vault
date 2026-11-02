@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "run_id": "synthetic-valid",
+  "origin": "synthetic",
+  "candidate_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "clock": {
+    "id": "server-session-1",
+    "unit": "seconds",
+    "domain": "single-server-authority"
+  },
+  "coverage": {
+    "state": "complete",
+    "expected_events": 6,
+    "closed_activations": true
+  },
+  "policies": {
+    "ordinary": {
+      "max_control_s": 0.35,
+      "max_total_control_s": 0.35,
+      "source": "synthetic fixture only, not live gameplay policy"
+    }
+  },
+  "events": [
+    {
+      "clock_id": "server-session-1",
+      "actor": "alice",
+      "generation": 1,
+      "seq": 1,
+      "t": 0.0,
+      "kind": "spawn"
+    },
+    {
+      "clock_id": "server-session-1",
+      "actor": "alice",
+      "generation": 1,
+      "seq": 2,
+      "t": 0.1,
+      "kind": "decision",
+      "activation": "a",
+      "ability": "ordinary",
+      "accepted": true
+    },
+    {
+      "clock_id": "server-session-1",
+      "actor": "alice",
+      "generation": 1,
+      "seq": 3,
+      "t": 0.2,
+      "kind": "control_begin",
+      "activation": "a"
+    },
+    {
+      "clock_id": "server-session-1",
+      "actor": "alice",
+      "generation": 1,
+      "seq": 4,
+      "t": 0.30000000000000004,
+      "kind": "control_end",
+      "activation": "a"
+    },
+    {
+      "clock_id": "server-session-1",
+      "actor": "alice",
+      "generation": 1,
+      "seq": 5,
+      "t": 0.4,
+      "kind": "damage",
+      "activation": "a",
+      "damage_id": "hit-1",
+      "target": "bob",
+      "amount": 10
+    },
+    {
+      "clock_id": "server-session-1",
+      "actor": "alice",
+      "generation": 1,
+      "seq": 6,
+      "t": 0.5,
+      "kind": "cleanup",
+      "activation": "a"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/HumanoidDescription/properties/HumanoidDescription.RightLegColor",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/HumanoidDescription.yaml",
+  "source_sha256": "931298b3b1c184fdb779a64e5e7ffd98f9dd0b972033f6a35265867d30df0a4e",
+  "member_sha256": "307a8302dc5f7305af355ef40cf0165cbfad5408378bb62fc9dbdc8fb2b5b7a0",
+  "source_ordinals": [
+    29
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "HumanoidDescription.RightLegColor",
+      "summary": "Determines the `Class.BodyColors.RightLegColor3` and\n`Class.BodyColors.RightLegColor` of a Humanoid when applied.\n",
+      "description": "**RightLegColor** determines the `Class.BodyColors.RightLegColor3` and\n`Class.BodyColors.RightLegColor` of a `Class.Humanoid` when the\ndescription is `Class.Humanoid:ApplyDescriptionAsync()|applied`. For R15\nand Rthro rigs, this property controls both the upper, lower, and foot\nparts of the right leg.\n\nSee also:\n\n- [HumanoidDescription System](../../../characters/appearance.md#humanoiddescription),\n  for more information on `Class.HumanoidDescription`.\n- `Class.HumanoidDescription.HeadColor|HeadColor`,\n  `Class.HumanoidDescription.TorsoColor|TorsoColor`,\n  `Class.HumanoidDescription.LeftArmColor|LeftArmColor`,\n  `Class.HumanoidDescription.RightArmColor|RightArmColor`, and\n  `Class.HumanoidDescription.LeftLegColor|LeftLegColor`, which are similar\n  properties that also control body colors\n- `Class.HumanoidDescription.RightLeg|RightLeg`, which controls the mesh\n  used for this limb\n- `Class.HumanoidDescription.Pants|Pants`, which can apply a texture to\n  this limb\n",
+      "code_samples": [],
+      "type": "Color3",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Body Colors",
+      "serialization": {
+        "can_load": true,
+        "can_save": false
+      },
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

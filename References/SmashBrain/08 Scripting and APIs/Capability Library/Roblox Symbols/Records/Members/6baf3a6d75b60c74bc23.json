@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/StudioService/properties/StudioService.UseLocalSpace",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/StudioService.yaml",
+  "source_sha256": "f7e9a5ad6bd697851650fe11cda310cbfe105b6ad02acec1e2107a618260da2a",
+  "member_sha256": "48c974c694371cd896bc6b1c99d565655d668986c3fd57d62b4a6ea6f11e1d91",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "StudioService.UseLocalSpace",
+      "summary": "Determines whether Studio tools will use local space of an object or\nglobal space.\n",
+      "description": "**UseLocalSpace** determines whether the Studio movement/rotation tools\nwill manipulate a part's `Class.BasePart.CFrame|CFrame` using the local\nspace of an object or global space. By default, this setting is toggled\nwith <kbd>Ctrl</kbd><kbd>L</kbd> or <kbd>⌘</kbd><kbd>L</kbd>. Plugins can\nread from this property if they implement their own object movement tools.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": false
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,52 @@
+{
+  "symbol_id": "classes/Mouse/properties/Mouse.Hit",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Mouse.yaml",
+  "source_sha256": "2dfbc823e52dd6c65f1c81a3051eaef895627098ad45d971ddd6f081210c1da4",
+  "member_sha256": "d453960022e0641156b67b993e2b3fef8300952574f2273a4cfd54a5f6294679",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Mouse.Hit",
+      "summary": "The `Datatype.CFrame` of the mouse's position in 3D space.\n",
+      "description": "This property indicates `Datatype.CFrame` of the mouse's position in 3D\nspace. Note that `Class.Mouse.TargetFilter` and its descendants will be\nignored.\n\nDevelopers can get obtain the position of Hit like so:\n\n```\nlocal position = mouse.Hit.Position\n```\n\nHit is often used by `Class.Tool|Tools` to fire a weapon towards the mouse\nin third person.\n\nDevelopers looking for the `Class.BasePart` the mouse is pointing at\nshould use `Class.Mouse.Target`.\n\n#### How is Mouse.Hit calculated?\n\nThe position of the Hit CFrame is calculated as the point of intersection\nbetween the mouse's internal `Datatype.Ray` (an extended version of\n`Class.Mouse.UnitRay`) and an object in 3D space (such as a part).\n\nThe orientation of the Hit CFrame corresponds with the direction of the\n`Class.Mouse.UnitRay`.\n\n```\nlocal unitRayDirection = mouse.UnitRay.Direction\nlocal mouseHitDirection = mouse.Hit.lookVector\n-- unitRayDirection ≈ mouseHitDirection\n-- the vectors are approximately equal\n```\n\nNote, the roll of the `Class.Workspace.CurrentCamera` is not used when\ncalculating the orientation of the Hit `Datatype.CFrame`.\n\nThe mouse's internal ray extends for 1,000 studs. If the mouse is not\npointing at an object in 3D space (for example when pointing at the sky),\nthis property will be 1,000 studs away from the\n`Class.Workspace.CurrentCamera`.\n",
+      "code_samples": [
+        "Mouse-Hit-Laser-Beam",
+        "mouse-origin-v-mouse-hit"
+      ],
+      "type": "CFrame",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

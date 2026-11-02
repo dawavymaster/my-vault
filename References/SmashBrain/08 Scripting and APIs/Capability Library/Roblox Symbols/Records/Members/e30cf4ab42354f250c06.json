@@ -1,0 +1,58 @@
+{
+  "symbol_id": "classes/Humanoid/methods/Humanoid:MoveTo",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "1d8beec4c61414a95f0cab73dda6edd955aa2a4bb72dea0828e202f06bce94b4",
+  "source_ordinals": [
+    25
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Humanoid:MoveTo",
+      "summary": "Causes the `Class.Humanoid` to attempt to walk to the given location by\nsetting the `Class.Humanoid.WalkToPoint` and `Class.Humanoid.WalkToPart`\nproperties.\n",
+      "description": "This method causes the `Class.Humanoid` to attempt to walk to a given\nlocation by setting the `Class.Humanoid.WalkToPoint|WalkToPoint` and\n`Class.Humanoid.WalkToPart|WalkToPart` properties, corresponding to the\n`location` and `part` parameters.\n\nIf the `part` parameter is specified, the `Class.Humanoid` will still\nattempt to walk to the `location` parameter's point. However, if the\n`part` moves, the point will move to be at the same position **relative to\nthe part**.\n\nNote that the movement operation will time out after 8 seconds if the\nhumanoid doesn't reach its goal (this timeout exists so that humanoids do\nnot get stuck waiting for `Class.Humanoid.MoveToFinished|MoveToFinished`\nto fire). If you don't want this to happen, call `MoveTo()` at a repeated\ninterval so that the timeout keeps resetting.\n\n`Class.Humanoid:MoveTo()|MoveTo()` ends if any of the following conditions\napply:\n\n- The character arrives at its destination, assuming a ~1 stud threshold\n  to account for various humanoid speeds and framerates.\n\n- The character gets stuck and the timer expires.\n\n- The value of either `Class.Humanoid.WalkToPoint|WalkToPoint` or\n  `Class.Humanoid.WalkToPart|WalkToPart` changes.\n\n- A script calls `Class.Humanoid:Move()|Move()` with a new `moveDirection`\n  parameter.\n\n- A script changes the `Class.BasePart.CFrame|CFrame` property of the\n  humanoid's `Class.Humanoid.RootPart|RootPart`.\n",
+      "code_samples": [
+        "humanoid-moveto-without-time-out"
+      ],
+      "parameters": [
+        {
+          "name": "location",
+          "type": "Vector3",
+          "default": null,
+          "summary": "The position to set `Class.Humanoid.WalkToPoint` to.\n"
+        },
+        {
+          "name": "part",
+          "type": "Instance",
+          "default": "nil",
+          "summary": "The `Class.BasePart` to set `Class.Humanoid.WalkToPart` to.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AvatarBehavior"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,59 @@
+{
+  "symbol_id": "classes/MarketplaceService/events/MarketplaceService.PromptGamePassPurchaseFinished",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MarketplaceService.yaml",
+  "source_sha256": "c90a421df354f891085850ea4e96c8d489b34276bf221578179efe0bb074b86f",
+  "member_sha256": "5411a53a5c4a256dab2ab4eb1500a8cf54630c029f1210968a67582935ee7271",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "MarketplaceService.PromptGamePassPurchaseFinished",
+      "summary": "Fires when a purchase prompt for a pass is closed.\n",
+      "description": "This event fires when a purchase prompt for a\n[pass](../../../production/monetization/passes.md) closes. For example,\nwhen a user receives the purchase prompt and clicks **Cancel**, or when\nthey receive a success or error message and click **OK**.\n\n#### See Also\n\n- For repeatable **developer product** purchase prompts, use\n  `Class.MarketplaceService.PromptProductPurchaseFinished|PromptProductPurchaseFinished`.\n- For **affiliate gear sales** or other assets, use\n  `Class.MarketplaceService.PromptPurchaseFinished|PromptPurchaseFinished`.\n- For more information on saving and replicating user data like purchases\n  and progress, see\n  [Implementing player data and purchases](https://devforum.roblox.com/t/implementing-player-data-and-purchasing-systems/2839941).\n",
+      "code_samples": [
+        "handling-gamepass"
+      ],
+      "parameters": [
+        {
+          "name": "player",
+          "type": "Instance",
+          "default": null,
+          "summary": "The `Class.Player` who received the prompt.\n"
+        },
+        {
+          "name": "gamePassId",
+          "type": "int64",
+          "default": null,
+          "summary": "The ID number of the pass shown in the prompt. Not to be confused with\nan asset ID.\n"
+        },
+        {
+          "name": "wasPurchased",
+          "type": "boolean",
+          "default": null,
+          "summary": "Indicates if the user pressed **OK** (true), **Cancel** (false) on the\npurchase prompt, or if the purchase prompt errored (false).\n\nWhen `PromptGamePassPurchaseFinished` fires, it updates the cache used\nby\n`Class.MarketplaceService:UserOwnsGamePassAsync()|UserOwnsGamePassAsync()`\nto reflect the current ownership state.\n\n`PromptGamePassPurchaseFinished` should only be listened to in a\nserver script. When used on the server, values such as `wasPurchased`\nreflect the final outcome of the purchase attempt. When used in a\nlocal script, these values should not be relied on for validation or\ngame logic.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "PromptExternalPurchase"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/Player/properties/Player.Character",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "c038cdae0921ddf2f195ddecbd44c1a867ce68ab2273aff21d3a129de061dcf3",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Player.Character",
+      "summary": "A `Class.Model` controlled by the player that contains a `Class.Humanoid`,\nbody parts, scripts, and other objects.\n",
+      "description": "This property contains a reference to a `Class.Model` containing a\n`Class.Humanoid`, body parts, scripts, and other objects required for\nsimulating the player's avatar in-experience. The model is parented to the\n`Class.Workspace` but it may be moved. It is automatically loaded when\n`Class.Players.CharacterAutoLoads` is `true` and it can be manually loaded\notherwise using `Class.Player:LoadCharacterAsync()|LoadCharacterAsync()`.\n\nInitially this property is `nil` and it is set when the player's character\nfirst spawns. Use the `Class.Player.CharacterAdded|CharacterAdded` event\nto detect when a player's character properly loads, and the\n`Class.Player.CharacterRemoving|CharacterRemoving` event to detect when\nthe character is about to despawn. Avoid using\n`Class.Object:GetPropertyChangedSignal()` on this property.\n\nNote that `Class.LocalScript|LocalScripts` that are cloned from\n`Class.StarterGui` or `Class.StarterPack` into a player's\n`Class.PlayerGui` or `Class.Backpack` respectively are often run before\nthe old character model is replaced, so `Class.Player.Character` may refer\nto the old model whose `Class.Instance.Parent|Parent` property is `nil`.\nTherefore, in a `Class.LocalScript` under `Class.StarterGui` or\n`Class.StarterPack`, it is advisable to make sure the parent of\n`Character` is not `nil` before using it, for example:\n",
+      "code_samples": [
+        "Player-Character"
+      ],
+      "type": "Model",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

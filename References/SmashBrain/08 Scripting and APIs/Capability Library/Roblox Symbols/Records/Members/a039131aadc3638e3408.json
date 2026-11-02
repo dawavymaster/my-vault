@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/Path2D/methods/Path2D:GetTangentOnCurve",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Path2D.yaml",
+  "source_sha256": "b0394274e6fb7bae16d29896d4ce5d75e7a44bd101f62aa5263e0a74a1764e49",
+  "member_sha256": "d519dbd5d7c0c1593ed0225cdf9c5055471fd84e24fca470c4cceb163db13530",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Path2D:GetTangentOnCurve",
+      "summary": "Returns the tangent at a given value in parameter space.\n",
+      "description": "Returns the tangent at a given `t` value in parameter space where `t` is a\nvalue between `0` and `1` (inclusive). Throws an error if the\n`Class.Path2D` has less than two control points.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "t",
+          "type": "float",
+          "default": null,
+          "summary": "The value to query the `Class.Path2D` at.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Vector2",
+          "summary": "The tangent in parameter space.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

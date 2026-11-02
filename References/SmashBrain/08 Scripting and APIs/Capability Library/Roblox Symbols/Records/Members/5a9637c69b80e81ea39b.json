@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/Humanoid/methods/Humanoid:UnequipTools",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "13842285f296b54d8d42280424b09248dc7a90dcf8f42aaee81a531cdac20c30",
+  "source_ordinals": [
+    35
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Humanoid:UnequipTools",
+      "summary": "Unequips any `Class.Tool` currently equipped by the `Class.Humanoid`.\n",
+      "description": "This method unequips any `Class.Tool` currently equipped by the\n`Class.Humanoid`. The unequipped `Class.Tool` will be parented to the\n`Class.Backpack` of the `Class.Player` associated with the\n`Class.Humanoid`.\n\nIf no `Class.Tool` is equipped, this method will do nothing.\n\nAlthough `Class.Tool|Tools` can be equipped by NPCs, this method only\nworks on `Class.Humanoid|Humanoids` with a corresponding `Class.Player`,\nas a `Class.Backpack` object is required to parent the unequipped\n`Class.Tool` to.\n\nSee also `Class.Humanoid:EquipTool()`.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AvatarBehavior"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

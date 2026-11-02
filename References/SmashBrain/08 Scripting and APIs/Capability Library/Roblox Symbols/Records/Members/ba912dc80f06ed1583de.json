@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/TextChatService/properties/TextChatService.PlatformIntegratedChat",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextChatService.yaml",
+  "source_sha256": "303df4257784e0036ff24b2676c8f9e6e34e9084a995182c6daaa95212d50120",
+  "member_sha256": "3ae41ec6d6793f1d2c55749299befc0c5389b67cd631012a24525a93deaef46f",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextChatService.PlatformIntegratedChat",
+      "summary": "Determines whether platform-integrated chat is enabled for the experience.\nRequires `RobloxScript` security.\n",
+      "description": "Requires `RobloxScript` security; not accessible from experience scripts.\nControls whether platform-integrated chat is enabled for the experience.\nWhen set to `Enum.RolloutState.Enabled`,\n`Class.TextChatService.OnIncomingMessage` and\n`Class.TextChannel.OnIncomingMessage` callbacks from developer scripts are\nnot invoked, and only CoreScripts can set those callbacks. When set to\n`Enum.RolloutState.Disabled`, behavior is explicitly disabled. Defaults to\n`Enum.RolloutState.Default`.\n",
+      "code_samples": [],
+      "type": "RolloutState",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "RobloxScriptSecurity",
+        "write": "RobloxScriptSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

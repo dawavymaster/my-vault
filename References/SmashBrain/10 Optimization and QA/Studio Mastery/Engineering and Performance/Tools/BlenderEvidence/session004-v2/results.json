@@ -1,0 +1,107 @@
+{
+  "scope": "disposable background Blender4.4.3 to GLB to Blender4.4.3 only",
+  "started_utc": "2026-10-25T11:05:58.828578+00:00",
+  "finished_utc": "2026-10-25T11:06:00.553498+00:00",
+  "blender_version": "4.4.3",
+  "build_hash": "802179c51ccc",
+  "binary": "C:\\Program Files\\Blender Foundation\\Blender 4.4\\blender.exe",
+  "script_sha256": "a7ab41f85d58bbe3015250d49205bd2b65f7bcd550dfd18b86143fc6da87d6b1",
+  "source_files": [
+    {
+      "path": "C:\\Program Files\\Blender Foundation\\Blender 4.4\\4.4\\scripts\\modules\\bpy\\utils\\__init__.py",
+      "sha256": "7d25c6b97b9abbafcfb390b663ba5bfdd7f0d0b6d8a6fb9eddb51ff977422842"
+    },
+    {
+      "path": "C:\\Program Files\\Blender Foundation\\Blender 4.4\\4.4\\scripts\\addons_core\\io_scene_gltf2\\__init__.py",
+      "sha256": "bab11349f82a79c8301ce79ffbe9591bc0838ce192e8efc8374b54d125a12312"
+    },
+    {
+      "path": "C:\\Program Files\\Blender Foundation\\Blender 4.4\\4.4\\scripts\\addons_core\\io_scene_gltf2\\blender\\exp\\animation\\keyframes.py",
+      "sha256": "164924f12d71a3876197ec541e7c7e65f625213ef947e8c0954eab80f3e3bc7c"
+    },
+    {
+      "path": "C:\\Program Files\\Blender Foundation\\Blender 4.4\\4.4\\scripts\\addons_core\\io_scene_gltf2\\blender\\exp\\animation\\sampled\\object\\sampler.py",
+      "sha256": "3b8e2f52ef8bc81c2c7c424fcfbd107af098b33bfc9aeae06767974baf651f8a"
+    },
+    {
+      "path": "C:\\Program Files\\Blender Foundation\\Blender 4.4\\4.4\\scripts\\addons_core\\io_scene_gltf2\\blender\\imp\\animation_node.py",
+      "sha256": "5fcda6905c3c60912366973153518b1e10a9fb30f221f7d3a51876b306ae3845"
+    }
+  ],
+  "checks": [
+    {
+      "name": "installed Blender is 4.4.3",
+      "passed": true,
+      "details": "4.4.3"
+    },
+    {
+      "name": "source constraint affects evaluated location",
+      "passed": true,
+      "details": 10.930691719957416
+    },
+    {
+      "name": "baseline integer sample geometry survives",
+      "passed": true,
+      "details": 1.018524616398517e-06
+    },
+    {
+      "name": "baseline subframe pulse loss is exposed",
+      "passed": true,
+      "details": 1.0000006264562602
+    },
+    {
+      "name": "baseline other geometry remains close",
+      "passed": false,
+      "details": 0.01823159957670884
+    },
+    {
+      "name": "dense timebase preserves all declared quarter samples",
+      "passed": true,
+      "details": 1.018524616398517e-06
+    },
+    {
+      "name": "integer-rate encoded seconds match helper",
+      "passed": true,
+      "details": 0.0
+    },
+    {
+      "name": "fractional matched roundtrip passes integer geometry",
+      "passed": true,
+      "details": 1.018524616398517e-06
+    },
+    {
+      "name": "fractional encoded-seconds discrepancy is detected",
+      "passed": true,
+      "details": -0.003998066902160424
+    },
+    {
+      "name": "dense timebase keeps intended seconds",
+      "passed": true,
+      "details": 0.0
+    },
+    {
+      "name": "constraints become baked representation",
+      "passed": true,
+      "details": 0
+    },
+    {
+      "name": "each export contains one merged animation",
+      "passed": true,
+      "details": {
+        "integer-rate": 1,
+        "fractional-rate": 1,
+        "dense-timebase": 1
+      }
+    }
+  ],
+  "passed": 11,
+  "total": 12,
+  "success": false,
+  "limits": [
+    "Not an actual Roblox R6 rig or production action.",
+    "No Studio or Eclipse operation.",
+    "Sampled geometry does not prove continuous artistic quality.",
+    "Observed timing discrepancy applies to this installed exporter route and fixture.",
+    "Constraint evaluation is baked; editable constraint semantics are not retained."
+  ]
+}

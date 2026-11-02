@@ -1,0 +1,33 @@
+{
+  "symbol_id": "libraries/task/functions/task.synchronize",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/libraries/task.yaml",
+  "source_sha256": "05aceb742bb8975de3b285fc9da532b666dab83b663e4ac1bb3c338954840b2f",
+  "member_sha256": "76dda8375d276d43ec1c43c5b4df7171a78511e9fd01f2fca0e1b1f11666fd03",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "task.synchronize",
+      "summary": "Causes the following code to be run in serial.\n",
+      "description": "If the calling script is currently running in a parallel execution phase,\n`synchronize()` suspends the script and the script will be resumed in the\nnext serial execution phase. If the calling script is currently running in\na serial execution phase, `synchronize()` returns immediately and has no\neffect.\n\nOnly scripts which are descendants of an `Class.Actor` may call this\nmethod. If a script outside of an `Class.Actor` calls this method, an\nerror will be raised. `Class.ModuleScript|ModuleScripts` may also call\n`synchronize()` as long as the instantiation of the module calling it was\nrequired by a script that is a descendant of an `Class.Actor`.\n\nFor more information, see\n[Parallel Luau](../../../scripting/multithreading.md).\n",
+      "parameters": [],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "code_samples": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "library",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

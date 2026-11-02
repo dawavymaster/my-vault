@@ -1,0 +1,58 @@
+{
+  "symbol_id": "classes/DataModel/events/DataModel.ServerRestartScheduled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DataModel.yaml",
+  "source_sha256": "6ccd3a610059f42a9384fddbb5fb2daa45fc687c813f83d168b5e0343d5503a5",
+  "member_sha256": "f8d0d5cc108702854b3c44fbc2777b8eb17bc6a3a656a6978aab6dedea36452d",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "DataModel.ServerRestartScheduled",
+      "summary": "Fires on the server when the server has been scheduled to restart.\nProvides the scheduled restart time, source, and custom attributes.\n",
+      "description": "Fires when the server has been scheduled to restart, for example when you\nrestart servers from the Creator Hub or\n[Open Cloud](https://create.roblox.com/docs/cloud/reference/features/universes#Restarts_LaunchRestart)\nto [release an experience update](../../../projects/update-games.md), or\nwhen Roblox needs to restart servers for infrastructure maintenance.\n\nYou can use this event to inform players on the server of the impending\nrestart. You could then let them save their progress or teleport them to\nupdated servers at the most convenient time for your game.\n",
+      "code_samples": [
+        "DataModel-ServerRestartScheduled1"
+      ],
+      "parameters": [
+        {
+          "name": "restartTime",
+          "type": "DateTime",
+          "default": null,
+          "summary": "A `Datatype.DateTime` indicating when the server is scheduled to shut\ndown. The actual restart may happen slightly after this projected\ntime, but not before.\n"
+        },
+        {
+          "name": "source",
+          "type": "CloseReason",
+          "default": null,
+          "summary": "An `Enum.CloseReason` describing what triggered the restart. The value\nwill be `Enum.CloseReason.DeveloperUpdate` for experience updates, and\n`Enum.CloseReason.RobloxMaintenance` for server maintenance updates.\n"
+        },
+        {
+          "name": "attributes",
+          "type": "Dictionary",
+          "default": null,
+          "summary": "A dictionary of developer-supplied metadata associated with the\nrestart. If no attributes are provided, then this will be an empty\ntable.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "ServerCommunication"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "ServiceProvider"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

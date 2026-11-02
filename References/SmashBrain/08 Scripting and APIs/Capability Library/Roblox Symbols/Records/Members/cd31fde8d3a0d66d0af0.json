@@ -1,0 +1,37 @@
+{
+  "symbol_id": "classes/Camera/events/Camera.InterpolationFinished",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Camera.yaml",
+  "source_sha256": "2a0c038e5cb21dbc34610adc5be64bbe604e8222a83edf2cc2b2b08c779c0ee6",
+  "member_sha256": "df53fd36ae3202241fc71d995a91058fc31942ac86033ff498913e1243d1c8bf",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Camera.InterpolationFinished",
+      "summary": "Fired when the `Class.Camera` has finished interpolating\nusing`Class.Camera:Interpolate()|Interpolate()`.\n",
+      "description": "This event fires when the `Class.Camera` has finished interpolating using\nthe `Class.Camera:Interpolate()` method. It will not fire if a tween is\ninterrupted due to `Class.Camera:Interpolate()` being called again.\n\nYou are advised to use `Class.TweenService` to animate the `Class.Camera`\ninstead, as it is more reliable and provides more options for easing\nstyles.\n",
+      "code_samples": [],
+      "parameters": [],
+      "tags": [],
+      "deprecation_message": "This event has been deprecated. Instead use `Class.TweenService` to\nsmoothly animate the `Class.Camera`.\n",
+      "security": "None",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

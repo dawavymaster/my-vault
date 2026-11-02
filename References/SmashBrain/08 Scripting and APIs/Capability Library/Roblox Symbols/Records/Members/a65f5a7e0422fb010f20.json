@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/SurfaceGui/properties/SurfaceGui.SizingMode",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SurfaceGui.yaml",
+  "source_sha256": "f81867f935a2f332b8688372ff6e6217ba85bd025c5b0868bd4072e7de2a7d6e",
+  "member_sha256": "c4e19b711acfc4035abf816fadeacc6d1e36475568d7d9be0cacb212b8cc6fb1",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "SurfaceGui.SizingMode",
+      "summary": "Determines whether the `Class.SurfaceGui` will render at a fixed size or\nscale with its size in studs.\n",
+      "description": "When set to `Enum.SurfaceGuiSizingMode.PixelsPerStud` (default), the\n`Class.SurfaceGui` renders with a variable size based on\n`Class.SurfaceGui.PixelsPerStud|PixelsPerStud` and the surface's size in\nstuds.\n\nWhen set to `Enum.SurfaceGuiSizingMode.FixedSize`, the `Class.SurfaceGui`\nrenders with a fixed size set through\n`Class.SurfaceGui.CanvasSize|CanvasSize`.\n",
+      "code_samples": [],
+      "type": "SurfaceGuiSizingMode",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Sizing",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "SurfaceGuiBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

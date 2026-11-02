@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/SocialService/methods/SocialService:ShowSelfView",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SocialService.yaml",
+  "source_sha256": "574cd9b785d9d91e8688c0b7828cefe24475dc74083c43147d5b81b8284554a6",
+  "member_sha256": "8ef6686edc70237aa295852a4e191f08c745a6dc0af409948d66026c6c029ba0",
+  "source_ordinals": [
+    14
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "SocialService:ShowSelfView",
+      "summary": "Shows the calling player's self view.\n",
+      "description": "Shows the calling player's self view. If this method is called while the\nself view is already visible, it does nothing.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "selfViewPosition",
+          "type": "SelfViewPosition",
+          "default": "LastPosition",
+          "summary": "The position to place the self view .\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Social"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

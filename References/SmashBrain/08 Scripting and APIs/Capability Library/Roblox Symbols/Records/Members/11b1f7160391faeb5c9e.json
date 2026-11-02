@@ -1,0 +1,64 @@
+{
+  "symbol_id": "datatypes/SecurityCapabilities/methods/SecurityCapabilities:Remove",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/SecurityCapabilities.yaml",
+  "source_sha256": "3803ba0c2505c81f146af9ba8510e0d619f2e2aa4614fb8022ad59e52bb8f23a",
+  "member_sha256": "efea712ded183627e984a01db3b271a450f9e0cb7d8d5d0f6f919ad31084989b",
+  "source_ordinals": [
+    2,
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "SecurityCapabilities:Remove",
+      "summary": "Returns a new set of capabilities with zero or more deletions.\n",
+      "description": "Returns a new set of capabilities with zero or more deletions.\n`Enum.SecurityCapability` items not present in the original set are\nignored.\n",
+      "parameters": [
+        {
+          "name": "...",
+          "type": "SecurityCapability",
+          "default": null,
+          "summary": "Zero or more `Enum.SecurityCapability` values to remove from the set.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "SecurityCapabilities",
+          "summary": "A new set with the specified capabilities removed.\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    },
+    {
+      "name": "SecurityCapabilities:Remove",
+      "summary": "Returns a new set of capabilities with the provided set deleted.\n",
+      "description": "Returns a new set of capabilities with the provided set deleted.\n`Enum.SecurityCapability` items not present in the original set are\nignored.\n",
+      "parameters": [
+        {
+          "name": "capabilities",
+          "type": "SecurityCapabilities",
+          "default": null,
+          "summary": "A `SecurityCapabilities` set whose items are removed from the\noriginal.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "SecurityCapabilities",
+          "summary": ""
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

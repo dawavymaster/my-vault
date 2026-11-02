@@ -1,0 +1,52 @@
+{
+  "symbol_id": "libraries/math/functions/math.lerp",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/libraries/math.yaml",
+  "source_sha256": "c572ebb5479b204829bdbad0f3eb17f28c74ab0a8e47589fd8f22f52720dc9fb",
+  "member_sha256": "5045ddb88982ba796ca91bd8abdb20a731c9ae789403b091011edeadc0a78dce",
+  "source_ordinals": [
+    18
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "math.lerp",
+      "summary": "Returns the linear interpolation between `a` and `b`.\n",
+      "description": "Returns the linear interpolation between `a` and `b` based on the factor\n`t`.\n\nThis function uses the formula `a`+`(b-a)`\\*`t`. `t` is typically between\n`0` and `1` but values outside this range are acceptable.\n",
+      "parameters": [
+        {
+          "name": "a",
+          "type": "number",
+          "default": null,
+          "summary": "The starting value.\n"
+        },
+        {
+          "name": "b",
+          "type": "number",
+          "default": null,
+          "summary": "The ending value.\n"
+        },
+        {
+          "name": "t",
+          "type": "number",
+          "default": null,
+          "summary": "The interpolation factor, typically between `0` and `1`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "number",
+          "summary": "The interpolated value between `a` and `b`.\n"
+        }
+      ],
+      "tags": [],
+      "code_samples": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "library",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

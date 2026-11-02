@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/BodyPartDescription/properties/BodyPartDescription.HeadShape",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BodyPartDescription.yaml",
+  "source_sha256": "7ee1d1a1f46bba869adeb6d6a6b8760bdef5985db7232218dca15dd51a57c2c1",
+  "member_sha256": "07940d4e0008cda632d59317a5125c5bcac268858e58895498d4c2df2a4a0e07",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BodyPartDescription.HeadShape",
+      "summary": "Specifies the head shape identifier to apply to a Dynamic Head when this\n`Class.BodyPartDescription` is applied.\n",
+      "description": "**HeadShape** specifies a Classic Head shape identifier to apply to a\ncompatible Dynamic Head. This property is only relevant when\n`Class.BodyPartDescription.BodyPart|BodyPart` is set to\n`Enum.BodyPart|Head` and `Class.BodyPartDescription.AssetId|AssetId`\nreferences a Dynamic Head that supports head shapes.\n\n#### Example\n\n```lua\nlocal AvatarEditorService = game:GetService(\"AvatarEditorService\")\n\n-- Get available head shapes for the user\nlocal headShapes = AvatarEditorService:GetHeadShapesAsync(userId)\n\n-- Create a BodyPartDescription for a Dynamic Head with a Classic shape\nlocal bodyPartDescription = Instance.new(\"BodyPartDescription\")\nbodyPartDescription.BodyPart = Enum.BodyPart.Head\nbodyPartDescription.AssetId = dynamicHeadAssetId\nbodyPartDescription.HeadShape = headShapes[1] -- Apply the first owned head shape\nbodyPartDescription.Parent = humanoidDescription\n\n-- Apply the description\nhumanoid:ApplyDescriptionAsync(humanoidDescription)\n```\n\nSee also:\n\n- `Class.AvatarEditorService:GetHeadShapesAsync()`, which returns head\n  shape identifiers that can be used with this property\n- `Class.BodyPartDescription.AssetId|AssetId`, which specifies the Dynamic\n  Head asset to apply the shape to\n- `Class.BodyPartDescription.BodyPart|BodyPart`, which must be set to\n  `Enum.BodyPart|Head` for this property to have effect\n- `Class.Humanoid:ApplyDescriptionAsync()`, which applies the description\n  containing this `Class.BodyPartDescription`\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

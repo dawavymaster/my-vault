@@ -1,0 +1,60 @@
+{
+  "symbol_id": "classes/AssetService/methods/AssetService:CreateEditableImageAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AssetService.yaml",
+  "source_sha256": "44605093ec1bbabbb7eecf9ffe139040bf3e4a77011fd78fe989f16e2b93c2c1",
+  "member_sha256": "037ec0294d79df8b0de429bf0fa91ebb07ea032bb5587354c5aa9a6e9fdbe5db",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AssetService:CreateEditableImageAsync",
+      "summary": "Creates a new `Class.EditableImage` object populated with the given image.\n",
+      "description": "Creates a new `Class.EditableImage` object populated with the given\ntexture. Non-asset texture IDs such as `rbxthumb://` are supported. If\nusing an image asset, it must be associated with and/or owned by a creator\nof the experience, or it must have been created inside the experience. If\nthe device-specific editable memory budget is exhausted, creation will\nfail and this method will return `nil`.\n\nSee the `Class.EditableImage` documentation for special considerations\nwhen using this API.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "content",
+          "type": "Content",
+          "default": null,
+          "summary": "Reference to asset content stored externally or as an object within\nthe place, wrapping a single value of one of the supported\n`Enum.ContentSourceType` values.\n"
+        },
+        {
+          "name": "editableImageOptions",
+          "type": "Dictionary?",
+          "default": null,
+          "summary": "Table containing options for the created `Class.EditableImage`.\nCurrently no options are available since resizing via\n`Class.EditableImage.Size|Size` is not supported.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "EditableImage",
+          "summary": "A new `Class.EditableImage` containing the provided image.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AssetRead"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

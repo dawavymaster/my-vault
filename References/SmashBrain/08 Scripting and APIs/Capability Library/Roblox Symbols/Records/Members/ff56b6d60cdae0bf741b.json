@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/Plugin/methods/Plugin:IsActivatedWithExclusiveMouse",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Plugin.yaml",
+  "source_sha256": "89a91bfee8b616b48648789c5cf32f4902d227d674ae37d1a1a1b1c20cc8d876",
+  "member_sha256": "15fe5f51935ef15358a3f5c6c4926051b7548fac94a92d0cf3d9610aa6bfd216",
+  "source_ordinals": [
+    18
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Plugin:IsActivatedWithExclusiveMouse",
+      "summary": "Returns `true` if this plugin is currently active with an exclusive mouse.\n",
+      "description": "This function returns `true` if this plugin is currently active with an\nexclusive mouse, after having been activated via the\n`Class.Plugin:Activate()|Activate()` function. If this returns `true`, a\n`Class.PluginMouse` can be retrieved via\n`Class.Plugin:GetMouse()|GetMouse()`.\n\n#### See Also\n\n- `Class.Plugin.Deactivation|Deactivation` which fires when the plugin is\n  deactivated.\n- `Class.Plugin.Unloading|Unloading` which fires immediately before the\n  plugin is unloaded or reloaded via uninstallation, deactivation, or\n  updating.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": "Whether this plugin is currently active with an exclusive mouse.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

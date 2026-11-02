@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/Humanoid/methods/Humanoid:GetBodyPartR15",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "878122f4bdb3c6b8985174aabeeca1450fed0b395e482a2cd89c91d695fec69a",
+  "source_ordinals": [
+    12
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Humanoid:GetBodyPartR15",
+      "summary": "Pass a body part to this method (the body part should be a sibling of\nHumanoid, and a child of a Model) to get the `Enum.BodyPartR15` of the\n`Class.Part`.\n",
+      "description": "This method returns what `Enum.BodyPartR15` a `Class.Part` is, or\n`Enum.BodyPartR15.Unknown` if the part is not an R15 body part. This\nmethod allows developers to retrieve player body parts independent of what\nthe actual body part names are, instead returning an enum.\n\nIt can be used in conjunction with `Class.Humanoid:ReplaceBodyPartR15()`.\nFor example, if a player's body part touches something, this function will\nreturn get a part instance. Developers can then look up what part of the\nbody that was, like head or arm. Then depending on what that part was,\ndevelopers can either perform some gameplay action or replace that part\nwith some other part - perhaps showing damage.\n\nThis method can be useful for games where hit location is important. For\nexample, it can be used to determine if a player is hit in the leg and\nthen slow them down based on the injury.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "part",
+          "type": "Instance",
+          "default": null,
+          "summary": "The specified part being checked to see if it is an R15 body part.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "BodyPartR15",
+          "summary": "The specified part's R15 body part type or unknown if the part is not\na body part.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AvatarBehavior"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

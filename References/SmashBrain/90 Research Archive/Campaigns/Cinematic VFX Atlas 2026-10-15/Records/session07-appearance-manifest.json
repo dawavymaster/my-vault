@@ -1,0 +1,374 @@
+{
+  "title": "Width-only VFX appearance refinement",
+  "rootSessionStartedUtc": "2026-10-16T10:30:07Z",
+  "authoringRunStartedUtc": "2026-10-16T10:33:29.999411+00:00",
+  "packagedUtc": "2026-10-16T10:46:09.975411+00:00",
+  "scope": "Original offline appearance comparison and display diagnostic; no runtime execution.",
+  "software": {
+    "Python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "NumPy": "2.5.3",
+    "Pillow": "12.3.0"
+  },
+  "change": {
+    "field": "trailWidthAtBirth",
+    "baseline": 2.8,
+    "wider": 4.6,
+    "units": "pixel halfwidth amplitude; actual halfwidth adds0.25 and shrinks with normalized age"
+  },
+  "visualReview": {
+    "method": "Author directly inspected width-comparison.png, trail-only-comparison.png and minification-comparison.png. No continuous playback or audio. Sequence sheets are saved but not claimed separately inspected.",
+    "observations": [
+      "Wider history has fuller body but linked rounded pieces remain conspicuous; width did not create a smooth ribbon.",
+      "Cyan head retains same authored pixels and path; heavier body changes its surrounding hierarchy.",
+      "Dark-background remainder becomes more noticeable; light-background old fragments remain weak.",
+      "Half-size tiles make individual pieces less distinguishable; this is loss of displayed detail, not repaired continuity."
+    ],
+    "decision": "Keep the width-only comparison and all limitations; no additional appearance parameter changed."
+  },
+  "testGroups": {
+    "authoring": {
+      "passed": 13,
+      "total": 13
+    },
+    "independentExport": {
+      "passed": 14,
+      "total": 14
+    }
+  },
+  "artifactCounts": {
+    "nativeRGBAFrames": 32,
+    "reproducedPriorBaselineFrames": 16,
+    "newWidthVariantFrames": 16,
+    "atlases": 2,
+    "diagnosticSheets": 5,
+    "externalReferenceVideos": 0,
+    "liveGameChanges": 0
+  },
+  "sources": [
+    {
+      "url": "https://create.roblox.com/docs/effects/trails.md",
+      "saved": "Sources/roblox-trails.txt",
+      "retrievedUtc": "2026-10-16T10:33:28.923459+00:00",
+      "sha256": "02eebf45f39b5598be501a32136743358ef06054047b25c1aa24ae2153fd813a",
+      "bytes": 9211,
+      "scope": "Width from attachment spacing, appearance and viewing-angle/quality-setting boundaries."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Trail.yaml",
+      "saved": "Sources/Trail.yaml.txt",
+      "retrievedUtc": "2026-10-16T10:33:29.310566+00:00",
+      "sha256": "ab793ac5eec5ddb20b1a08e4cdbd599e1a7d30146794c3064d2a37542ef161d9",
+      "bytes": 20368,
+      "scope": "WidthScale, LightEmission, LightInfluence, FaceCamera; relevant sections only."
+    },
+    {
+      "url": "https://www.leagueoflegends.com/en-us/news/dev/clarity-in-league/",
+      "saved": "Sources/riot-clarity.html.txt",
+      "retrievedUtc": "2026-10-16T10:33:29.689509+00:00",
+      "sha256": "de2bf6b80766aa650cf2eca62d5785a3de3953c75ba7cccd9b9ac62b01b846d3",
+      "bytes": 217212,
+      "scope": "Primary production guidance on hierarchy, visual noise, silhouette and visual/gameplay agreement, not Roblox API evidence."
+    }
+  ],
+  "notes": [
+    {
+      "path": "03 VFX/Cinematic Atlas/VFX appearance refinement lab/A wider streak can make its beads more obvious.md",
+      "bodyWords": 522,
+      "sha256": "2ec4c6749a0e4ee246bd4d75249dcbc51becd48c95e4b70a416cc66c3e5302ca"
+    },
+    {
+      "path": "03 VFX/Cinematic Atlas/VFX appearance refinement lab/A stronger trail body can compete with its moving head.md",
+      "bodyWords": 529,
+      "sha256": "61cab9b4d861ee360964650db49667b6b7c2ed5a5dbdfb60dd14636b70ea8c62"
+    },
+    {
+      "path": "03 VFX/Cinematic Atlas/VFX appearance refinement lab/More coverage does not solve a weak light-background tail.md",
+      "bodyWords": 516,
+      "sha256": "f892396a067446d6b0521893a4256b36e8e2421150ed1352fc5fc4adcdc40e8d"
+    },
+    {
+      "path": "03 VFX/Cinematic Atlas/VFX appearance refinement lab/The same width reads differently after minification.md",
+      "bodyWords": 523,
+      "sha256": "6af8fb628fb45cd3012f068aa92177bcaa4f785c45ff7f920834f0cddf731967"
+    },
+    {
+      "path": "03 VFX/Cinematic Atlas/VFX appearance refinement lab/An unchanged cleanup clock can have a different visible tail.md",
+      "bodyWords": 524,
+      "sha256": "9634afe1bcc6b0fa8eb0e115684b362d3df93087ef532e2aa9bcaa4065eac39a"
+    },
+    {
+      "path": "03 VFX/Cinematic Atlas/VFX appearance refinement lab/Ask an AI appearance assistant for a comparison and a verdict.md",
+      "bodyWords": 537,
+      "sha256": "352822a5b414f82891ba2b7ac40646ae4f84281226e784b90278341b2aa482f6"
+    }
+  ],
+  "bodyWords": 3151,
+  "artifacts": [
+    {
+      "path": "appearance_lab.py",
+      "bytes": 5797,
+      "sha256": "c9d90a4844a57f5af4fb9e38a2b4f534e036cd338e310f6cb6072fec5f100936"
+    },
+    {
+      "path": "appearance_verify.py",
+      "bytes": 4182,
+      "sha256": "28822b1c144a413e074d38b485232e655e02ae1602ababd0bebbefa985379c4f"
+    },
+    {
+      "path": "atlas-baseline.png",
+      "bytes": 25110,
+      "sha256": "53644107ab7fff51cbfde5f1e24622cad46cea9b1f42fcfd23a2992536b2f6fd"
+    },
+    {
+      "path": "atlas-wider.png",
+      "bytes": 27416,
+      "sha256": "43c1dcc2392531d65bfa41156da9a866b1c12a202812f037c27f7597cd2ae460"
+    },
+    {
+      "path": "baseline/000.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "baseline/001.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "baseline/002.png",
+      "bytes": 1546,
+      "sha256": "8dcaebcb207403a7e93f5dde1b18a1d0c20ae10e82f16574c13efc1c34630827"
+    },
+    {
+      "path": "baseline/003.png",
+      "bytes": 2366,
+      "sha256": "581a95d5a80411bf804ddaaf67cd2e2e1670476e24aa668b47972cd8a892f1b8"
+    },
+    {
+      "path": "baseline/004.png",
+      "bytes": 2933,
+      "sha256": "dedecab45a9449a5e865dafcd0068779f64a384ec7a43c02102dec62101880af"
+    },
+    {
+      "path": "baseline/005.png",
+      "bytes": 3128,
+      "sha256": "05cae39bd727481201767fb8c2e7dbdfe828a5debf1aff2347d7aad61dada7a0"
+    },
+    {
+      "path": "baseline/006.png",
+      "bytes": 2849,
+      "sha256": "80b9cc65b83a532f4c52003cf88f56aef99824fb8ba95257811b602a06b881ae"
+    },
+    {
+      "path": "baseline/007.png",
+      "bytes": 2533,
+      "sha256": "6590e81a0112b8e3b34327fc54ebeaa45571fad7e8ff837603d2e6f80e53fc92"
+    },
+    {
+      "path": "baseline/008.png",
+      "bytes": 2584,
+      "sha256": "f9deed556f455129228eac8598c1b70ed6dae24d0ed044b646f7ecc00fb1be9c"
+    },
+    {
+      "path": "baseline/009.png",
+      "bytes": 2902,
+      "sha256": "2c3a709d4e5733c9e7460c575675689f89bc2b21e1542aeaebdce0744c6befc6"
+    },
+    {
+      "path": "baseline/010.png",
+      "bytes": 2037,
+      "sha256": "00156cf384da97d2d6cc6d0eb4e9bb99055c9cd0a089f063543451bb98d1a443"
+    },
+    {
+      "path": "baseline/011.png",
+      "bytes": 1460,
+      "sha256": "e1b718e73f44e85ff1919f238f688dcfded24b9d165610a89aec3ad1f4579f6e"
+    },
+    {
+      "path": "baseline/012.png",
+      "bytes": 865,
+      "sha256": "94163e55075f8b67d53beffd4704b01bbe4426a8564fbf9d3ae3dc3186e79afe"
+    },
+    {
+      "path": "baseline/013.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "baseline/014.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "baseline/015.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "baseline-spec.json",
+      "bytes": 861,
+      "sha256": "afbcea2a52c44271ad27068677a68ea1e681517de2a04b8070f6f46162b7402f"
+    },
+    {
+      "path": "baseline_renderer.py",
+      "bytes": 10491,
+      "sha256": "5351a9b5db0975bca8c28d3a101c434181116298f0f7859a8b67ef7b33b990a7"
+    },
+    {
+      "path": "experiment.json",
+      "bytes": 11986,
+      "sha256": "ff2734c5b01c414a265faba4a6581512f8f29ebec4c63af371733fec9cf8adf9"
+    },
+    {
+      "path": "independent-audit.json",
+      "bytes": 6688,
+      "sha256": "88e41e9adf471a08b1e7075f0f3889ee59b0dd8a1f9254864f01ec6d42d89575"
+    },
+    {
+      "path": "minification-comparison.png",
+      "bytes": 61197,
+      "sha256": "e8ea0f4eb9b8ed226cb4494a742021ec9c00edccc6e2071eb506cf525901ea6a"
+    },
+    {
+      "path": "README.txt",
+      "bytes": 1072,
+      "sha256": "639f0114a1a0fbe3a8d9761e610bca4f160839dc2c44dca0c1ee5cebedc509e9"
+    },
+    {
+      "path": "sequence-baseline.png",
+      "bytes": 40916,
+      "sha256": "39bc0b2175d4beb32eb2129aa1780c9514970128d70ec9aa8ccc5c254da1f145"
+    },
+    {
+      "path": "sequence-wider.png",
+      "bytes": 42977,
+      "sha256": "9ee8f48b99c562c0338c6f8391804172d4d52f16bda3b6e5ebd1a12db227c614"
+    },
+    {
+      "path": "Sources/riot-clarity.html.txt",
+      "bytes": 217212,
+      "sha256": "de2bf6b80766aa650cf2eca62d5785a3de3953c75ba7cccd9b9ac62b01b846d3"
+    },
+    {
+      "path": "Sources/roblox-trails.txt",
+      "bytes": 9211,
+      "sha256": "02eebf45f39b5598be501a32136743358ef06054047b25c1aa24ae2153fd813a"
+    },
+    {
+      "path": "Sources/Trail.yaml.txt",
+      "bytes": 20368,
+      "sha256": "ab793ac5eec5ddb20b1a08e4cdbd599e1a7d30146794c3064d2a37542ef161d9"
+    },
+    {
+      "path": "sources.json",
+      "bytes": 1256,
+      "sha256": "5261d691d247024f88823114c73ca477c8da0f93b9b49519ef5c9c2d8926d431"
+    },
+    {
+      "path": "spec-baseline.json",
+      "bytes": 861,
+      "sha256": "afbcea2a52c44271ad27068677a68ea1e681517de2a04b8070f6f46162b7402f"
+    },
+    {
+      "path": "spec-wider.json",
+      "bytes": 861,
+      "sha256": "9a45811418db56b3c8a63063fa5eb3fb7cd9e89bc822cc476f37be46fc6f9fa1"
+    },
+    {
+      "path": "trail-only-comparison.png",
+      "bytes": 64161,
+      "sha256": "031348e85bc5dd4dbba9d444b217e80a3c31403133da0430f9587f7a5cc1a91f"
+    },
+    {
+      "path": "wider/000.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "wider/001.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "wider/002.png",
+      "bytes": 1717,
+      "sha256": "bd911b485de455612bc0139b416c373316b53405b492d226ed21cf44b5a9cf3d"
+    },
+    {
+      "path": "wider/003.png",
+      "bytes": 2613,
+      "sha256": "d01020e0f40fc4c5369f20c9f52613acd5704681ae2b79aab38a311e78222f55"
+    },
+    {
+      "path": "wider/004.png",
+      "bytes": 3182,
+      "sha256": "8a205c2bf38f737edfe15fb83dd2bdb90326c3af312f596a2f9099df9228efbc"
+    },
+    {
+      "path": "wider/005.png",
+      "bytes": 3377,
+      "sha256": "e559f76072d042c4e23e2bc44d9487a275c969c3ffceebd8a19074b2c9c4b93e"
+    },
+    {
+      "path": "wider/006.png",
+      "bytes": 3058,
+      "sha256": "e5b475d44134edacdf009e6810328dd49ac0aa56e48289dacad5cc785520fc76"
+    },
+    {
+      "path": "wider/007.png",
+      "bytes": 2795,
+      "sha256": "ae801c4c07b43a74ca149a53bedab8684380060a37e039a33929ce0d7c215f70"
+    },
+    {
+      "path": "wider/008.png",
+      "bytes": 2789,
+      "sha256": "a88a496d9115ca8a4c8e64597f7088863726368a4d6228e8b53f27cd7de60028"
+    },
+    {
+      "path": "wider/009.png",
+      "bytes": 3140,
+      "sha256": "c1f49640a0eafa31791081881a3ddf9f12b634f9468e800f4972a2416d3b111a"
+    },
+    {
+      "path": "wider/010.png",
+      "bytes": 2266,
+      "sha256": "884759535a94154594c937192befc0c3fb79305453617508dde904bd401ac0d9"
+    },
+    {
+      "path": "wider/011.png",
+      "bytes": 1570,
+      "sha256": "21607e28d0e19f5b5d1e7216598001d743dd34bd6c0641c50855078caf935085"
+    },
+    {
+      "path": "wider/012.png",
+      "bytes": 897,
+      "sha256": "4d079b92adfa7478135fc52f21aa927764c48fd91247a86cdf84393d1cc9645c"
+    },
+    {
+      "path": "wider/013.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "wider/014.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "wider/015.png",
+      "bytes": 303,
+      "sha256": "ebc1aa4f470d89b5be0ba0202cd89bcba474c899bdd3c9cb4145411ac3203de9"
+    },
+    {
+      "path": "width-comparison.png",
+      "bytes": 71509,
+      "sha256": "274b443b6f23ada91adda86f52cdc96fb898fb8e3ce2233fd0920d9d8183ac01"
+    }
+  ],
+  "limits": [
+    "One appearance intervention; no perceptual score, game-context review, continuous viewing or runtime/ML execution.",
+    "A larger mask alters final coverage/overlap even with unchanged per-segment opacity.",
+    "Minification is a separate viewing diagnostic using Pillow, not Roblox GPU sampling.",
+    "All baseline frames duplicate the prior retained control intentionally."
+  ]
+}

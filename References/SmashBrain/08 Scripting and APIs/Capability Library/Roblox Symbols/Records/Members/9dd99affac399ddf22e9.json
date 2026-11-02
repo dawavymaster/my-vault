@@ -1,0 +1,40 @@
+{
+  "symbol_id": "libraries/bit32/functions/bit32.bxor",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/libraries/bit32.yaml",
+  "source_sha256": "c8db8c7c6266b97e54147b8093ed4bf0903f3dc3dad18c958b5c9a98e5772b6a",
+  "member_sha256": "a938629ff8b0296e90c3d586e93574c5d40b4808857971060be78edbcec162b7",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "bit32.bxor",
+      "summary": "Returns the bitwise XOR of all provided numbers.\n",
+      "description": "Returns the bitwise XOR of all provided numbers.\n\nEach bit is tested against the following truth table:\n\n<table>\n  <thead>\n    <tr>\n      <th>A</th>\n      <th>B</th>\n      <th>Output</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td>0</td>\n      <td>0</td>\n      <td>0</td>\n    </tr>\n    <tr>\n      <td>1</td>\n      <td>0</td>\n      <td>1</td>\n    </tr>\n    <tr>\n      <td>0</td>\n      <td>1</td>\n      <td>1</td>\n    </tr>\n    <tr>\n      <td>1</td>\n      <td>1</td>\n      <td>0</td>\n    </tr>\n  </tbody>\n</table>\n\n<img src=\"../../../assets/engine-api/libraries/bit32/XOR.png\" width=\"580\" alt=\"Bitwise XOR of 3 numbers\" />\n",
+      "parameters": [
+        {
+          "name": "numbers",
+          "type": "Tuple",
+          "default": null,
+          "summary": "The numbers to combine with bitwise XOR.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "number",
+          "summary": "The bitwise XOR of all provided numbers.\n"
+        }
+      ],
+      "tags": [],
+      "code_samples": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "library",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

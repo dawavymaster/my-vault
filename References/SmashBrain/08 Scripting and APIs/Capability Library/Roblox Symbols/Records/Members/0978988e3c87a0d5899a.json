@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/ControllerPartSensor/properties/ControllerPartSensor.LadderSearchHeight",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ControllerPartSensor.yaml",
+  "source_sha256": "6cd9328aaac73e301c78cd4a08c9fe26bc4269b3e6ac50f556c32937205b05d0",
+  "member_sha256": "b6d69bb57aa0033ef0ae7caa915664d0cd5684e9af2827c5437e1a7bd4e82bfb",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ControllerPartSensor.LadderSearchHeight",
+      "summary": "The upper bound, in studs, of the vertical region the sensor searches for\na ladder when `Class.ControllerPartSensor.SensorMode` is set to a ladder\nmode.\n",
+      "description": "Top of the vertical extent the sensor scans for a climbable ladder, in\nstuds relative to the sensor's parent `Class.BasePart`. Together with\n`Class.ControllerPartSensor.LadderSearchOffset`, it defines the height\nrange: the region extends upward to `LadderSearchHeight` minus\n`LadderSearchOffset`.\n\nDefaults to `6`; clamped to non-negative values.\n\nOnly affects sensing when `Class.ControllerPartSensor.SensorMode` is a\nladder mode such as `Enum.SensorMode.Ladder`. Because `SensorMode`\ndefaults to `Enum.SensorMode.Floor`, this has no effect until `SensorMode`\nis changed.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Input",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "ControllerSensor"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

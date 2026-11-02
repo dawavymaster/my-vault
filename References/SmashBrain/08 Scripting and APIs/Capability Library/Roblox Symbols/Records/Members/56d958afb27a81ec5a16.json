@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/PitchShiftSoundEffect/properties/PitchShiftSoundEffect.Octave",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PitchShiftSoundEffect.yaml",
+  "source_sha256": "05e62b74467c269eef9547ec1dfbe1364f0e97e8409c25b797198b85f8edf69f",
+  "member_sha256": "1babd47ea37e16f4cd39dd3784c17e8083e14d5633983f165d3deb6f62a8cb9e",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "PitchShiftSoundEffect.Octave",
+      "summary": "The percentage to shift the original pitch.\n",
+      "description": "Range: 0.5 to 2 (default 1.25) The percentage to shift the original pitch.\nSetting this to its minimum (0.5) lowers the octave by 1, setting this to\nits maximum (2) increases the octave by 1.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "LegacySound"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "SoundEffect"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

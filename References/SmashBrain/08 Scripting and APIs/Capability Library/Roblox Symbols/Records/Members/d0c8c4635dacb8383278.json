@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/GuiService/methods/GuiService:DismissNotification",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GuiService.yaml",
+  "source_sha256": "581011d8695bc9b8bc85908f82313432abd58504462bbe128b41b7efac77269e",
+  "member_sha256": "404592f51db63283749d9913d324c861a13e688023a5cba4fa6d74f1d3f95c4c",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "GuiService:DismissNotification",
+      "summary": "Dismisses a notification previously shown by\n`Class.GuiService:SendNotification()|SendNotification()`.\n",
+      "description": "Dismisses the notification identified by `notificationId`, which is the\nstring returned when the notification was created with\n`Class.GuiService:SendNotification()|SendNotification()`. If the\nnotification was created with an `OnDismiss` callback, that callback is\ninvoked. Returns `true` when a matching notification is found and\ndismissed, or `false` when no active notification has the given\n`notificationId`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "notificationId",
+          "type": "string",
+          "default": null,
+          "summary": "The identifier returned by\n`Class.GuiService:SendNotification()|SendNotification()` for the\nnotification to dismiss.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": "`true` if a matching notification was found and dismissed; `false` if\nno active notification has the given `notificationId`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

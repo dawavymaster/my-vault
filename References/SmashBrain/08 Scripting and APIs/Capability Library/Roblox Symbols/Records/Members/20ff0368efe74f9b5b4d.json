@@ -1,0 +1,54 @@
+{
+  "symbol_id": "classes/SocialService/events/SocialService.CallInviteStateChanged",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SocialService.yaml",
+  "source_sha256": "574cd9b785d9d91e8688c0b7828cefe24475dc74083c43147d5b81b8284554a6",
+  "member_sha256": "98d598bc4bcdf5ae2f69aebeaef10c215c47a0c8fa7ae873cbbdbe92e3e471f6",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "SocialService.CallInviteStateChanged",
+      "summary": "Fires when a player's call invite state changes.\n",
+      "description": "This event fires when a player's call invite state changes.\n",
+      "code_samples": [
+        "SocialService-CallInviteStateChanged"
+      ],
+      "parameters": [
+        {
+          "name": "player",
+          "type": "Instance",
+          "default": null,
+          "summary": "The `Class.Player` instance of the player who had a call invite state\nchange.\n"
+        },
+        {
+          "name": "inviteState",
+          "type": "InviteState",
+          "default": null,
+          "summary": "The new call invite state.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Social"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

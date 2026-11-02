@@ -1,0 +1,54 @@
+{
+  "symbol_id": "classes/MemoryStoreQueue/methods/MemoryStoreQueue:GetSizeAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MemoryStoreQueue.yaml",
+  "source_sha256": "9eb46e630dcf207595c413ff351792d6e429426a2a49069ea68805de23b0f580",
+  "member_sha256": "170a8ca4230947f5e26ff0d80ade28e073463476ec85e4c0101954c7fcf48ecc",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "MemoryStoreQueue:GetSizeAsync",
+      "summary": "Gets the size of the queue.\n",
+      "description": "Returns the number of items currently in the queue. By default the\nreturned count includes invisible items -- items that have been read with\n`Class.MemoryStoreQueue:ReadAsync()` but not yet removed and whose\ninvisibility timeout has not expired. Set the `excludeInvisible` parameter\nto `true` to omit these items from the count; it defaults to `false`. This\nmethod yields until the size is retrieved.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "excludeInvisible",
+          "type": "boolean",
+          "default": false,
+          "summary": "Determines whether to exclude invisible items from the size count.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "int",
+          "summary": "The number of items currently in the queue. Items that have been read\nbut not yet removed (invisible items) are included in the count unless\n`excludeInvisible` is `true`.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DataStore"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

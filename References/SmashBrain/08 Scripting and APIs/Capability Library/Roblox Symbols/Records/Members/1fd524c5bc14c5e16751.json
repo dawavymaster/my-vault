@@ -1,0 +1,86 @@
+{
+  "symbol_id": "datatypes/Rect/constructors/Rect.new",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/Rect.yaml",
+  "source_sha256": "7a8e30ff88b06e8f928b9f1a772fd89f1160cd00c9ecbcc54aab7ebfd137a2d5",
+  "member_sha256": "98544ddf34f2e759ab4b2d664b345292b09c149a245679dd4ae5b88507254e68",
+  "source_ordinals": [
+    0,
+    1,
+    2
+  ],
+  "member_kind": "constructors",
+  "source_members": [
+    {
+      "name": "Rect.new",
+      "summary": "Returns a new **Rect** with zero `Datatype.Vector2` positions.\n",
+      "description": "Constructs a new **Rect** with two zero `Datatype.Vector2` positions.\n",
+      "parameters": [],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    },
+    {
+      "name": "Rect.new",
+      "summary": "Returns a new **Rect** from the given `Datatype.Vector2` positions.\n",
+      "description": "Constructs a new **Rect** given two `Datatype.Vector2` positions: `min` as\nthe top-left corner and `max` as the bottom-right corner.\n",
+      "parameters": [
+        {
+          "name": "min",
+          "type": "Vector2",
+          "default": null,
+          "summary": "One corner of the rectangle as a `Datatype.Vector2`. The constructor\ncomputes the component-wise minimum of `min` and `max` to determine\nthe top-left corner.\n"
+        },
+        {
+          "name": "max",
+          "type": "Vector2",
+          "default": null,
+          "summary": "The other corner of the rectangle as a `Datatype.Vector2`. The\nconstructor computes the component-wise maximum of `min` and `max` to\ndetermine the bottom-right corner.\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    },
+    {
+      "name": "Rect.new",
+      "summary": "Returns a new **Rect** using the first and last two arguments as\ncoordinates for corners.\n",
+      "description": "Constructs a new **Rect** using `minX` and `minY` as coordinates for the\ntop-left corner, and `maxX` and `maxY` as coordinates for the bottom-right\ncorner.\n",
+      "parameters": [
+        {
+          "name": "minX",
+          "type": "number",
+          "default": null,
+          "summary": "The X coordinate of the top-left corner of the rectangle.\n"
+        },
+        {
+          "name": "minY",
+          "type": "number",
+          "default": null,
+          "summary": "The Y coordinate of the top-left corner of the rectangle.\n"
+        },
+        {
+          "name": "maxX",
+          "type": "number",
+          "default": null,
+          "summary": "The X coordinate of the bottom-right corner of the rectangle.\n"
+        },
+        {
+          "name": "maxY",
+          "type": "number",
+          "default": null,
+          "summary": "The Y coordinate of the bottom-right corner of the rectangle.\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/MatchmakingService/methods/MatchmakingService:InitializeServerAttributesForStudio",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MatchmakingService.yaml",
+  "source_sha256": "01158d048942083e0c7ec12aae394ad51d4dbc1d5b4a4ff6848656ab0e51c9bc",
+  "member_sha256": "72576562a5921afef6cda3a6755b534e5a3cb7a4da59464924179b96c367f856",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "MatchmakingService:InitializeServerAttributesForStudio",
+      "summary": "Initiates the server attribute schema and its values to test in Studio.\n",
+      "description": "Initiates the server attribute schema and its values to test in Studio.\nThis method is optional and has no effect when running outside of Studio.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "serverAttributes",
+          "type": "Dictionary",
+          "default": null,
+          "summary": "An array of attribute name-value pairs.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "Returns `true` if the call succeeded. Otherwise, returns `false` and\nan error message.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

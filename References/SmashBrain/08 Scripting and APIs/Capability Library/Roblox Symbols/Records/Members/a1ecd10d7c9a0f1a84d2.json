@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/StudioScreenshotCapture/properties/StudioScreenshotCapture.BufferStatus",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/StudioScreenshotCapture.yaml",
+  "source_sha256": "51c9bc7e6aea671f170c0a1be58a67d788267d2d9c668d5e0f99d3e7661c47da",
+  "member_sha256": "4cd9e62a6eab56143c6b2fcfe3a39cfcb6abe11a18df481a055bdf77fc5c5446",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "StudioScreenshotCapture.BufferStatus",
+      "summary": "Reflects the current state of the capture as its image data is produced.\n",
+      "description": "The `Enum.StudioCaptureBufferStatus` describing where the capture is in\nits lifecycle. Defaults to `Enum.StudioCaptureBufferStatus.NotStarted`, is\nset to `Enum.StudioCaptureBufferStatus.Pending` while the image is being\ncaptured and encoded, becomes `Enum.StudioCaptureBufferStatus.Ready` once\nthe image data is available, and becomes\n`Enum.StudioCaptureBufferStatus.Error` if the capture fails. Only when the\nvalue is `Enum.StudioCaptureBufferStatus.Ready` does\n`Class.StudioScreenshotCapture:GetBuffer()|GetBuffer()` return image data;\notherwise that method raises an error. This property is read-only.\n",
+      "code_samples": [],
+      "type": "StudioCaptureBufferStatus",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "PluginSecurity",
+        "write": "PluginSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

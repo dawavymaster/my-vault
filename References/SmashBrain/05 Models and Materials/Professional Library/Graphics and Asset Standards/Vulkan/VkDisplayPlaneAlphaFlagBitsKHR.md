@@ -1,0 +1,70 @@
+---
+title: "VkDisplayPlaneAlphaFlagBitsKHR"
+tags: ["graphics-reference", "vulkan", "comparative-engineering"]
+date: "2026-10-24"
+type: "licensed-reference"
+review_status: "automated-conversion-not-individually-reviewed"
+implementation_tested: false
+source_url: "https://github.com/KhronosGroup/Vulkan-Docs/blob/a8b088a3fae12c8575407ea90c7c09bd653db923/chapters/VK_KHR_surface/wsi.adoc"
+license: "CC-BY-4.0"
+---
+
+# VkDisplayPlaneAlphaFlagBitsKHR
+
+> **Applicability:** Comparative renderer/engine engineering. These native graphics APIs are NOT callable from ordinary Roblox Luau, Eclipse Animator or VFX Forge.
+
+Source: [pinned upstream entry](https://github.com/KhronosGroup/Vulkan-Docs/blob/a8b088a3fae12c8575407ea90c7c09bd653db923/chapters/VK_KHR_surface/wsi.adoc). Copyright 2014-2026 The Khronos Group Inc. Copyright (c) 2021 BlackBerry Limited. Copyright (c) 2018-2020 The Brenwill Workshop Ltd. Copyright (c) 2018-2020 Google LLC Copyright (c) 2025 Huawei Technologies Co. Ltd. Copyright (c) 2018-2020 Nintendo Copyright (c) 2018-2022 NVIDIA Corporation. Converted from generated reference source; generated declarations and validity are included. All documented Vulkan extensions were selected for documentation, not asserted as supported on any device.
+
+Adapted for SmashBrain by Codex on 2026-10-24: markup conversion, local navigation, source scope filtering and an applicability notice were added. This is not endorsed by Khronos. Automated conversion; not individually reviewed or implemented. [License and conversion details](../LICENSES%20AND%20PROVENANCE.md).
+
+## Name
+VkDisplayPlaneAlphaFlagBitsKHR - Alpha blending type
+
+## C Specification
+
+Bits which can be set in
+[VkDisplaySurfaceCreateInfoKHR](VkDisplaySurfaceCreateInfoKHR.md)::`alphaMode`, specifying the type of
+alpha blending to use on a display, are:
+
+```c
+typedef enum VkDisplayPlaneAlphaFlagBitsKHR {
+    VK_DISPLAY_PLANE_ALPHA_OPAQUE_BIT_KHR = 0x00000001,
+    VK_DISPLAY_PLANE_ALPHA_GLOBAL_BIT_KHR = 0x00000002,
+    VK_DISPLAY_PLANE_ALPHA_PER_PIXEL_BIT_KHR = 0x00000004,
+    VK_DISPLAY_PLANE_ALPHA_PER_PIXEL_PREMULTIPLIED_BIT_KHR = 0x00000008,
+} VkDisplayPlaneAlphaFlagBitsKHR;
+```
+
+## Description
+
+  * `VK_DISPLAY_PLANE_ALPHA_OPAQUE_BIT_KHR` specifies that the source
+    image will be treated as opaque.
+  * `VK_DISPLAY_PLANE_ALPHA_GLOBAL_BIT_KHR` specifies that a global
+    alpha value must be specified that will be applied to all pixels in the
+    source image.
+  * `VK_DISPLAY_PLANE_ALPHA_PER_PIXEL_BIT_KHR` specifies that the alpha
+    value will be determined by the alpha component of the source image's
+    pixels.
+    If the source format contains no alpha values, no blending will be
+    applied.
+    The source alpha values are not premultiplied into the source image's
+    other color components.
+  * `VK_DISPLAY_PLANE_ALPHA_PER_PIXEL_PREMULTIPLIED_BIT_KHR` is
+    equivalent to `VK_DISPLAY_PLANE_ALPHA_PER_PIXEL_BIT_KHR`, except the
+    source alpha values are assumed to be premultiplied into the source
+    image's other color components.
+
+## See Also
+
+reflink:VK_KHR_display, tlink:VkDisplayPlaneAlphaFlagsKHR, [VkDisplaySurfaceCreateInfoKHR](VkDisplaySurfaceCreateInfoKHR.md)
+
+## Document Notes
+
+For more information, see the [Vulkan Specification](https://registry.khronos.org/vulkan/specs/latest/html/vkspec.html#VkDisplayPlaneAlphaFlagBitsKHR).
+
+This page is extracted from the Vulkan Specification. 
+Fixes and changes should be made to the Specification, not directly.
+
+<<<
+
+Related: [Family index](INDEX.md), [Library guide](../INDEX.md), [VkDisplaySurfaceCreateInfoKHR](VkDisplaySurfaceCreateInfoKHR.md).

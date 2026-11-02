@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/IKControl/methods/IKControl:GetChainCount",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/IKControl.yaml",
+  "source_sha256": "8f691362d0960b58e6c1b481a13d1f419ce602e40a6695236794a3d23e06a9ab",
+  "member_sha256": "c706c3665b1c9e5a65082d8decb7e1414381879eb00c4e4c7906af1d469d9e05",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "IKControl:GetChainCount",
+      "summary": "Returns the number of segments in the IK chain between the\n`Class.IKControl.ChainRoot|ChainRoot` and the\n`Class.IKControl.EndEffector|EndEffector`.\n",
+      "description": "Returns the number of segments in the IK chain, meaning the number of\nparent-child links between the `Class.IKControl.ChainRoot|ChainRoot` and\nthe `Class.IKControl.EndEffector|EndEffector`. A chain of three parts has\na count of `2`.\n\nThe chain always has one more node than it has segments, so the valid\nindices for `Class.IKControl:GetNodeWorldCFrame()|GetNodeWorldCFrame()`\nand `Class.IKControl:GetNodeLocalCFrame()|GetNodeLocalCFrame()` range from\n`1` to the returned count plus `1`. This returns `0` when the\n`Class.IKControl` doesn't resolve to a valid chain, such as when its\nrequired properties aren't set.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "int",
+          "summary": "The number of segments in the chain, or `0` if the chain isn't valid.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Animation"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

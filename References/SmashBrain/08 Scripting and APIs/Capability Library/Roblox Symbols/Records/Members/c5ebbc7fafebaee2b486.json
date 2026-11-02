@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ViewportFrame/properties/ViewportFrame.ImageColor3",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ViewportFrame.yaml",
+  "source_sha256": "9fb0391e6720b9f1cfb0ee755f3f72f02d3d41418451d8e958f4f3a298148df4",
+  "member_sha256": "4db9d364115964b53b39e1ff12dca6aa2a029bfe61c7f636298d7158f73bc302",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ViewportFrame.ImageColor3",
+      "summary": "Determines how the rendered viewport image will be colorized.\n",
+      "description": "This property determines how the rendered viewport image will be\ncolorized, allowing you to change the color without directly modifying the\nrendered object. The default colorization value is <Typography\nnoWrap>`Datatype.Color3|Color3.new(1, 1, 1)`</Typography> (white) at which\nno color modification occurs.\n\nSee also `Class.ViewportFrame.ImageTransparency|ImageTransparency` which\ndetermines the transparency of the rendered image.\n",
+      "code_samples": [],
+      "type": "Color3",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Image",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

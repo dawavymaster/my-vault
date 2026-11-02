@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/VideoCapture/properties/VideoCapture.TimeLength",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VideoCapture.yaml",
+  "source_sha256": "822633479b3d472d1344b74e9880074b4b8d199eeaa8be9c93059c7cda5475a9",
+  "member_sha256": "94e2b27e126a8bc5286035aeb5fbfa84d854d467b31d77b04f8262729c2f1c49",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "VideoCapture.TimeLength",
+      "summary": "The length of the recorded video, in seconds.\n",
+      "description": "Duration of the video capture, in seconds. Populated once recording\nfinishes, whether via\n`Class.CaptureService:StopVideoCapture()|StopVideoCapture()` or because\nthe capture's time limit was reached. Defaults to `0` until recording has\nfinished.\n",
+      "code_samples": [],
+      "type": "double",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": [
+        "Capture"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Capture"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

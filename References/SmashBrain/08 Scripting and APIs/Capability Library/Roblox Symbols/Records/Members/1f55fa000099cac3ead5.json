@@ -1,0 +1,53 @@
+{
+  "symbol_id": "classes/GuiObject/events/GuiObject.TouchSwipe",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GuiObject.yaml",
+  "source_sha256": "bb493687dabcb35792764c2fc47b825ef0920c9bcf45717fb6e25ff2028d4075",
+  "member_sha256": "1affa21b2028f5ace8c7d41e6f91bdd85636f6f39205e89e5f47bed47551ba01",
+  "source_ordinals": [
+    16
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "GuiObject.TouchSwipe",
+      "summary": "Fires when the player performs a swipe gesture on the UI element.\n",
+      "description": "This event fires when the player performs a swipe gesture on the UI\nelement using a touch-enabled device. It fires with the direction of the\ngesture (Up, Down, Left or Right) and the number of touch points involved\nin the gesture. Swipe gestures are often used to change tabs in mobile\nUIs.\n",
+      "code_samples": [
+        "Bouncing-Color-Picker"
+      ],
+      "parameters": [
+        {
+          "name": "swipeDirection",
+          "type": "SwipeDirection",
+          "default": null,
+          "summary": "A `Enum.SwipeDirection` indicating the direction of the swipe gesture\n(Up, Down, Left or Right).\n"
+        },
+        {
+          "name": "numberOfTouches",
+          "type": "int",
+          "default": null,
+          "summary": "The number of touch points involved in the gesture (usually 1).\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiBase2d"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,474 @@
+{
+  "schema_version": 1,
+  "updated_utc": "2026-10-25T05:05:13.436216+00:00",
+  "title": "Art and World Production — Second Pass",
+  "root": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\90 Research Archive\\Campaigns\\Studio Practice Expansion 2026-10-24\\Second Pass\\Art and World Production",
+  "date": "2026-10-24",
+  "study_count": 18,
+  "body_words": 12883,
+  "word_count_method": "Whitespace-separated tokens in study Markdown after YAML frontmatter; includes headings/links, excludes index and records.",
+  "sources": [
+    {
+      "id": "S01",
+      "title": "Installed Blender 4.4.3 RNA metadata",
+      "url": null,
+      "evidence_status": "read-only-installed-api-metadata-inspected",
+      "study_numbers": [
+        1,
+        2
+      ],
+      "limitation": "Selected property names/enums only. No modifier applied, modeling result tested, preferences changed or live scene edited.",
+      "attributable_summary_cap_words": 200
+    },
+    {
+      "id": "S02",
+      "title": "Marmoset Bake Groups documentation",
+      "url": "https://docs.marmoset.co/docs/bake-groups/",
+      "evidence_status": "primary-body-read",
+      "study_numbers": [
+        3
+      ],
+      "limitation": "No Toolbag execution or installation.",
+      "attributable_summary_cap_words": 200
+    },
+    {
+      "id": "S03",
+      "title": "Dmitry Danilenko — Baking and Presenting a Mech in Toolbag",
+      "url": "https://marmoset.co/posts/baking-and-presenting-a-mech-in-toolbag/",
+      "evidence_status": "primary-body-read",
+      "study_numbers": [
+        4,
+        11
+      ],
+      "limitation": "Interactive model and embedded media not inspected; material trim exercise is original adaptation.",
+      "attributable_summary_cap_words": 200
+    },
+    {
+      "id": "S04",
+      "title": "Roblox Creator Hub — Collisions",
+      "url": "https://create.roblox.com/docs/workspace/collisions",
+      "evidence_status": "primary-body-read",
+      "study_numbers": [
+        5
+      ],
+      "limitation": "Mesh-section text retrieved; no current Studio collision implementation tested.",
+      "attributable_summary_cap_words": 200
+    },
+    {
+      "id": "S05",
+      "title": "Valve — Dota 2 item model requirements",
+      "url": "https://help.steampowered.com/en/faqs/view/5FB8-4078-8B2A-C52B",
+      "evidence_status": "primary-body-excerpt-read-direct-page-incomplete",
+      "study_numbers": [
+        6
+      ],
+      "limitation": "Relevant retrieved excerpt only. Historical Dota workflow is not a Roblox specification.",
+      "attributable_summary_cap_words": 200
+    },
+    {
+      "id": "S06",
+      "title": "Joel Burgess and Nathan Purkeypile — Skyrim modular design account",
+      "url": "https://www.gamedeveloper.com/design/skyrim-s-modular-approach-to-level-design",
+      "evidence_status": "primary-authored-article-body-read",
+      "study_numbers": [
+        7,
+        8
+      ],
+      "limitation": "Article read; attempted separate GDC PDF could not be downloaded.",
+      "attributable_summary_cap_words": 200
+    },
+    {
+      "id": "S07",
+      "title": "Joanna Wang — Crafting the world of Tsushima",
+      "url": "https://blog.playstation.com/2020/07/09/crafting-the-world-of-tsushima/",
+      "evidence_status": "primary-body-and-one-finished-game-image-inspected",
+      "study_numbers": [
+        9,
+        10
+      ],
+      "limitation": "Static composition evidence only; embedded animation and video not watched.",
+      "attributable_summary_cap_words": 200
+    },
+    {
+      "id": "S08",
+      "title": "VFX Apprentice — League of Legends VFX design tips",
+      "url": "https://www.vfxapprentice.com/blog/10-league-of-legends-vfx-design-tips",
+      "evidence_status": "primary-instruction-body-read",
+      "study_numbers": [
+        12,
+        13
+      ],
+      "limitation": "Embedded videos not watched; prescriptive claims are not treated as universal laws.",
+      "attributable_summary_cap_words": 200
+    },
+    {
+      "id": "S09",
+      "title": "Roblox Creator Hub — Particle emitters",
+      "url": "https://create.roblox.com/docs/effects/particle-emitters",
+      "evidence_status": "primary-body-read-in-first-pass-retained",
+      "study_numbers": [
+        13
+      ],
+      "limitation": "Previously read evidence reused; no new runtime or Forge export test.",
+      "attributable_summary_cap_words": 200
+    },
+    {
+      "id": "S10",
+      "title": "Sean Marino — How the VALORANT arsenal was built",
+      "url": "https://playvalorant.com/en-us/news/dev/how-the-valorant-arsenal-was-built/",
+      "evidence_status": "primary-body-and-two-concept-images-inspected",
+      "study_numbers": [
+        14,
+        17
+      ],
+      "limitation": "Concept sheets, not final gameplay verification; no animation playback or audio audition.",
+      "attributable_summary_cap_words": 200
+    },
+    {
+      "id": "S11",
+      "title": "Jose Estrada — RND VFX Steel Valkyrie, League of Legends",
+      "url": "https://joseestrada.artstation.com/projects/8wqwRG",
+      "evidence_status": "primary-artist-body-read",
+      "study_numbers": [
+        15
+      ],
+      "limitation": "Embedded video not watched; described R&D uses a placeholder character.",
+      "attributable_summary_cap_words": 200
+    },
+    {
+      "id": "S12",
+      "title": "Roblox Creator Hub — Raycasting",
+      "url": "https://create.roblox.com/docs/workspace/raycasting",
+      "evidence_status": "primary-body-read",
+      "study_numbers": [
+        16
+      ],
+      "limitation": "No spatial query or game effect executed.",
+      "attributable_summary_cap_words": 200
+    },
+    {
+      "id": "S13",
+      "title": "Peter Zinda — Ask VALORANT number 6 audio answer",
+      "url": "https://playvalorant.com/en-us/news/game-updates/ask-valorant-6/",
+      "evidence_status": "primary-body-read",
+      "study_numbers": [
+        18
+      ],
+      "limitation": "Historical 2020 reasoning. No claim about current VALORANT audio configuration; no audio audition.",
+      "attributable_summary_cap_words": 200
+    }
+  ],
+  "images": [
+    {
+      "file": "Sources/Tsushima_Featured.jpg",
+      "source_id": "S07",
+      "url": "https://blog.playstation.com/tachyon/2020/07/200709-GoT-Env-Featured.jpg?crop_strategy=smart&resize=1088%2C612",
+      "evidence": "static-finished-game-image-visually-inspected",
+      "study_numbers": [
+        10
+      ]
+    },
+    {
+      "file": "Sources/VALORANT_Muzzle_Concepts.jpg",
+      "source_id": "S10",
+      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/ada2a310713ce6a63194824e44ec43b30f19d75e-1920x1080.jpg",
+      "evidence": "static-concept-sheet-visually-inspected",
+      "study_numbers": [
+        14
+      ]
+    },
+    {
+      "file": "Sources/VALORANT_Frenzy_Evolution.jpg",
+      "source_id": "S10",
+      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/0ef1d0216def91fbe5c83c4ff4b7303d8bb24a47-1920x1080.jpg",
+      "evidence": "static-concept-sheet-visually-inspected",
+      "study_numbers": [],
+      "observation_location": "INDEX.md — What was actually inspected"
+    }
+  ],
+  "unavailable_or_discovery_only": [
+    {
+      "url": "https://docs.blender.org/api/4.4/bpy.types.BevelModifier.html",
+      "status": "fetch-failed",
+      "reason": "Web request returned 402; used local installed RNA metadata instead."
+    },
+    {
+      "url": "https://www.guerrilla-games.com/read/gpu-based-procedural-placement-in-horizon-zero-dawn",
+      "status": "discovery-only",
+      "reason": "Abstract discovered; repeated page timeout; no body or PDF inspected."
+    },
+    {
+      "url": "https://www.guerrilla-games.com/read/decima-engine-advances-in-lighting-and-aa",
+      "status": "discovery-only",
+      "reason": "Abstract discovered; page timeout; no body or PDF inspected."
+    },
+    {
+      "url": "https://media.gdcvault.com/gdc2016/Presentations/Burgess_Joel_Modular%20Level%20Design.pdf",
+      "status": "download-failed",
+      "reason": "Web fetch too large; direct request 403; primary authored article read instead."
+    },
+    {
+      "url": "https://media.gdcvault.com/gdc2018/presentations/Lyndon_Michael_ZipThwackPing.pdf",
+      "status": "download-failed",
+      "reason": "Web fetch too large; direct request 403; no slides read."
+    },
+    {
+      "url": "https://nexus.leagueoflegends.com/wp-content/uploads/2017/10/VFX_Styleguide_final_public_hidpjqwx7lqyx0pjj3ss.pdf",
+      "status": "redirect-not-pdf",
+      "reason": "Redirected to a homepage; not saved or counted as read."
+    }
+  ],
+  "implementation": {
+    "read_only_blender_api_inspections": 1,
+    "video_playbacks": 0,
+    "audio_auditions": 0,
+    "modeling_experiments": 0,
+    "live_game_changes": 0,
+    "installations": 0
+  },
+  "studies": [
+    {
+      "file": "01 Topology for contact and moving clearances.md",
+      "bytes": 5454,
+      "sha256": "e18833d712d9264e94eb73c715e413d159fd74130e434e7003eb839a3449a3b1",
+      "body_words": 742
+    },
+    {
+      "file": "02 Modifier order as an evidence experiment.md",
+      "bytes": 5330,
+      "sha256": "f9f58911faea3874eca8a4f9a17c6284735c153d7679aaccb9f4a373693cf0ca",
+      "body_words": 734
+    },
+    {
+      "file": "03 Bake cages and skew triage.md",
+      "bytes": 5206,
+      "sha256": "284e501f48e2b1c530a1d5245caef2758bae46a4dbbc373c6f560750d6696acc",
+      "body_words": 723
+    },
+    {
+      "file": "04 Moving assemblies and ambient occlusion.md",
+      "bytes": 5135,
+      "sha256": "0256743daa37abf586d9256e62d50a09ef6dfd59ec69c28857d56c8e403cb7e9",
+      "body_words": 711
+    },
+    {
+      "file": "05 Collision silhouettes for fair arenas.md",
+      "bytes": 5462,
+      "sha256": "b3cd39e08ce4ba027f4433b42b0e5dd9b10155cd7934234c335bae1c712b4fc9",
+      "body_words": 709
+    },
+    {
+      "file": "06 LOD transitions and retained signatures.md",
+      "bytes": 5163,
+      "sha256": "73d617b2196fc340ef2ef2b258c14824205f85495fe11ce8e14bcc42686adca4",
+      "body_words": 675
+    },
+    {
+      "file": "07 Modular kits as connection grammars.md",
+      "bytes": 5207,
+      "sha256": "75fe2c41912bf2c852cbd8aff37209f1051ac5630668977ff9502d1fe4acc058",
+      "body_words": 699
+    },
+    {
+      "file": "08 Reuse without repeated stories.md",
+      "bytes": 5177,
+      "sha256": "312a38fb91c8ff526660ecf787267a9a3f924fd901451140a768b0193b548079",
+      "body_words": 697
+    },
+    {
+      "file": "09 Biome identity and terrain transitions.md",
+      "bytes": 5028,
+      "sha256": "2cb0f0020e4cab73bb33a5f99258c0757d59513ec1975e185d7d9809699aa39b",
+      "body_words": 663
+    },
+    {
+      "file": "10 Environment motion around still combatants.md",
+      "bytes": 4988,
+      "sha256": "c3c92bb8be06664c0660d7d10548091f58d5c6996d41c35262f4c6c02a1c2bb6",
+      "body_words": 661
+    },
+    {
+      "file": "11 Reusable panels and trim interfaces.md",
+      "bytes": 5234,
+      "sha256": "66bdeefaddc73c7458ac72b89e15e3ba991169ddc9ad13dddccff96a514146aa",
+      "body_words": 712
+    },
+    {
+      "file": "12 VFX formation as directed energy transport.md",
+      "bytes": 5090,
+      "sha256": "cb8449d9cd490cdfbdd56ec9434bf9ea2896add4d57dfb501229ad35a2e4dade",
+      "body_words": 675
+    },
+    {
+      "file": "13 Flipbook keys erosion and loops.md",
+      "bytes": 5161,
+      "sha256": "cea1a13e3c841f9adabb7c1b901255a023d1f39811e50673569d04c4f6b5ebb7",
+      "body_words": 696
+    },
+    {
+      "file": "14 Perspective-specific VFX dialects.md",
+      "bytes": 5013,
+      "sha256": "8090e62c383f7e0ca0691e899ac90cdc1194db3e7bbf6b3119dce8817233eac6",
+      "body_words": 656
+    },
+    {
+      "file": "15 Cutscene effects with visible cause and scale.md",
+      "bytes": 5756,
+      "sha256": "92a32dec96b87c359083f39e3acf238ffcaea6456cf4c1bde5f0e92c7ff1994e",
+      "body_words": 793
+    },
+    {
+      "file": "16 Surface-aware effect contact and grounding.md",
+      "bytes": 5645,
+      "sha256": "2f7728ecd799be3c73333a83d46b220099d312a6b2bfa9844ac06352e568ed27",
+      "body_words": 773
+    },
+    {
+      "file": "17 Material foley and action state rhythms.md",
+      "bytes": 5865,
+      "sha256": "fc8c741f563c7eb926a0202bcece1307255fb614a286aacda0b5ac686f3e348a",
+      "body_words": 797
+    },
+    {
+      "file": "18 Audible distance versus guaranteed warning.md",
+      "bytes": 5736,
+      "sha256": "b8e6a8e8f21fc19b652710488e9edfb10be7471b00f6e73f41b75d3a380dec2a",
+      "body_words": 767
+    }
+  ],
+  "scope": "Research and original production exercises. No claim of full-vault tenfold growth, professional mastery or model-weight training.",
+  "artifacts": [
+    {
+      "file": "01 Topology for contact and moving clearances.md",
+      "bytes": 5454,
+      "sha256": "e18833d712d9264e94eb73c715e413d159fd74130e434e7003eb839a3449a3b1"
+    },
+    {
+      "file": "02 Modifier order as an evidence experiment.md",
+      "bytes": 5330,
+      "sha256": "f9f58911faea3874eca8a4f9a17c6284735c153d7679aaccb9f4a373693cf0ca"
+    },
+    {
+      "file": "03 Bake cages and skew triage.md",
+      "bytes": 5206,
+      "sha256": "284e501f48e2b1c530a1d5245caef2758bae46a4dbbc373c6f560750d6696acc"
+    },
+    {
+      "file": "04 Moving assemblies and ambient occlusion.md",
+      "bytes": 5135,
+      "sha256": "0256743daa37abf586d9256e62d50a09ef6dfd59ec69c28857d56c8e403cb7e9"
+    },
+    {
+      "file": "05 Collision silhouettes for fair arenas.md",
+      "bytes": 5462,
+      "sha256": "b3cd39e08ce4ba027f4433b42b0e5dd9b10155cd7934234c335bae1c712b4fc9"
+    },
+    {
+      "file": "06 LOD transitions and retained signatures.md",
+      "bytes": 5163,
+      "sha256": "73d617b2196fc340ef2ef2b258c14824205f85495fe11ce8e14bcc42686adca4"
+    },
+    {
+      "file": "07 Modular kits as connection grammars.md",
+      "bytes": 5207,
+      "sha256": "75fe2c41912bf2c852cbd8aff37209f1051ac5630668977ff9502d1fe4acc058"
+    },
+    {
+      "file": "08 Reuse without repeated stories.md",
+      "bytes": 5177,
+      "sha256": "312a38fb91c8ff526660ecf787267a9a3f924fd901451140a768b0193b548079"
+    },
+    {
+      "file": "09 Biome identity and terrain transitions.md",
+      "bytes": 5028,
+      "sha256": "2cb0f0020e4cab73bb33a5f99258c0757d59513ec1975e185d7d9809699aa39b"
+    },
+    {
+      "file": "10 Environment motion around still combatants.md",
+      "bytes": 4988,
+      "sha256": "c3c92bb8be06664c0660d7d10548091f58d5c6996d41c35262f4c6c02a1c2bb6"
+    },
+    {
+      "file": "11 Reusable panels and trim interfaces.md",
+      "bytes": 5234,
+      "sha256": "66bdeefaddc73c7458ac72b89e15e3ba991169ddc9ad13dddccff96a514146aa"
+    },
+    {
+      "file": "12 VFX formation as directed energy transport.md",
+      "bytes": 5090,
+      "sha256": "cb8449d9cd490cdfbdd56ec9434bf9ea2896add4d57dfb501229ad35a2e4dade"
+    },
+    {
+      "file": "13 Flipbook keys erosion and loops.md",
+      "bytes": 5161,
+      "sha256": "cea1a13e3c841f9adabb7c1b901255a023d1f39811e50673569d04c4f6b5ebb7"
+    },
+    {
+      "file": "14 Perspective-specific VFX dialects.md",
+      "bytes": 5013,
+      "sha256": "8090e62c383f7e0ca0691e899ac90cdc1194db3e7bbf6b3119dce8817233eac6"
+    },
+    {
+      "file": "15 Cutscene effects with visible cause and scale.md",
+      "bytes": 5756,
+      "sha256": "92a32dec96b87c359083f39e3acf238ffcaea6456cf4c1bde5f0e92c7ff1994e"
+    },
+    {
+      "file": "16 Surface-aware effect contact and grounding.md",
+      "bytes": 5645,
+      "sha256": "2f7728ecd799be3c73333a83d46b220099d312a6b2bfa9844ac06352e568ed27"
+    },
+    {
+      "file": "17 Material foley and action state rhythms.md",
+      "bytes": 5865,
+      "sha256": "fc8c741f563c7eb926a0202bcece1307255fb614a286aacda0b5ac686f3e348a"
+    },
+    {
+      "file": "18 Audible distance versus guaranteed warning.md",
+      "bytes": 5736,
+      "sha256": "b8e6a8e8f21fc19b652710488e9edfb10be7471b00f6e73f41b75d3a380dec2a"
+    },
+    {
+      "file": "INDEX.md",
+      "bytes": 6958,
+      "sha256": "483ee1d82879b4efbea9ff4f84afbbae0c1acd280da075336ab559911a3b6e9f"
+    },
+    {
+      "file": "Sources/Blender_443_RNA_inspection.json",
+      "bytes": 4942,
+      "sha256": "26b0dfe7bf5f052ab8b6163dc071d43ee569dace709eea2717e269311d151639"
+    },
+    {
+      "file": "Sources/build_records.py",
+      "bytes": 10692,
+      "sha256": "fd29006b617b0132333114efec48837e2340652c7aa3f17d85603c9d8a9d9705"
+    },
+    {
+      "file": "Sources/inspect_blender_api.py",
+      "bytes": 1477,
+      "sha256": "40a45e9c467266b9ffc532efb351bc05d4d7d67dd43bdf8ea090708f9121e45c"
+    },
+    {
+      "file": "Sources/Tsushima_Featured.jpg",
+      "bytes": 98194,
+      "sha256": "dcd4c0af283cf2c482d28a31d3813f54ce6f8de9f92d2102cd90df0e4a65db0b"
+    },
+    {
+      "file": "Sources/VALORANT_Frenzy_Evolution.jpg",
+      "bytes": 102786,
+      "sha256": "87e6296a47fd56029103e13385c3644895500cf3b95b2f9b935553739fe646a7"
+    },
+    {
+      "file": "Sources/VALORANT_Muzzle_Concepts.jpg",
+      "bytes": 137732,
+      "sha256": "0adb843f46293870967d300d89195617730ea8a61f4fb3516389bbcd4ef0edd6"
+    },
+    {
+      "file": "validation.json",
+      "bytes": 583,
+      "sha256": "98d9ba7b8a24874aa13f32e48dd09a96bdcd006e278393ad933493e91285417d"
+    }
+  ],
+  "image_bytes": 338712,
+  "validation_status": "passed"
+}

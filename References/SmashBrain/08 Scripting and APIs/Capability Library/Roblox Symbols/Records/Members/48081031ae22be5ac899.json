@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/Capture/properties/Capture.CaptureTime",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Capture.yaml",
+  "source_sha256": "a345a5b422216b706f3e41f24b3e2b84f56f89723e63f60071b6c60f6c8f76c1",
+  "member_sha256": "ddd8032663fd3d26099e55e6e240e2b16531e97b6daebd66dd76a4b6d4334285",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Capture.CaptureTime",
+      "summary": "The date and time at which the capture was taken.\n",
+      "description": "The date and time at which the capture was taken, as a\n`Datatype.DateTime`. It defaults to the moment the `Class.Capture` is\ncreated. This property is read-only.\n",
+      "code_samples": [],
+      "type": "DateTime",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": [
+        "Capture"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

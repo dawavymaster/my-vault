@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Path/methods/Path:GetWaypoints",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Path.yaml",
+  "source_sha256": "9d860b74df3312f41bb44e8fa6f30feeb7796f9146a0a1ac830ba1ce0a1abb8c",
+  "member_sha256": "74fb88b3c086bcc040265cf7cbb817111b9b1c613867a0912a83aca4710ecd4d",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Path:GetWaypoints",
+      "summary": "Returns an array of points in the path.\n",
+      "description": "This method returns an array of all the\n`Datatype.PathWaypoint|PathWaypoints` in a `Path` as computed by\n`Class.Path:ComputeAsync()|ComputeAsync()`.\n\nEach waypoint in the array specifies a `Datatype.Vector3` position and\n`Enum.PathWaypointAction` to take when the waypoint is reached. The array\nis arranged in the order of waypoints from the path start to path end.\n\nIf a path could not be computed, this function will return an empty array.\n",
+      "code_samples": [
+        "Path-GetWaypoints1"
+      ],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "An array of `Datatype.PathWaypoint|PathWaypoints` ordered from path\nstart to path end.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

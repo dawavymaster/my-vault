@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/ControllerBase/properties/ControllerBase.BalanceRigidityEnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ControllerBase.yaml",
+  "source_sha256": "4f4375099624b9bb552249b8d81c981b1249b9c284763b7a73638f6802dc4efa",
+  "member_sha256": "4037d74aaf503be77c58a738a41ed54e29099cd3074e00330688c824a3264f95",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ControllerBase.BalanceRigidityEnabled",
+      "summary": "Whether the controller holds its balance orientation rigidly instead of\nwith a spring response.\n",
+      "description": "Controls how the controller keeps its character oriented while active.\nWhen `false` (the default), the balance constraint is compliant and\ncorrects orientation with a spring-damper response tuned by the\ncontroller's balance properties, such as its balance torque and balance\nspeed. When `true`, the constraint instead holds the target orientation\nrigidly, and those balance-tuning properties no longer apply. Defaults to\n`false`.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Balance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

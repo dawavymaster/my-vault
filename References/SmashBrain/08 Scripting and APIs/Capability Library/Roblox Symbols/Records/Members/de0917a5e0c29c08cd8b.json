@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/HumanoidDescription/methods/HumanoidDescription:GetEquippedEmotes",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/HumanoidDescription.yaml",
+  "source_sha256": "931298b3b1c184fdb779a64e5e7ffd98f9dd0b972033f6a35265867d30df0a4e",
+  "member_sha256": "0e72ffcc33fdb51cee44ea86b16dcafffbb01f4d4b355d7e1bea56a16fb0bf8b",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "HumanoidDescription:GetEquippedEmotes",
+      "summary": "Returns an array of tables describing the equipped emotes that have been\n`Class.HumanoidDescription:SetEquippedEmotes()|set`.\n",
+      "description": "**GetEquippedEmotes** returns an array of tables which indicate the `Name`\nand `Slot` of each equipped emote as it was set by\n`Class.HumanoidDescription:SetEquippedEmotes()|SetEquippedEmotes`.\n\n#### Example\n\n```lua\nlocal hd = Instance.new(\"HumanoidDescription\")\nhd:SetEmotes({Salute = {3360689775}, Agree = {4849487550}})\nhd:SetEquippedEmotes({\"Salute\", \"Agree\"})\n-- Iterate over the equipped emotes:\nfor _, t in hd:GetEquippedEmotes() do\n    print((\"In slot %d: emote %s is equipped\"):format(t.Slot, t.Name))\nend\n```\n\nSee also:\n\n- [HumanoidDescription System](../../../characters/appearance.md#humanoiddescription),\n  for more information on `Class.HumanoidDescription`.\n- `Class.HumanoidDescription:SetEquippedEmotes()|SetEquippedEmotes`, which\n  sets the currently equipped emotes and changes what this function\n  returns\n- `Class.HumanoidDescription.EquippedEmotesChanged|EquippedEmotesChanged`,\n  which fires when the function returned by this value may have changed\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "An array of tables describing the name and slot which each emote is\nequipped. Example:\n\n```lua\n{\n    {Slot = 3, Name = \"Salute\"},\n    {Slot = 2, Name = \"Agree\"},\n    {Slot = 1, Name = \"Disagree\"},\n}\n```\n\n.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

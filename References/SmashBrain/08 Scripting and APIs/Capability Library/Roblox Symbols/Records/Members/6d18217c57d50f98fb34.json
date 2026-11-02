@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/ModuleScript/properties/ModuleScript.LinkedSource",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ModuleScript.yaml",
+  "source_sha256": "825f02f9025ffb852d76046db75bf1f67a7cf5cd7197c4a53a4072b1a596e472",
+  "member_sha256": "f030feaba7fb6fd827335fd583b143cd5d148d02a150e1eddeffbdc6741aebcd",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ModuleScript.LinkedSource",
+      "summary": "Used to store a URL that points to an online script source. Binds the\nonline code to the script's `Class.Script.Source`.\n",
+      "description": "Used to store a URL that points to an online script source. Binds the\nonline code to the script's `Class.Script.Source`.\n",
+      "code_samples": [],
+      "type": "ContentId",
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This property is now replaced by\n[packages](../../../projects/assets/packages.md) which has greater\nfunctionality.\n",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "LoadUnownedAsset"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "LuaSourceContainer"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,52 @@
+{
+  "symbol_id": "classes/ContextActionService/methods/ContextActionService:GetBoundActionInfo",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ContextActionService.yaml",
+  "source_sha256": "38278733faeb7c90400e8832a3c9533fc150b7c6d886de1ae35d80b8efe1f215",
+  "member_sha256": "2c4eea89500a22302eef0260cabf4451e3c23a60a0c8205ec6351c2dd9818de2",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ContextActionService:GetBoundActionInfo",
+      "summary": "Get a table of information about a bound action given its name originally\npassed to `Class.ContextActionService:BindAction()|BindAction`.\n",
+      "description": "GetBoundActionInfo returns a table with the following keys describing a\nbound action given its name. To get the same information for all actions\nat once, use\n`Class.ContextActionService:GetAllBoundActionInfo()|GetAllBoundActionInfo`.\n\n<table>\n<tr>\n  <th>Name</th>\n  <th>Type</th>\n  <th>Description</th>\n</tr>\n<tr>\n  <td><code>stackOrder</code></td>\n  <td>number</td>\n  <td>\n\nDescribes the index of the action on the stack (increasing)\n\n</td>\n</tr>\n<tr>\n  <td><code>priorityLevel</code>*</td>\n  <td>number</td>\n  <td>\n\nDescribes the\n<code>Class.ContextActionService:BindActionAtPriority()|priority</code>\nlevel of the action\n\n</td>\n</tr>\n<tr>\n  <td><code>createTouchButton</code></td>\n  <td>bool</td>\n  <td>\n\nDescribes whether a touch button should be created on\n<code>Class.UserInputService.TouchEnabled|TouchEnabled</code> devices\n\n</td>\n</tr>\n<tr>\n  <td><code>inputTypes</code></td>\n  <td>table</td>\n  <td>\n\nThe input types passed to\n<code>Class.ContextActionService:BindAction()|BindAction</code> for which\nthis action will trigger\n\n</td>\n</tr>\n<tr>\n  <td><code>description</code>†</td>\n  <td>string</td>\n  <td>\n\nThe description of action set by\n<code>Class.ContextActionService:SetDescription()|SetDescription</code>\n\n</td>\n</tr>\n<tr>\n  <td><code>title</code>†</td>\n  <td>string</td>\n  <td>\n\nThe title of the action set by\n<code>Class.ContextActionService:SetTitle()|SetTitle</code>\n\n</td>\n</tr>\n<tr>\n  <td><code>image</code>†</td>\n  <td>string</td>\n  <td>\n\nThe image of the action's touch button set by\n<code>Class.ContextActionService:SetImage()|SetImage</code>\n\n</td>\n</tr>\n</table>\n\n\\* Priority level will still be included even if\n`Class.ContextActionService:BindActionAtPriority()|BindActionAtPriority`\nwasn't used - by default it will be 2000.\n\n† Indicates that this field will be `nil` if the associated method was not\ncalled for the given action.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "actionName",
+          "type": "string",
+          "default": null,
+          "summary": "The name of the action originally passed to BindAction.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Dictionary",
+          "summary": "A dictionary with keys describing the bound action, including\nstackOrder, priorityLevel, createTouchButton, inputTypes, description,\ntitle, and image.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

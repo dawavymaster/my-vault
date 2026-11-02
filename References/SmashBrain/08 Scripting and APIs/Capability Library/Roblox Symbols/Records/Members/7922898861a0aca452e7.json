@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/EqualizerSoundEffect/properties/EqualizerSoundEffect.HighGain",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/EqualizerSoundEffect.yaml",
+  "source_sha256": "80defb9c8e25eb0b214b65c2fc47d00ef99697540dfaef91adfd5b47e267c83b",
+  "member_sha256": "5b01924936ddf6e855d098bd5c55455b715ab73e28629a76b0688a39aa7aef58",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "EqualizerSoundEffect.HighGain",
+      "summary": "The output volume of frequencies greater than 4000 Hz.\n",
+      "description": "Range: -80 to 10 (default 0) The output volume of frequencies greater than\n4000 Hz. Measured in dB.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "LegacySound"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "SoundEffect"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

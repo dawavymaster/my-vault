@@ -1,0 +1,47 @@
+{
+  "symbol_id": "datatypes/Vector2/methods/Vector2:FuzzyEq",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/Vector2.yaml",
+  "source_sha256": "978d6231da7ec1f0a27e61f700d25b29d1d2bda6d21ec133ee200006c95bb00e",
+  "member_sha256": "8103eaf9aab838041533f295b5cfefebace6eb6ed1742c237be19e9ee83d9e60",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Vector2:FuzzyEq",
+      "summary": "Returns `true` if the X and Y components of the other `Datatype.Vector2`\nare within epsilon units of each corresponding component of this\n`Datatype.Vector2`.\n",
+      "description": "Returns `true` if the X and Y components of the other `Datatype.Vector2`\nare within `epsilon` units of each corresponding component of this\n`Datatype.Vector2`. The comparison is per-component: both\n`math.abs(self.X - other.X)` and `math.abs(self.Y - other.Y)` must be less\nthan or equal to `epsilon`. The optional `epsilon` parameter defaults to\n`1e-5` (0.00001) and must be a positive value no greater than `0.1`.\n\n```lua\nlocal a = Vector2.new(1, 2)\nlocal b = Vector2.new(1.000009, 2.000009)\nprint(a:FuzzyEq(b))           --> true  (within default 1e-5)\nprint(a:FuzzyEq(b, 0.000001)) --> false (tighter epsilon)\n```\n",
+      "parameters": [
+        {
+          "name": "other",
+          "type": "Vector2",
+          "default": null,
+          "summary": "The vector to compare against.\n"
+        },
+        {
+          "name": "epsilon",
+          "type": "number",
+          "default": "0.00001 (1e-5)",
+          "summary": "The maximum difference allowed for each component to still be\nconsidered equal.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "bool",
+          "summary": ""
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,52 @@
+{
+  "symbol_id": "classes/Stats/methods/Stats:SetHarmonyMemoryTarget",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Stats.yaml",
+  "source_sha256": "8a22b1eec1f9859a7ed1bca1216c63ba001e2bdf2d7f01c64c71a4f77176a156",
+  "member_sha256": "551426bd42890b2ee3cb8d775e0a2d8ae893637c32c299e03d14a0d8d44f2868",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Stats:SetHarmonyMemoryTarget",
+      "summary": "Internal-only. Overrides the performance-control system's memory budget\nwith a target value, in megabytes, for testing.\n",
+      "description": "Requires the `InternalTest` security capability; not callable from\nordinary scripts. Forces the engine's dynamic performance-control system\nto operate against an artificial memory budget of `targetMB` megabytes\ninstead of the device's real available memory, making it behave as though\nonly that much memory is available. This lets you test how dynamic quality\nand memory reclamation respond under a chosen level of memory pressure.\nThe first call records the pre-override settings so that a later call to\n`Class.Stats:ResetHarmonyMemoryTarget()` can restore them.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "targetMB",
+          "type": "int",
+          "default": null,
+          "summary": "The memory budget to impose on the performance-control system, in\nmegabytes.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "InternalTest"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

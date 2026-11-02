@@ -1,0 +1,63 @@
+{
+  "symbol_id": "classes/Chat/methods/Chat:FilterStringForBroadcast",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Chat.yaml",
+  "source_sha256": "70b615fb1893329c848d77a859dd7c597e713ec9df67fc335f9fd28c81ef72b9",
+  "member_sha256": "023b754e54f0b1e9955da396c6c397627479160e55166a817267d8ba10e7f0de",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Chat:FilterStringForBroadcast",
+      "summary": "Filters a string sent from a player meant for broadcast to no particular\ntarget. More restrictive than `Class.Chat:FilterStringAsync()`.\n",
+      "description": "Filters a string sent from _playerFrom_ for broadcast to no particular\ntarget. The filtered message has more restrictions than\n`Class.Chat:FilterStringAsync()`.\n\nSome examples of where this method could be used:\n\n- Message walls\n- Cross-server shouts\n- User-created signs\n\nCalling FilterString from `Class.LocalScript|LocalScripts` is deprecated\nand will be disabled in the future. Text filtering should be done from\nserver-side `Class.Script|Scripts` using FilterStringAsync.\n\n_Note:_ A game not using this filter function for custom chat or other\nuser generated text may be subjected to moderation action.\n",
+      "code_samples": [
+        "Chat-FilterStringForBroadcast"
+      ],
+      "parameters": [
+        {
+          "name": "stringToFilter",
+          "type": "string",
+          "default": null,
+          "summary": "Message string being filtered.\n"
+        },
+        {
+          "name": "playerFrom",
+          "type": "Player",
+          "default": null,
+          "summary": "Instance of the player sending the message.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "string",
+          "summary": "Filtered message string.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Chat"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "This class is deprecated. Use `Class.TextChatService` instead.\n",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

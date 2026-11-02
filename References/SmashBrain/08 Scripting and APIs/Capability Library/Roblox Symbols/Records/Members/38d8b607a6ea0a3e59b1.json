@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Beam/properties/Beam.LightInfluence",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Beam.yaml",
+  "source_sha256": "03ce2fcd3a4333a6cc0163551f9cfed3b4a4b51d66721d88c79e3416ce066296",
+  "member_sha256": "5240e4e8913ae2b1152f77b1fbad587ab405d4c2b02f1166d7161e3902f67209",
+  "source_ordinals": [
+    9
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Beam.LightInfluence",
+      "summary": "Determines the degree to which the beam is influenced by the environment's\nlighting.\n",
+      "description": "Determines the degree to which the beam is influenced by the environment's\nlighting, clamped between 0 and 1. When 0, the beam will be unaffected by\nthe environment's lighting. When 1, it will be fully affected by lighting\nas a `Class.BasePart` would be.\n\nSee also `Class.Beam.LightEmission|LightEmission` which specifies to what\ndegree the colors of the beam are blended with the colors behind it.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

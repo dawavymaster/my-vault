@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Player/methods/Player:HasAppearanceLoaded",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "a229850ed812564eb4a9622f54c60606de63344bb6f9d5a7f8a927d3849a9faf",
+  "source_ordinals": [
+    15
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Player:HasAppearanceLoaded",
+      "summary": "Returns whether or not the appearance of the player's character has\nloaded.\n",
+      "description": "This method returns whether or not the appearance of the player's\n`Class.Player.Character|Character` has loaded. Appearance includes items\nsuch as the player's `Class.Shirt`, `Class.Pants`, and\n`Class.Accessory|Accessories`.\n\nThis is useful when determining whether a player's appearance has loaded\nafter they first join the experience, which can be tracked using the\n`Class.Players.PlayerAdded` event.\n",
+      "code_samples": [
+        "check-if-a-player-s-appearance-has-loaded"
+      ],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": "A boolean indicating whether or not the appearance of the player's\ncharacter has loaded.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

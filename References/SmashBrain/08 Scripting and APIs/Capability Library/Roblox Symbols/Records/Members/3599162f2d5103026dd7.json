@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/CFrameValue/events/CFrameValue.Changed",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/CFrameValue.yaml",
+  "source_sha256": "eed68da8b59d045137e559748ed44e13d2accdbb6aa3c029c922eff6d8a5c27e",
+  "member_sha256": "b9523a4b6f8a963d18ddfcef06ed84bcf970c079bf48ed6679202ea92493506c",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "CFrameValue.Changed",
+      "summary": "Fired whenever the `Class.CFrameValue.Value` of the CFrameValue is\nchanged.\n",
+      "description": "Fired whenever the `Class.CFrameValue.Value` of the `Class.CFrameValue` is\nchanged. It will run with the new value being stored in the argument\nobject, instead of a string representing the property being changed.\n\nThis event, like other changed events, can be used to track when an\nCFrameValue changes and to track the different values that it may change\nto.\n\nFor instance, this even may be useful in games that rely on CFrameValues\nto track game object `Datatype.CFrame` positions and movements.\n\nEquivalent changed events exist for similar objects, such as\n`Class.NumberValue` and `Class.StringValue`, depending on what object type\nbest suits the need.\n",
+      "code_samples": [
+        "CFrameValue-Changed1"
+      ],
+      "parameters": [
+        {
+          "name": "value",
+          "type": "CFrame",
+          "default": null,
+          "summary": "The new value after the change.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "ValueBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,154 @@
+{
+  "url": "https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Camera.yaml",
+  "members": [
+    {
+      "name": "Camera.CameraType",
+      "summary": "Specifies the `Enum.CameraType` to be read by the camera scripts.\n",
+      "description": "The default Roblox camera scripts have several built-in behaviors. Setting\nthis property toggles between the various `Enum.CameraType` behaviors.\nNote that some camera types require a valid\n`Class.Camera.CameraSubject|CameraSubject` to work correctly.\n\nThe default camera scripts will not move or update the camera if\n`CameraType` is set to `Enum.CameraType.Scriptable`. For more information\non positioning and orienting the camera manually, see\n`Class.Camera.CFrame|CFrame`.\n\nFor all `CameraType` settings **except** `Enum.CameraType.Scriptable`, the\n`Class.Camera.CameraSubject|CameraSubject` property represents the object\nwhose position the camera's `Class.Camera.Focus|Focus` is set to.\n",
+      "code_samples": [],
+      "type": "CameraType",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Camera",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    },
+    {
+      "name": "Camera.CFrame",
+      "summary": "The `Datatype.CFrame` of the `Class.Camera`, defining its position and\norientation in the 3D world.\n",
+      "description": "This property is the `Datatype.CFrame` of the `Class.Camera`, defining its\nposition and orientation in the 3D world. Note that some transformations,\nsuch as the rotation of the head when using VR devices, are not reflected\nin this property, so you should use\n`Class.Camera:GetRenderCFrame()|GetRenderCFrame()` to obtain the \"true\"\n`Datatype.CFrame` of the camera.\n\nYou can move the camera by setting this property. However, the default\ncamera scripts also set it, so you should either:\n\n- Set the camera `Class.Camera.CameraType|CameraType` to\n  `Enum.CameraType.Scriptable` so that the default camera scripts will not\n  update the camera's `Datatype.CFrame`. This method is simplest and\n  recommended in most cases.\n\n- Completely replace the default camera scripts with alternatives. This\n  approach is only recommended if you do not need any default camera\n  functionality.\n\nThe most intuitive way to position and orient the `Class.Camera` is by\nusing the `Datatype.CFrame.lookAt()` constructor. In the following\nexample, the `Class.Camera` is positioned at\n`Datatype.Vector3.new(0, 10, 0)` and is oriented to be looking towards\n`Datatype.Vector3.new(10, 0, 0)`.\n\n```lua\nlocal camera = workspace.CurrentCamera\ncamera.CameraType = Enum.CameraType.Scriptable\n\nlocal pos = Vector3.new(0, 10, 0)\nlocal lookAtPos = Vector3.new(10, 0, 0)\n\ncamera.CFrame = CFrame.lookAt(pos, lookAtPos)\n```\n\nAlthough the camera can be placed in the manner demonstrated above, you\nmay want to animate it to move smoothly from one `Datatype.CFrame` to\nanother. For this, you can either:\n\n- Set the camera's position/orientation every frame with\n  `Class.RunService:BindToRenderStep()` and the `Datatype.CFrame:Lerp()`\n  method.\n- Create and play a `Class.Tween` that animates the position/orientation\n  of the camera:\n\n  ```lua\n  local Players = game:GetService(\"Players\")\n  local TweenService = game:GetService(\"TweenService\")\n\n  local camera = workspace.CurrentCamera\n  camera.CameraType = Enum.CameraType.Scriptable\n\n  local player = Players.LocalPlayer\n  local character = player.Character\n  if not character or character.Parent == nil then\n  \tcharacter = player.CharacterAdded:Wait()\n  end\n\n  local pos = camera.CFrame * Vector3.new(0, 20, 0)\n  local lookAtPos = character.PrimaryPart.Position\n  local targetCFrame = CFrame.lookAt(pos, lookAtPos)\n\n  local tween = TweenService:Create(camera, TweenInfo.new(2), {CFrame = targetCFrame})\n\n  tween:Play()\n  ```\n",
+      "code_samples": [],
+      "type": "CFrame",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ],
+      "simulationAccess": true
+    },
+    {
+      "name": "Camera.FieldOfView",
+      "summary": "Sets the angle of the camera's vertical field of view.\n",
+      "description": "The `FieldOfView` (FOV) property sets how many degrees in the vertical\ndirection the camera can view. This property is clamped between `1` and\n`120` degrees and defaults at `70`. Very low or very high fields of view\nare not recommended as they can be disorientating to players.\n\nNote that uniform scaling is enforced, meaning the vertical and horizontal\nfield of view are always related by the aspect ratio of the screen.\n\nSuggested uses for `FieldOfView` include:\n\n- Reducing FOV to give the impression of magnification, for example when\n  using binoculars.\n- Increasing FOV when the player is \"sprinting\" to give the impression of\n  a lack of control.\n\nNote that `FieldOfView` represents the field of view that is visible by\nthe `Class.Camera` rendering into the fullscreen area which may be\noccluded by notches or screen cutouts on some devices. See\n`Class.Camera.ViewportSize|ViewportSize` for more information.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Camera",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    },
+    {
+      "name": "Camera.FieldOfViewMode",
+      "summary": "Determines the FOV value of the `Class.Camera` that's invariant under\nviewport size changes.\n",
+      "description": "The camera's `Class.Camera.FieldOfView|FieldOfView` (FOV) must be updated\nto reflect `Class.Camera.ViewportSize|ViewportSize` changes. The value of\n`FieldOfViewMode` determines which FOV value will be kept constant.\n\nFor example, when this property is set to `Enum.FieldOfViewMode.Vertical`,\nthe horizontal FOV is updated when the viewport is resized, but the\nvertical FOV is kept constant. If this property is set to\n`Enum.FieldOfViewMode.Diagonal`, both horizontal and vertical FOV might be\nchanged to keep the diagonal FOV constant.\n",
+      "code_samples": [],
+      "type": "FieldOfViewMode",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Camera",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    },
+    {
+      "name": "Camera:GetPartsObscuringTarget",
+      "summary": "Returns an array of `Class.BasePart|BaseParts` that are obscuring the\nlines of sight between the camera's `Class.Camera.CFrame|CFrame` and the\ncast points.\n",
+      "description": "This method returns an array of `Class.BasePart|BaseParts` that are\nobscuring the lines of sight between the camera's\n`Class.Camera.CFrame|CFrame` and `Datatype.Vector3` positions in the\n`castPoints` array. Any `Class.Instance|Instances` included in the\n`ignoreList` array will be ignored, along with their descendants.\n\nThe `castPoints` parameter is given as an array of `Datatype.Vector3`\npositions. Note that the array of `Class.BasePart|BaseParts` returned is\nin an arbitrary order, and no additional raycast data is provided. If you\nneed data such as hit position, hit material, or surface normal, you\nshould opt for the `Class.WorldRoot:Raycast()` method.\n\n```lua\nlocal camera = workspace.CurrentCamera\n\nlocal castPoints = {\n\tVector3.new(0, 10, 0),\n\tVector3.new(0, 15, 0)\n}\nlocal ignoreList = {}\n\nlocal partsObscuringTarget = camera:GetPartsObscuringTarget(castPoints, ignoreList)\n```\n\nIf `Class.Terrain` obscures a cast point, `Class.BasePart|BaseParts`\nobscuring the cast point between the obscuring `Class.Terrain` and the\ncast point will not be returned.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "castPoints",
+          "type": "Array",
+          "default": null,
+          "summary": "An array of `Datatype.Vector3` positions of cast points.\n"
+        },
+        {
+          "name": "ignoreList",
+          "type": "Instances",
+          "default": null,
+          "summary": "An array of `Class.Instance|Instances` that should be ignored, along\nwith their descendants.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Instances",
+          "summary": "An array of `Class.BasePart|BaseParts` that obscure the lines of sight\nbetween the camera's `Class.Camera.CFrame|CFrame` and the\n`castPoints`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    },
+    {
+      "name": "Camera:WorldToViewportPoint",
+      "summary": "Returns the screen location and depth of a `Datatype.Vector3` `worldPoint`\nand whether this point is within the bounds of the screen. Does not\naccount for the GUI inset.\n",
+      "description": "This method returns the screen location and depth of a `Datatype.Vector3`\n`worldPoint` and whether this point is within the bounds of the screen.\n\nThis method does not take in account the current GUI inset, such as the\nspace occupied by the top bar, meaning that the 2D position returned is\ntaken from the top left corner of the viewport. Unless you are using\n`Class.ScreenGui.IgnoreGuiInset`, this position is not appropriate for\nplacing GUI elements.\n\nFor an otherwise identical method that accounts for the GUI inset, see\n`Class.Camera:WorldToScreenPoint()|WorldToScreenPoint()`.\n\n```lua\nlocal camera = workspace.CurrentCamera\n\nlocal worldPoint = Vector3.new(0, 10, 0)\nlocal vector, onScreen = camera:WorldToViewportPoint(worldPoint)\n\nlocal viewportPoint = Vector2.new(vector.X, vector.Y)\nlocal depth = vector.Z\n```\n\nNote this method does not perform any raycasting and the boolean\nindicating whether `worldPoint` is within the bounds of the screen will be\n`true` regardless of whether the point is obscured by\n`Class.BasePart|BaseParts` or `Class.Terrain`.\n\n##### ViewportFrame Cameras\n\nOnly `Class.Workspace.CurrentCamera` has its internal viewport dimensions\nupdated by the engine each frame. Cameras used inside a\n`Class.ViewportFrame` do not receive viewport updates, so the X and Y\ncomponents returned by this method will be in the range [0, 1] rather than\nin pixels. In practice, this means the returned values can be used as\nscale coordinates (for example,\n`Datatype.UDim2|UDim2.fromScale(vector.X, vector.Y)`) to position GUI\nelements relative to the ViewportFrame.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "worldPoint",
+          "type": "Vector3",
+          "default": null,
+          "summary": "The `Datatype.Vector3` world position.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "A tuple containing, in order:\n\n- A `Datatype.Vector3` whose **X** and **Y** components represent the\n  offset of the `worldPoint` from the top left corner of the viewport,\n  in pixels for `Class.Workspace.CurrentCamera`. For cameras inside a\n  `Class.ViewportFrame`, the values are normalized to [0, 1]. The\n  `Datatype.Vector3` **Z** component represents the depth of the\n  `worldPoint` from the screen (in studs).\n\n- A boolean indicating if the `worldPoint` is within the bounds of the\n  screen.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ]
+}

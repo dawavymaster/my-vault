@@ -1,0 +1,63 @@
+{
+  "updated_utc": "2026-10-25T10:41:59.906016+00:00",
+  "evidence_kind": "executed local deterministic arithmetic on explicitly invented teaching fixtures",
+  "actual_player_data_used": false,
+  "platform_apis_called": false,
+  "game_implementation_tested": false,
+  "claude_evaluation_run": false,
+  "cases": {
+    "audience_composition": {
+      "cohorts": [
+        {
+          "name": "Synthetic A",
+          "novice_entrants": 80,
+          "experienced_entrants": 20,
+          "novice_return_rate": 0.2,
+          "experienced_return_rate": 0.8,
+          "return_count": 32,
+          "total_entrants": 100,
+          "aggregate_rate": 0.32
+        },
+        {
+          "name": "Synthetic B",
+          "novice_entrants": 20,
+          "experienced_entrants": 80,
+          "novice_return_rate": 0.2,
+          "experienced_return_rate": 0.8,
+          "return_count": 68,
+          "total_entrants": 100,
+          "aggregate_rate": 0.68
+        }
+      ],
+      "interpretation": "Aggregate return changes while both within-group rates remain fixed. No design improvement is established."
+    },
+    "incomplete_observation": {
+      "kind": "toy calendar-day outcome, not a platform query",
+      "entry_date": "2026-10-22",
+      "observation_date": "2026-10-25",
+      "age_days": 3,
+      "required_window_days": 7,
+      "complete": false,
+      "outcome": null
+    },
+    "session_duration": {
+      "before": {
+        "active_play_minutes": 8,
+        "waiting_minutes": 1,
+        "total_session_minutes": 9
+      },
+      "after": {
+        "active_play_minutes": 8,
+        "waiting_minutes": 4,
+        "total_session_minutes": 12
+      },
+      "interpretation": "Longer total time is produced entirely by additional waiting. No increased enjoyment or active play is established."
+    }
+  },
+  "checks": [
+    "exact rational mixture arithmetic",
+    "unknown remains null for incomplete toy window",
+    "session total separated from active play"
+  ],
+  "all_checks_passed": true
+}

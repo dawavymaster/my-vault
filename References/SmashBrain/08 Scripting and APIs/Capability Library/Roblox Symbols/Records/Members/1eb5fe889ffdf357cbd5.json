@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/DataStoreKeyInfo/properties/DataStoreKeyInfo.Version",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DataStoreKeyInfo.yaml",
+  "source_sha256": "f274a56673c1ac0ef00688b30ccf04441a3fe085101c994270a7790e7231d205",
+  "member_sha256": "3a36f57634d3bf57d0ede8c57d9f122cf3027826e654b0e52312269f922a3068",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "DataStoreKeyInfo.Version",
+      "summary": "Uniquely identifies the version of the object.\n",
+      "description": "This property uniquely identifies the version of the object. It can be\npassed to `Class.DataStore:GetVersionAsync()` or\n`Class.DataStore:RemoveVersionAsync()` to get or remove the version\nrespectively.\n",
+      "code_samples": [],
+      "type": "string",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": [
+        "DataStore"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/TextButton/properties/TextButton.TextWrapped",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TextButton.yaml",
+  "source_sha256": "78a835bd47cfc8726c7152d603bec802a1ad1621b295647917c3a221a1088328",
+  "member_sha256": "53c1f5b385bd41771c708ffb6bff81708b680247e4b0b59dc1ccda70af6e6177",
+  "source_ordinals": [
+    23
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TextButton.TextWrapped",
+      "summary": "Determines if text wraps to multiple lines within the `Class.TextButton`\nelement's space, truncating excess text.\n",
+      "description": "When enabled, this property will render text on multiple lines within a\n`Class.TextButton` element's space so that\n`Class.TextButton.TextBounds|TextBounds` will never exceed the\n`Class.GuiBase2d.AbsoluteSize` of the element. This is achieved by\nbreaking long lines of text into multiple lines.\n\nLine breaks will prefer whitespace; should a long unbroken word exceed the\nwidth of the element, that word will be broken into multiple lines.\n\nIf further line breaks would cause the vertical height of the text (the\n**Y** component of `Class.TextButton.TextBounds|TextBounds`) to exceed the\nvertical height of the element (the **Y** component of\n`Class.GuiBase2d.AbsoluteSize`), then that line will not be rendered at\nall.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Text",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiButton"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

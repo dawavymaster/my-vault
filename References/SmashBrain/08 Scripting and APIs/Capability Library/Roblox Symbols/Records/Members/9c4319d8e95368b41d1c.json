@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/AnimationConstraint/properties/AnimationConstraint.Transform",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AnimationConstraint.yaml",
+  "source_sha256": "ac6408c5217f72d1140fa4509eb54bf354fb3ee88c563e3509b918ab0067109c",
+  "member_sha256": "a51fbdd7a07ee5af0192d64bfbed9486f0f3a90e28d4fbf62e37bdab6306434d",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AnimationConstraint.Transform",
+      "summary": "Describes the current animation offset of the constraint joint.\n",
+      "description": "The internal `Datatype.CFrame` that is manipulated when the constraint is\nbeing animated.\n\nNote that `AnimationConstraint` transforms are not applied immediately,\nbut rather as a batch in a parallel job after\n`Class.RunService.PreSimulation`, immediately before physics steps. The\ndeferred batch update is much more efficient than many immediate updates.\nIf the `AnimationConstraint` is part of an animated model with an\n`Class.Animator`, then `Class.AnimationConstraint.Transform|Transform` is\nusually overwritten every frame by the `Class.Animator` after\n`Class.RunService.PreAnimation` and before\n`Class.RunService.PreSimulation`.\n",
+      "code_samples": [],
+      "type": "CFrame",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics",
+        "Animation"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

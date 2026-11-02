@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ScreenGui/properties/ScreenGui.ClipToDeviceSafeArea",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ScreenGui.yaml",
+  "source_sha256": "279147c10ee8dd6ecd533ff224844307b71e1999f79910d12fddde14535b985f",
+  "member_sha256": "0398ba2497d7255866abfdf0a634cefb2f0fd86c1efb31ee54e414e53646629f",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ScreenGui.ClipToDeviceSafeArea",
+      "summary": "Whether to clip the contents of this `Class.ScreenGui` to the device's\nsafe area.\n",
+      "description": "If this property is `true`, all `Class.GuiObject` descendants of the\n`Class.ScreenGui` will be clipped to the device's safe area (see\n`Enum.ScreenInsets`). The default is `true` to maintain backwards\ncompatibility of UI that is intentionally hidden offscreen, such as\nobjects that slide into view from a screen edge when they're needed.\n\n<img\nsrc=\"../../../assets/engine-api/classes/ScreenGui/ClipToDeviceSafeArea-True.png\"\nwidth=\"840\" alt=\"Mobile device showing UI button clipped by device safe\narea\" />\n\nIf this property is `false`, `Class.GuiObject` descendants will **not** be\nclipped to the device's safe area and may be obscured by the camera notch\nor other screen cutouts.\n\n<img\nsrc=\"../../../assets/engine-api/classes/ScreenGui/ClipToDeviceSafeArea-False.png\"\nwidth=\"840\" alt=\"Mobile device showing UI button overflowing device safe\narea, obscured by screen camera notch\" />\n\nNote that this property will be ignored if you set\n`Class.ScreenGui.ScreenInsets|ScreenInsets` to `Enum.ScreenInsets|None`,\nas doing so implies that you intentionally want to disregard the device's\nsafe insets.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "LayerCollector"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

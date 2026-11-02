@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/MeshPart/properties/MeshPart.TextureID",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MeshPart.yaml",
+  "source_sha256": "b8d4dabea775a6de8916eed16d88304fdf4c3bb3225f7548b45eab18d7c71052",
+  "member_sha256": "27eb417f4315774601d5164da7f68fe61de5f4fd153f5d5a6288b0070e32c1f0",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "MeshPart.TextureID",
+      "summary": "The texture applied to the `Class.MeshPart`. Reads and writes to\n`Class.MeshPart.TextureContent|TextureContent`.\n",
+      "description": "The texture applied to the `Class.MeshPart`. Reads and writes to\n`Class.MeshPart.TextureContent|TextureContent`.\n\nWhen this property is set to an empty string, no texture will be applied\nto the mesh.\n\n```\nlocal Workspace = game:GetService(\"Workspace\")\n\nlocal meshPart = Workspace.MeshPart\nmeshPart.TextureID = \"\"  -- No texture\n```\n\nNote that the `Class.MeshPart.MeshId` property cannot be changed during\nruntime but the texture can. See\n`Class.MeshPart.TextureContent|TextureContent` for details.\n",
+      "code_samples": [],
+      "type": "ContentId",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "TriangleMeshPart"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

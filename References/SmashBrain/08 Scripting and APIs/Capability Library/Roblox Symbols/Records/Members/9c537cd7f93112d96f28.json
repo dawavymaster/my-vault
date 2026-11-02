@@ -1,0 +1,39 @@
+{
+  "symbol_id": "classes/Mouse/events/Mouse.Idle",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Mouse.yaml",
+  "source_sha256": "2dfbc823e52dd6c65f1c81a3051eaef895627098ad45d971ddd6f081210c1da4",
+  "member_sha256": "9bc4f2299f33b79af661e948a5b93bfed2b9b5419171424b4061ae91f77c025a",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Mouse.Idle",
+      "summary": "Fired during every heartbeat that the mouse isn't being passed to another\nmouse event.\n",
+      "description": "Fired during every heartbeat that the mouse isn't being passed to another\nmouse event.\n\nNote, this event should not be used to determine when the mouse is still.\nAs it fires every heartbeat it will fire between `Class.Mouse.Move`\nevents.\n\nFor information on how to obtain the `Class.Mouse` object, please see the\n`Class.Mouse` page.\n\nDevelopers can find out the position of the mouse in world-space, and if\nit is pointing at any `Class.BasePart` using the `Class.Mouse.Hit` and\n`Class.Mouse.Target` properties.\n\nNote, developers are recommended to use `Class.UserInputService` instead\nof the `Class.Mouse` object in new work.\n",
+      "code_samples": [
+        "Mouse-Idle1"
+      ],
+      "parameters": [],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

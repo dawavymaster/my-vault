@@ -1,0 +1,104 @@
+{
+  "executed_utc": "2026-10-25T11:09:42.760535+00:00",
+  "fixture_kind": "original synthetic unweighted undirected graph",
+  "units": "edge count only; not distance, time, safety or fun",
+  "actual_game_data": false,
+  "game_api_calls": false,
+  "claude_trials": 0,
+  "cases": [
+    {
+      "case": "gate_closed",
+      "edges": [
+        [
+          "Arrival",
+          "Approach"
+        ],
+        [
+          "Approach",
+          "Flank"
+        ],
+        [
+          "Flank",
+          "Return"
+        ],
+        [
+          "Return",
+          "Objective"
+        ]
+      ],
+      "route": [
+        "Arrival",
+        "Approach",
+        "Flank",
+        "Return",
+        "Objective"
+      ],
+      "reachable": true,
+      "hops": 4
+    },
+    {
+      "case": "gate_open",
+      "edges": [
+        [
+          "Arrival",
+          "Approach"
+        ],
+        [
+          "Approach",
+          "Flank"
+        ],
+        [
+          "Flank",
+          "Return"
+        ],
+        [
+          "Return",
+          "Objective"
+        ],
+        [
+          "Approach",
+          "Gate"
+        ],
+        [
+          "Gate",
+          "Objective"
+        ]
+      ],
+      "route": [
+        "Arrival",
+        "Approach",
+        "Gate",
+        "Objective"
+      ],
+      "reachable": true,
+      "hops": 3
+    },
+    {
+      "case": "faulty_return_removed",
+      "edges": [
+        [
+          "Arrival",
+          "Approach"
+        ],
+        [
+          "Approach",
+          "Flank"
+        ],
+        [
+          "Flank",
+          "Return"
+        ]
+      ],
+      "route": null,
+      "reachable": false,
+      "hops": null
+    }
+  ],
+  "checks_passed": 3,
+  "limits": [
+    "Chosen node positions are diagram layout only, not physical coordinates.",
+    "No collision, line of sight, cost, camera, flight, animation or network behavior is simulated.",
+    "Fixture mutations are local JSON data, not a live map.",
+    "No shortest-hop route is recommended as necessarily the most useful player route."
+  ]
+}

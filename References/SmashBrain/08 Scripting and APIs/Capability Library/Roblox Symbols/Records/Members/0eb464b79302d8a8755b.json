@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/EditableMesh/methods/EditableMesh:GetFacsPose",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/EditableMesh.yaml",
+  "source_sha256": "651ee351f71685090ff2cd1583c46a71bf7e7dc20bef423a7b9e349ff05b5576",
+  "member_sha256": "b3c69d6ef3d89318b857703d0e1fd784b5d1a47ab9944fd4c78c5d318e0704a8",
+  "source_ordinals": [
+    44
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "EditableMesh:GetFacsPose",
+      "summary": "Returns bone IDs and bone `Datatype.CFrame|CFrames` for all bones in a\nspecific FACS action unit.\n",
+      "description": "Returns bone IDs and bone `Datatype.CFrame|CFrames` for all bones in a\nspecific FACS action unit. Each bone `Datatype.CFrame` transforms the bone\nfrom the initial bone `Datatype.CFrame` in the bind pose of the mesh to\nthe combined bone `Datatype.CFrame` for this pose. All\n`Datatype.CFrame|CFrames` are in the mesh's local space.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "action",
+          "type": "FacsActionUnit",
+          "default": null,
+          "summary": "FACS action unit for which to get the pose.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "Array of bone IDs and corresponding array of bone `Datatype.CFrame`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": [
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

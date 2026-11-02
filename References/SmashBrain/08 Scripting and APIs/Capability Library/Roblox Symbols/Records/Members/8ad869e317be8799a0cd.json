@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Workspace/properties/Workspace.FallHeightEnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Workspace.yaml",
+  "source_sha256": "2b92adb3943e0ed523ad8df7289e83753da8421e71f469279cb8d0162197fc80",
+  "member_sha256": "a045b8a3f086ea4781af4032387e1643800b6091572224f31d7c8d146dbd9083",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Workspace.FallHeightEnabled",
+      "summary": "Controls whether parts that fall below\n`Class.Workspace.FallenPartsDestroyHeight` are automatically destroyed.\n",
+      "description": "When `false`, the kill plane defined by\n`Class.Workspace.FallenPartsDestroyHeight` is disabled and falling parts\nare not automatically removed. Defaults to `true`.\n\nThis property can be read by scripts but can only be set by plugins, the\ncommand bar, or the properties window in Studio.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "WorldRoot"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

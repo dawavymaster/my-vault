@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Decal/properties/Decal.TexturePackContent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Decal.yaml",
+  "source_sha256": "5a931ba7e9613256f6422df3e36e6de5643f7a13ac3312fa6a70a84b32c0f3aa",
+  "member_sha256": "318774197d9eacaef7cf0817cd009ee4983b955d818603012ccde86c72a9ce70",
+  "source_ordinals": [
+    16
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Decal.TexturePackContent",
+      "summary": "Engine-managed `Datatype.Content` that stores the compressed runtime\ntexture-pack data for PBR decals.\n",
+      "description": "Managed by the engine and not accessible from scripts. A\n`Datatype.Content` that holds the decal's compressed runtime texture data.\nWhen the `Class.Decal` is a physically based rendering (PBR) surface, the\nengine packs its color, normal, roughness, and metalness maps into a\nsingle texture-pack asset and references it here. Defaults to an empty\ncontent.\n",
+      "code_samples": [],
+      "type": "Content",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "RobloxEngineSecurity",
+        "write": "RobloxEngineSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "FaceInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

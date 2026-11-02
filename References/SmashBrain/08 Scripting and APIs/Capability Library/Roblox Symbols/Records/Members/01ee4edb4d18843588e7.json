@@ -1,0 +1,59 @@
+{
+  "symbol_id": "classes/LogService/events/LogService.MessageOut",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/LogService.yaml",
+  "source_sha256": "f85b35852b31216963a3b581e00c10508b4c2158094858a8ea544f5057698dc7",
+  "member_sha256": "eaf5800d3aa9cc6be348d77905f533e0f1788e0fa2647aa09dfbdebc5b5129e2",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "LogService.MessageOut",
+      "summary": "Fires when the client outputs text.\n",
+      "description": "Fires whenever a message is logged through the engine's output system,\nincluding calls to `Global.LuaGlobals.print()`,\n`Global.RobloxGlobals.warn()`, and the structured logging methods on\n`Class.LogService`. The `message` parameter contains the fully rendered\ntext (template placeholders already replaced). The `context` parameter\ncarries the structured key-value pairs when the message was emitted via a\nmethod that accepts a context table; otherwise it is nil.\n\n```lua\nlocal LogService = game:GetService(\"LogService\")\n\nLogService.MessageOut:Connect(function(message, messageType, context)\n\tif messageType == Enum.MessageType.MessageError then\n\t\tprint(\"Error:\", message)\n\tend\n\tif context then\n\t\t-- Access structured data from structured logging calls\n\t\tfor key, value in context do\n\t\t\tprint(key, \"=\", value)\n\t\tend\n\tend\nend)\n```\n",
+      "code_samples": [
+        "LogService-MessageOut1"
+      ],
+      "parameters": [
+        {
+          "name": "message",
+          "type": "string",
+          "default": null,
+          "summary": "The fully rendered message string after any template placeholder\nsubstitution.\n"
+        },
+        {
+          "name": "messageType",
+          "type": "MessageType",
+          "default": null,
+          "summary": "A `Enum.MessageType` value indicating the severity level of the\nmessage.\n"
+        },
+        {
+          "name": "context",
+          "type": "Dictionary",
+          "default": null,
+          "summary": "A dictionary of key-value pairs provided when the message was logged\nvia a structured logging method (`Class.LogService:Output()`,\n`Class.LogService:Info()`, `Class.LogService:Warn()`, or\n`Class.LogService:Error()`), or nil if no context was supplied.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Logging"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

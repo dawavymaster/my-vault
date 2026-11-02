@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Decal/properties/Decal.UVScale",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Decal.yaml",
+  "source_sha256": "5a931ba7e9613256f6422df3e36e6de5643f7a13ac3312fa6a70a84b32c0f3aa",
+  "member_sha256": "7b409dc04d60e75ead5322c4e7f6c88dbdad74848e9e17c498a108773b1c98be",
+  "source_ordinals": [
+    19
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Decal.UVScale",
+      "summary": "Stretches or compresses the UV coordinates by multiplying a scale factor.\n",
+      "description": "This property controls the scale applied to the horizontal and vertical\ncoordinates. The `Datatype.Vector2.X|X` value (**U**&nbsp;scale) and\n`Datatype.Vector2.Y|Y` value (**V**&nbsp;scale) are multiplied by every\ncorresponding UV coordinate during texture mapping.\n",
+      "code_samples": [],
+      "type": "Vector2",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "FaceInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

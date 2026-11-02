@@ -1,0 +1,39 @@
+{
+  "utc": "2026-10-26T17:50:23.768553+00:00",
+  "cases": [
+    {
+      "case": "stale cleanup cannot release newer owner",
+      "passed": true
+    },
+    {
+      "case": "stale delayed effect rejected",
+      "passed": true
+    },
+    {
+      "case": "repeated terminal operation is idempotent",
+      "passed": true
+    },
+    {
+      "case": "restore resolves current character",
+      "passed": true
+    },
+    {
+      "case": "readiness failure leaves gameplay control",
+      "passed": true
+    },
+    {
+      "case": "natural completion records distinct reason",
+      "passed": true
+    }
+  ],
+  "tested": "Original isolated Python ownership state model",
+  "not_tested": [
+    "Roblox engine",
+    "Eclipse export",
+    "network races",
+    "live camera",
+    "actual streaming",
+    "VFX cleanup implementation"
+  ],
+  "scope": "Six bounded examples, not exhaustive correctness or a shipped implementation"
+}

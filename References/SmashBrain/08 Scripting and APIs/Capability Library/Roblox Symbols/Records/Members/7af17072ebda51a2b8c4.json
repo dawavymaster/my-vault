@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/AlignPosition/properties/AlignPosition.ApplyAtCenterOfMass",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AlignPosition.yaml",
+  "source_sha256": "383d1b2073cb2b6d13cdc3678c33077c0c0f4335aa86e8b8c4818b7dd3242770",
+  "member_sha256": "e7f8c3f7776aa7ec473bad06c8e18d7db4e2e752608a3d1d09cc249ef3712b7b",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AlignPosition.ApplyAtCenterOfMass",
+      "summary": "Whether force is applied to the parent of\n`Class.Constraint.Attachment0|Attachment0` at that attachment's location,\nor at the parents' center of mass.\n",
+      "description": "When `false` (default), force is applied to the parent of\n`Class.Constraint.Attachment0|Attachment0` at that attachment's location,\nmeaning that if the parent's center of mass is not aligned with the\ndirection of the force, torque will be applied as well as force. When\n`true`, force is applied at the parents' center of mass.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "AlignPosition",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

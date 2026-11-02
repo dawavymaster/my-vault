@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/InputBinding/properties/InputBinding.UIModifier",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/InputBinding.yaml",
+  "source_sha256": "d236f5bc710ba4009ca15c4f2bc23ceb01da59ec491deb0b0df064fa9461fdee",
+  "member_sha256": "10b2b6eb8d4be7fe4df3b9e38d5237c4da1e0378476cb0dd03fd53dddff442b7",
+  "source_ordinals": [
+    18
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "InputBinding.UIModifier",
+      "summary": "Specifies a `Class.GuiButton` that must be active for the binding to\nactivate.\n",
+      "description": "Specifies a `Class.GuiButton` that must be pressed for the\n`Class.InputBinding` to trigger the parent `Class.InputAction`. Behaves\nsimilarly to `Class.InputBinding.PrimaryModifier|PrimaryModifier` and\n`Class.InputBinding.SecondaryModifier|SecondaryModifier`, but accepts a UI\nbutton reference rather than a `Enum.KeyCode`.\n\nThis is particularly useful for touch input where the relevant interaction\nis defined by where on screen the touch originates, for example a dynamic\nthumbstick that should only respond to touches that begin within a\nspecific UI region.\n\nIf `nil`, no modifier is required.\n",
+      "code_samples": [],
+      "type": "GuiButton",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

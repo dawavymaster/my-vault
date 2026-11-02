@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/BackpackItem/properties/BackpackItem.TextureContent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BackpackItem.yaml",
+  "source_sha256": "0d47d7715765adb973b7f7abb454a53a38af050a4959d7a40ef1ae4deca5accf",
+  "member_sha256": "917425913691c7ff3a8531723077f92f474387da3b933f6da1924c0704436ec8",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BackpackItem.TextureContent",
+      "summary": "The texture icon that is displayed for a tool in the player's backpack.\nOnly supports asset URIs.\n",
+      "description": "The texture icon that is displayed for a tool in the player's backpack.\n\nThis property should be set to the content ID of an image uploaded to the\nRoblox website. Only asset URIs are supported for this property.\n\nIf this property is left blank, the `Class.Backpack` GUI will display the\nname of the tool instead.\n",
+      "code_samples": [],
+      "type": "Content",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Model"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

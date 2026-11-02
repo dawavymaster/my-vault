@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/Sound/properties/Sound.Pitch",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Sound.yaml",
+  "source_sha256": "fe7c51430f13386bb6cdeffddfcc4f910748f5f90e22cf7a1c75f8ab96698112",
+  "member_sha256": "eebecedd790c4258cd6037ba261b8ba3e545141926eb358a185324c0b6b962d7",
+  "source_ordinals": [
+    10
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Sound.Pitch",
+      "summary": "Sets how high pitched and fast a `Class.Sound` is when it is played. The\ngreater the integer, the higher and faster the `Class.Sound` is.\n",
+      "description": "Sets how high pitched and fast a `Class.Sound` is when it is played. The\ngreater the integer, the higher and faster the sound is.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This property has been deprecated in favor of `Class.Sound.PlaybackSpeed`\nwhose name suits the behavior better.\n",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": false
+      },
+      "capabilities": [
+        "LegacySound"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

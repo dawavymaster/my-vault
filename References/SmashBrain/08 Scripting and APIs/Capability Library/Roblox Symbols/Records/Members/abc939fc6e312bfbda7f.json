@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/Animator/events/Animator.AnimationPlayed",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Animator.yaml",
+  "source_sha256": "50007c07a12924dde194fcb57afdf95db1fab19d414b32b1e4c14338dfe6e46b",
+  "member_sha256": "aa256ede663a8a0ba47d8708ab41871c8e3c9a669c7d15aa8c3d584b3080fdef",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Animator.AnimationPlayed",
+      "summary": "Fires when the `Animator` starts playing an `Class.AnimationTrack`.\n",
+      "description": "Fires for all `Class.AnimationTrack:Play()` calls on\n`Class.AnimationTrack|AnimationTracks` created and owned by the\n`Animator`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "animationTrack",
+          "type": "AnimationTrack",
+          "default": null,
+          "summary": "The `Class.AnimationTrack` that began playing.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Animation"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

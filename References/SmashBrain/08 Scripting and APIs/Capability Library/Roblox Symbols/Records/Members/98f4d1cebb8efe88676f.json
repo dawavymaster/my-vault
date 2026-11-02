@@ -1,0 +1,41 @@
+{
+  "symbol_id": "datatypes/Ray/constructors/Ray.new",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/Ray.yaml",
+  "source_sha256": "f38e59f5e11d6486636737449289e5b4801c3770f7d11509c6d9d30282404e44",
+  "member_sha256": "3b4c00f504cceee10af428a2e8881db66152d0b25bf01926d314d713f9712a26",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "constructors",
+  "source_members": [
+    {
+      "name": "Ray.new",
+      "summary": "Returns a `Datatype.Ray` with the given `Origin` and `Direction`.\n",
+      "description": "Returns a new `Datatype.Ray` with given `Origin` and `Direction`.\n",
+      "parameters": [
+        {
+          "name": "Origin",
+          "type": "Vector3",
+          "default": null,
+          "summary": "The starting point of the ray in 3D space.\n"
+        },
+        {
+          "name": "Direction",
+          "type": "Vector3",
+          "default": null,
+          "summary": "The direction vector of the ray. Does not need to be a unit vector.\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

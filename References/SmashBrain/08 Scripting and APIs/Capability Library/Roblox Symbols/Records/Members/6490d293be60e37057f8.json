@@ -1,0 +1,52 @@
+{
+  "symbol_id": "classes/SoundService/methods/SoundService:PlayLocalSound",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SoundService.yaml",
+  "source_sha256": "74139a1816b5901b0b2482b67e809a08c60563e474d579a6a4c6116f1d586355",
+  "member_sha256": "c8a6cf19c7de528fe8da0cdb87a09e649c1267387c657d0cd78fe815040f1003",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "SoundService:PlayLocalSound",
+      "summary": "Plays a copy of a `Class.Sound` locally, such that it will only be heard\nby the client calling this method.\n",
+      "description": "Plays a copy of a `Class.Sound` locally. The `Class.Sound` will only be\nheard by the client calling this method, regardless of where it's parented\nto.\n\nSome properties of the `Class.Sound` will be carried over into the copy.\nThese include its `Class.Sound.Volume`, `Class.Sound.TimePosition`,\n`Class.Sound.PlaybackSpeed`, and any spatialization and effects that are\napplied to it, including through `Class.Sound.SoundGroup|SoundGroups`.\nProperties that do not affect the copy include `Class.Sound.Looped` and\n`Class.SoundService.AmbientReverb`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "sound",
+          "type": "Instance",
+          "default": null,
+          "summary": "The `Class.Sound` to be played.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

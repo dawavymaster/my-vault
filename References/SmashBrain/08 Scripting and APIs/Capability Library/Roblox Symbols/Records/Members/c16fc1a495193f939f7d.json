@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/Model/methods/Model:MoveTo",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Model.yaml",
+  "source_sha256": "6ea8ce0636606aae5a5e8f11f0f746d5d2f9e5fce3c932fce63469f8ce601dee",
+  "member_sha256": "497e2d7b6fe6c2df21fa0d111a124bd4be2497959264a87374beca51038c041c",
+  "source_ordinals": [
+    13
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Model:MoveTo",
+      "summary": "Moves the `Class.Model.PrimaryPart|PrimaryPart` to the given position. If\na primary part has not been specified, the root part of the model will be\nused.\n",
+      "description": "Moves the `Class.Model.PrimaryPart|PrimaryPart` to the given position. If\na primary part has not been specified, the root part of the model will be\nused, but the root part is not deterministic and it is recommended that\nyou always set a primary part when using `Class.Model:MoveTo()|MoveTo()`.\n\nIf there are any obstructions where the model is to be moved, such as\n`Class.Terrain` or other `Class.BasePart|BaseParts`, the model will be\nmoved vertically upward until there is nothing in the way. If this\nbehavior is not desired, `Class.PVInstance:PivotTo()` should be used\ninstead.\n\nNote that rotation is not preserved when moving a model with\n`Class.Model:MoveTo()|MoveTo()`. It is recommended to use either\n`Class.Model:TranslateBy()|TranslateBy()` or `Class.PVInstance:PivotTo()`\nif the current rotation of the model needs to be preserved.\n",
+      "code_samples": [
+        "Model-MoveTo"
+      ],
+      "parameters": [
+        {
+          "name": "position",
+          "type": "Vector3",
+          "default": null,
+          "summary": "The `Datatype.Vector3` the `Class.Model` is moved to.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

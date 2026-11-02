@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Workspace/properties/Workspace.FluidForces",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Workspace.yaml",
+  "source_sha256": "2b92adb3943e0ed523ad8df7289e83753da8421e71f469279cb8d0162197fc80",
+  "member_sha256": "30e3f86826c1ff88f59d9efa48dea9a9fa7068647e6082dad3b1245f845837fc",
+  "source_ordinals": [
+    12
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Workspace.FluidForces",
+      "summary": "Determines whether the physics engine computes aerodynamic forces on\n`Class.BasePart|BaseParts` whose\n`Class.BasePart.EnableFluidForces|EnableFluidForces` property is true.\n",
+      "description": "With this property enabled, the physics engine computes aerodynamic forces\non `Class.BasePart|BaseParts` whose\n`Class.BasePart.EnableFluidForces|EnableFluidForces` property is true. The\ndefault, `Enum.FluidForces|Default`, disables aerodynamic forces. Note\nthat this property cannot be set through developer-facing Luau and instead\nmust be toggled in Studio.\n",
+      "code_samples": [],
+      "type": "FluidForces",
+      "tags": [
+        "NotScriptable"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "WorldRoot"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

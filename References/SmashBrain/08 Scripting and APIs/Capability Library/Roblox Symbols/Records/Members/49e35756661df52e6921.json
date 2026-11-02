@@ -1,0 +1,62 @@
+{
+  "symbol_id": "classes/BadgeService/methods/BadgeService:CheckUserBadgesAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BadgeService.yaml",
+  "source_sha256": "33591430f4cbf91fd86f66552cf386ea8533f22183502aa4ed26a4cd1bc32f0a",
+  "member_sha256": "017ac5730984bc7e5ae4356e46b8c5b6423facbe90eb388315989d562e20b9a2",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "BadgeService:CheckUserBadgesAsync",
+      "summary": "Checks a list of badge IDs against a `Class.Player.UserId|UserId` and\nreturns a list of badge IDs that the player owns.\n",
+      "description": "Checks a list of badge IDs against a `Class.Player.UserId|UserId` and\nreturns a list of badge IDs that the player owns. This method supports\nbatches of up to 10 badges; use `Class.BadgeService:UserHasBadgeAsync()`\nfor single badge lookups.\n\nWhen called from a server script, any `Class.Player.UserId|UserId` can be\nused. If the user with the target user ID has not recently been in the\nserver, only badge IDs that are associated with the requesting experience\nwill be checked, and any badge IDs that are not associated with the\nrequesting experience will not be included in the response (as if they\nwere not owned).\n\nFor users that have recently been in the server, any badges for any\nexperiences can be queried, no matter who created the badge or which\nexperience it is used for.\n\nIn a client script (a `Class.LocalScript` or a `Class.Script` with\n`Class.BaseScript.RunContext|RunContext` of `Enum.RunContext.Client`),\nonly the `Class.Player.UserId|UserId` of the local user whose client is\nrunning the script can be used.\n\nRate limit is `10 + 5 * [number of players]` per minute in each server.\n",
+      "code_samples": [
+        "badges---checking-earned-badges-batch"
+      ],
+      "parameters": [
+        {
+          "name": "userId",
+          "type": "User",
+          "default": null,
+          "summary": "The `Class.Player.UserId|UserId` of the player to check for ownership\nof the specified badges.\n"
+        },
+        {
+          "name": "badgeIds",
+          "type": "Array",
+          "default": null,
+          "summary": "The list of IDs of the badges to check ownership of. Maximum length\nof 10.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "The list of badge IDs the given user owns out of the provided badge\nIDs. Empty if none of the provided badges are owned by the given user.\nNot guaranteed to be in the same order as the input list. Some badge\nIDs may be omitted if the user with the target `userId` has not\nrecently been in the server and the badge IDs are not associated with\nthe requesting experience.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AssetManagement"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

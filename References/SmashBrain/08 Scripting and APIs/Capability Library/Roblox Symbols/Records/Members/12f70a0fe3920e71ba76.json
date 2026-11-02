@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/Humanoid/events/Humanoid.StateChanged",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "665720801c471b696bf3347b669a1b211476fb0829fc574754f423946043ce6b",
+  "source_ordinals": [
+    16
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Humanoid.StateChanged",
+      "summary": "Fires when the state of the `Class.Humanoid` is changed.\n",
+      "description": "This event fires when the state of the `Class.Humanoid` is changed.\n\nAs there is no \"idle\" humanoid state, you should instead use the\n`Class.Humanoid.Running` event or listen to the\n`Class.Humanoid.RootPart|RootPart` part's\n`Class.BasePart.Velocity|Velocity` to work out when the `Class.Humanoid`\nis standing still.\n\n#### See Also\n\n- `Class.Humanoid:GetState()` and `Class.Humanoid:ChangeState()` to get\n  and set the state.\n- `Class.Humanoid:SetStateEnabled()` to enable and disable specific\n  states.\n",
+      "code_samples": [
+        "jumping-particles",
+        "jump-cooldown"
+      ],
+      "parameters": [
+        {
+          "name": "old",
+          "type": "HumanoidStateType",
+          "default": null,
+          "summary": "The humanoid's previous state type.\n"
+        },
+        {
+          "name": "new",
+          "type": "HumanoidStateType",
+          "default": null,
+          "summary": "The humanoid's current state type.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "AvatarBehavior"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

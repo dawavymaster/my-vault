@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/CompressorSoundEffect/properties/CompressorSoundEffect.Threshold",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/CompressorSoundEffect.yaml",
+  "source_sha256": "f04ad992fc77e47a593b6f086371445cfecaa6d7739b917ac33160bdd3573206",
+  "member_sha256": "b8dcdd9808432c83077f04ddabdf801d7a8e86af4341d161b99fd73a531f2074",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "CompressorSoundEffect.Threshold",
+      "summary": "Volume level at which point the compressor applies its effect.\n",
+      "description": "Volume level at which point the compressor applies its effect. If the\neffect's `Class.Sound` or `Class.SoundGroup` is below the effect will not\nattenuate the sound, although the\n`Class.CompressorSoundEffect.GainMakeup|GainMakeup` will still be applied.\nRange is `-80` to `0` (default `0`), measured in dB.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "LegacySound"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "SoundEffect"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

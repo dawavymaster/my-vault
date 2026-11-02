@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Wire/properties/Wire.Connected",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Wire.yaml",
+  "source_sha256": "0925d97194d0f0c211e911ed32b98a15327dde12e891767ca080fac14191cbb5",
+  "member_sha256": "4cac2b75051d8db409d5c408b15a98b1b4dd717904306e796635713a7dc441c0",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Wire.Connected",
+      "summary": "Denotes whether the `Class.Wire` is carrying a stream of data.\n",
+      "description": "Denotes whether the `Class.Wire` is connected, meaning its\n`Class.Wire.SourceInstance|SourceInstance`,\n`Class.Wire.TargetInstance|TargetInstance`,\n`Class.Wire.SourceName|SourceName`, and `Class.Wire.TargetName|TargetName`\nproperties are all assigned, the corresponding\n`Class.Wire.SourceName|SourceName` and `Class.Wire.TargetName|TargetName`\npins exist on `Class.Wire.SourceInstance|SourceInstance` and\n`Class.Wire.TargetInstance|TargetInstance` respectively, and the\nconnection does not result in a cyclic processing graph.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Connections",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

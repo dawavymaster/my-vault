@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/AccessoryDescription/methods/AccessoryDescription:GetAppliedInstance",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AccessoryDescription.yaml",
+  "source_sha256": "caae73baf2c795e8ce6d0a0418efbe78ef097e1cab639051c7e4678907c776c7",
+  "member_sha256": "007cdd68248247217d4e50bc84d4d0c3a33f79e4532a2fe1cbe5004c97ce6106",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AccessoryDescription:GetAppliedInstance",
+      "summary": "Returns the applied `Class.Accessory`.\n",
+      "description": "Returns the applied `Class.Accessory` if this `Class.AccessoryDescription`\nis the child of an applied `Class.HumanoidDescription` parented to a\n`Class.Humanoid`. Throws an error if this `Class.AccessoryDescription` is\nnot a child of a `Class.HumanoidDescription` that has been applied to a\n`Class.Humanoid`, or if no matching applied instance is found.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Instance",
+          "summary": "The applied `Class.Accessory`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

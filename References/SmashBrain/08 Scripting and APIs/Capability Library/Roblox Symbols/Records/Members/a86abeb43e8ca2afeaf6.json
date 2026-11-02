@@ -1,0 +1,29 @@
+{
+  "symbol_id": "globals/Roblox globals/properties/plugin",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/globals/RobloxGlobals.yaml",
+  "source_sha256": "57175b669700cc86192fee6603961bcadd40b6408f06d6db9ed38e6bdde4bb82",
+  "member_sha256": "3323cfc8cbeb84c0d34a07a5fef9ade58c3f605aa03b926da23b9f014cca0b48",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "plugin",
+      "type": "Plugin",
+      "summary": "Refers to a Plugin singleton when the code is run in the context of a\nStudio plugin.\n",
+      "description": "A reference to the `Class.Plugin` object that represents the plugin being\nrun from this `Class.Script`. This reference exists only in the context\nwhere a script is executed as a plugin and is not passed to\n`Class.ModuleScript|ModuleScripts` within the plugin. To use this\nreference in a `Class.ModuleScript`, you must explicitly pass it.\n",
+      "tags": [],
+      "code_samples": [
+        "RobloxGlobals-plugin"
+      ],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "global",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

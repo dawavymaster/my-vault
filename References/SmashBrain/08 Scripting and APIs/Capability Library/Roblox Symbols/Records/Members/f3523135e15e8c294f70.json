@@ -1,0 +1,63 @@
+{
+  "symbol_id": "classes/WorldRoot/methods/WorldRoot:FindPartsInRegion3WithIgnoreList",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/WorldRoot.yaml",
+  "source_sha256": "6f49529f617f2c423fc5d5c71028e68d8c181f3ef31ad6fb26a6a05e7c262f2b",
+  "member_sha256": "155c35f2e57d2b7825fd6f1db762ecb5bd7d0204d6de8017ccea2ad87a737b9d",
+  "source_ordinals": [
+    11
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "WorldRoot:FindPartsInRegion3WithIgnoreList",
+      "summary": "Returns an array of `Class.BasePart|BaseParts` in the given\n`Datatype.Region3` that aren't in, or a descendant of an entry in, the\ngiven ignore list.\n",
+      "description": "Returns an array of `Class.BasePart|BaseParts` in the given\n`Datatype.Region3` that aren't in, or a descendant of an entry in, the\ngiven ignore list.\n\nIf a `nil` value is given in the ignore list, instances after this value\nwill not be ignored. If no `Class.BasePart|BaseParts` are found, an empty\narray will be returned.\n\nThis function is a variant of `Class.WorldRoot:FindPartsInRegion3()` with\nthe addition of an ignore list. This allows the developer to exclude\ncertain `Class.BasePart|BaseParts` or `Class.Model|Models` from the\nsearch. Those looking to find `Class.BasePart|BaseParts` in a\n`Datatype.Region3` using an inclusion list should use\n`Class.WorldRoot:FindPartsInRegion3WithWhiteList()`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "region",
+          "type": "Region3",
+          "default": null,
+          "summary": "The `Datatype.Region3` to be checked.\n"
+        },
+        {
+          "name": "ignoreDescendantsTable",
+          "type": "Instances",
+          "default": null,
+          "summary": "An array of objects to be ignored.\n"
+        },
+        {
+          "name": "maxParts",
+          "type": "int",
+          "default": 20,
+          "summary": "The maximum number of `Class.BasePart|BaseParts` to be returned.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "List<BasePart>",
+          "summary": "An array of `Class.BasePart|BaseParts` found within the\n`Datatype.Region3`.\n"
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This function has been deprecated. Use\n`Class.WorldRoot:GetPartBoundsInBox()` along with `Datatype.OverlapParams`\nfor new work.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Model"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

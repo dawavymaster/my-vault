@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/UIGridLayout/properties/UIGridLayout.StartCorner",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/UIGridLayout.yaml",
+  "source_sha256": "d9a9cd4816984fd82bac3c05f1daff9a5034e927b9b72f6a1abda52e2a36af0e",
+  "member_sha256": "6dab2bdf47863b9f50c23a089f23c49c8601ca4b9cd66979efa7756baae05849",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "UIGridLayout.StartCorner",
+      "summary": "Determines from which corner the grid starts laying out UI elements.\n",
+      "description": "StartCorner (`Enum.StartCorner`) determines from which corner the grid\nstarts laying out UI elements. The grid continues in the\n`Class.UIGridStyleLayout.FillDirection`, filling elements one by one until\n`Class.UIGridLayout.FIllDirectionMaxCells` cells have been laid out in\nthat row/column or if all the parent UI element's space has been occupied\nby previous cells.\n\nAbove, the potion is the first `Class.ImageLabel`, followed by the gem and\nthe sword. The UIGridLayout is using a `Enum.StartCorner` of BottomRight.\nThe `Class.UIGridStyleLayout.FillDirection` is Horizontal.\n",
+      "code_samples": [],
+      "type": "StartCorner",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "UIGridStyleLayout"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

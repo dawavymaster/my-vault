@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/StudioService/properties/StudioService.DrawConstraintsOnTop",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/StudioService.yaml",
+  "source_sha256": "f7e9a5ad6bd697851650fe11cda310cbfe105b6ad02acec1e2107a618260da2a",
+  "member_sha256": "23e0ce8129e6cdb581e79e9e1a5589d648404bd9542ae12f2c963ac42ef76b5f",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "StudioService.DrawConstraintsOnTop",
+      "summary": "Deprecated property that previously controlled whether constraints were\ndrawn on top of other objects in the viewport.\n",
+      "description": "This property is deprecated and no longer has any effect: constraints can\nno longer be drawn \"on top\" of other objects in the 3D viewport.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated",
+        "Deprecated"
+      ],
+      "deprecation_message": "This property is deprecated; constraints can no longer be drawn \"on top\"\nof other objects.\n",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

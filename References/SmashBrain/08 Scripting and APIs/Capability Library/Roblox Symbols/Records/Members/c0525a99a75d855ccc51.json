@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/SurfaceAppearance/properties/SurfaceAppearance.MetalnessMapContent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SurfaceAppearance.yaml",
+  "source_sha256": "053467db3143e34239a1d8bca8c6dd2755eefc875d58685ffefa4bce9a796837",
+  "member_sha256": "1970e95da5b9ad1fca77238aa2132dfe616cc25eadcfc0c8858b00b941e44044",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "SurfaceAppearance.MetalnessMapContent",
+      "summary": "`Datatype.Content` object that determines which parts of the surface are\nmetal or non-metal.\n",
+      "description": "A `Datatype.Content` that determines which parts of the surface are metal\nor non-metal. The metalness map is a grayscale image where black pixels\ncorrespond to non-metals and white pixels correspond to metals. The\ncontent can hold an\n[asset URI](../../../projects/assets/index.md#asset-uris) or a reference\nto an `Class.EditableImage` object.\n\nMetals only reflect light the same color as the metal, and they reflect\nmuch more light than non-metals. Most pixels in a metalness map will be\neither pure black or pure white, while values in between can be used to\nsimulate dirt or grunge on top of an underlying metal area.\n\nWhen `Class.Lighting.EnvironmentSpecularScale` is 0, metalness has no\neffect. Defaults to an empty content, in which case no metalness map is\napplied.\n",
+      "code_samples": [],
+      "type": "Content",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "PluginSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

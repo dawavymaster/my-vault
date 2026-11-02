@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Explosion/properties/Explosion.LocalTransparencyModifier",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Explosion.yaml",
+  "source_sha256": "7dbfbf638c1d190e0fbc8de99092b9ab43a01ee379166d357df8c7110fa67b05",
+  "member_sha256": "57df6fdfaf5a97e6d6843dc4aa64eae2ef0f10596db61b3223f3560038aa1fff",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Explosion.LocalTransparencyModifier",
+      "summary": "A multiplier for the transparency of the `Class.Explosion` visual effect\nthat is only visible to the local client.\n",
+      "description": "A client-local multiplier for the transparency of the `Class.Explosion`\nvisual effect. It does not replicate from client to server and is useful\nwhen the explosion visual should appear differently for a specific client.\n\nA value of `0`, the default, has no effect on the explosion's appearance,\nwhile a value of `1` makes the visual effect completely invisible to the\nlocal client. Values are clamped between `0` and `1`.\n\nThis property does not alter the explosion's physical or damaging effects.\nTo hide the visual effect for all clients while retaining force and\ndamage, set `Class.Explosion.Visible|Visible` to `false` instead.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [
+        "Hidden",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "AvatarBehavior"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/SwimController/properties/SwimController.PitchSpeedFactor",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SwimController.yaml",
+  "source_sha256": "2b5556628990abb5e71b82f45b825d97dd6c7ce9d0c75329cbcae53598c17199",
+  "member_sha256": "faa182cf3fd3edea58d102afe18385c7db0df12fbee3c81a7dd48f274596e3ad",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "SwimController.PitchSpeedFactor",
+      "summary": "Multiplied by `Class.ControllerManager.BaseTurnSpeed` to determine the\nmaximum angular velocity for pitch.\n",
+      "description": "Multiplied by `Class.ControllerManager.BaseTurnSpeed` to determine the\nmaximum angular velocity rotating on the local **X** axis. Has no effect\nif `Class.ControllerBase.RigidityEnabled` is true.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Balance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "ControllerBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

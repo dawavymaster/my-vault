@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/LocalizationService/methods/LocalizationService:GetTranslatorForLocaleAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/LocalizationService.yaml",
+  "source_sha256": "0a6345bbac7dce888699c811feb34741540be53b826de61a8ea23ed10b18bc49",
+  "member_sha256": "f533f84d1f6f56e37eabc29ed227cd0e190c51f9c548192c64b5ccf7dbecb5c4",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "LocalizationService:GetTranslatorForLocaleAsync",
+      "summary": "Yields until the cloud `Class.LocalizationTable` for the argument locale\nhas been loaded - if available. Returns a `Class.Translator` instance to\nbe used for translations for the provided locale.\n",
+      "description": "This function takes a locale code as an argument and yields until the\ncloud `Class.LocalizationTable` for that locale has been loaded, if\navailable. It then returns a `Class.Translator` object which can be used\nto perform translations for that locale if any are available. The entries\nused for localization are the entries provided by the\n`Class.LocalizationTable` hierarchy under `Class.LocalizationService` as\nwell as the cloud table (if available). This will be the same set of\nentries returned by `Class.LocalizationService:GetTableEntries(nil)`.\n\nThis function can error and thus should be wrapped in a `pcall()`.\n\nSee also:\n\n- `Class.LocalizationService:GetTranslatorForPlayer()` gets the translator\n  corresponding to the locale of the provided player. This function is\n  deprecated and should not be used in new work.\n- `Class.LocalizationService:GetTranslatorForPlayerAsync()` yields until\n  the cloud `Class.LocalizationTable` for the locale of the provided\n  player has loaded and then gets the translator corresponding to the\n  locale of the provided player.\n",
+      "code_samples": [
+        "getting-and-using-a-translator-for-a-locale"
+      ],
+      "parameters": [
+        {
+          "name": "locale",
+          "type": "string",
+          "default": null,
+          "summary": "A Roblox supported language or locale code.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Instance",
+          "summary": "The `Class.Translator` instance for the specified locale.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/Sound/properties/Sound.Playing",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Sound.yaml",
+  "source_sha256": "fe7c51430f13386bb6cdeffddfcc4f910748f5f90e22cf7a1c75f8ab96698112",
+  "member_sha256": "e0a3d8fe12933a30641362888fd92f8599c920bb031525c2f91500908a78ca12",
+  "source_ordinals": [
+    15
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Sound.Playing",
+      "summary": "Indicates whether the `Class.Sound` is currently playing.\n",
+      "description": "Indicates whether the `Class.Sound` is currently playing. This can be\ntoggled, and this property will always replicate.\n\nIn Studio's [Properties](../../../studio/properties.md) window, while in\n**Edit** mode, toggling `Class.Sound.Playing|Playing` to `true` does not\nbegin playing the sound, but the sound will begin playing during runtime.\n\nThis property should not be confused with\n`Class.Sound.IsPlaying|IsPlaying` which is a read-only property.\n\nNote that when `Class.Sound.Playing|Playing` is set to `false`, the\n`Class.Sound.TimePosition|TimePosition` property of the sound will not\nreset, meaning that when `Class.Sound.Playing|Playing` is set to `true`\nagain, the audio will continue from the time position it was at when it\nwas stopped. However, if the `Class.Sound:Play()|Play()` function is used\nto resume the sound, the time position will reset to `0`.\n",
+      "code_samples": [
+        "Sound-Playing"
+      ],
+      "type": "boolean",
+      "tags": [
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Playback",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "LegacySound"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

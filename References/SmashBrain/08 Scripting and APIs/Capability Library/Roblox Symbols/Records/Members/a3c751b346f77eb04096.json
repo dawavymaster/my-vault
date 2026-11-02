@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Tool/properties/Tool.Enabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Tool.yaml",
+  "source_sha256": "bc4b46bc647727b287b890a88a59937dded4091f574ab82b3337c6f2392bd3e0",
+  "member_sha256": "252beda502ed7a6b6f0896dfa62d78694f1a6a53525dd73bb38c7a65148954ef",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Tool.Enabled",
+      "summary": "Relates to whether or not the tool can be used.\n",
+      "description": "The **Enabled** property relates to whether or not the `Class.Tool` can be\nused. This is useful if you want to prevent a player from using a tool,\nbut don't want to remove it from their `Class.Backpack`.\n\nWhen set to `true`, the player can use the tool. When set to `false`, the\ntool is disabled and the player cannot use it; this prevents the tool from\nbeing activated or deactivated by the `Class.Tool:Activate()` and\n`Class.Tool:Deactivate()` methods, and it prevents the\n`Class.Tool.Activated` and `Class.Tool.Deactivated` events from firing.\n",
+      "code_samples": [
+        "superjump-tool"
+      ],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Input"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "BackpackItem"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

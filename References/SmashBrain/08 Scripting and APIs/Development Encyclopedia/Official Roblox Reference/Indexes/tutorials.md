@@ -1,0 +1,149 @@
+---
+title: tutorials reference index
+tags:
+- index
+- roblox-reference
+date: '2026-10-17'
+---
+
+# tutorials reference index
+
+Official imported documentation. These pages are a retrieval collection, not a claim of individual review.
+
+- [AI Assistant](../Documents/tutorials/curriculums/building/code-with-assistant.md) — creator-guide
+- [Add 2D audio](../Documents/tutorials/use-case-tutorials/audio/add-2D-audio.md) — creator-guide
+- [Add 3D audio](../Documents/tutorials/use-case-tutorials/audio/add-3D-audio.md) — creator-guide
+- [Add rounds](../Documents/tutorials/curriculums/gameplay-scripting/add-rounds.md) — creator-guide
+- [Add speech-to-text](../Documents/tutorials/use-case-tutorials/audio/speech-to-text.md) — creator-guide
+- [Add text-to-speech](../Documents/tutorials/use-case-tutorials/audio/add-text-to-speech.md) — creator-guide
+- [Add voice chat](../Documents/tutorials/use-case-tutorials/audio/add-voice-chat.md) — creator-guide
+- [Advanced curriculum paths](../Documents/tutorials/curriculums/curriculum-overview.md) — creator-guide
+- [Apply polished assets](../Documents/tutorials/curriculums/core/building/apply-polished-assets.md) — creator-guide
+- [Arrays and dictionaries](../Documents/tutorials/fundamentals/coding-5/landing.md) — creator-guide
+- [Assemble an asset library](../Documents/tutorials/curriculums/environmental-art/assemble-an-asset-library.md) — creator-guide
+- [Assemble modular environments](../Documents/tutorials/use-case-tutorials/modeling/assemble-modular-environments.md) — creator-guide
+- [Basic particle effects](../Documents/tutorials/use-case-tutorials/vfx/basic-particle-effects.md) — creator-guide
+- [Build a ferris wheel](../Documents/tutorials/use-case-tutorials/physics/build-a-ferris-wheel.md) — creator-guide
+- [Build a hinged door](../Documents/tutorials/use-case-tutorials/physics/build-a-hinged-door.md) — creator-guide
+- [Choose an art style](../Documents/tutorials/curriculums/user-interface-design/choose-an-art-style.md) — creator-guide
+- [Code a function](../Documents/tutorials/fundamentals/coding-2/code-a-function.md) — creator-guide
+- [Coding concept - abstraction](../Documents/tutorials/fundamentals/coding-6/coding-concept-abstraction.md) — creator-guide
+- [Coding concept - algorithms](../Documents/tutorials/fundamentals/coding-6/coding-concept-algorithms.md) — creator-guide
+- [Coding fundamentals](../Documents/tutorials/fundamentals/coding-1/coding-fundamentals.md) — creator-guide
+- [Conditionals](../Documents/tutorials/fundamentals/coding-3/landing.md) — creator-guide
+- [Construct your world](../Documents/tutorials/curriculums/environmental-art/construct-your-world.md) — creator-guide
+- [Control the user's camera](../Documents/tutorials/use-case-tutorials/input-and-camera/control-the-users-camera.md) — creator-guide
+- [Core curriculum](../Documents/tutorials/curriculums/core/index.md) — creator-guide
+- [Create HUD meters](../Documents/tutorials/use-case-tutorials/ui/create-hud-meters.md) — creator-guide
+- [Create Roblox account](../Documents/tutorials/curriculums/studio/create-account.md) — creator-guide
+- [Create a coin collection mechanic](../Documents/tutorials/curriculums/core/scripting/script-game-behavior.md) — creator-guide
+- [Create a custom leaderboard with ordered data stores](../Documents/tutorials/use-case-tutorials/data-storage/create-leaderboard.md) — creator-guide
+- [Create a health pickup](../Documents/tutorials/use-case-tutorials/scripting/intermediate-scripting/create-a-health-pickup.md) — creator-guide
+- [Create a project](../Documents/tutorials/curriculums/core/building/create-a-project.md) — creator-guide
+- [Create a script](../Documents/tutorials/fundamentals/coding-1/create-a-script.md) — creator-guide
+- [Create an environment with terrain](../Documents/tutorials/curriculums/core/building/create-an-environment-with-terrain.md) — creator-guide
+- [Create basic visual effects](../Documents/tutorials/curriculums/core/building/create-basic-visual-effects.md) — creator-guide
+- [Create character animations](../Documents/tutorials/use-case-tutorials/animation/create-an-animation.md) — creator-guide
+- [Create elevators](../Documents/tutorials/use-case-tutorials/physics/create-elevators.md) — creator-guide
+- [Create explosions with VFX](../Documents/tutorials/use-case-tutorials/vfx/use-particles-for-explosions.md) — creator-guide
+- [Create flickering lights](../Documents/tutorials/use-case-tutorials/lighting/create-flickering-lights.md) — creator-guide
+- [Create interactive UI](../Documents/tutorials/use-case-tutorials/ui/interactive-ui.md) — creator-guide
+- [Create laser beams with VFX](../Documents/tutorials/use-case-tutorials/vfx/laser-traps-with-beams.md) — creator-guide
+- [Create moving objects](../Documents/tutorials/use-case-tutorials/physics/create-moving-objects.md) — creator-guide
+- [Create neon signs](../Documents/tutorials/use-case-tutorials/modeling/create-neon-signs.md) — creator-guide
+- [Create player hazards](../Documents/tutorials/curriculums/core/scripting/create-player-hazards.md) — creator-guide
+- [Create player tools](../Documents/tutorials/use-case-tutorials/scripting/intermediate-scripting/create-player-tools.md) — creator-guide
+- [Create score bars](../Documents/tutorials/use-case-tutorials/ui/create-a-score-bar.md) — creator-guide
+- [Create spinning objects](../Documents/tutorials/use-case-tutorials/physics/create-spinning-objects.md) — creator-guide
+- [Create teams](../Documents/tutorials/curriculums/gameplay-scripting/create-teams.md) — creator-guide
+- [Create volcanic eruptions with VFX](../Documents/tutorials/use-case-tutorials/vfx/create-volcanoes.md) — creator-guide
+- [Create waterfalls with VFX](../Documents/tutorials/use-case-tutorials/vfx/create-waterfalls.md) — creator-guide
+- [Create with module scripts](../Documents/tutorials/fundamentals/coding-6/create-with-module-scripts.md) — creator-guide
+- [Create your first game](../Documents/tutorials/first-experience/index.md) — creator-guide
+- [Custom particle effects](../Documents/tutorials/use-case-tutorials/vfx/custom-particle-effects.md) — creator-guide
+- [Customize global lighting](../Documents/tutorials/curriculums/core/building/customize-global-lighting.md) — creator-guide
+- [Customize strings](../Documents/tutorials/curriculums/coding/customize-strings.md) — creator-guide
+- [Deadly lava](../Documents/tutorials/use-case-tutorials/scripting/basic-scripting/deadly-lava.md) — creator-guide
+- [Detect hits](../Documents/tutorials/curriculums/gameplay-scripting/detect-hits.md) — creator-guide
+- [Detect user input](../Documents/tutorials/use-case-tutorials/input-and-camera/detect-user-input.md) — creator-guide
+- [Develop polished assets](../Documents/tutorials/curriculums/environmental-art/develop-polished-assets.md) — creator-guide
+- [Else/if practice with giving points](../Documents/tutorials/fundamentals/coding-3/give-points.md) — creator-guide
+- [Enhance indoor environments with realistic lighting](../Documents/tutorials/use-case-tutorials/lighting/enhance-indoor-environments.md) — creator-guide
+- [Enhance outdoor environments with realistic lighting](../Documents/tutorials/use-case-tutorials/lighting/enhance-outdoor-environments.md) — creator-guide
+- [Environmental art curriculum](../Documents/tutorials/curriculums/environmental-art/index.md) — creator-guide
+- [Evaluate multiple statements](../Documents/tutorials/fundamentals/coding-3/powerups-with-if-statements.md) — creator-guide
+- [Explore Studio UI](../Documents/tutorials/curriculums/studio/explore-ui.md) — creator-guide
+- [Fading trap](../Documents/tutorials/use-case-tutorials/scripting/basic-scripting/fading-trap.md) — creator-guide
+- [Functions and events](../Documents/tutorials/fundamentals/coding-2/functions-and-events.md) — creator-guide
+- [Gameplay scripting curriculum](../Documents/tutorials/curriculums/gameplay-scripting/index.md) — creator-guide
+- [Get started](../Documents/tutorials/curriculums/animator/get-started.md) — creator-guide
+- [Get started](../Documents/tutorials/curriculums/artist/get-started.md) — creator-guide
+- [Get started](../Documents/tutorials/curriculums/building/get-started.md) — creator-guide
+- [Get started](../Documents/tutorials/curriculums/coding/get-started.md) — creator-guide
+- [Glow lights with for loops](../Documents/tutorials/fundamentals/coding-4/glow-lights-with-for-loops.md) — creator-guide
+- [Greybox a playable area](../Documents/tutorials/curriculums/core/building/greybox-a-playable-area.md) — creator-guide
+- [Greybox your environment](../Documents/tutorials/curriculums/environmental-art/greybox-your-environment.md) — creator-guide
+- [Hit detection with lasers](../Documents/tutorials/use-case-tutorials/scripting/intermediate-scripting/hit-detection-with-lasers.md) — creator-guide
+- [If/then practice with traps](../Documents/tutorials/fundamentals/coding-3/traps-with-if-statements.md) — creator-guide
+- [Implement blaster behavior](../Documents/tutorials/curriculums/gameplay-scripting/implement-blasters.md) — creator-guide
+- [Implement designs in Studio](../Documents/tutorials/curriculums/user-interface-design/implement-designs-in-studio.md) — creator-guide
+- [In-game sounds](../Documents/tutorials/use-case-tutorials/audio/in-game-sounds.md) — creator-guide
+- [Install Roblox Studio](../Documents/tutorials/curriculums/studio/install-studio.md) — creator-guide
+- [Intro to VFX art](../Documents/tutorials/curriculums/artist/index.md) — creator-guide
+- [Intro to animation](../Documents/tutorials/curriculums/animator/index.md) — creator-guide
+- [Intro to arrays](../Documents/tutorials/fundamentals/coding-5/intro-to-arrays.md) — creator-guide
+- [Intro to building](../Documents/tutorials/curriculums/building/index.md) — creator-guide
+- [Intro to coding](../Documents/tutorials/curriculums/coding/index.md) — creator-guide
+- [Intro to dictionaries](../Documents/tutorials/fundamentals/coding-5/intro-to-dictionaries.md) — creator-guide
+- [Intro to for loops](../Documents/tutorials/fundamentals/coding-4/intro-to-for-loops.md) — creator-guide
+- [Intro to if statements](../Documents/tutorials/fundamentals/coding-3/intro-to-if-statements.md) — creator-guide
+- [Intro to module scripts](../Documents/tutorials/fundamentals/coding-6/intro-to-module-scripts.md) — creator-guide
+- [Introduction to scripting](../Documents/tutorials/use-case-tutorials/scripting/basic-scripting/intro-to-scripting.md) — creator-guide
+- [Learn about Studio](../Documents/tutorials/curriculums/studio/index.md) — creator-guide
+- [Light with props](../Documents/tutorials/use-case-tutorials/lighting/light-with-props.md) — creator-guide
+- [Loops](../Documents/tutorials/fundamentals/coding-4/landing.md) — creator-guide
+- [Loops and arrays](../Documents/tutorials/fundamentals/coding-5/loops-and-arrays.md) — creator-guide
+- [Loops practice - create a timed bridge](../Documents/tutorials/fundamentals/coding-4/create-a-timed-bridge.md) — creator-guide
+- [Make changes to arrays](../Documents/tutorials/fundamentals/coding-5/make-changes-to-arrays.md) — creator-guide
+- [Multiple conditions](../Documents/tutorials/fundamentals/coding-3/multiple-conditions.md) — creator-guide
+- [Multiple parameters and arguments](../Documents/tutorials/fundamentals/coding-2/multiple-parameters-and-arguments.md) — creator-guide
+- [Nested loops](../Documents/tutorials/fundamentals/coding-4/nested-loops.md) — creator-guide
+- [Next steps](../Documents/tutorials/curriculums/animator/next-steps.md) — creator-guide
+- [Next steps](../Documents/tutorials/curriculums/artist/next-steps.md) — creator-guide
+- [Next steps](../Documents/tutorials/curriculums/building/next-steps.md) — creator-guide
+- [Next steps](../Documents/tutorials/curriculums/coding/next-steps.md) — creator-guide
+- [Next steps](../Documents/tutorials/curriculums/studio/next-steps.md) — creator-guide
+- [Object properties](../Documents/tutorials/fundamentals/coding-1/object-properties.md) — creator-guide
+- [Optimize your game](../Documents/tutorials/curriculums/environmental-art/optimize-your-experience.md) — creator-guide
+- [Organizing code](../Documents/tutorials/fundamentals/coding-6/landing.md) — creator-guide
+- [Parameters practice - buttons](../Documents/tutorials/fundamentals/coding-2/parameters-practice-buttons.md) — creator-guide
+- [Parents and children](../Documents/tutorials/fundamentals/coding-1/parents-and-children.md) — creator-guide
+- [Play background music](../Documents/tutorials/use-case-tutorials/audio/play-background-music.md) — creator-guide
+- [Play character animations](../Documents/tutorials/use-case-tutorials/animation/play-character-animations.md) — creator-guide
+- [Play your animation](../Documents/tutorials/curriculums/animator/play-your-animation.md) — creator-guide
+- [Proximity prompts](../Documents/tutorials/use-case-tutorials/ui/proximity-prompts.md) — creator-guide
+- [Record and display player data](../Documents/tutorials/curriculums/core/scripting/record-and-display-player-data.md) — creator-guide
+- [Repeat code with while loops](../Documents/tutorials/fundamentals/coding-4/repeat-code-with-while-loops.md) — creator-guide
+- [Return values from tables](../Documents/tutorials/fundamentals/coding-5/return-values-from-tables.md) — creator-guide
+- [Save data](../Documents/tutorials/use-case-tutorials/scripting/intermediate-scripting/save-data.md) — creator-guide
+- [Save player data with standard data stores](../Documents/tutorials/use-case-tutorials/data-storage/save-player-data.md) — creator-guide
+- [Score points](../Documents/tutorials/use-case-tutorials/scripting/basic-scripting/score-points.md) — creator-guide
+- [Script an upgrade button](../Documents/tutorials/curriculums/core/scripting/script-an-upgrade-button.md) — creator-guide
+- [Spawn and respawn](../Documents/tutorials/curriculums/gameplay-scripting/spawn-respawn.md) — creator-guide
+- [Start learning with tutorials](../Documents/tutorials/index.md) — creator-guide
+- [Test and save](../Documents/tutorials/curriculums/animator/test-and-save.md) — creator-guide
+- [Test and save](../Documents/tutorials/curriculums/artist/test-and-save.md) — creator-guide
+- [Test and save](../Documents/tutorials/curriculums/building/test-and-save.md) — creator-guide
+- [Test and save](../Documents/tutorials/curriculums/coding/test-and-save.md) — creator-guide
+- [Use case tutorials](../Documents/tutorials/use-case-tutorials/use-case-tutorial-overview.md) — creator-guide
+- [Use parameters and events](../Documents/tutorials/fundamentals/coding-2/use-parameters-and-events.md) — creator-guide
+- [User interface design curriculum](../Documents/tutorials/curriculums/user-interface-design/index.md) — creator-guide
+- [Variables and objects](../Documents/tutorials/fundamentals/coding-1/landing.md) — creator-guide
+- [Wireframe your layouts](../Documents/tutorials/curriculums/user-interface-design/wireframe-your-layouts.md) — creator-guide
+- [Work with particle emitters](../Documents/tutorials/curriculums/artist/work-with-particle-emitters.md) — creator-guide
+- [Work with parts](../Documents/tutorials/curriculums/building/work-with-parts.md) — creator-guide
+- [Work with the Animation Editor](../Documents/tutorials/curriculums/animator/work-with-the-animation-editor.md) — creator-guide
+- [Work with variables](../Documents/tutorials/curriculums/coding/work-with-variables.md) — creator-guide
+- [pairs and ipairs](../Documents/tutorials/fundamentals/coding-5/pairs-and-ipairs.md) — creator-guide
+
+Related: [Reference home](../INDEX.md)

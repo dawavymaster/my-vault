@@ -1,0 +1,84 @@
+{
+  "reviewed_utc": "2026-10-18T01:34:06.613390+00:00",
+  "source_count": 12,
+  "evidence": "primary-documentation-read; original proposed production guidance; no gameplay implementation",
+  "sources": [
+    {
+      "id": "security",
+      "url": "https://create.roblox.com/docs/scripting/security/client-server-boundary",
+      "access": "Rendered primary documentation",
+      "reviewed_scope": "Permission/context, structural/value/rate validation, nonfinite numbers and weapon-hit validation; no security test performed."
+    },
+    {
+      "id": "classic-ownership",
+      "url": "https://create.roblox.com/docs/physics/network-ownership",
+      "access": "Rendered primary documentation",
+      "reviewed_scope": "Classic distributed ownership, anchored assemblies, manual server ownership, ownership transitions and client touch/physics trust limitations."
+    },
+    {
+      "id": "server-authority",
+      "url": "https://create.roblox.com/docs/projects/server-authority",
+      "access": "Rendered primary documentation, focused full conceptual sections",
+      "reviewed_scope": "Setup dependencies, prediction/rollback, BindToSimulation, simulation time, InputActions, simulation/presentation separation. Actual place settings were not inspected."
+    },
+    {
+      "id": "units",
+      "url": "https://create.roblox.com/docs/physics/units",
+      "access": "Rendered primary documentation",
+      "reviewed_scope": "Primary standard unit conversions and engine interpretation. Not every derived-unit or physical-limit tab was reviewed."
+    },
+    {
+      "id": "workspace-gravity",
+      "url": "https://create.roblox.com/docs/reference/engine/classes/Workspace#Gravity",
+      "access": "Rendered signature plus official current source YAML via urllib",
+      "reviewed_scope": "Gravity description: acceleration in studs per second squared and documented default. Source YAML: https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Workspace.yaml"
+    },
+    {
+      "id": "basepart-impulses",
+      "url": "https://create.roblox.com/docs/reference/engine/classes/BasePart",
+      "access": "Rendered signatures plus official current source YAML via urllib",
+      "reviewed_scope": "AssemblyMass, ApplyImpulse and ApplyImpulseAtPosition descriptions including mass, center of mass and execution ownership restrictions. Source YAML: https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/BasePart.yaml"
+    },
+    {
+      "id": "vector-force",
+      "url": "https://create.roblox.com/docs/reference/engine/classes/VectorForce",
+      "access": "Official current source YAML via urllib",
+      "reviewed_scope": "Class description, force frame, constant acceleration, ApplyAtCenterOfMass and RelativeTo. Source YAML: https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/VectorForce.yaml"
+    },
+    {
+      "id": "linear-velocity",
+      "url": "https://create.roblox.com/docs/reference/engine/classes/LinearVelocity",
+      "access": "Official current source YAML via urllib",
+      "reviewed_scope": "Class description, vector/line/plane velocity and relativity; force-limit properties must be reviewed during implementation. Source YAML: https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/LinearVelocity.yaml"
+    },
+    {
+      "id": "update-async",
+      "url": "https://create.roblox.com/docs/reference/engine/classes/GlobalDataStore#UpdateAsync",
+      "access": "Official current source YAML via urllib",
+      "reviewed_scope": "UpdateAsync description: repeated callback, nonyielding callback, nil cancellation, metadata/user ID preservation and read/write budgets. Source YAML: https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/GlobalDataStore.yaml"
+    },
+    {
+      "id": "data-limits",
+      "url": "https://create.roblox.com/docs/cloud-services/data-stores/error-codes-and-limits",
+      "access": "Rendered primary documentation, focused limits sections",
+      "reviewed_scope": "Request/throughput categories, server/experience scope, shared Open Cloud budget and throttling. No live request or quota test."
+    },
+    {
+      "id": "microprofiler",
+      "url": "https://create.roblox.com/docs/performance-optimization/microprofiler",
+      "access": "Rendered primary documentation",
+      "reviewed_scope": "Frame time, task timeline, custom scopes and capture-range limits. No capture taken."
+    },
+    {
+      "id": "scriptprofiler",
+      "url": "https://create.roblox.com/docs/studio/optimization/scriptprofiler",
+      "access": "Rendered primary documentation",
+      "reviewed_scope": "CPU sampling scope, client/server selection, sampling overhead, display averaging and export. Guessed older URL failed; this current URL was then opened successfully."
+    }
+  ],
+  "limitations": [
+    "Current documentation is not proof of API availability or settings in the actual place.",
+    "No Studio session, ownership inspection, replay simulation, datastore transaction or gameplay profiler run occurred.",
+    "No footage was newly reviewed for this engineering-only task."
+  ]
+}

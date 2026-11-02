@@ -1,0 +1,84 @@
+{
+  "schema_version": 2,
+  "session": "008",
+  "parent_session_start_utc": "2026-10-25T12:59:29Z",
+  "observed_helper_start_utc": "2026-10-25T13:01:11+00:00",
+  "finished_utc": "2026-10-25T13:17:39.452084+00:00",
+  "elapsed_active_minutes": 16.474,
+  "idle_seconds": 0,
+  "status": "complete",
+  "scope": "Owned Engineering and Performance lane only",
+  "delta": {
+    "original_studies": 8,
+    "original_study_body_words": 5996,
+    "new_markdown_guides": 1,
+    "new_offline_test_methods": 25,
+    "bounded_camera_runs_inside_one_test": 630,
+    "primary_source_review_receipts": 15,
+    "new_media_bytes": 0,
+    "controlled_mutation_checks": 5
+  },
+  "paths": [
+    "EP57 Temporary camera ownership must survive interrupted handoffs.md",
+    "EP58 Render-step dependencies need explicit order and bounded work.md",
+    "EP59 Deferred callbacks can survive visual destruction.md",
+    "EP60 Cleanup must continue after one disposer fails.md",
+    "EP61 Nested profiler spans are not additive frame costs.md",
+    "EP62 Clock domains must be explicit in cinematic diagnostics.md",
+    "EP63 Seek and resume need explicit cue replay policies.md",
+    "EP64 Cleanup library contracts need source and test inspection.md"
+  ],
+  "evidence": {
+    "diagnostic": "Records/session008-diagnostic.json",
+    "diagnostic_sha256": "9887bbd828f0c7c251d1f8bd70e14c86ae89100bc82a6cde7e27428fc0f91b7d",
+    "test_groups": {
+      "camera_ownership": 7,
+      "cleanup_ownership": 7,
+      "deferred_lifetime": 4,
+      "span_accounting": 7
+    },
+    "bounded_schedule_coverage": {
+      "test_methods": 1,
+      "three_owner_order_preserving_schedules": 90,
+      "replacement_slots_per_schedule": 7,
+      "total_synthetic_runs": 630,
+      "oracle": "Independent history scan of unmatched begins after external replacement; not extra test-method count"
+    },
+    "negative_controls": [
+      "An older camera release cannot restore over a newer shot.",
+      "Destroying a signal source does not erase already queued model callbacks.",
+      "Closed scope with a failing disposer still has an unreleased resource.",
+      "Nested inclusive durations double count child work.",
+      "Parallel thread work is not elapsed frame time."
+    ],
+    "prior_tests": "181 prior Python test methods retained with verified source/log/witness hashes; not rerun in session008 finalization.",
+    "previous_blender_evidence": "Saved session004/005 artifacts preserved and rehashed; no Blender execution in session008.",
+    "source_inspection": "Official Roblox source sections, Epic Timing Insights text and pinned RbxUtil Trove module/tests; upstream applications and tests not executed.",
+    "mutation_audit": "Records/session008-mutation-audit.json",
+    "mutation_audit_sha256": "005e41aae737bef75441e3624833b31d244a79ee108910c9fdce2c431c3193c3",
+    "mutation_counting": "Five intentionally altered model copies detected by the same 25 methods; not 125 extra tests."
+  },
+  "source_review_modes": [
+    "Complete named API/source sections and focused existing study headings/excerpts read.",
+    "Pinned Trove code paths and complete test file read for invocation/ordering contracts.",
+    "Epic official Timing Insights page text opened; images not viewed; unavailable Riot article not used as evidence."
+  ],
+  "parallel_time_accounting": "Parent owns campaign elapsed accounting; do not add this interval to simultaneous root/helper time.",
+  "limits": [
+    "No live Studio, Blender, services, game, installs, accounts or purchases.",
+    "All new executions use original Python camera/scope/signal/interval fixtures, not Roblox engine objects.",
+    "630 bounded runs belong to one test method and do not prove every scheduling history.",
+    "No real profiler capture, media playback, network clock measurement, visual-quality acceptance or speedup claim.",
+    "Cleanup witness supports synchronous callbacks; actual async completion needs separate evidence.",
+    "Current approved movement, rigid R6, nonmesh VFX, UI and scoped control constraints retained."
+  ],
+  "local_audit": "Records/session008-audit.json",
+  "final_review": {
+    "independent_artifact_sha256_checks": 238,
+    "mismatches": 0,
+    "metadata_errors": 0,
+    "unreachable_markdown": 0,
+    "exact_duplicate_studies": 0,
+    "review": "Independent PowerShell artifact hash verification and inspection of all five seeded failing-test identities. Historical receipts retained; original passed tests not repeated after capture."
+  }
+}

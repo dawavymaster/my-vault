@@ -1,0 +1,62 @@
+test_duplicate_release_and_identity_reuse_do_not_affect_new_shot (test_lifecycle_span_witness.CameraOwnership.test_duplicate_release_and_identity_reuse_do_not_affect_new_shot) ... ok
+test_external_replacement_invalidates_old_restore_and_sample (test_lifecycle_span_witness.CameraOwnership.test_external_replacement_invalidates_old_restore_and_sample) ... ok
+test_newer_release_returns_to_live_older_owner (test_lifecycle_span_witness.CameraOwnership.test_newer_release_returns_to_live_older_owner) ... ok
+test_older_release_cannot_restore_over_newer_shot (test_lifecycle_span_witness.CameraOwnership.test_older_release_cannot_restore_over_newer_shot) ... ok
+test_only_top_ticket_can_publish (test_lifecycle_span_witness.CameraOwnership.test_only_top_ticket_can_publish) ... ok
+test_snapshot_aliases_cannot_mutate_owned_state (test_lifecycle_span_witness.CameraOwnership.test_snapshot_aliases_cannot_mutate_owned_state) ... ok
+test_three_owner_schedules_with_external_replacement_against_history_oracle (test_lifecycle_span_witness.CameraOwnership.test_three_owner_schedules_with_external_replacement_against_history_oracle) ... ok
+test_cleanup_reentrancy_cannot_add_unowned_resource (test_lifecycle_span_witness.CleanupOwnership.test_cleanup_reentrancy_cannot_add_unowned_resource) ... FAIL
+test_closed_scope_does_not_claim_failed_resource_was_released (test_lifecycle_span_witness.CleanupOwnership.test_closed_scope_does_not_claim_failed_resource_was_released) ... ok
+test_invalidation_precedes_reverse_disposal (test_lifecycle_span_witness.CleanupOwnership.test_invalidation_precedes_reverse_disposal) ... ok
+test_late_preparation_is_disposed_instead_of_adopted (test_lifecycle_span_witness.CleanupOwnership.test_late_preparation_is_disposed_instead_of_adopted) ... FAIL
+test_one_disposer_failure_does_not_skip_remaining_resources (test_lifecycle_span_witness.CleanupOwnership.test_one_disposer_failure_does_not_skip_remaining_resources) ... ok
+test_repeated_close_does_not_dispose_twice (test_lifecycle_span_witness.CleanupOwnership.test_repeated_close_does_not_dispose_twice) ... ok
+test_stale_pool_cleanup_cannot_release_reacquired_slot (test_lifecycle_span_witness.CleanupOwnership.test_stale_pool_cleanup_cannot_release_reacquired_slot) ... ok
+test_destroy_negative_control_retains_previously_queued_callback (test_lifecycle_span_witness.DeferredLifetime.test_destroy_negative_control_retains_previously_queued_callback) ... ok
+test_disconnect_one_owner_preserves_other_listener (test_lifecycle_span_witness.DeferredLifetime.test_disconnect_one_owner_preserves_other_listener) ... ok
+test_explicit_disconnect_drops_queued_invocations (test_lifecycle_span_witness.DeferredLifetime.test_explicit_disconnect_drops_queued_invocations) ... ok
+test_inactive_scope_guard_blocks_retained_callback_effect (test_lifecycle_span_witness.DeferredLifetime.test_inactive_scope_guard_blocks_retained_callback_effect) ... ok
+test_crossing_or_undeclared_overlaps_rejected (test_lifecycle_span_witness.SpanAccounting.test_crossing_or_undeclared_overlaps_rejected) ... ok
+test_disjoint_spans_leave_unobserved_gaps (test_lifecycle_span_witness.SpanAccounting.test_disjoint_spans_leave_unobserved_gaps) ... ok
+test_input_unchanged_and_touching_intervals_conserve_union (test_lifecycle_span_witness.SpanAccounting.test_input_unchanged_and_touching_intervals_conserve_union) ... ok
+test_missing_cross_thread_outside_or_cyclic_parents_rejected (test_lifecycle_span_witness.SpanAccounting.test_missing_cross_thread_outside_or_cyclic_parents_rejected) ... ok
+test_nested_work_is_not_added_twice_to_elapsed_time (test_lifecycle_span_witness.SpanAccounting.test_nested_work_is_not_added_twice_to_elapsed_time) ... ok
+test_nonfinite_bool_reversed_and_duplicate_spans_rejected (test_lifecycle_span_witness.SpanAccounting.test_nonfinite_bool_reversed_and_duplicate_spans_rejected) ... ok
+test_parallel_thread_work_is_not_frame_duration (test_lifecycle_span_witness.SpanAccounting.test_parallel_thread_work_is_not_frame_duration) ... ok
+
+======================================================================
+FAIL: test_cleanup_reentrancy_cannot_add_unowned_resource (test_lifecycle_span_witness.CleanupOwnership.test_cleanup_reentrancy_cannot_add_unowned_resource)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\hayks\OneDrive\Documents\RobloxGames\SmashBrain\10 Optimization and QA\Studio Mastery\Engineering and Performance\Records\session008-mutations\late-adoption-silently-dropped\test_lifecycle_span_witness.py", line 79, in test_cleanup_reentrancy_cannot_add_unowned_resource
+    s.close();self.assertEqual(seen,['late disposed']);self.assertEqual(s.cleanups,[])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: [] != ['late disposed']
+
+Second list contains 1 additional elements.
+First extra element 0:
+'late disposed'
+
+- []
++ ['late disposed']
+
+======================================================================
+FAIL: test_late_preparation_is_disposed_instead_of_adopted (test_lifecycle_span_witness.CleanupOwnership.test_late_preparation_is_disposed_instead_of_adopted)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\hayks\OneDrive\Documents\RobloxGames\SmashBrain\10 Optimization and QA\Studio Mastery\Engineering and Performance\Records\session008-mutations\late-adoption-silently-dropped\test_lifecycle_span_witness.py", line 71, in test_late_preparation_is_disposed_instead_of_adopted
+    self.assertFalse(s.adopt('late',lambda:seen.append('released')));self.assertEqual(seen,['released'])
+                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: [] != ['released']
+
+Second list contains 1 additional elements.
+First extra element 0:
+'released'
+
+- []
++ ['released']
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.006s
+
+FAILED (failures=2)

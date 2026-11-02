@@ -1,0 +1,133 @@
+---
+title: "bpy.ops.render.cycles_viewport_sampling_preset_add"
+date: 2026-10-17
+tags: [blender-operators, official-reference, imported-metadata]
+evidence: imported-unreviewed
+implementation: false
+tested_operator_call: false
+tested_poll: false
+blender_version: "4.4.3"
+build_hash: "802179c51ccc"
+license: "GPL-3.0-or-later; upstream notices retained"
+---
+
+# bpy.ops.render.cycles_viewport_sampling_preset_add
+
+Related: [render namespace](../../Namespaces/render.md) · [Reading contract](../../METHOD.md) · [Provenance](../../LICENSE-AND-PROVENANCE.md)
+
+## Installed description
+
+Add a Viewport Sampling Preset
+
+| Identity | Captured value |
+| --- | --- |
+| RNA identifier | `RENDER_OT_cycles_viewport_sampling_preset_add` |
+| Display name | Add Viewport Sampling Preset |
+| RNA base | `OperatorProperties` |
+| Keyword-property records | 3 |
+
+## Parameters
+
+### `name` — STRING
+
+Name of the preset, used to make the path name
+
+| Metadata | Value |
+| --- | --- |
+| `name` | "Name" |
+| `subtype` | "NONE" |
+| `unit` | "NONE" |
+| `default` | "" |
+
+Property flags (not operator registration options):
+
+```json
+{
+  "is_readonly": false,
+  "is_required": false,
+  "is_enum_flag": false,
+  "is_hidden": false,
+  "is_skip_save": true,
+  "is_output": false,
+  "is_registered": false,
+  "is_registered_optional": false,
+  "is_never_none": true,
+  "is_library_editable": false,
+  "is_animatable": false,
+  "is_overridable": false
+}
+```
+
+### `remove_name` — BOOLEAN
+
+*No parameter description exposed.*
+
+| Metadata | Value |
+| --- | --- |
+| `name` | "remove_name" |
+| `subtype` | "NONE" |
+| `unit` | "NONE" |
+| `default` | false |
+
+Property flags (not operator registration options):
+
+```json
+{
+  "is_readonly": false,
+  "is_required": false,
+  "is_enum_flag": false,
+  "is_hidden": true,
+  "is_skip_save": true,
+  "is_output": false,
+  "is_registered": false,
+  "is_registered_optional": false,
+  "is_never_none": false,
+  "is_library_editable": false,
+  "is_animatable": false,
+  "is_overridable": false,
+  "is_array": false
+}
+```
+
+### `remove_active` — BOOLEAN
+
+*No parameter description exposed.*
+
+| Metadata | Value |
+| --- | --- |
+| `name` | "remove_active" |
+| `subtype` | "NONE" |
+| `unit` | "NONE" |
+| `default` | false |
+
+Property flags (not operator registration options):
+
+```json
+{
+  "is_readonly": false,
+  "is_required": false,
+  "is_enum_flag": false,
+  "is_hidden": true,
+  "is_skip_save": true,
+  "is_output": false,
+  "is_registered": false,
+  "is_registered_optional": false,
+  "is_never_none": false,
+  "is_library_editable": false,
+  "is_animatable": false,
+  "is_overridable": false,
+  "is_array": false
+}
+```
+
+## Context and evidence boundary
+
+Registered metadata is not a successful `poll()`, invocation, undo or execution. No poll or operator was called. Area, region, mode, selection and active-data requirements remain operation-specific and untested here. See [Operator.poll](../../../Blender%20Members/Types/Operator/function-poll.md) and [Context](../../../../Motion%20Atlas/Blender%20Python%20API%20Reference/Types/Context.md).
+
+This card preserves installed metadata; it is not an authored tutorial, a safety approval or a production recipe. Defaults and numeric ranges describe RNA, not a guarantee that every combination is meaningful. Operator `bl_options` and complete context predicates are not inferred from property flags.
+
+## Source
+
+- Blender 4.4.3, build `802179c51ccc`; [raw extraction](../../Records/operator-snapshot.json).
+- Expected official versioned lookup: [operator documentation](https://docs.blender.org/api/4.4/bpy.ops.render.html#bpy.ops.render.cycles_viewport_sampling_preset_add). Individual endpoint not verified.
+- Installed declaration [addons_core/cycles/presets.py](../../Sources/scripts/addons_core/cycles/presets.py), class `AddPresetViewportSampling`, line 65; source notice Apache-2.0. Declaration matched syntactically, not behaviorally reviewed.

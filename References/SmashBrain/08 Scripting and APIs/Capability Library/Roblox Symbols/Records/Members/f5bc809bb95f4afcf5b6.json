@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/Player/properties/Player.User",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "d91d761a7265f2882d0d32c628afb49ad34b3d82a5d10bc7d4b6d7c7e4ab0201",
+  "source_ordinals": [
+    37
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Player.User",
+      "summary": "The `Datatype.User` representing this player's domain-scoped identity\nwithin the current experience.\n",
+      "description": "A read-only `Datatype.User` value that represents this player's\ndomain-scoped identity within the current experience. The `Datatype.User`\nencapsulates the player's domain user ID alongside the domain type and\ndomain ID, providing an unambiguous identifier that carries its context.\n\nUse this property as the standard way to identify users in new code.\nEngine APIs that accept user ID parameters also accept `Datatype.User`\nvalues directly.\n",
+      "code_samples": [
+        "Player-User"
+      ],
+      "type": "User",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "RobloxEngineSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

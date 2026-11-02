@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/Mouse/events/Mouse.KeyUp",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Mouse.yaml",
+  "source_sha256": "2dfbc823e52dd6c65f1c81a3051eaef895627098ad45d971ddd6f081210c1da4",
+  "member_sha256": "c43d52a852118803e3c5be4ee1fc271d41736515adb95ac8452e83320b59417c",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Mouse.KeyUp",
+      "summary": "Fires when a Key is released.\n",
+      "description": "This event is fired when a Key is released, with the passed argument being\nthe key that was released.\n\nNote:\n\n- Not all keys generate this event. However, you can get around this with\n  a few of the keys, \"/\" for example, by using the\n  [[API:Class/Mouse/KeyUp|KeyUp]] event.\n- Some keys generate the same string as other keys.\n- It's possible for the string to be empty (possibly due to \"\\0\" key\n  code).\n",
+      "code_samples": [
+        "Mouse-KeyUp1"
+      ],
+      "parameters": [
+        {
+          "name": "key",
+          "type": "string",
+          "default": null,
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "Mouse events have been superseded by `Class.UserInputService` which should\nbe used in all new work.\n",
+      "security": "None",
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

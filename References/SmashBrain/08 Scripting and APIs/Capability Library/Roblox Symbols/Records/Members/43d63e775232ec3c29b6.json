@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Accessory/properties/Accessory.AccessoryType",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Accessory.yaml",
+  "source_sha256": "47a5b378becd11fddbaf9a980097254c6da4dba65b37d4403422bf2904fe1889",
+  "member_sha256": "9e00d314b5cd1ee6a4f9862f1b6d9c9492820a27512933b3cba080bdda05c4a5",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Accessory.AccessoryType",
+      "summary": "Specifies the AccessoryType of the Accessory (eg. Hat, Tshirt, Waist).\n",
+      "description": "Specifies the AccessoryType of the Accessory. Is\n`Enum.AccessoryType|AccessoryType.Unknown` unless you equip the Accessory\nthrough the player spawning process or\n`Class.Humanoid:ApplyDescriptionAsync()`. If available on the Marketplace,\nyou can set `Enum.AccessoryType` to categorize the Accessory item (for\nexample, \"Hat\" or \"Face\").\n",
+      "code_samples": [],
+      "type": "AccessoryType",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "AvatarAppearance"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Accoutrement"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

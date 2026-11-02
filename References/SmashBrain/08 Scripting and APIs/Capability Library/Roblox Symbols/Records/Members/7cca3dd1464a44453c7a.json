@@ -1,0 +1,63 @@
+{
+  "symbol_id": "classes/Terrain/methods/Terrain:CellCornerToWorld",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Terrain.yaml",
+  "source_sha256": "0ba0204989857705ff6955de82b2754f028903173ed42df3f1f5089db7459f77",
+  "member_sha256": "32788e8f805197d3c5765421cf210c67f331df29c0fbfc02050fc6ae452b31fb",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Terrain:CellCornerToWorld",
+      "summary": "Returns the position of the lower-left-forward corner of the grid cell.\n",
+      "description": "Returns the world position of the lower-left-forward corner of the terrain\ncell at grid coordinates `(x, y, z)`. Each terrain cell is\n4&times;4&times;4 studs, so the corner position is\n`(x * 4, y * 4, z * 4)`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "x",
+          "type": "int",
+          "default": null,
+          "summary": "The X coordinate of the terrain cell in grid space.\n"
+        },
+        {
+          "name": "y",
+          "type": "int",
+          "default": null,
+          "summary": "The Y coordinate of the terrain cell in grid space.\n"
+        },
+        {
+          "name": "z",
+          "type": "int",
+          "default": null,
+          "summary": "The Z coordinate of the terrain cell in grid space.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Vector3",
+          "summary": "The world-space `Datatype.Vector3` position of the lower-left-forward\ncorner of the specified cell.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Environment"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "BasePart"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

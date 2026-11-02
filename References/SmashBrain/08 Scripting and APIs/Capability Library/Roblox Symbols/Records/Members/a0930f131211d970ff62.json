@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/AvatarEditorService/methods/AvatarEditorService:GetAvatarRulesAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AvatarEditorService.yaml",
+  "source_sha256": "16c9a7d3db295aee1822953bee2d5d516a2cb42e7c6e65e697c0fdbd72913064",
+  "member_sha256": "46df6f6e5ef97beba37f65685a8314ed25c202a4e77355f0164375850a8a006d",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AvatarEditorService:GetAvatarRulesAsync",
+      "summary": "Returns the platform Avatar rules for things such as scaling, default\nshirts and pants, number of wearable assets.\n",
+      "description": "This function returns the platform Avatar rules for things like scaling,\ndefault shirts and pants, number of wearable assets, ect.\n\nThe returned table includes the following fields:\n\n```lua\n{\n  \"PlayerAvatarTypes\": [\n    \"R6\"\n  ],\n  \"Scales\": {},\n  \"WearableAssetTypes\": [\n    {\n      \"MaxNumber\": 0,\n      \"Id\": 0,\n      \"Name\": \"string\"\n    }\n  ],\n  \"BodyColorsPalette\": [\n    {\n      \"BrickColorId\": 0,\n      \"NexColor\": \"string\",\n      \"Name\": \"string\"\n    }\n  ],\n  \"BasicBodyColorsPalette\": [\n    {\n      \"BrickColorId\": 0,\n      \"HexColor\": \"string\",\n      \"Name\": \"string\"\n    }\n  ],\n  \"MinimumDeltaEBodyColorDifference\": 0,\n  \"ProportionsAndBodyTypeEnabledForUser\": true,\n  \"DefaultClothingAssetLists\": {\n    \"DefaultShirtAssetIds\": [\n      0\n    ],\n    \"DefaultPantAssetIds\": [\n      0\n    ]\n  },\n  \"BundlesEnabledForUser\": true,\n  \"EmotesEnabledForUser\": true\n}\n```\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "Dictionary",
+          "summary": "A dictionary containing the platform Avatar rules for things like\nscaling, default shirts and pants, number of wearable assets, ect. See\nthe example return in the main description above.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

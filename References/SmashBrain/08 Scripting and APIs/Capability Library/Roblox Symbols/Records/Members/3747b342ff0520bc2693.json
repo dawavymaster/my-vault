@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Trail/properties/Trail.Attachment0",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Trail.yaml",
+  "source_sha256": "ab793ac5eec5ddb20b1a08e4cdbd599e1a7d30146794c3064d2a37542ef161d9",
+  "member_sha256": "fd82b71b86328ba0c6843f7632a17f1637ed2f3b6f85a338131abddc620888bf",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Trail.Attachment0",
+      "summary": "Along with `Class.Trail.Attachment1|Attachment1`, determines where the\ntrail will start drawing its segments.\n",
+      "description": "A `Class.Trail` starts drawing its segments at the positions of its\n**Attachment0** and `Class.Trail.Attachment1|Attachment1`. When the trail\nis `Class.Trail.Enabled|Enabled`, it records the positions of its\nattachments every frame and connects these positions to the attachments'\npositions on the previous frame, creating a polygon that is then filled in\nby the trail's `Class.Trail.Color|Color` and\n`Class.Trail.Texture|Texture`.\n\nChanging the attachments of a trail while a trail is drawing will remove\nall of the segments the trail has already drawn.\n",
+      "code_samples": [],
+      "type": "Attachment",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

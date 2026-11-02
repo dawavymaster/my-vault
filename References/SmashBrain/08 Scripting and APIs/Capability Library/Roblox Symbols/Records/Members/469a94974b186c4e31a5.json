@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/TerrainDetail/properties/TerrainDetail.EmissiveMaskContent",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/TerrainDetail.yaml",
+  "source_sha256": "a86be6c9bf6b2d710fb4da34858c09069d5af44731c160d585e00d8b73c675ff",
+  "member_sha256": "9ea214ef1eb96371e4448e04e593ef4d205a5a10a5174686b03ce8ca363ac219",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "TerrainDetail.EmissiveMaskContent",
+      "summary": "Determines the emissivity across the surface.\n",
+      "description": "This property determines the apparent emissivity across the surface. An\nemissive mask is a grayscale image where black pixels correspond to no\nemissivity, and white pixels correspond to full emissivity.\n\nThe emissive contribution gets added to total lighting contribution across\nthe surface, and the sum gets multiplied by the albedo texture, which\nwould be sampled from `Class.TerrainDetail.ColorMap|ColorMap` if provided.\n",
+      "code_samples": [],
+      "type": "Content",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "PluginSecurity",
+        "write": "PluginSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Environment"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

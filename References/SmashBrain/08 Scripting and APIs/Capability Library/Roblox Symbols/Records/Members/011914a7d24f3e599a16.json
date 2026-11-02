@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/VideoFrame/methods/VideoFrame:Play",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/VideoFrame.yaml",
+  "source_sha256": "0a1984d9b1148bddea21705f52789d59eeadbc381d9bb29b2f1b4486bd751c67",
+  "member_sha256": "71f7cf05407c9946ba5cce63bf2d88a1d2da7290aff2a1c5ac553d895ba9e132",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "VideoFrame:Play",
+      "summary": "Sets `Class.VideoFrame.Playing` to `true`, playing the\n`Class.VideoFrame.Video` from the current `Class.VideoFrame.TimePosition`.\n",
+      "description": "Sets `Class.VideoFrame.Playing` to `true`, playing the\n`Class.VideoFrame.Video` from the current `Class.VideoFrame.TimePosition`.\nTo save resources and improve performance, set the\n`Class.VideoFrame.Video` property to `\"\"` when the `Class.VideoFrame` is\nnot visible or in use.\n",
+      "code_samples": [
+        "creating-and-playing-a-video"
+      ],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Audio",
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "GuiObject"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

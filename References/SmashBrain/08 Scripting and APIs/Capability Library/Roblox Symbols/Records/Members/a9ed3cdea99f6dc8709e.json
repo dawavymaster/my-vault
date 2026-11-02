@@ -1,0 +1,52 @@
+{
+  "symbol_id": "classes/Selection/methods/Selection:Add",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Selection.yaml",
+  "source_sha256": "87c1d63ea5c1a6f547fc2f5d6888c7f8095a4825fcf050e1a2ec3fd9f0ab4bf3",
+  "member_sha256": "af7efc331bc19f08c9c1c103dea242ff7b8ea049e0d1e669cb13391541588a49",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Selection:Add",
+      "summary": "Adds the given `Class.Instance|Instances` to the current selection in\nRoblox Studio.\n",
+      "description": "Adds the `Class.Instance|Instances` in the given array to the current\nselection. `Class.Instance|Instances` that are already selected remain\nselected.\n\nCalling this function fires the `Class.Selection.SelectionChanged` event\nif any new `Class.Instance|Instances` are added to the selection.\n\nNote this function can only be used in `Class.Plugin|Plugins` or the\ncommand bar. For setting the selection to an entirely new set of\ninstances, see `Class.Selection:Set()`. For removing instances from the\ncurrent selection, see `Class.Selection:Remove()`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "instancesToAdd",
+          "type": "Instances",
+          "default": null,
+          "summary": "An array of `Class.Instance|Instances` to add to the current\nselection.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

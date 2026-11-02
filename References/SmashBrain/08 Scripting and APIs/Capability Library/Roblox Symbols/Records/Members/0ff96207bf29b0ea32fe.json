@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/PluginManager/methods/PluginManager:ExportSelection",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PluginManager.yaml",
+  "source_sha256": "11db5c04868af7d4b16fe5ee379504cc312892a005a710e45010037faddfa306",
+  "member_sha256": "9ed79393a7ba329f1ecc9f60fb36b8d70678d11a00e03f853d6dca0188cfe5b8",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "PluginManager:ExportSelection",
+      "summary": "Exports the current `Class.Selection` to an `.obj` file that is saved to\nthe path chosen by the user in a file save dialogue.\n",
+      "description": "This method exports all geometry in the current `Class.Selection` to an\n`.obj` file. The file is saved to the path chosen by the user in a file\nsave dialogue (the `filePath` argument is ignored).\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "filePath",
+          "type": "string",
+          "default": null,
+          "summary": "Ignored. A file save dialogue determines the export path.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

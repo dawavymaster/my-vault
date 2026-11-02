@@ -1,0 +1,29 @@
+{
+  "symbol_id": "datatypes/CFrame/properties/CFrame.LookVector",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/CFrame.yaml",
+  "source_sha256": "42e0818ffb5475328f8b91d624100cfb8edea75840648bf272bb4000c449c1fb",
+  "member_sha256": "102ecadcc9a4fac8500d262dded09d55dc26db1f6971bac697b950e4853c576c",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "CFrame.LookVector",
+      "type": "Vector3",
+      "summary": "The forward-direction component of the `Datatype.CFrame` object's\norientation, equivalent to the negated form of\n`Datatype.CFrame.ZVector|ZVector`.\n",
+      "description": "The forward-direction component of the `Datatype.CFrame` object's\norientation, equivalent to the negated `Datatype.CFrame.ZVector|ZVector`\nor the negated third column of the rotation matrix.\n\n```lua\nlocal cf = CFrame.new(0, 0, 0)\nlocal x, y, z, R00, R01, R02, R10, R11, R12, R20, R21, R22 = cf:GetComponents()\n\nprint(cf.LookVector)     --> (-0, -0, -1)\nprint(-cf.ZVector)       --> (-0, -0, -1)\nprint(-R02, -R12, -R22)  --> (-0 -0 -1)\n```\n\nAdding a `Datatype.CFrame` object's\n`Datatype.CFrame.LookVector|LookVector` to itself produces a\n`Datatype.CFrame` moved forward in whichever direction it's facing by 1\nunit.\n",
+      "default": null,
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

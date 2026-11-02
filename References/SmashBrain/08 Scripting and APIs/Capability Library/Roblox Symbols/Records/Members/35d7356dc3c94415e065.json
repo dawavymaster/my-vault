@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/ContentProvider/methods/ContentProvider:Preload",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ContentProvider.yaml",
+  "source_sha256": "e01c5c828f597c51ab6053589abf6668ea3e43f455770793297e3ea44740bf25",
+  "member_sha256": "969a871f0cafda63408120b33e117ddc73ad58f9d75ba07adedfb8a9eee19332",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ContentProvider:Preload",
+      "summary": "Queues an asset to be downloaded by the `Class.ContentProvider`.\n",
+      "description": "Usually, content is loaded only when it starts being used. That explains\nwhy it often takes a moment for an image to appear in a `Class.GuiObject`,\nor a `Mesh|mesh` to appear in a `Class.BasePart|part`, or why a\n`Class.Sound|sound` doesn't play for the first time. All because the asset\nhas not yet finished loading. Preload is used to load this content\nbeforehand, so that it works instantly.\n",
+      "code_samples": [
+        "ContentProvider-Preload1"
+      ],
+      "parameters": [
+        {
+          "name": "contentId",
+          "type": "ContentId",
+          "default": null,
+          "summary": "The content URL of the asset to preload.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This item has been superseded by `Class.ContentProvider:PreloadAsync()`\nwhich should be used in all new work.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "AssetManagement"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/Workspace/properties/Workspace.AvatarUnificationMode",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Workspace.yaml",
+  "source_sha256": "2b92adb3943e0ed523ad8df7289e83753da8421e71f469279cb8d0162197fc80",
+  "member_sha256": "261556db056d82070508e25f46e1ba8ac4d7b724405c9d5a2f3d233c910a89f4",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Workspace.AvatarUnificationMode",
+      "summary": "Enables the R6 to R15 adapter, allowing R15 avatars to join R6\nexperiences.\n",
+      "description": "When `Enum.AvatarUnificationMode.Enabled`, R15 avatars can join R6\nexperiences via the R6 to R15 adapter. R15 characters receive invisible\nadapter parts with R6-compatible names welded to their corresponding R15\nparts, preserving R6-like scale and movement while enabling R15 features\nsuch as layered clothing and animatable heads. Only relevant when the\nexperience's avatar type is set to R6.\n",
+      "code_samples": [],
+      "type": "AvatarUnificationMode",
+      "tags": [
+        "NotScriptable"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "WorldRoot"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

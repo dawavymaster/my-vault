@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/IKControl/properties/IKControl.ChainRoot",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/IKControl.yaml",
+  "source_sha256": "8f691362d0960b58e6c1b481a13d1f419ce602e40a6695236794a3d23e06a9ab",
+  "member_sha256": "7f23b9f8329bc0e4f4b2a0e362563ebd430034ad0518b0a75b1c9c410685f5b1",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "IKControl.ChainRoot",
+      "summary": "The last part that you are interested in moving your character. For\nexample, the upper arm. Must be an ancestor of\n`Class.IKControl.EndEffector|EndEffector` and be a `Class.BasePart` or a\n`Class.Bone` in your character.\n",
+      "description": "By specifying a `Class.IKControl.ChainRoot|ChainRoot` and an\n`Class.IKControl.EndEffector|EndEffector`, you instruct the\n`Class.IKControl` that it's allowed to move and rotate all parts between\nthe two to move the `Class.IKControl.EndEffector|EndEffector` to the\n`Class.IKControl.Target|Target`. For example, if you specify the LeftHand\nas `Class.IKControl.EndEffector|EndEffector` and LeftUpperArm as the\n`Class.IKControl.ChainRoot|ChainRoot`, the control moves 3 parts: the\nLeftHand, the LeftLowerArm, and the LeftUpperArm. Avoid setting\n`Class.IKControl.ChainRoot|ChainRoot` as the actual root of the character\nbecause that produces unrealistic results.\n",
+      "code_samples": [],
+      "type": "Instance",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Animation"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

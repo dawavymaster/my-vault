@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/Camera/properties/Camera.CameraSubject",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Camera.yaml",
+  "source_sha256": "2a0c038e5cb21dbc34610adc5be64bbe604e8222a83edf2cc2b2b08c779c0ee6",
+  "member_sha256": "3c76048f449e6f771cffc732698b70ac99905c2edb3c485d63aa55771aa1204b",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Camera.CameraSubject",
+      "summary": "The `Class.Humanoid` or `Class.BasePart` that is the `Class.Camera`\nsubject.\n",
+      "description": "`CameraSubject` accepts a variety of `Class.Instance|Instances`. The\ndefault camera scripts respond differently to the available settings:\n\n- By default, the camera scripts follow the local character's\n  `Class.Humanoid`, factoring in the humanoid's current state and\n  `Class.Humanoid.CameraOffset`.\n\n- When set to a `Class.BasePart`, the camera scripts follow its position,\n  with a vertical offset in the case of `Class.VehicleSeat|VehicleSeats`.\n\n`CameraSubject` cannot be set to `nil`. Attempting to do so will revert it\nto its previous value.\n\nTo restore `CameraSubject` to its default value, set it to the local\ncharacter's `Class.Humanoid`:\n",
+      "code_samples": [
+        "Camera-CameraSubject"
+      ],
+      "type": "Instance",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Camera",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,46 @@
+{
+  "symbol_id": "libraries/os/functions/os.date",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/libraries/os.yaml",
+  "source_sha256": "ed15598cc243ca0c179b2ef0371b944b2f02c8dfd144785488f63734c499664b",
+  "member_sha256": "6370c3cc1f3e1d4e4d0f7436579fb0c8aa75533be8e8be239095cdce2fecfac1",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "functions",
+  "source_members": [
+    {
+      "name": "os.date",
+      "summary": "Formats the given string with date/time information based on the given\ntime.\n",
+      "description": "Formats the given `formatString` with date/time information based on the\ngiven time, or if not provided, the value returned by `Library.os.time()`.\n\nThis function should be avoided in new work. Instead, use the\n`Datatype.DateTime` API, which supports localized formatting.\n\nThe following specifiers (based on the C function strftime) are supported:\n\n<table>\n  <thead>\n    <tr>\n      <th>Specifier</th>\n      <th>Meaning</th>\n      <th>Example<sup>&dagger;</sup></th>\n     </tr>\n  </thead>\n<tbody>\n<tr>\n  <td><code>%a</code></td>\n  <td>Abbreviated weekday name *</td>\n  <td>Mon</td>\n</tr>\n<tr>\n  <td><code>%A</code></td>\n  <td>Full weekday name *</td>\n  <td>Monday</td>\n</tr>\n<tr>\n  <td><code>%b</code></td>\n  <td>Abbreviated month name *</td>\n  <td>Feb</td>\n</tr>\n<tr>\n  <td><code>%B</code></td>\n  <td>Full month name *</td>\n  <td>February</td>\n</tr>\n<tr>\n  <td><code>%c</code></td>\n  <td>Date and time *</td>\n  <td>Mon Feb 12 14:14:35 2024</td>\n</tr>\n<tr>\n  <td><code>%d</code></td>\n  <td>Day of the month</td>\n  <td>12</td>\n</tr>\n<tr>\n  <td><code>%H</code></td>\n  <td>Hour, using 24-hour clock</td>\n  <td>14</td>\n</tr>\n<tr>\n  <td><code>%I</code></td>\n  <td>Hour, using 12-hour clock</td>\n  <td>02</td>\n</tr>\n<tr>\n  <td><code>%j</code></td>\n  <td>Day of year</td>\n  <td>043</td>\n</tr>\n<tr>\n  <td><code>%m</code></td>\n  <td>Month</td>\n  <td>02</td>\n</tr>\n<tr>\n  <td><code>%M</code></td>\n  <td>Minute</td>\n  <td>14</td>\n</tr>\n<tr>\n  <td><code>%p</code></td>\n  <td>Either \"AM\" or \"PM\"</td>\n  <td>PM</td>\n</tr>\n<tr>\n  <td><code>%S</code></td>\n  <td>Second</td>\n  <td>35</td>\n</tr>\n<tr>\n  <td><code>%U</code></td>\n  <td>Week number (first Sunday as the first day of week one)</td>\n  <td>06</td>\n</tr>\n<tr>\n  <td><code>%w</code></td>\n  <td>Weekday</td>\n  <td>1</td>\n</tr>\n<tr>\n  <td><code>%W</code></td>\n  <td>Week number (first Monday as the first day of week one)</td>\n  <td>07</td>\n</tr>\n<tr>\n  <td><code>%x</code></td>\n  <td>Date *</td>\n  <td>02/12/24</td>\n</tr>\n<tr>\n  <td><code>%X</code></td>\n  <td>Time *</td>\n  <td>14:14:35</td>\n</tr>\n<tr>\n  <td><code>%y</code></td>\n  <td>Two-digit year</td>\n  <td>24</td>\n</tr>\n<tr>\n  <td><code>%Y</code></td>\n  <td>Full year</td>\n  <td>2024</td>\n</tr>\n<tr>\n  <td><code>%z</code></td>\n  <td>ISO 8601 offset from UTC in timezone (1 minute = 1, 1 hour = 100)</td>\n  <td>-0800</td>\n</tr>\n<tr>\n  <td><code>%Z</code></td>\n  <td>Timezone name or abbreviation *</td>\n  <td>PST</td>\n</tr>\n<tr>\n  <td><code>%%</code></td>\n  <td>The % character</td>\n  <td>%</td>\n</tr>\n</tbody>\n</table>\n\n\\* This value can vary depending on the current locale.\n\n&dagger; The example provided is for February 12th, 2024 (Monday) at\n2:14:35 PM (14:14:35), run using locale \"en-us\" in Pacific Standard Time\n(PST).\n\nIf the provided `formatString` is exactly `\"*t\"` (local time) or `\"!*t\"`\n(UTC time), this function instead returns a dictionary containing the\nfollowing components, which are normally available in the specifiers\nabove.\n\n<table>\n  <thead>\n    <tr>\n      <th>Field</th>\n      <th>Type</th>\n      <th>Description</th>\n    </tr>\n  </thead>\n<tbody>\n  <tr>\n    <td>year</td>\n    <td>int</td>\n    <td>An integer that describes the current year of the Current Era (ex. 2017)</td>\n  </tr>\n  <tr>\n    <td>month</td>\n    <td>int</td>\n    <td>An integer between 1 and 12 (starting from January) that describes the current month.</td>\n  </tr>\n  <tr>\n    <td>wday</td>\n    <td>int</td>\n    <td>An integer between 1 and 7 (starting from Sunday) that describes the current week day.</td>\n  </tr>\n  <tr>\n    <td>yday</td>\n    <td>int</td>\n    <td>An integer between 1 and 366 describing how many days we are into the year.<br />There can be 366 days if it is a leap year.</td>\n  </tr>\n  <tr>\n    <td>day</td>\n    <td>int</td>\n    <td>An integer between 1 and 31 describing the current day of the month.</td>\n  </tr>\n  <tr>\n    <td>hour</td>\n    <td>int</td>\n    <td>An integer between 1 and 24 describing the current hour of the day.</td>\n  </tr>\n  <tr>\n    <td>min</td>\n    <td>int</td>\n    <td>An integer between 0 and 59 describing the current minute of the hour.</td>\n  </tr>\n  <tr>\n    <td>sec</td>\n    <td>int</td>\n    <td>An integer between 0 and 60 describing the current second of the hour.<br />(60 because the function is described to indicate leap seconds, but in practice it probably doesn't).</td>\n  </tr>\n  <tr>\n    <td>isdst</td>\n    <td>bool</td>\n    <td>A boolean describing if daylight savings time is currently active.</td>\n  </tr>\n</tbody>\n</table>\n",
+      "parameters": [
+        {
+          "name": "formatString",
+          "type": "string",
+          "default": null,
+          "summary": "Must be either `\"*t\"` or `\"!*t\"`.\n"
+        },
+        {
+          "name": "time",
+          "type": "int",
+          "default": null,
+          "summary": "The time value to format.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Dictionary",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "code_samples": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "library",
+    "tags": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

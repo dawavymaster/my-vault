@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/StarterGui/properties/StarterGui.VirtualCursorMode",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/StarterGui.yaml",
+  "source_sha256": "21082254a4f72f72e1265f076fe662177ed7b4823f7c4e2fc63878e913972a11",
+  "member_sha256": "d78d69ed86e9125aed05fed9a6f93b5446f7de3217e373a45d94406f3f775050",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "StarterGui.VirtualCursorMode",
+      "summary": "Controls whether the gamepad virtual cursor is enabled for navigating\n`Class.GuiObject|GuiObjects` with a controller.\n",
+      "description": "This property determines whether the gamepad virtual cursor, which lets\nplayers move a pointer across on-screen `Class.GuiObject|GuiObjects` using\na controller, is enabled.\n\nThe default value is `Enum.VirtualCursorMode.Default`. Setting it to\n`Enum.VirtualCursorMode.Enabled` turns the virtual cursor on and\n`Enum.VirtualCursorMode.Disabled` turns it off. When a player is in VR,\nthe virtual cursor is always active regardless of this property's value.\n",
+      "code_samples": [],
+      "type": "VirtualCursorMode",
+      "tags": [
+        "NotScriptable"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Behavior",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "BasePlayerGui"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

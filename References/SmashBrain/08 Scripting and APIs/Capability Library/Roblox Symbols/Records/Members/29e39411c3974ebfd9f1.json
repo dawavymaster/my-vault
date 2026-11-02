@@ -1,0 +1,47 @@
+{
+  "symbol_id": "classes/PlayerListConfiguration/properties/PlayerListConfiguration.Open",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/PlayerListConfiguration.yaml",
+  "source_sha256": "a8ceeca17cc32b4ecfe672703c282ec7924dde71cab677ba13aca194386238e3",
+  "member_sha256": "eb3eca25e77eb31150247973fe2eaeba83f944012679d332d2ef98877b804e89",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "PlayerListConfiguration.Open",
+      "summary": "Determines whether the built-in player list is currently open.\n",
+      "description": "When `true`, the built-in player list is open and shown to the player;\nwhen `false`, the list is closed. Defaults to `true`.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "BaseCoreGuiConfiguration"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

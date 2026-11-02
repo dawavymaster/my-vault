@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Animation/properties/Animation.AnimationId",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Animation.yaml",
+  "source_sha256": "5358adc95cc0a34a2166f4ac15ee9710a94d87fc481cb89782e4a24301166da3",
+  "member_sha256": "c8ef531b9247392a5bf3369f2d1a8b4b90032d5cf2b4c8b1262a9ec2c0623505",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Animation.AnimationId",
+      "summary": "Asset ID of the animation an `Class.Animation` object is referencing.\n",
+      "description": "This property is the asset ID of the animation an `Class.Animation` object\nis referencing. Once an animation has been created and uploaded to Roblox,\nthe ID can be copied from the\n[Creator Dashboard](https://create.roblox.com/dashboard/creations?activeTab=Animation).\n\nNote that the animation will need to be loaded onto an\n`Class.AnimationTrack` in order to play it.\n",
+      "code_samples": [],
+      "type": "ContentId",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Animation"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ScreenGui/properties/ScreenGui.ScreenInsets",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ScreenGui.yaml",
+  "source_sha256": "279147c10ee8dd6ecd533ff224844307b71e1999f79910d12fddde14535b985f",
+  "member_sha256": "e361d1d8a9ab9da622d49c2c043ff843b777f4d143545e27c4048ce32c01cf55",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ScreenGui.ScreenInsets",
+      "summary": "Controls the safe area insets that are applied to the contents of the\n`Class.ScreenGui`.\n",
+      "description": "This property controls the safe area insets that are applied to the\ncontents of the `Class.ScreenGui`.\n\nThe default of `Enum.ScreenInsets|CoreUISafeInsets` keeps all descendant\n`Class.GuiObject|GuiObjects` inside the core UI safe area, clear of the\nRoblox top bar buttons and other screen cutouts like the device's camera\nnotch.\n\n<img src=\"../../../assets/engine-api/enums/ScreenInsets/CoreUISafeInsets.png\" width=\"840\" alt=\"Mobile device showing UI buttons inside core UI safe area\" />\n\nIf you set this property to `Enum.ScreenInsets|None`, UI objects may be\nobscured behind core UI objects or device cutouts like the camera notch.\nAs a result, you should only use `Enum.ScreenInsets|None` for a\n`Class.ScreenGui` that contains noninteractive content like background\nimages.\n\nSee\n[On-Screen UI Containers](../../../ui/on-screen-containers.md#screen-insets)\nfor alternative examples.\n",
+      "code_samples": [],
+      "type": "ScreenInsets",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "LayerCollector"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

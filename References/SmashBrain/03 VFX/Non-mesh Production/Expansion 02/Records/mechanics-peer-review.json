@@ -1,0 +1,73 @@
+{
+  "reviewer": "r6_mechanics_research",
+  "createdUTC": "2026-10-17T06:57:31.997996+00:00",
+  "scope": "Read-only review of six Expansion 02 Design Recipes, INDEX, source receipts and local validation; no peer files edited.",
+  "result": "no-blockers-one-clarification",
+  "blockingFindings": [],
+  "findings": [
+    {
+      "id": "DR-E02-01",
+      "severity": "P3",
+      "blocking": false,
+      "file": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\03 VFX\\Non-mesh Production\\Expansion 02\\Design Recipes\\04 Poison acid and smoke with different visual grammar.md",
+      "line": 43,
+      "title": "Specify whether the contact mark follows a moving support",
+      "observation": "The recipe says the reaction belongs to the receiving surface, then says the mark remains at its established contact pose. That is clear for the proposed static floor/wall fixtures, but it leaves the coordinate-space rule ambiguous if the technique is later applied to moving supports.",
+      "impact": "A generated implementation could hold the mark at its initial world pose while the receiving surface moves away.",
+      "suggestedChange": "Clarify that static supports permit a world-fixed mark; moving rigid supports should preserve the contact frame relative to the identified support, with an explicit policy for support loss. Link the Expansion 02 Engine and Lifecycle surface-contact study as the implementation contract.",
+      "suggestedContract": "C:\\Users\\hayks\\OneDrive\\Documents\\RobloxGames\\SmashBrain\\03 VFX\\Non-mesh Production\\Expansion 02\\Engine and Lifecycle\\02 Surface effects need contact frames and missing-hit policies.md"
+    }
+  ],
+  "checks": {
+    "markdownFilesReviewed": 7,
+    "recipesReviewed": 6,
+    "localLinksChecked": 60,
+    "brokenLocalLinks": 0,
+    "eachRecipeHasEightLocalNoteLinks": true,
+    "allReviewedMetadataImplementationFalse": true,
+    "evidenceLabelsDistinguishTextReviewFromVisualOrEngineTests": true,
+    "noUnsupportedCustomShaderRefractionOrVolumetricClaimsFound": true,
+    "noGOnlyOrApprovedLocomotionUIConflictFound": true,
+    "cancellationCameraAndReducedTierCoveragePresent": true,
+    "weatherWindAPIClaimsSpotChecked": true
+  },
+  "primaryAPISpotCheckURLs": [
+    "https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Workspace.yaml",
+    "https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/ParticleEmitter.yaml"
+  ],
+  "reviewedFiles": [
+    {
+      "name": "01 Water momentum and frost deposition.md",
+      "sha256": "1c0e76b1cf7905f109f2e71da3e3fd65a65012adce4089e7db7cd47c227c70b0"
+    },
+    {
+      "name": "02 Shield contact and refraction-like cues.md",
+      "sha256": "16e4f846615ccb8aaa67ed62183ccee1679426e1114d198fc20066020bcede01"
+    },
+    {
+      "name": "03 Projectile wakes and air-pressure intervals.md",
+      "sha256": "69ce74b95cb361ba6b51f211a9f4d85898f75aaa3ad272362caafeee561a2805"
+    },
+    {
+      "name": "04 Poison acid and smoke with different visual grammar.md",
+      "sha256": "1c83f4e592ede085dfc6161f9a9a6a7620e37544d97eaab0bd3467ba80023031"
+    },
+    {
+      "name": "05 Teleport handoffs and honest dissolve illusions.md",
+      "sha256": "c9ffb4ef29e80028d6ccfc0cedb09755c519912399a697ff3e0d325548d8cead"
+    },
+    {
+      "name": "06 Weather layers that respect the arena.md",
+      "sha256": "89a3d19d48cdf998bb30ca6ee68f7e4b8c7118005c3249d33bbe2e0f4db5e867"
+    },
+    {
+      "name": "INDEX.md",
+      "sha256": "24edec1dda1f0228967db27c98fa1724fa07d0156c984f39360eb77fe818ed21"
+    }
+  ],
+  "limits": [
+    "No Studio execution, media playback, rendering, performance measurement or live-game validation.",
+    "Creator-source statements checked for consistency with supplied receipts; creator pages were not all independently reopened in this narrow review.",
+    "Review does not certify future appearance, multiplayer behavior, or accessibility."
+  ]
+}

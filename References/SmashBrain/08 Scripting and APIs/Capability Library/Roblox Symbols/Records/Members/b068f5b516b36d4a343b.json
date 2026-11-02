@@ -1,0 +1,49 @@
+{
+  "symbol_id": "classes/AudioPlayer/methods/AudioPlayer:Play",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioPlayer.yaml",
+  "source_sha256": "7bc31f6fb728b48e6e12b02b7fb1937f497f37fb6ecb408cea723dc6d79c56dc",
+  "member_sha256": "c9a70e42a27fed2fa36b3f40848af6b495999dccfdb6b03f53d7aa0a2d9ffcf4",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "AudioPlayer:Play",
+      "summary": "Plays the `Class.AudioPlayer` from wherever its\n`Class.AudioPlayer.TimePosition|TimePosition` is.\n",
+      "description": "Plays the `Class.AudioPlayer` from wherever its\n`Class.AudioPlayer.TimePosition|TimePosition` is. Replicates from server\nto client. When `atTime` is provided, the action is scheduled against\n`Class.SoundService:GetMixerTime()|GetMixerTime()` for sample-accurate,\nframerate-independent timing — useful for rhythm games or any scenario\nwhere audio changes must align precisely with a beat.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "atTime",
+          "type": "double?",
+          "default": null,
+          "summary": "A specific time, based on\n`Class.SoundService.GetMixerTime|GetMixerTime`, that this\n`AudioPlayer` should begin playing at.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "int64?",
+          "summary": "If `atTime` was provided, a unique ID, which can be passed to\n`Class.AudioPlayer.Cancel|Cancel()`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

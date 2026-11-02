@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/EditableMesh/methods/EditableMesh:RemoveFace",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/EditableMesh.yaml",
+  "source_sha256": "651ee351f71685090ff2cd1583c46a71bf7e7dc20bef423a7b9e349ff05b5576",
+  "member_sha256": "dddb12596e9ac9da215fc651b0299d9e7c4f5f71319abcff22cd91f6c5cc1013",
+  "source_ordinals": [
+    70
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "EditableMesh:RemoveFace",
+      "summary": "Removes a face using its face ID.\n",
+      "description": "Removes a face from the mesh using its face ID. The vertices and\nattributes that were used by the face are **not** automatically deleted;\ncall `Class.EditableMesh:RemoveUnused()|RemoveUnused()` afterward if you\nwant to clean up unused vertices and attributes.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "faceId",
+          "type": "int64",
+          "default": null,
+          "summary": "Face ID of the face to remove.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

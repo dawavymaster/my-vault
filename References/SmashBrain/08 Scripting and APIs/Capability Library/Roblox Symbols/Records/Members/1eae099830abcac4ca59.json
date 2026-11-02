@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/EditableMesh/methods/EditableMesh:SetBoneIsVirtual",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/EditableMesh.yaml",
+  "source_sha256": "651ee351f71685090ff2cd1583c46a71bf7e7dc20bef423a7b9e349ff05b5576",
+  "member_sha256": "49173e69ec7a6cfb20ed6fc71496ab59e36808f5b79324ed26ed676cee05ba36",
+  "source_ordinals": [
+    74
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "EditableMesh:SetBoneIsVirtual",
+      "summary": "Set whether a bone is virtual.\n",
+      "description": "Set whether a bone is virtual. Virtual bones can only be bound to a\n`Class.FaceControls` instance.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "boneId",
+          "type": "int64",
+          "default": null,
+          "summary": "Bone ID for which to set whether the bone is virtual.\n"
+        },
+        {
+          "name": "virtual",
+          "type": "boolean",
+          "default": null,
+          "summary": "Whether the bone should be virtual.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DynamicGeneration"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

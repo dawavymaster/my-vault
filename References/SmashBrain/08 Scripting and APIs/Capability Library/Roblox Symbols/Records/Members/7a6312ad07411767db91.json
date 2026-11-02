@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/SurfaceAppearance/properties/SurfaceAppearance.MetalnessMap",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/SurfaceAppearance.yaml",
+  "source_sha256": "053467db3143e34239a1d8bca8c6dd2755eefc875d58685ffefa4bce9a796837",
+  "member_sha256": "4a55ddf0770ee4c9a1106cbcbc05544e9c148762977b9d9c6999788d9a841459",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "SurfaceAppearance.MetalnessMap",
+      "summary": "Determines which parts of the surface are metal or non-metal.\n",
+      "description": "This property determines which parts of the surface are metal or\nnon-metal. The metalness map is a grayscale image where black pixels\ncorrespond to non-metals and white pixels correspond to metals.\n\nMetals only reflect light the same color as the metal, and they reflect\nmuch more light than non-metals. Most pixels in a metalness map will be\neither pure black or pure white, while values in between can be used to\nsimulate dirt or grunge on top of an underlying metal area.\n\nWhen `Class.Lighting.EnvironmentSpecularScale` is 0, metalness has no\neffect. For the most realistic reflections, it's recommended to set\n`Class.Lighting.EnvironmentSpecularScale` and\n`Class.Lighting.EnvironmentDiffuseScale` to 1, as well as\n`Class.Lighting.Ambient` and `Class.Lighting.OutdoorAmbient` to\n`(0, 0, 0)`.\n\nSee [here](../../../art/modeling/surface-appearance.md#metalness) for more\ninformation.\n",
+      "code_samples": [],
+      "type": "ContentId",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "PluginSecurity",
+        "write": "PluginSecurity"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,77 @@
+{
+  "results": [
+    {
+      "variant": "planted",
+      "reverseOrderSavedSceneMaxBonePointDelta": 0,
+      "allIntegerFrameMaxSoleFloorDistance": 3.0547380447387695e-07,
+      "allIntegerFrameProxyEndpointError": 6.556510925292969e-07,
+      "fiveSubframeProxyEndpointError": 0.005981896760021179,
+      "maximumBoneLengthError": 3.706326360264356e-07,
+      "unreachableControl": {
+        "requestedDistance": 3.152284987101662,
+        "actualTipDistance": 1.0999941725870344,
+        "remainingTargetError": 2.0522910113641273,
+        "boneLengths": [
+          0.5500000777252141,
+          0.549999873257567
+        ]
+      }
+    },
+    {
+      "variant": "following",
+      "reverseOrderSavedSceneMaxBonePointDelta": 0,
+      "allIntegerFrameMaxSoleFloorDistance": 3.0547380447387695e-07,
+      "allIntegerFrameProxyEndpointError": 3.5886748369909214e-07,
+      "fiveSubframeProxyEndpointError": 0.0047703660995752845,
+      "maximumBoneLengthError": 3.706326360264356e-07,
+      "unreachableControl": {
+        "requestedDistance": 3.152284987101662,
+        "actualTipDistance": 1.0999941725870344,
+        "remainingTargetError": 2.0522910113641273,
+        "boneLengths": [
+          0.5500000777252141,
+          0.549999873257567
+        ]
+      }
+    }
+  ],
+  "checks": [
+    {
+      "name": "planted fresh reverse evaluation agrees at integer frames",
+      "pass": true
+    },
+    {
+      "name": "planted soles at floor on all 72 integer frames",
+      "pass": true
+    },
+    {
+      "name": "planted baked proxy matches chain at all 72 integer frames",
+      "pass": true
+    },
+    {
+      "name": "planted unreachable control does not stretch",
+      "pass": true
+    },
+    {
+      "name": "following fresh reverse evaluation agrees at integer frames",
+      "pass": true
+    },
+    {
+      "name": "following soles at floor on all 72 integer frames",
+      "pass": true
+    },
+    {
+      "name": "following baked proxy matches chain at all 72 integer frames",
+      "pass": true
+    },
+    {
+      "name": "following unreachable control does not stretch",
+      "pass": true
+    }
+  ],
+  "freshProcess": true,
+  "integerFramesPerVariant": 72,
+  "subframeProbesPerVariant": 5,
+  "timelineRenders": 72,
+  "limits": "Subframe proxies are linearly interpolated baked transforms; discrepancy is measured, not assumed zero. Reach-limit control is numerical and unsaved; no collision or dynamics simulation."
+}

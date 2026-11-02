@@ -1,0 +1,50 @@
+{
+  "symbol_id": "classes/Capture/properties/Capture.SourcePlaceId",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Capture.yaml",
+  "source_sha256": "a345a5b422216b706f3e41f24b3e2b84f56f89723e63f60071b6c60f6c8f76c1",
+  "member_sha256": "045722867ac686ddf1e765adcbd95b5430a0c096d7597ea62fc12d7138f33952",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Capture.SourcePlaceId",
+      "summary": "The ID of the place in which the capture was taken.\n",
+      "description": "The `Class.DataModel.PlaceId|PlaceId` of the place in which the capture\nwas taken. Defaults to `0` when the source place is unknown or unset. This\nproperty is read-only.\n",
+      "code_samples": [],
+      "type": "int64",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": true
+      },
+      "capabilities": [
+        "Capture"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Object"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

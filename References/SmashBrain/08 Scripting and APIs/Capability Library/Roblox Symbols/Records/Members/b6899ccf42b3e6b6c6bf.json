@@ -1,0 +1,57 @@
+{
+  "symbol_id": "classes/MarketplaceService/events/MarketplaceService.PromptBundlePurchaseFinished",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MarketplaceService.yaml",
+  "source_sha256": "c90a421df354f891085850ea4e96c8d489b34276bf221578179efe0bb074b86f",
+  "member_sha256": "544cda95cff5413b7208a17bab8f29c7bd1ab346cf809543b11305afdc3867ad",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "MarketplaceService.PromptBundlePurchaseFinished",
+      "summary": "Fires when a bundle purchase prompt closes.\n",
+      "description": "This event fires when a purchase prompt for a bundle closes. Use\n`Class.MarketplaceService:PlayerOwnsBundleAsync()|PlayerOwnsBundleAsync()`\nto verify ownership instead of trusting this client-originated event.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "player",
+          "type": "Instance",
+          "default": null,
+          "summary": "The `Class.Player` who received the prompt.\n"
+        },
+        {
+          "name": "bundleId",
+          "type": "int64",
+          "default": null,
+          "summary": "The ID of the bundle shown in the prompt.\n"
+        },
+        {
+          "name": "wasPurchased",
+          "type": "boolean",
+          "default": null,
+          "summary": "Whether the bundle was purchased.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "PromptExternalPurchase"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

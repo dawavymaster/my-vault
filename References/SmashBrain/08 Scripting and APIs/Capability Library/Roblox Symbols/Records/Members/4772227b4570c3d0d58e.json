@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/ProceduralModel/methods/ProceduralModel:WaitForGenerationAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ProceduralModel.yaml",
+  "source_sha256": "6adc3c89e3e483c92b269c57144e8e6afd6924f349671d1e892bcd405b7233f1",
+  "member_sha256": "8af30857505820f0f02dd4ad2155d2c0ef7f817f1f69561c09a4ecd7046fca10",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "ProceduralModel:WaitForGenerationAsync",
+      "summary": "Waits for generation to complete after making parameter changes.\n",
+      "description": "Generation is scheduled to run as soon as possible after a parameter\nchanges, but not immediately. Use `WaitForGenerationAsync()` to wait for\ngeneration to complete before parameters are changed.\n\nThis method errors if called on a `Class.ProceduralModel` that is not in\nthe `Class.DataModel` because generation isn't performed for instances\nwithout a parent.\n\nThis method returns `false` if the `Class.ProceduralModel` is removed from\nthe `Class.DataModel` while generation is in progress, since this cancels\nthe operation.\n",
+      "code_samples": [
+        "ProceduralModel-WaitForGenerationAsync"
+      ],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": "Was the generation successful?\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Model"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

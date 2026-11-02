@@ -1,0 +1,55 @@
+{
+  "symbol_id": "classes/Player/methods/Player:IsFriendsWith",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Player.yaml",
+  "source_sha256": "dae0d1a8e201b3469af11dc317e077b3e08a45245ac7ceb20b777d96c1e7e5f9",
+  "member_sha256": "f9662697e754718555af97c335ec8eb2655baa656159a9e30623690732ec91e0",
+  "source_ordinals": [
+    17
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Player:IsFriendsWith",
+      "summary": "Checks whether a player is a friend of the user with the given\n",
+      "description": "This method sends a request to Roblox asking whether the player is a\nfriend of the user with the given `Class.Player.UserId|UserId`. Results\nare cached, so multiple calls on the same player with the same `userId`\nmay not reflect the most up-to-date friendship status.\n\nThis method has been superseded by\n`Class.Player:IsFriendsWithAsync()|IsFriendsWithAsync()`, which shares the\nsame behavior and should be used for new work.\n",
+      "code_samples": [
+        "Player-IsFriendsWith1"
+      ],
+      "parameters": [
+        {
+          "name": "userId",
+          "type": "User",
+          "default": null,
+          "summary": "The `Class.Player.UserId` of the specified player.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "boolean",
+          "summary": "A boolean indicating whether a player is a friend of the specified\nuser.\n"
+        }
+      ],
+      "tags": [
+        "Yields",
+        "Deprecated"
+      ],
+      "deprecation_message": "This method has been superseded by the `Class.Player:IsFriendsWithAsync()`\nmethod which should be used for new work.\n",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Players",
+        "Social"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

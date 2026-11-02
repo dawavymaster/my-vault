@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/EncodingService/methods/EncodingService:Base64Decode",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/EncodingService.yaml",
+  "source_sha256": "bbb05059a7a441cdd255b4e3f7cb0f25978c2b5f9297f1208662446110ff5ae3",
+  "member_sha256": "0e5d31e25a572de13a80353c8a0b7e71274bf9c3f0e8fce7749ee5592dcc02c6",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "EncodingService:Base64Decode",
+      "summary": "Decodes a Base64-encoded buffer into a new buffer containing the original\nbinary data.\n",
+      "description": "Method takes a `Library.buffer` with data encoded in Base64 format and\ndecodes it into a new `Library.buffer`.\n\nIf the input is not valid Base64 data, this method throws an error.\n\nBase64 data is most often used for binary data encoding, so these\nfunctions are designed to work on `Library.buffer` values.\n\nIf the data is stored in a string, `Library.buffer.fromstring` can be used\nto quickly convert it into a buffer.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "input",
+          "type": "buffer",
+          "default": null,
+          "summary": "`Library.buffer` containing Base64 data to decode\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "buffer",
+          "summary": "`Library.buffer` with the decoded result\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

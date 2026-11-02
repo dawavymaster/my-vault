@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/AudioCompressor/properties/AudioCompressor.Release",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioCompressor.yaml",
+  "source_sha256": "2d66d2af0428248a7b79e1880667769532ddc40d1a27153b7ec4fe8a4bbd1645",
+  "member_sha256": "3ec011b3ce007631a2c0859b75fc677745f7180747566d0ecfa6f4f0de1c4571",
+  "source_ordinals": [
+    4
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AudioCompressor.Release",
+      "summary": "Controls how quickly the compressor will unclamp after the stream volume\ndips back below `Class.AudioCompressor.Threshold|Threshold`.\n",
+      "description": "Time, in seconds, denoting how quickly the compressor will unclamp after\nits stream volume dips back below\n`Class.AudioCompressor.Threshold|Threshold`. Ranges from 0.01 to 5.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

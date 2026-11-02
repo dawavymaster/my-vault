@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/LinearVelocity/properties/LinearVelocity.ForceLimitsEnabled",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/LinearVelocity.yaml",
+  "source_sha256": "29886288cf5ba8f66027e5a783675e0c0e8e7b5a4f83cea57589fabbf3f647ab",
+  "member_sha256": "84acb75508459b19db205a2c7ad1a165d082c6baedd8401b972deae8511121f6",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "LinearVelocity.ForceLimitsEnabled",
+      "summary": "Determines if the constraint force will be limited or if the physics\nsolver can apply an unlimited force to achieve the target velocity.\n",
+      "description": "Determines if the constraint force will be limited or if the physics\nsolver can apply an unlimited force to achieve the target velocity. When\nenabled, the constraint force is limited based on\n`Class.LinearVelocity.ForceLimitMode|ForceLimitMode`. When disabled, the\nphysics solver will always apply a force that is large enough to achieve\nthe target velocity.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Mode",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics"
+      ],
+      "simulationAccess": true
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Constraint"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

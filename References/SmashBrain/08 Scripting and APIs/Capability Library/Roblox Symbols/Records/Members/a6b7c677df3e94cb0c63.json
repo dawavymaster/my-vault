@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/DragDetector/properties/DragDetector.GamepadModeSwitchKeyCode",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/DragDetector.yaml",
+  "source_sha256": "92e6c2d5dbaadfdfd750fa1a420fee657804cccc39d4c2a7c1543f0126eb133a",
+  "member_sha256": "a5a466b249902155c68f1d9e25e4f9740cfedb192745825c8339af63e04cd071",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "DragDetector.GamepadModeSwitchKeyCode",
+      "summary": "During gamepad input, the modifier `Enum.KeyCode` for the secondary mode\nof motion.\n",
+      "description": "During gamepad input, the `Enum.KeyCode` for toggling the secondary mode\nof motion. Only applies if the drag detector's\n`Class.DragDetector.DragStyle|DragStyle` has both primary and secondary\nmodes of motion.\n",
+      "code_samples": [],
+      "type": "KeyCode",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Mode Switching",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Physics",
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "ClickDetector"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

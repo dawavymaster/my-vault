@@ -1,0 +1,48 @@
+{
+  "symbol_id": "classes/Object/properties/Object.ClassName",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Object.yaml",
+  "source_sha256": "836593bfb256ef43c70d393a421042c9312def115dbcad422ac652780b779536",
+  "member_sha256": "6a7a3a0a8c026891a6231877f190c9949fa797b54f750343385bfb2ceb335310",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Object.ClassName",
+      "summary": "A read-only string representing the class this `Class.Object` belongs to.\n",
+      "description": "A read-only string representing the class this `Class.Object` belongs to.\n\nThis property can be used with various other functions that are used to\nidentify objects by type, such as `Class.Object:IsA()` or\n`Class.Instance:FindFirstChildOfClass()`.\n\nNote this property is read only and cannot be altered by scripts.\nDevelopers wishing to change an object's class will instead have to create\na new `Class.Object`.\n\nUnlike `Class.Object:IsA()`, ClassName can be used to check if an object\nbelongs to a specific class ignoring class inheritance. For example:\n",
+      "code_samples": [
+        "Object-ClassName"
+      ],
+      "type": "string",
+      "tags": [
+        "ReadOnly",
+        "NotReplicated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": false,
+        "can_save": false
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

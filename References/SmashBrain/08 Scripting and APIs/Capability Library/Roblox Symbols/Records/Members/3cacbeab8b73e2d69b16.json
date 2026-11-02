@@ -1,0 +1,35 @@
+{
+  "symbol_id": "classes/Tool/events/Tool.Unequipped",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Tool.yaml",
+  "source_sha256": "bc4b46bc647727b287b890a88a59937dded4091f574ab82b3337c6f2392bd3e0",
+  "member_sha256": "e608fca7d219c006520827ae08481b749b4a909a609fb00e7c7af28b6d2a72b3",
+  "source_ordinals": [
+    3
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Tool.Unequipped",
+      "summary": "Fires when the tool is unequipped.\n",
+      "description": "This event fires when a player unequips the `Class.Tool` (puts it in their\n`Class.Backpack`).\n\nThe opposite of this event, `Class.Tool.Equipped`, can be used to\ndetermine when the player equips the tool by taking it out of their\nbackpack.\n\nNote that this event does **not** fire when `Class.Tool.RequiresHandle` is\nenabled and no handle is present.\n",
+      "code_samples": [],
+      "parameters": [],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "BackpackItem"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

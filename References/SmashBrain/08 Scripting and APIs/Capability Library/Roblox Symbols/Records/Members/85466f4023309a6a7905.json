@@ -1,0 +1,51 @@
+{
+  "symbol_id": "classes/Object/methods/Object:GetPropertyChangedSignal",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Object.yaml",
+  "source_sha256": "836593bfb256ef43c70d393a421042c9312def115dbcad422ac652780b779536",
+  "member_sha256": "980c63049a3c6b434afb6c87c56523884e42bf1eb828ecd1ff2e23444cd44061",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Object:GetPropertyChangedSignal",
+      "summary": "Get an event that fires when a given property of the object changes.\n",
+      "description": "This method returns an event that behaves exactly like the\n`Class.Object.Changed|Changed` event, except that it only fires when the\ngiven property changes. It's generally a good idea to use this method\ninstead of a connection to `Class.Object.Changed|Changed` with a function\nthat checks the property name. Subsequent calls to this method on the same\nobject with the same property name return the same event.\n\n`Class.ValueBase` objects, such as `Class.IntValue` and\n`Class.StringValue`, use a modified `Class.Object.Changed|Changed` event\nthat fires with the contents of their `Value` property. As such, this\nmethod provides a way to detect changes in other properties of those\nobjects.\n\nNote that this event will not pass any arguments to a connected function,\nso the value of the changed property must be read directly within a\nscript.\n\n#### Limitations\n\nThe event returned by this method does **not** fire for physics-related\nchanges, such as when the `Class.BasePart.CFrame|CFrame`,\n`Class.BasePart.AssemblyLinearVelocity|AssemblyLinearVelocity`,\n`Class.BasePart.AssemblyAngularVelocity|AssemblyAngularVelocity`,\n`Class.BasePart.Position|Position`, or\n`Class.BasePart.Orientation|Orientation` properties of a `Class.BasePart`\nchange due to gravity. To detect changes in these properties, consider\nusing a physics-based event like `Class.RunService.PreSimulation`.\n\nAdditionally, the returned event may not fire on every modification of\nproperties that change very frequently, and/or it may not fire for such\nproperties at all. It's recommended that you carefully test for property\nchanges that impact game logic.\n",
+      "code_samples": [
+        "Changed-Old-to-New",
+        "Changed-and-GetPropertyChangedSignal"
+      ],
+      "parameters": [
+        {
+          "name": "property",
+          "type": "string",
+          "default": null,
+          "summary": "The property to connect to.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "RBXScriptSignal",
+          "summary": "A signal that fires whenever the property changes.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": []
+  },
+  "status": "imported-unreviewed; not executed"
+}

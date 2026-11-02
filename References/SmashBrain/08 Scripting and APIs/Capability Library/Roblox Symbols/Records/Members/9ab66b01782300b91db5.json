@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/ColorCorrectionEffect/properties/ColorCorrectionEffect.Contrast",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/ColorCorrectionEffect.yaml",
+  "source_sha256": "2f10ff99c7cde52a4d329d0f011be963a317710ff0ca2afd1d27e43ece9f77c1",
+  "member_sha256": "a3e3fb4597078c5f7e64c348d8fa02c73ee495b1457491420f28da6d5beea418",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "ColorCorrectionEffect.Contrast",
+      "summary": "Determines the change in separation between the dark and light colors.\n",
+      "description": "This property determines the separation between the dark and light colors.\nValues less than `0` have reduced contrast while values greater than `0`\nhave increased contrast.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Environment"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "PostEffect"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

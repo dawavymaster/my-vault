@@ -1,0 +1,54 @@
+{
+  "symbol_id": "classes/CollectionService/methods/CollectionService:GetTagged",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/CollectionService.yaml",
+  "source_sha256": "8525cc659c47d3365a705a7924698befbc3f52488ce84185c73b601a3c5e86a3",
+  "member_sha256": "994afd5ba29485126d26ebbc854f5dec6de01b7ff394bc08700af030307b0b84",
+  "source_ordinals": [
+    6
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "CollectionService:GetTagged",
+      "summary": "Returns an array of instances in the game with a given tag.\n",
+      "description": "This method returns an array of instances with a given tag which are\ndescendants of the `Class.DataModel`. Removing a tag using\n`Class.CollectionService:RemoveTag()` or `Class.Instance:RemoveTag()`\nensures this method does not return them.\n\nIf you want to detect all instances with a tag, both present **and**\nfuture, use this method to iterate over instances while also making a\nconnection to a signal returned by\n`Class.CollectionService:GetInstanceAddedSignal()|GetInstanceAddedSignal()`.\n\nThis method does not guarantee any ordering of the returned instances.\nAdditionally, it's possible that instances can have the given tag assigned\nto them but not be a descendant of the `Class.DataModel`, for example its\nparent is `nil`; this method will not return such instances.\n",
+      "code_samples": [
+        "Deadly-Bricks-using-CollectionService"
+      ],
+      "parameters": [
+        {
+          "name": "tag",
+          "type": "string",
+          "default": null,
+          "summary": "The tag to search for.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Instances",
+          "summary": "An array of all instances with the tag.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

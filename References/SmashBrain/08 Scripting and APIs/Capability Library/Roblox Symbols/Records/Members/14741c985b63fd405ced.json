@@ -1,0 +1,74 @@
+{
+  "symbol_id": "classes/MemoryStoreSortedMap/methods/MemoryStoreSortedMap:GetRangeAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MemoryStoreSortedMap.yaml",
+  "source_sha256": "8c112b4a32f0f1c7672d28b1bfabf7b71b3ffb083f332e887a6c1bf45df18df6",
+  "member_sha256": "f47b8d89651821e2a81a7c6d7c43eda77ee5c1826ef9815eef89c4bb10a19039",
+  "source_ordinals": [
+    1
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "MemoryStoreSortedMap:GetRangeAsync",
+      "summary": "Retrieves items within a sorted range of keys and sort keys.\n",
+      "description": "Gets items within a sorted range of keys and sort keys.\n",
+      "code_samples": [
+        "retrieving-memorystore-keys"
+      ],
+      "parameters": [
+        {
+          "name": "direction",
+          "type": "SortDirection",
+          "default": null,
+          "summary": "Sort direction, ascending or descending.\n"
+        },
+        {
+          "name": "count",
+          "type": "int",
+          "default": null,
+          "summary": "The number of items to retrieve; the maximum allowed value for this\nparameter is 200.\n"
+        },
+        {
+          "name": "exclusiveLowerBound",
+          "type": "Variant",
+          "default": null,
+          "summary": "**(Optional)** Lower bound, exclusive, for the returned keys. This is\nprovided as a table where one or both of key and sort key can be\nspecified: { key: string, sortKey: Variant } .\n"
+        },
+        {
+          "name": "exclusiveUpperBound",
+          "type": "Variant",
+          "default": null,
+          "summary": "**(Optional)** Upper bound, exclusive, for the returned keys. This is\nprovided as a table where one or both of key and sort key can be\nspecified: { key: string, sortKey: Variant } .\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "Item keys, values and sort keys in the requested range.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "DataStore"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

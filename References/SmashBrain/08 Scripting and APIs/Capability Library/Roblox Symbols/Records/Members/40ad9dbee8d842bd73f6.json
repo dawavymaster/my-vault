@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/IntValue/events/IntValue.Changed",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/IntValue.yaml",
+  "source_sha256": "abd87cf8dfa20c08d736f6cd84664007b412d1f90c4fb500b7893b64fc87f469",
+  "member_sha256": "845fea12ea70deec0020f553e1b3b731db38b3073e5e9ad054628434f4366906",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "IntValue.Changed",
+      "summary": "Fires whenever the `Class.IntValue.Value` is changed.\n",
+      "description": "Fires whenever the `Class.IntValue.Value` changes. It runs with the new\nvalue being stored in the argument object, instead of a string\nrepresenting the property being changed.\n\nListening for the `Changed` signal can be useful in games that use\n`IntValues` to track values like leaderboard statistics or item prices.\n",
+      "code_samples": [
+        "IntValue-Changed1"
+      ],
+      "parameters": [
+        {
+          "name": "value",
+          "type": "int64",
+          "default": null,
+          "summary": "The new value after the change.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "ValueBase"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

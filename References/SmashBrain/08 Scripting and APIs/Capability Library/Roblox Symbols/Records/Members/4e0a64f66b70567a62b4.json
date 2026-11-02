@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/CompressorSoundEffect/properties/CompressorSoundEffect.Attack",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/CompressorSoundEffect.yaml",
+  "source_sha256": "f04ad992fc77e47a593b6f086371445cfecaa6d7739b917ac33160bdd3573206",
+  "member_sha256": "7ab81aa2d5692d7a03075626dcc489290f5bbbcddc0cecd3c6f45f32271d142b",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "CompressorSoundEffect.Attack",
+      "summary": "The time the effect takes to become active after its\n`Class.CompressorSoundEffect.Threshold|Threshold` has been reached.\n",
+      "description": "The time the effect takes to become active after its\n`Class.CompressorSoundEffect.Threshold|Threshold` has been reached. Range\nis `0.1` to `1` (default `0.1`), measured in seconds.\n",
+      "code_samples": [],
+      "type": "float",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "State",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "LegacySound"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "SoundEffect"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

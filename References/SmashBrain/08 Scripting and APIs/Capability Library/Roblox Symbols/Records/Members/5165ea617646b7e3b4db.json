@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Humanoid/events/Humanoid.StatusRemoved",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "04ee1259a24cf225800bc381d4011ef666a5c1ed29476e904013ee91af104795",
+  "source_ordinals": [
+    19
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Humanoid.StatusRemoved",
+      "summary": "Fired when a status is removed from the Humanoid.\n",
+      "description": "The StatusRemoved event fires when a status is removed from the Humanoid.\n",
+      "code_samples": [
+        "Humanoid-StatusRemoved1"
+      ],
+      "parameters": [
+        {
+          "name": "status",
+          "type": "Status",
+          "default": null,
+          "summary": "The name of the status that was removed.\n"
+        }
+      ],
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "This item is deprecated, as it was a part of the unfinished RbxStatus\nlibrary which would have allowed you to add conditions to a Humanoid. Do\nnot use it for new work.\n",
+      "security": "None",
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

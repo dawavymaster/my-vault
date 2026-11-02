@@ -1,0 +1,68 @@
+{
+  "symbol_id": "classes/Players/methods/Players:GetUserThumbnailAsync",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Players.yaml",
+  "source_sha256": "c7a3719b9687885cd322b592f941378d666b7dac7e6ffa475567b60820526362",
+  "member_sha256": "62928f476a98f5a27f01da1a12b3a3529ba3c02eefdbbc62a115e87bc64df1e6",
+  "source_ordinals": [
+    21
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Players:GetUserThumbnailAsync",
+      "summary": "Returns the content URL of a player thumbnail given the size and type, as\nwell as a boolean describing if the image is ready to use.\n",
+      "description": "This function returns the content URL of an image of a player's avatar\ngiven their `Class.Player.UserId|UserId`, the desired image size as a\n`Enum.ThumbnailSize` enum, and the desired type as a `Enum.ThumbnailType`\nenum. It also returns a boolean describing if the image is ready to use.\n\nMost often, this method is used with `Class.ImageLabel.Image` or\n`Class.Decal.Texture` to display user avatar pictures in an experience.\n",
+      "code_samples": [
+        "display-player-thumbnail"
+      ],
+      "parameters": [
+        {
+          "name": "userId",
+          "type": "User",
+          "default": null,
+          "summary": "The `Class.Player.UserId` of the player being specified.\n"
+        },
+        {
+          "name": "thumbnailType",
+          "type": "ThumbnailType",
+          "default": null,
+          "summary": "A `Enum.ThumbnailType` describing the type of thumbnail.\n"
+        },
+        {
+          "name": "thumbnailSize",
+          "type": "ThumbnailSize",
+          "default": null,
+          "summary": "A `Enum.ThumbnailSize` specifying the size of the thumbnail.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Tuple",
+          "summary": "A tuple containing the content URL of a user thumbnail based on the\nspecified parameters, and a bool describing if the image is ready to\nbe used or not.\n"
+        }
+      ],
+      "tags": [
+        "Yields"
+      ],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

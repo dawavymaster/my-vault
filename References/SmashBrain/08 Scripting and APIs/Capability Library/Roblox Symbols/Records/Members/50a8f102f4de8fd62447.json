@@ -1,0 +1,35 @@
+{
+  "symbol_id": "datatypes/DateTime/constructors/DateTime.fromIsoDate",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/datatypes/DateTime.yaml",
+  "source_sha256": "10c5543141c52c17a0b46ad001f0c9e8c73ae84281fa3e59938debde8a5e056c",
+  "member_sha256": "87d63181bbacbab203664e853b47cf8723a490de6956a21fe31051cd82dbe120",
+  "source_ordinals": [
+    5
+  ],
+  "member_kind": "constructors",
+  "source_members": [
+    {
+      "name": "DateTime.fromIsoDate",
+      "summary": "Returns a `Datatype.DateTime` from an ISO 8601 date-time string (in UTC).\n",
+      "description": "Returns a `Datatype.DateTime` from an ISO 8601 date-time string in UTC\ntime, such as those returned by\n`Datatype.DateTime:ToIsoDate()|ToIsoDate()`. If the string parsing fails,\nthe function returns `nil`.\n\nAn example ISO 8601 date-time string would be `2020-01-02T10:30:45Z`,\nwhich represents January 2nd 2020 at 10:30 AM, 45 seconds.\n",
+      "parameters": [
+        {
+          "name": "isoDate",
+          "type": "string",
+          "default": null,
+          "summary": "An ISO 8601 date-time string in UTC, such as `\"2020-01-02T10:30:45Z\"`.\n"
+        }
+      ],
+      "code_samples": [],
+      "tags": [],
+      "deprecation_message": ""
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "datatype",
+    "tags": [],
+    "deprecation_message": ""
+  },
+  "status": "imported-unreviewed; not executed"
+}

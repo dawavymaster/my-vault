@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Dialog/properties/Dialog.Tone",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Dialog.yaml",
+  "source_sha256": "c1cd6f1cfc12613c802d3b6948a0bb4ccb57be061408efb1423ba9a69b201173",
+  "member_sha256": "7cc7c868050b3532ef7d8a77368830196bffb9666bc279a2aeb2c2e0899a25f6",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "Dialog.Tone",
+      "summary": "Sets the color of the NPC's speech bubble.\n",
+      "description": "Controls the color accent on the dialog's speech bubble. Accepts a value\nfrom the `Enum.DialogTone` enum:\n\n- **Neutral** -- blue accent bar\n- **Friendly** -- green accent bar\n- **Enemy** -- red accent bar\n\nDefault is Neutral.\n",
+      "code_samples": [],
+      "type": "DialogTone",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Data",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "UI"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

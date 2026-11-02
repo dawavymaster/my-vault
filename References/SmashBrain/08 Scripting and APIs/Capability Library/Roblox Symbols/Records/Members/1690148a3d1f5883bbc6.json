@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Team/methods/Team:GetPlayers",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Team.yaml",
+  "source_sha256": "0874085ddc40ecbfb6b6bc37811842c9630492c3ccaa0206afa49598088d677b",
+  "member_sha256": "ca3117f0991f46c8a4b95490976a806909dabb11933dc08ac64a70a26ad66f6b",
+  "source_ordinals": [
+    0
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "Team:GetPlayers",
+      "summary": "Returns a list of `Class.Player|Players` who are assigned to the\n`Class.Team`. A `Class.Player` is considered assigned if their\n`Class.Player.Team` property is equal to the `Class.Team` and\n`Class.Player.Neutral` is false.\n",
+      "description": "Returns a list of `Class.Player|Players` who are assigned to the\n`Class.Team`. A `Class.Player` is considered assigned if their\n`Class.Player.Team` property is equal to the `Class.Team` and\n`Class.Player.Neutral` is false.\n\nThis function has a number of potential uses, including counting the\nnumber of players on a `Class.Team` or giving every `Class.Player` on a\n`Class.Team` a `Class.Tool`.\n",
+      "code_samples": [
+        "Teams-GetTeams"
+      ],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "List<Player>",
+          "summary": "An array of `Class.Player|Players` in the `Class.Team`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Safe",
+      "capabilities": [
+        "Players"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

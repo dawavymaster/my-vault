@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/Humanoid/events/Humanoid.MoveToFinished",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "b129e082368cc0fb183ad77aee716030c14374c4ebf9e51bde260a2e37ee34c9",
+  "source_ordinals": [
+    11
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Humanoid.MoveToFinished",
+      "summary": "Fires when the `Class.Humanoid` finishes walking to a goal declared by\n`Class.Humanoid:MoveTo()`.\n",
+      "description": "This event fires when the `Class.Humanoid` finishes walking to a goal\ndeclared by the `Class.Humanoid.WalkToPoint` and\n`Class.Humanoid.WalkToPart` properties.\n\nThe `Class.Humanoid.WalkToPoint` and `Class.Humanoid.WalkToPart`\nproperties can be set individually, or using the `Class.Humanoid:MoveTo()`\nfunction.\n\nIf the `Class.Humanoid` reaches its goal within 8 seconds, this event will\nreturn with _reached_ as true. If the goal is not reached within 8 seconds\nthe `Class.Humanoid` will stop walking and _reached_ will be false. This\ntimeout can be reset be calling `Class.Humanoid:MoveTo()` again within the\ntimeout period.\n",
+      "code_samples": [
+        "humanoid-moveto-without-time-out"
+      ],
+      "parameters": [
+        {
+          "name": "reached",
+          "type": "boolean",
+          "default": null,
+          "summary": "A boolean indicating whether the `Class.Humanoid` reached is goal.\n_True_ if the `Class.Humanoid` is reached its goal, _false_ if the\nwalk timed out before the goal could be reached.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "AvatarBehavior"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,58 @@
+{
+  "symbol_id": "classes/MarketplaceService/methods/MarketplaceService:PromptGamePassPurchase",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/MarketplaceService.yaml",
+  "source_sha256": "c90a421df354f891085850ea4e96c8d489b34276bf221578179efe0bb074b86f",
+  "member_sha256": "3459d5def15ffbd2561873394846e0827281794e976d57a2f0659b3c60053ddc",
+  "source_ordinals": [
+    18
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "MarketplaceService:PromptGamePassPurchase",
+      "summary": "Prompts a user to purchase a pass with the given `gamePassId`.\n",
+      "description": "Prompts a user to purchase a\n[pass](../../../production/monetization/passes.md) with the given\n`gamePassId`.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "player",
+          "type": "Instance",
+          "default": null,
+          "summary": "The `Class.Player` to prompt.\n"
+        },
+        {
+          "name": "gamePassId",
+          "type": "int64",
+          "default": null,
+          "summary": "The pass ID to purchase. This is the `TargetId` returned by\n`Class.MarketplaceService:GetProductInfo()|GetProductInfo()` when\n`Enum.InfoType` is `GamePass`. It is not the pass's asset ID and not\nits `ProductId`.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "PromptExternalPurchase"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

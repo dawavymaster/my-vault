@@ -1,0 +1,6 @@
+--!strict
+--!nonstrict
+--!nocheck
+--!native
+--!nolint
+--!optimize 0|1|2

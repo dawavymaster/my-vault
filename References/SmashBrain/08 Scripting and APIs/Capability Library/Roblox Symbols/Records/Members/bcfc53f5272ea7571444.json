@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/AudioEmitter/properties/AudioEmitter.SimulationFidelity",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/AudioEmitter.yaml",
+  "source_sha256": "2acb50f8c17352436b2da58488ef4652200904c6df4dee68d3e01a2494e4db5c",
+  "member_sha256": "016580ad130e2055cdbb74a1bfe9df385e841b0cdf9916730c4e5087c0515490",
+  "source_ordinals": [
+    8
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "AudioEmitter.SimulationFidelity",
+      "summary": "Controls how detailed the audio simulation should be for this\n`Class.AudioEmitter`.\n",
+      "description": "Controls how detailed the audio simulation should be for this\n`Class.AudioEmitter`, similar to `Class.MeshPart.CollisionFidelity` or\n`Class.MeshPart.RenderFidelity`.\n\n`Class.AudioEmitter|AudioEmitters` and\n`Class.AudioListener|AudioListeners` which disagree on the necessary level\nof detail will use the less-detailed option.\n",
+      "code_samples": [],
+      "type": "AudioSimulationFidelity",
+      "tags": [
+        "Deprecated"
+      ],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Simulation",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Audio"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

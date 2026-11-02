@@ -1,0 +1,60 @@
+{
+  "symbol_id": "classes/GeometryService/methods/GeometryService:GenerateFragmentSites",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/GeometryService.yaml",
+  "source_sha256": "716defe01b4825672cb75a0c0726184292832abee706f3ced39ccd342dcc96d6",
+  "member_sha256": "d4849c2091a09c390df4bb8aee9a60e32bdacf60e3a856e119a0471a2baf4c81",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "GeometryService:GenerateFragmentSites",
+      "summary": "Provides an array of positions which can easily be passed into\n`FragmentAsync` to perform simple types of destruction.\n",
+      "description": "Provides an array of positions which can easily be passed into\n`Class.GeometryService:FragmentAsync()|FragmentAsync()` to perform common\ntypes of destruction: Fragmenting an entire `Class.BasePart` into pieces,\nor a localized area of a `Class.BasePart` into pieces.\n\nThe positions outputted are partially random, so the output should not be\nrelied on to look exactly the same as the first time it is run with the\nsame parameters.\n\nFor more information and detailed examples, see\nhttps://create.roblox.com/docs/parts/solid-modeling#in-experience-solid-modeling.\nLuau code to mimic this API has also been provided on that page, which can\nbe freely modified if a slightly different effect is desired.\n",
+      "code_samples": [
+        "GeometryService-GenerateFragmentSites"
+      ],
+      "parameters": [
+        {
+          "name": "part",
+          "type": "BasePart",
+          "default": null,
+          "summary": "The `Class.Part`, `Class.PartOperation`, or `Class.MeshPart` which you\nare planning to pass into\n`Class.GeometryService:FragmentAsync()|FragmentAsync()`. This is\nnecessary to make the fragment site generation and the subsequent\n`Class.GeometryService:FragmentAsync()|FragmentAsync()` call\nefficient.\n"
+        },
+        {
+          "name": "options",
+          "type": "Dictionary",
+          "default": "nil",
+          "summary": "Options table containing all the controls for the method:\n\n- `SiteSpacing` — The approximate distance between sites, which\n  directly corresponds to the diameter of the resulting fragments. If\n  not specified, a reasonable value will be chosen.\n- `Origin` — If provided, this will be the center of the area to be\n  fragmented. If not provided, the entire object will be fragmented.\n- `Radius` — If provided, this will be the center of the area to be\n  fragmented. Either `Origin` and `Radius` should both be provided, or\n  neither.\n"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Array",
+          "summary": "An array of `Vector3` which is typically passed into\n`Class.GeometryService:FragmentAsync()|FragmentAsync()`. The output\ndepends on the options provided. If `Origin` and `Radius` are\nprovided, then the output array will contain several `Vector3`\nelements which will all be located within the radius, but the first\nelement of the array will be an inner array containing many `Vector3`\nsites which are outside the radius. If `Origin` and `Radius` are not\nprovided, the output will simply be an array of `Vector3` positions\nwithin the extents of the input `part`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "CSG"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

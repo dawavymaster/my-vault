@@ -1,0 +1,46 @@
+{
+  "symbol_id": "classes/RunService/methods/RunService:Stop",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/RunService.yaml",
+  "source_sha256": "b522390159a1a4f16b748fd5db7c7d0d14973256d08ab3e26a4134f3d6d54adb",
+  "member_sha256": "3fd36975d90aeb01531fba268d6303277af4d4b3e03001c0dfc829dbff1f1e7d",
+  "source_ordinals": [
+    15
+  ],
+  "member_kind": "methods",
+  "source_members": [
+    {
+      "name": "RunService:Stop",
+      "summary": "Stops the experience's simulation if it is running.\n",
+      "description": "This method stops the experience's simulation if it is running. When the\nsimulation is stopped, `Class.RunService:IsRunning()|IsRunning()` will\nreturn `false` and `Class.RunService:IsEdit()|IsEdit()` will return\n`true`.\n\nIn contrast to the **Stop** button in Studio, calling this method will not\nrestore the experience to the state it was in prior to the simulation\nbeing run. This means any changes made to the experience by the physics\nsimulation and scripts will persist after the simulation has ended.\n",
+      "code_samples": [],
+      "parameters": [],
+      "returns": [
+        {
+          "type": "()",
+          "summary": ""
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "PluginSecurity",
+      "thread_safety": "Unsafe",
+      "capabilities": [
+        "Basic"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "Service",
+      "NotReplicated"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

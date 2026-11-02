@@ -1,0 +1,42 @@
+{
+  "symbol_id": "classes/Humanoid/events/Humanoid.FreeFalling",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+  "source_sha256": "4ec90505ba6101df9852aeb8962a735952cb4eb5bb58e65010858bca1f0a9ac8",
+  "member_sha256": "184e1dd27f3832226a3a7351863af871291b5094a198126b4ca0bf017f2a3d7e",
+  "source_ordinals": [
+    7
+  ],
+  "member_kind": "events",
+  "source_members": [
+    {
+      "name": "Humanoid.FreeFalling",
+      "summary": "Fires when the `Class.Humanoid` enters or leaves the `Freefall`\n`Enum.HumanoidStateType`.\n",
+      "description": "This event fires when the `Class.Humanoid` enters or leaves the `Freefall`\n`Enum.HumanoidStateType`.\n\nThe _active_ parameter represents whether the `Class.Humanoid` is entering\nor leaving the `Freefall` state.\n\nAlthough the `Freefall` state generally ends when the `Class.Humanoid`\nreaches the ground, this event may fire with _active_ equal to _false_ if\nthe state is changed while the `Class.Humanoid` is falling. For this\nreason, you should use `Class.Humanoid.StateChanged` and listen for the\n`Landed` state to work out when a `Class.Humanoid` has landed.\n",
+      "code_samples": [],
+      "parameters": [
+        {
+          "name": "active",
+          "type": "boolean",
+          "default": null,
+          "summary": "Whether the `Class.Humanoid` is entering or leaving the `Freefall`\n`Enum.HumanoidStateType`.\n"
+        }
+      ],
+      "tags": [],
+      "deprecation_message": "",
+      "security": "None",
+      "capabilities": [
+        "AvatarBehavior"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

@@ -1,0 +1,44 @@
+{
+  "symbol_id": "classes/InputBinding/properties/InputBinding.DisplayImage",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/InputBinding.yaml",
+  "source_sha256": "d236f5bc710ba4009ca15c4f2bc23ceb01da59ec491deb0b0df064fa9461fdee",
+  "member_sha256": "0a95c56d7b92120576581d5f9c9cd563c4ce567bf088b2e6f01d2f684ae8f1cc",
+  "source_ordinals": [
+    2
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "InputBinding.DisplayImage",
+      "summary": "Custom image asset to display for this binding.\n",
+      "description": "A custom `Datatype.Content` image asset that represents this binding\nvisually (for example a gamepad button image or a stylized key graphic).\n\nWhen empty (the default), no custom image is provided. Developers can use\n`Class.UserInputService:GetImageForKeyCode()` to obtain a\nplatform-appropriate image. Use this together with\n`Class.InputAction.PreferredBinding` to build keybinding UI that\nautomatically reflects the player's active input device without manually\nresolving which binding image to display.\n",
+      "code_samples": [],
+      "type": "Content",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Display",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": [
+        "Input"
+      ]
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [],
+    "deprecation_message": "",
+    "inherits": [
+      "Instance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}

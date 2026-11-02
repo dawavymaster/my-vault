@@ -1,0 +1,45 @@
+{
+  "symbol_id": "classes/BasePart/properties/BasePart.CastShadow",
+  "commit": "70a0110fee0c0900103e545fcaee69a8bd2a942f",
+  "source_path": "content/en-us/reference/engine/classes/BasePart.yaml",
+  "source_sha256": "f5d0f480c5d10d86fd1a197ce1594cc54e5f6308679975e1a28235704c4f4e1e",
+  "member_sha256": "45d960f065d51139a39029a4d08ca15eea0f156dab8c5401f5540497bd25b24e",
+  "source_ordinals": [
+    20
+  ],
+  "member_kind": "properties",
+  "source_members": [
+    {
+      "name": "BasePart.CastShadow",
+      "summary": "Determines whether or not a part casts a shadow.\n",
+      "description": "Determines whether or not a part casts a shadow. Disabling this property\nfor a given part can cause visual artifacts on the shadows cast upon that\npart.\n\nThis property is not designed for performance enhancement, but in complex\nscenes, strategically disabling it on certain parts can improve\nperformance. Due to the possibility of visual artifacts, we recommend\nleaving it enabled on all parts in most situations.\n",
+      "code_samples": [],
+      "type": "boolean",
+      "tags": [],
+      "deprecation_message": "",
+      "security": {
+        "read": "None",
+        "write": "None"
+      },
+      "thread_safety": "ReadSafe",
+      "category": "Appearance",
+      "serialization": {
+        "can_load": true,
+        "can_save": true
+      },
+      "capabilities": []
+    }
+  ],
+  "source_owner_metadata": {
+    "type": "class",
+    "tags": [
+      "NotCreatable",
+      "NotBrowsable"
+    ],
+    "deprecation_message": "",
+    "inherits": [
+      "PVInstance"
+    ]
+  },
+  "status": "imported-unreviewed; not executed"
+}
