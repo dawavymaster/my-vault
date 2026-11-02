@@ -118,6 +118,8 @@ When asked to **mimic or reproduce** an external mechanic, library, video or UI 
 - **Always read [[System/Master-Index]] first** to find exact file paths, **before any Grep, Glob or `rg`**. This comes before the Grep-first rule in §8 and the References search in §11.
 - If the index names the file, Read it (or the needed section) directly. Grep only when the index has no match, or when searching *inside* known files for content, tags or headings.
 - Read the index once per session and reuse it; don't re-read it unless it has changed.
+- **Topic lookups** (no known path, e.g. "MemoryStore limits", "session locking"): run `node System/tools/vault.js "<query>" ["<query2>" … up to 6]` instead of index + Grep + Read. It ranks every note and prints the top 3 TL;DRs in one call. Batch related questions into one call. Need an exact number or rule → `--section "Note#Heading"`; never Read the whole note. Narrow with `--dir References/LihFolk`.
+- **Skip lookups** for plain Luau logic and long-stable APIs. Look up only limits, defaults, prices, policy, recent engine changes and this project's own rules.
 - **Keep it current:** whenever a file is created, moved, renamed or deleted, update its row (path + 3-word purpose) in the same task.
 
 ## 14. Strict Code Output

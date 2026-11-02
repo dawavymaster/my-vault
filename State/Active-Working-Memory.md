@@ -28,8 +28,8 @@ A short snapshot of **what the agent is doing right now**: current task, files i
 | **Active task** | — (idle) |
 | **Backlog item** | Last closed: `T-039` |
 | **Files in play** | — |
-| **Last command** | Linked 68 vault notes to LihFolk guides (`## LihFolk References` sections) |
-| **Last result** | pass: all 166 new links resolve; no new broken links |
+| **Last command** | Added `System/tools/vault.js` (BM25 one-call search, ≤6 batched queries, `--section`); wired into CLAUDE.md §13 |
+| **Last result** | pass: 1,433 notes, ~1.3 s, ~460 tok/query; correct top hits on 5 test queries |
 | **Next step** | Open Studio + Rojo serve + EnableLoadModule → run Jest suite; then ADR-002 for T-021 |
 
 ### Decisions This Task

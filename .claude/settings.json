@@ -12,5 +12,20 @@
       "mcp__Roblox_Studio__get_console_output",
       "mcp__Roblox_Studio__list_roblox_studios"
     ]
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"$CLAUDE_PROJECT_DIR/.claude/hooks/selene-lint.sh\"",
+            "timeout": 30,
+            "statusMessage": "Selene lint"
+          }
+        ]
+      }
+    ]
   }
 }

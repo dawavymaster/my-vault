@@ -37,6 +37,7 @@ Read this first to find exact paths ([[CLAUDE#13. Index-First Lookup]]). Update 
 | `System/Firewall-Security.md` | Rate limits, network filtering |
 | `System/tools/checklinks.js` | Wikilink checker script |
 | `System/tools/link-graphify.js` | Graphify post-export prune/backlinks |
+| `System/tools/vault.js` | One-call ranked note search |
 | `System/External-Documentation.md` | Orphaned external docs hub — [[External-Documentation]] |
 | `System/Engineering-Rules.md` | ADR, testing, security rules |
 | **State** | |
