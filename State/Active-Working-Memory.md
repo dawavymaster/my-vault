@@ -24,20 +24,20 @@ A short snapshot of **what the agent is doing right now**: current task, files i
 
 | Field | Value |
 |---|---|
-| **Updated** | 2026-11-02 |
+| **Updated** | 2026-11-03 |
 | **Active task** | — (idle) |
-| **Backlog item** | Last closed: `T-039` |
-| **Files in play** | `References/Discord/{VFX,3D-Models,UI-Design,Animations}/*` (uncommitted) |
-| **Last command** | Imported 4 Discord forums (223 posts): 9 notes + attachments; leaked VFX Forge / Moon Animator skipped |
-| **Last result** | pass: all .rbxl/.rbxm/.blend/zip scanned; no backdoors (only benign demo scripts) |
-| **Next step** | User to review/commit; then Studio + Rojo + Jest suite, ADR-002 for T-021 |
+| **Backlog item** | Last closed: `T-044` |
+| **Files in play** | — |
+| **Last command** | Token diet: CLAUDE.md slimmed, rules → `System/Workflow-Rules.md`, backlog Done archived |
+| **Last result** | pass: checklinks shows no new broken links (208 pre-existing) |
+| **Next step** | Run Jest suite in Studio (rojo serve); then ADR-002 for `T-021` |
 
 ### Decisions This Task
 - `type` values: config · system · state · mechanic · design · reference · template
 - Material base values/tiers not in GDD; `EconomyManager.registerMaterial` instead of hardcoding
 
 ### Open Questions for the User
-- Should the Done backlog items or resolved error entries move to `/Archive`? Nothing is marked deprecated/finished yet
+- Should resolved Error-Resolution-Log entries also move to `/Archive`? (Done backlog items moved in T-044)
 
 ---
 

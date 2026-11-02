@@ -9,7 +9,7 @@ status: active
 ---
 
 # Master Index
-Read this first to find exact paths ([[CLAUDE#13. Index-First Lookup]]). Update it in the same task whenever a file is added, moved or deleted. `/Archive` and other tools' folders are not listed.
+Read this first to find exact paths ([[Workflow-Rules#13. Index-First Lookup]]). Update it in the same task whenever a file is added, moved or deleted. `/Archive` and other tools' folders are not listed.
 
 | Path | Purpose |
 |---|---|
@@ -40,6 +40,7 @@ Read this first to find exact paths ([[CLAUDE#13. Index-First Lookup]]). Update 
 | `System/tools/vault.js` | One-call ranked note search |
 | `System/External-Documentation.md` | Orphaned external docs hub — [[External-Documentation]] |
 | `System/Engineering-Rules.md` | ADR, testing, security rules |
+| `System/Workflow-Rules.md` | Pre-flight, lookup, output rules |
 | **State** | |
 | `State/Active-Working-Memory.md` | Current task snapshot |
 | `State/Task-Backlog.md` | Agent task queue |

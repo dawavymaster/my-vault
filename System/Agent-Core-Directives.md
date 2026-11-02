@@ -32,10 +32,10 @@ Know the layout before searching. Update this table whenever a top-level folder 
 | `/` (root) | Standalone reference notes, [[CLAUDE]] | e.g. [[SQL vs NoSQL - Architectural Differences]] |
 | `/Templates` | Note templates used by the Obsidian Templates plugin; Luau boilerplates | [[Project Template]]. **Do not fill in** the `{{title}}`/`{{date}}` placeholders. `Luau-Service-Boilerplate.luau` / `Luau-Controller-Boilerplate.luau`: copy these as the base for every new script, never edit them in place |
 | `/GDD` | Game design documents | [[GDD/Core-Loop]] is the hub; its atomic section notes live in `GDD/Core-Loop/` |
-| `/References` | External mechanics, libraries and UI layouts to mimic | `Media/`, `Libraries/`, `UI/`; templates [[Video-Breakdown-Template]], [[UI-Hierarchy-Template]]. Grep first, per [[CLAUDE#11. References Lookup]] |
+| `/References` | External mechanics, libraries and UI layouts to mimic | `Media/`, `Libraries/`, `UI/`; templates [[Video-Breakdown-Template]], [[UI-Hierarchy-Template]]. Grep first, per [[Workflow-Rules#11. References Lookup]] |
 | `/Assets` | Asset standards | [[Naming-Conventions]], [[Instance-Hierarchy]]; follow both for every model, mesh, texture and sound |
 | `/Lore` | Setting and narrative (`type: lore`) | [[World-Bible]], [[Faction-Politics]], [[NPC-Profiles]]; design notes win on conflict |
-| `/QA` | Bugs and playtests | [[Bug-Tracker]] (log critical fixes, [[CLAUDE#12. QA Logging]]), [[Playtest-Checklist]] |
+| `/QA` | Bugs and playtests | [[Bug-Tracker]] (log critical fixes, [[Workflow-Rules#12. QA Logging]]), [[Playtest-Checklist]] |
 | `/Macros` | Reusable prompts | [[Prompt-Library]] |
 | `/Diagrams` | Diagram standards | [[Mermaid-Guidelines]]: Mermaid first for complex systems, before Luau |
 | `/Workflows` | Required agent procedures | [[Memory-Compaction]] (Active-Working-Memory > 50 lines → [[Long-Term-Memory]]), [[Validation-Loop]] (check every `src/` change) |
@@ -71,7 +71,7 @@ How to explore folders you haven't seen yet is in [[Context-Management-Rules#3. 
 ## 6. Note Conventions
 | Element | Rule |
 |---|---|
-| Frontmatter | `title`, `created` (YYYY-MM-DD), `type`, `tags`, `status` (`draft` / `active` / `reference` / `deprecated` / `finished`); see [[CLAUDE#8. Frontmatter & Tag-First Discovery]] |
+| Frontmatter | `title`, `created` (YYYY-MM-DD), `type`, `tags`, `status` (`draft` / `active` / `reference` / `deprecated` / `finished`); see [[Workflow-Rules#8. Frontmatter & Tag-First Discovery]] |
 | `implemented_by` | GDD notes only: list of `src/` paths that implement the mechanic. Keep it two-way with the module's `Sources:` header: when a module adds or drops a GDD source, update that note in the same task. Absent = not built yet |
 | Note size | Keep notes under ~100 lines; split longer ones into atomic notes by heading, with a hub note linking to them |
 | Filenames | Title Case or Kebab-Case; match the folder's existing style |

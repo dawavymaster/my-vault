@@ -44,7 +44,7 @@ Ready-to-use Grep patterns for this vault (`glob: "**/*.md"`):
 | Heading outline of a file | `^#{1,3} ` (in that one file) |
 | Notes with a tag | `^\s*- tagname$` or `#tagname` |
 | Notes by status | `^status: draft` |
-| Notes by type | `^type: (design\|system\|state\|reference\|template\|config)` ([[CLAUDE#8. Frontmatter & Tag-First Discovery]]) |
+| Notes by type | `^type: (design\|system\|state\|reference\|template\|config)` ([[Workflow-Rules#8. Frontmatter & Tag-First Discovery]]) |
 | Unresolved template placeholders | `\{\{(title\|date)\}\}` (expected only in `/Templates`) |
 | Luau files missing strict mode | Files under `src/` whose first line isn't `--!strict` ([[CLAUDE]]) |
 

@@ -37,10 +37,10 @@ flowchart LR
   E -->|yes| B
   E -->|no| F[Log E-### in Error-Resolution-Log<br/>Task → Blocked · stop]
 ```
-1. A failure is fixed **autonomously**: read the first error, find the cause and patch only that ([[CLAUDE#14. Strict Code Output]]). Re-run every check.
+1. A failure is fixed **autonomously**: read the first error, find the cause and patch only that ([[Workflow-Rules#14. Strict Code Output]]). Re-run every check.
 2. Up to **3 attempts** per task. Then stop, log it in [[Error-Resolution-Log]], move the task to **Blocked** in [[Task-Backlog]] and give one line to the user.
 3. Never silence a check to make it pass: no `--!nocheck`, no `:: any` casts added only to quiet errors, no deleted code.
-4. If the error is a critical runtime bug rather than a compile error, also follow [[CLAUDE#12. QA Logging]].
+4. If the error is a critical runtime bug rather than a compile error, also follow [[Workflow-Rules#12. QA Logging]].
 
 ## 3. Missing Tooling
 If a command is missing (`command not found`):
@@ -62,7 +62,7 @@ If a command is missing (`command not found`):
 
 ## Related
 - [[Memory-Compaction]] · [[Bug-Tracker]] · [[Prompt-Library]]
-- [[CLAUDE#10. Engineering Pre-Flight Check]]
+- [[Workflow-Rules#10. Engineering Pre-Flight Check]]
 
 ## LihFolk References
 - [[Automated Luau Checks - LihFolk Hook and Audit]]

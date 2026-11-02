@@ -34,7 +34,7 @@ tags:
 - **Timings / numbers seen:** (durations, cooldowns, ranges; mark guesses with `~`)
 
 ## Expected Luau Logic
-<!-- Follow [[CLAUDE#10. Engineering Pre-Flight Check]] before turning this into code. -->
+<!-- Follow [[Workflow-Rules#10. Engineering Pre-Flight Check]] before turning this into code. -->
 | Piece | Kind | Location | Responsibility |
 |---|---|---|---|
 | | Service | `src/server/Services/` | Authority, validation, state |

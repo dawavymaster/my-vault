@@ -14,7 +14,7 @@ status: active
 Game-code bugs (Luau, Studio, assets) and how they were fixed, kept so they don't come back. Agent tooling failures go in [[Error-Resolution-Log]] instead.
 
 > [!important] Rule
-> Every **critical** Luau bug fix is logged here with its root cause and solution ([[CLAUDE#12. QA Logging]]).
+> Every **critical** Luau bug fix is logged here with its root cause and solution ([[Workflow-Rules#12. QA Logging]]).
 
 ## Severity
 | Level | Meaning | Must log? |

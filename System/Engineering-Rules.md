@@ -25,7 +25,7 @@ Detailed rules moved out of [[CLAUDE]] to shrink per-turn context. Section numbe
 ## 19. Testing Requirement
 - **Every new feature must include corresponding test files.** Each new or changed module in `src/` gets a `tests/<same path>/<Module>.spec.luau`, following [[Testing/TDD-Standards]] (framework, coverage minimums, mocking).
 - A feature is not done, and is not committed, until its tests exist and pass in [[Workflows/Validation-Loop]].
-- Every critical bug fix ([[CLAUDE#12. QA Logging]]) adds a regression test.
+- Every critical bug fix ([[Workflow-Rules#12. QA Logging]]) adds a regression test.
 
 ## 20. Error Handling
 - All Luau follows [[System/Error-Handling-Protocols]]: `pcall`/`xpcall` around yielding and external calls, `Result` returns with codes from `ErrorCodes.luau`, and JSON logs through the shared `Logger`. No swallowed errors and no bare `print`/`warn`.
