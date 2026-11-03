@@ -49,6 +49,7 @@ export type Profile = {
 	research: number, -- Research Data (Splitter Path B); added in DATA_VERSION 2
 	upgrades: Config.Levels,
 	unlockedResearch: Config.Unlocked, -- set of owned tech-tree nodes; added in DATA_VERSION 3
+	rebirths: number, -- completed rebirths; added in DATA_VERSION 4
 }
 
 type Stored = { lock: { jobId: string, time: number }?, data: { [string]: any } }
@@ -133,6 +134,7 @@ function DataService.sanitize(raw: unknown): Profile
 		research = nonNegativeNumber(data.research, 0),
 		upgrades = levels,
 		unlockedResearch = unlocked,
+		rebirths = math.clamp(math.floor(nonNegativeNumber(data.rebirths, 0)), 0, Config.MAX_REBIRTHS),
 	}
 end
 

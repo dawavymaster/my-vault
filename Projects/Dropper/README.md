@@ -25,7 +25,7 @@ ReplicatedStorage
   DropperConfig (ModuleScript)    upgrade catalog + all balance math (shared)
   DropperRemotes (ModuleScript)   remote registry
   Maid, Logger, ErrorCodes        vault shared modules (src/shared)
-  DropperNet (Folder, runtime)    BuyUpgrade, PurchaseResearchNode, GetResearchTree (RemoteFunctions)
+  DropperNet (Folder, runtime)    BuyUpgrade, PurchaseResearchNode, GetResearchTree, Rebirth (RemoteFunctions)
                                   BallsSpawned, OreRouted, Overclock (RemoteEvents)
 ServerScriptService
   Runtime (Script)                loads Services: Init() all, then Start()
@@ -38,6 +38,7 @@ ServerScriptService
     HeatService                   Overclock intent, per-plot Heat, fixed 10 Hz tick, overheat halt
     SplitterService               tier routing to Path A / B, delayed rewards, OreRouted batches
     ResearchService               Research Tech Tree: prerequisites, RD purchase, effects, HasResearch / CanRebirth
+    RebirthService                Rebirth: Supernova gate + Currency cost, reset run, permanent ore value bonus
 StarterPlayer.StarterPlayerScripts
   Runtime (LocalScript)           loads Controllers
   Controllers (Folder)
@@ -45,6 +46,7 @@ StarterPlayer.StarterPlayerScripts
     ShopController                currency counter, shop panel, buy requests
     FactoryController             Research Data counter, Heat bar, hold-to-Overclock button (V / R2)
     ResearchController            Research Terminal panel: node cards + connector lines (R / gamepad X)
+    RebirthController             REBIRTH button (after Supernova Protocol) + confirm dialog
 StarterGui                        empty: UI is built by ShopController
   (runtime) DropperUI > Currency, ShopButton, Shop > List > Row_<Id>, Toast
 Workspace
@@ -115,6 +117,7 @@ type Stored = { lock: { jobId: string, time: number }?, data: Profile }
 type Profile = { version: number, currency: number, totalEarned: number, research: number, upgrades: { [UpgradeId]: number } }
 ```
 - `DATA_VERSION` 2 added `research`; v1 saves load with `research = 0` (`DataService.sanitize`).
+- `DATA_VERSION` 4 added `rebirths` (integer, clamped 0..`MAX_REBIRTHS`).
 - `DATA_VERSION` 3 added `unlockedResearch: { [nodeId]: true }`. Sanitize keeps only known nodes stored as `true` and drops any node whose prerequisite is missing.
 
 ## 7. Test Checklist
@@ -175,13 +178,31 @@ flowchart TD
 - **Effects are idempotent:** `Config.researchStats(unlocked)` returns base + owned bonuses as absolute values. These go to `HeatService:SetResearch(maxHeat, decay)` and `ForgeService:SetMaxTier`. Both store the values even before the plot exists, so the order of profile-loaded callbacks doesn't matter.
 - **Without Alloy Blueprints** the forge stops merging at tier 4 (`BASE_FORGE_MAX_TIER`).
 - **For other services:** `ResearchService:HasResearch(player, id)`, `:CanRebirth(player)`, `:GetUnlockedNodes(player)`, `:CanPurchase(player, id)`. The `CanRebirth` and `HeatMax` attributes are display only.
-- **Rebirth itself is not built yet.** A future RebirthService should check `CanRebirth`.
+- Rebirth is implemented in §10.
 - **Playtest (2026-11-04):** spec 21/21.
   - Bad ids (number, table, unknown, 100 chars) are rejected (`NET_101`).
   - Purchase rules: a locked node returns "Requires Thermal Vents"; with too little RD, "Not enough Research Data"; a second request in the same frame, "Slow down"; buying again, "Already researched".
   - Effects: HeatMax goes to 150 and decay to 10/s. 16 tier-1 ores make two tier-4 ores before Alloy Blueprints and one tier-5 ore after. CanRebirth becomes true. RD spent was 4,050, as expected.
   - `_apply` called twice gives the same values. Sanitize prunes orphan and unknown nodes.
   - The client panel shows Owned / Need / Locked cards with 3 connector lines.
+
+## 10. Rebirth
+- **Requirement:** the Supernova Protocol node, plus `rebirthCost(rebirths) = floor(250K × 3^rebirths)` Currency on hand (250K, 750K, 2.25M, ...).
+- **Resets:** Currency to 0 and every Currency-paid upgrade to level 0, including the Combiner Forge.
+- **Keeps:** Research Data, Research-paid upgrades, the tech tree and `totalEarned`.
+- **Reward:** `rebirths += 1`. Every new ore is worth ×`(1 + 0.5 × rebirths)` (`Stats.rebirthMult`, applied in `_drop`). Ores already on the belt keep their spawn value.
+- **Server flow:**
+  1. The `Rebirth` remote takes no arguments; anything the client sends is ignored.
+  2. A 1 s per-player cooldown applies.
+  3. `RebirthService:Rebirth` runs the check and reset in one non-yielding block.
+  4. It then calls `DropperService:RefreshStats` and `DataService:SaveSoon`.
+- **Display:** the `Rebirths` leaderstat and player attribute.
+- **Client:** the REBIRTH button appears when the `CanRebirth` attribute is true. The confirm dialog shows cost vs. Currency on hand, the bonus now → next, and what resets or stays. Rebirth always takes two clicks.
+- **Playtest (2026-11-04):** spec 22/22.
+  - Refusals: without the node, "Requires Supernova Protocol research"; when poor, "Need 250K Currency"; a second call in the same frame, "Need 750K Currency" (no double rebirth); a second remote call, "Slow down". A remote call with junk args is handled normally.
+  - After a rebirth: Currency 0; BallValue and Forge at 0; OreGrade 2, RD 777 and the tree kept; Rebirths leaderstat 1.
+  - New ores are worth 1.5 at tier 1 and 3.75 at tier 2.
+  - The test save was restored from a snapshot afterwards.
 
 ## Related
 - [[Tycoon Plots and Droppers End to End]] · [[Pricing Curves and Upgrade Costs]] · [[Object Pooling]] · [[Tycoon Plot Layout and Plot Assignment]]

@@ -60,6 +60,7 @@ type PlayerState = {
 	stats: Config.Stats,
 	currencyValue: NumberValue, -- leaderstats.Currency
 	researchValue: NumberValue, -- leaderstats["Research Data"]
+	rebirthsValue: IntValue, -- leaderstats.Rebirths
 	plot: PlotService.PlotInfo?, -- nil = visitor (no free plot)
 	nextDropAt: number,
 	lastEntryAt: number, -- when the last ball landed on the belt (enforces spacing)
@@ -169,14 +170,19 @@ function DropperService._setupPlayer(self: DropperService, player: Player, profi
 	researchValue.Name = "Research Data"
 	researchValue.Value = profile.research
 	researchValue.Parent = leaderstats
+	local rebirthsValue = Instance.new("IntValue")
+	rebirthsValue.Name = "Rebirths"
+	rebirthsValue.Value = profile.rebirths
+	rebirthsValue.Parent = leaderstats
 	leaderstats.Parent = player -- destroyed with the player; nothing to clean
 
 	local now = Workspace:GetServerTimeNow()
 	local state: PlayerState = {
 		profile = profile,
-		stats = Config.computeStats(profile.upgrades),
+		stats = Config.computeStats(profile.upgrades, profile.rebirths),
 		currencyValue = currencyValue,
 		researchValue = researchValue,
+		rebirthsValue = rebirthsValue,
 		plot = PlotService:Assign(player),
 		nextDropAt = now + 1,
 		lastEntryAt = 0,
@@ -199,6 +205,8 @@ function DropperService._publish(_self: DropperService, player: Player, state: P
 	player:SetAttribute("TotalEarned", state.profile.totalEarned)
 	state.currencyValue.Value = state.profile.currency
 	state.researchValue.Value = state.profile.research
+	state.rebirthsValue.Value = state.profile.rebirths
+	player:SetAttribute("Rebirths", state.profile.rebirths)
 	if state.plot then
 		HeatService:SetModifiers(player, state.stats.heatRiseMult, state.stats.overheatPenalty)
 		local model = state.plot.model
@@ -289,7 +297,7 @@ function DropperService._drop(
 	local count = if self._rng:NextNumber() < stats.extraBallChance then 2 else 1
 	local gap = Config.BALL_SPACING / stats.beltSpeed
 	local travel = plot.beltLength / stats.beltSpeed
-	local value = stats.ballValue * stats.multiplier
+	local value = stats.ballValue * stats.multiplier * stats.rebirthMult
 
 	for _ = 1, count do
 		-- Ore Grade research: some drops start at tier 2, worth exactly what a merge would make.
@@ -395,7 +403,7 @@ function DropperService._onBuy(self: DropperService, player: Player, id: unknown
 		profile.currency -= cost
 	end
 	profile.upgrades[upgradeId] = level + 1
-	state.stats = Config.computeStats(profile.upgrades)
+	state.stats = Config.computeStats(profile.upgrades, profile.rebirths)
 	self:_publish(player, state)
 	return { ok = true, message = `{Config.getUpgrade(upgradeId).name} Lv {level + 1}` }
 end
@@ -403,6 +411,15 @@ end
 --------------------------------------------------------------------------------
 -- Public API (for future services: rebirth, game passes, admin tools)
 --------------------------------------------------------------------------------
+
+-- Recomputes stats from the profile and republishes everything (after a rebirth or other bulk change).
+function DropperService.RefreshStats(self: DropperService, player: Player)
+	local state = self._states[player]
+	if state then
+		state.stats = Config.computeStats(state.profile.upgrades, state.profile.rebirths)
+		self:_publish(player, state)
+	end
+end
 
 -- Re-mirrors Currency / Research Data to leaderstats next frame (after another service changed the profile).
 function DropperService.MarkDirty(self: DropperService, player: Player)

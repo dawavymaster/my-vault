@@ -57,6 +57,7 @@ export type Stats = {
 	heatRiseMult: number, -- multiplies HEAT_RISE_PER_SEC (Heat Sinks)
 	overheatPenalty: number, -- seconds droppers stay off after overheating (Cryo Vents)
 	creditMult: number, -- multiplies Path A Credits (Cargo Contracts)
+	rebirthMult: number, -- permanent ore value multiplier from rebirths
 }
 
 -- Research Tech Tree (README §9). Keys are PascalCase to match the tree spec.
@@ -87,7 +88,7 @@ export type Path = "A" | "B" -- A: Cargo Pod (Credits), B: Research Terminal (Re
 local Config = {}
 
 Config.STORE_NAME = "DropperData_v1"
-Config.DATA_VERSION = 3 -- v2: + research; v3: + unlockedResearch (missing -> empty set)
+Config.DATA_VERSION = 4 -- v2: + research; v3: + unlockedResearch; v4: + rebirths (missing -> 0)
 Config.PLOT_TAG = "DropperPlot" -- CollectionService tag on every plot Model
 
 Config.BASE_DROP_INTERVAL = 2.0 -- seconds, level 0
@@ -139,6 +140,14 @@ Config.ORE_GRADE_PER_LEVEL = 0.04 -- +4% chance per level that a drop is tier 2 
 Config.HEAT_SINK_FACTOR = 0.9 -- heat rise *= 0.9 per level (5 levels: x0.59)
 Config.CRYO_VENT_SECONDS = 4 -- -4 s overheat penalty per level (5 levels: 30 s -> 10 s)
 Config.CARGO_CONTRACT_PER_LEVEL = 0.1 -- +10% Path A Credits per level (10 levels: x2)
+
+-- Rebirth (RebirthService). Needs the Supernova Protocol node + REBIRTH cost in Currency.
+-- Resets Currency and every Currency-paid upgrade; keeps Research Data, research upgrades, the tech tree
+-- and lifetime earnings. Reward: ore value x (1 + REBIRTH_BONUS * rebirths), forever.
+Config.REBIRTH_BASE_COST = 250_000
+Config.REBIRTH_COST_GROWTH = 3 -- cost = floor(base * growth ^ rebirths)
+Config.REBIRTH_BONUS = 0.5 -- +50% ore value per rebirth (additive: 1 -> x1.5, 2 -> x2, ...)
+Config.MAX_REBIRTHS = 1_000 -- sanity cap for saved data
 
 -- Research Tech Tree (ResearchService). One-time nodes with prerequisites; numbers tune balance, no code changes.
 Config.BASE_FORGE_MAX_TIER = 4 -- forge stops at tier 4 until Alloy Blueprints unlocks tier 5
@@ -326,6 +335,15 @@ function Config.isUpgradeId(value: unknown): boolean
 	return typeof(value) == "string" and UPGRADES[value :: UpgradeId] ~= nil
 end
 
+-- Currency needed for the next rebirth, given how many the player already has.
+function Config.rebirthCost(rebirths: number): number
+	return math.floor(Config.REBIRTH_BASE_COST * Config.REBIRTH_COST_GROWTH ^ rebirths)
+end
+
+function Config.rebirthMultiplier(rebirths: number): number
+	return 1 + Config.REBIRTH_BONUS * rebirths
+end
+
 -- What an upgrade's cost is paid in.
 function Config.costCurrency(id: UpgradeId): CostCurrency
 	return Config.getUpgrade(id).pays or "Currency"
@@ -379,7 +397,8 @@ local function lvl(levels: Levels, id: UpgradeId): number
 	return levels[id] or 0
 end
 
-function Config.computeStats(levels: Levels): Stats
+-- `rebirths` (default 0) only feeds rebirthMult; shop effect text calls this without it.
+function Config.computeStats(levels: Levels, rebirths: number?): Stats
 	local interval = math.max(
 		Config.MIN_DROP_INTERVAL,
 		Config.BASE_DROP_INTERVAL * Config.DROP_INTERVAL_FACTOR ^ lvl(levels, "DropperSpeed")
@@ -395,6 +414,7 @@ function Config.computeStats(levels: Levels): Stats
 		heatRiseMult = Config.HEAT_SINK_FACTOR ^ lvl(levels, "HeatSinks"),
 		overheatPenalty = math.max(1, Config.OVERHEAT_PENALTY - Config.CRYO_VENT_SECONDS * lvl(levels, "CryoVents")),
 		creditMult = 1 + Config.CARGO_CONTRACT_PER_LEVEL * lvl(levels, "CargoContracts"),
+		rebirthMult = Config.rebirthMultiplier(rebirths or 0),
 	}
 end
 

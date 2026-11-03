@@ -11,6 +11,7 @@
 	Overclock    RemoteEvent     Client -> Server  (holding: boolean)       intent only; HeatService owns all heat math
 	PurchaseResearchNode RemoteFunction Client -> Server (nodeId: string) -> (success: boolean, message: string)
 	GetResearchTree      RemoteFunction Client -> Server () -> ResearchTreeState?   display copy of server state
+	Rebirth              RemoteFunction Client -> Server () -> (success: boolean, message: string)
 ]]
 
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
@@ -50,6 +51,7 @@ export type RemoteName =
 	| "Overclock"
 	| "PurchaseResearchNode"
 	| "GetResearchTree"
+	| "Rebirth"
 
 local Remotes = {}
 
@@ -104,7 +106,7 @@ function Remotes.createEvent(name: "OreRouted" | "Overclock"): RemoteEvent
 end
 
 -- SERVER. Idempotent, does not yield. For the Research Tech Tree.
-function Remotes.createFunction(name: "PurchaseResearchNode" | "GetResearchTree"): RemoteFunction
+function Remotes.createFunction(name: "PurchaseResearchNode" | "GetResearchTree" | "Rebirth"): RemoteFunction
 	local f = folder()
 	local existing = f:FindFirstChild(name)
 	if existing and existing:IsA("RemoteFunction") then

@@ -28,9 +28,9 @@ A short snapshot of **what the agent is doing right now**: current task, files i
 | **Active task** | — (idle) |
 | **Backlog item** | Last closed: `T-045` (Dropper built ad hoc, no backlog id) |
 | **Files in play** | `Projects/Dropper/**` (factory layer added, see [[Projects/Dropper/README#8. Space Mining Factory]]) |
-| **Last command** | Dropper Research Tech Tree (ResearchService + ResearchController) + Studio probes |
-| **Last result** | pass: luau-lsp clean, spec 21/21, purchase rules, effects, tier cap, save coalescing verified |
-| **Next step** | RebirthService (gate on `ResearchService:CanRebirth`); then `/graphify --update` |
+| **Last command** | Dropper Rebirth (RebirthService + RebirthController) + Studio probes |
+| **Last result** | pass: luau-lsp clean, spec 22/22, rebirth gate/cost/reset/keep/bonus/cooldown verified; test save restored |
+| **Next step** | — (Dropper factory, research, rebirth done); `/graphify --update` when ready |
 
 ### Decisions This Task
 - `Knowledge/` MOCs link to existing LihFolk notes; new notes are written only for real gaps (no duplicates)
