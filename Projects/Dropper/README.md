@@ -109,8 +109,8 @@ type Profile = { version: number, currency: number, totalEarned: number, upgrade
 - [x] Solo Play: plot assigned, character on plot, balls fall, currency rises, "+N" shows.
 - [x] Buy with too little money → "Not enough Currency"; bad id (table) → "Unknown upgrade"; two calls in one frame → second gets "Slow down".
 - [x] Locked rows show the requirement; Dropper Speed stops at 0.20 s / MAX.
-- [ ] Two clients (Test > Clients and Servers): different plots, each sees the other's balls.
-- [ ] Published place: leave and rejoin keeps currency + levels; shutdown saves.
+- [x] Two clients (Test > Clients and Servers): different plots, each sees the other's balls (user-verified 2026-11-04).
+- [x] Published place: leave and rejoin keeps currency + levels; shutdown saves (user-verified 2026-11-04).
 - [x] Unit spec `tests/DropperConfig.spec.luau`: 10/10 (2026-11-04, Studio with a describe/it/expect shim; no Jest in DevPackages).
 - [x] DataService against a mock store: 27/27. Covers first join, autosave keeps the lock, leave releases it, rejoin restores currency, levels and totalEarned. Also a live foreign lock blocks, a stale lock is taken over, a lost lock never overwrites, sanitize (NaN/inf/negative/over-cap/unknown keys), shutdown saves all, retry after 2 failures, and the Studio fallback never saves.
 

@@ -29,8 +29,8 @@ A short snapshot of **what the agent is doing right now**: current task, files i
 | **Backlog item** | Last closed: `T-045` (Dropper built ad hoc, no backlog id) |
 | **Files in play** | `Projects/Dropper/**` (standalone dropper game, see [[Projects/Dropper/README]]) |
 | **Last command** | Dropper: ran config spec (shim) + DataService mock-store tests in Studio (published place 120531403859779) |
-| **Last result** | pass: spec 10/10, DataService 27/27. Real DataStore blocked: Studio API access off (error 7) |
-| **Next step** | Dropper: user enables API access + starts 2-player Clients and Servers test; then verify real save/rejoin and 2 plots |
+| **Last result** | pass: spec 10/10, DataService 27/27; user verified 2-client test + real DataStore save/rejoin |
+| **Next step** | — (Dropper complete; all checklist items pass) |
 
 ### Decisions This Task
 - `Knowledge/` MOCs link to existing LihFolk notes; new notes are written only for real gaps (no duplicates)
