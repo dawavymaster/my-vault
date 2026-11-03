@@ -111,7 +111,8 @@ type Profile = { version: number, currency: number, totalEarned: number, upgrade
 - [x] Locked rows show the requirement; Dropper Speed stops at 0.20 s / MAX.
 - [ ] Two clients (Test > Clients and Servers): different plots, each sees the other's balls.
 - [ ] Published place: leave and rejoin keeps currency + levels; shutdown saves.
-- Unit spec: `tests/DropperConfig.spec.luau`.
+- [x] Unit spec `tests/DropperConfig.spec.luau`: 10/10 (2026-11-04, Studio with a describe/it/expect shim; no Jest in DevPackages).
+- [x] DataService against a mock store: 27/27. Covers first join, autosave keeps the lock, leave releases it, rejoin restores currency, levels and totalEarned. Also a live foreign lock blocks, a stale lock is taken over, a lost lock never overwrites, sanitize (NaN/inf/negative/over-cap/unknown keys), shutdown saves all, retry after 2 failures, and the Studio fallback never saves.
 
 ## Related
 - [[Tycoon Plots and Droppers End to End]] · [[Pricing Curves and Upgrade Costs]] · [[Object Pooling]] · [[Tycoon Plot Layout and Plot Assignment]]
