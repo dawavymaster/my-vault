@@ -95,7 +95,7 @@ Read this first to find exact paths ([[Workflow-Rules#13. Index-First Lookup]]).
 | `References/UI/UI-Hierarchy-Template.md` | UI screen layout |
 | `References/Libraries/` | Third-party library docs (empty) |
 | `References/LihFolk/` | LihFolk Roblox guides (1,333 notes); start at `00 Start Here.md` |
-| `References/SmashBrain/` | SmashBrain vault import (45k notes, text in git; images gitignored, media still in `D:\24243\SmashBrain.rar`); start at `00 START HERE.md` |
+| `References/SmashBrain/` | SmashBrain vault import (45k notes, text in git; images gitignored, media still in `D:\24243\SmashBrain.rar`); start at `00 START HERE.md`; import diff in `Import-Manifest.md` |
 | `Knowledge/` | PARA hub layer over LihFolk: 10 domain folders, hub at `00_MOC/Roblox-Dev-Hub.md`, 9 gap notes |
 | `References/Discord/VFX/Claude-VFX-Prompt-Workflow.md` | Claude VFX prompting |
 | `References/Discord/VFX/Free-VFX-Packs.md` | Free crate/ability/weather packs |
