@@ -24,13 +24,13 @@ A short snapshot of **what the agent is doing right now**: current task, files i
 
 | Field | Value |
 |---|---|
-| **Updated** | 2026-11-03 |
+| **Updated** | 2026-11-04 |
 | **Active task** | — (idle) |
-| **Backlog item** | Last closed: `T-045` |
-| **Files in play** | — |
-| **Last command** | graphify rebuild (906 nodes); linked [[Community-Modules]] from Memory-Management and [[Luau-Language-Server]] from Tech-Stack; new notes [[Studio-MCP-Runbook]], [[Ideas-Inbox]], [[Playtest-Log]], [[Launch-Checklist]] |
-| **Last result** | pass: `lint.js` 46,928 notes, 0 errors / 0 warnings (after link edits) |
-| **Next step** | — (idle; optional: graphify one SmashBrain subfolder) |
+| **Backlog item** | Last closed: `T-045` (Dropper built ad hoc, no backlog id) |
+| **Files in play** | `Projects/Dropper/**` (standalone dropper game, see [[Projects/Dropper/README]]) |
+| **Last command** | Built Dropper game: 3 Services + 2 Controllers + DropperConfig; pushed to Studio `Place1` with 4 plots; playtested |
+| **Last result** | pass: `luau-lsp analyze` 0 errors, `selene` 0/0; Studio playtest: earning, shop, caps, unlocks, rate limit OK. Jest spec not run (no runner wired for Projects/Dropper) |
+| **Next step** | Dropper: 2-client test + publish to verify DataStore save/rejoin |
 
 ### Decisions This Task
 - `Knowledge/` MOCs link to existing LihFolk notes; new notes are written only for real gaps (no duplicates)

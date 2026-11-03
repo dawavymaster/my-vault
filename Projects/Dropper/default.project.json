@@ -1,0 +1,27 @@
+{
+  "name": "Dropper",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "DropperConfig": { "$path": "src/shared/DropperConfig.luau" },
+      "DropperRemotes": { "$path": "src/shared/DropperRemotes.luau" },
+      "Maid": { "$path": "../../src/shared/Maid.luau" },
+      "Logger": { "$path": "../../src/shared/Logger.luau" },
+      "ErrorCodes": { "$path": "../../src/shared/ErrorCodes.luau" }
+    },
+    "ServerScriptService": {
+      "Runtime": { "$path": "../../src/server/Runtime.server.luau" },
+      "Services": { "$path": "src/server/Services" }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "Runtime": { "$path": "../../src/client/Runtime.client.luau" },
+        "Controllers": { "$path": "src/client/Controllers" }
+      }
+    },
+    "ServerStorage": {
+      "Tests": { "$path": "tests" },
+      "DevPackages": { "$path": "../../DevPackages" }
+    }
+  }
+}

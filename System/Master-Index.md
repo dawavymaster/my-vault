@@ -80,6 +80,18 @@ Read this first to find exact paths ([[Workflow-Rules#13. Index-First Lookup]]).
 | `wally.toml` | Jest-Lua dev dependencies |
 | `rokit.toml` | Pinned CLI toolchain |
 | `selene.toml` | Lint config |
+| **Projects** | |
+| `Projects/Dropper/README.md` | Dropper game hub: hierarchy, setup, balancing |
+| `Projects/Dropper/default.project.json` | Dropper Rojo tree |
+| `Projects/Dropper/src/shared/DropperConfig.luau` | Upgrade catalog, balance math |
+| `Projects/Dropper/src/shared/DropperRemotes.luau` | Dropper remote registry |
+| `Projects/Dropper/src/server/Services/DataService.luau` | Session-locked DataStore owner |
+| `Projects/Dropper/src/server/Services/PlotService.luau` | Plot claim / release |
+| `Projects/Dropper/src/server/Services/DropperService.luau` | Ball loop, currency, purchases |
+| `Projects/Dropper/src/client/Controllers/BallController.luau` | Pooled ball visuals, popups |
+| `Projects/Dropper/src/client/Controllers/ShopController.luau` | Shop UI, currency counter |
+| `Projects/Dropper/tools/BuildPlots.luau` | Command-bar plot builder |
+| `Projects/Dropper/tests/DropperConfig.spec.luau` | DropperConfig unit spec |
 | `luau-strict.yml` | Selene std; bans wait/spawn/delay |
 | **src** | |
 | `src/shared/EconomyManager.luau` | Currency transaction rules |

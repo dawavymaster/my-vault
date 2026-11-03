@@ -1,0 +1,118 @@
+---
+title: "Dropper Game"
+created: 2026-11-04
+type: design
+status: active
+tags:
+  - dropper
+  - tycoon
+  - luau
+  - project
+---
+
+# Dropper Game
+
+## TL;DR
+- Standalone dropper / tycoon-lite game (separate from Driftwrights). Code in `Projects/Dropper/src`, Rojo file `Projects/Dropper/default.project.json`.
+- The server owns everything: drop timer, ball value, arrival time, currency, purchases. Balls are **logical on the server** and **pooled visual parts on the client**.
+- 3 Services (Data, Plot, Dropper) + 2 Controllers (Ball, Shop). Reuses vault `Maid`, `Logger`, `ErrorCodes` and both `Runtime` scripts.
+- Built and playtested in Studio `Place1` on 2026-11-04 (4 plots, shop, floating text, upgrades, caps, unlocks, rate limit).
+
+## 1. Instance Hierarchy
+```
+ReplicatedStorage
+  DropperConfig (ModuleScript)    upgrade catalog + all balance math (shared)
+  DropperRemotes (ModuleScript)   remote registry
+  Maid, Logger, ErrorCodes        vault shared modules (src/shared)
+  DropperNet (Folder, runtime)    BuyUpgrade (RemoteFunction), BallsSpawned (RemoteEvent)
+ServerScriptService
+  Runtime (Script)                loads Services: Init() all, then Start()
+  Services (Folder)
+    DataService                   only DataStore user: session lock, retry, autosave, BindToClose
+    PlotService                   assigns tagged plots, owner sign, spawns character on plot
+    DropperService                game loop, leaderstats, purchases
+StarterPlayer.StarterPlayerScripts
+  Runtime (LocalScript)           loads Controllers
+  Controllers (Folder)
+    BallController                pooled balls, "+N" floating text
+    ShopController                currency counter, shop panel, buy requests
+StarterGui                        empty: UI is built by ShopController
+  (runtime) DropperUI > Currency, ShopButton, Shop > List > Row_<Id>, Toast
+Workspace
+  Plots (Folder)
+    Plot1..PlotN (Model, tag "DropperPlot", ModelStreamingMode Atomic)
+      Base · Dropper (Model > Body > Attachment DropPoint) · Conveyor (Part > Attachments BeltStart, BeltEnd)
+      CollectZone · Sign (SurfaceGui > TextLabel "Owner") · Spawn
+  ClientBalls (Folder, client only)   ball pool
+```
+
+## 2. How a Ball Works
+```mermaid
+flowchart LR
+  T[Heartbeat: now >= nextDropAt] --> S{Belt has room?<br/>entry gap = spacing / speed}
+  S -- no --> X[Drop skipped: belt saturated]
+  S -- yes --> B[Server: ball = value, arriveAt]
+  B --> E[Batch BallsSpawned to clients every 0.1 s]
+  E --> C[Client: pooled part falls to BeltStart, slides to BeltEnd]
+  B --> A[Server: now >= arriveAt -> currency += value]
+  C --> F[Client: back to pool + "+value" popup]
+```
+- Throughput = `min(1 / dropInterval × (1 + extraChance), beltSpeed / BALL_SPACING)`. Conveyor Speed raises the second cap, so it really does increase balls per minute.
+- No physics on the server and no `Touched`. Exploiters cannot touch the collector, spoof values or speed up balls. See [[Tycoon Plots and Droppers End to End]] §1 and §7 for why ("the dropper trap").
+
+## 3. Map Setup (Studio)
+**Automatic:** open the Command Bar (View > Command Bar), paste `Projects/Dropper/tools/BuildPlots.luau` and press Enter. It builds 4 plots at z = 70.
+
+**Manual, per plot:**
+1. Make a Model `Plot1` in a `Workspace.Plots` folder. In the Tag Editor give it the tag `DropperPlot`. Set `ModelStreamingMode = Atomic`.
+2. Make a Model `Dropper` with a Part `Body`. Add an Attachment `DropPoint` under the Body where balls should appear.
+3. Make a Part `Conveyor` (e.g. 4 × 1 × 24). Add an Attachment `BeltStart` on its top face below the DropPoint and an Attachment `BeltEnd` on the top face at the far end.
+4. Make a Part `CollectZone` just past BeltEnd (it is decoration only; the server collects by time).
+5. Optional: a Part `Spawn` (the owner teleports here) and a Part `Sign` with SurfaceGui > TextLabel named `Owner`.
+6. Copy the plot for more players. Set Game Settings > Places > Max Players to the plot count (+1–2 visitors).
+7. To save data: publish the place, then Game Settings > Security > **Enable Studio Access to API Services**. Unpublished, Studio uses an unsaved profile (warning `DATA_201`).
+
+**Code:** `rojo serve Projects/Dropper/default.project.json`, or copy each file into the location in §1 (ModuleScripts; `Runtime` files are a Script / LocalScript).
+
+## 4. Upgrades and Balancing
+Cost = `floor(baseCost × growth ^ level)` ([[Pricing Curves and Upgrade Costs]]: exponential cost on capped tracks).
+
+| Upgrade | Effect per level | Cap | Base cost | Growth | Unlock |
+|---|---|---|---|---|---|
+| Ball Value | +1 value | 50 | 10 | 1.15 | — |
+| Dropper Speed | interval × 0.9 (2.0 s → 0.2 s) | 22 | 25 | 1.22 | — |
+| Conveyor Speed | +0.8 studs/s (4 → 20) | 20 | 15 | 1.20 | — |
+| Multi-Drop | +5% extra ball | 10 | 500 | 1.35 | Ball Value Lv 10 |
+| Ball Multiplier | ×2 all balls | 5 | 100K | 8 | 100K lifetime earned |
+
+- **Start:** 0.5 currency/s. The first Ball Value (10) takes 20 s, which is a fast first purchase.
+- **Payback rule of thumb:** keep payback time per level (`cost / income gained`) between 30 s and 3 min in the first 10 minutes, rising to 5–10 min late. If one track pays back much faster, raise its `growth`.
+- **Belt pressure:** at max Dropper Speed (5 balls/s) the base belt carries only 2.7 balls/s, so Conveyor Speed has to keep up. Change `BALL_SPACING` to tune that tension.
+- **Multiplier stacking:** ×2 per level stacks multiplicatively (×32 at max). Keep `growth` (8) well above the per-level gain, as the pricing note warns.
+- Tune everything in `DropperConfig.luau`; nothing else holds a number.
+
+## 5. Extending
+- **New upgrade:** add a row to `UPGRADES` and its id to `ORDER`, then read its level in `computeStats` and add an `effectText` branch. The shop row, the server validation and the saving follow automatically (saved levels are clamped to `maxLevel` on load).
+- **New unlock kind:** add a variant to `Unlock` and branches in `isUnlocked` / `unlockText`.
+- **New zone / second dropper:** add more `Dropper*` models + belts to a plot and make `PlotInfo` a list of lines; `_drop` loops per line. Or make a bigger plot a separately priced unlock.
+- **Rebirth:** reset `currency`, `upgrades` and add `rebirths` in one non-yielding function, bump `Config.DATA_VERSION`, migrate in `DataService.sanitize` ([[Tycoon Plots and Droppers End to End]] §5.4).
+- **2x game pass:** multiply in `computeStats` from a cached ownership flag. The client never decides value.
+
+## 6. Data Schema
+DataStore `DropperData_v1`, key `player_<UserId>`, owner `DataService`.
+```lua
+type Stored = { lock: { jobId: string, time: number }?, data: Profile }
+type Profile = { version: number, currency: number, totalEarned: number, upgrades: { [UpgradeId]: number } }
+```
+
+## 7. Test Checklist
+- [x] Solo Play: plot assigned, character on plot, balls fall, currency rises, "+N" shows.
+- [x] Buy with too little money → "Not enough Currency"; bad id (table) → "Unknown upgrade"; two calls in one frame → second gets "Slow down".
+- [x] Locked rows show the requirement; Dropper Speed stops at 0.20 s / MAX.
+- [ ] Two clients (Test > Clients and Servers): different plots, each sees the other's balls.
+- [ ] Published place: leave and rejoin keeps currency + levels; shutdown saves.
+- Unit spec: `tests/DropperConfig.spec.luau`.
+
+## Related
+- [[Tycoon Plots and Droppers End to End]] · [[Pricing Curves and Upgrade Costs]] · [[Object Pooling]] · [[Tycoon Plot Layout and Plot Assignment]]
+- Standards: [[System/DataStore-Protocol]] · [[System/Security-Standards]] · [[System/Memory-Management]] · [[System/Luau-Architecture]]
