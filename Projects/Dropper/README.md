@@ -25,7 +25,8 @@ ReplicatedStorage
   DropperConfig (ModuleScript)    upgrade catalog + all balance math (shared)
   DropperRemotes (ModuleScript)   remote registry
   Maid, Logger, ErrorCodes        vault shared modules (src/shared)
-  DropperNet (Folder, runtime)    BuyUpgrade (RemoteFunction), BallsSpawned, OreRouted, Overclock (RemoteEvents)
+  DropperNet (Folder, runtime)    BuyUpgrade, PurchaseResearchNode, GetResearchTree (RemoteFunctions)
+                                  BallsSpawned, OreRouted, Overclock (RemoteEvents)
 ServerScriptService
   Runtime (Script)                loads Services: Init() all, then Start()
   OrePool (ModuleScript)          pooled server ore records + state machine (not a Service)
@@ -36,12 +37,14 @@ ServerScriptService
     ForgeService                  Combiner Forge: per-plot FIFO ring buffer, time-sliced merge thread
     HeatService                   Overclock intent, per-plot Heat, fixed 10 Hz tick, overheat halt
     SplitterService               tier routing to Path A / B, delayed rewards, OreRouted batches
+    ResearchService               Research Tech Tree: prerequisites, RD purchase, effects, HasResearch / CanRebirth
 StarterPlayer.StarterPlayerScripts
   Runtime (LocalScript)           loads Controllers
   Controllers (Folder)
     BallController                pooled balls + routed ores, "+N" / "+N RD" floating text
     ShopController                currency counter, shop panel, buy requests
     FactoryController             Research Data counter, Heat bar, hold-to-Overclock button (V / R2)
+    ResearchController            Research Terminal panel: node cards + connector lines (R / gamepad X)
 StarterGui                        empty: UI is built by ShopController
   (runtime) DropperUI > Currency, ShopButton, Shop > List > Row_<Id>, Toast
 Workspace
@@ -112,6 +115,7 @@ type Stored = { lock: { jobId: string, time: number }?, data: Profile }
 type Profile = { version: number, currency: number, totalEarned: number, research: number, upgrades: { [UpgradeId]: number } }
 ```
 - `DATA_VERSION` 2 added `research`; v1 saves load with `research = 0` (`DataService.sanitize`).
+- `DATA_VERSION` 3 added `unlockedResearch: { [nodeId]: true }`. Sanitize keeps only known nodes stored as `true` and drops any node whose prerequisite is missing.
 
 ## 7. Test Checklist
 - [x] Solo Play: plot assigned, character on plot, balls fall, currency rises, "+N" shows.
@@ -154,6 +158,30 @@ flowchart LR
 | Cargo Contracts | +10% Path A Credits | 10 | 60 | 1.45 |
 
 - **Research playtest (2026-11-04):** locked before the Forge; "Not enough Research Data" when broke; 30 levels cost exactly the expected RD with 0 Currency spent. At caps: belt 33% tier 2, heat 8.86/s, penalty 10 s, Path A pays ×2. Shop shows "RD 25" in green. Spec 18/18.
+
+## 9. Research Tech Tree
+```mermaid
+flowchart TD
+  TV[Thermal Vents 150 RD<br/>Max Heat +50] --> AC[Automated Cooling 400 RD<br/>Heat decay +5/s]
+  AC --> AB[Alloy Blueprints 1,000 RD<br/>Forge merges to tier 5]
+  AB --> SP[Supernova Protocol 2,500 RD<br/>Rebirth capability]
+```
+- **Config:** `DropperConfig.ResearchTree` holds node ids with `Name`, `Cost`, `Description`, `RequiredNode` and effect numbers (`MaxHeatBonus`, `DecayRateBonus`, `UnlocksMaxOreTier`, `UnlocksRebirth`). `researchOrder()` lists root-first.
+- **Flow:**
+  1. The client calls `PurchaseResearchNode(nodeId)`.
+  2. The server applies a 0.25 s cooldown, then checks type, length and existence.
+  3. `PurchaseNode` runs the check and deduction in one non-yielding block, guarded by a busy flag.
+  4. It then calls `_apply`, `DropperService:MarkDirty` and `DataService:SaveSoon`. SaveSoon coalesces writes so a key is saved at most once every 7 s.
+- **Effects are idempotent:** `Config.researchStats(unlocked)` returns base + owned bonuses as absolute values. These go to `HeatService:SetResearch(maxHeat, decay)` and `ForgeService:SetMaxTier`. Both store the values even before the plot exists, so the order of profile-loaded callbacks doesn't matter.
+- **Without Alloy Blueprints** the forge stops merging at tier 4 (`BASE_FORGE_MAX_TIER`).
+- **For other services:** `ResearchService:HasResearch(player, id)`, `:CanRebirth(player)`, `:GetUnlockedNodes(player)`, `:CanPurchase(player, id)`. The `CanRebirth` and `HeatMax` attributes are display only.
+- **Rebirth itself is not built yet.** A future RebirthService should check `CanRebirth`.
+- **Playtest (2026-11-04):** spec 21/21.
+  - Bad ids (number, table, unknown, 100 chars) are rejected (`NET_101`).
+  - Purchase rules: a locked node returns "Requires Thermal Vents"; with too little RD, "Not enough Research Data"; a second request in the same frame, "Slow down"; buying again, "Already researched".
+  - Effects: HeatMax goes to 150 and decay to 10/s. 16 tier-1 ores make two tier-4 ores before Alloy Blueprints and one tier-5 ore after. CanRebirth becomes true. RD spent was 4,050, as expected.
+  - `_apply` called twice gives the same values. Sanitize prunes orphan and unknown nodes.
+  - The client panel shows Owned / Need / Locked cards with 3 connector lines.
 
 ## Related
 - [[Tycoon Plots and Droppers End to End]] · [[Pricing Curves and Upgrade Costs]] · [[Object Pooling]] · [[Tycoon Plot Layout and Plot Assignment]]

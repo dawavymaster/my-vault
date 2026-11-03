@@ -36,6 +36,7 @@ local LOCK_ATTEMPTS = 3 -- load attempts while another server still holds the lo
 local LOCK_WAIT = 4 -- seconds between those attempts
 local AUTOSAVE_INTERVAL = 90 -- Protocol rule 6: 60–120 s
 local SHUTDOWN_BUDGET = 25 -- seconds of the 30 s BindToClose window we allow ourselves
+local SAVE_SOON_GAP = 7 -- seconds between SaveSoon writes per key (DataStore allows 1 write / 6 s / key)
 
 --------------------------------------------------------------------------------
 -- Types
@@ -47,6 +48,7 @@ export type Profile = {
 	totalEarned: number, -- lifetime; drives the Ball Multiplier unlock
 	research: number, -- Research Data (Splitter Path B); added in DATA_VERSION 2
 	upgrades: Config.Levels,
+	unlockedResearch: Config.Unlocked, -- set of owned tech-tree nodes; added in DATA_VERSION 3
 }
 
 type Stored = { lock: { jobId: string, time: number }?, data: { [string]: any } }
@@ -60,6 +62,8 @@ type Fields = {
 	_canSave: { [Player]: boolean }, -- false for the Studio fallback profile
 	_loadedCallbacks: { LoadedCallback },
 	_pendingSaves: number,
+	_lastSoonSave: { [Player]: number }, -- os.clock() of the last SaveSoon write
+	_soonQueued: { [Player]: boolean }, -- a SaveSoon write is already scheduled
 }
 
 local DataService = {}
@@ -75,6 +79,8 @@ function DataService.new(): DataService
 		_canSave = {},
 		_loadedCallbacks = {},
 		_pendingSaves = 0,
+		_lastSoonSave = {},
+		_soonQueued = {},
 	}
 	return setmetatable(self, DataService)
 end
@@ -101,6 +107,24 @@ function DataService.sanitize(raw: unknown): Profile
 			levels[id] = math.clamp(math.floor(lvl), 0, Config.getUpgrade(id).maxLevel)
 		end
 	end
+	-- Tech tree: keep only known nodes stored as `true`, then drop any whose prerequisite is
+	-- missing (hand-edited or corrupt data). researchOrder() is root-first, so one pass is enough.
+	local unlocked: Config.Unlocked = {}
+	local rawUnlocked = data.unlockedResearch
+	if typeof(rawUnlocked) == "table" then
+		for _, id in Config.researchOrder() do
+			if (rawUnlocked :: any)[id] == true then
+				unlocked[id] = true
+			end
+		end
+	end
+	for _, id in Config.researchOrder() do
+		local required = Config.getResearchNode(id).RequiredNode
+		if unlocked[id] and required and not unlocked[required] then
+			unlocked[id] = nil
+		end
+	end
+
 	local currency = nonNegativeNumber(data.currency, Config.STARTING_CURRENCY)
 	return {
 		version = Config.DATA_VERSION, -- v1 -> v2: `research` missing, defaults to 0 below
@@ -108,6 +132,7 @@ function DataService.sanitize(raw: unknown): Profile
 		totalEarned = math.max(nonNegativeNumber(data.totalEarned, 0), currency),
 		research = nonNegativeNumber(data.research, 0),
 		upgrades = levels,
+		unlockedResearch = unlocked,
 	}
 end
 
@@ -211,6 +236,7 @@ function DataService._save(self: DataService, player: Player, release: boolean):
 	-- Snapshot now so later in-place changes cannot tear the write.
 	local snapshot = table.clone(profile)
 	snapshot.upgrades = table.clone(profile.upgrades)
+	snapshot.unlockedResearch = table.clone(profile.unlockedResearch)
 
 	self._pendingSaves += 1
 	local ok = withRetry("Save", function()
@@ -286,6 +312,8 @@ function DataService._onPlayerRemoving(self: DataService, player: Player)
 	-- Memory-Management §3: drop every reference after the final save.
 	self._profiles[player] = nil
 	self._canSave[player] = nil
+	self._lastSoonSave[player] = nil
+	self._soonQueued[player] = nil
 end
 
 function DataService._saveAllOnClose(self: DataService)
@@ -306,6 +334,24 @@ end
 -- Live profile table (mutate in place; it is saved as-is). nil until loaded.
 function DataService.GetProfile(self: DataService, player: Player): Profile?
 	return self._profiles[player]
+end
+
+-- Saves soon in the background (keeps the session lock), for rare, valuable changes such as a
+-- tech-tree node. Calls are coalesced: at most one write per SAVE_SOON_GAP per player, and the
+-- write snapshots the profile when it runs, so it always includes every change made before it.
+function DataService.SaveSoon(self: DataService, player: Player)
+	if not self._profiles[player] or self._soonQueued[player] then
+		return
+	end
+	self._soonQueued[player] = true
+	local waitFor = SAVE_SOON_GAP - (os.clock() - (self._lastSoonSave[player] or -math.huge))
+	task.delay(math.max(0, waitFor), function()
+		self._soonQueued[player] = nil
+		if self._profiles[player] then
+			self._lastSoonSave[player] = os.clock()
+			self:_save(player, false)
+		end
+	end)
 end
 
 -- Runs `callback` for every profile that finishes loading (register in Init, before Start).

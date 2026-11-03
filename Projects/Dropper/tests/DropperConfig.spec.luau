@@ -155,4 +155,49 @@ describe("DropperConfig", function()
 			expect(heat).toBe(9)
 		end)
 	end)
+
+	describe("research tech tree", function()
+		it("lists every node root-first with valid prerequisites and integer costs", function()
+			local seen: { [string]: boolean } = {}
+			local count = 0
+			for _, id in Config.researchOrder() do
+				local node = Config.getResearchNode(id)
+				expect(node.Cost % 1).toBe(0)
+				if node.RequiredNode then
+					expect(seen[node.RequiredNode]).toBe(true) -- prerequisite comes earlier: no cycles
+				end
+				seen[id] = true
+				count += 1
+			end
+			for _ in Config.ResearchTree do
+				count -= 1
+			end
+			expect(count).toBe(0) -- order covers the whole tree
+			expect(Config.isResearchNode("ThermalVents")).toBe(true)
+			expect(Config.isResearchNode("Nope")).toBe(false)
+			expect(Config.isResearchNode(5)).toBe(false)
+		end)
+		it("derives stats from base + owned nodes (idempotent)", function()
+			local base = Config.researchStats({})
+			expect(base.maxHeat).toBe(Config.HEAT_MAX)
+			expect(base.heatDecay).toBe(Config.HEAT_DECAY_PER_SEC)
+			expect(base.maxForgeTier).toBe(Config.BASE_FORGE_MAX_TIER)
+			expect(base.rebirth).toBe(false)
+			local all = { ThermalVents = true, AutomatedCooling = true, AlloyBlueprints = true, SupernovaProtocol = true }
+			local a = Config.researchStats(all)
+			local b = Config.researchStats(all)
+			expect(a.maxHeat).toBe(Config.HEAT_MAX + (Config.ResearchTree.ThermalVents.MaxHeatBonus :: number))
+			expect(a.heatDecay).toBe(Config.HEAT_DECAY_PER_SEC + (Config.ResearchTree.AutomatedCooling.DecayRateBonus :: number))
+			expect(a.maxForgeTier).toBe(5)
+			expect(a.rebirth).toBe(true)
+			expect(b.maxHeat).toBe(a.maxHeat)
+		end)
+		it("overheats at a custom max and decays at a custom rate", function()
+			local heat, over = Config.stepHeat(140, true, 1, 15, 150)
+			expect(heat).toBe(150)
+			expect(over).toBe(true)
+			heat = Config.stepHeat(20, false, 1, nil, nil, 10)
+			expect(heat).toBe(10)
+		end)
+	end)
 end)

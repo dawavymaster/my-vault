@@ -404,6 +404,14 @@ end
 -- Public API (for future services: rebirth, game passes, admin tools)
 --------------------------------------------------------------------------------
 
+-- Re-mirrors Currency / Research Data to leaderstats next frame (after another service changed the profile).
+function DropperService.MarkDirty(self: DropperService, player: Player)
+	local state = self._states[player]
+	if state then
+		state.dirty = true
+	end
+end
+
 -- Adds currency server-side (e.g. a dev product). Amount must be a positive finite number.
 function DropperService.Grant(self: DropperService, player: Player, amount: number): boolean
 	local state = self._states[player]

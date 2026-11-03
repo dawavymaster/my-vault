@@ -65,6 +65,7 @@ type Fields = {
 	_maid: Maid.Maid,
 	_forges: { [Player]: Forge },
 	_order: { Forge }, -- reused every pass: a stable list to walk across yields
+	_maxTier: { [Player]: number }, -- highest tier a merge may make (Alloy Blueprints node raises it)
 	_output: OutputSink?,
 	_merges: number, -- lifetime counters (debug / tests)
 	_rejected: number,
@@ -80,6 +81,7 @@ function ForgeService.new(): ForgeService
 		_maid = Maid.new(),
 		_forges = {},
 		_order = {},
+		_maxTier = {},
 		_output = nil,
 		_merges = 0,
 		_rejected = 0,
@@ -176,8 +178,14 @@ function ForgeService.Enqueue(self: ForgeService, player: Player, ore: Ore, now:
 	return push(forge, ore, now)
 end
 
+-- Set by ResearchService on load and after each purchase (absolute value, idempotent).
+function ForgeService.SetMaxTier(self: ForgeService, player: Player, tier: number)
+	self._maxTier[player] = math.clamp(math.floor(tier), 1, Config.MAX_ORE_TIER)
+end
+
 -- Drops the player's forge and releases every ore it holds (leave, or forge removed by a reset).
 function ForgeService.Remove(self: ForgeService, player: Player)
+	self._maxTier[player] = nil
 	local forge = self._forges[player]
 	if not forge then
 		return
@@ -248,9 +256,10 @@ function ForgeService._processOne(self: ForgeService, forge: Forge, now: number)
 		return
 	end
 
+	-- Ores at this plot's merge cap leave at once (tier 4 until Alloy Blueprints, then the top tier).
 	local tier = ore.tier
-	if tier >= Config.MAX_ORE_TIER then
-		self:_emit(forge, ore, now) -- top tier cannot merge
+	if tier >= (self._maxTier[forge.owner] or Config.BASE_FORGE_MAX_TIER) then
+		self:_emit(forge, ore, now)
 		return
 	end
 

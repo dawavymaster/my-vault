@@ -9,6 +9,8 @@
 	BallsSpawned RemoteEvent     Server -> Client  (batch: { BallSpawn })   visuals only, never trusted back
 	OreRouted    RemoteEvent     Server -> Client  (batch: { OreRoute })    splitter output, visuals only
 	Overclock    RemoteEvent     Client -> Server  (holding: boolean)       intent only; HeatService owns all heat math
+	PurchaseResearchNode RemoteFunction Client -> Server (nodeId: string) -> (success: boolean, message: string)
+	GetResearchTree      RemoteFunction Client -> Server () -> ResearchTreeState?   display copy of server state
 ]]
 
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
@@ -37,7 +39,17 @@ export type OreRoute = {
 	deliverAt: number, -- reaches the pod or terminal
 }
 
-export type RemoteName = "BuyUpgrade" | "BallsSpawned" | "OreRouted" | "Overclock"
+-- Research Tech Tree as the server sees it for one player (ResearchService.GetTreeState).
+export type ResearchNodeState = "Owned" | "Purchasable" | "Unaffordable" | "Locked"
+export type ResearchTreeState = { research: number, nodes: { [string]: ResearchNodeState } }
+
+export type RemoteName =
+	"BuyUpgrade"
+	| "BallsSpawned"
+	| "OreRouted"
+	| "Overclock"
+	| "PurchaseResearchNode"
+	| "GetResearchTree"
 
 local Remotes = {}
 
@@ -86,6 +98,19 @@ function Remotes.createEvent(name: "OreRouted" | "Overclock"): RemoteEvent
 		return existing
 	end
 	local r = Instance.new("RemoteEvent")
+	r.Name = name
+	r.Parent = f
+	return r
+end
+
+-- SERVER. Idempotent, does not yield. For the Research Tech Tree.
+function Remotes.createFunction(name: "PurchaseResearchNode" | "GetResearchTree"): RemoteFunction
+	local f = folder()
+	local existing = f:FindFirstChild(name)
+	if existing and existing:IsA("RemoteFunction") then
+		return existing
+	end
+	local r = Instance.new("RemoteFunction")
 	r.Name = name
 	r.Parent = f
 	return r

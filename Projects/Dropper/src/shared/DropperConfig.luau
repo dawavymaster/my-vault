@@ -59,6 +59,23 @@ export type Stats = {
 	creditMult: number, -- multiplies Path A Credits (Cargo Contracts)
 }
 
+-- Research Tech Tree (README §9). Keys are PascalCase to match the tree spec.
+export type ResearchNodeId = string -- "ThermalVents" | "AutomatedCooling" | "AlloyBlueprints" | "SupernovaProtocol"
+export type ResearchNode = {
+	Name: string,
+	Cost: number, -- Research Data (integer)
+	Description: string,
+	RequiredNode: ResearchNodeId?, -- prerequisite; nil = root
+	-- Effects (all optional, summed over owned nodes by researchStats):
+	MaxHeatBonus: number?,
+	DecayRateBonus: number?, -- heat/s
+	UnlocksMaxOreTier: number?, -- highest tier the forge may produce
+	UnlocksRebirth: boolean?,
+}
+-- Derived from base config + owned nodes (never incremented), so re-applying is idempotent.
+export type ResearchStats = { maxHeat: number, heatDecay: number, maxForgeTier: number, rebirth: boolean }
+export type Unlocked = { [ResearchNodeId]: boolean }
+
 -- Space Mining factory (README §8).
 export type OreTier = { name: string, color: Color3, mergeBonus: number }
 export type Path = "A" | "B" -- A: Cargo Pod (Credits), B: Research Terminal (Research Data)
@@ -70,7 +87,7 @@ export type Path = "A" | "B" -- A: Cargo Pod (Credits), B: Research Terminal (Re
 local Config = {}
 
 Config.STORE_NAME = "DropperData_v1"
-Config.DATA_VERSION = 2 -- v2: + research (missing on v1 saves -> 0)
+Config.DATA_VERSION = 3 -- v2: + research; v3: + unlockedResearch (missing -> empty set)
 Config.PLOT_TAG = "DropperPlot" -- CollectionService tag on every plot Model
 
 Config.BASE_DROP_INTERVAL = 2.0 -- seconds, level 0
@@ -122,6 +139,46 @@ Config.ORE_GRADE_PER_LEVEL = 0.04 -- +4% chance per level that a drop is tier 2 
 Config.HEAT_SINK_FACTOR = 0.9 -- heat rise *= 0.9 per level (5 levels: x0.59)
 Config.CRYO_VENT_SECONDS = 4 -- -4 s overheat penalty per level (5 levels: 30 s -> 10 s)
 Config.CARGO_CONTRACT_PER_LEVEL = 0.1 -- +10% Path A Credits per level (10 levels: x2)
+
+-- Research Tech Tree (ResearchService). One-time nodes with prerequisites; numbers tune balance, no code changes.
+Config.BASE_FORGE_MAX_TIER = 4 -- forge stops at tier 4 until Alloy Blueprints unlocks tier 5
+local RESEARCH_TREE: { [ResearchNodeId]: ResearchNode } = {
+	ThermalVents = {
+		Name = "Thermal Vents",
+		Cost = 150,
+		Description = "Wider vents: the plot can hold more heat before overheating.",
+		RequiredNode = nil,
+		MaxHeatBonus = 50,
+	},
+	AutomatedCooling = {
+		Name = "Automated Cooling",
+		Cost = 400,
+		Description = "Coolant pumps: heat drains faster when you let go.",
+		RequiredNode = "ThermalVents",
+		DecayRateBonus = 5,
+	},
+	AlloyBlueprints = {
+		Name = "Alloy Blueprints",
+		Cost = 1_000,
+		Description = "The Combiner Forge can merge Iridium into Void Crystal.",
+		RequiredNode = "AutomatedCooling",
+		UnlocksMaxOreTier = 5,
+	},
+	SupernovaProtocol = {
+		Name = "Supernova Protocol",
+		Cost = 2_500,
+		Description = "Unlocks Rebirth: reset the factory for permanent power.",
+		RequiredNode = "AlloyBlueprints",
+		UnlocksRebirth = true,
+	},
+}
+for _, node in RESEARCH_TREE do
+	table.freeze(node)
+end
+Config.ResearchTree = table.freeze(RESEARCH_TREE)
+
+-- Root first (every node after its RequiredNode): display order and the order sanitize prunes in.
+local RESEARCH_ORDER: { ResearchNodeId } = { "ThermalVents", "AutomatedCooling", "AlloyBlueprints", "SupernovaProtocol" }
 
 -- Splitter (SplitterService)
 Config.SPLITTER_RESEARCH_MIN_TIER = 4 -- tier >= this takes Path B (Research Terminal); lower takes Path A (Cargo Pod)
@@ -416,16 +473,80 @@ end
 
 -- One fixed step of the heat model. Returns the new heat and true when this step overheats.
 -- The caller forces `holding` false while the plot is in its overheat penalty.
--- `riseRate` defaults to HEAT_RISE_PER_SEC (Heat Sinks lower it).
-function Config.stepHeat(heat: number, holding: boolean, dt: number, riseRate: number?): (number, boolean)
+-- Optional per-plot values default to config: riseRate (Heat Sinks), maxHeat (Thermal Vents),
+-- decayRate (Automated Cooling).
+function Config.stepHeat(
+	heat: number,
+	holding: boolean,
+	dt: number,
+	riseRate: number?,
+	maxHeat: number?,
+	decayRate: number?
+): (number, boolean)
+	local cap = maxHeat or Config.HEAT_MAX
 	if holding then
 		local nextHeat = heat + (riseRate or Config.HEAT_RISE_PER_SEC) * dt
-		if nextHeat >= Config.HEAT_MAX then
-			return Config.HEAT_MAX, true
+		if nextHeat >= cap then
+			return cap, true
 		end
 		return nextHeat, false
 	end
-	return math.max(0, heat - Config.HEAT_DECAY_PER_SEC * dt), false
+	return math.max(0, heat - (decayRate or Config.HEAT_DECAY_PER_SEC) * dt), false
+end
+
+--------------------------------------------------------------------------------
+-- Research Tech Tree (pure)
+--------------------------------------------------------------------------------
+
+function Config.researchOrder(): { ResearchNodeId }
+	return RESEARCH_ORDER
+end
+
+-- Safe check for untrusted values (remote args, saved keys).
+function Config.isResearchNode(value: unknown): boolean
+	return typeof(value) == "string" and RESEARCH_TREE[value :: string] ~= nil
+end
+
+function Config.getResearchNode(id: ResearchNodeId): ResearchNode
+	local node = RESEARCH_TREE[id]
+	assert(node, `DropperConfig: unknown research node '{id}'`)
+	return node
+end
+
+-- Base config + every owned node's bonus. Pure and idempotent: call it as often as you like.
+function Config.researchStats(unlocked: Unlocked): ResearchStats
+	local stats: ResearchStats = {
+		maxHeat = Config.HEAT_MAX,
+		heatDecay = Config.HEAT_DECAY_PER_SEC,
+		maxForgeTier = Config.BASE_FORGE_MAX_TIER,
+		rebirth = false,
+	}
+	for _, id in RESEARCH_ORDER do
+		if unlocked[id] then
+			local node = RESEARCH_TREE[id]
+			stats.maxHeat += node.MaxHeatBonus or 0
+			stats.heatDecay += node.DecayRateBonus or 0
+			stats.maxForgeTier = math.max(stats.maxForgeTier, node.UnlocksMaxOreTier or 0)
+			stats.rebirth = stats.rebirth or node.UnlocksRebirth == true
+		end
+	end
+	stats.maxForgeTier = math.min(stats.maxForgeTier, Config.MAX_ORE_TIER)
+	return stats
+end
+
+-- Short effect line for the tree UI, built from the tunable numbers.
+function Config.researchEffectText(id: ResearchNodeId): string
+	local node = Config.getResearchNode(id)
+	if node.MaxHeatBonus then
+		return `Max Heat {Config.HEAT_MAX} -> {Config.HEAT_MAX + node.MaxHeatBonus}`
+	elseif node.DecayRateBonus then
+		return `Heat decay +{node.DecayRateBonus}/s`
+	elseif node.UnlocksMaxOreTier then
+		return `Forge merges up to {Config.getOreTier(node.UnlocksMaxOreTier).name}`
+	elseif node.UnlocksRebirth then
+		return "Rebirth unlocked"
+	end
+	return ""
 end
 
 --------------------------------------------------------------------------------

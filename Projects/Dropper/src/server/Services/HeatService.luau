@@ -11,7 +11,7 @@
 	Client contract: the Overclock remote carries INTENT only (holding: boolean). The server checks
 	the type, that the sender owns a plot, a token-bucket rate limit, and ignores holds during the
 	penalty. All Heat math is here; the client only reads replicated attributes:
-	  Player attributes  Heat (integer 0..100), Overclock (bool), OverheatUntil (server time or nil)
+	  Player attributes  Heat (integer 0..HeatMax), HeatMax, Overclock (bool), OverheatUntil (server time or nil)
 
 	Why ONE fixed-interval scheduler on Heartbeat (not a loop per plot / per dropper, not task.wait):
 	  - One connection for every plot: cost is O(plots) per tick with zero threads to create or kill.
@@ -56,11 +56,18 @@ type HeatState = {
 	warned: boolean, -- rate-limit warning logged once per player
 	riseRate: number, -- heat/s while held (Heat Sinks research lowers it)
 	penalty: number, -- overheat seconds (Cryo Vents research lowers it)
+	maxHeat: number, -- overheat threshold (Thermal Vents node raises it)
+	decayRate: number, -- heat/s while released (Automated Cooling node raises it)
 }
+
+-- Tech-tree values pushed by ResearchService. Kept apart from HeatState because the
+-- profile-loaded callbacks of ResearchService and DropperService run in either order.
+type ResearchMods = { maxHeat: number, decayRate: number }
 
 type Fields = {
 	_maid: Maid.Maid,
 	_states: { [Player]: HeatState },
+	_research: { [Player]: ResearchMods },
 	_remote: RemoteEvent?,
 	_accumulator: number,
 }
@@ -74,6 +81,7 @@ function HeatService.new(): HeatService
 	local self: Fields = {
 		_maid = Maid.new(),
 		_states = {},
+		_research = {},
 		_remote = nil,
 		_accumulator = 0,
 	}
@@ -96,6 +104,7 @@ function HeatService.Start(self: HeatService)
 
 	self._maid:Give(Players.PlayerRemoving:Connect(function(player: Player)
 		self._states[player] = nil
+		self._research[player] = nil
 	end))
 
 	self._maid:Give(RunService.Heartbeat:Connect(function(dt: number)
@@ -138,7 +147,15 @@ function HeatService.Register(self: HeatService, player: Player)
 		warned = false,
 		riseRate = Config.HEAT_RISE_PER_SEC,
 		penalty = Config.OVERHEAT_PENALTY,
+		maxHeat = Config.HEAT_MAX,
+		decayRate = Config.HEAT_DECAY_PER_SEC,
 	}
+	local mods = self._research[player]
+	if mods then
+		self._states[player].maxHeat = mods.maxHeat
+		self._states[player].decayRate = mods.decayRate
+	end
+	player:SetAttribute("HeatMax", self._states[player].maxHeat)
 	player:SetAttribute("Heat", 0)
 	player:SetAttribute("Overclock", false)
 	player:SetAttribute("OverheatUntil", nil)
@@ -150,6 +167,19 @@ function HeatService.SetModifiers(self: HeatService, player: Player, riseMult: n
 	if s then
 		s.riseRate = Config.HEAT_RISE_PER_SEC * riseMult
 		s.penalty = penalty
+	end
+end
+
+-- Tech-tree values from ResearchService (on load and after each purchase). Absolute values derived
+-- from config + owned nodes, so calling this twice never stacks a bonus.
+function HeatService.SetResearch(self: HeatService, player: Player, maxHeat: number, decayRate: number)
+	self._research[player] = { maxHeat = maxHeat, decayRate = decayRate }
+	local s = self._states[player]
+	if s then
+		s.maxHeat = maxHeat
+		s.decayRate = decayRate
+		s.heat = math.min(s.heat, maxHeat)
+		player:SetAttribute("HeatMax", maxHeat)
 	end
 end
 
@@ -218,7 +248,8 @@ function HeatService._tick(self: HeatService, dt: number, now: number)
 			player:SetAttribute("OverheatUntil", nil)
 		end
 
-		local heat, overheated = Config.stepHeat(s.heat, s.holding and s.overheatUntil == 0, dt, s.riseRate)
+		local heat, overheated =
+			Config.stepHeat(s.heat, s.holding and s.overheatUntil == 0, dt, s.riseRate, s.maxHeat, s.decayRate)
 		s.heat = heat
 		if overheated then
 			s.overheatUntil = now + s.penalty

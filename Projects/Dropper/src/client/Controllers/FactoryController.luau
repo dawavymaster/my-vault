@@ -122,7 +122,7 @@ function FactoryController.Start(self: FactoryController)
 	end))
 
 	self._maid:Give(self._player.AttributeChanged:Connect(function(name: string)
-		if name == "Heat" or name == "Overclock" or name == "OverheatUntil" then
+		if name == "Heat" or name == "HeatMax" or name == "Overclock" or name == "OverheatUntil" then
 			self:_renderHeat()
 		end
 	end))
@@ -180,7 +180,9 @@ function FactoryController._renderHeat(self: FactoryController)
 	end
 	local heat = self._player:GetAttribute("Heat")
 	frame.Visible = typeof(heat) == "number" -- only plot owners get a Heat attribute
-	local h = if typeof(heat) == "number" then math.clamp(heat / Config.HEAT_MAX, 0, 1) else 0
+	local maxHeat = self._player:GetAttribute("HeatMax")
+	local cap = if typeof(maxHeat) == "number" and maxHeat > 0 then maxHeat else Config.HEAT_MAX
+	local h = if typeof(heat) == "number" then math.clamp(heat / cap, 0, 1) else 0
 	fill.Size = UDim2.fromScale(h, 1)
 	fill.BackgroundColor3 = COLORS.cool:Lerp(COLORS.hot, h)
 
