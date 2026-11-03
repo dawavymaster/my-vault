@@ -28,8 +28,8 @@ A short snapshot of **what the agent is doing right now**: current task, files i
 | **Active task** | — (idle) |
 | **Backlog item** | Last closed: `T-045` |
 | **Files in play** | — |
-| **Last command** | TL;DR backfill: `## TL;DR` added to 69 GDD/System/Workflow/etc. notes; 10 `[!summary] TL;DR` callouts converted to headings |
-| **Last result** | pass: `lint.js` 46,928 notes, 0 errors / 0 warnings |
+| **Last command** | graphify rebuild (906 nodes); linked [[Community-Modules]] from Memory-Management and [[Luau-Language-Server]] from Tech-Stack; new notes [[Studio-MCP-Runbook]], [[Ideas-Inbox]] |
+| **Last result** | pass: `lint.js` 46,928 notes, 0 errors / 0 warnings (after link edits) |
 | **Next step** | — (idle; optional: graphify one SmashBrain subfolder) |
 
 ### Decisions This Task

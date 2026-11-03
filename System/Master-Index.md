@@ -36,6 +36,7 @@ Read this first to find exact paths ([[Workflow-Rules#13. Index-First Lookup]]).
 | `System/Memory-Management.md` | Maid cleanup rules |
 | `System/DataStore-Protocol.md` | Persistence session locking |
 | `System/Tech-Stack.md` | Languages, platforms, schemas |
+| `Workflows/Studio-MCP-Runbook.md` | Studio MCP config, tools, restart steps |
 | `System/Error-Handling-Protocols.md` | Errors, codes, logging |
 | `System/Performance-Budgets.md` | Performance target limits |
 | `System/Security-Policy.md` | Secrets, input, OWASP |
@@ -141,6 +142,7 @@ Read this first to find exact paths ([[Workflow-Rules#13. Index-First Lookup]]).
 | `Workflows/Git-Automation.md` | Auto-commit after validation |
 | **GDD** | |
 | `GDD/Core-Loop.md` | GDD hub note |
+| `GDD/Ideas-Inbox.md` | Unsorted ideas, pass/product ideas, games studied |
 | `GDD/Core-Loop/Game-Overview.md` | Premise, genre, audience |
 | `GDD/Core-Loop/Design-Pillars.md` | Core design pillars |
 | `GDD/Core-Loop/Core-Gameplay-Loops.md` | Nested loops overview |
