@@ -27,10 +27,10 @@ A short snapshot of **what the agent is doing right now**: current task, files i
 | **Updated** | 2026-11-04 |
 | **Active task** | — (idle) |
 | **Backlog item** | Last closed: `T-045` (Dropper built ad hoc, no backlog id) |
-| **Files in play** | `Projects/Dropper/**` (standalone dropper game, see [[Projects/Dropper/README]]) |
-| **Last command** | Dropper: ran config spec (shim) + DataService mock-store tests in Studio (published place 120531403859779) |
-| **Last result** | pass: spec 10/10, DataService 27/27; user verified 2-client test + real DataStore save/rejoin |
-| **Next step** | — (Dropper complete; all checklist items pass) |
+| **Files in play** | `Projects/Dropper/**` (factory layer added, see [[Projects/Dropper/README#8. Space Mining Factory]]) |
+| **Last command** | Dropper factory: Forge/Heat/Splitter services + FactoryController; Studio playtest probe |
+| **Last result** | pass: luau-lsp clean, spec 15/15, probe 108 merges / 0 rejected, heat + overheat verified |
+| **Next step** | Give Research Data a sink (research tree); then `/graphify --update` |
 
 ### Decisions This Task
 - `Knowledge/` MOCs link to existing LihFolk notes; new notes are written only for real gaps (no duplicates)

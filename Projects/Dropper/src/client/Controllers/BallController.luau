@@ -1,13 +1,17 @@
 --!strict
 --[[
 	BallController (StarterPlayerScripts.Controllers)
-	Draws the balls the server announces (BallsSpawned) and the "+N" text when they are collected.
-	Visual only: the server already decided each ball's value and credits it on its own clock.
+	Draws the balls the server announces (BallsSpawned), the ores the Splitter sends down Path A / B
+	(OreRouted) and the "+N" text when they are delivered.
+	Visual only: the server already decided each ore's tier, path and reward and pays it on its own clock.
 
 	How a ball moves (all times are server time from workspace:GetServerTimeNow()):
 	  spawnAt -> entryAt   falls from Dropper.DropPoint to Conveyor.BeltStart (eased)
 	  entryAt -> arriveAt  slides from BeltStart to BeltEnd at the belt speed
-	  arriveAt             returns to the pool; floating "+value" if it is our own plot
+	  arriveAt             returns to the pool (it entered the forge / splitter)
+	How a routed ore moves (OreRouted):
+	  startAt -> deliverAt  BeltEnd -> Splitter (CollectZone) -> CargoPod (A) or ResearchTerminal (B),
+	                        coloured and sized by tier; "+N" (A) or "+N RD" (B) on our own plot
 
 	Standards: System/Memory-Management (object pool with a hard cap, one RenderStepped loop,
 	everything reset on reuse, Maid owns connections), System/Security-Standards (server payload
@@ -37,6 +41,8 @@ local RENDER_DISTANCE = 250 -- studs; other players' plots farther than this are
 local POPUP_TIME = 0.9 -- seconds the "+N" text lives
 local POPUP_RISE = 4 -- studs it floats up
 local HIDDEN_CFRAME = CFrame.new(0, -10_000, 0) -- pooled parts wait here
+local CREDIT_COLOR = Color3.fromRGB(255, 230, 80)
+local RESEARCH_COLOR = Color3.fromRGB(90, 220, 255)
 
 -- Ball colour by value, so upgrades are visible at a glance.
 local VALUE_COLORS: { { min: number, color: Color3 } } = {
@@ -50,16 +56,33 @@ local VALUE_COLORS: { { min: number, color: Color3 } } = {
 -- Types
 --------------------------------------------------------------------------------
 
-type PlotGeometry = { drop: Vector3, beltStart: Vector3, beltEnd: Vector3, mine: boolean }
+type PlotGeometry = {
+	drop: Vector3,
+	beltStart: Vector3,
+	beltEnd: Vector3,
+	splitter: Vector3, -- CollectZone top (falls back to beltEnd)
+	dockA: Vector3, -- CargoPod (falls back to splitter)
+	dockB: Vector3, -- ResearchTerminal (falls back to splitter)
+	mine: boolean,
+}
 
+-- kind "drop": spawnAt/entryAt/arriveAt as above. kind "route": spawnAt = startAt, arriveAt = deliverAt,
+-- `dock` is the path end, `amount`/`research` drive the popup.
 type ActiveBall = {
+	kind: "drop" | "route",
 	part: BasePart,
 	geo: PlotGeometry,
 	spawnAt: number,
 	entryAt: number,
 	arriveAt: number,
-	value: number,
+	dock: Vector3,
+	amount: number,
+	research: boolean,
 }
+
+local BALL_SIZE = 1.1
+local TIER_SIZE_STEP = 0.15 -- +15% size per ore tier
+local SPLIT_SHARE = 0.25 -- share of the route time spent reaching the splitter
 
 type Popup = { anchor: Attachment, label: TextLabel, origin: Vector3, bornAt: number }
 
@@ -124,7 +147,8 @@ function BallController._takeBall(self: BallController): BasePart?
 end
 
 function BallController._returnBall(self: BallController, part: BasePart)
-	part.CFrame = HIDDEN_CFRAME -- reset on reuse: position is the only state we change
+	part.CFrame = HIDDEN_CFRAME -- reset on reuse: position, colour and size are set again on take
+	part.Size = Vector3.one * BALL_SIZE
 	table.insert(self._freeBalls, part)
 end
 
@@ -170,10 +194,19 @@ function BallController._geometry(self: BallController, plotName: string): PlotG
 			local a = conveyor and conveyor:FindFirstChild("BeltStart")
 			local b = conveyor and conveyor:FindFirstChild("BeltEnd")
 			if drop and drop:IsA("Attachment") and a and a:IsA("Attachment") and b and b:IsA("Attachment") then
+				local beltEnd = b.WorldPosition + Vector3.new(0, 0.55, 0) -- sit on top of the belt
+				local function top(name: string, fallback: Vector3): Vector3
+					local p = model:FindFirstChild(name)
+					return if p and p:IsA("BasePart") then p.Position + Vector3.new(0, p.Size.Y / 2 + 0.6, 0) else fallback
+				end
+				local splitter = top("CollectZone", beltEnd)
 				return {
 					drop = drop.WorldPosition,
-					beltStart = a.WorldPosition + Vector3.new(0, 0.55, 0), -- sit on top of the belt
-					beltEnd = b.WorldPosition + Vector3.new(0, 0.55, 0),
+					beltStart = a.WorldPosition + Vector3.new(0, 0.55, 0),
+					beltEnd = beltEnd,
+					splitter = splitter,
+					dockA = top("CargoPod", splitter),
+					dockB = top("ResearchTerminal", splitter),
 					mine = model:GetAttribute("OwnerUserId") == self._player.UserId,
 				}
 			end
@@ -208,6 +241,16 @@ function BallController.Start(self: BallController)
 	self._maid:Give(remote.OnClientEvent:Connect(function(batch: unknown)
 		self:_onBatch(batch)
 	end))
+	task.spawn(function() -- may yield; balls already draw meanwhile
+		local routed = Remotes.waitFor("OreRouted")
+		if routed and routed:IsA("RemoteEvent") then
+			self._maid:Give(routed.OnClientEvent:Connect(function(batch: unknown)
+				self:_onRouted(batch)
+			end))
+		else
+			warn("[BallController] OreRouted remote not found")
+		end
+	end)
 	self._maid:Give(RunService.RenderStepped:Connect(function()
 		self:_render(Workspace:GetServerTimeNow())
 	end))
@@ -274,12 +317,75 @@ function BallController._onBatch(self: BallController, batch: unknown)
 				end
 			end
 			table.insert(self._active, {
+				kind = "drop",
 				part = part,
 				geo = geo,
 				spawnAt = b.spawnAt :: number,
 				entryAt = b.entryAt :: number,
 				arriveAt = b.arriveAt :: number,
-				value = value,
+				dock = geo.beltEnd,
+				amount = value,
+				research = false,
+			})
+		end
+	end
+end
+
+function BallController._onRouted(self: BallController, batch: unknown)
+	if typeof(batch) ~= "table" then
+		return
+	end
+	local camera = Workspace.CurrentCamera
+	local cameraPos = if camera then camera.CFrame.Position else Vector3.zero
+	local geoCache: { [string]: PlotGeometry | false } = {}
+
+	for _, raw in batch :: { unknown } do
+		if typeof(raw) ~= "table" then
+			continue
+		end
+		local r = raw :: { [string]: unknown }
+		if
+			typeof(r.plot) ~= "string"
+			or not Config.isOreTier(r.tier)
+			or (r.path ~= "A" and r.path ~= "B")
+			or not isFiniteNumber(r.amount)
+			or not isFiniteNumber(r.startAt)
+			or not isFiniteNumber(r.deliverAt)
+		then
+			continue
+		end
+		local plotName = r.plot :: string
+		local cached = geoCache[plotName]
+		if cached == nil then
+			local found = self:_geometry(plotName)
+			cached = if found then found else false
+			geoCache[plotName] = cached :: PlotGeometry | false
+		end
+		if not cached then
+			continue
+		end
+		local geo = cached :: PlotGeometry
+		if not geo.mine and (geo.splitter - cameraPos).Magnitude > RENDER_DISTANCE then
+			continue
+		end
+
+		local part = self:_takeBall()
+		if part then
+			local tier = r.tier :: number
+			local research = r.path == "B"
+			part.Color = Config.getOreTier(tier).color
+			part.Size = Vector3.one * BALL_SIZE * (1 + TIER_SIZE_STEP * (tier - 1))
+			local startAt = r.startAt :: number
+			table.insert(self._active, {
+				kind = "route",
+				part = part,
+				geo = geo,
+				spawnAt = startAt,
+				entryAt = startAt,
+				arriveAt = r.deliverAt :: number,
+				dock = if research then geo.dockB else geo.dockA,
+				amount = r.amount :: number,
+				research = research,
 			})
 		end
 	end
@@ -296,8 +402,12 @@ function BallController._render(self: BallController, now: number)
 		local ball = active[i]
 		local geo = ball.geo
 		if now >= ball.arriveAt then
-			if geo.mine then
-				self:_popup(geo.beltEnd, ball.value, now)
+			if ball.kind == "route" and geo.mine then
+				if ball.research then
+					self:_popup(ball.dock, `+{Config.formatNumber(ball.amount)} RD`, RESEARCH_COLOR, now)
+				else
+					self:_popup(ball.dock, `+{Config.formatNumber(ball.amount)}`, CREDIT_COLOR, now)
+				end
 			end
 			self:_returnBall(ball.part)
 			active[i] = active[#active]
@@ -305,6 +415,13 @@ function BallController._render(self: BallController, now: number)
 			continue
 		elseif now < ball.spawnAt then
 			ball.part.CFrame = HIDDEN_CFRAME -- scheduled for a moment from now
+		elseif ball.kind == "route" then
+			-- Belt end -> splitter -> dock, piecewise linear.
+			local t = (now - ball.spawnAt) / math.max(ball.arriveAt - ball.spawnAt, 1e-3)
+			local pos = if t < SPLIT_SHARE
+				then geo.beltEnd:Lerp(geo.splitter, t / SPLIT_SHARE)
+				else geo.splitter:Lerp(ball.dock, (t - SPLIT_SHARE) / (1 - SPLIT_SHARE))
+			ball.part.CFrame = CFrame.new(pos)
 		elseif now < ball.entryAt then
 			local t = (now - ball.spawnAt) / math.max(ball.entryAt - ball.spawnAt, 1e-3)
 			ball.part.CFrame = CFrame.new(geo.drop:Lerp(geo.beltStart, t * t)) -- ease-in like gravity
@@ -334,14 +451,15 @@ function BallController._render(self: BallController, now: number)
 	end
 end
 
-function BallController._popup(self: BallController, at: Vector3, value: number, now: number)
+function BallController._popup(self: BallController, at: Vector3, text: string, color: Color3, now: number)
 	local popup = self:_takePopup()
 	if not popup then
 		return
 	end
 	popup.origin = at + Vector3.new(0, 1.5, 0)
 	popup.bornAt = now
-	popup.label.Text = `+{Config.formatNumber(value)}`
+	popup.label.Text = text
+	popup.label.TextColor3 = color
 	popup.label.TextTransparency = 0
 	popup.label.Visible = true
 	popup.anchor.WorldPosition = popup.origin

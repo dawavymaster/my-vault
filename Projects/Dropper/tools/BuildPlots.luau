@@ -9,7 +9,10 @@
 	  Base         floor
 	  Dropper      Model: Body + Pillar; Body has Attachment DropPoint
 	  Conveyor     Part with Attachments BeltStart / BeltEnd on its top face
-	  CollectZone  glowing pad at the end of the belt
+	  CollectZone  glowing pad at the end of the belt = the Splitter Node
+	  Forge        box over the belt end (Combiner Forge; faded until bought)
+	  PathA / CargoPod           left track -> pays Credits
+	  PathB / ResearchTerminal   right track -> pays Research Data
 	  Sign         Part > SurfaceGui > TextLabel "Owner"
 	  Spawn        where the owner appears
 ]]
@@ -101,6 +104,25 @@ local function buildPlot(index: number, origin: CFrame): Model
 		Enum.Material.Neon
 	)
 	collect.Transparency = 0.2
+
+	-- Combiner Forge over the belt end (DropperService fades it until the upgrade is bought).
+	local forge = part(
+		plot,
+		"Forge",
+		Vector3.new(6, 5, 3),
+		origin * CFrame.new(0, 4.5, BELT_LENGTH / 2 - 1),
+		Color3.fromRGB(255, 110, 40),
+		Enum.Material.CorrodedMetal
+	)
+	forge.Transparency = 0.75
+	forge.CanCollide = false
+
+	-- Splitter tracks: Path A (low tier) left to the Cargo Pod, Path B (high tier) right to the Research Terminal.
+	local splitZ = BELT_LENGTH / 2 + 2.5
+	part(plot, "PathA", Vector3.new(12, 0.6, 2), origin * CFrame.new(-9, 1.3, splitZ), Color3.fromRGB(255, 200, 40), Enum.Material.DiamondPlate)
+	part(plot, "CargoPod", Vector3.new(4, 3, 4), origin * CFrame.new(-17, 2.5, splitZ), Color3.fromRGB(255, 200, 40), Enum.Material.Metal)
+	part(plot, "PathB", Vector3.new(12, 0.6, 2), origin * CFrame.new(9, 1.3, splitZ), Color3.fromRGB(90, 220, 255), Enum.Material.DiamondPlate)
+	part(plot, "ResearchTerminal", Vector3.new(3, 5, 3), origin * CFrame.new(17, 3.5, splitZ), Color3.fromRGB(90, 220, 255), Enum.Material.Neon)
 
 	-- Owner sign behind the dropper.
 	local sign = part(plot, "Sign", Vector3.new(14, 5, 0.6), origin * CFrame.new(0, 6, -20), Color3.fromRGB(30, 30, 40), Enum.Material.SmoothPlastic)

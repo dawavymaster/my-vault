@@ -17,6 +17,7 @@ tags:
 - The server owns everything: drop timer, ball value, arrival time, currency, purchases. Balls are **logical on the server** and **pooled visual parts on the client**.
 - 3 Services (Data, Plot, Dropper) + 2 Controllers (Ball, Shop). Reuses vault `Maid`, `Logger`, `ErrorCodes` and both `Runtime` scripts.
 - Built and playtested in Studio `Place1` on 2026-11-04 (4 plots, shop, floating text, upgrades, caps, unlocks, rate limit).
+- Space Mining factory layer (§8): Combiner Forge (merge queue), Overclock & Heat, Splitter → Credits / Research Data.
 
 ## 1. Instance Hierarchy
 ```
@@ -24,25 +25,31 @@ ReplicatedStorage
   DropperConfig (ModuleScript)    upgrade catalog + all balance math (shared)
   DropperRemotes (ModuleScript)   remote registry
   Maid, Logger, ErrorCodes        vault shared modules (src/shared)
-  DropperNet (Folder, runtime)    BuyUpgrade (RemoteFunction), BallsSpawned (RemoteEvent)
+  DropperNet (Folder, runtime)    BuyUpgrade (RemoteFunction), BallsSpawned, OreRouted, Overclock (RemoteEvents)
 ServerScriptService
   Runtime (Script)                loads Services: Init() all, then Start()
+  OrePool (ModuleScript)          pooled server ore records + state machine (not a Service)
   Services (Folder)
     DataService                   only DataStore user: session lock, retry, autosave, BindToClose
     PlotService                   assigns tagged plots, owner sign, spawns character on plot
-    DropperService                game loop, leaderstats, purchases
+    DropperService                game loop, leaderstats, purchases, factory wiring
+    ForgeService                  Combiner Forge: per-plot FIFO ring buffer, time-sliced merge thread
+    HeatService                   Overclock intent, per-plot Heat, fixed 10 Hz tick, overheat halt
+    SplitterService               tier routing to Path A / B, delayed rewards, OreRouted batches
 StarterPlayer.StarterPlayerScripts
   Runtime (LocalScript)           loads Controllers
   Controllers (Folder)
-    BallController                pooled balls, "+N" floating text
+    BallController                pooled balls + routed ores, "+N" / "+N RD" floating text
     ShopController                currency counter, shop panel, buy requests
+    FactoryController             Research Data counter, Heat bar, hold-to-Overclock button (V / R2)
 StarterGui                        empty: UI is built by ShopController
   (runtime) DropperUI > Currency, ShopButton, Shop > List > Row_<Id>, Toast
 Workspace
   Plots (Folder)
     Plot1..PlotN (Model, tag "DropperPlot", ModelStreamingMode Atomic)
       Base · Dropper (Model > Body > Attachment DropPoint) · Conveyor (Part > Attachments BeltStart, BeltEnd)
-      CollectZone · Sign (SurfaceGui > TextLabel "Owner") · Spawn
+      CollectZone (= Splitter Node) · Forge · PathA + CargoPod · PathB + ResearchTerminal
+      Sign (SurfaceGui > TextLabel "Owner") · Spawn
   ClientBalls (Folder, client only)   ball pool
 ```
 
@@ -102,8 +109,9 @@ Cost = `floor(baseCost × growth ^ level)` ([[Pricing Curves and Upgrade Costs]]
 DataStore `DropperData_v1`, key `player_<UserId>`, owner `DataService`.
 ```lua
 type Stored = { lock: { jobId: string, time: number }?, data: Profile }
-type Profile = { version: number, currency: number, totalEarned: number, upgrades: { [UpgradeId]: number } }
+type Profile = { version: number, currency: number, totalEarned: number, research: number, upgrades: { [UpgradeId]: number } }
 ```
+- `DATA_VERSION` 2 added `research`; v1 saves load with `research = 0` (`DataService.sanitize`).
 
 ## 7. Test Checklist
 - [x] Solo Play: plot assigned, character on plot, balls fall, currency rises, "+N" shows.
@@ -113,6 +121,30 @@ type Profile = { version: number, currency: number, totalEarned: number, upgrade
 - [x] Published place: leave and rejoin keeps currency + levels; shutdown saves (user-verified 2026-11-04).
 - [x] Unit spec `tests/DropperConfig.spec.luau`: 10/10 (2026-11-04, Studio with a describe/it/expect shim; no Jest in DevPackages).
 - [x] DataService against a mock store: 27/27. Covers first join, autosave keeps the lock, leave releases it, rejoin restores currency, levels and totalEarned. Also a live foreign lock blocks, a stale lock is taken over, a lost lock never overwrites, sanitize (NaN/inf/negative/over-cap/unknown keys), shutdown saves all, retry after 2 failures, and the Studio fallback never saves.
+
+## 8. Space Mining Factory
+```mermaid
+flowchart LR
+  D[Dropper: tier-1 ore<br/>interval / Overclock mult] --> B[Belt end]
+  B -- Forge owned and queue not full --> Q[ForgeService FIFO ring buffer]
+  B -- otherwise --> SP
+  Q --> M{Same-tier partner waiting?}
+  M -- yes --> N[Destroy both, make tier+1<br/>re-queue if FORGE_CHAIN_MERGES]
+  N --> Q
+  M -- no --> W[Wait slot per tier]
+  W -- FORGE_MAX_WAIT or top tier --> SP{Splitter: tier >= SPLITTER_RESEARCH_MIN_TIER?}
+  SP -- no --> A[Path A: Cargo Pod<br/>+Credits after PATH_TRAVEL_TIME]
+  SP -- yes --> R[Path B: Research Terminal<br/>+Research Data instead]
+  H[HeatService 10 Hz tick] -. x3 speed / halt 30 s .-> D
+```
+- **Combiner Forge** is a 1-level upgrade (2,500, unlocks at 1,000 earned). Merge value = `(a + b) × ORE_TIERS[n+1].mergeBonus`; 5 tiers (Iron Ore → Void Crystal).
+- **Forge loop:** one thread for all plots. It stops and yields (`task.wait()`) after `FORGE_BUDGET` (1 ms) per frame, so a backlog spreads over frames instead of stalling Heartbeat. The ring buffer has O(1) push/pop and no shifting. Each ore has a state machine (`belt → queued → waiting → out → transit → free`), and each hand-off checks it, so duplicate or stale ores are rejected (`GEN_001`).
+- **Overclock:** the client sends only `Overclock(true/false)` on change. The server checks the type, plot ownership and an 8 msg/s token bucket, and ignores holds during the penalty. Heat: +15/s held, −5/s released, clamped 0–100. At 100 every dropper on the plot is halted for 30 s, without a burst on restart. Replicated attributes: `Heat`, `Overclock`, `OverheatUntil`.
+- **Heat tick:** one Heartbeat with a fixed 0.1 s accumulator (catch-up limited to 5 steps). Rates stay exact at any frame rate, there are no per-plot threads, and `Heat` is only written when its integer value changes.
+- **Splitter:** the reward lands when the ore reaches the pod or terminal. Route records are pooled and reused after `FireAllClients`, which serializes them immediately.
+- **Balance (2026-11-04 playtest):** with chain merges at threshold 3, fast plots sent every ore to Research and Credits stopped. Tuned to threshold 4 and wait 1.5 s: slow plot gives +123 Credits / 0 RD per 12 s, fast plot +156 Credits / +10 RD per 12 s.
+- **Tests:** `DropperConfig.spec` 15/15. Studio probe: 108 merges, 0 rejected. Heat matches 15/s and 5/s. Overheat halts drops and drains the belt. A hold during the penalty is ignored. Bad payloads log `NET_101`, spam logs `NET_102`. Ores render on the side paths.
+- **Next:** Research Data has no sink yet (e.g. a research tree unlocking tiers or a higher forge cap).
 
 ## Related
 - [[Tycoon Plots and Droppers End to End]] · [[Pricing Curves and Upgrade Costs]] · [[Object Pooling]] · [[Tycoon Plot Layout and Plot Assignment]]

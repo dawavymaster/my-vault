@@ -7,6 +7,8 @@
 
 	BuyUpgrade   RemoteFunction  Client -> Server  (id: UpgradeId) -> BuyResult
 	BallsSpawned RemoteEvent     Server -> Client  (batch: { BallSpawn })   visuals only, never trusted back
+	OreRouted    RemoteEvent     Server -> Client  (batch: { OreRoute })    splitter output, visuals only
+	Overclock    RemoteEvent     Client -> Server  (holding: boolean)       intent only; HeatService owns all heat math
 ]]
 
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
@@ -24,6 +26,18 @@ export type BallSpawn = {
 	arriveAt: number, -- reaches BeltEnd and is collected
 	value: number,
 }
+
+-- One ore leaving the splitter. Times are server time.
+export type OreRoute = {
+	plot: string,
+	tier: number,
+	path: "A" | "B", -- A: Cargo Pod (Credits), B: Research Terminal (Research Data)
+	amount: number, -- the reward that lands on arrival (Credits or Research Data)
+	startAt: number, -- leaves the belt end / forge output
+	deliverAt: number, -- reaches the pod or terminal
+}
+
+export type RemoteName = "BuyUpgrade" | "BallsSpawned" | "OreRouted" | "Overclock"
 
 local Remotes = {}
 
@@ -64,8 +78,21 @@ function Remotes.createBallsSpawned(): RemoteEvent
 	return r
 end
 
+-- SERVER. Idempotent, does not yield. For OreRouted and Overclock.
+function Remotes.createEvent(name: "OreRouted" | "Overclock"): RemoteEvent
+	local f = folder()
+	local existing = f:FindFirstChild(name)
+	if existing and existing:IsA("RemoteEvent") then
+		return existing
+	end
+	local r = Instance.new("RemoteEvent")
+	r.Name = name
+	r.Parent = f
+	return r
+end
+
 -- CLIENT. Yields up to TIMEOUT seconds; nil if missing.
-function Remotes.waitFor(name: "BuyUpgrade" | "BallsSpawned"): Instance?
+function Remotes.waitFor(name: RemoteName): Instance?
 	local f = ReplicatedStorage:WaitForChild(FOLDER_NAME, TIMEOUT)
 	return if f then f:WaitForChild(name, TIMEOUT) else nil
 end

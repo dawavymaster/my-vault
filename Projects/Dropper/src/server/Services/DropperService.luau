@@ -4,9 +4,12 @@
 	The game loop. For every owned plot it:
 	  1. drops balls on a timer (value fixed by the server at spawn),
 	  2. tracks each ball's arrival time at the collect zone (no physics parts on the server),
-	  3. adds the ball's value to the owner's Currency when it arrives,
+	  3. hands each ball (an OrePool ore) at the belt end to the Combiner Forge (ForgeService) if the
+	     plot owns it, else straight to the Splitter (SplitterService), which pays Currency (Path A)
+	     or Research Data (Path B) through the reward sink wired in Init,
 	  4. tells clients about new balls so they can draw them (BallsSpawned, batched),
-	and it handles validated upgrade purchases (BuyUpgrade).
+	  5. applies Overclock speed / Overheat halt from HeatService to the drop timer,
+	and it handles validated upgrade purchases (BuyUpgrade). Factory flow: README §8.
 
 	Why balls are "logical" on the server: LihFolk "Tycoon Plots and Droppers End to End" §1 and §7
 	(the "dropper trap": hundreds of physical server parts per server). The server owns value and
@@ -29,8 +32,13 @@ local Logger = require(ReplicatedStorage:WaitForChild("Logger"))
 local Maid = require(ReplicatedStorage:WaitForChild("Maid"))
 local Remotes = require(ReplicatedStorage:WaitForChild("DropperRemotes"))
 
+local OrePool = require(script.Parent.Parent:WaitForChild("OrePool"))
+
 local DataService = require(script.Parent:WaitForChild("DataService"))
+local ForgeService = require(script.Parent:WaitForChild("ForgeService"))
+local HeatService = require(script.Parent:WaitForChild("HeatService"))
 local PlotService = require(script.Parent:WaitForChild("PlotService"))
+local SplitterService = require(script.Parent:WaitForChild("SplitterService"))
 
 local log = Logger.new("DropperService")
 
@@ -45,12 +53,13 @@ local BROADCAST_INTERVAL = 0.1 -- batch BallsSpawned to at most 10 fires per sec
 -- Types
 --------------------------------------------------------------------------------
 
-type Ball = { arriveAt: number, value: number }
+type Ball = OrePool.Ore -- state "belt" while on the conveyor
 
 type PlayerState = {
 	profile: DataService.Profile,
 	stats: Config.Stats,
 	currencyValue: NumberValue, -- leaderstats.Currency
+	researchValue: NumberValue, -- leaderstats["Research Data"]
 	plot: PlotService.PlotInfo?, -- nil = visitor (no free plot)
 	nextDropAt: number,
 	lastEntryAt: number, -- when the last ball landed on the belt (enforces spacing)
@@ -100,6 +109,15 @@ function DropperService.Init(self: DropperService)
 	DataService:OnProfileLoaded(function(player: Player, profile: DataService.Profile)
 		self:_setupPlayer(player, profile)
 	end)
+
+	-- Factory wiring: forge output -> splitter -> reward. Callbacks instead of requires keep the
+	-- dependency graph one-way (DropperService -> Forge/Splitter/Heat, never back).
+	ForgeService:SetOutput(function(player: Player, ore: OrePool.Ore, now: number)
+		self:_route(player, ore, now)
+	end)
+	SplitterService:SetRewardSink(function(player: Player, path: Config.Path, amount: number)
+		self:_reward(player, path, amount)
+	end)
 end
 
 function DropperService.Start(self: DropperService)
@@ -114,6 +132,12 @@ function DropperService.Start(self: DropperService)
 	end)
 
 	self._maid:Give(Players.PlayerRemoving:Connect(function(player: Player)
+		local state = self._states[player]
+		if state then
+			for _, ball in state.balls do
+				OrePool.release(ball)
+			end
+		end
 		self._states[player] = nil
 		self._lastBuy[player] = nil
 	end))
@@ -141,6 +165,10 @@ function DropperService._setupPlayer(self: DropperService, player: Player, profi
 	currencyValue.Name = "Currency"
 	currencyValue.Value = profile.currency
 	currencyValue.Parent = leaderstats
+	local researchValue = Instance.new("NumberValue")
+	researchValue.Name = "Research Data"
+	researchValue.Value = profile.research
+	researchValue.Parent = leaderstats
 	leaderstats.Parent = player -- destroyed with the player; nothing to clean
 
 	local now = Workspace:GetServerTimeNow()
@@ -148,6 +176,7 @@ function DropperService._setupPlayer(self: DropperService, player: Player, profi
 		profile = profile,
 		stats = Config.computeStats(profile.upgrades),
 		currencyValue = currencyValue,
+		researchValue = researchValue,
 		plot = PlotService:Assign(player),
 		nextDropAt = now + 1,
 		lastEntryAt = 0,
@@ -155,6 +184,9 @@ function DropperService._setupPlayer(self: DropperService, player: Player, profi
 		dirty = false,
 	}
 	self._states[player] = state
+	if state.plot then
+		HeatService:Register(player) -- only plot owners can overclock
+	end
 	self:_publish(player, state)
 end
 
@@ -166,6 +198,15 @@ function DropperService._publish(_self: DropperService, player: Player, state: P
 	end
 	player:SetAttribute("TotalEarned", state.profile.totalEarned)
 	state.currencyValue.Value = state.profile.currency
+	state.researchValue.Value = state.profile.research
+	if state.plot then
+		local model = state.plot.model
+		model:SetAttribute("ForgeEnabled", state.stats.forge) -- display only
+		local forgePart = model:FindFirstChild("Forge")
+		if forgePart and forgePart:IsA("BasePart") then
+			forgePart.Transparency = if state.stats.forge then 0 else 0.75
+		end
+	end
 end
 
 --------------------------------------------------------------------------------
@@ -177,25 +218,33 @@ function DropperService._step(self: DropperService, now: number)
 		local plot = state.plot
 		if plot then
 			-- 1. Drop on schedule. If the server hitched, skip missed drops instead of bursting.
-			if now >= state.nextDropAt then
-				self:_drop(state, plot, now)
-				state.nextDropAt += state.stats.dropInterval
+			--    Overheat halts every dropper on the plot; Overclock divides the interval.
+			local speed, halted = HeatService:GetDropModifiers(player)
+			local interval = state.stats.dropInterval / speed
+			if halted then
+				state.nextDropAt = math.max(state.nextDropAt, now + interval) -- no burst on restart
+			elseif now >= state.nextDropAt then
+				self:_drop(state, plot, now, interval)
+				state.nextDropAt += interval
 				if state.nextDropAt < now then
-					state.nextDropAt = now + state.stats.dropInterval
+					state.nextDropAt = now + interval
 				end
+			elseif state.nextDropAt - now > interval then
+				state.nextDropAt = now + interval -- overclock just started: do not wait out the slow interval
 			end
 
-			-- 2. Collect arrivals. Swap-remove keeps this O(n) with no table churn.
+			-- 2. Belt end: into the forge if owned (a full queue skips it), else straight to the splitter.
+			--    Swap-remove keeps this O(n) with no table churn.
 			local balls = state.balls
 			local i = 1
 			while i <= #balls do
 				local ball = balls[i]
 				if now >= ball.arriveAt then
-					state.profile.currency += ball.value
-					state.profile.totalEarned += ball.value
-					state.dirty = true
 					balls[i] = balls[#balls]
 					balls[#balls] = nil
+					if not (state.stats.forge and ForgeService:Enqueue(player, ball, now)) then
+						self:_route(player, ball, now)
+					end
 				else
 					i += 1
 				end
@@ -207,8 +256,12 @@ function DropperService._step(self: DropperService, now: number)
 			state.dirty = false
 			state.currencyValue.Value = state.profile.currency
 			player:SetAttribute("TotalEarned", state.profile.totalEarned)
+			state.researchValue.Value = state.profile.research
 		end
 	end
+
+	-- Splitter deliveries (rewards) and its client batch run on this same loop.
+	SplitterService:Step(now)
 
 	-- 3. Batched broadcast so every client can draw every plot.
 	if #self._outbox > 0 and now - self._lastBroadcast >= BROADCAST_INTERVAL then
@@ -224,7 +277,13 @@ end
 
 -- Schedules 1 ball (+1 on a Multi-Drop roll). A ball only enters the belt if it keeps
 -- BALL_SPACING from the previous one, so belt speed caps throughput (speed / spacing).
-function DropperService._drop(self: DropperService, state: PlayerState, plot: PlotService.PlotInfo, now: number)
+function DropperService._drop(
+	self: DropperService,
+	state: PlayerState,
+	plot: PlotService.PlotInfo,
+	now: number,
+	interval: number
+)
 	local stats = state.stats
 	local count = if self._rng:NextNumber() < stats.extraBallChance then 2 else 1
 	local gap = Config.BALL_SPACING / stats.beltSpeed
@@ -234,12 +293,14 @@ function DropperService._drop(self: DropperService, state: PlayerState, plot: Pl
 	for _ = 1, count do
 		local earliestEntry = now + Config.FALL_TIME
 		local entryAt = math.max(earliestEntry, state.lastEntryAt + gap)
-		if entryAt - earliestEntry > stats.dropInterval then
+		if entryAt - earliestEntry > interval then
 			break -- belt saturated: this drop is lost (upgrade Conveyor Speed!)
 		end
 		state.lastEntryAt = entryAt
 		local arriveAt = entryAt + travel
-		table.insert(state.balls, { arriveAt = arriveAt, value = value })
+		local ore = OrePool.acquire(1, value, "belt") -- every drop is tier 1; the forge makes the rest
+		ore.arriveAt = arriveAt
+		table.insert(state.balls, ore)
 		table.insert(self._outbox, {
 			plot = plot.model.Name,
 			spawnAt = entryAt - Config.FALL_TIME,
@@ -248,6 +309,34 @@ function DropperService._drop(self: DropperService, state: PlayerState, plot: Pl
 			value = value,
 		})
 	end
+end
+
+--------------------------------------------------------------------------------
+-- Factory hand-offs
+--------------------------------------------------------------------------------
+
+-- Belt end / forge output -> splitter. An ore whose owner has gone is just released.
+function DropperService._route(self: DropperService, player: Player, ore: OrePool.Ore, now: number)
+	local state = self._states[player]
+	local plot = if state then state.plot else nil
+	if not (plot and SplitterService:Route(player, plot.model.Name, ore, now)) then
+		OrePool.release(ore)
+	end
+end
+
+-- Splitter delivery: Path A pays Currency (and lifetime earnings), Path B pays Research Data.
+function DropperService._reward(self: DropperService, player: Player, path: Config.Path, amount: number)
+	local state = self._states[player]
+	if not state then
+		return
+	end
+	if path == "A" then
+		state.profile.currency += amount
+		state.profile.totalEarned += amount
+	else
+		state.profile.research += amount
+	end
+	state.dirty = true
 end
 
 --------------------------------------------------------------------------------

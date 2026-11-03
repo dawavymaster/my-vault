@@ -18,7 +18,7 @@
 -- Types
 --------------------------------------------------------------------------------
 
--- One of: "BallValue" | "DropperSpeed" | "ConveyorSpeed" | "MultiDrop" | "BallMultiplier".
+-- One of: "BallValue" | "DropperSpeed" | "ConveyorSpeed" | "MultiDrop" | "BallMultiplier" | "CombinerForge".
 -- Kept as `string` because strict mode widens string singletons in generic for-loops;
 -- getUpgrade() asserts and isUpgradeId() checks untrusted input at runtime.
 export type UpgradeId = string
@@ -48,7 +48,12 @@ export type Stats = {
 	beltSpeed: number, -- studs per second
 	extraBallChance: number, -- 0..1, chance of one extra ball per drop
 	multiplier: number, -- applied to every ball
+	forge: boolean, -- Combiner Forge owned: belt ores go through the merge queue
 }
+
+-- Space Mining factory (README §8).
+export type OreTier = { name: string, color: Color3, mergeBonus: number }
+export type Path = "A" | "B" -- A: Cargo Pod (Credits), B: Research Terminal (Research Data)
 
 --------------------------------------------------------------------------------
 -- Tunables (see README "Balancing" before changing)
@@ -57,7 +62,7 @@ export type Stats = {
 local Config = {}
 
 Config.STORE_NAME = "DropperData_v1"
-Config.DATA_VERSION = 1
+Config.DATA_VERSION = 2 -- v2: + research (missing on v1 saves -> 0)
 Config.PLOT_TAG = "DropperPlot" -- CollectionService tag on every plot Model
 
 Config.BASE_DROP_INTERVAL = 2.0 -- seconds, level 0
@@ -73,6 +78,41 @@ Config.MULTI_DROP_PER_LEVEL = 0.05 -- +5% extra-ball chance per level
 Config.MULTIPLIER_PER_LEVEL = 2 -- each BallMultiplier level doubles every ball
 
 Config.STARTING_CURRENCY = 0
+
+--------------------------------------------------------------------------------
+-- Factory tunables: Combiner Forge, Overclock & Heat, Splitter (README §8)
+--------------------------------------------------------------------------------
+
+-- Merge tier table. Two ores of tier n -> one ore of tier n + 1 worth (a + b) * ORE_TIERS[n + 1].mergeBonus,
+-- so merging always beats selling both. The last tier never merges.
+local ORE_TIERS: { OreTier } = {
+	{ name = "Iron Ore", color = Color3.fromRGB(190, 140, 100), mergeBonus = 1 },
+	{ name = "Cobalt", color = Color3.fromRGB(70, 130, 255), mergeBonus = 1.25 },
+	{ name = "Titanium", color = Color3.fromRGB(220, 225, 235), mergeBonus = 1.3 },
+	{ name = "Iridium", color = Color3.fromRGB(255, 200, 40), mergeBonus = 1.4 },
+	{ name = "Void Crystal", color = Color3.fromRGB(190, 70, 255), mergeBonus = 1.5 },
+}
+Config.MAX_ORE_TIER = #ORE_TIERS
+
+-- Combiner Forge (ForgeService)
+Config.FORGE_QUEUE_CAPACITY = 64 -- ring buffer slots per plot; an ore arriving at a full queue skips the forge
+Config.FORGE_MAX_WAIT = 1.5 -- seconds an ore waits for a same-tier partner before leaving unmerged
+Config.FORGE_CHAIN_MERGES = true -- merged ores re-enter the queue (4 x T1 -> T3); false = straight to the splitter
+Config.FORGE_BUDGET = 0.001 -- seconds of forge work per frame before the loop yields (1 ms of a 16.7 ms frame)
+
+-- Overclock & Heat (HeatService)
+Config.OVERCLOCK_MULTIPLIER = 3 -- drop speed while held (interval / 3)
+Config.HEAT_MAX = 100
+Config.HEAT_RISE_PER_SEC = 15 -- while overclock is held: 0 -> 100 in 6.7 s
+Config.HEAT_DECAY_PER_SEC = 5 -- while released
+Config.OVERHEAT_PENALTY = 30 -- seconds every dropper on the plot stays off after reaching HEAT_MAX
+Config.HEAT_TICK = 0.1 -- fixed simulation step (10 Hz)
+Config.OVERCLOCK_RATE = 8 -- max hold start/stop messages per second per player (token bucket)
+
+-- Splitter (SplitterService)
+Config.SPLITTER_RESEARCH_MIN_TIER = 4 -- tier >= this takes Path B (Research Terminal); lower takes Path A (Cargo Pod)
+Config.RESEARCH_PER_VALUE = 0.1 -- Research Data per point of ore value on Path B (min 1 per ore)
+Config.PATH_TRAVEL_TIME = 1.5 -- seconds from the splitter to the pod/terminal; the reward lands on arrival
 
 --------------------------------------------------------------------------------
 -- Upgrade catalog
@@ -129,9 +169,19 @@ local UPGRADES: { [UpgradeId]: UpgradeDef } = {
 		growth = 8,
 		unlock = { kind = "TotalEarned", amount = 100_000 },
 	},
+	CombinerForge = {
+		id = "CombinerForge",
+		name = "Combiner Forge",
+		description = "Merges 2 same-tier ores into 1 higher-tier ore worth more.",
+		maxLevel = 1,
+		baseCost = 2_500,
+		growth = 1,
+		unlock = { kind = "TotalEarned", amount = 1_000 },
+	},
 }
 
-local ORDER: { UpgradeId } = { "BallValue", "DropperSpeed", "ConveyorSpeed", "MultiDrop", "BallMultiplier" }
+local ORDER: { UpgradeId } =
+	{ "BallValue", "DropperSpeed", "ConveyorSpeed", "MultiDrop", "CombinerForge", "BallMultiplier" }
 -- Display order in the shop (a function so the element type stays `UpgradeId` across modules).
 function Config.order(): { UpgradeId }
 	return ORDER
@@ -211,6 +261,7 @@ function Config.computeStats(levels: Levels): Stats
 		beltSpeed = Config.BASE_BELT_SPEED + Config.BELT_SPEED_PER_LEVEL * lvl(levels, "ConveyorSpeed"),
 		extraBallChance = math.clamp(Config.MULTI_DROP_PER_LEVEL * lvl(levels, "MultiDrop"), 0, 1),
 		multiplier = Config.MULTIPLIER_PER_LEVEL ^ lvl(levels, "BallMultiplier"),
+		forge = lvl(levels, "CombinerForge") >= 1,
 	}
 end
 
@@ -234,9 +285,59 @@ function Config.effectText(id: UpgradeId, levels: Levels): string
 		return pair(string.format("%.1f st/s", now.beltSpeed), string.format("%.1f st/s", nxt.beltSpeed))
 	elseif id == "MultiDrop" then
 		return pair(`{math.round(now.extraBallChance * 100)}%`, `{math.round(nxt.extraBallChance * 100)}%`)
+	elseif id == "CombinerForge" then
+		return pair(if now.forge then "On" else "Off", "On")
 	else
 		return pair(`x{now.multiplier}`, `x{nxt.multiplier}`)
 	end
+end
+
+--------------------------------------------------------------------------------
+-- Factory math (pure: the services own the state, these own the numbers)
+--------------------------------------------------------------------------------
+
+function Config.getOreTier(tier: number): OreTier
+	local def = ORE_TIERS[tier]
+	assert(def, `DropperConfig: unknown ore tier '{tier}'`)
+	return def
+end
+
+-- Safe check for untrusted values: an integer tier inside the table.
+function Config.isOreTier(value: unknown): boolean
+	if typeof(value) ~= "number" then
+		return false
+	end
+	local n = value :: number
+	return n % 1 == 0 and n >= 1 and n <= Config.MAX_ORE_TIER
+end
+
+-- Value of the ore made from two tier-`tier` ores worth `a` and `b`. nil at the top tier (cannot merge).
+function Config.mergeValue(tier: number, a: number, b: number): number?
+	if tier >= Config.MAX_ORE_TIER then
+		return nil
+	end
+	return (a + b) * Config.getOreTier(tier + 1).mergeBonus
+end
+
+function Config.splitPath(tier: number): Path
+	return if tier >= Config.SPLITTER_RESEARCH_MIN_TIER then "B" else "A"
+end
+
+function Config.researchFor(value: number): number
+	return math.max(1, math.floor(value * Config.RESEARCH_PER_VALUE))
+end
+
+-- One fixed step of the heat model. Returns the new heat and true when this step overheats.
+-- The caller forces `holding` false while the plot is in its overheat penalty.
+function Config.stepHeat(heat: number, holding: boolean, dt: number): (number, boolean)
+	if holding then
+		local nextHeat = heat + Config.HEAT_RISE_PER_SEC * dt
+		if nextHeat >= Config.HEAT_MAX then
+			return Config.HEAT_MAX, true
+		end
+		return nextHeat, false
+	end
+	return math.max(0, heat - Config.HEAT_DECAY_PER_SEC * dt), false
 end
 
 --------------------------------------------------------------------------------

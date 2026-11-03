@@ -45,6 +45,7 @@ export type Profile = {
 	version: number,
 	currency: number,
 	totalEarned: number, -- lifetime; drives the Ball Multiplier unlock
+	research: number, -- Research Data (Splitter Path B); added in DATA_VERSION 2
 	upgrades: Config.Levels,
 }
 
@@ -102,9 +103,10 @@ function DataService.sanitize(raw: unknown): Profile
 	end
 	local currency = nonNegativeNumber(data.currency, Config.STARTING_CURRENCY)
 	return {
-		version = Config.DATA_VERSION, -- migrations by version go here when the schema changes
+		version = Config.DATA_VERSION, -- v1 -> v2: `research` missing, defaults to 0 below
 		currency = currency,
 		totalEarned = math.max(nonNegativeNumber(data.totalEarned, 0), currency),
+		research = nonNegativeNumber(data.research, 0),
 		upgrades = levels,
 	}
 end
