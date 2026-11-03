@@ -88,8 +88,8 @@ export type Path = "A" | "B" -- A: Cargo Pod (Credits), B: Research Terminal (Re
 local Config = {}
 
 Config.STORE_NAME = "DropperData_v1"
-Config.DATA_VERSION = 6 -- v2: + research; v3: + unlockedResearch; v4: + rebirths; v5: + drones, equippedDrones;
--- v6: + scrap, drone level (missing -> 0 / level 1)
+Config.DATA_VERSION = 7 -- v2: + research; v3: + unlockedResearch; v4: + rebirths; v5: + drones, equippedDrones;
+-- v6: + scrap, drone level (missing -> 0 / level 1); v7: + drillSlots (missing -> { 1 })
 Config.PLOT_TAG = "DropperPlot" -- CollectionService tag on every plot Model
 
 Config.BASE_DROP_INTERVAL = 2.0 -- seconds, level 0
@@ -141,6 +141,20 @@ Config.ORE_GRADE_PER_LEVEL = 0.04 -- +4% chance per level that a drop is tier 2 
 Config.HEAT_SINK_FACTOR = 0.9 -- heat rise *= 0.9 per level (5 levels: x0.59)
 Config.CRYO_VENT_SECONDS = 4 -- -4 s overheat penalty per level (5 levels: 30 s -> 10 s)
 Config.CARGO_CONTRACT_PER_LEVEL = 0.1 -- +10% Path A Credits per level (10 levels: x2)
+
+-- Multi-Drill plot expansion. Each plot has 4 drill pads (DrillSlots > DrillSlot_1..4, built by
+-- tools/BuildPlots). Slot 1 is free and always owned; the rest are bought in order with Currency
+-- (PurchaseDrillSlot). Every owned slot drops on its own timer with the same global upgrade stats;
+-- all slots share the main belt, so Conveyor Speed still caps total throughput. Reset on Rebirth.
+export type DrillSlotDef = { Index: number, Cost: number, UnlockedByDefault: boolean? }
+Config.DrillSlots = table.freeze({
+	table.freeze({ Index = 1, Cost = 0, UnlockedByDefault = true }),
+	table.freeze({ Index = 2, Cost = 15_000 }),
+	table.freeze({ Index = 3, Cost = 100_000 }),
+	table.freeze({ Index = 4, Cost = 500_000 }),
+} :: { DrillSlotDef })
+Config.MAX_DRILL_SLOTS = #Config.DrillSlots
+Config.SLOT_PURCHASE_COOLDOWN = 0.5 -- seconds between drill-slot purchase requests per player
 
 -- Rebirth (RebirthService). Needs the Supernova Protocol node + REBIRTH cost in Currency.
 -- Resets Currency and every Currency-paid upgrade; keeps Research Data, research upgrades, the tech tree
@@ -343,6 +357,38 @@ end
 
 function Config.rebirthMultiplier(rebirths: number): number
 	return 1 + Config.REBIRTH_BONUS * rebirths
+end
+
+-- Safe check for untrusted slot indices (remote args, saved data): an integer 1..MAX_DRILL_SLOTS.
+function Config.isDrillSlotIndex(value: unknown): boolean
+	if typeof(value) ~= "number" then
+		return false
+	end
+	local n = value :: number
+	return n % 1 == 0 and n >= 1 and n <= Config.MAX_DRILL_SLOTS
+end
+
+-- Owned slots for a new player and right after a Rebirth: every UnlockedByDefault slot ({ 1 }).
+function Config.defaultDrillSlots(): { number }
+	local owned = {}
+	for _, def in Config.DrillSlots do
+		if def.UnlockedByDefault then
+			table.insert(owned, def.Index)
+		end
+	end
+	return owned
+end
+
+-- 15000 -> "15,000" (prompt text; formatNumber abbreviates instead).
+function Config.formatCommas(n: number): string
+	local s = tostring(math.floor(n))
+	local out = s:reverse():gsub("(%d%d%d)", "%1,"):reverse()
+	return (out:gsub("^,", ""))
+end
+
+-- "Unlock Drill #2: $15,000", always from the config so the prompt and the server agree.
+function Config.drillSlotPromptText(index: number): string
+	return `Unlock Drill #{index}: $ {Config.formatCommas(Config.DrillSlots[index].Cost)}`
 end
 
 -- What an upgrade's cost is paid in.

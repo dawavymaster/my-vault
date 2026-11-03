@@ -55,6 +55,7 @@ export type Profile = {
 	drones: { [string]: StoredDrone }, -- unique id -> record
 	equippedDrones: { string }, -- ids, at most DroneConfig.MAX_EQUIPPED, each in `drones`
 	scrap: number, -- Scrap from salvaging (DATA_VERSION 6). Never reset by RebirthService.
+	drillSlots: { number }, -- owned drill slot indices, sorted, always includes 1 (DATA_VERSION 7). Reset by Rebirth.
 }
 
 export type StoredDrone = { rarity: DroneConfig.Rarity, hatchedAt: number, level: number } -- level added in v6
@@ -102,6 +103,21 @@ local function nonNegativeNumber(value: unknown, fallback: number): number
 		return fallback -- rejects NaN, inf and negatives
 	end
 	return value
+end
+
+-- v6 and older saves have no drillSlots -> the defaults ({ 1 }). Otherwise keep valid unique indices,
+-- always include the default slots, and sort so iteration order is stable.
+local function sanitizeDrillSlots(raw: unknown): { number }
+	local owned = Config.defaultDrillSlots()
+	if typeof(raw) == "table" then
+		for _, v in raw :: { any } do
+			if Config.isDrillSlotIndex(v) and not table.find(owned, v) then
+				table.insert(owned, v)
+			end
+		end
+	end
+	table.sort(owned)
+	return owned
 end
 
 -- Protocol rule 7: never trust stored data. Unknown keys are dropped, levels clamped to the catalog.
@@ -184,6 +200,7 @@ function DataService.sanitize(raw: unknown): Profile
 		drones = drones,
 		equippedDrones = equipped,
 		scrap = math.floor(nonNegativeNumber(data.scrap, 0)),
+		drillSlots = sanitizeDrillSlots(data.drillSlots),
 	}
 end
 
@@ -295,6 +312,7 @@ function DataService._save(self: DataService, player: Player, release: boolean):
 	end
 	snapshot.drones = drones
 	snapshot.equippedDrones = table.clone(profile.equippedDrones)
+	snapshot.drillSlots = table.clone(profile.drillSlots)
 
 	self._pendingSaves += 1
 	local ok = withRetry("Save", function()

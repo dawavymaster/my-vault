@@ -4,7 +4,8 @@
 	Rebirth: trade the current run for a permanent ore value bonus.
 	  Requires  the Supernova Protocol tech-tree node (ResearchService:CanRebirth)
 	            and Config.rebirthCost(rebirths) Currency on hand
-	  Resets    Currency to 0, every Currency-paid upgrade to level 0 (Combiner Forge included)
+	  Resets    Currency to 0, every Currency-paid upgrade to level 0 (Combiner Forge included),
+	            drill slots back to the defaults ({ 1 }: Slot 1 is re-granted by Config.defaultDrillSlots)
 	  Keeps     Research Data, Research-paid upgrades, the tech tree, lifetime earnings (totalEarned),
 	            Mining Drones (profile.drones + equippedDrones, levels included) and Scrap
 	            (profile.scrap): never touched below, on purpose
@@ -134,6 +135,9 @@ function RebirthService.Rebirth(self: RebirthService, player: Player): (boolean,
 			profile.upgrades[id] = 0
 		end
 	end
+	-- Drill slot reset hook: back to the default slots (Slot 1 re-granted). DropperService:RefreshStats
+	-- below rebuilds the per-slot drop timers and the pad visuals from this list.
+	profile.drillSlots = Config.defaultDrillSlots()
 	profile.rebirths += 1
 	-- profile.drones / profile.equippedDrones / profile.scrap are deliberately NOT reset:
 	-- drones, their levels and Scrap persist through rebirth.

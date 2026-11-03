@@ -52,12 +52,14 @@ StarterPlayer.StarterPlayerScripts
     RebirthController             REBIRTH button (after Supernova Protocol) + confirm dialog
     DroneController               equipped drones follow every player (pooled anchored parts, lerped)
     DroneInventoryController      DRONES (G) hangar: cards, EQUIP/UNEQUIP, LV UP, SCRAP select + batch SALVAGE
+    DrillController               owner-only "Unlock Drill #n" prompts on locked drill pads
 StarterGui                        empty: UI is built by ShopController
   (runtime) DropperUI > Currency, ShopButton, Shop > List > Row_<Id>, Toast
 Workspace
   Plots (Folder)
     Plot1..PlotN (Model, tag "DropperPlot", ModelStreamingMode Atomic)
-      Base · Dropper (Model > Body > Attachment DropPoint) · Conveyor (Part > Attachments BeltStart, BeltEnd)
+      Base · Conveyor (Part > Attachments BeltStart, BeltEnd)
+      DrillSlots (Folder) > DrillSlot_1..4 (Model, attr SlotIndex/Owned): Pad · Drill (Body > DropPoint) · Rail (2-4: RailStart, RailEnd)
       CollectZone (= Splitter Node) · Forge · PathA + CargoPod · PathB + ResearchTerminal
       Sign (SurfaceGui > TextLabel "Owner") · Spawn
   ClientBalls (Folder, client only)   ball pool
@@ -82,7 +84,10 @@ flowchart LR
 
 **Manual, per plot:**
 1. Make a Model `Plot1` in a `Workspace.Plots` folder. In the Tag Editor give it the tag `DropperPlot`. Set `ModelStreamingMode = Atomic`.
-2. Make a Model `Dropper` with a Part `Body`. Add an Attachment `DropPoint` under the Body where balls should appear.
+2. Make a Folder `DrillSlots` with Models `DrillSlot_1..4`.
+   - Each slot has a Part `Pad` and a Model `Drill` with an Attachment `DropPoint`.
+   - Slots 2–4 also need a Part `Rail` with Attachments `RailStart` and `RailEnd`, where `RailEnd` sits at BeltStart.
+   - Legacy option: a single Model `Dropper` with a `DropPoint` still works as slot 1.
 3. Make a Part `Conveyor` (e.g. 4 × 1 × 24). Add an Attachment `BeltStart` on its top face below the DropPoint and an Attachment `BeltEnd` on the top face at the far end.
 4. Make a Part `CollectZone` just past BeltEnd (it is decoration only; the server collects by time).
 5. Optional: a Part `Spawn` (the owner teleports here) and a Part `Sign` with SurfaceGui > TextLabel named `Owner`.
@@ -279,6 +284,46 @@ flowchart TD
   - Rebirth kept the Scrap and the levels. Sanitize clamps and defaults correctly.
   - The client remote path re-rendered the header and cards.
   - After a real DataStore rejoin, Scrap and the Lv 5 came back.
+  - The test save was restored.
+
+## 13. Multi-Drill Plot Expansion
+| Slot | Cost | Pad position (plot space) | Side rail |
+|---|---|---|---|
+| 1 | free (UnlockedByDefault) | over BeltStart | none |
+| 2 | 15,000 | left (x −12) | 12 studs |
+| 3 | 100,000 | right (x +12) | 12 studs |
+| 4 | 500,000 | back-left (x −12, z −8.5) | 14.7 studs |
+
+- **Config:** `DropperConfig.DrillSlots` (`Index`, `Cost`, `UnlockedByDefault`), plus `isDrillSlotIndex`, `defaultDrillSlots`, `drillSlotPromptText` and `formatCommas`. Costs are paid in Currency.
+- **Scheduler:** the existing `_step` Heartbeat loops over `state.slots` (owned slots only). Each slot has its own `nextDropAt` number and nothing else, so there are no threads or connections to leak. Every slot uses the same global stats (interval, value, Multi-Drop, Ore Grade, drones, rebirth).
+- **Belt timing:** a slot's ores fall (`FALL_TIME`), ride the side rail (`feedLength / beltSpeed`), then share the main belt's spacing. Conveyor Speed still caps total throughput, and a saturated belt drops ores as before. `BallSpawn` now carries `slot` and `spawnAt = entryAt − FALL_TIME − feed`.
+- **Purchase:** `PurchaseDrillSlot(index)` returns a `BuyResult`. It checks, in order:
+  1. a 0.5 s cooldown;
+  2. the index is an integer from 1 to 4 (`NET_101` if not);
+  3. the player owns a plot (always their own; the client never names one);
+  4. that pad exists;
+  5. the slot isn't owned yet;
+  6. the previous slot is owned;
+  7. the player has enough Currency.
+
+  Then, in one non-yielding block, it deducts the Currency and adds the slot. Afterwards it calls `_syncSlots`, `_publish` (pad visuals and the `OwnedSlots` attribute) and `SaveSoon`.
+- **Data (v7):** `profile.drillSlots` is a sorted list that always includes 1. Older saves load as `{ 1 }`.
+- **Rebirth:** the reset hook in `RebirthService:Rebirth` (inside the atomic block) sets `profile.drillSlots = Config.defaultDrillSlots()`, which re-grants slot 1. `RefreshStats` → `_syncSlots` then rebuilds the timers and pad visuals.
+- **Prompts:** `DrillController` creates the ProximityPrompts on the client, only on the local player's own plot. Visitors never see them. The text comes from config, and a prompt hides when the server's `OwnedSlots` lists its slot.
+- **Changed APIs:**
+  - `PlotInfo` gains `slots`; `readPlot` requires DrillSlot_1 or the legacy Dropper.
+  - `PlayerState.nextDropAt` is replaced by `slots`.
+  - `_drop` takes a `slot` argument.
+  - `BallSpawn` gains `slot`.
+  - The built map no longer has a `Dropper` model: `BuildPlots` builds `DrillSlots` instead.
+- **Playtest (2026-11-04):** specs 24/24 + 9/9.
+  - Bad indices (string, 2.5, 0, 5, nil) return "Unknown drill slot". Buying out of order returns "Unlock Drill #2 first", an owned slot "Already owned", without enough money "Not enough Currency", and with no plot "You don't own a plot". A second purchase in the same frame returns "Slow down".
+  - Buying slots 2, 3 and 4 cost exactly 615,000.
+  - With all 4 slots, each dropped 14 times in 6 s at a 0.41 s interval.
+  - Rebirth reset the slots to [1]: 1 timer and slot 2 faded.
+  - Sanitize turns a missing field into [1] and a messy list into [1,2,3].
+  - Prompts appear only on the owner's plot with config text, and the owned slot's prompt is hidden.
+  - After a real DataStore rejoin, [1,2] came back.
   - The test save was restored.
 
 ## Related

@@ -9,7 +9,14 @@
 	     or Research Data (Path B) through the reward sink wired in Init,
 	  4. tells clients about new balls so they can draw them (BallsSpawned, batched),
 	  5. applies Overclock speed / Overheat halt from HeatService to the drop timer,
-	and it handles validated upgrade purchases (BuyUpgrade). Factory flow: README §8.
+	and it handles validated upgrade purchases (BuyUpgrade) and drill-slot purchases (PurchaseDrillSlot).
+	Factory flow: README §8. Multi-Drill: README §13.
+
+	Multi-Drill scheduling: ONE Heartbeat (the existing _step) walks every player's owned slots; each
+	slot only holds a `nextDropAt` number, so there are no per-slot threads or connections to leak and
+	leaving just drops the player's state table. Every slot uses the same global upgrade stats; slot
+	ores ride their side rail (feedLength / beltSpeed) and then share the main belt's spacing, so
+	Conveyor Speed still caps total throughput.
 
 	Why balls are "logical" on the server: LihFolk "Tycoon Plots and Droppers End to End" §1 and §7
 	(the "dropper trap": hundreds of physical server parts per server). The server owns value and
@@ -48,6 +55,7 @@ local log = Logger.new("DropperService")
 --------------------------------------------------------------------------------
 
 local BUY_COOLDOWN = 0.15 -- seconds between purchase requests per player (fast clicking is fine)
+local SLOT_STAGGER = 0.3 -- seconds between the first drops of newly active slots (no synchronized bursts)
 local BROADCAST_INTERVAL = 0.1 -- batch BallsSpawned to at most 10 fires per second
 
 --------------------------------------------------------------------------------
@@ -56,6 +64,13 @@ local BROADCAST_INTERVAL = 0.1 -- batch BallsSpawned to at most 10 fires per sec
 
 type Ball = OrePool.Ore -- state "belt" while on the conveyor
 
+-- One owned, active drill slot. Rebuilt by _syncSlots when the owned list changes.
+type SlotRun = {
+	index: number,
+	nextDropAt: number,
+	feedLength: number, -- side rail studs to BeltStart (0 for slot 1)
+}
+
 type PlayerState = {
 	profile: DataService.Profile,
 	stats: Config.Stats,
@@ -63,8 +78,8 @@ type PlayerState = {
 	researchValue: NumberValue, -- leaderstats["Research Data"]
 	rebirthsValue: IntValue, -- leaderstats.Rebirths
 	plot: PlotService.PlotInfo?, -- nil = visitor (no free plot)
-	nextDropAt: number,
-	lastEntryAt: number, -- when the last ball landed on the belt (enforces spacing)
+	slots: { SlotRun }, -- owned slots that exist on this plot, in index order
+	lastEntryAt: number, -- when the last ball entered the main belt (shared by all slots: spacing)
 	balls: { Ball }, -- in flight on this plot
 	dirty: boolean, -- currency changed this frame
 }
@@ -73,6 +88,8 @@ type Fields = {
 	_maid: Maid.Maid,
 	_states: { [Player]: PlayerState },
 	_lastBuy: { [Player]: number },
+	_lastSlotBuy: { [Player]: number },
+	_slotRemote: RemoteFunction?,
 	_outbox: { Remotes.BallSpawn },
 	_droneBoosts: { [Player]: DroneConfig.Boosts }, -- set by DroneService (kept apart: callback order)
 	_lastBroadcast: number,
@@ -91,6 +108,8 @@ function DropperService.new(): DropperService
 		_maid = Maid.new(),
 		_states = {},
 		_lastBuy = {},
+		_lastSlotBuy = {},
+		_slotRemote = nil,
 		_outbox = {},
 		_droneBoosts = {},
 		_lastBroadcast = 0,
@@ -107,6 +126,7 @@ end
 
 function DropperService.Init(self: DropperService)
 	self._buyRemote = Remotes.createBuyUpgrade()
+	self._slotRemote = Remotes.createFunction("PurchaseDrillSlot")
 	self._spawnRemote = Remotes.createBallsSpawned()
 
 	-- Plots are assigned only after data loads (a failed load never holds a plot).
@@ -129,8 +149,15 @@ function DropperService.Start(self: DropperService)
 	buyRemote.OnServerInvoke = function(player: Player, id: unknown): Remotes.BuyResult
 		return self:_onBuy(player, id)
 	end
+	local slotRemote = self._slotRemote :: RemoteFunction
+	slotRemote.OnServerInvoke = function(player: Player, index: unknown): Remotes.BuyResult
+		return self:_onBuySlot(player, index)
+	end
 	self._maid:Give(function()
 		buyRemote.OnServerInvoke = function(): Remotes.BuyResult
+			return { ok = false, message = "Shop closed" }
+		end
+		slotRemote.OnServerInvoke = function(): Remotes.BuyResult
 			return { ok = false, message = "Shop closed" }
 		end
 	end)
@@ -144,6 +171,7 @@ function DropperService.Start(self: DropperService)
 		end
 		self._states[player] = nil
 		self._lastBuy[player] = nil
+		self._lastSlotBuy[player] = nil
 		self._droneBoosts[player] = nil
 	end))
 
@@ -188,12 +216,13 @@ function DropperService._setupPlayer(self: DropperService, player: Player, profi
 		researchValue = researchValue,
 		rebirthsValue = rebirthsValue,
 		plot = PlotService:Assign(player),
-		nextDropAt = now + 1,
+		slots = {},
 		lastEntryAt = 0,
 		balls = {},
 		dirty = false,
 	}
 	self._states[player] = state
+	self:_syncSlots(state, now + 1 - SLOT_STAGGER) -- first drop ~1 s after joining, as before
 	if state.plot then
 		HeatService:Register(player) -- only plot owners can overclock
 	end
@@ -215,6 +244,7 @@ function DropperService._publish(_self: DropperService, player: Player, state: P
 		HeatService:SetModifiers(player, state.stats.heatRiseMult, state.stats.overheatPenalty)
 		local model = state.plot.model
 		model:SetAttribute("ForgeEnabled", state.stats.forge) -- display only
+		PlotService:SetOwnedSlots(state.plot, state.profile.drillSlots) -- pad visuals + OwnedSlots attribute
 		local forgePart = model:FindFirstChild("Forge")
 		if forgePart and forgePart:IsA("BasePart") then
 			forgePart.Transparency = if state.stats.forge then 0 else 0.75
@@ -237,16 +267,19 @@ function DropperService._step(self: DropperService, now: number)
 			local drones = self._droneBoosts[player]
 			local speed = DroneConfig.finalSpeedMultiplier(if drones then drones.speed else 0, overclock)
 			local interval = state.stats.dropInterval / speed
-			if halted then
-				state.nextDropAt = math.max(state.nextDropAt, now + interval) -- no burst on restart
-			elseif now >= state.nextDropAt then
-				self:_drop(state, plot, now, interval, if drones then drones.ore else 0)
-				state.nextDropAt += interval
-				if state.nextDropAt < now then
-					state.nextDropAt = now + interval
+			local droneOre = if drones then drones.ore else 0
+			for _, slot in state.slots do -- owned slots only; same global stats for each
+				if halted then
+					slot.nextDropAt = math.max(slot.nextDropAt, now + interval) -- no burst on restart
+				elseif now >= slot.nextDropAt then
+					self:_drop(state, plot, slot, now, interval, droneOre)
+					slot.nextDropAt += interval
+					if slot.nextDropAt < now then
+						slot.nextDropAt = now + interval
+					end
+				elseif slot.nextDropAt - now > interval then
+					slot.nextDropAt = now + interval -- overclock just started: do not wait out the slow interval
 				end
-			elseif state.nextDropAt - now > interval then
-				state.nextDropAt = now + interval -- overclock just started: do not wait out the slow interval
 			end
 
 			-- 2. Belt end: into the forge if owned (a full queue skips it), else straight to the splitter.
@@ -297,6 +330,7 @@ function DropperService._drop(
 	self: DropperService,
 	state: PlayerState,
 	plot: PlotService.PlotInfo,
+	slot: SlotRun,
 	now: number,
 	interval: number,
 	droneOre: number
@@ -305,6 +339,7 @@ function DropperService._drop(
 	local count = if self._rng:NextNumber() < stats.extraBallChance then 2 else 1
 	local gap = Config.BALL_SPACING / stats.beltSpeed
 	local travel = plot.beltLength / stats.beltSpeed
+	local feed = slot.feedLength / stats.beltSpeed -- side rail time (0 for slot 1); rails run at belt speed
 	-- finalOreMultiplier = 1 + sumDroneOreBonus + rebirthBonus (additive; DroneConfig).
 	local oreMult = DroneConfig.finalOreMultiplier(droneOre, Config.REBIRTH_BONUS * state.profile.rebirths)
 	local value = stats.ballValue * stats.multiplier * oreMult
@@ -313,7 +348,7 @@ function DropperService._drop(
 		-- Ore Grade research: some drops start at tier 2, worth exactly what a merge would make.
 		local tier = if stats.tier2Chance > 0 and self._rng:NextNumber() < stats.tier2Chance then 2 else 1
 		local oreValue = if tier == 2 then Config.mergeValue(1, value, value) :: number else value
-		local earliestEntry = now + Config.FALL_TIME
+		local earliestEntry = now + Config.FALL_TIME + feed
 		local entryAt = math.max(earliestEntry, state.lastEntryAt + gap)
 		if entryAt - earliestEntry > interval then
 			break -- belt saturated: this drop is lost (upgrade Conveyor Speed!)
@@ -325,12 +360,97 @@ function DropperService._drop(
 		table.insert(state.balls, ore)
 		table.insert(self._outbox, {
 			plot = plot.model.Name,
-			spawnAt = entryAt - Config.FALL_TIME,
+			slot = slot.index,
+			spawnAt = entryAt - Config.FALL_TIME - feed,
 			entryAt = entryAt,
 			arriveAt = arriveAt,
 			value = oreValue,
 		})
 	end
+end
+
+--------------------------------------------------------------------------------
+-- Drill slots
+--------------------------------------------------------------------------------
+
+-- Rebuilds the active slot list from profile.drillSlots and the plot's pads. Existing slots keep their
+-- timers; new ones start staggered after `firstAt`. Called on join, purchase and RefreshStats (rebirth).
+function DropperService._syncSlots(_self: DropperService, state: PlayerState, firstAt: number)
+	local plot = state.plot
+	local old: { [number]: SlotRun } = {}
+	for _, run in state.slots do
+		old[run.index] = run
+	end
+	local runs: { SlotRun } = {}
+	if plot then
+		local fresh = 0
+		for _, index in state.profile.drillSlots do
+			local info = plot.slots[index]
+			if info then
+				local run = old[index]
+				if not run then
+					fresh += 1
+					run = { index = index, nextDropAt = firstAt + fresh * SLOT_STAGGER, feedLength = info.feedLength }
+				end
+				table.insert(runs, run)
+			end
+		end
+	end
+	state.slots = runs
+end
+
+-- Remote entry. Validates in order: rate limit, index type/range, plot ownership, not owned,
+-- prerequisite (previous slot owned), Currency. Check + deduct + grant happen in one non-yielding
+-- block, so two requests in one frame cannot both pass the Currency check.
+function DropperService._onBuySlot(self: DropperService, player: Player, index: unknown): Remotes.BuyResult
+	local clock = os.clock()
+	if clock - (self._lastSlotBuy[player] or 0) < Config.SLOT_PURCHASE_COOLDOWN then
+		return { ok = false, message = "Slow down" }
+	end
+	self._lastSlotBuy[player] = clock
+
+	if not Config.isDrillSlotIndex(index) then
+		log:Warn("_onBuySlot", "Rejected invalid drill slot index", "NET_101", { userId = player.UserId })
+		return { ok = false, message = "Unknown drill slot" }
+	end
+	local slotIndex = index :: number
+
+	local state = self._states[player]
+	if not state then
+		return { ok = false, message = "Still loading" }
+	end
+	-- The slot is always bought on the requester's OWN assigned plot (the client never names a plot);
+	-- visitors without a plot cannot buy at all.
+	local plot = state.plot
+	if not plot or PlotService:GetPlot(player) ~= plot then
+		return { ok = false, message = "You don't own a plot" }
+	end
+	if not plot.slots[slotIndex] then
+		return { ok = false, message = "This plot has no such pad" }
+	end
+
+	-- BEGIN atomic block (no yields).
+	local profile = state.profile
+	local owned = profile.drillSlots
+	if table.find(owned, slotIndex) then
+		return { ok = false, message = "Already owned" }
+	end
+	if slotIndex > 1 and not table.find(owned, slotIndex - 1) then
+		return { ok = false, message = `Unlock Drill #{slotIndex - 1} first` }
+	end
+	local cost = Config.DrillSlots[slotIndex].Cost
+	if profile.currency < cost then
+		return { ok = false, message = "Not enough Currency" }
+	end
+	profile.currency -= cost
+	table.insert(owned, slotIndex)
+	table.sort(owned)
+	-- END atomic block.
+
+	self:_syncSlots(state, Workspace:GetServerTimeNow())
+	self:_publish(player, state)
+	DataService:SaveSoon(player)
+	return { ok = true, message = `Drill #{slotIndex} online!` }
 end
 
 --------------------------------------------------------------------------------
@@ -432,6 +552,7 @@ function DropperService.RefreshStats(self: DropperService, player: Player)
 	local state = self._states[player]
 	if state then
 		state.stats = Config.computeStats(state.profile.upgrades, state.profile.rebirths)
+		self:_syncSlots(state, Workspace:GetServerTimeNow()) -- drill slots may have been reset (rebirth)
 		self:_publish(player, state)
 	end
 end

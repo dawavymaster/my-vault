@@ -7,6 +7,7 @@
 
 	BuyUpgrade   RemoteFunction  Client -> Server  (id: UpgradeId) -> BuyResult
 	BallsSpawned RemoteEvent     Server -> Client  (batch: { BallSpawn })   visuals only, never trusted back
+	PurchaseDrillSlot RemoteFunction Client -> Server (slotIndex: number) -> BuyResult
 	OreRouted    RemoteEvent     Server -> Client  (batch: { OreRoute })    splitter output, visuals only
 	Overclock    RemoteEvent     Client -> Server  (holding: boolean)       intent only; HeatService owns all heat math
 	PurchaseResearchNode RemoteFunction Client -> Server (nodeId: string) -> (success: boolean, message: string)
@@ -30,7 +31,8 @@ export type BuyResult = { ok: boolean, message: string }
 -- One ball as the client needs it. Times are server time (workspace:GetServerTimeNow()).
 export type BallSpawn = {
 	plot: string, -- plot Model name
-	spawnAt: number, -- leaves the DropPoint
+	slot: number, -- drill slot it dropped from (1 = main drill over BeltStart)
+	spawnAt: number, -- leaves the slot's DropPoint (lands FALL_TIME later on its rail / the belt)
 	entryAt: number, -- lands on BeltStart
 	arriveAt: number, -- reaches BeltEnd and is collected
 	value: number,
@@ -72,6 +74,7 @@ export type RemoteName =
 	| "GetDrones"
 	| "SalvageDrones"
 	| "LevelUpDrone"
+	| "PurchaseDrillSlot"
 	| "DronesChanged"
 
 local Remotes = {}
@@ -135,6 +138,7 @@ function Remotes.createFunction(
 		| "GetDrones"
 		| "SalvageDrones"
 		| "LevelUpDrone"
+		| "PurchaseDrillSlot"
 ): RemoteFunction
 	local f = folder()
 	local existing = f:FindFirstChild(name)

@@ -7,7 +7,8 @@
 
 	Plot (Model, tag "DropperPlot", ModelStreamingMode Atomic)
 	  Base         floor
-	  Dropper      Model: Body + Pillar; Body has Attachment DropPoint
+	  DrillSlots   Folder > DrillSlot_1..4 (Model, attribute SlotIndex): Pad, Drill (Body > DropPoint,
+	               Pillar, Arm), Rail (slots 2-4: RailStart -> RailEnd at BeltStart)
 	  Conveyor     Part with Attachments BeltStart / BeltEnd on its top face
 	  CollectZone  glowing pad at the end of the belt = the Splitter Node
 	  Forge        box over the belt end (Combiner Forge; faded until bought)
@@ -76,23 +77,65 @@ local function buildPlot(index: number, origin: CFrame): Model
 		)
 	end
 
-	-- Dropper above the start of the belt.
-	local dropper = Instance.new("Model")
-	dropper.Name = "Dropper"
+	-- Drill slots: 4 mounting pads under DrillSlots > DrillSlot_1..4 (attribute SlotIndex).
+	-- Slot 1 drops straight onto BeltStart. Slots 2-4 drop onto side rails that feed BeltStart.
+	-- PlotService reads DropPoint and the Rail's RailStart/RailEnd; DropperService fades unowned drills.
 	local beltStartZ = -BELT_LENGTH / 2 + 1.5
-	local body = part(
-		dropper,
-		"Body",
-		Vector3.new(5, 4, 5),
-		origin * CFrame.new(0, 11, beltStartZ),
+	local beltStartLocal = Vector3.new(0, 2, beltStartZ) -- top of the belt
+	local SLOT_LANDINGS: { Vector3 } = {
+		beltStartLocal, -- 1: main drill over the belt
+		Vector3.new(-12, 2, beltStartZ), -- 2: left rail
+		Vector3.new(12, 2, beltStartZ), -- 3: right rail
+		Vector3.new(-12, 2, beltStartZ - 8.5), -- 4: back-left diagonal rail
+	}
+	local SLOT_COLORS: { Color3 } = {
 		Color3.fromRGB(90, 140, 255),
-		Enum.Material.SmoothPlastic
-	)
-	attachment(body, "DropPoint", Vector3.new(0, -2.5, 0))
-	part(dropper, "Pillar", Vector3.new(1.5, 9, 1.5), origin * CFrame.new(-4, 5.5, beltStartZ), Color3.fromRGB(60, 60, 70), Enum.Material.Metal)
-	part(dropper, "Arm", Vector3.new(4, 1, 1.5), origin * CFrame.new(-2.5, 10.5, beltStartZ), Color3.fromRGB(60, 60, 70), Enum.Material.Metal)
-	dropper.PrimaryPart = body
-	dropper.Parent = plot
+		Color3.fromRGB(80, 200, 140),
+		Color3.fromRGB(255, 160, 60),
+		Color3.fromRGB(220, 80, 200),
+	}
+	local slotsFolder = Instance.new("Folder")
+	slotsFolder.Name = "DrillSlots"
+	for i, land in SLOT_LANDINGS do
+		local slot = Instance.new("Model")
+		slot.Name = `DrillSlot_{i}`
+		slot:SetAttribute("SlotIndex", i)
+		local side = if land.X > 0 then 1 else -1 -- pillar and pad sit on the side away from the belt
+		local padX = land.X + side * 4
+		part(slot, "Pad", Vector3.new(4, 0.6, 4), origin * CFrame.new(padX, 1.3, land.Z), Color3.fromRGB(55, 58, 70), Enum.Material.DiamondPlate)
+
+		local drill = Instance.new("Model")
+		drill.Name = "Drill"
+		local body = part(drill, "Body", Vector3.new(5, 4, 5), origin * CFrame.new(land.X, 11, land.Z), SLOT_COLORS[i], Enum.Material.SmoothPlastic)
+		attachment(body, "DropPoint", Vector3.new(0, -2.5, 0))
+		part(drill, "Pillar", Vector3.new(1.5, 9, 1.5), origin * CFrame.new(padX, 5.5, land.Z), Color3.fromRGB(60, 60, 70), Enum.Material.Metal)
+		part(drill, "Arm", Vector3.new(4, 1, 1.5), origin * CFrame.new(land.X + side * 2.5, 10.5, land.Z), Color3.fromRGB(60, 60, 70), Enum.Material.Metal)
+		drill.PrimaryPart = body
+		if i > 1 then
+			for _, d in drill:GetChildren() do
+				(d :: BasePart).Transparency = 0.8 -- locked until bought (the server updates this)
+			end
+		end
+		drill.Parent = slot
+
+		if i > 1 then
+			-- Side rail from the landing point to BeltStart; lookAt makes -Z face BeltStart.
+			local length = (beltStartLocal - land).Magnitude
+			local mid = (land + beltStartLocal) / 2
+			local rail = part(
+				slot,
+				"Rail",
+				Vector3.new(1.6, 0.4, length),
+				origin * CFrame.lookAt(Vector3.new(mid.X, 1.8, mid.Z), Vector3.new(beltStartLocal.X, 1.8, beltStartLocal.Z)),
+				Color3.fromRGB(255, 200, 40),
+				Enum.Material.DiamondPlate
+			)
+			attachment(rail, "RailStart", Vector3.new(0, 0.2, length / 2))
+			attachment(rail, "RailEnd", Vector3.new(0, 0.2, -length / 2))
+		end
+		slot.Parent = slotsFolder
+	end
+	slotsFolder.Parent = plot
 
 	-- Collect zone just past the end of the belt.
 	local collect = part(

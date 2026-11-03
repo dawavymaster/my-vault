@@ -6,7 +6,9 @@
 	Visual only: the server already decided each ore's tier, path and reward and pays it on its own clock.
 
 	How a ball moves (all times are server time from workspace:GetServerTimeNow()):
-	  spawnAt -> entryAt   falls from Dropper.DropPoint to Conveyor.BeltStart (eased)
+	  spawnAt -> landAt    falls from its drill slot's DropPoint to where it lands (eased);
+	                       landAt = spawnAt + FALL_TIME. Slot 1 lands on BeltStart; slots 2-4 on their rail
+	  landAt -> entryAt    slides along the slot's side rail to BeltStart (zero time for slot 1)
 	  entryAt -> arriveAt  slides from BeltStart to BeltEnd at the belt speed
 	  arriveAt             returns to the pool (it entered the forge / splitter)
 	How a routed ore moves (OreRouted):
@@ -56,8 +58,11 @@ local VALUE_COLORS: { { min: number, color: Color3 } } = {
 -- Types
 --------------------------------------------------------------------------------
 
+-- One drill slot: where ores leave (DropPoint) and where they land (rail start, or BeltStart for slot 1).
+type SlotGeometry = { drop: Vector3, land: Vector3 }
+
 type PlotGeometry = {
-	drop: Vector3,
+	slots: { [number]: SlotGeometry },
 	beltStart: Vector3,
 	beltEnd: Vector3,
 	splitter: Vector3, -- CollectZone top (falls back to beltEnd)
@@ -78,6 +83,8 @@ type ActiveBall = {
 	dock: Vector3,
 	amount: number,
 	research: boolean,
+	from: Vector3, -- "drop": slot DropPoint
+	land: Vector3, -- "drop": rail start (or BeltStart)
 }
 
 local BALL_SIZE = 1.1
@@ -188,21 +195,43 @@ end
 function BallController._geometry(self: BallController, plotName: string): PlotGeometry?
 	for _, model in CollectionService:GetTagged(Config.PLOT_TAG) do
 		if model.Name == plotName then
-			local dropper = model:FindFirstChild("Dropper")
-			local drop = dropper and dropper:FindFirstChild("DropPoint", true)
 			local conveyor = model:FindFirstChild("Conveyor")
 			local a = conveyor and conveyor:FindFirstChild("BeltStart")
 			local b = conveyor and conveyor:FindFirstChild("BeltEnd")
-			if drop and drop:IsA("Attachment") and a and a:IsA("Attachment") and b and b:IsA("Attachment") then
-				local beltEnd = b.WorldPosition + Vector3.new(0, 0.55, 0) -- sit on top of the belt
+			if a and a:IsA("Attachment") and b and b:IsA("Attachment") then
+				local lift = Vector3.new(0, 0.55, 0) -- sit on top of the belt / rail
+				local beltStart = a.WorldPosition + lift
+				local beltEnd = b.WorldPosition + lift
+				-- Drill slots (DrillSlots > DrillSlot_<i>), legacy Dropper as slot 1.
+				local slots: { [number]: SlotGeometry } = {}
+				local folder = model:FindFirstChild("DrillSlots")
+				for i = 1, Config.MAX_DRILL_SLOTS do
+					local slot = folder and folder:FindFirstChild(`DrillSlot_{i}`)
+					local drop = slot and slot:FindFirstChild("DropPoint", true)
+					if slot and drop and drop:IsA("Attachment") then
+						local rail = slot:FindFirstChild("Rail")
+						local railStart = rail and rail:FindFirstChild("RailStart")
+						slots[i] = {
+							drop = drop.WorldPosition,
+							land = if railStart and railStart:IsA("Attachment") then railStart.WorldPosition + lift else beltStart,
+						}
+					end
+				end
+				if not slots[1] then
+					local dropper = model:FindFirstChild("Dropper")
+					local drop = dropper and dropper:FindFirstChild("DropPoint", true)
+					if drop and drop:IsA("Attachment") then
+						slots[1] = { drop = drop.WorldPosition, land = beltStart }
+					end
+				end
 				local function top(name: string, fallback: Vector3): Vector3
 					local p = model:FindFirstChild(name)
 					return if p and p:IsA("BasePart") then p.Position + Vector3.new(0, p.Size.Y / 2 + 0.6, 0) else fallback
 				end
 				local splitter = top("CollectZone", beltEnd)
 				return {
-					drop = drop.WorldPosition,
-					beltStart = a.WorldPosition + Vector3.new(0, 0.55, 0),
+					slots = slots,
+					beltStart = beltStart,
 					beltEnd = beltEnd,
 					splitter = splitter,
 					dockA = top("CargoPod", splitter),
@@ -289,6 +318,7 @@ function BallController._onBatch(self: BallController, batch: unknown)
 			or not isFiniteNumber(b.entryAt)
 			or not isFiniteNumber(b.arriveAt)
 			or not isFiniteNumber(b.value)
+			or not Config.isDrillSlotIndex(b.slot)
 		then
 			continue
 		end
@@ -304,6 +334,10 @@ function BallController._onBatch(self: BallController, batch: unknown)
 		end
 		local geo = cached :: PlotGeometry
 		if not geo.mine and (geo.beltStart - cameraPos).Magnitude > RENDER_DISTANCE then
+			continue
+		end
+		local slotGeo = geo.slots[b.slot :: number]
+		if not slotGeo then
 			continue
 		end
 
@@ -326,6 +360,8 @@ function BallController._onBatch(self: BallController, batch: unknown)
 				dock = geo.beltEnd,
 				amount = value,
 				research = false,
+				from = slotGeo.drop,
+				land = slotGeo.land,
 			})
 		end
 	end
@@ -386,6 +422,8 @@ function BallController._onRouted(self: BallController, batch: unknown)
 				dock = if research then geo.dockB else geo.dockA,
 				amount = r.amount :: number,
 				research = research,
+				from = geo.beltEnd,
+				land = geo.beltEnd,
 			})
 		end
 	end
@@ -422,9 +460,14 @@ function BallController._render(self: BallController, now: number)
 				then geo.beltEnd:Lerp(geo.splitter, t / SPLIT_SHARE)
 				else geo.splitter:Lerp(ball.dock, (t - SPLIT_SHARE) / (1 - SPLIT_SHARE))
 			ball.part.CFrame = CFrame.new(pos)
+		elseif now < ball.spawnAt + Config.FALL_TIME and now < ball.entryAt then
+			local t = (now - ball.spawnAt) / Config.FALL_TIME
+			ball.part.CFrame = CFrame.new(ball.from:Lerp(ball.land, t * t)) -- ease-in like gravity
 		elseif now < ball.entryAt then
-			local t = (now - ball.spawnAt) / math.max(ball.entryAt - ball.spawnAt, 1e-3)
-			ball.part.CFrame = CFrame.new(geo.drop:Lerp(geo.beltStart, t * t)) -- ease-in like gravity
+			-- On the side rail: slide from where it landed to BeltStart.
+			local landAt = ball.spawnAt + Config.FALL_TIME
+			local t = (now - landAt) / math.max(ball.entryAt - landAt, 1e-3)
+			ball.part.CFrame = CFrame.new(ball.land:Lerp(geo.beltStart, t))
 		else
 			local t = (now - ball.entryAt) / math.max(ball.arriveAt - ball.entryAt, 1e-3)
 			ball.part.CFrame = CFrame.new(geo.beltStart:Lerp(geo.beltEnd, t))
