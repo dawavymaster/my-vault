@@ -1,0 +1,2041 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barrier Four — The Roblox-Native Animation Studio</title>
+<meta name="description" content="Barrier Four is a Roblox-native animation studio producing cinematic game trailers, platform-native animation, and always-on content for global brands and top Roblox developers.">
+<meta property="og:title" content="Barrier Four — The Roblox-Native Animation Studio">
+<meta property="og:description" content="Cinematic game trailers and platform-native animation, built to convert viewers into players.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<style>html,body{margin:0;padding:0;background:#000}</style>
+</head>
+<body>
+<!-- ============================================================
+  Barrier Four — Hero + Capabilities landing sections
+  Drop-in for a single Elementor "HTML" widget.
+  Setup: place this widget in a FULL-WIDTH Elementor section
+  with all padding/margins set to 0.
+  All videos and logos are wired in. Two notes:
+  1. Image paths point at an "assets/" folder that ships beside this
+     file (works as-is on Cloudflare Pages). For Elementor, upload
+     the assets to the WordPress Media Library and swap each
+     "assets/<name>.png" src for its Media Library URL.
+  2. The hero badge and the First Cut teaser link to /first-cut/,
+     the dedicated First Cut page (first-cut/index.html in the site
+     folder). Its two Apply buttons link to the live application
+     form. On WordPress, create a matching /first-cut/ page from
+     that file.
+============================================================ -->
+<div id="b4-site">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=DM+Sans:wght@300;400;500&display=swap');
+
+#b4-site {
+  --b4-green: #b0ff67;
+  background: #000;
+  color: #fff;
+  font-family: 'DM Sans', sans-serif;
+  margin: 0;
+  width: 100%;
+  line-height: 1.4;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+#b4-site *, #b4-site *::before, #b4-site *::after { box-sizing: border-box; }
+#b4-site h1, #b4-site h2, #b4-site h3, #b4-site p { margin: 0; }
+#b4-site .b4-heading { font-family: 'Montserrat', sans-serif; font-style: normal; font-weight: 700; }
+#b4-site .b4-body { font-family: 'DM Sans', sans-serif; font-weight: 400; }
+#b4-site button { font: inherit; background: none; border: none; color: inherit; cursor: pointer; }
+#b4-site a { color: inherit; text-decoration: none; }
+
+/* ---------- Liquid glass ---------- */
+#b4-site .liquid-glass {
+  background: rgba(255,255,255,0.01);
+  background-blend-mode: luminosity;
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  border: none;
+  box-shadow: inset 0 1px 1px rgba(255,255,255,0.1);
+  position: relative;
+  overflow: hidden;
+}
+#b4-site .liquid-glass::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1.4px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.45) 0%, rgba(255,255,255,0.15) 20%, rgba(255,255,255,0) 40%, rgba(255,255,255,0) 60%, rgba(255,255,255,0.15) 80%, rgba(255,255,255,0.45) 100%);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+#b4-site .liquid-glass-strong {
+  background: rgba(255,255,255,0.01);
+  background-blend-mode: luminosity;
+  backdrop-filter: blur(50px);
+  -webkit-backdrop-filter: blur(50px);
+  border: none;
+  box-shadow: 4px 4px 4px rgba(0,0,0,0.05), inset 0 1px 1px rgba(255,255,255,0.15);
+  position: relative;
+  overflow: hidden;
+}
+#b4-site .liquid-glass-strong::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1.4px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.5) 0%, rgba(255,255,255,0.2) 20%, rgba(255,255,255,0) 40%, rgba(255,255,255,0) 60%, rgba(255,255,255,0.2) 80%, rgba(255,255,255,0.5) 100%);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+/* ---------- YouTube background embeds ----------
+   Muted, looping, chrome-free YouTube players scaled to cover the
+   section like a background video. pointer-events none keeps them
+   purely decorative. */
+#b4-site .b4-bg-embed {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  z-index: 0;
+  pointer-events: none;
+}
+#b4-site .b4-bg-embed iframe {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: max(100vw, 177.78vh);
+  height: max(100vh, 56.25vw);
+  transform: translate(-50%, -50%) scale(1.45); /* over-crop keeps YouTube captions outside the visible area */
+  border: 0;
+  opacity: 0;
+  transition: opacity .8s ease;
+}
+#b4-site .b4-bg-embed iframe.is-loaded { opacity: 1; }
+/* Subtle dark scrim above the video, below the content, so white copy
+   stays readable over bright frames */
+#b4-site .b4-bg-embed::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0,0,0,0.75) 0%, rgba(0,0,0,0.75) 50%, rgba(0,0,0,0.85) 100%);
+}
+/* Heavier scrim on the hero so the headline and description stay
+   readable over bright video frames */
+
+
+/* ---------- Reveal animations ---------- */
+#b4-site .b4-reveal {
+  filter: blur(10px);
+  opacity: 0;
+  transform: translateY(20px);
+  transition: filter .8s ease-out, opacity .8s ease-out, transform .8s ease-out;
+}
+#b4-site .b4-reveal.is-in {
+  filter: blur(0);
+  opacity: 1;
+  transform: none;
+}
+#b4-site .b4-words {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  row-gap: 0.1em;
+}
+#b4-site .b4-word {
+  display: inline-block;
+  margin-right: 0.28em;
+  filter: blur(10px);
+  opacity: 0;
+  transform: translateY(50px);
+  transition: filter .7s ease, opacity .7s ease, transform .7s ease;
+}
+#b4-site .b4-words.is-in .b4-word {
+  filter: blur(0);
+  opacity: 1;
+  transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  #b4-site .b4-reveal, #b4-site .b4-word {
+    transition: none;
+    filter: none;
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* ---------- Hero ---------- */
+#b4-site .b4-section {
+  position: relative;
+  overflow: hidden;
+  background: #000;
+  width: 100%;
+}
+#b4-hero { min-height: 100vh; min-height: 100svh; }
+#b4-hero .b4-hero-content {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100svh;
+}
+
+/* Navbar (sticky: fixed to the viewport so Start a Project is always
+   one click away from any section) */
+#b4-site .b4-nav {
+  position: fixed;
+  top: 16px;
+  left: 0;
+  right: 0;
+  /* Above every section stacking context so links stay clickable */
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 32px;
+}
+#b4-site .b4-nav-logo {
+  height: 48px;
+  border-radius: 9999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  padding: 0 6px;
+  min-width: 48px;
+}
+#b4-site .b4-nav-logo img {
+  height: 30px;
+  width: auto;
+  max-width: 140px;
+  object-fit: contain;
+  display: block;
+  position: relative;
+  z-index: 1;
+}
+#b4-site .b4-nav-left {
+  flex: 1;
+  display: flex;
+  justify-content: flex-start;
+}
+#b4-site .b4-nav-right {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+#b4-site .b4-nav-pill {
+  display: none;
+  align-items: center;
+  border-radius: 9999px;
+  padding: 6px;
+  gap: 2px;
+  transition: background .3s ease;
+}
+/* Once the page is scrolled, tint the nav pill so it separates from
+   whatever passes under it; untouched while at the top */
+#b4-site .b4-nav.is-scrolled .b4-nav-pill { background: rgba(0, 0, 0, 0.45); }
+/* Mobile menu */
+#b4-site .b4-nav-burger { display: inline-flex; align-items: center; justify-content: center; height: 36px; width: 36px; min-width: 36px; border-radius: 9999px; background: rgba(0,0,0,0.45); border: 1px solid rgba(255,255,255,0.18); color: #fff; margin-left: 8px; cursor: pointer; padding: 0; }
+#b4-site .b4-nav-menu { display: none; position: fixed; top: 68px; left: 16px; right: 16px; z-index: 998; border-radius: 1rem; background: rgba(10,10,10,0.97); border: 1px solid rgba(255,255,255,0.14); padding: 10px; }
+#b4-site .b4-nav-menu.is-open { display: block; }
+#b4-site .b4-nav-menu a { display: block; padding: 13px 14px; font-size: 15px; font-weight: 500; color: rgba(255,255,255,0.92); border-radius: 0.6rem; }
+#b4-site .b4-nav-menu a:hover { background: rgba(255,255,255,0.06); color: var(--b4-green); }
+@media (min-width: 768px) { #b4-site .b4-nav-burger, #b4-site .b4-nav-menu { display: none !important; } }
+#b4-site .b4-nav-pill a.b4-nav-link {
+  padding: 8px 12px;
+  font-size: 14px;
+  font-weight: 500;
+  color: rgba(255,255,255,0.9);
+  transition: color .2s ease;
+  position: relative;
+  z-index: 1;
+}
+#b4-site .b4-nav-pill a.b4-nav-link:hover { color: var(--b4-green); }
+#b4-site .b4-nav-cta {
+  white-space: nowrap;
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #fff;
+  color: #000;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 8px 16px;
+  border-radius: 9999px;
+  margin-left: 6px;
+  transition: background .2s ease;
+  position: relative;
+  z-index: 1;
+}
+#b4-site .b4-nav-cta:hover { background: var(--b4-green); }
+/* On small screens the center pill is hidden, so the right slot keeps
+   its own always-visible Start a Project button */
+#b4-site .b4-nav-right .b4-nav-cta { margin-left: 0; }
+
+/* Hero main */
+#b4-hero .b4-hero-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 96px 16px 0;
+  text-align: center;
+}
+#b4-site .b4-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  border-radius: 9999px;
+  padding: 6px 16px 6px 6px;
+  font-size: 13px;
+  color: rgba(255,255,255,0.9);
+  transition: color .2s ease;
+}
+#b4-site a.b4-badge:hover { color: var(--b4-green); }
+#b4-site .b4-badge .b4-badge-new {
+  background: var(--b4-green);
+  color: #000;
+  font-weight: 600;
+  font-size: 11px;
+  letter-spacing: 0.02em;
+  border-radius: 9999px;
+  padding: 4px 10px;
+  position: relative;
+  z-index: 1;
+}
+#b4-hero .b4-headline {
+  margin-top: 24px;
+  max-width: 52rem;
+  font-size: clamp(2.5rem, 6vw, 4.25rem);
+  line-height: 1.05;
+  letter-spacing: -2px;
+  color: #fff;
+}
+#b4-hero .b4-subtext {
+  margin-top: 14px;
+  max-width: 42rem;
+  font-weight: 300;
+  color: #fff;
+  font-size: clamp(14px, 1.4vw, 16px);
+  line-height: 1.25;
+}
+#b4-hero .b4-cta-row {
+  margin-top: 24px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+#b4-site .b4-cta-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 9999px;
+  padding: 12px 24px;
+  font-size: 15px;
+  font-weight: 600;
+  background: var(--b4-green);
+  color: #000;
+  transition: background .2s ease;
+}
+#b4-site .b4-cta-primary:hover { background: #c5ff8d; }
+#b4-site .b4-cta-text {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  font-weight: 500;
+  color: #fff;
+  transition: color .2s ease;
+}
+#b4-site .b4-cta-text:hover { color: var(--b4-green); }
+#b4-hero .b4-stats {
+  margin-top: 32px;
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+#b4-hero .b4-stat-card {
+  padding: 20px;
+  width: 220px;
+  border-radius: 1.25rem;
+  text-align: left;
+  background: rgba(0, 0, 0, 0.35); /* subtle dark tint over the glass */
+}
+#b4-hero .b4-stat-card svg { color: var(--b4-green); }
+#b4-hero .b4-discord-note {
+  margin-top: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 300;
+  color: rgba(255,255,255,0.65);
+}
+#b4-hero .b4-discord-note svg { color: #5865F2; flex-shrink: 0; }
+#b4-hero .b4-discord-note .b4-discord-handle { color: var(--b4-green); font-weight: 500; }
+#b4-hero .b4-stat-number {
+  font-size: 1.625rem;
+  letter-spacing: -0.5px;
+  line-height: 1.15;
+  margin-top: 16px;
+}
+#b4-hero .b4-stat-label {
+  margin-top: 8px;
+  font-size: 13px;
+  font-weight: 300;
+  color: rgba(255,255,255,0.8);
+}
+
+/* Trust bar */
+#b4-hero .b4-trust {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 24px 16px 32px;
+}
+#b4-hero .b4-trust-pill {
+  border-radius: 9999px;
+  padding: 8px 20px;
+  font-size: 13px;
+  color: rgba(255,255,255,0.85);
+}
+/* Brand logos scroll continuously, mirroring the team marquee; the mask
+   fades them cleanly at both edges. */
+#b4-hero .b4-trust-carousel {
+  width: 100%;
+  max-width: 1152px;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 12%, #000 88%, transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0%, #000 12%, #000 88%, transparent 100%);
+}
+#b4-hero .b4-trust-track {
+  display: flex;
+  width: max-content;
+  animation: b4-trust-scroll 35s linear infinite;
+}
+#b4-hero .b4-trust-set {
+  display: flex;
+  align-items: center;
+  gap: 64px;
+  padding-right: 64px;
+}
+@keyframes b4-trust-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  #b4-hero .b4-trust-carousel { -webkit-mask-image: none; mask-image: none; }
+  #b4-hero .b4-trust-track { animation: none; width: auto; }
+  #b4-hero .b4-trust-set { flex-wrap: wrap; justify-content: center; }
+  #b4-hero .b4-trust-set[aria-hidden="true"] { display: none; }
+}
+#b4-hero .b4-trust-set img {
+  height: 28px;
+  width: auto;
+  max-width: 170px;
+  object-fit: contain;
+  opacity: 0.85;
+  flex: 0 0 auto;
+}
+
+/* ---------- Capabilities ---------- */
+#b4-capabilities { min-height: 100vh; min-height: 100svh; }
+#b4-capabilities .b4-cap-content {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: 96px 32px 40px;
+}
+#b4-capabilities .b4-cap-header { margin-bottom: auto; }
+#b4-capabilities .b4-cap-label {
+  font-size: 14px;
+  color: var(--b4-green);
+  margin-bottom: 24px;
+}
+#b4-capabilities .b4-cap-heading {
+  font-size: clamp(2.5rem, 6.5vw, 4.5rem);
+  line-height: 1.02;
+  letter-spacing: -2px;
+  color: #fff;
+}
+#b4-capabilities .b4-cap-sub {
+  margin-top: 20px;
+  max-width: 44rem;
+  font-size: clamp(14px, 1.4vw, 16px);
+  font-weight: 300;
+  color: rgba(255,255,255,0.75);
+  line-height: 1.5;
+}
+#b4-capabilities .b4-cards {
+  margin-top: 64px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+#b4-capabilities .b4-card {
+  border-radius: 1.25rem;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  background: rgba(0, 0, 0, 0.35); /* subtle dark tint over the glass */
+}
+/* Video preview of each service. The media block grows to absorb the
+   card's spare height; equalized body heights below keep every card
+   title on the same line. */
+#b4-capabilities .b4-card-media {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 220px;
+  border-radius: 0.875rem;
+  overflow: hidden;
+  margin-bottom: 20px;
+  background: #0a0a0a;
+}
+#b4-capabilities .b4-card-media img,
+#b4-capabilities .b4-card-media iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border: 0;
+}
+#b4-capabilities .b4-card-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 20px;
+}
+#b4-capabilities .b4-card-icon {
+  height: 44px;
+  width: 44px;
+  min-width: 44px;
+  border-radius: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--b4-green);
+}
+#b4-capabilities .b4-card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: flex-end;
+}
+#b4-capabilities .b4-tag {
+  border-radius: 9999px;
+  padding: 4px 12px;
+  font-size: 11px;
+  color: rgba(255,255,255,0.9);
+  white-space: nowrap;
+  transition: color .2s ease;
+  background: rgba(255,255,255,0.08); /* flat chip, no glass */
+}
+#b4-capabilities .b4-tag:hover { color: var(--b4-green); }
+#b4-capabilities .b4-card-spacer { flex: 1; }
+#b4-capabilities .b4-card-title {
+  font-size: clamp(1.375rem, 2.5vw, 1.625rem);
+  letter-spacing: -0.5px;
+  line-height: 1.15;
+  color: #fff;
+}
+#b4-capabilities .b4-card-body {
+  margin-top: 12px;
+  font-size: 14px;
+  font-weight: 300;
+  color: rgba(255,255,255,0.9);
+  line-height: 1.35;
+  max-width: 32ch;
+  min-height: 128px; /* equalizes card bottoms so titles align */
+}
+#b4-capabilities .b4-card-cta {
+  margin-top: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--b4-green);
+}
+#b4-capabilities .b4-card-cta:hover { text-decoration: underline; }
+#b4-capabilities .b4-card { min-height: 580px; }
+
+/* ---------- First Cut (free trailer program) ---------- */
+#b4-firstcut { padding: 96px 32px 32px; }
+#b4-firstcut .b4-fc-panel {
+  max-width: 1100px;
+  margin: 0 auto;
+  border-radius: 1.5rem;
+  padding: 40px 28px;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(rgba(0,0,0,0.88), rgba(0,0,0,0.88)), url('assets/first-cut-bg.jpg') center / cover no-repeat;
+  border: 1px solid rgba(255,255,255,0.14);
+}
+#b4-firstcut .b4-fc-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+#b4-firstcut .b4-fc-chip {
+  background: var(--b4-green);
+  color: #000;
+  font-weight: 600;
+  font-size: 12px;
+  letter-spacing: 0.02em;
+  border-radius: 9999px;
+  padding: 5px 14px;
+}
+#b4-firstcut .b4-fc-bychip {
+  font-size: 13px;
+  color: rgba(255,255,255,0.65);
+}
+#b4-firstcut .b4-fc-heading {
+  font-size: clamp(1.875rem, 4.5vw, 3rem);
+  line-height: 1.08;
+  letter-spacing: -1.5px;
+  color: #fff;
+  max-width: 40rem;
+}
+#b4-firstcut .b4-fc-lead {
+  margin-top: 16px;
+  max-width: 44rem;
+  font-size: clamp(14px, 1.4vw, 16px);
+  font-weight: 300;
+  color: rgba(255,255,255,0.85);
+  line-height: 1.5;
+}
+#b4-firstcut .b4-fc-cols {
+  margin-top: 32px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+}
+/* Teaser layout: copy on the left, an example trailer filling the right */
+#b4-firstcut .b4-fc-split {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+  align-items: center;
+}
+#b4-firstcut .b4-fc-video {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  border-radius: 1rem;
+  overflow: hidden;
+  background: #0a0a0a;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.45);
+}
+#b4-firstcut .b4-fc-video iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+#b4-firstcut .b4-fc-subhead {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  color: #fff;
+  margin-bottom: 10px;
+}
+#b4-firstcut .b4-fc-cols p {
+  font-size: 14px;
+  font-weight: 300;
+  color: rgba(255,255,255,0.8);
+  line-height: 1.55;
+  max-width: 48ch;
+}
+#b4-firstcut .b4-fc-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+#b4-firstcut .b4-fc-list li {
+  position: relative;
+  padding-left: 24px;
+  font-size: 14px;
+  font-weight: 300;
+  color: rgba(255,255,255,0.85);
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+#b4-firstcut .b4-fc-list li::before {
+  content: '\2713';
+  position: absolute;
+  left: 0;
+  color: var(--b4-green);
+  font-weight: 600;
+}
+#b4-firstcut .b4-fc-cta-row {
+  margin-top: 32px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  position: relative;
+  z-index: 1;
+}
+#b4-firstcut .b4-fc-fineprint {
+  font-size: 12px;
+  color: rgba(255,255,255,0.55);
+}
+@media (min-width: 768px) {
+  #b4-firstcut { padding-left: 64px; padding-right: 64px; }
+  #b4-firstcut .b4-fc-panel { padding: 56px 56px; }
+  #b4-firstcut .b4-fc-cols { grid-template-columns: 1.1fr 1fr; gap: 48px; }
+  #b4-firstcut .b4-fc-split { grid-template-columns: 1.1fr 1fr; gap: 48px; }
+}
+
+/* ---------- Work (trailer slideshow) ---------- */
+#b4-work { padding: 96px 32px 112px; }
+#b4-work .b4-work-label {
+  font-size: 14px;
+  color: var(--b4-green);
+  margin-bottom: 24px;
+}
+#b4-work .b4-work-heading {
+  font-size: clamp(2.5rem, 6.5vw, 4.5rem);
+  line-height: 1.02;
+  letter-spacing: -2px;
+  color: #fff;
+}
+#b4-work .b4-carousel {
+  margin: 48px auto 0;
+  max-width: 960px;
+  position: relative;
+}
+#b4-work .b4-carousel-viewport {
+  overflow: hidden;
+  border-radius: 1.25rem;
+}
+#b4-work .b4-carousel-track {
+  display: flex;
+  transition: transform .5s ease;
+}
+#b4-work .b4-slide {
+  min-width: 100%;
+}
+#b4-work .b4-slide-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 1.25rem;
+  overflow: hidden;
+  background: #0a0a0a;
+}
+#b4-work .b4-slide-frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+#b4-work .b4-slide-title {
+  margin-top: 14px;
+  font-size: 14px;
+  color: rgba(255,255,255,0.85);
+  text-align: center;
+}
+#b4-work .b4-car-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  height: 44px;
+  width: 44px;
+  border-radius: 9999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  z-index: 5;
+  transition: color .2s ease;
+}
+#b4-work .b4-car-btn:hover { color: var(--b4-green); }
+#b4-work .b4-car-btn svg { position: relative; z-index: 1; }
+#b4-work .b4-car-prev { left: 12px; }
+#b4-work .b4-car-next { right: 12px; }
+#b4-work .b4-dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 18px;
+}
+#b4-work .b4-dot {
+  height: 8px;
+  width: 8px;
+  padding: 0;
+  border-radius: 9999px;
+  background: rgba(255,255,255,0.25);
+  transition: background .2s ease;
+}
+#b4-work .b4-dot.is-active { background: var(--b4-green); }
+
+/* ---------- Top Roblox developers proof band ---------- */
+#b4-devs { padding: 80px 32px; }
+#b4-devs .b4-devs-inner {
+  max-width: 960px;
+  margin: 0 auto;
+  text-align: center;
+}
+#b4-devs .b4-devs-label {
+  font-size: 14px;
+  color: var(--b4-green);
+  margin-bottom: 20px;
+}
+#b4-devs .b4-devs-heading {
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  letter-spacing: -1px;
+  line-height: 1.1;
+  color: #fff;
+  margin-bottom: 40px;
+}
+#b4-devs .b4-devs-logos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+#b4-devs .b4-devs-logos img {
+  height: 44px;
+  width: auto;
+  max-width: 150px;
+  object-fit: contain;
+  opacity: 0.85;
+}
+
+/* ---------- Testimonials ---------- */
+#b4-quotes { padding: 0 32px 88px; }
+#b4-quotes .b4-quotes-inner {
+  max-width: 1240px;
+  margin: 0 auto;
+}
+#b4-quotes .b4-quotes-label {
+  font-size: 14px;
+  color: var(--b4-green);
+  margin-bottom: 28px;
+  text-align: center;
+}
+/* One testimonial at a time; arrows + dots, auto-advances every 5s */
+#b4-quotes .b4-quotes-carousel {
+  position: relative;
+  max-width: 1240px;
+  margin: 0 auto;
+}
+#b4-quotes .b4-quotes-viewport { overflow: hidden; }
+#b4-quotes .b4-quotes-track {
+  display: flex;
+  transition: transform .5s ease;
+}
+#b4-quotes .b4-quote-slide {
+  flex: 0 0 100%;
+  padding: 0 10px;
+  display: flex;
+}
+#b4-quotes .b4-quote-slide .b4-quote-card { width: 100%; min-height: 210px; }
+#b4-quotes .b4-qbtn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  height: 44px;
+  width: 44px;
+  border-radius: 9999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  z-index: 5;
+  background: rgba(0,0,0,0.45);
+}
+#b4-quotes .b4-qbtn svg { position: relative; z-index: 1; }
+#b4-quotes .b4-qbtn:hover { color: var(--b4-green); }
+#b4-quotes .b4-qprev { left: -14px; }
+#b4-quotes .b4-qnext { right: -14px; }
+#b4-quotes .b4-qdots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 18px;
+}
+#b4-quotes .b4-qdot {
+  height: 7px;
+  width: 7px;
+  border-radius: 9999px;
+  background: rgba(255,255,255,0.25);
+  transition: background .2s ease;
+  padding: 0;
+}
+#b4-quotes .b4-qdot.is-active { background: var(--b4-green); }
+#b4-quotes .b4-quote-card {
+  border-radius: 1rem;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+#b4-quotes .b4-quote-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  position: relative;
+  z-index: 1;
+}
+#b4-quotes .b4-quote-head img {
+  height: 42px;
+  width: 42px;
+  border-radius: 9999px;
+  object-fit: cover;
+  display: block;
+}
+#b4-quotes .b4-quote-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+  line-height: 1.2;
+}
+#b4-quotes .b4-quote-handle {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  color: rgba(255,255,255,0.6);
+  transition: color .2s ease;
+  margin-top: 3px;
+}
+#b4-quotes .b4-quote-handle:hover { color: var(--b4-green); }
+#b4-quotes .b4-quote-text {
+  font-size: 13px;
+  font-weight: 300;
+  color: rgba(255,255,255,0.85);
+  line-height: 1.55;
+  position: relative;
+  z-index: 1;
+}
+#b4-quotes .b4-quote-text.is-placeholder {
+  color: rgba(255,255,255,0.4);
+  font-style: italic;
+}
+#b4-quotes .b4-quote-game {
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255,255,255,0.08);
+  font-size: 12px;
+  color: rgba(255,255,255,0.55);
+  position: relative;
+  z-index: 1;
+}
+#b4-quotes .b4-quote-game a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: rgba(255,255,255,0.85);
+  transition: color .2s ease;
+}
+#b4-quotes .b4-quote-game a:hover { color: var(--b4-green); }
+@media (min-width: 768px) {
+  #b4-quotes .b4-quote-slide { flex: 0 0 50%; }
+}
+@media (min-width: 1024px) {
+  #b4-quotes .b4-quote-slide { flex: 0 0 33.3333%; }
+  #b4-quotes .b4-qprev { left: -58px; }
+  #b4-quotes .b4-qnext { right: -58px; }
+}
+
+/* ---------- Footer ---------- */
+#b4-footer {
+  border-top: 1px solid rgba(255,255,255,0.08);
+  padding: 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  background: #000;
+}
+#b4-footer .b4-footer-copy {
+  font-size: 13px;
+  color: rgba(255,255,255,0.6);
+}
+#b4-footer .b4-footer-links {
+  display: flex;
+  align-items: center;
+  gap: 14px 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+#b4-footer .b4-footer-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: rgba(255,255,255,0.7);
+  transition: color .2s ease;
+}
+#b4-footer .b4-footer-links a:hover { color: var(--b4-green); }
+#b4-footer .b4-footer-links a.b4-footer-cta {
+  background: var(--b4-green);
+  color: #000;
+  font-weight: 600;
+  padding: 8px 18px;
+  border-radius: 9999px;
+}
+#b4-footer .b4-footer-links a.b4-footer-cta:hover { color: #000; }
+
+/* ---------- Recognition (Inc. rankings) ---------- */
+#b4-awards { padding: 0 32px 112px; }
+#b4-awards .b4-awards-inner {
+  max-width: 960px;
+  margin: 0 auto;
+  text-align: center;
+}
+#b4-awards .b4-awards-label {
+  font-size: 14px;
+  color: var(--b4-green);
+  margin-bottom: 28px;
+}
+#b4-awards .b4-awards-row {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+#b4-awards .b4-award-card {
+  border-radius: 1.25rem;
+  padding: 28px 36px;
+  min-width: 260px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  color: #fff;
+  transition: color .2s ease;
+}
+#b4-awards .b4-award-card:hover { color: var(--b4-green); }
+#b4-awards .b4-award-card img {
+  height: 72px;
+  width: auto;
+  object-fit: contain;
+  position: relative;
+  z-index: 1;
+}
+#b4-awards .b4-award-rank {
+  font-size: 2.25rem;
+  letter-spacing: -1px;
+  line-height: 1;
+  position: relative;
+  z-index: 1;
+}
+#b4-awards .b4-award-name {
+  font-size: 13px;
+  color: rgba(255,255,255,0.8);
+  max-width: 24ch;
+  line-height: 1.35;
+  position: relative;
+  z-index: 1;
+}
+#b4-awards .b4-awards-note {
+  margin-top: 20px;
+  font-size: 13px;
+  color: rgba(255,255,255,0.6);
+}
+#b4-awards .b4-press {
+  margin-top: 56px;
+}
+#b4-awards .b4-press-label {
+  font-size: 14px;
+  color: var(--b4-green);
+  margin-bottom: 26px;
+}
+#b4-awards .b4-press-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 44px;
+  flex-wrap: wrap;
+}
+#b4-awards .b4-press-row a {
+  display: inline-flex;
+  opacity: 0.8;
+  transition: opacity .2s ease;
+}
+#b4-awards .b4-press-row a:hover { opacity: 1; }
+#b4-awards .b4-press-row img {
+  height: 30px;
+  width: auto;
+  max-width: 150px;
+  object-fit: contain;
+}
+/* GamesBeat's wordmark is short and wide; size it to visually match
+   the other two logos */
+#b4-awards .b4-press-row img[alt="GamesBeat"] {
+  height: 16px;
+  max-width: 190px;
+}
+
+/* ---------- Team ---------- */
+/* #b4-work above carries 112px of bottom padding and #b4-awards below has
+   none on top, so the team block balances itself: light on top, heavy below */
+#b4-team { padding: 24px 32px 132px; }
+#b4-team .b4-team-inner {
+  max-width: 1152px;
+  margin: 0 auto;
+  text-align: center;
+}
+#b4-team .b4-team-label {
+  font-size: 14px;
+  color: var(--b4-green);
+  margin-bottom: 24px;
+}
+#b4-team .b4-team-heading {
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  letter-spacing: -1px;
+}
+/* Auto-rotating marquee: two identical sets scroll left forever; the
+   -50% keyframe lands exactly one set over, so the loop is seamless.
+   A mask fades members cleanly at both edges. */
+#b4-team .b4-team-carousel {
+  margin-top: 44px;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 12%, #000 88%, transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0%, #000 12%, #000 88%, transparent 100%);
+}
+#b4-team .b4-team-track {
+  display: flex;
+  width: max-content;
+  animation: b4-team-scroll 45s linear infinite;
+}
+#b4-team .b4-team-set {
+  display: flex;
+  gap: 56px;
+  padding-right: 56px;
+}
+@keyframes b4-team-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  #b4-team .b4-team-carousel { -webkit-mask-image: none; mask-image: none; }
+  #b4-team .b4-team-track { animation: none; width: auto; }
+  #b4-team .b4-team-set { flex-wrap: wrap; justify-content: center; }
+  #b4-team .b4-team-set[aria-hidden="true"] { display: none; }
+}
+#b4-team .b4-team-member {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  width: 112px;
+  flex: 0 0 auto;
+  text-align: center;
+}
+#b4-team .b4-team-member img {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.16);
+  margin-bottom: 12px;
+}
+#b4-team .b4-team-name {
+  font-size: 15px;
+  color: #fff;
+}
+#b4-team .b4-team-role {
+  font-size: 12.5px;
+  font-weight: 300;
+  color: rgba(255,255,255,0.6);
+}
+
+
+/* ---------- Breakpoints ---------- */
+@media (min-width: 768px) {
+  #b4-site .b4-nav-pill { display: inline-flex; }
+  /* Desktop: the pill carries the CTA; equal flex sides keep it centered */
+  #b4-site .b4-nav-right .b4-nav-cta { display: none; }
+  #b4-capabilities .b4-cards { grid-template-columns: repeat(3, 1fr); }
+  #b4-capabilities .b4-cap-content { padding-left: 64px; padding-right: 64px; }
+
+}
+@media (min-width: 768px) {
+  #b4-work { padding-left: 64px; padding-right: 64px; }
+}
+@media (min-width: 1024px) {
+  #b4-site .b4-nav { padding: 0 64px; }
+  #b4-capabilities .b4-cap-content { padding-left: 80px; padding-right: 80px; }
+  #b4-work .b4-car-prev { left: -60px; }
+  #b4-work .b4-car-next { right: -60px; }
+}
+</style>
+
+<nav class="b4-nav">
+  <div class="b4-nav-left">
+    <div class="b4-nav-logo"><img src="assets/barrier-four.png" alt="Barrier Four"></div>
+  </div>
+  <div class="liquid-glass b4-nav-pill">
+    <a class="b4-nav-link" href="#b4-work">Work</a>
+    <a class="b4-nav-link" href="#b4-capabilities">Services</a>
+        <a class="b4-nav-link" href="/socialize/">Social Media Content</a>
+    <a class="b4-nav-link" href="https://animationpacks.gg/" target="_blank" rel="noopener">Animation Packs</a>
+    <a class="b4-nav-cta" href="https://calendly.com/barrierfour/free-assessment?back=1" target="_blank" rel="noopener">Start a Project
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+    </a>
+  </div>
+  <div class="b4-nav-right">
+    <a class="b4-nav-cta" href="https://calendly.com/barrierfour/free-assessment?back=1" target="_blank" rel="noopener">Start a Project
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+    </a>
+    <button type="button" class="b4-nav-burger" aria-label="Menu" aria-expanded="false">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg>
+    </button>
+  </div>
+</nav>
+<div class="b4-nav-menu">
+  <a href="#b4-work">Work</a>
+  <a href="#b4-capabilities">Services</a>
+  <a href="/socialize/">Social Media Content</a>
+  <a href="https://animationpacks.gg/" target="_blank" rel="noopener">Animation Packs</a>
+</div>
+
+<!-- ==================== SECTION 1: HERO ==================== -->
+<section id="b4-hero" class="b4-section">
+  <div class="b4-bg-embed">
+    <iframe src="https://www.youtube-nocookie.com/embed/NqHgAhGfRns?autoplay=1&amp;mute=1&amp;loop=1&amp;playlist=NqHgAhGfRns&amp;controls=0&amp;rel=0&amp;iv_load_policy=3&amp;modestbranding=1&amp;playsinline=1&amp;cc_load_policy=0&amp;enablejsapi=1" title="Barrier Four hero background" allow="autoplay; encrypted-media" tabindex="-1"></iframe>
+  </div>
+
+  <div class="b4-hero-content">
+
+    <div class="b4-hero-main">
+      <a class="liquid-glass b4-badge b4-reveal" href="/first-cut/" style="transition-delay:.4s;">
+        <span class="b4-badge-new">First Cut</span>
+        <span style="position:relative;z-index:1;display:inline-flex;align-items:center;gap:6px;">Developers: apply for a free game trailer
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+        </span>
+      </a>
+
+      <h1 class="b4-heading b4-headline">
+        <span class="b4-words">
+          <span class="b4-word" style="transition-delay:0ms;">The</span>
+          <span class="b4-word" style="transition-delay:100ms;">Roblox-Native</span>
+          <span class="b4-word" style="transition-delay:200ms;">Animation</span>
+          <span class="b4-word" style="transition-delay:300ms;">Studio</span>
+        </span>
+      </h1>
+
+      <p class="b4-body b4-subtext b4-reveal" style="transition-delay:.8s;">We grew up on Roblox, and no studio is better equipped to animate on the platform. That craft powers cinematic game trailers for your game page, built to convert viewers into players.</p>
+
+      <div class="b4-cta-row b4-reveal" style="transition-delay:1.1s;">
+        <a class="b4-cta-primary" href="https://calendly.com/barrierfour/free-assessment?back=1" target="_blank" rel="noopener">Start a Project
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+        </a>
+        <a class="b4-cta-text" href="https://www.youtube.com/watch?v=NqHgAhGfRns" target="_blank" rel="noopener">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+          Watch Our Most Recent Work
+        </a>
+      </div>
+
+      <div class="b4-stats b4-reveal" style="transition-delay:1.3s;">
+        <!-- Placeholder figures: swap for real numbers -->
+        <div class="liquid-glass b4-stat-card">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5zm0 2.3 6.5 3.6L12 11.5 5.5 7.9 12 4.3zM5 9.6l6 3.3v6.5l-6-3.3V9.6zm8 9.8v-6.5l6-3.3v6.5l-6 3.3z"/></svg>
+          <div class="b4-heading b4-stat-number">Born on Roblox</div>
+          <div class="b4-body b4-stat-label">A Native Studio, Built on the Platform We Animate For</div>
+        </div>
+        <div class="liquid-glass b4-stat-card">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>
+          <div class="b4-heading b4-stat-number">300M+</div>
+          <div class="b4-body b4-stat-label">Views Generated Across All of Our Content</div>
+        </div>
+        <div class="liquid-glass b4-stat-card">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M6 2h12v7a6 6 0 0 1-12 0V2z"/><path d="M12 15v3"/><path d="M8 21h8"/><path d="M9 18h6v3H9z"/></svg>
+          <div class="b4-heading b4-stat-number">No. 14</div>
+          <div class="b4-body b4-stat-label">Inc. Regionals Midwest, Fastest-Growing Private Companies</div>
+        </div>
+      </div>
+
+
+      <div class="b4-body b4-discord-note b4-reveal" style="transition-delay:1.4s;">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.865-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.058a.082.082 0 0 0 .031.056 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.009c.12.099.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
+        You can reach out over Discord too: <span class="b4-discord-handle">cantfindshirt</span>
+      </div>
+    </div>
+
+    <div class="b4-trust b4-reveal" style="transition-delay:1.4s;">
+      <div class="liquid-glass b4-trust-pill"><span style="position:relative;z-index:1;">Trusted by the biggest brands building on Roblox</span></div>
+      <div class="b4-trust-carousel">
+        <div class="b4-trust-track">
+          <div class="b4-trust-set">
+          <img src="assets/netflix.png" alt="Netflix">
+          <img src="assets/roblox.png" alt="Roblox">
+          <img src="assets/adidas.png" alt="adidas">
+          <img src="assets/mrbeast.png" alt="MrBeast">
+          <img src="assets/amazon.png" alt="Amazon">
+          <img src="assets/loreal.png" alt="L'Oreal">
+          <img src="assets/nfl.png" alt="NFL">
+          <img src="assets/paramount.png" alt="Paramount">
+          <img src="assets/essence.png" alt="essence cosmetics">
+          <img src="assets/nascar.png" alt="NASCAR">
+          <img src="assets/universal.png" alt="Universal">
+          </div>
+          <div class="b4-trust-set" aria-hidden="true">
+          <img src="assets/netflix.png" alt="Netflix">
+          <img src="assets/roblox.png" alt="Roblox">
+          <img src="assets/adidas.png" alt="adidas">
+          <img src="assets/mrbeast.png" alt="MrBeast">
+          <img src="assets/amazon.png" alt="Amazon">
+          <img src="assets/loreal.png" alt="L'Oreal">
+          <img src="assets/nfl.png" alt="NFL">
+          <img src="assets/paramount.png" alt="Paramount">
+          <img src="assets/essence.png" alt="essence cosmetics">
+          <img src="assets/nascar.png" alt="NASCAR">
+          <img src="assets/universal.png" alt="Universal">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== DEVELOPER PROOF BAND ==================== -->
+<section id="b4-devs" class="b4-section">
+  <div class="b4-devs-inner b4-reveal">
+    <div class="b4-body b4-devs-label">Developers</div>
+    <h2 class="b4-heading b4-devs-heading">We've collaborated with the top developers on platform</h2>
+    <div class="b4-devs-logos">
+      <img src="assets/catalog-avatar-creator.png" alt="Catalog Avatar Creator">
+      <img src="assets/rivals.png" alt="Rivals">
+      <img src="assets/jailbreak.png" alt="Jailbreak">
+      <img src="assets/bloxburg.png" alt="Welcome to Bloxburg">
+      <img src="assets/berry-ave.png" alt="Berry Avenue">
+      <img src="assets/fisch.png" alt="Fisch">
+    </div>
+  </div>
+</section>
+
+<!-- ==================== TESTIMONIALS ==================== -->
+<section id="b4-quotes" class="b4-section">
+  <div class="b4-quotes-inner b4-reveal">
+    <div class="b4-quotes-carousel">
+      <div class="b4-quotes-viewport">
+        <div class="b4-quotes-track">
+        <div class="b4-quote-slide">
+      <div class="liquid-glass b4-quote-card">
+        <div class="b4-quote-head">
+          <img src="assets/asimo3089.jpg" alt="asimo3089">
+          <div>
+            <div class="b4-body b4-quote-name">asimo3089</div>
+            <a class="b4-quote-handle" href="https://x.com/asimo3089" target="_blank" rel="noopener">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.45-6.231zm-1.161 17.52h1.833L7.084 4.126H5.117l11.966 15.644z"/></svg>
+              @asimo3089
+            </a>
+          </div>
+        </div>
+        <p class="b4-body b4-quote-text">&ldquo;I would call Barrier Four a magic trick amongst my set of tools. When we've needed something for Jailbreak, typically beyond our time or expertise, they always deliver with a quality that is beyond expectation!&rdquo;</p>
+        <div class="b4-body b4-quote-game">Creator of <a href="https://www.roblox.com/games/606849621/Jailbreak" target="_blank" rel="noopener">Jailbreak
+          <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg></a>
+        </div>
+      </div>
+        </div>
+        <div class="b4-quote-slide">
+      <div class="liquid-glass b4-quote-card">
+        <div class="b4-quote-head">
+          <img src="assets/muneeb.jpg" alt="Muneeb">
+          <div>
+            <div class="b4-body b4-quote-name">Muneeb</div>
+            <a class="b4-quote-handle" href="https://x.com/MuneebParwazMP" target="_blank" rel="noopener">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.45-6.231zm-1.161 17.52h1.833L7.084 4.126H5.117l11.966 15.644z"/></svg>
+              @MuneebParwazMP
+            </a>
+          </div>
+        </div>
+        <p class="b4-body b4-quote-text">&ldquo;From making video trailers, to game systems, to Roblox animation packs, Barrier Four have an extended team of experts who can make anything you need&hellip; Their work is always up to industry standard, and they never fail to deliver.&rdquo;</p>
+        <div class="b4-body b4-quote-game">Creator of <a href="https://www.roblox.com/games/7041939546/Catalog-Avatar-Creator" target="_blank" rel="noopener">Catalog Avatar Creator
+          <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg></a>
+        </div>
+      </div>
+        </div>
+        <div class="b4-quote-slide">
+      <div class="liquid-glass b4-quote-card">
+        <div class="b4-quote-head">
+          <img src="assets/outlookg.jpg" alt="OutlookG">
+          <div>
+            <div class="b4-body b4-quote-name">OutlookG</div>
+            <a class="b4-quote-handle" href="https://x.com/OutlookG_" target="_blank" rel="noopener">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.45-6.231zm-1.161 17.52h1.833L7.084 4.126H5.117l11.966 15.644z"/></svg>
+              @OutlookG_
+            </a>
+          </div>
+        </div>
+        <p class="b4-body b4-quote-text">&ldquo;Working with Barrier Four on various projects has been a very pleasant experience for us. They always deliver high quality work with a quick turnaround. Highly recommend them for any project.&rdquo;</p>
+        <div class="b4-body b4-quote-game">Owner of <a href="https://bananastudios.ca/" target="_blank" rel="noopener">Banana Studios
+          <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg></a>
+        </div>
+      </div>
+        </div>
+        <div class="b4-quote-slide">
+      <div class="liquid-glass b4-quote-card">
+        <div class="b4-quote-head">
+          <img src="assets/whosetrade.jpg" alt="WhoseTrade">
+          <div>
+            <div class="b4-body b4-quote-name">WhoseTrade</div>
+            <a class="b4-quote-handle" href="https://x.com/WhoseTrade" target="_blank" rel="noopener">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.45-6.231zm-1.161 17.52h1.833L7.084 4.126H5.117l11.966 15.644z"/></svg>
+              @WhoseTrade
+            </a>
+          </div>
+        </div>
+        <p class="b4-body b4-quote-text">&ldquo;Working with Barrier Four has been great. They've been able to take my ideas and creative direction and help me iterate on the concepts while handling the technical production.&rdquo;</p>
+        <div class="b4-body b4-quote-game">Creator of <a href="https://www.roblox.com/games/98936097545088/Retro-Tower-Defense" target="_blank" rel="noopener">Retro Tower Defense
+          <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg></a>
+        </div>
+      </div>
+        </div>
+        <div class="b4-quote-slide">
+      <div class="liquid-glass b4-quote-card">
+        <div class="b4-quote-head">
+          <img src="assets/kizmotek.png" alt="KizmoTek">
+          <div>
+            <div class="b4-body b4-quote-name">KizmoTek</div>
+            <a class="b4-quote-handle" href="https://x.com/KizmoTek" target="_blank" rel="noopener">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.45-6.231zm-1.161 17.52h1.833L7.084 4.126H5.117l11.966 15.644z"/></svg>
+              @KizmoTek
+            </a>
+          </div>
+        </div>
+        <p class="b4-body b4-quote-text">&ldquo;Barrier Four has taken a workload off our plate when it comes to managing our social media accounts. They do a great job at delivering consistent work and have made it much easier for us to maintain a strong and consistent social media presence!&rdquo;</p>
+        <div class="b4-body b4-quote-game">Creator of <a href="https://www.roblox.com/games/4639625707/War-Tycoon" target="_blank" rel="noopener">War Tycoon
+          <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg></a>
+        </div>
+      </div>
+        </div>
+        </div>
+      </div>
+      <button type="button" class="liquid-glass b4-qbtn b4-qprev" aria-label="Previous testimonial">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+      </button>
+      <button type="button" class="liquid-glass b4-qbtn b4-qnext" aria-label="Next testimonial">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+      </button>
+      <div class="b4-qdots"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== SECTION 2: CAPABILITIES ==================== -->
+<section id="b4-capabilities" class="b4-section">
+  <div class="b4-bg-embed">
+    <iframe src="https://www.youtube-nocookie.com/embed/sMokfROHZFw?autoplay=1&amp;mute=1&amp;loop=1&amp;playlist=sMokfROHZFw&amp;controls=0&amp;rel=0&amp;iv_load_policy=3&amp;modestbranding=1&amp;playsinline=1&amp;cc_load_policy=0&amp;enablejsapi=1" title="Barrier Four capabilities background" allow="autoplay; encrypted-media" tabindex="-1"></iframe>
+  </div>
+
+  <div class="b4-cap-content">
+    <div class="b4-cap-header b4-reveal">
+      <div class="b4-body b4-cap-label">Capabilities</div>
+      <h2 class="b4-heading b4-cap-heading">Animation. Trailers.<br>Social media content.</h2>
+      <p class="b4-body b4-cap-sub">Everything your game needs to get seen. We animate natively inside Roblox, cut cinematic trailers built for your game page, and keep your experience in the feed with a steady stream of TikToks, Reels, and Shorts.</p>
+    </div>
+
+    <div class="b4-cards">
+      <div class="liquid-glass b4-card b4-reveal" style="transition-delay:.1s;">
+        <div class="liquid-glass b4-card-media">
+          <iframe src="https://www.youtube-nocookie.com/embed/fFEHAf36lyc" title="Platform-native animation showcase" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+        <h3 class="b4-heading b4-card-title">Platform-Native Animation</h3>
+        <p class="b4-body b4-card-body">We animate directly inside Roblox, so every move reads exactly how players will see it. Character animation, emotes, and in-experience moments built native to the platform.</p>
+        <div class="b4-card-bottom">
+          <div class="b4-card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" style="position:relative;z-index:1;"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5zm0 2.3 6.5 3.6L12 11.5 5.5 7.9 12 4.3zM5 9.6l6 3.3v6.5l-6-3.3V9.6zm8 9.8v-6.5l6-3.3v6.5l-6 3.3z"/></svg>
+          </div>
+          <div class="b4-card-tags">
+            <span class="b4-tag">Roblox Native</span>
+            <span class="b4-tag">Character Animation</span>
+            <span class="b4-tag">Emotes</span>
+            <span class="b4-tag">In-Experience</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="liquid-glass b4-card b4-reveal" style="transition-delay:.2s;">
+        <div class="liquid-glass b4-card-media">
+          <iframe src="https://www.youtube-nocookie.com/embed/lR30EjPQ7d4" title="Game trailer showcase" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+        <h3 class="b4-heading b4-card-title">Game Trailers</h3>
+        <p class="b4-body b4-card-body">Trailers that make players press play. Gameplay capture, cinematic sequences, and sharp editing for Roblox launches, updates, and live events.</p>
+        <div class="b4-card-bottom">
+          <div class="b4-card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" style="position:relative;z-index:1;"><path d="M18 4l2 4h-3l-2-4h-2l2 4h-3l-2-4H8l2 4H7L5 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V4h-4z"/></svg>
+          </div>
+          <div class="b4-card-tags">
+            <span class="b4-tag">Launch Trailers</span>
+            <span class="b4-tag">Gameplay Capture</span>
+            <span class="b4-tag">Cinematics</span>
+            <span class="b4-tag">Editing</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="liquid-glass b4-card b4-reveal" style="transition-delay:.3s;">
+        <div class="liquid-glass b4-card-media">
+          <iframe src="https://www.youtube-nocookie.com/embed/SVC3B9rSpUg" title="Social media content showcase" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+        <h3 class="b4-heading b4-card-title">Social Media Content</h3>
+        <p class="b4-body b4-card-body">Our Socialize program keeps your experience in the feed. TikToks, Reels, and Shorts on a steady cadence that turns viewers into players.<br>
+          <a class="b4-card-cta" href="/socialize/">Explore Socialize
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+          </a></p>
+        <div class="b4-card-bottom">
+          <div class="b4-card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" style="position:relative;z-index:1;"><path d="M16 1H8a3 3 0 0 0-3 3v16a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3V4a3 3 0 0 0-3-3zm-4 20a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zM17 17H7V4h10v13zm-6.5-9.75 4.5 3.25-4.5 3.25v-6.5z"/></svg>
+          </div>
+          <div class="b4-card-tags">
+            <span class="b4-tag">Socialize</span>
+            <span class="b4-tag">TikTok</span>
+            <span class="b4-tag">Instagram Reels</span>
+            <span class="b4-tag">YouTube Shorts</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== FIRST CUT ==================== -->
+<section id="b4-firstcut" class="b4-section">
+  <div class="b4-fc-panel b4-reveal">
+    <div class="b4-fc-split">
+      <div class="b4-fc-copy">
+        <div class="b4-fc-head">
+          <span class="b4-body b4-fc-chip">First Cut</span>
+          <span class="b4-body b4-fc-bychip">Free for top Roblox games</span>
+        </div>
+        <h2 class="b4-heading b4-fc-heading">A free game page trailer for the top games on Roblox.</h2>
+        <p class="b4-body b4-fc-lead">No catch, no contract, no invoice. We produce a 30-second game page trailer for your experience, built to convert page visits into sessions, and deliver it ready to upload. You pay nothing.</p>
+        <div class="b4-fc-cta-row">
+          <a class="b4-cta-primary" href="/first-cut/">Learn More and Apply
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+          </a>
+          <span class="b4-body b4-fc-fineprint">Applications reviewed monthly. Limited slots per cohort.</span>
+        </div>
+      </div>
+      <div class="b4-fc-video">
+        <iframe src="https://www.youtube-nocookie.com/embed/PCX34Tl2ly8" title="First Cut trailer example" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== SECTION 3: WORK ==================== -->
+<section id="b4-work" class="b4-section">
+  <div class="b4-reveal">
+    <div class="b4-body b4-work-label">Work</div>
+    <h2 class="b4-heading b4-work-heading">Projects we shipped</h2>
+  </div>
+
+  <!-- Duplicate a .b4-slide block to add more trailers; the arrows and
+       dots pick up new slides automatically. -->
+  <div class="b4-carousel b4-reveal" style="transition-delay:.15s;">
+    <div class="b4-carousel-viewport">
+      <div class="b4-carousel-track">
+        <div class="b4-slide">
+          <div class="liquid-glass b4-slide-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/eDqScFICItM" title="Welcome to Bloxburg trailer" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <div class="b4-body b4-slide-title">Welcome to Bloxburg</div>
+        </div>
+        <div class="b4-slide">
+          <div class="liquid-glass b4-slide-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/rqjR_IrJPac" title="Rivals trailer" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <div class="b4-body b4-slide-title">Rivals</div>
+        </div>
+        <div class="b4-slide">
+          <div class="liquid-glass b4-slide-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/UsmQtYJvrWY" title="Killstreak gameplay trailer" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <div class="b4-body b4-slide-title">Killstreak</div>
+        </div>
+        <div class="b4-slide">
+          <div class="liquid-glass b4-slide-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/PttCNB7eakM" title="Nextworld trailer" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <div class="b4-body b4-slide-title">Nextworld</div>
+        </div>
+        <div class="b4-slide">
+          <div class="liquid-glass b4-slide-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/R6JrAvJjICE" title="Chupa Chups trailer" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <div class="b4-body b4-slide-title">Chupa Chups</div>
+        </div>
+        <div class="b4-slide">
+          <div class="liquid-glass b4-slide-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/sMokfROHZFw" title="e.l.f. Bigfoot: Robloxified" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <div class="b4-body b4-slide-title">e.l.f. Bigfoot: Robloxified</div>
+        </div>
+        <div class="b4-slide">
+          <div class="liquid-glass b4-slide-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/pHRN_a0HIwo" title="Sour Patch Kids: Robloxified" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <div class="b4-body b4-slide-title">Sour Patch Kids: Robloxified</div>
+        </div>
+        <div class="b4-slide">
+          <div class="liquid-glass b4-slide-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/FtXON4WbUCM" title="Jailbreak trailer" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <div class="b4-body b4-slide-title">Jailbreak</div>
+        </div>
+        <div class="b4-slide">
+          <div class="liquid-glass b4-slide-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/5yOxWOrEyNo" title="adidas Superstar: Robloxified" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <div class="b4-body b4-slide-title">adidas Superstar: Robloxified</div>
+        </div>
+      </div>
+    </div>
+    <button type="button" class="liquid-glass b4-car-btn b4-car-prev" aria-label="Previous trailer">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+    </button>
+    <button type="button" class="liquid-glass b4-car-btn b4-car-next" aria-label="Next trailer">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+    </button>
+    <div class="b4-dots"></div>
+  </div>
+</section>
+
+<!-- ==================== TEAM ==================== -->
+<!-- Avatar images come from Roblox's thumbnail CDN. If a member changes
+     their avatar these URLs can eventually go stale; a script below swaps
+     any failed image for a neutral placeholder. Refresh the URLs via
+     thumbnails.roblox.com/v1/users/avatar-headshot?userIds=... -->
+<section id="b4-team" class="b4-section">
+  <div class="b4-team-inner b4-reveal">
+    <div class="b4-body b4-team-label">The team</div>
+    <h2 class="b4-heading b4-team-heading">Built by people who grew up on Roblox</h2>
+    <div class="b4-team-carousel">
+      <div class="b4-team-track">
+        <div class="b4-team-set">
+      <div class="b4-team-member">
+        <img src="https://tr.rbxcdn.com/30DAY-AvatarHeadshot-5874098ACA3564524EC61228D8DA2C72-Png/150/150/AvatarHeadshot/Png/noFilter" alt="Nate's Roblox avatar" loading="lazy">
+        <div class="b4-heading b4-team-name">Nate</div>
+        <div class="b4-body b4-team-role">CEO</div>
+      </div>
+      <div class="b4-team-member">
+        <img src="https://tr.rbxcdn.com/30DAY-AvatarHeadshot-82ED36CCB33E4023B611EE9AE5B64E55-Png/150/150/AvatarHeadshot/Png/noFilter" alt="Lasse's Roblox avatar" loading="lazy">
+        <div class="b4-heading b4-team-name">Lasse</div>
+        <div class="b4-body b4-team-role">Lead Engineer</div>
+      </div>
+      <div class="b4-team-member">
+        <img src="https://tr.rbxcdn.com/30DAY-AvatarHeadshot-253D44A1003BE2910D12B7611AB7496F-Png/150/150/AvatarHeadshot/Png/noFilter" alt="Desmond's Roblox avatar" loading="lazy">
+        <div class="b4-heading b4-team-name">Desmond</div>
+        <div class="b4-body b4-team-role">Lead Animator</div>
+      </div>
+      <div class="b4-team-member">
+        <img src="https://tr.rbxcdn.com/30DAY-AvatarHeadshot-FC4B79A23BB26E8A01D272E0A9514743-Png/150/150/AvatarHeadshot/Png/noFilter" alt="Chester's Roblox avatar" loading="lazy">
+        <div class="b4-heading b4-team-name">Chester</div>
+        <div class="b4-body b4-team-role">Video Editor</div>
+      </div>
+      <div class="b4-team-member">
+        <img src="https://tr.rbxcdn.com/30DAY-AvatarHeadshot-3D1FE1103A368BF5EB8767ACDB191014-Png/150/150/AvatarHeadshot/Png/noFilter" alt="Keera's Roblox avatar" loading="lazy">
+        <div class="b4-heading b4-team-name">Keera</div>
+        <div class="b4-body b4-team-role">2D Generalist</div>
+      </div>
+      <div class="b4-team-member">
+        <img src="https://tr.rbxcdn.com/30DAY-AvatarHeadshot-441514B0C5A8D0DE6AAC2E6391B4BA59-Png/150/150/AvatarHeadshot/Png/noFilter" alt="Dagon's Roblox avatar" loading="lazy">
+        <div class="b4-heading b4-team-name">Dagon</div>
+        <div class="b4-body b4-team-role">3D Generalist</div>
+      </div>
+      <div class="b4-team-member">
+        <img src="https://tr.rbxcdn.com/30DAY-AvatarHeadshot-2561F5E584867E6AFFC746C91DE50CE9-Png/150/150/AvatarHeadshot/Png/noFilter" alt="OMB's Roblox avatar" loading="lazy">
+        <div class="b4-heading b4-team-name">OMB</div>
+        <div class="b4-body b4-team-role">Capture Artist</div>
+      </div>
+      <div class="b4-team-member">
+        <img src="https://tr.rbxcdn.com/30DAY-AvatarHeadshot-79FF3F0BB5487ED1B4B3E97F7A1D6230-Png/150/150/AvatarHeadshot/Png/noFilter" alt="Matthew's Roblox avatar" loading="lazy">
+        <div class="b4-heading b4-team-name">Matthew</div>
+        <div class="b4-body b4-team-role">Engineer</div>
+      </div>
+      <div class="b4-team-member">
+        <img src="https://tr.rbxcdn.com/30DAY-AvatarHeadshot-44F0F82C4F2991A2E9BBC686FC599724-Png/150/150/AvatarHeadshot/Png/noFilter" alt="Cristina's Roblox avatar" loading="lazy">
+        <div class="b4-heading b4-team-name">Cristina</div>
+        <div class="b4-body b4-team-role">Project Manager</div>
+      </div>
+      <div class="b4-team-member">
+        <img src="https://tr.rbxcdn.com/30DAY-AvatarHeadshot-B663612BB3987C89F98E2830A597AED7-Png/150/150/AvatarHeadshot/Png/noFilter" alt="Cailin's Roblox avatar" loading="lazy">
+        <div class="b4-heading b4-team-name">Cailin</div>
+        <div class="b4-body b4-team-role">Producer</div>
+      </div>
+      <div class="b4-team-member">
+        <img src="https://tr.rbxcdn.com/30DAY-AvatarHeadshot-5C9588AE2BE0BFF22E0613175BB320D6-Png/150/150/AvatarHeadshot/Png/noFilter" alt="Nick's Roblox avatar" loading="lazy">
+        <div class="b4-heading b4-team-name">Nick</div>
+        <div class="b4-body b4-team-role">Video Editor</div>
+      </div>
+      <div class="b4-team-member">
+        <img src="https://tr.rbxcdn.com/30DAY-AvatarHeadshot-82467933F86788419AA4C482D148DD3C-Png/150/150/AvatarHeadshot/Png/noFilter" alt="Haiting's Roblox avatar" loading="lazy">
+        <div class="b4-heading b4-team-name">Haiting</div>
+        <div class="b4-body b4-team-role">Animator</div>
+      </div>
+      <div class="b4-team-member">
+        <img src="https://tr.rbxcdn.com/30DAY-AvatarHeadshot-F1DB0D1DD09F6AC000F28B6C4BBD2037-Png/150/150/AvatarHeadshot/Png/noFilter" alt="Ben's Roblox avatar" loading="lazy">
+        <div class="b4-heading b4-team-name">Ben</div>
+        <div class="b4-body b4-team-role">Animator</div>
+      </div>
+      <div class="b4-team-member">
+        <img src="https://tr.rbxcdn.com/30DAY-AvatarHeadshot-BEDAE653F670A5D0E63014972391AF05-Png/150/150/AvatarHeadshot/Png/noFilter" alt="Nixsor's Roblox avatar" loading="lazy">
+        <div class="b4-heading b4-team-name">Nixsor</div>
+        <div class="b4-body b4-team-role">Animator</div>
+      </div>
+      <div class="b4-team-member">
+        <img src="https://tr.rbxcdn.com/30DAY-AvatarHeadshot-5C3A4970D754E65B811EF7C98DD6D422-Png/150/150/AvatarHeadshot/Png/noFilter" alt="William's Roblox avatar" loading="lazy">
+        <div class="b4-heading b4-team-name">William</div>
+        <div class="b4-body b4-team-role">Modeler</div>
+      </div>
+      <div class="b4-team-member">
+        <img src="https://tr.rbxcdn.com/30DAY-AvatarHeadshot-2ACDDA6841741604C684A1F280237A6A-Png/150/150/AvatarHeadshot/Png/noFilter" alt="M0X's Roblox avatar" loading="lazy">
+        <div class="b4-heading b4-team-name">M0X</div>
+        <div class="b4-body b4-team-role">VFX Artist</div>
+      </div>
+      <div class="b4-team-member">
+        <img src="https://tr.rbxcdn.com/30DAY-AvatarHeadshot-06EDC8229BE921C59DB7218E22F5364C-Png/150/150/AvatarHeadshot/Png/noFilter" alt="Vince's Roblox avatar" loading="lazy">
+        <div class="b4-heading b4-team-name">Vince</div>
+        <div class="b4-body b4-team-role">Animator</div>
+      </div>
+        </div>
+        <div class="b4-team-set" aria-hidden="true">
+      <div class="b4-team-member">
+        <img src="https://tr.rbxcdn.com/30DAY-AvatarHeadshot-5874098ACA3564524EC61228D8DA2C72-Png/150/150/AvatarHeadshot/Png/noFilter" alt="Nate's Roblox avatar" loading="lazy">
+        <div class="b4-heading b4-team-name">Nate</div>
+        <div class="b4-body b4-team-role">CEO</div>
+      </div>
+      <div class="b4-team-member">
+        <img src="https://tr.rbxcdn.com/30DAY-AvatarHeadshot-82ED36CCB33E4023B611EE9AE5B64E55-Png/150/150/AvatarHeadshot/Png/noFilter" alt="Lasse's Roblox avatar" loading="lazy">
+        <div class="b4-heading b4-team-name">Lasse</div>
+        <div class="b4-body b4-team-role">Lead Engineer</div>
+      </div>
+      <div class="b4-team-member">
+        <img src="https://tr.rbxcdn.com/30DAY-AvatarHeadshot-253D44A1003BE2910D12B7611AB7496F-Png/150/150/AvatarHeadshot/Png/noFilter" alt="Desmond's Roblox avatar" loading="lazy">
+        <div class="b4-heading b4-team-name">Desmond</div>
+        <div class="b4-body b4-team-role">Lead Animator</div>
+      </div>
+      <div class="b4-team-member">
+        <img src="https://tr.rbxcdn.com/30DAY-AvatarHeadshot-FC4B79A23BB26E8A01D272E0A9514743-Png/150/150/AvatarHeadshot/Png/noFilter" alt="Chester's Roblox avatar" loading="lazy">
+        <div class="b4-heading b4-team-name">Chester</div>
+        <div class="b4-body b4-team-role">Video Editor</div>
+      </div>
+      <div class="b4-team-member">
+        <img src="https://tr.rbxcdn.com/30DAY-AvatarHeadshot-3D1FE1103A368BF5EB8767ACDB191014-Png/150/150/AvatarHeadshot/Png/noFilter" alt="Keera's Roblox avatar" loading="lazy">
+        <div class="b4-heading b4-team-name">Keera</div>
+        <div class="b4-body b4-team-role">2D Generalist</div>
+      </div>
+      <div class="b4-team-member">
+        <img src="https://tr.rbxcdn.com/30DAY-AvatarHeadshot-441514B0C5A8D0DE6AAC2E6391B4BA59-Png/150/150/AvatarHeadshot/Png/noFilter" alt="Dagon's Roblox avatar" loading="lazy">
+        <div class="b4-heading b4-team-name">Dagon</div>
+        <div class="b4-body b4-team-role">3D Generalist</div>
+      </div>
+      <div class="b4-team-member">
+        <img src="https://tr.rbxcdn.com/30DAY-AvatarHeadshot-2561F5E584867E6AFFC746C91DE50CE9-Png/150/150/AvatarHeadshot/Png/noFilter" alt="OMB's Roblox avatar" loading="lazy">
+        <div class="b4-heading b4-team-name">OMB</div>
+        <div class="b4-body b4-team-role">Capture Artist</div>
+      </div>
+      <div class="b4-team-member">
+        <img src="https://tr.rbxcdn.com/30DAY-AvatarHeadshot-79FF3F0BB5487ED1B4B3E97F7A1D6230-Png/150/150/AvatarHeadshot/Png/noFilter" alt="Matthew's Roblox avatar" loading="lazy">
+        <div class="b4-heading b4-team-name">Matthew</div>
+        <div class="b4-body b4-team-role">Engineer</div>
+      </div>
+      <div class="b4-team-member">
+        <img src="https://tr.rbxcdn.com/30DAY-AvatarHeadshot-44F0F82C4F2991A2E9BBC686FC599724-Png/150/150/AvatarHeadshot/Png/noFilter" alt="Cristina's Roblox avatar" loading="lazy">
+        <div class="b4-heading b4-team-name">Cristina</div>
+        <div class="b4-body b4-team-role">Project Manager</div>
+      </div>
+      <div class="b4-team-member">
+        <img src="https://tr.rbxcdn.com/30DAY-AvatarHeadshot-B663612BB3987C89F98E2830A597AED7-Png/150/150/AvatarHeadshot/Png/noFilter" alt="Cailin's Roblox avatar" loading="lazy">
+        <div class="b4-heading b4-team-name">Cailin</div>
+        <div class="b4-body b4-team-role">Producer</div>
+      </div>
+      <div class="b4-team-member">
+        <img src="https://tr.rbxcdn.com/30DAY-AvatarHeadshot-5C9588AE2BE0BFF22E0613175BB320D6-Png/150/150/AvatarHeadshot/Png/noFilter" alt="Nick's Roblox avatar" loading="lazy">
+        <div class="b4-heading b4-team-name">Nick</div>
+        <div class="b4-body b4-team-role">Video Editor</div>
+      </div>
+      <div class="b4-team-member">
+        <img src="https://tr.rbxcdn.com/30DAY-AvatarHeadshot-82467933F86788419AA4C482D148DD3C-Png/150/150/AvatarHeadshot/Png/noFilter" alt="Haiting's Roblox avatar" loading="lazy">
+        <div class="b4-heading b4-team-name">Haiting</div>
+        <div class="b4-body b4-team-role">Animator</div>
+      </div>
+      <div class="b4-team-member">
+        <img src="https://tr.rbxcdn.com/30DAY-AvatarHeadshot-F1DB0D1DD09F6AC000F28B6C4BBD2037-Png/150/150/AvatarHeadshot/Png/noFilter" alt="Ben's Roblox avatar" loading="lazy">
+        <div class="b4-heading b4-team-name">Ben</div>
+        <div class="b4-body b4-team-role">Animator</div>
+      </div>
+      <div class="b4-team-member">
+        <img src="https://tr.rbxcdn.com/30DAY-AvatarHeadshot-BEDAE653F670A5D0E63014972391AF05-Png/150/150/AvatarHeadshot/Png/noFilter" alt="Nixsor's Roblox avatar" loading="lazy">
+        <div class="b4-heading b4-team-name">Nixsor</div>
+        <div class="b4-body b4-team-role">Animator</div>
+      </div>
+      <div class="b4-team-member">
+        <img src="https://tr.rbxcdn.com/30DAY-AvatarHeadshot-5C3A4970D754E65B811EF7C98DD6D422-Png/150/150/AvatarHeadshot/Png/noFilter" alt="William's Roblox avatar" loading="lazy">
+        <div class="b4-heading b4-team-name">William</div>
+        <div class="b4-body b4-team-role">Modeler</div>
+      </div>
+      <div class="b4-team-member">
+        <img src="https://tr.rbxcdn.com/30DAY-AvatarHeadshot-2ACDDA6841741604C684A1F280237A6A-Png/150/150/AvatarHeadshot/Png/noFilter" alt="M0X's Roblox avatar" loading="lazy">
+        <div class="b4-heading b4-team-name">M0X</div>
+        <div class="b4-body b4-team-role">VFX Artist</div>
+      </div>
+      <div class="b4-team-member">
+        <img src="https://tr.rbxcdn.com/30DAY-AvatarHeadshot-06EDC8229BE921C59DB7218E22F5364C-Png/150/150/AvatarHeadshot/Png/noFilter" alt="Vince's Roblox avatar" loading="lazy">
+        <div class="b4-heading b4-team-name">Vince</div>
+        <div class="b4-body b4-team-role">Animator</div>
+      </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== SECTION 4: RECOGNITION ==================== -->
+<section id="b4-awards" class="b4-section">
+  <div class="b4-awards-inner b4-reveal">
+    <div class="b4-body b4-awards-label">As seen in</div>
+    <div class="b4-press-row">
+      <a href="https://kidscreen.com/2024/11/28/netflix-puts-roblox-players-right-into-its-tv-shows-and-movies/" target="_blank" rel="noopener" aria-label="Kidscreen article"><img src="assets/kidscreen.png" alt="Kidscreen"></a>
+      <a href="https://gamesbeat.com/barrier-four-revolutionizes-roblox-transmedia-with-playable-spellbound-and-cobra-kai-streaming-shows-on-netflix/" target="_blank" rel="noopener" aria-label="GamesBeat article"><img src="assets/gamesbeat.png" alt="GamesBeat"></a>
+      <a href="https://digiday.com/marketing/why-netflix-is-using-a-roblox-world-to-promote-cobra-kai-and-other-releases/" target="_blank" rel="noopener" aria-label="Digiday article"><img src="assets/digiday.png" alt="Digiday"></a>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== FOOTER ==================== -->
+<footer id="b4-footer">
+  <div class="b4-body b4-footer-copy">&copy; 2026 Barrier Four. All rights reserved.</div>
+  <div class="b4-footer-links">
+    <a class="b4-footer-cta" href="https://calendly.com/barrierfour/free-assessment?back=1" target="_blank" rel="noopener">Contact Us
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+    </a>
+    <a href="/careers/">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+      Careers
+    </a>
+    <a href="mailto:nate@barrierfour.us">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
+      nate@barrierfour.us
+    </a>
+    <a href="https://x.com/BarrierFour" target="_blank" rel="noopener" aria-label="Barrier Four on X">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.45-6.231zm-1.161 17.52h1.833L7.084 4.126H5.117l11.966 15.644z"/></svg>
+      X
+    </a>
+    <a href="https://www.linkedin.com/company/barrierfour" target="_blank" rel="noopener" aria-label="Barrier Four on LinkedIn">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+      LinkedIn
+    </a>
+    <a title="Reach out on Discord: cantfindshirt" aria-label="Discord: cantfindshirt">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.865-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.058a.082.082 0 0 0 .031.056 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.009c.12.099.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
+      cantfindshirt
+    </a>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var root = document.getElementById('b4-site');
+  if (!root) return;
+
+  /* ---------- Mobile menu toggle ---------- */
+  var burger = root.querySelector('.b4-nav-burger');
+  var mobileMenu = root.querySelector('.b4-nav-menu');
+  if (burger && mobileMenu) {
+    burger.addEventListener('click', function () {
+      var open = mobileMenu.classList.toggle('is-open');
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    mobileMenu.addEventListener('click', function (e) { if (e.target.closest('a')) mobileMenu.classList.remove('is-open'); });
+  }
+
+  /* ---------- Fade in background embeds once loaded ---------- */
+  var bgFrames = root.querySelectorAll('.b4-bg-embed iframe');
+  var killCaptions = function (frame) {
+    try {
+      frame.contentWindow.postMessage(JSON.stringify({ event: 'command', func: 'unloadModule', args: ['captions'] }), '*');
+      frame.contentWindow.postMessage(JSON.stringify({ event: 'command', func: 'unloadModule', args: ['cc'] }), '*');
+    } catch (e) { /* noop */ }
+  };
+  for (var i = 0; i < bgFrames.length; i++) {
+    (function (frame) {
+      frame.addEventListener('load', function () {
+        frame.classList.add('is-loaded');
+        /* the player boots asynchronously, so retry a few times */
+        var tries = 0;
+        var timer = setInterval(function () {
+          killCaptions(frame);
+          if (++tries >= 6) clearInterval(timer);
+        }, 1000);
+      });
+    })(bgFrames[i]);
+  }
+
+  /* ---------- Testimonials carousel: shows up to 3 at once, arrows + 5s auto-advance ---------- */
+  var qc = root.querySelector('.b4-quotes-carousel');
+  if (qc) {
+    var qTrack = qc.querySelector('.b4-quotes-track');
+    var qSlides = qc.querySelectorAll('.b4-quote-slide');
+    var qDotsWrap = qc.querySelector('.b4-qdots');
+    var qIndex = 0, qTimer = null, qDots = [];
+    var qPerView = function () { return window.innerWidth >= 1024 ? 3 : (window.innerWidth >= 768 ? 2 : 1); };
+    var qMax = function () { return Math.max(0, qSlides.length - qPerView()); };
+    var qGo = function (n) {
+      var max = qMax();
+      qIndex = n < 0 ? max : (n > max ? 0 : n);
+      qTrack.style.transform = 'translateX(-' + (qIndex * qSlides[0].getBoundingClientRect().width) + 'px)';
+      for (var d = 0; d < qDots.length; d++) qDots[d].classList.toggle('is-active', d === qIndex);
+    };
+    var qArm = function () {
+      if (qTimer) clearInterval(qTimer);
+      qTimer = setInterval(function () { qGo(qIndex + 1); }, 5000);
+    };
+    var qBuildDots = function () {
+      qDotsWrap.innerHTML = '';
+      qDots = [];
+      for (var n = 0; n <= qMax(); n++) {
+        (function (i) {
+          var dot = document.createElement('button');
+          dot.type = 'button';
+          dot.className = 'b4-qdot' + (i === qIndex ? ' is-active' : '');
+          dot.setAttribute('aria-label', 'Testimonials page ' + (i + 1));
+          dot.addEventListener('click', function () { qGo(i); qArm(); });
+          qDotsWrap.appendChild(dot);
+          qDots.push(dot);
+        })(n);
+      }
+    };
+    qc.querySelector('.b4-qprev').addEventListener('click', function () { qGo(qIndex - 1); qArm(); });
+    qc.querySelector('.b4-qnext').addEventListener('click', function () { qGo(qIndex + 1); qArm(); });
+    window.addEventListener('resize', function () {
+      if (qIndex > qMax()) qIndex = qMax();
+      qBuildDots();
+      qGo(qIndex);
+    });
+    qBuildDots();
+    qGo(0);
+    qArm();
+  }
+
+  /* ---------- Team avatars: neutral placeholder if a CDN URL goes stale ---------- */
+  var avatarFallback = 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96"><rect width="96" height="96" fill="#161616"/><circle cx="48" cy="38" r="16" fill="#3a3a3a"/><path d="M14 90c5-19 19-28 34-28s29 9 34 28z" fill="#3a3a3a"/></svg>');
+  var avatars = root.querySelectorAll('#b4-team .b4-team-member img');
+  for (var v = 0; v < avatars.length; v++) {
+    avatars[v].addEventListener('error', function () {
+      if (this.src !== avatarFallback) { this.src = avatarFallback; }
+    });
+  }
+
+  /* ---------- Tint the nav pill once scrolled ---------- */
+  var nav = root.querySelector('.b4-nav');
+  if (nav) {
+    var onScroll = function () {
+      nav.classList.toggle('is-scrolled', (window.scrollY || document.documentElement.scrollTop) > 40);
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  }
+
+  /* ---------- Smooth-scroll nav anchors ---------- */
+  var navLinks = root.querySelectorAll('a[href^="#b4-"]');
+  for (var n = 0; n < navLinks.length; n++) {
+    navLinks[n].addEventListener('click', function (e) {
+      var target = document.getElementById(this.getAttribute('href').slice(1));
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth' });
+      }
+    });
+  }
+
+  /* ---------- Work carousel ---------- */
+  (function () {
+    var carousel = root.querySelector('#b4-work .b4-carousel');
+    if (!carousel) return;
+    var track = carousel.querySelector('.b4-carousel-track');
+    var slides = carousel.querySelectorAll('.b4-slide');
+    var dotsWrap = carousel.querySelector('.b4-dots');
+    var index = 0;
+
+    for (var d = 0; d < slides.length; d++) {
+      var dot = document.createElement('button');
+      dot.type = 'button';
+      dot.className = 'b4-dot' + (d === 0 ? ' is-active' : '');
+      dot.setAttribute('aria-label', 'Go to trailer ' + (d + 1));
+      dot.setAttribute('data-index', d);
+      dot.addEventListener('click', function () {
+        go(parseInt(this.getAttribute('data-index'), 10));
+      });
+      dotsWrap.appendChild(dot);
+    }
+    var dots = dotsWrap.querySelectorAll('.b4-dot');
+
+    function go(i) {
+      index = (i + slides.length) % slides.length;
+      track.style.transform = 'translateX(-' + (index * 100) + '%)';
+      for (var k = 0; k < dots.length; k++) {
+        dots[k].classList.toggle('is-active', k === index);
+      }
+    }
+
+    carousel.querySelector('.b4-car-prev').addEventListener('click', function () { go(index - 1); });
+    carousel.querySelector('.b4-car-next').addEventListener('click', function () { go(index + 1); });
+  })();
+
+  /* ---------- Reveal on view ---------- */
+  var revealTargets = root.querySelectorAll('.b4-reveal, .b4-words');
+
+  function revealAll() {
+    for (var j = 0; j < revealTargets.length; j++) revealTargets[j].classList.add('is-in');
+  }
+
+  if ('IntersectionObserver' in window) {
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-in');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    /* Double rAF so initial (hidden) styles paint before transitions run */
+    requestAnimationFrame(function () {
+      requestAnimationFrame(function () {
+        for (var k = 0; k < revealTargets.length; k++) observer.observe(revealTargets[k]);
+      });
+    });
+  } else {
+    revealAll();
+  }
+})();
+</script>
+</div>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"3bf30e9e4d5a46eb914d966c7fb7cc34","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

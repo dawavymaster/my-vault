@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Shop target</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&amp;family=Barlow+Condensed:wght@500;600;700&amp;family=Bangers&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#F5C542}a:hover{color:#FFE08A}
+.scene{background-color:#07080B;background-image:radial-gradient(ellipse at 80% 30%,rgba(152,72,226,0.28),transparent 55%),radial-gradient(rgba(255,255,255,0.045) 1px,transparent 1.4px);background-size:auto,7px 7px}
+.metal{background:linear-gradient(180deg,#343A46 0%,#20242C 36%,#171A20 100%);border:3px solid #050608;box-shadow:inset 0 1px 0 rgba(255,255,255,0.16),7px 7px 0 #000}
+.cut{clip-path:polygon(0 0,calc(100% - 22px) 0,100% 22px,100% 100%,22px 100%,0 calc(100% - 22px))}
+.halftone{background-image:radial-gradient(rgba(0,0,0,0.5) 1.6px,transparent 2px);background-size:8px 8px}
+.stroke{-webkit-text-stroke:2px #050608;paint-order:stroke fill}
+.slant{clip-path:polygon(12px 0,100% 0,calc(100% - 12px) 100%,0 100%)}
+.hex{clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.ph{background-image:repeating-linear-gradient(135deg,rgba(255,255,255,0.10) 0 2px,transparent 2px 14px)}
+.rays{background:repeating-conic-gradient(from 0deg at 50% 50%,rgba(255,231,160,0.22) 0deg 8deg,transparent 8deg 20deg)}
+.btn{height:50px;border:3px solid #050608;cursor:pointer;font-family:Oswald,sans-serif;font-weight:700;font-size:21px;letter-spacing:1px;box-shadow:inset 0 2px 0 rgba(255,255,255,0.4),inset 0 -4px 0 rgba(0,0,0,0.28),4px 4px 0 #000}
+</style>
+</helmet>
+<div class="scene" style="width:1600px;height:900px;position:relative;overflow:hidden;font-family:'Barlow Condensed','Arial Narrow',sans-serif;color:#EDEAE2">
+
+  <div style="position:absolute;left:40px;top:28px;right:40px;display:flex;align-items:center;gap:24px">
+    <div class="metal cut" style="padding:8px 36px 10px 24px;border-top:4px solid #F5C542">
+      <h1 class="stroke" style="margin:0;font-family:Oswald,sans-serif;font-weight:700;font-size:52px;line-height:1;color:#FFFFFF">SHOP</h1>
+    </div>
+    <div style="font-family:Oswald,sans-serif;font-weight:700;font-size:18px;letter-spacing:2px;color:#A9A396">TODAY · LEAVES IN <span style="color:#F5C542">19H 59M</span></div>
+    <div style="flex:1"></div>
+    <div class="slant" style="height:54px;min-width:200px;padding:0 26px;display:flex;align-items:center;gap:12px;background:linear-gradient(180deg,#7CF59A,#2FBF55 50%,#178A37);border:3px solid #050608">
+      <div style="width:30px;height:30px;border-radius:50%;background:linear-gradient(180deg,#FFE7A0,#C9971E);border:3px solid #050608"></div>
+      <div class="stroke" style="font-family:Oswald,sans-serif;font-weight:700;font-size:30px;color:#FFFFFF">63,747</div>
+    </div>
+    <button class="hex" aria-label="Close" style="width:62px;height:68px;border:none;cursor:pointer;background:#050608;display:flex;align-items:center;justify-content:center;padding:0">
+      <span class="hex" style="width:52px;height:58px;background:linear-gradient(180deg,#FF6A5C,#C21F14);display:flex;align-items:center;justify-content:center">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+      </span>
+    </button>
+  </div>
+
+  <div style="position:absolute;left:40px;top:122px;width:960px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px">
+    <sc-for list="{{skins}}" as="s" hint-placeholder-count="3">
+      <div class="metal" style="display:flex;flex-direction:column;border-top:6px solid {{s.color}}">
+        <div style="position:relative;height:250px;background:linear-gradient(180deg,{{s.color}} -40%,#0E1014 85%);border-bottom:3px solid #050608;overflow:hidden">
+          <div class="halftone" style="position:absolute;left:0;right:0;bottom:0;height:45%;opacity:0.5"></div>
+          <div class="ph" style="position:absolute;left:50%;top:20px;width:150px;height:200px;transform:translateX(-50%);border:2px dashed rgba(255,255,255,0.5);display:flex;align-items:center;justify-content:center;font-family:Oswald,sans-serif;font-size:14px;color:rgba(255,255,255,0.85)">[SKIN RENDER]</div>
+          <div class="slant" style="position:absolute;left:10px;top:12px;padding:3px 14px;background:{{s.color}};border:2px solid #050608;font-family:Oswald,sans-serif;font-weight:700;font-size:14px;letter-spacing:1px;color:#FFFFFF">{{s.rarity}}</div>
+        </div>
+        <div style="padding:12px 16px 16px;display:flex;flex-direction:column;gap:10px">
+          <div style="display:flex;flex-direction:column;gap:0">
+            <span class="stroke" style="font-family:Oswald,sans-serif;font-weight:700;font-size:24px;color:#FFFFFF">{{s.name}}</span>
+            <span style="font-size:16px;font-weight:600;color:#A9A396">{{s.hero}} skin</span>
+          </div>
+          <button class="btn slant" style="background:{{s.btnBg}};color:{{s.btnFg}}">{{s.btn}}</button>
+        </div>
+      </div>
+    </sc-for>
+  </div>
+
+  <div class="metal cut" style="position:absolute;left:1040px;top:122px;width:520px;height:438px;box-sizing:border-box;border-top:6px solid #9848E2;overflow:hidden">
+    <div style="position:relative;height:250px;background:radial-gradient(circle at 50% 50%,#6B2FC2 0%,#24103F 70%);border-bottom:3px solid #050608;overflow:hidden">
+      <div class="rays" style="position:absolute;left:-60px;top:-140px;width:640px;height:530px"></div>
+      <div class="ph" style="position:absolute;left:50%;top:22px;width:140px;height:200px;transform:translateX(-50%) rotate(-5deg);background-color:#2A1550;border:3px solid #F5C542;box-shadow:8px 8px 0 #000;display:flex;align-items:center;justify-content:center;font-family:Oswald,sans-serif;font-size:14px;color:#FFE7A0;text-align:center">[PACK ART]</div>
+      <div class="stroke" style="position:absolute;right:22px;top:20px;font-family:Bangers,cursive;font-size:40px;color:#FFE7A0;transform:rotate(8deg)">NEW!</div>
+    </div>
+    <div style="padding:14px 22px 18px;display:flex;flex-direction:column;gap:10px">
+      <div style="display:flex;justify-content:space-between;align-items:baseline">
+        <span class="stroke" style="font-family:Oswald,sans-serif;font-weight:700;font-size:28px;color:#FFFFFF">CHARACTER PACK</span>
+        <span style="font-size:16px;font-weight:600;color:#A9A396">One random hero · dupes refund 150</span>
+      </div>
+      <div style="display:flex;height:16px;border:2px solid #050608">
+        <div style="width:61%;background:#40B852"></div><div style="width:28%;background:#9848E2"></div><div style="width:8%;background:#F09C22"></div><div style="width:3%;background:#D62822"></div>
+      </div>
+      <div style="display:flex;gap:16px;font-family:Oswald,sans-serif;font-weight:700;font-size:15px">
+        <span style="color:#6FDB82">UNCOMMON 61%</span><span style="color:#C79BFF">RARE 28%</span><span style="color:#FFB65A">LEGENDARY 8%</span><span style="color:#FF6A5C">MYTHICAL 3%</span>
+      </div>
+      <button class="btn slant" style="height:54px;font-size:24px;color:#FFFFFF;-webkit-text-stroke:1.5px #050608;paint-order:stroke fill;background:linear-gradient(180deg,#B48CFF 0%,#7A3FE0 55%,#4E1FA6 100%)">OPEN PACK · 1,750</button>
+    </div>
+  </div>
+
+  <div style="position:absolute;left:40px;right:40px;top:592px;display:flex;flex-direction:column;gap:10px">
+    <div style="display:flex;justify-content:space-between;align-items:baseline">
+      <span style="font-family:Oswald,sans-serif;font-weight:700;font-size:22px;letter-spacing:2px;color:#F5C542">GET CREDITS</span>
+      <span style="font-size:16px;font-weight:600;color:#A9A396">Support the game · instant delivery</span>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px">
+      <sc-for list="{{credits}}" as="c" hint-placeholder-count="4">
+        <div class="metal" style="height:84px;box-sizing:border-box;padding:0 16px;display:flex;align-items:center;gap:14px;border-color:{{c.border}}">
+          <div style="width:40px;height:40px;border-radius:50%;background:linear-gradient(180deg,#FFE7A0,#C9971E);border:3px solid #050608;flex:none"></div>
+          <div style="flex:1;display:flex;flex-direction:column">
+            <span class="stroke" style="font-family:Oswald,sans-serif;font-weight:700;font-size:24px;color:#FFFFFF">{{c.amount}}</span>
+            <span style="font-family:Oswald,sans-serif;font-weight:700;font-size:14px;color:{{c.tagColor}}">{{c.tag}}</span>
+          </div>
+          <button class="btn slant" style="height:44px;padding:0 16px;font-size:19px;color:#FFFFFF;-webkit-text-stroke:1.5px #050608;paint-order:stroke fill;background:linear-gradient(180deg,#7CF59A,#2FBF55 50%,#178A37)">R$ {{c.price}}</button>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+
+  <div style="position:absolute;left:0;right:0;bottom:16px;display:flex;justify-content:center">
+    <nav aria-label="Main menu" style="display:flex;gap:28px">
+      <sc-for list="{{nav}}" as="n" hint-placeholder-count="6">
+        <a href="#" style="text-decoration:none;display:flex;flex-direction:column;align-items:center;gap:2px;transform:{{n.lift}}">
+          <span class="hex" style="width:76px;height:84px;background:#050608;display:flex;align-items:center;justify-content:center">
+            <span class="hex" style="width:66px;height:74px;background:{{n.ring}};display:flex;align-items:center;justify-content:center">
+              <span class="hex" style="width:52px;height:58px;background:linear-gradient(180deg,#2C313B,#0E1014);display:flex;align-items:center;justify-content:center">
+                <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="{{n.color}}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <sc-if value="{{n.iHeroes}}" hint-placeholder-val="{{false}}"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6"/><circle cx="17" cy="9" r="2.6"/><path d="M16 14.2c2.8.3 5 2.4 5 5.3"/></sc-if>
+                  <sc-if value="{{n.iCollection}}" hint-placeholder-val="{{false}}"><rect x="4" y="7" width="12" height="14" rx="1.5"/><path d="M8 4h10.5A1.5 1.5 0 0 1 20 5.5V17"/><path d="M7 12h6M7 16h4"/></sc-if>
+                  <sc-if value="{{n.iPlay}}" hint-placeholder-val="{{false}}"><path d="M8 5l11 7-11 7z" fill="{{n.color}}"/></sc-if>
+                  <sc-if value="{{n.iShop}}" hint-placeholder-val="{{false}}"><path d="M3 4h2.5l2.3 11h10.4l2-8H6.6"/><circle cx="9.5" cy="19.5" r="1.5"/><circle cx="17" cy="19.5" r="1.5"/></sc-if>
+                  <sc-if value="{{n.iProfile}}" hint-placeholder-val="{{false}}"><path d="M4 20h16M6 20v-6M10.5 20v-9M15 20v-5M19.5 20V8"/><path d="M5 11l5-4 4 3 6-6"/></sc-if>
+                  <sc-if value="{{n.iSettings}}" hint-placeholder-val="{{false}}"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2.2" fill="#14171C"/><circle cx="15.5" cy="12" r="2.2" fill="#14171C"/><circle cx="7.5" cy="18" r="2.2" fill="#14171C"/></sc-if>
+                </svg>
+              </span>
+            </span>
+          </span>
+          <span class="stroke" style="font-family:Oswald,sans-serif;font-weight:700;font-size:17px;color:{{n.label}}">{{n.name}}</span>
+        </a>
+      </sc-for>
+    </nav>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1600,"height":900}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const gold = 'linear-gradient(180deg,#FFE7A0 0%,#F5C542 42%,#C9971E 70%,#8E6A12 100%)';
+    const steel = 'linear-gradient(180deg,#4A5160,#262A33)';
+    const ring = (c) => `linear-gradient(180deg, #FFFFFF 0%, ${c} 30%, #050608 140%)`;
+    return {
+      skins: [
+        { name: 'SIX PATHS SAGE', hero: 'Naruto', rarity: 'LEGENDARY', color: '#F09C22', btn: '[PRICE]', btnBg: gold, btnFg: '#1A1206' },
+        { name: 'SPIDER-MAN 2099', hero: 'Spider-Man', rarity: 'RARE', color: '#9848E2', btn: 'OWNED · EQUIP', btnBg: steel, btnFg: '#EDEAE2' },
+        { name: 'WAR MACHINE ARMOR', hero: 'Iron Man', rarity: 'RARE', color: '#9848E2', btn: '[PRICE]', btnBg: gold, btnFg: '#1A1206' }
+      ],
+      credits: [
+        { amount: '2,500', tag: 'STARTER', tagColor: '#A9A396', price: 99, border: '#050608' },
+        { amount: '7,000', tag: '+10% BONUS', tagColor: '#6FDB82', price: 249, border: '#050608' },
+        { amount: '15,000', tag: '+20% BONUS', tagColor: '#6FDB82', price: 499, border: '#050608' },
+        { amount: '32,000', tag: 'BEST VALUE', tagColor: '#F5C542', price: 999, border: '#F5C542' }
+      ],
+      nav: [
+        ['HEROES', '#F5C542'], ['COLLECTION', '#F08A3C'], ['PLAY', '#5BE07A'],
+        ['SHOP', '#FF5A4E', true], ['PROFILE', '#3FB6F0'], ['SETTINGS', '#B07CFF']
+      ].map(([name, c, on]) => ({ name, color: c, ring: ring(c), iHeroes: name === 'HEROES', iCollection: name === 'COLLECTION', iPlay: name === 'PLAY', iShop: name === 'SHOP', iProfile: name === 'PROFILE', iSettings: name === 'SETTINGS', label: on ? '#F5C542' : '#FFFFFF', lift: on ? 'translateY(-6px)' : 'none' }))
+    };
+  }
+}
+</script>
+</body>
+</html>

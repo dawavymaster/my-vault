@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Current UI audit</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&amp;family=Barlow+Condensed:wght@500;600;700&amp;family=Bangers&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#F5C542}a:hover{color:#FFE08A}
+.tex{background-color:#12141A;background-image:radial-gradient(rgba(255,255,255,0.045) 1px,transparent 1.3px);background-size:7px 7px}
+.shot{width:100%;height:196px;object-fit:cover;display:block;border-bottom:3px solid #050608}
+</style>
+</helmet>
+<div class="tex" style="width:1600px;height:1180px;box-sizing:border-box;padding:48px 56px;display:flex;flex-direction:column;gap:28px;font-family:'Barlow Condensed','Arial Narrow',sans-serif;color:#EDEAE2">
+  <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:32px">
+    <div style="display:flex;flex-direction:column;gap:6px">
+      <div style="font-family:Oswald,sans-serif;font-weight:500;font-size:20px;letter-spacing:3px;color:#F5C542">01 · WHAT YOU HAVE NOW</div>
+      <h1 style="margin:0;font-family:Oswald,sans-serif;font-weight:700;font-size:64px;line-height:1;text-transform:uppercase;letter-spacing:1px">Current UI audit</h1>
+    </div>
+    <p style="margin:0;max-width:640px;font-size:21px;line-height:1.3;color:#B9B4A8">Solid bones: one font, one nav, rarity colours, charcoal + gold. What's missing is <strong style="color:#EDEAE2">surface</strong>: everything is flat gradients and straight boxes, so it reads as a generic simulator template, not a comic-book fighter.</p>
+  </div>
+
+  <div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px">
+    <sc-for list="{{cards}}" as="c" hint-placeholder-count="8">
+      <div style="background:#1B1E25;border:3px solid #050608;box-shadow:6px 6px 0 #000;display:flex;flex-direction:column">
+        <img class="shot" src="{{c.img}}" alt="{{c.alt}}">
+        <div style="padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px">
+          <div style="font-family:Oswald,sans-serif;font-weight:700;font-size:22px;letter-spacing:1px">{{c.title}}</div>
+          <sc-for list="{{c.notes}}" as="n" hint-placeholder-count="3">
+            <div style="display:flex;gap:8px;align-items:flex-start;font-size:17px;line-height:1.2;color:#D6D1C6">
+              <span style="flex:none;font-family:Oswald,sans-serif;font-weight:700;font-size:12px;letter-spacing:1px;padding:2px 6px;margin-top:1px;color:#0B0C10;background:{{n.color}}">{{n.tag}}</span>
+              <span>{{n.text}}</span>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+    </sc-for>
+  </div>
+
+  <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px">
+    <div style="border:3px solid #050608;background:#16231A;box-shadow:6px 6px 0 #000;padding:18px 22px;display:flex;flex-direction:column;gap:8px">
+      <div style="font-family:Oswald,sans-serif;font-weight:700;font-size:24px;color:#5BE07A;letter-spacing:1px">KEEP</div>
+      <div style="font-size:19px;line-height:1.35;color:#D6D1C6">Oswald Bold caps with black stroke · hexagon nav and its six colours · rarity-coloured hero cards · charcoal + gold palette · slanted health/ultimate meters · colour-coded X/C/V/G cards</div>
+    </div>
+    <div style="border:3px solid #050608;background:#2A1614;box-shadow:6px 6px 0 #000;padding:18px 22px;display:flex;flex-direction:column;gap:8px">
+      <div style="font-family:Oswald,sans-serif;font-weight:700;font-size:24px;color:#FF6A5C;letter-spacing:1px">CHANGE</div>
+      <div style="font-size:19px;line-height:1.35;color:#D6D1C6">Add an ink + halftone layer · swap flat fills for real materials (gunmetal, bevelled gold) · cut-corner panels instead of the tan strip · one layout grid that clears the nav and Roblox overlays · strip debug text</div>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1600,"height":1180}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const FIX = '#FF6A5C', OK = '#5BE07A', NOTE = '#F5C542';
+    const n = (tag, color, text) => ({ tag, color, text });
+    return { cards: [
+      { img: '/_blob/79c6a64f45851fb444ef8f01b59698e3', alt: 'Lobby with bottom hex nav', title: 'LOBBY + NAV', notes: [
+        n('KEEP', OK, 'Hex nav reads instantly; colours per tab work.'),
+        n('FIX', FIX, 'Round countdown floats on top of the hex buttons.'),
+        n('FIX', FIX, 'Left drawer tab fights the Roblox player list.') ] },
+      { img: '/_blob/7e96954e11b18a2bf030bb4cc5e72c4d', alt: 'Heroes menu', title: 'HEROES', notes: [
+        n('FIX', FIX, 'Flat gradients, no ink or texture: template look.'),
+        n('FIX', FIX, 'Detail panel ~60% empty; abilities are plain text.'),
+        n('NOTE', NOTE, 'Card says 100 HP, sandbox HUD shows 200/200.') ] },
+      { img: '/_blob/6ccfdd31332b7924a33faa025c0f9c0a', alt: 'Collection menu', title: 'COLLECTION', notes: [
+        n('FIX', FIX, 'Grey tiles mute the suit colours.'),
+        n('FIX', FIX, 'Second row is clipped by the nav bar.'),
+        n('FIX', FIX, 'Subtitle repeats the hero name on every tile.') ] },
+      { img: '/_blob/9066617bdb95198f7e90c7a7fdb8b4f2', alt: 'Shop menu', title: 'SHOP', notes: [
+        n('FIX', FIX, 'Gold EQUIP looks like a buy button.'),
+        n('FIX', FIX, 'Daily skins show no rarity or price.'),
+        n('FIX', FIX, 'Get Credits sits below the fold.') ] },
+      { img: '/_blob/c9e451a0657dd7263c692c2e5b2d6c06', alt: 'Profile menu', title: 'PROFILE', notes: [
+        n('FIX', FIX, 'Three boxes, then a large empty area.'),
+        n('FIX', FIX, 'Debug copy shows: PROFILE CONNECTED / READY.'),
+        n('NOTE', NOTE, 'PLAY duplicated here and in the nav.') ] },
+      { img: '/_blob/ef7d24302b500b0b637122a29a7fa525', alt: 'Quests drawer', title: 'QUESTS DRAWER', notes: [
+        n('KEEP', OK, 'Progress bars + green CLAIM are clear.'),
+        n('FIX', FIX, 'Roblox player list renders over the cards.'),
+        n('FIX', FIX, 'Chrome differs from the main menu panels.') ] },
+      { img: '/_blob/4d931b24449a5bae30a1535042c30d86', alt: 'Combat HUD', title: 'COMBAT HUD', notes: [
+        n('FIX', FIX, 'Debug labels leak: T-TEST READY, OWNER SANDBOX.'),
+        n('FIX', FIX, 'Overhead name tags overlap each other.'),
+        n('FIX', FIX, 'Right key list repeats the hints under health.') ] },
+      { img: '/_blob/88e71bc2ce91fc1d1e773e69286d021b', alt: 'Loading screen', title: 'LOADING', notes: [
+        n('FIX', FIX, 'Plain black: no art, no tips, no hero.'),
+        n('FIX', FIX, 'Bar has no % or stage label.'),
+        n('NOTE', NOTE, 'First thing every player sees; least designed.') ] }
+    ] };
+  }
+}
+</script>
+</body>
+</html>

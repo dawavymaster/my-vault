@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Heroes menu target</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&amp;family=Barlow+Condensed:wght@500;600;700&amp;family=Bangers&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#F5C542}a:hover{color:#FFE08A}
+.scene{background-color:#07080B;background-image:radial-gradient(ellipse at 50% 120%,rgba(60,90,160,0.35),transparent 60%),radial-gradient(rgba(255,255,255,0.045) 1px,transparent 1.4px);background-size:auto,7px 7px}
+.metal{background:linear-gradient(180deg,#343A46 0%,#20242C 36%,#171A20 100%);border:3px solid #050608;box-shadow:inset 0 1px 0 rgba(255,255,255,0.16),7px 7px 0 #000}
+.cut{clip-path:polygon(0 0,calc(100% - 26px) 0,100% 26px,100% 100%,26px 100%,0 calc(100% - 26px))}
+.halftone{background-image:radial-gradient(rgba(0,0,0,0.5) 1.6px,transparent 2px);background-size:8px 8px}
+.stroke{-webkit-text-stroke:2px #050608;paint-order:stroke fill}
+.slant{clip-path:polygon(14px 0,100% 0,calc(100% - 14px) 100%,0 100%)}
+.hex{clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.ph{background-image:repeating-linear-gradient(135deg,rgba(255,255,255,0.10) 0 2px,transparent 2px 14px)}
+</style>
+</helmet>
+<div class="scene" style="width:1600px;height:900px;position:relative;overflow:hidden;font-family:'Barlow Condensed','Arial Narrow',sans-serif;color:#EDEAE2">
+
+  <div style="position:absolute;left:40px;top:28px;right:40px;display:flex;align-items:center;gap:24px">
+    <div class="metal cut" style="padding:8px 36px 10px 24px;border-top:4px solid #F5C542">
+      <h1 class="stroke" style="margin:0;font-family:Oswald,sans-serif;font-weight:700;font-size:52px;line-height:1;color:#FFFFFF">HEROES</h1>
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <sc-for list="{{filters}}" as="f" hint-placeholder-count="7">
+        <button class="slant" style="height:38px;padding:0 20px;border:none;cursor:pointer;font-family:Oswald,sans-serif;font-weight:700;font-size:16px;letter-spacing:1px;background:{{f.bg}};color:{{f.fg}}">{{f.label}}</button>
+      </sc-for>
+    </div>
+    <div style="flex:1"></div>
+    <div class="slant" style="height:54px;min-width:200px;padding:0 26px;display:flex;align-items:center;gap:12px;background:linear-gradient(180deg,#7CF59A,#2FBF55 50%,#178A37);border:3px solid #050608">
+      <div style="width:30px;height:30px;border-radius:50%;background:linear-gradient(180deg,#FFE7A0,#C9971E);border:3px solid #050608"></div>
+      <div class="stroke" style="font-family:Oswald,sans-serif;font-weight:700;font-size:30px;color:#FFFFFF">63,747</div>
+    </div>
+    <button class="hex" aria-label="Close" style="width:62px;height:68px;border:none;cursor:pointer;background:#050608;display:flex;align-items:center;justify-content:center;padding:0">
+      <span class="hex" style="width:52px;height:58px;background:linear-gradient(180deg,#FF6A5C,#C21F14);display:flex;align-items:center;justify-content:center">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+      </span>
+    </button>
+  </div>
+
+  <div style="position:absolute;left:40px;top:124px;width:880px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px">
+    <sc-for list="{{heroes}}" as="h" hint-placeholder-count="6">
+      <button style="position:relative;height:286px;padding:0;cursor:pointer;text-align:left;border:3px solid #050608;box-shadow:{{h.shadow}};background:{{h.color}};outline:{{h.outline}};outline-offset:-9px;overflow:hidden;transform:{{h.lift}}">
+        <div style="position:absolute;inset:0;background:radial-gradient(circle at 50% 38%,rgba(255,255,255,0.35),transparent 55%)"></div>
+        <div class="halftone" style="position:absolute;left:0;right:0;bottom:0;height:55%;opacity:0.55"></div>
+        <div class="ph" style="position:absolute;left:50%;top:18px;width:150px;height:186px;transform:translateX(-50%);border:2px dashed rgba(255,255,255,0.5);display:flex;align-items:center;justify-content:center;font-family:Oswald,sans-serif;font-size:14px;letter-spacing:1px;color:rgba(255,255,255,0.85)">[HERO RENDER]</div>
+        <div style="position:absolute;left:0;right:0;bottom:0;padding:10px 14px 12px;background:linear-gradient(180deg,rgba(5,6,8,0) 0%,rgba(5,6,8,0.92) 40%);display:flex;flex-direction:column;gap:4px">
+          <div style="display:flex;justify-content:space-between;align-items:baseline">
+            <span class="stroke" style="font-family:Oswald,sans-serif;font-weight:700;font-size:26px;color:#FFFFFF">{{h.name}}</span>
+            <span style="font-family:Oswald,sans-serif;font-weight:700;font-size:14px;letter-spacing:1px;color:{{h.statusColor}}">{{h.status}}</span>
+          </div>
+          <div style="display:flex;gap:14px;font-family:Oswald,sans-serif;font-weight:700;font-size:18px">
+            <span style="color:#FF7A6E">HP {{h.hp}}</span><span style="color:#FFD36B">DMG {{h.dmg}}</span>
+          </div>
+        </div>
+      </button>
+    </sc-for>
+  </div>
+
+  <div class="metal cut" style="position:absolute;left:956px;top:124px;width:604px;height:592px;box-sizing:border-box;padding:0;overflow:hidden">
+    <div style="position:relative;height:250px;background:linear-gradient(180deg,#3E84EC 0%,#1D4C9A 100%);border-bottom:3px solid #050608">
+      <div class="halftone" style="position:absolute;inset:0;opacity:0.4;-webkit-mask-image:linear-gradient(90deg,transparent 30%,#000)"></div>
+      <div class="ph" style="position:absolute;left:36px;top:24px;width:180px;height:202px;border:2px dashed rgba(255,255,255,0.55);display:flex;align-items:center;justify-content:center;font-family:Oswald,sans-serif;font-size:14px;color:rgba(255,255,255,0.9)">[HERO RENDER]</div>
+      <div style="position:absolute;left:250px;top:34px;right:28px;display:flex;flex-direction:column;gap:6px">
+        <div style="font-family:Oswald,sans-serif;font-weight:700;font-size:16px;letter-spacing:2px;color:#CFE0FF">COMMON · ACROBATIC DUELIST</div>
+        <h2 class="stroke" style="margin:0;font-family:Oswald,sans-serif;font-weight:700;font-size:58px;line-height:1;color:#FFFFFF">SPIDER-MAN</h2>
+        <div style="display:flex;flex-direction:column;gap:8px;margin-top:10px">
+          <sc-for list="{{stats}}" as="s" hint-placeholder-count="2">
+            <div style="display:flex;align-items:center;gap:10px">
+              <span style="width:70px;font-family:Oswald,sans-serif;font-weight:700;font-size:16px">{{s.label}}</span>
+              <div class="slant" style="flex:1;height:18px;background:#0B0C10;border:2px solid #050608;position:relative">
+                <div class="slant" style="position:absolute;left:0;top:0;bottom:0;width:{{s.pct}};background:{{s.fill}}"></div>
+              </div>
+              <span style="width:40px;text-align:right;font-family:Oswald,sans-serif;font-weight:700;font-size:18px">{{s.value}}</span>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+    </div>
+    <div style="padding:20px 26px;display:flex;flex-direction:column;gap:14px">
+      <div style="font-family:Oswald,sans-serif;font-weight:700;font-size:18px;letter-spacing:2px;color:#F5C542">MOVESET</div>
+      <div style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px">
+        <sc-for list="{{moves}}" as="m" hint-placeholder-count="5">
+          <div style="position:relative;height:112px;background:linear-gradient(180deg,#1E2128,#0E1014);border:3px solid #050608;border-top:5px solid {{m.color}};border-bottom:5px solid {{m.color}};display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:0 6px">
+            <div style="width:30px;height:26px;background:#2C313B;border:2px solid #050608;display:flex;align-items:center;justify-content:center;font-family:Oswald,sans-serif;font-weight:700;font-size:16px">{{m.key}}</div>
+            <div style="font-family:Oswald,sans-serif;font-weight:700;font-size:15px;line-height:1.05;text-align:center">{{m.name}}</div>
+          </div>
+        </sc-for>
+      </div>
+      <div style="display:flex;gap:14px;font-size:15px;color:#A9A396">
+        <span><span style="display:inline-block;width:10px;height:10px;background:#3E84EC;margin-right:6px"></span>Ranged</span>
+        <span><span style="display:inline-block;width:10px;height:10px;background:#E0362B;margin-right:6px"></span>Close up</span>
+        <span><span style="display:inline-block;width:10px;height:10px;background:#40B852;margin-right:6px"></span>Hold &amp; release</span>
+      </div>
+      <button class="slant" style="height:58px;border:3px solid #050608;cursor:default;font-family:Oswald,sans-serif;font-weight:700;font-size:24px;letter-spacing:2px;color:#9DE8B0;background:linear-gradient(180deg,#1F3A27,#12241A)">EQUIPPED</button>
+    </div>
+  </div>
+
+  <div style="position:absolute;left:0;right:0;bottom:16px;display:flex;flex-direction:column;align-items:center;gap:8px">
+    <div class="metal slant" style="padding:4px 26px;font-family:Oswald,sans-serif;font-weight:700;font-size:18px;letter-spacing:1px;box-shadow:4px 4px 0 #000">NEW ROUND IN <span style="color:#F5C542">13s</span></div>
+    <nav aria-label="Main menu" style="display:flex;gap:28px">
+      <sc-for list="{{nav}}" as="n" hint-placeholder-count="6">
+        <a href="#" style="text-decoration:none;display:flex;flex-direction:column;align-items:center;gap:2px;transform:{{n.lift}}">
+          <span class="hex" style="width:76px;height:84px;background:#050608;display:flex;align-items:center;justify-content:center">
+            <span class="hex" style="width:66px;height:74px;background:{{n.ring}};display:flex;align-items:center;justify-content:center">
+              <span class="hex" style="width:52px;height:58px;background:linear-gradient(180deg,#2C313B,#0E1014);display:flex;align-items:center;justify-content:center">
+                <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="{{n.color}}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <sc-if value="{{n.iHeroes}}" hint-placeholder-val="{{false}}"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6"/><circle cx="17" cy="9" r="2.6"/><path d="M16 14.2c2.8.3 5 2.4 5 5.3"/></sc-if>
+                  <sc-if value="{{n.iCollection}}" hint-placeholder-val="{{false}}"><rect x="4" y="7" width="12" height="14" rx="1.5"/><path d="M8 4h10.5A1.5 1.5 0 0 1 20 5.5V17"/><path d="M7 12h6M7 16h4"/></sc-if>
+                  <sc-if value="{{n.iPlay}}" hint-placeholder-val="{{false}}"><path d="M8 5l11 7-11 7z" fill="{{n.color}}"/></sc-if>
+                  <sc-if value="{{n.iShop}}" hint-placeholder-val="{{false}}"><path d="M3 4h2.5l2.3 11h10.4l2-8H6.6"/><circle cx="9.5" cy="19.5" r="1.5"/><circle cx="17" cy="19.5" r="1.5"/></sc-if>
+                  <sc-if value="{{n.iProfile}}" hint-placeholder-val="{{false}}"><path d="M4 20h16M6 20v-6M10.5 20v-9M15 20v-5M19.5 20V8"/><path d="M5 11l5-4 4 3 6-6"/></sc-if>
+                  <sc-if value="{{n.iSettings}}" hint-placeholder-val="{{false}}"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2.2" fill="#14171C"/><circle cx="15.5" cy="12" r="2.2" fill="#14171C"/><circle cx="7.5" cy="18" r="2.2" fill="#14171C"/></sc-if>
+                </svg>
+              </span>
+            </span>
+          </span>
+          <span class="stroke" style="font-family:Oswald,sans-serif;font-weight:700;font-size:17px;color:{{n.label}}">{{n.name}}</span>
+        </a>
+      </sc-for>
+    </nav>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1600,"height":900}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const R = { common: '#3E84EC', uncommon: '#40B852', rare: '#9848E2', legendary: '#F09C22' };
+    const card = (name, r, hp, dmg, status, sel) => ({
+      name, hp, dmg, status, color: `linear-gradient(180deg, ${R[r]} 0%, #0B0C10 140%)`,
+      statusColor: sel ? '#FFE08A' : '#9DE8B0',
+      outline: sel ? '3px solid #F5C542' : '0 solid transparent',
+      shadow: sel ? '9px 9px 0 #000' : '6px 6px 0 #000',
+      lift: sel ? 'translate(-3px,-3px)' : 'none'
+    });
+    const ring = (c) => `linear-gradient(180deg, #FFFFFF 0%, ${c} 30%, #050608 140%)`;
+    const nav = [
+      ['HEROES', '#F5C542', true], ['COLLECTION', '#F08A3C'], ['PLAY', '#5BE07A'],
+      ['SHOP', '#FF5A4E'], ['PROFILE', '#3FB6F0'], ['SETTINGS', '#B07CFF']
+    ].map(([name, c, on]) => ({ name, color: c, ring: ring(c), iHeroes: name === 'HEROES', iCollection: name === 'COLLECTION', iPlay: name === 'PLAY', iShop: name === 'SHOP', iProfile: name === 'PROFILE', iSettings: name === 'SETTINGS', label: on ? '#F5C542' : '#FFFFFF', lift: on ? 'translateY(-6px)' : 'none' }));
+    return {
+      filters: [
+        { label: 'ALL', bg: '#F5C542', fg: '#14110C' },
+        { label: 'COMMON', bg: '#1B1E25', fg: '#7FB0FF' }, { label: 'UNCOMMON', bg: '#1B1E25', fg: '#6FDB82' },
+        { label: 'RARE', bg: '#1B1E25', fg: '#C79BFF' }, { label: 'LEGENDARY', bg: '#1B1E25', fg: '#FFB65A' },
+        { label: 'MYTHICAL', bg: '#1B1E25', fg: '#FF6A5C' }, { label: 'SPECIAL', bg: '#1B1E25', fg: '#EDEAE2' }
+      ],
+      heroes: [
+        card('SPIDER-MAN', 'common', 100, 12, 'EQUIPPED', true),
+        card('GREEN LANTERN', 'rare', 100, 12, 'OWNED'),
+        card('DARTH VADER', 'rare', 140, 12, 'OWNED'),
+        card('THE FLASH', 'uncommon', 80, 12, 'OWNED'),
+        card('ISAGI YOICHI', 'legendary', 100, 12, 'OWNED'),
+        card('GOJO', 'rare', 100, 12, 'OWNED')
+      ],
+      stats: [
+        { label: 'HEALTH', value: 100, pct: '50%', fill: 'linear-gradient(180deg,#7CF59A,#2FBF55 55%,#178A37)' },
+        { label: 'DAMAGE', value: 12, pct: '40%', fill: 'linear-gradient(180deg,#FFE7A0,#F5C542 50%,#B8860B)' }
+      ],
+      moves: [
+        { key: 'X', name: 'ARACHNID MODE', color: '#40B852' },
+        { key: 'C', name: 'WEB TORNADO', color: '#3E84EC' },
+        { key: 'V', name: 'WEB SLAM', color: '#E0362B' },
+        { key: 'G', name: 'TORNADO SLINGSHOT', color: '#E0362B' },
+        { key: 'Q', name: 'WEB ZIP', color: '#8A93A3' }
+      ],
+      nav
+    };
+  }
+}
+</script>
+</body>
+</html>

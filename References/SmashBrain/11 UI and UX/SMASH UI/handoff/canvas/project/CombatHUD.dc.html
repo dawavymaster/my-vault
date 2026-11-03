@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Combat HUD target</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&amp;family=Barlow+Condensed:wght@500;600;700&amp;family=Bangers&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#F5C542}a:hover{color:#FFE08A}
+.arena{background:linear-gradient(180deg,#6E9CC8 0%,#A9C6DE 38%,#5B6573 39%,#3B424D 100%)}
+.metal{background:linear-gradient(180deg,#343A46 0%,#20242C 36%,#171A20 100%);border:3px solid #050608;box-shadow:inset 0 1px 0 rgba(255,255,255,0.16),5px 5px 0 #000}
+.stroke{-webkit-text-stroke:2px #050608;paint-order:stroke fill}
+.slant{clip-path:polygon(16px 0,100% 0,calc(100% - 16px) 100%,0 100%)}
+.hex{clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.halftone{background-image:radial-gradient(rgba(0,0,0,0.5) 1.6px,transparent 2px);background-size:8px 8px}
+.ph{background-image:repeating-linear-gradient(135deg,rgba(255,255,255,0.12) 0 2px,transparent 2px 12px)}
+.burst{clip-path:polygon(50% 0,61% 30%,95% 14%,72% 42%,100% 58%,68% 64%,80% 98%,50% 74%,22% 98%,32% 64%,0 58%,28% 42%,6% 14%,39% 30%)}
+.card{clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,14px 100%,0 calc(100% - 14px))}
+</style>
+</helmet>
+<div class="arena" style="width:1600px;height:900px;position:relative;overflow:hidden;font-family:'Barlow Condensed','Arial Narrow',sans-serif;color:#EDEAE2">
+  <div class="ph" style="position:absolute;left:540px;top:220px;width:520px;height:330px;border:2px dashed rgba(255,255,255,0.35);display:flex;align-items:center;justify-content:center;font-family:Oswald,sans-serif;font-size:18px;letter-spacing:2px;color:rgba(255,255,255,0.6)">[GAMEPLAY]</div>
+
+  <div style="position:absolute;left:50%;top:22px;transform:translateX(-50%);display:flex;align-items:stretch;gap:0">
+    <div class="metal slant" style="padding:6px 28px;display:flex;flex-direction:column;align-items:center">
+      <span style="font-family:Oswald,sans-serif;font-weight:700;font-size:13px;letter-spacing:2px;color:#A9A396">ROUND</span>
+      <span class="stroke" style="font-family:Oswald,sans-serif;font-weight:700;font-size:34px;line-height:1;color:#FFFFFF">2:41</span>
+    </div>
+    <div class="slant" style="padding:6px 28px;margin-left:-10px;background:linear-gradient(180deg,#FFE7A0,#F5C542 45%,#B8860B);border:3px solid #050608;display:flex;flex-direction:column;align-items:center;color:#1A1206">
+      <span style="font-family:Oswald,sans-serif;font-weight:700;font-size:13px;letter-spacing:2px">YOUR KOs</span>
+      <span style="font-family:Oswald,sans-serif;font-weight:700;font-size:34px;line-height:1">3</span>
+    </div>
+  </div>
+
+  <div style="position:absolute;right:28px;top:24px;display:flex;flex-direction:column;align-items:flex-end;gap:8px">
+    <sc-for list="{{feed}}" as="f" hint-placeholder-count="3">
+      <div class="slant" style="background:rgba(11,12,16,0.85);border:2px solid #050608;padding:4px 22px;display:flex;gap:10px;align-items:center;font-family:Oswald,sans-serif;font-weight:700;font-size:17px">
+        <span style="color:{{f.c1}}">{{f.a}}</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F5C542" stroke-width="3" aria-hidden="true"><path d="M4 20L20 4M14 4h6v6"/></svg>
+        <span style="color:#EDEAE2">{{f.b}}</span>
+      </div>
+    </sc-for>
+  </div>
+
+  <div style="position:absolute;left:640px;top:166px;display:flex;flex-direction:column;align-items:center;gap:4px">
+    <span class="stroke" style="font-family:Oswald,sans-serif;font-weight:700;font-size:16px;color:#FFFFFF">OPEN DUMMY</span>
+    <div class="slant" style="width:140px;height:12px;background:#0B0C10;border:2px solid #050608;position:relative">
+      <div class="slant" style="position:absolute;left:0;top:0;bottom:0;width:62%;background:linear-gradient(180deg,#FF8A7E,#D62822)"></div>
+    </div>
+  </div>
+  <div style="position:absolute;left:880px;top:186px;display:flex;flex-direction:column;align-items:center;gap:4px">
+    <span class="stroke" style="font-family:Oswald,sans-serif;font-weight:700;font-size:16px;color:#FFFFFF">GUARD DUMMY</span>
+    <div class="slant" style="width:140px;height:12px;background:#0B0C10;border:2px solid #050608;position:relative">
+      <div class="slant" style="position:absolute;left:0;top:0;bottom:0;width:100%;background:linear-gradient(180deg,#FF8A7E,#D62822)"></div>
+    </div>
+  </div>
+
+  <div style="position:absolute;left:1080px;top:270px;width:220px;height:200px">
+    <div class="burst" style="position:absolute;inset:0;background:#050608"></div>
+    <div class="burst" style="position:absolute;inset:8px;background:#E0362B"></div>
+    <div class="burst halftone" style="position:absolute;inset:8px;opacity:0.35"></div>
+    <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(-6deg)">
+      <span class="stroke" style="font-family:Bangers,cursive;font-size:62px;line-height:1;color:#FFE7A0;-webkit-text-stroke:3px #050608">KO!</span>
+      <span class="stroke" style="font-family:Oswald,sans-serif;font-weight:700;font-size:16px;color:#FFFFFF">OPEN DUMMY</span>
+    </div>
+  </div>
+
+  <div style="position:absolute;left:32px;bottom:30px;display:flex;align-items:flex-end;gap:14px">
+    <div class="hex" style="width:104px;height:116px;background:#050608;display:flex;align-items:center;justify-content:center;flex:none">
+      <div class="hex" style="width:94px;height:106px;background:linear-gradient(180deg,#9FC3FF,#3E84EC 40%,#163F86);display:flex;align-items:center;justify-content:center">
+        <div class="hex ph" style="width:80px;height:90px;background-color:#1D2A44;display:flex;align-items:center;justify-content:center;font-family:Oswald,sans-serif;font-size:11px;color:rgba(255,255,255,0.75);text-align:center">[HEAD]</div>
+      </div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:7px;width:330px">
+      <div style="display:flex;justify-content:space-between;align-items:baseline">
+        <span class="stroke" style="font-family:Oswald,sans-serif;font-weight:700;font-size:28px;color:#FFFFFF">SPIDER-MAN</span>
+        <span class="stroke" style="font-family:Oswald,sans-serif;font-weight:700;font-size:22px;color:#FFFFFF">146 <span style="color:#A9A396">/ 200</span></span>
+      </div>
+      <div class="slant" style="height:30px;background:linear-gradient(180deg,#F5C542,#8E6A12);padding:3px;box-sizing:border-box">
+        <div class="slant" style="position:relative;height:100%;background:#0B0C10">
+          <div class="slant" style="position:absolute;left:0;top:0;bottom:0;width:86%;background:linear-gradient(180deg,#FF8A7E,#B81C12)"></div>
+          <div class="slant" style="position:absolute;left:0;top:0;bottom:0;width:73%;background:linear-gradient(180deg,#9BFFB2 0%,#3DD467 40%,#1A8B3A 100%)"></div>
+          <div class="halftone" style="position:absolute;left:0;top:50%;bottom:0;width:73%;opacity:0.3"></div>
+        </div>
+      </div>
+      <div style="display:flex;align-items:center;gap:10px">
+        <div class="slant" style="flex:1;height:20px;background:linear-gradient(180deg,#F5C542,#8E6A12);padding:3px;box-sizing:border-box">
+          <div class="slant" style="height:100%;background:linear-gradient(180deg,#FFF1C2,#F5C542 45%,#C48A12)"></div>
+        </div>
+        <span class="stroke" style="font-family:Bangers,cursive;font-size:20px;letter-spacing:1px;color:#FFE7A0;white-space:nowrap">[T] ULTIMATE READY!</span>
+      </div>
+      <div style="font-family:Oswald,sans-serif;font-weight:700;font-size:13px;letter-spacing:0.5px;color:#FFFFFF;-webkit-text-stroke:1px #050608;paint-order:stroke fill;white-space:nowrap">F GUARD · SHIFT SPRINT · SPACE JUMP · CTRL CROUCH</div>
+    </div>
+  </div>
+
+  <div style="position:absolute;left:0;right:0;bottom:28px;display:flex;justify-content:center;align-items:flex-end;gap:12px">
+    <sc-for list="{{abilities}}" as="a" hint-placeholder-count="5">
+      <sc-if value="{{a.gap}}" hint-placeholder-val="{{false}}"><div style="width:3px;height:96px;margin:0 6px;background:linear-gradient(180deg,transparent,#F5C542,transparent);opacity:0.7"></div></sc-if>
+      <div style="position:relative;width:100px;height:118px;flex:none;filter:drop-shadow(5px 5px 0 #000)">
+        <div class="card" style="position:absolute;inset:0;background:#050608"></div>
+        <div class="card" style="position:absolute;inset:3px;background:linear-gradient(180deg,#2A2F38 0%,#14171C 45%,#0B0C10 100%);overflow:hidden">
+          <div style="position:absolute;left:0;right:0;top:0;height:7px;background:{{a.color}};box-shadow:0 1px 0 rgba(255,255,255,0.25) inset"></div>
+          <div style="position:absolute;left:0;right:0;bottom:0;height:60%;background:linear-gradient(0deg,{{a.color}} 0%,{{a.fade}} 28%,transparent 100%)"></div>
+          <div class="halftone" style="position:absolute;left:0;right:0;bottom:0;height:40px;opacity:0.3"></div>
+          <div style="position:absolute;left:0;right:0;top:7px;height:1px;background:rgba(255,255,255,0.18)"></div>
+          <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:0 6px">
+            <span class="stroke" style="font-family:Oswald,sans-serif;font-weight:700;font-size:17px;line-height:1.05;text-align:center;color:#FFFFFF">{{a.name}}</span>
+          </div>
+          <sc-if value="{{a.cd}}" hint-placeholder-val="{{false}}">
+            <div style="position:absolute;inset:0;background:conic-gradient(rgba(5,6,8,0.82) 0deg {{a.cdDeg}},rgba(5,6,8,0.35) {{a.cdDeg}} 360deg);display:flex;align-items:center;justify-content:center">
+              <span class="stroke" style="font-family:Oswald,sans-serif;font-weight:700;font-size:40px;color:#FFFFFF;-webkit-text-stroke:3px #050608">{{a.cdText}}</span>
+            </div>
+          </sc-if>
+        </div>
+        <div style="position:absolute;left:50%;top:-15px;transform:translateX(-50%);width:34px;height:28px;background:linear-gradient(180deg,#4A5160,#1A1D24);border:2px solid #050608;outline:2px solid {{a.tabRing}};outline-offset:-4px;display:flex;align-items:center;justify-content:center;font-family:Oswald,sans-serif;font-weight:700;font-size:16px;color:#FFFFFF">{{a.key}}</div>
+      </div>
+    </sc-for>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1600,"height":900}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const glow = { '#40B852': 'rgba(64,184,82,0.55)', '#3E84EC': 'rgba(62,132,236,0.55)', '#E0362B': 'rgba(224,54,43,0.55)', '#8A93A3': 'rgba(138,147,163,0.5)' };
+    const ab = (key, name, color, icon, opts = {}) => ({
+      key, name, color, fade: glow[color],
+      iMode: icon === 'mode', iTornado: icon === 'tornado', iSlam: icon === 'slam', iFinisher: icon === 'finisher', iZip: icon === 'zip',
+      cd: !!opts.cd, cdText: opts.cd || '', cdDeg: opts.deg || '0deg', gap: !!opts.gap,
+      tabRing: opts.cd ? 'rgba(255,255,255,0.15)' : '#F5C542'
+    });
+    return {
+      feed: [
+        { a: 'HAWKGUY', b: 'OPEN DUMMY', c1: '#F5C542' },
+        { a: 'BOT_RAVEN', b: 'JUDGEERIKSDAD', c1: '#FF6A5C' },
+        { a: 'LOGIC', b: 'BOT_KRATOS', c1: '#7FB0FF' }
+      ],
+      abilities: [
+        ab('X', 'ARACHNID MODE', '#40B852', 'mode'),
+        ab('C', 'WEB TORNADO', '#3E84EC', 'tornado', { cd: '4', deg: '240deg' }),
+        ab('V', 'WEB SLAM', '#E0362B', 'slam'),
+        ab('G', 'AERIAL FINISHER', '#E0362B', 'finisher'),
+        ab('Q', 'WEB ZIP', '#8A93A3', 'zip', { gap: true })
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,2761 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="format-detection" content="telephone=no">
+<title>Roblox Dev Collective</title>
+<meta name="description" content="Portfolio hub for Ansel (Modeler), VexMex (Animator), Eli (Fullstack Scripter / VFX Designer) and Memories (Builder) — a four-person Roblox dev team.">
+
+<!-- site thumbnail -->
+<link rel="icon" type="image/png" href="https://cell4.art/VAE/VAEl.png">
+<link rel="shortcut icon" type="image/png" href="https://cell4.art/VAE/VAEl.png">
+<link rel="apple-touch-icon" href="https://cell4.art/VAE/VAE.png">
+<link rel="apple-touch-icon" sizes="180x180" href="https://cell4.art/VAE/VAEl.png">
+<meta name="theme-color" content="#09090b">
+<meta name="msapplication-TileImage" content="https://cell4.art/VAE/VAE.png">
+<meta name="msapplication-TileColor" content="#09090b">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="VAE Development Team">
+<meta property="og:title" content="Roblox Dev Collective">
+<meta property="og:description" content="Portfolio hub for Ansel (Modeler), VexMex (Animator), Eli (Fullstack Scripter / VFX Designer) and Memories (Builder) — a four-person Roblox dev team.">
+<meta property="og:image" content="https://cell4.art/VAE/VAE.png">
+<meta property="og:image:secure_url" content="https://cell4.art/VAE/VAE.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="VAE Development Team">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Roblox Dev Collective">
+<meta name="twitter:description" content="Portfolio hub for Ansel (Modeler), VexMex (Animator), Eli (Fullstack Scripter / VFX Designer) and Memories (Builder) — a four-person Roblox dev team.">
+<meta name="twitter:image" content="https://cell4.art/VAE/VAE.png">
+<meta name="twitter:image:alt" content="VAE Development Team">
+<link rel="image_src" href="https://cell4.art/VAE/VAE.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#09090b;
+  --bg2:#0e0e12;
+  --panel:#121217;
+  --panel2:#17171d;
+  --line:#26262e;
+  --line2:#34343e;
+  --text:#f4f4f5;
+  --muted:#a1a1aa;
+  --dim:#63636e;
+  /* themes */
+  --ansel-1:#F5F5F4; --ansel-2:#E8B84B;
+  --vex-1:#A855F7;  --vex-2:#4ADE80;
+  --eli-1:#22C55E;  --eli-2:#14532d;
+  --mem-1:#D8F5E6; --mem-2:#A9DC76;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg);
+  color:var(--text);
+  font-family:'Inter',system-ui,sans-serif;
+  min-height:100vh;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+::selection{background:rgba(168,85,247,.35)}
+
+/* ---------- pages / router ---------- */
+.page{display:none;min-height:100vh;animation:pageIn .5s var(--ease)}
+.page.active{display:block}
+@keyframes pageIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+/* ---------- HUB ---------- */
+#hub{--p1:#c4b5fd;--p2:#E8B84B}
+#hub.active{display:block}
+.hub-landing{
+  min-height:100vh;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:24px;position:relative;overflow:hidden;
+  background:radial-gradient(ellipse 90% 65% at 50% 40%, #101016 0%, var(--bg) 65%);
+}
+.scroll-hint{
+  position:absolute;bottom:64px;left:0;right:0;text-align:center;
+  color:#4b4b55;font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;font-weight:600;
+  animation:heroUp 1s var(--ease) .6s both;
+}
+.scroll-hint::after{
+  content:"↓";display:block;margin-top:6px;font-size:1rem;letter-spacing:0;
+  animation:bounceDown 1.8s ease-in-out infinite;
+}
+@keyframes bounceDown{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
+
+/* ---------- VAE logo ---------- */
+.vae-logo{
+  position:fixed;top:20px;left:20px;z-index:60;
+  display:flex;align-items:center;gap:12px;text-decoration:none;
+  animation:heroUp .8s var(--ease) .2s both;
+}
+.vae-logo .mark{
+  width:46px;height:46px;flex:none;position:relative;
+  display:flex;align-items:center;justify-content:center;
+  filter:drop-shadow(0 0 12px rgba(232,213,160,.35));
+}
+.vae-logo .mark svg{width:100%;height:100%;overflow:visible}
+.vae-logo .mark .diamond{
+  animation:logoSpin 14s linear infinite;
+  transform-origin:center;transform-box:fill-box;
+}
+@keyframes logoSpin{to{transform:rotate(360deg)}}
+.vae-logo .wordmark{display:flex;flex-direction:column;line-height:1.1}
+.vae-logo .wordmark b{
+  font-family:'Sora',sans-serif;font-weight:800;font-size:1.15rem;letter-spacing:.14em;
+  background:linear-gradient(120deg,#fdfcf8 15%,#e8d5a0 55%,#c9a44e 90%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.vae-logo .wordmark span{
+  font-size:.58rem;font-weight:600;letter-spacing:.32em;text-transform:uppercase;color:#8a8a95;
+  margin-top:3px;
+}
+.vae-logo:hover .mark{filter:drop-shadow(0 0 20px rgba(232,213,160,.6))}
+
+/* ---------- animated hub background ---------- */
+.drift{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.drift i{
+  position:absolute;border-radius:50%;
+  width:var(--sz,420px);height:var(--sz,420px);
+  background:radial-gradient(circle at 50% 50%, var(--c,rgba(232,213,160,.12)) 0%, transparent 70%);
+  filter:blur(30px);
+  animation:driftMove var(--dd,26s) ease-in-out var(--ddl,0s) infinite alternate;
+}
+@keyframes driftMove{
+  from{transform:translate(0,0) scale(1)}
+  to{transform:translate(var(--tx,120px),var(--ty,-90px)) scale(1.25)}
+}
+.halo{
+  position:absolute;top:50%;left:50%;width:min(88vmin,720px);aspect-ratio:1;
+  margin:calc(min(88vmin,720px)/-2) 0 0 calc(min(88vmin,720px)/-2);
+  border-radius:50%;pointer-events:none;
+  background:conic-gradient(from 0deg,
+    transparent 0deg, rgba(232,213,160,.07) 40deg, transparent 90deg,
+    rgba(255,255,255,.05) 160deg, transparent 210deg,
+    rgba(232,213,160,.06) 300deg, transparent 360deg);
+  animation:haloSpin 40s linear infinite;
+  mask-image:radial-gradient(circle,transparent 52%,#000 60%,#000 78%,transparent 86%);
+}
+@keyframes haloSpin{to{transform:rotate(360deg)}}
+.comet{
+  position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;
+  box-shadow:0 0 6px 2px rgba(255,255,255,.55);pointer-events:none;opacity:0;
+  animation:comet var(--cd,9s) linear var(--cdl,0s) infinite;
+}
+@keyframes comet{
+  0%{opacity:0;transform:translate(0,0)}
+  6%{opacity:.9}
+  16%{opacity:0;transform:translate(var(--cx,220px),var(--cy,120px))}
+  100%{opacity:0;transform:translate(var(--cx,220px),var(--cy,120px))}
+}
+
+/* ---------- royal wheel ornaments ---------- */
+.orbit-slow{animation:orbitSpin 60s linear infinite;transform-origin:0 0}
+.orbit-fast{animation:orbitSpinRev 34s linear infinite;transform-origin:0 0}
+.orbit-laurel{animation:orbitSpin 110s linear infinite;transform-origin:0 0}
+@keyframes orbitSpin{to{transform:rotate(360deg)}}
+@keyframes orbitSpinRev{to{transform:rotate(-360deg)}}
+
+/* compass points — sequential royal pulse */
+.cpoint{animation:cpointGlow 4.8s ease-in-out infinite;filter:drop-shadow(0 0 5px rgba(232,213,160,.5))}
+.cp2{animation-delay:1.2s}.cp3{animation-delay:2.4s}.cp4{animation-delay:3.6s}
+@keyframes cpointGlow{
+  0%,100%{filter:drop-shadow(0 0 4px rgba(232,213,160,.4))}
+  50%{filter:drop-shadow(0 0 16px rgba(255,250,230,1))}
+}
+
+/* per-member rim arcs — glow up on hover */
+.rimarc{opacity:.4;transition:opacity .4s,filter .4s}
+.wedge:hover .rimarc,.wedge:focus-visible .rimarc{
+  opacity:1;filter:drop-shadow(0 0 10px rgba(255,255,255,.55));
+}
+
+/* lace stud ring shimmer */
+.lace-ring{animation:laceShimmer 6s ease-in-out infinite}
+@keyframes laceShimmer{0%,100%{opacity:.4}50%{opacity:.75}}
+
+/* center rosette */
+.rose-a{animation:orbitSpin 26s linear infinite;transform-origin:0 0}
+.rose-b{animation:orbitSpinRev 40s linear infinite;transform-origin:0 0}
+
+/* sparkles */
+.sparkle{opacity:0;transform-box:fill-box;transform-origin:center;animation:sparkleTwinkle 5.5s ease-in-out infinite}
+.sp2{animation-delay:.9s}.sp3{animation-delay:1.8s}.sp4{animation-delay:2.7s}.sp5{animation-delay:3.6s}.sp6{animation-delay:4.5s}
+@keyframes sparkleTwinkle{
+  0%,100%{opacity:0;scale:.3;rotate:0deg}
+  12%{opacity:.95;scale:1;rotate:45deg}
+  24%{opacity:0;scale:.3;rotate:90deg}
+}
+
+.gem{filter:drop-shadow(0 0 6px rgba(232,213,160,.75))}
+.ring-glow{filter:drop-shadow(0 0 10px rgba(244,240,225,.35))}
+.circle-wrap svg{animation:wheelBreathe 7s ease-in-out infinite}
+@keyframes wheelBreathe{
+  0%,100%{filter:drop-shadow(0 0 24px rgba(232,213,160,.12))}
+  50%{filter:drop-shadow(0 0 52px rgba(232,213,160,.3))}
+}
+.ring-draw{
+  stroke-dasharray:1257;stroke-dashoffset:1257;
+  animation:ringDraw 1.8s var(--ease) .3s forwards;
+}
+@keyframes ringDraw{to{stroke-dashoffset:0}}
+.arc-run{animation:orbitSpin 6s linear infinite;transform-origin:0 0}
+.joint-gems rect{animation:gemPulse 3s ease-in-out infinite}
+.joint-gems .jg2{animation-delay:1s}
+.joint-gems .jg3{animation-delay:1.5s}
+.joint-gems .jg4{animation-delay:2.25s}
+@keyframes gemPulse{
+  0%,100%{opacity:.6;filter:drop-shadow(0 0 4px rgba(232,213,160,.5))}
+  50%{opacity:1;filter:drop-shadow(0 0 14px rgba(255,250,230,.95))}
+}
+.wedge:hover .wname,.wedge:focus-visible .wname{
+  filter:drop-shadow(0 0 12px rgba(255,255,255,.8));
+}
+
+/* global polish */
+::selection{background:rgba(232,184,75,.35);color:#fff}
+::-webkit-scrollbar{width:11px}
+::-webkit-scrollbar-track{background:#0a0a0d}
+::-webkit-scrollbar-thumb{
+  background:linear-gradient(180deg,#3a3a42,#26262c);border-radius:8px;
+  border:2px solid #0a0a0d;
+}
+::-webkit-scrollbar-thumb:hover{background:linear-gradient(180deg,#c9a44e,#7a6430)}
+.hub-crest{
+  fill:#e8d5a0;font-family:'Sora',sans-serif;font-weight:700;font-size:11px;
+  letter-spacing:.5em;text-anchor:middle;opacity:0;
+  animation:labelIn .8s var(--ease) 1.6s forwards;
+}
+
+/* ---------- JOINT WORK (hub) ---------- */
+.hub-work{
+  max-width:1000px;margin:0 auto;padding:80px 24px 40px;
+}
+.hub-work .work-head{text-align:center;margin-bottom:40px}
+.hub-work .work-head h2{
+  font-family:'Sora',sans-serif;font-weight:800;
+  font-size:clamp(1.6rem,4vw,2.3rem);letter-spacing:-.01em;
+  background:linear-gradient(115deg,#F5F5F4 10%,#A855F7 55%,#E8B84B 95%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hub-work .work-head p{
+  color:var(--muted);font-size:.95rem;line-height:1.7;max-width:560px;margin:14px auto 0;
+}
+
+/* ambient particles */
+.stars{position:absolute;inset:0;pointer-events:none}
+.stars i{
+  position:absolute;width:var(--s,5px);height:var(--s,5px);border-radius:50%;
+  background:#fff;opacity:0;box-shadow:0 0 8px rgba(255,255,255,.45);
+  animation:twinkle var(--d,5s) ease-in-out var(--dl,0s) infinite;
+}
+@keyframes twinkle{0%,100%{opacity:0;transform:scale(.6)}50%{opacity:var(--o,.5);transform:scale(1)}}
+
+.hub-head{text-align:center;margin-bottom:26px;animation:heroUp .8s var(--ease) both}
+.hub-title{
+  font-family:'Sora',sans-serif;font-weight:800;
+  font-size:clamp(1.3rem,3vw,1.9rem);
+  letter-spacing:.02em;
+}
+.hub-title span{color:#f4f4f5}
+.hub-sub{
+  color:var(--dim);font-size:.82rem;letter-spacing:.34em;text-transform:uppercase;
+  margin-top:10px;font-weight:500;
+}
+
+.circle-wrap{
+  width:min(74vmin,600px);aspect-ratio:1/1;position:relative;
+}
+.circle-wrap svg{width:100%;height:100%;display:block;overflow:visible;position:relative}
+.circle-wrap.leaving svg{animation:leave .55s var(--ease) forwards}
+@keyframes leave{to{transform:scale(1.3);opacity:0;filter:blur(8px)}}
+
+/* draw-in on load */
+.ring{
+  stroke-dasharray:1300;stroke-dashoffset:1300;
+  animation:draw 1.1s var(--ease) .15s forwards;
+}
+.divider{
+  stroke-dasharray:210;stroke-dashoffset:210;
+  animation:draw .6s var(--ease) 1s forwards;
+}
+@keyframes draw{to{stroke-dashoffset:0}}
+.wlabel{opacity:0;animation:labelIn .7s var(--ease) 1.35s forwards}
+@keyframes labelIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+.wedge{cursor:pointer;outline:none}
+.wedge path.slice{fill:rgba(255,255,255,.015);transition:opacity .35s var(--ease)}
+.wedge path.fillslice{opacity:0;transition:opacity .4s var(--ease)}
+.wedge .wname{
+  font-family:'Sora',sans-serif;font-weight:800;font-size:27px;
+  fill:#ececee;text-anchor:middle;pointer-events:none;
+  transform-box:fill-box;transform-origin:center;
+  transition:transform .35s var(--ease),fill .3s;
+}
+.wedge .wrole{
+  font-family:'Inter',sans-serif;font-weight:600;font-size:11px;
+  letter-spacing:.2em;text-transform:uppercase;
+  fill:#71717a;text-anchor:middle;pointer-events:none;
+  transition:fill .3s;
+}
+.wedge:hover .fillslice,.wedge:focus-visible .fillslice{opacity:1}
+.wedge:hover .wname,.wedge:focus-visible .wname{transform:scale(1.1);fill:#fff}
+.wedge:hover .wrole,.wedge:focus-visible .wrole{fill:#f4f4f5}
+#w-ansel:hover .wname,#w-ansel:focus-visible .wname{fill:#1c1608}
+#w-ansel:hover .wrole,#w-ansel:focus-visible .wrole{fill:#4a3a12}
+#w-eli:hover .wrole,#w-eli:focus-visible .wrole{fill:#d1fae5}
+.wedge:focus-visible path.slice{stroke:#fff;stroke-width:2}
+svg:has(.wedge:hover) .wedge:not(:hover) .slice,
+svg:has(.wedge:focus-visible) .wedge:not(:focus-visible) .slice{opacity:.25}
+svg:has(.wedge:hover) .wedge:not(:hover) .wname,
+svg:has(.wedge:focus-visible) .wedge:not(:focus-visible) .wname{fill:#52525b}
+svg:has(.wedge:hover) .wedge:not(:hover) .wrole{fill:#3f3f46}
+
+.hub-footer{
+  display:flex;align-items:center;justify-content:center;gap:18px;
+  padding:30px 24px 40px;
+  color:#4b4b55;font-size:.78rem;letter-spacing:.1em;
+  animation:heroUp 1s var(--ease) .4s both;
+}
+.hub-footer a{color:#71717a;text-decoration:none;transition:color .2s}
+.hub-footer a:hover{color:#e4e4e7}
+
+/* teleport flash */
+#flash{
+  position:fixed;inset:0;pointer-events:none;opacity:0;z-index:99;
+  background:radial-gradient(circle at 50% 50%, var(--f1) 0%, var(--f2) 40%, transparent 72%);
+}
+#flash.go{animation:flash .6s var(--ease) forwards}
+@keyframes flash{
+  0%{opacity:0;transform:scale(.25)}
+  40%{opacity:.9}
+  100%{opacity:0;transform:scale(2.6)}
+}
+
+/* ---------- custom cursor ---------- */
+html,body{
+  cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ffffff'/%3E%3Cstop offset='.55' stop-color='%23f0e0b0'/%3E%3Cstop offset='1' stop-color='%23c9a44e'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M5 3 L5 21 L10 16.6 L13.2 24 L16.6 22.5 L13.4 15.2 L21 14.4 Z' fill='url(%23g)' stroke='%230a0a0d' stroke-width='1.6' stroke-linejoin='round' paint-order='stroke'/%3E%3Cpath d='M6.5 5.6 L6.5 12' stroke='%23ffffff' stroke-width='1.1' stroke-linecap='round' opacity='.85'/%3E%3C/svg%3E") 4 3, auto;
+}
+a,button,.wedge,[role="link"],.card,.tag,.comm-item,.filterbar button,.vae-logo,.thumb.has-img,#lightbox{
+  cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='34' height='34'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23fffdf5'/%3E%3Cstop offset='.6' stop-color='%23e8d5a0'/%3E%3Cstop offset='1' stop-color='%23c9a44e'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='17' cy='17' r='11.5' fill='none' stroke='url(%23g)' stroke-width='1.6' stroke-dasharray='7 5.1' opacity='.95'/%3E%3Ccircle cx='17' cy='17' r='6.5' fill='none' stroke='%23fffdf5' stroke-width='.9' opacity='.5'/%3E%3Crect x='13.6' y='13.6' width='6.8' height='6.8' rx='1.4' transform='rotate(45 17 17)' fill='url(%23g)' stroke='%230a0a0d' stroke-width='1' paint-order='stroke'/%3E%3Cpath d='M17 1.5 L17 6 M17 28 L17 32.5 M1.5 17 L6 17 M28 17 L32.5 17' stroke='url(%23g)' stroke-width='1.7' stroke-linecap='round'/%3E%3C/svg%3E") 17 17, pointer;
+}
+input,textarea,[contenteditable]{cursor:text}
+
+/* ---------- per-page ambient decorations ---------- */
+.deco{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.pp .hero,.pp section.block,.pp footer{position:relative;z-index:1}
+
+/* Ansel — floating wireframe geometry (modeler) */
+.deco-ansel i{
+  position:absolute;width:var(--s,26px);height:var(--s,26px);
+  border:1px solid rgba(232,213,160,.4);opacity:0;
+  animation:floatShape var(--d,16s) ease-in-out var(--dl,0s) infinite alternate,
+            decoIn 1.2s ease var(--dl,0s) forwards;
+}
+.deco-ansel i.o{border-radius:50%;border-color:rgba(255,255,255,.25)}
+.deco-ansel i.f{background:rgba(232,213,160,.08)}
+@keyframes decoIn{to{opacity:1}}
+@keyframes floatShape{
+  from{transform:translateY(0) rotate(45deg)}
+  to{transform:translateY(-80px) rotate(225deg)}
+}
+
+/* VexMex — motion streaks + keyframe diamonds (animator) */
+.deco-vex i{
+  position:absolute;width:240px;height:2px;border-radius:2px;opacity:0;
+  background:linear-gradient(90deg,transparent,var(--c,rgba(168,85,247,.55)),transparent);
+  animation:streak var(--d,8s) linear var(--dl,0s) infinite;
+}
+@keyframes streak{
+  0%{opacity:0;transform:translateX(-45vw) rotate(var(--r,-16deg))}
+  10%{opacity:.85}
+  50%{opacity:.85}
+  62%{opacity:0;transform:translateX(65vw) rotate(var(--r,-16deg))}
+  100%{opacity:0;transform:translateX(65vw) rotate(var(--r,-16deg))}
+}
+.deco-vex b{
+  position:absolute;width:9px;height:9px;background:var(--c,#A855F7);
+  box-shadow:0 0 12px var(--c,#A855F7);
+  animation:kfPulse var(--d,3.4s) ease-in-out var(--dl,0s) infinite;
+  transform:rotate(45deg);
+}
+@keyframes kfPulse{
+  0%,100%{opacity:.12;transform:rotate(45deg) scale(.65)}
+  50%{opacity:.9;transform:rotate(45deg) scale(1.15)}
+}
+
+/* Eli — code rain + energy pulses (scripter/VFX) */
+.deco-eli i{
+  position:absolute;top:-30%;width:1.5px;height:24%;
+  background:linear-gradient(180deg,transparent,rgba(74,222,128,.45) 60%,#4ade80);
+  animation:rain var(--d,6s) linear var(--dl,0s) infinite;
+}
+@keyframes rain{to{transform:translateY(170vh)}}
+.deco-eli b{
+  position:absolute;width:5px;height:5px;border-radius:50%;background:#22C55E;
+  box-shadow:0 0 14px #22C55E;opacity:0;
+  animation:twinkle var(--d,4s) ease-in-out var(--dl,0s) infinite;
+}
+
+/* ---------- design upgrade pass ---------- */
+@property --ang{syntax:"<angle>";initial-value:0deg;inherits:false}
+.hero h1{background-size:220% 100%;animation:heroUp .8s var(--ease) both,heroShine 7s ease-in-out infinite alternate}
+@keyframes heroShine{from{background-position:0% 0}to{background-position:100% 0}}
+.role-chip{animation:heroUp .8s var(--ease) both,chipPulse 3.2s ease-in-out 1.4s infinite}
+@keyframes chipPulse{
+  0%,100%{box-shadow:0 0 22px color-mix(in srgb,var(--p1) 12%,transparent)}
+  50%{box-shadow:0 0 34px color-mix(in srgb,var(--p1) 30%,transparent)}
+}
+.block h2::before{
+  content:"";width:9px;height:9px;flex:none;transform:rotate(45deg);
+  background:linear-gradient(135deg,var(--p1),var(--p2));
+  box-shadow:0 0 10px color-mix(in srgb,var(--p1) 55%,transparent);
+}
+.card{position:relative}
+.card::after{
+  content:"";position:absolute;inset:-1px;border-radius:18px;padding:1px;pointer-events:none;
+  background:conic-gradient(from var(--ang,0deg),
+    color-mix(in srgb,var(--p1) 65%,transparent),transparent 30%,
+    color-mix(in srgb,var(--p2) 55%,transparent) 55%,transparent 80%,
+    color-mix(in srgb,var(--p1) 65%,transparent));
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
+  -webkit-mask-composite:xor;mask-composite:exclude;
+  opacity:0;transition:opacity .35s;
+}
+.card:hover::after{opacity:1;animation:spinAng 3.5s linear infinite}
+@keyframes spinAng{to{--ang:360deg}}
+.stat{position:relative;overflow:hidden}
+.stat::before{
+  content:"";position:absolute;top:0;left:14%;right:14%;height:2px;border-radius:2px;
+  background:linear-gradient(90deg,transparent,var(--p1),transparent);opacity:.6;
+}
+.stat:hover{border-color:color-mix(in srgb,var(--p1) 45%,transparent);box-shadow:0 0 20px color-mix(in srgb,var(--p1) 18%,transparent)}
+
+/* ---------- pricing ---------- */
+.price-cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.pcat{
+  position:relative;border-radius:18px;padding:22px 22px 16px;overflow:hidden;
+  background:linear-gradient(180deg,rgba(255,255,255,.03),rgba(255,255,255,.008));
+  border:1px solid var(--line);
+  transition:border-color .3s,box-shadow .35s,transform .35s var(--ease);
+}
+.pcat:hover{
+  transform:translateY(-4px);
+  border-color:color-mix(in srgb,var(--p1) 45%,transparent);
+  box-shadow:0 14px 34px rgba(0,0,0,.5),0 0 22px color-mix(in srgb,var(--p1) 14%,transparent);
+}
+.pcat h3{
+  font-family:'Sora';font-weight:800;font-size:1.05rem;margin-bottom:16px;
+  display:flex;align-items:center;gap:10px;
+  background:linear-gradient(115deg,#fff 20%,var(--p2) 90%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.pcat h3::before{content:"";width:7px;height:7px;transform:rotate(45deg);flex:none;
+  background:linear-gradient(135deg,var(--p1),var(--p2));box-shadow:0 0 8px color-mix(in srgb,var(--p2) 60%,transparent)}
+.tier{
+  display:flex;align-items:baseline;justify-content:space-between;gap:12px;
+  padding:12px 2px;border-top:1px solid var(--line);flex-wrap:wrap;
+}
+.tier:first-of-type{border-top:none}
+.tier .q{
+  font-size:.66rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
+  padding:5px 11px;border-radius:999px;flex:none;
+}
+.q-low{color:#cbd5e1;background:rgba(148,163,184,.12);border:1px solid rgba(148,163,184,.3)}
+.q-mid{color:#93c5fd;background:rgba(96,165,250,.1);border:1px solid rgba(96,165,250,.32)}
+.q-high{color:#fde68a;background:rgba(250,204,21,.09);border:1px solid rgba(250,204,21,.35);
+  box-shadow:0 0 12px rgba(250,204,21,.12)}
+.tier .p{text-align:right;flex:1;min-width:170px}
+.tier .p b{display:block;font-family:'Sora';font-weight:700;font-size:.95rem;color:#f1f1f3}
+.tier .p span{font-size:.74rem;font-weight:600;color:var(--dim);letter-spacing:.04em}
+.bundle-banner{
+  margin-top:20px;padding:16px 22px;border-radius:14px;text-align:center;
+  font-family:'Sora';font-weight:700;font-size:.95rem;color:#1c1608;
+  background:linear-gradient(120deg,#fdfcf8,var(--p2) 60%,#fdfcf8);
+  background-size:220% 100%;animation:heroShine 4s ease-in-out infinite alternate;
+  box-shadow:0 0 26px color-mix(in srgb,var(--p2) 30%,transparent);
+}
+.dm-card{
+  display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;
+  padding:38px 26px;border-radius:18px;
+  background:linear-gradient(180deg,color-mix(in srgb,var(--p1) 7%,transparent),transparent);
+  border:1px dashed color-mix(in srgb,var(--p1) 45%,transparent);
+}
+.dm-card b{font-family:'Sora';font-size:1.15rem;font-weight:800;color:#f1f1f3}
+.dm-card p{color:var(--muted);font-size:.92rem;max-width:44ch;line-height:1.6}
+
+/* ---------- contact cards ---------- */
+.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px;max-width:680px}
+.contact-card{
+  position:relative;display:flex;align-items:center;flex-wrap:wrap;gap:12px 14px;text-align:left;
+  padding:18px 20px;border-radius:16px;border:none;
+  background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,.01));
+  color:#eee;font-family:'Inter',sans-serif;overflow:visible;
+  transition:transform .3s var(--ease),box-shadow .3s;
+}
+.contact-card::before{
+  content:"";position:absolute;inset:-1px;border-radius:17px;padding:1.4px;pointer-events:none;
+  background:conic-gradient(from var(--ang,0deg),
+    var(--p1),transparent 25%,var(--p2) 50%,transparent 75%,var(--p1));
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
+  -webkit-mask-composite:xor;mask-composite:exclude;
+  opacity:.55;animation:spinAng 5s linear infinite;
+}
+.contact-card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(0,0,0,.5),0 0 24px color-mix(in srgb,var(--p1) 20%,transparent)}
+.contact-card:hover::before{opacity:1;animation-duration:1.6s}
+.contact-card .cc-icon{
+  font-size:1.5rem;flex:none;width:48px;height:48px;border-radius:13px;
+  display:flex;align-items:center;justify-content:center;
+  background:color-mix(in srgb,var(--p1) 10%,transparent);
+  border:1px solid color-mix(in srgb,var(--p1) 30%,transparent);
+  animation:iconBob 2.6s ease-in-out infinite;
+}
+@keyframes iconBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+.contact-card .cc-info{display:flex;flex-direction:column;gap:2px;flex:1;min-width:0}
+.contact-card .cc-info b{font-family:'Sora';font-weight:800;font-size:.92rem;color:var(--p1);letter-spacing:.02em}
+.contact-card .cc-info i{font-style:normal;font-size:.92rem;font-weight:600;color:#f4f4f5;word-break:break-word}
+.contact-card .cp{
+  font-size:.62rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--dim);flex:none;margin-left:auto;
+}
+
+/* video missing fallback */
+.vid-note{
+  position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+  padding:18px;text-align:center;font-size:.82rem;line-height:1.5;color:#d4d4d8;
+  background:rgba(10,10,14,.92);
+}
+
+
+/* Memories — drifting mist + floating isles + spores (map builder) */
+.deco-memories i{
+  position:absolute;height:90px;width:55vw;border-radius:50%;
+  background:linear-gradient(90deg,transparent,rgba(216,245,230,.08),transparent);
+  filter:blur(14px);
+  animation:mistDrift var(--d,26s) linear var(--dl,0s) infinite;
+}
+@keyframes mistDrift{from{transform:translateX(-60vw)}to{transform:translateX(115vw)}}
+.deco-memories b{
+  position:absolute;width:var(--s,56px);height:calc(var(--s,56px)*.42);
+  background:linear-gradient(180deg,rgba(169,220,118,.28),rgba(110,150,86,.07));
+  border-radius:7px 7px 45% 45%;
+  box-shadow:0 8px 22px rgba(169,220,118,.14);
+  animation:isleBob var(--d,9s) ease-in-out var(--dl,0s) infinite alternate;
+}
+@keyframes isleBob{
+  from{transform:translateY(0) rotate(-1.6deg)}
+  to{transform:translateY(-26px) rotate(1.6deg)}
+}
+.deco-memories u{
+  position:absolute;width:4px;height:4px;border-radius:50%;
+  background:#d3f2b4;box-shadow:0 0 8px rgba(211,242,180,.8);opacity:0;
+  animation:sporeRise var(--d,10s) linear var(--dl,0s) infinite;
+}
+@keyframes sporeRise{
+  0%{opacity:0;transform:translate(0,0)}
+  15%{opacity:.75}
+  85%{opacity:.3}
+  100%{opacity:0;transform:translate(34px,-42vh)}
+}
+
+/* ---------- PERSON PAGES ---------- */
+.pp{--p1:#fff;--p2:#888;background:linear-gradient(var(--bg2),var(--bg) 40%)}
+.back-btn{
+  position:fixed;top:20px;left:20px;z-index:50;
+  display:inline-flex;align-items:center;gap:9px;
+  padding:11px 18px;border-radius:999px;
+  background:rgba(14,14,18,.8);border:1px solid var(--line);
+  color:var(--text);text-decoration:none;
+  font-family:'Inter';font-weight:600;font-size:.83rem;letter-spacing:.02em;
+  backdrop-filter:blur(10px);
+  transition:border-color .25s,box-shadow .25s,transform .25s var(--ease);
+}
+.back-btn:hover{
+  border-color:color-mix(in srgb,var(--p1) 60%,transparent);
+  box-shadow:0 0 18px color-mix(in srgb,var(--p1) 30%,transparent);
+  transform:translateX(-3px);
+}
+
+.hero{
+  min-height:70vh;display:flex;flex-direction:column;justify-content:center;align-items:center;
+  text-align:center;padding:110px 24px 70px;position:relative;overflow:hidden;
+}
+.hero::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    radial-gradient(ellipse 65% 50% at 50% -5%, color-mix(in srgb,var(--p1) 15%,transparent) 0%, transparent 68%),
+    radial-gradient(ellipse 40% 32% at 85% 105%, color-mix(in srgb,var(--p2) 9%,transparent) 0%, transparent 70%);
+}
+.hero::after{ /* fine grid for a technical feel */
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:.35;
+  background-image:
+    linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);
+  background-size:56px 56px;
+  mask-image:radial-gradient(ellipse 70% 60% at 50% 30%,#000 30%,transparent 75%);
+}
+.hero>*{position:relative;animation:heroUp .8s var(--ease) both}
+.hero .role-chip{animation-delay:.05s}
+.hero h1{animation-delay:.14s}
+.hero .tagline{animation-delay:.25s}
+.hero .stats{animation-delay:.38s}
+@keyframes heroUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+
+.role-chip{
+  font-size:.72rem;font-weight:700;letter-spacing:.28em;text-transform:uppercase;
+  color:var(--p1);border:1px solid color-mix(in srgb,var(--p1) 40%,transparent);
+  padding:8px 18px;border-radius:999px;margin-bottom:26px;
+  background:color-mix(in srgb,var(--p1) 6%,transparent);
+  box-shadow:0 0 22px color-mix(in srgb,var(--p1) 12%,transparent);
+}
+.hero h1{
+  font-family:'Sora',sans-serif;font-weight:800;
+  font-size:clamp(3.2rem,10vw,6rem);line-height:1.02;letter-spacing:-.02em;
+  background:linear-gradient(115deg,var(--p1) 20%,var(--p2) 80%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  margin-bottom:20px;
+  filter:drop-shadow(0 0 34px color-mix(in srgb,var(--p1) 25%,transparent));
+}
+.hero .tagline{color:var(--muted);font-size:clamp(1rem,2.3vw,1.2rem);max-width:600px;line-height:1.6}
+
+.stats{display:flex;gap:14px;margin-top:42px;flex-wrap:wrap;justify-content:center}
+.stat{
+  min-width:150px;padding:18px 26px;border-radius:16px;
+  background:rgba(255,255,255,.025);border:1px solid var(--line);
+  backdrop-filter:blur(6px);
+}
+.stat b{
+  display:block;font-family:'Sora';font-weight:800;font-size:1.7rem;
+  color:var(--p1);letter-spacing:-.01em;
+}
+.stat span{font-size:.74rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
+
+section.block{max-width:1000px;margin:0 auto;padding:58px 24px}
+.block h2{
+  font-family:'Sora';font-size:1rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;
+  color:var(--p1);margin-bottom:28px;display:flex;align-items:center;gap:16px;
+}
+.block h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,color-mix(in srgb,var(--p1) 40%,transparent),transparent)}
+.bio{color:#c8c8cd;line-height:1.85;max-width:72ch;font-size:1rem}
+.bio strong{color:var(--p1);font-weight:600}
+.note{
+  margin-top:20px;padding:14px 20px;border-radius:12px;font-size:.9rem;color:#d4d4d8;
+  background:color-mix(in srgb,var(--p1) 6%,var(--panel));
+  border:1px solid color-mix(in srgb,var(--p1) 25%,transparent);
+}
+
+.tags{display:flex;flex-wrap:wrap;gap:10px}
+.tag{
+  font-size:.84rem;font-weight:600;padding:9px 16px;border-radius:10px;
+  background:var(--panel);border:1px solid var(--line);color:#d9d9de;
+  transition:border-color .25s,box-shadow .25s,transform .25s var(--ease);
+}
+.tag:hover{border-color:color-mix(in srgb,var(--p1) 55%,transparent);box-shadow:0 0 12px color-mix(in srgb,var(--p1) 22%,transparent);transform:translateY(-2px)}
+.tag.hi{border-color:color-mix(in srgb,var(--p1) 50%,transparent);color:var(--p1);background:color-mix(in srgb,var(--p1) 6%,var(--panel))}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:20px}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden;
+  transition:transform .35s var(--ease),border-color .3s,box-shadow .35s;
+}
+.card:hover{
+  transform:translateY(-6px);
+  border-color:color-mix(in srgb,var(--p1) 50%,transparent);
+  box-shadow:0 18px 40px rgba(0,0,0,.55),0 0 24px color-mix(in srgb,var(--p1) 14%,transparent);
+}
+.thumb{
+  aspect-ratio:16/10;display:flex;align-items:center;justify-content:center;
+  font-family:'Sora';font-weight:700;font-size:1rem;color:rgba(255,255,255,.85);
+  background:
+    linear-gradient(140deg,color-mix(in srgb,var(--p1) 22%,#0d0d10) 0%,color-mix(in srgb,var(--p2) 20%,#0a0a0d) 100%);
+  position:relative;overflow:hidden;
+}
+.thumb::before{ /* sheen sweep on hover */
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(105deg,transparent 40%,rgba(255,255,255,.14) 50%,transparent 60%);
+  transform:translateX(-120%);transition:transform .7s var(--ease);
+}
+.card:hover .thumb::before{transform:translateX(120%)}
+.thumb.video::after,.thumb.has-video::after{content:none!important;display:none!important}
+.card:hover .thumb.video::after{display:none!important}
+.thumb .soon{
+  position:absolute;top:12px;right:12px;font-family:'Inter';font-weight:700;font-size:.62rem;
+  letter-spacing:.14em;text-transform:uppercase;color:#0b0b0d;
+  background:color-mix(in srgb,var(--p2) 85%,#fff);padding:5px 10px;border-radius:999px;
+}
+.card .meta{padding:16px 18px}
+.card .meta h3{font-family:'Sora';font-size:.98rem;font-weight:700;margin-bottom:5px}
+.card .meta p{font-size:.85rem;color:var(--muted);line-height:1.55}
+
+/* work category filter */
+.filterbar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.filterbar button{
+  cursor:pointer;font-family:'Inter',sans-serif;font-weight:600;font-size:.82rem;
+  letter-spacing:.04em;padding:10px 18px;border-radius:999px;
+  background:var(--panel);border:1px solid var(--line);color:#c9c9cf;
+  transition:border-color .25s,color .25s,box-shadow .25s,transform .25s var(--ease),background .25s;
+}
+.filterbar button:hover{
+  border-color:color-mix(in srgb,var(--p1) 55%,transparent);color:#fff;
+  transform:translateY(-2px);
+}
+.filterbar button.on{
+  color:#1c1608;font-weight:700;
+  background:linear-gradient(120deg,#fdfcf8 10%,var(--p1) 90%);
+  border-color:transparent;
+  box-shadow:0 0 18px color-mix(in srgb,var(--p1) 35%,transparent);
+}
+.card.hidden{display:none}
+.thumb.has-img{padding:0;cursor:zoom-in}
+.thumb.has-img::before{z-index:2}
+.thumb.has-img img{
+  position:absolute;inset:0;width:100%;height:100%;object-fit:contain;
+  object-position:center center;background:#0a0a0d;
+  transition:transform .6s var(--ease);
+}
+.card:hover .thumb.has-img img{transform:scale(1.06)}
+.cat-pill{
+  position:absolute;top:12px;left:12px;z-index:3;
+  font-family:'Inter';font-weight:700;font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;
+  color:#1c1608;background:color-mix(in srgb,var(--p1) 88%,#fff);
+  padding:5px 10px;border-radius:999px;
+}
+
+/* lightbox */
+#lightbox{
+  position:fixed;inset:0;z-index:120;display:none;align-items:center;justify-content:center;
+  background:rgba(5,5,8,.9);backdrop-filter:blur(8px);padding:32px;cursor:zoom-out;
+}
+#lightbox.open{display:flex;animation:pageIn .3s var(--ease)}
+#lightbox img{
+  max-width:min(1200px,94vw);max-height:88vh;border-radius:14px;
+  border:1px solid var(--line2);box-shadow:0 30px 80px rgba(0,0,0,.7);
+}
+#lightbox figcaption{
+  position:absolute;bottom:26px;left:0;right:0;text-align:center;
+  font-family:'Sora';font-weight:600;font-size:.9rem;color:#d4d4d8;letter-spacing:.04em;
+}
+
+/* pricing */
+.pricing{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-bottom:26px}
+.price-card{
+  position:relative;background:var(--panel);border:1px solid var(--line);border-radius:18px;
+  padding:26px 24px;overflow:hidden;
+  transition:transform .35s var(--ease),border-color .3s,box-shadow .35s;
+}
+.price-card::before{
+  content:"";position:absolute;top:0;left:0;right:0;height:2px;
+  background:linear-gradient(90deg,var(--p1),transparent);
+}
+.price-card:hover{
+  transform:translateY(-6px);
+  border-color:color-mix(in srgb,var(--p1) 55%,transparent);
+  box-shadow:0 16px 36px rgba(0,0,0,.5),0 0 22px color-mix(in srgb,var(--p1) 14%,transparent);
+}
+.price-card.featured{border-color:color-mix(in srgb,var(--p1) 45%,transparent);background:color-mix(in srgb,var(--p1) 4%,var(--panel))}
+.price-card .tier{
+  font-size:.7rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--dim);
+  margin-bottom:14px;
+}
+.price-card .robux{
+  font-family:'Sora';font-weight:800;font-size:1.45rem;color:var(--p1);letter-spacing:-.01em;
+}
+.price-card .usd{font-family:'JetBrains Mono';font-size:.85rem;color:var(--muted);margin-top:6px}
+.price-card p{font-size:.85rem;color:var(--muted);line-height:1.55;margin-top:14px}
+.price-card .badge{
+  position:absolute;top:18px;right:18px;font-size:.62rem;font-weight:700;
+  letter-spacing:.12em;text-transform:uppercase;color:#04160b;
+  background:var(--p1);padding:5px 10px;border-radius:999px;
+}
+
+.pay-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.pay-box{
+  background:#06120a;border:1px solid #1c4a2e;border-radius:16px;overflow:hidden;
+  font-family:'JetBrains Mono',monospace;
+}
+.pay-box .bar{
+  display:flex;align-items:center;gap:8px;padding:11px 16px;
+  background:#081209;border-bottom:1px solid #1c4a2e;color:#4ade80;font-size:.74rem;font-weight:600;
+}
+.pay-box .bar i{width:10px;height:10px;border-radius:50%;display:inline-block}
+.pay-box ul{list-style:none;padding:16px 20px;display:grid;gap:9px}
+.pay-box li{font-size:.83rem;color:#b7e4c7}
+.pay-box li::before{content:"→ ";color:#22C55E;font-weight:700}
+
+.codebox{
+  background:#06120a;border:1px solid #1c4a2e;border-radius:16px;overflow:hidden;
+  font-family:'JetBrains Mono',monospace;font-size:.83rem;line-height:1.7;
+}
+.codebox .bar{
+  display:flex;align-items:center;gap:8px;padding:11px 16px;
+  background:#081209;border-bottom:1px solid #1c4a2e;color:#4ade80;font-size:.76rem;
+}
+.codebox .bar i{width:10px;height:10px;border-radius:50%;display:inline-block}
+.codebox pre{padding:20px 22px;overflow-x:auto;color:#c9e8d2}
+.codebox .k{color:#4ADE80;font-weight:700}
+.codebox .s{color:#a3e635}
+.codebox .c{color:#5f8a6e;font-style:italic}
+.codebox .f{color:#7dd3fc}
+
+.comm-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(225px,1fr));gap:12px}
+.comm-grid a{
+  display:flex;flex-direction:column;gap:4px;text-decoration:none;
+  padding:14px 18px;border-radius:12px;
+  background:var(--panel);border:1px solid var(--line);
+  transition:border-color .25s,box-shadow .25s,transform .25s var(--ease);
+}
+.comm-grid a:hover{
+  border-color:color-mix(in srgb,var(--p1) 55%,transparent);
+  box-shadow:0 0 14px color-mix(in srgb,var(--p1) 22%,transparent);
+  transform:translateY(-3px);
+}
+.comm-grid b{font-family:'Sora';font-size:.9rem;font-weight:700;color:#eee}
+.comm-grid span{font-size:.74rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
+.comm-item{
+  display:flex;flex-direction:column;gap:6px;
+  padding:16px 18px;border-radius:12px;
+  background:var(--panel);border:1px solid var(--line);
+  transition:border-color .25s,box-shadow .25s,transform .25s var(--ease);
+}
+.comm-item:hover{
+  border-color:color-mix(in srgb,var(--p2) 60%,transparent);
+  box-shadow:0 0 16px color-mix(in srgb,var(--p2) 25%,transparent);
+  transform:translateY(-3px);
+}
+.comm-item span{
+  font-family:'Sora';font-size:1.05rem;font-weight:800;letter-spacing:.02em;text-transform:none;
+  color:color-mix(in srgb,var(--p2) 55%,#fff);
+}
+
+.thumb.has-video{padding:0;aspect-ratio:16/9}
+.thumb.has-video::before{display:none}
+.thumb video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center center;background:#000}
+
+.syslist{list-style:none;display:grid;gap:12px}
+.syslist li{
+  background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--p1);
+  border-radius:12px;padding:16px 20px;color:#d2d2d7;font-size:.92rem;line-height:1.6;
+  transition:border-color .25s,transform .25s var(--ease);
+}
+.syslist li:hover{border-left-color:var(--p2);transform:translateX(4px)}
+.syslist li strong{color:var(--p1)}
+
+.contact-row{display:flex;flex-wrap:wrap;gap:12px}
+.contact-row button{
+  display:inline-flex;align-items:center;gap:10px;cursor:pointer;
+  padding:14px 24px;border-radius:12px;font-weight:700;font-size:.95rem;
+  font-family:'Inter',sans-serif;
+  transition:box-shadow .25s,transform .25s var(--ease);
+}
+.contact-row button:hover{
+  box-shadow:0 0 20px color-mix(in srgb,var(--p1) 40%,transparent);
+  transform:translateY(-3px);
+}
+.contact-row button.primary{
+  background:linear-gradient(120deg,color-mix(in srgb,var(--p1) 85%,#000),color-mix(in srgb,var(--p2) 85%,#000));
+  color:#0b0b0d;border:none;
+}
+#vex .contact-row button.primary{color:#fff}
+#eli .contact-row button.primary{color:#04160b}
+.contact-row .cp{
+  font-size:.7rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;
+  opacity:.65;
+}
+
+.pp footer{padding:44px 24px 32px;text-align:center;color:#4b4b55;font-size:.78rem;letter-spacing:.1em}
+.pp footer a{color:#71717a;text-decoration:none}
+.pp footer a:hover{color:#e4e4e7}
+
+/* themes */
+#ansel{--p1:var(--ansel-1);--p2:var(--ansel-2)}
+#ansel .hero h1{background:linear-gradient(115deg,#fff 15%,#E8B84B 85%);-webkit-background-clip:text;background-clip:text}
+#vex{--p1:var(--vex-1);--p2:var(--vex-2)}
+#vex .hero h1{background:linear-gradient(115deg,#c084fc 10%,#A855F7 45%,#4ADE80 95%);-webkit-background-clip:text;background-clip:text}
+#eli{--p1:var(--eli-1);--p2:var(--eli-2)}
+#memories{--p1:var(--mem-1);--p2:var(--mem-2)}
+#memories .hero h1{background:linear-gradient(115deg,#ffffff 8%,#D8F5E6 45%,#A9DC76 95%);-webkit-background-clip:text;background-clip:text}
+#eli .hero h1{background:linear-gradient(115deg,#b7f5cf 10%,#22C55E 55%,#0f5132 100%);-webkit-background-clip:text;background-clip:text}
+
+/* scroll reveal + stagger */
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.reveal.visible{opacity:1;transform:none}
+.reveal .card,.reveal .price-card,.reveal .syslist li,.reveal .tag{
+  opacity:0;transform:translateY(18px);
+  transition:opacity .6s var(--ease),transform .6s var(--ease),border-color .25s,box-shadow .35s;
+}
+.reveal.visible .card,.reveal.visible .price-card,.reveal.visible .syslist li,.reveal.visible .tag{
+  opacity:1;transform:none;
+}
+.reveal.visible > * > :nth-child(1){transition-delay:.05s}
+.reveal.visible > * > :nth-child(2){transition-delay:.12s}
+.reveal.visible > * > :nth-child(3){transition-delay:.19s}
+.reveal.visible > * > :nth-child(4){transition-delay:.26s}
+.reveal.visible > * > :nth-child(5){transition-delay:.33s}
+.reveal.visible > * > :nth-child(6){transition-delay:.4s}
+.reveal.visible > * > :nth-child(7){transition-delay:.47s}
+.reveal.visible > * > :nth-child(8){transition-delay:.54s}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .reveal,.reveal *{opacity:1!important;transform:none!important}
+  .ring,.divider{stroke-dashoffset:0}
+  .wlabel{opacity:1}
+}
+@media (max-width:560px){
+  .wedge .wname{font-size:33px}
+  .wedge .wrole{font-size:13.5px}
+  .hub-footer{position:static;margin-top:28px}
+  .stat{min-width:120px;padding:14px 18px}
+  .stat b{font-size:1.35rem}
+  .back-btn{padding:10px 14px}
+}
+
+/* ===== MOBILE / MEDIA CROP FIXES (injected) ===== */
+html{
+  -webkit-text-size-adjust:100%;
+  text-size-adjust:100%;
+}
+body{
+  overflow-x:hidden;
+  max-width:100vw;
+  padding-left:env(safe-area-inset-left);
+  padding-right:env(safe-area-inset-right);
+}
+
+/* Reliable thumbnail crop box (images + videos) */
+.thumb{
+  position:relative;
+  width:100%;
+  aspect-ratio:16/10;
+  overflow:hidden;
+  background:#0a0a0d;
+}
+/* Fallback when aspect-ratio unsupported */
+@supports not (aspect-ratio: 16 / 10){
+  .thumb{height:0;padding-bottom:62.5%}
+  .thumb > *{/* children absolute below */}
+}
+.thumb.has-img,
+.thumb.has-video{
+  padding:0 !important;
+}
+
+/* Images: FULL image visible inside frame (no crop) */
+.thumb.has-img{
+  background:#0a0a0d !important;
+  aspect-ratio:16/10;
+}
+.thumb.has-img img{
+  position:absolute !important;
+  inset:0 !important;
+  top:0 !important;left:0 !important;right:0 !important;bottom:0 !important;
+  width:100% !important;
+  height:100% !important;
+  max-width:100% !important;
+  max-height:100% !important;
+  object-fit:contain !important;
+  object-position:center center !important;
+  -o-object-fit:contain !important;
+  -webkit-object-fit:contain !important;
+  display:block !important;
+  opacity:1 !important;
+  visibility:visible !important;
+  background:transparent;
+}
+
+/* Videos: fill frame 100% — sources are 16:9, box is 16:9 = no crop zoom */
+.thumb.has-video{
+  aspect-ratio:16/9 !important;
+  width:100%;
+  overflow:hidden;
+  background:#000 !important;
+  isolation:isolate;
+  /* contain:paint removed — blank video bug on iOS Safari */
+}
+.thumb.has-video video{
+  position:absolute !important;
+  inset:0 !important;
+  top:0 !important;
+  left:0 !important;
+  right:0 !important;
+  bottom:0 !important;
+  width:100% !important;
+  height:100% !important;
+  min-width:0 !important;
+  min-height:0 !important;
+  max-width:none !important;
+  max-height:none !important;
+  transform:none !important;
+  /* contain + matching 16:9 box = exact 100% fill, full picture visible */
+  object-fit:contain !important;
+  object-position:center center !important;
+  -webkit-object-fit:contain !important;
+  background:#000 !important;
+  z-index:1;
+}
+
+/* FRONT PAGE ONLY: fill the frame fully (cover) so it never looks tiny/letterboxed,
+   while the box stays true 16:9 so crop is minimal / not “zoomed in”. */
+#hub .thumb-front,
+.thumb.has-video.thumb-front{
+  aspect-ratio:16/9 !important;
+  width:100%;
+}
+#hub .thumb-front video,
+.thumb.has-video.thumb-front video{
+  object-fit:cover !important;
+  -webkit-object-fit:cover !important;
+  object-position:center center !important;
+  /* still true 100% of the frame box */
+  width:100% !important;
+  height:100% !important;
+  transform:none !important;
+  min-width:0 !important;
+  min-height:0 !important;
+}
+/* Make the hub showcase card use full content width so it reads large, not “zoomed out” */
+#hub .grid > .card:has(.thumb-front){
+  grid-column:1 / -1;
+  width:100%;
+  max-width:920px;
+  margin-inline:auto;
+}
+/* Fallback if :has() unsupported — first card in hub grid */
+@supports not (selector(:has(*))){
+  #hub .grid > .card:first-child{
+    grid-column:1 / -1;
+    width:100%;
+    max-width:920px;
+    margin-inline:auto;
+  }
+}
+
+
+/* Don't let native video overflow the card on mobile */
+.thumb.has-video{
+  isolation:isolate;
+  /* contain:paint removed — blank video bug on iOS Safari */
+}
+
+/* Lightbox crop / fit on phones */
+#lightbox{
+  padding:max(12px, env(safe-area-inset-top)) 12px max(12px, env(safe-area-inset-bottom));
+  align-items:center;
+  justify-content:center;
+}
+#lightbox img{
+  width:auto;
+  height:auto;
+  max-width:min(1200px, 96vw);
+  max-height:min(88vh, 100dvh - 80px);
+  object-fit:contain;
+  object-position:center;
+}
+
+/* Custom cursor kills touch UX — disable on coarse pointers */
+@media (hover:none), (pointer:coarse){
+  html,body,a,button,.wedge,[role="link"],.card,.tag,.comm-item,.filterbar button,.vae-logo,.thumb.has-img,#lightbox{
+    cursor:auto !important;
+  }
+}
+
+/* Hover lift only when real hover exists (avoids sticky hover on mobile) */
+@media (hover:none){
+  .card:hover,
+  .price-card:hover,
+  .contact-card:hover{
+    transform:none;
+  }
+  .card:hover .thumb.has-img img{
+    transform:none;
+  }
+}
+
+/* Logo / back safe areas */
+.vae-logo{
+  top:max(12px, env(safe-area-inset-top));
+  left:max(12px, env(safe-area-inset-left));
+}
+.back-btn{
+  top:max(12px, env(safe-area-inset-top));
+  left:max(12px, env(safe-area-inset-left));
+}
+
+/* Grids: never force wider-than-viewport columns */
+.grid{
+  grid-template-columns:repeat(auto-fill, minmax(min(100%, 270px), 1fr));
+}
+.price-cats{
+  grid-template-columns:repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+}
+.pricing{
+  grid-template-columns:repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+}
+.pay-grid,
+.contact-grid{
+  grid-template-columns:repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+}
+.comm-grid{
+  grid-template-columns:repeat(auto-fill, minmax(min(100%, 200px), 1fr));
+}
+
+/* Reduce heavy fixed decorations on small screens (major mobile jank/crash source) */
+@media (max-width:720px){
+  .deco{display:none !important}
+  .drift{opacity:.35}
+  .circle-wrap{width:min(92vw, 420px)}
+  .hub-landing{padding:16px 12px 28px; min-height:100dvh}
+  .hub-title{font-size:clamp(1.35rem, 6vw, 1.8rem)}
+  .vae-logo .wordmark span{display:none}
+  .vae-logo{gap:8px}
+  .vae-logo .mark{width:40px;height:40px}
+  section.block{padding:40px 16px}
+  .hero{padding:96px 16px 48px}
+  .filterbar{gap:8px}
+  .filterbar button{padding:10px 14px; font-size:.78rem}
+  .card .meta{padding:14px 14px}
+  .thumb{aspect-ratio:16/10}
+  /* Hub wedge labels readable on small screens */
+  .wedge .wname{font-size:22px}
+  .wedge .wrole{font-size:10px; letter-spacing:.12em}
+  .scroll-hint{bottom:28px; font-size:.65rem}
+  footer{padding:28px 16px}
+  /* Stats row wrap */
+  .stats{flex-wrap:wrap; justify-content:center}
+  .stat{min-width:42%; flex:1 1 42%}
+}
+
+@media (max-width:560px){
+  .wedge .wname{font-size:18px}
+  .wedge .wrole{font-size:9px}
+  .grid{grid-template-columns:1fr; gap:14px}
+  .comm-grid{grid-template-columns:1fr 1fr; gap:10px}
+  .contact-grid{grid-template-columns:1fr}
+  .pricing,.price-cats,.pay-grid{grid-template-columns:1fr}
+  .back-btn{padding:10px 12px; font-size:.85rem}
+  .tier .p{min-width:0}
+  /* keep video frames true 16:9 on phones — no extra crop/zoom */
+  .thumb.has-video{aspect-ratio:16/9 !important}
+  #hub .thumb-front{aspect-ratio:16/9 !important}
+}
+
+/* Prefer reduced motion / data: quieter page */
+@media (prefers-reduced-motion:reduce){
+  /* NEVER offset videos — old -50% polyfill hid clips off-screen on iOS */
+  .thumb.has-video video{transform:none !important}
+}
+@media (prefers-reduced-data:reduce){
+  .deco,.drift{display:none !important}
+}
+
+/* Vid-note sits above video */
+.vid-note{z-index:4}
+
+/* Video scaling — mobile polish */
+@media (max-width:720px){
+  /* Other pages: full picture visible (no over-zoom), still 100% of frame box */
+  .thumb.has-video:not(.thumb-front) video{
+    object-fit:contain !important;
+    -webkit-object-fit:contain !important;
+  }
+  /* Front page: always fill the frame edge-to-edge (not letterboxed/tiny) */
+  #hub .thumb-front video,
+  .thumb-front video{
+    object-fit:cover !important;
+    -webkit-object-fit:cover !important;
+    object-position:center center !important;
+  }
+  #hub .grid > .card:has(.thumb-front),
+  #hub .grid > .card:first-child{
+    max-width:100%;
+  }
+}
+
+
+/* ===== PROOF-OF-WORK VISIBILITY FIX ===== */
+/* SPA pages start as display:none; IntersectionObserver can leave .reveal cards at opacity:0 */
+.page.active .reveal,
+.page.active .reveal.visible{
+  opacity:1 !important;
+  transform:none !important;
+}
+.page.active .reveal .card,
+.page.active .reveal .price-card,
+.page.active .reveal .syslist li,
+.page.active .reveal .tag,
+.page.active .reveal.visible .card,
+.page.active .reveal.visible .price-card,
+.page.active .reveal.visible .syslist li,
+.page.active .reveal.visible .tag{
+  opacity:1 !important;
+  transform:none !important;
+  transition-delay:0s !important;
+}
+/* Image thumbs always show media fully */
+.page.active .thumb.has-img img{
+  opacity:1 !important;
+  visibility:visible !important;
+  display:block !important;
+  object-fit:contain !important;
+  -webkit-object-fit:contain !important;
+  width:100% !important;
+  height:100% !important;
+}
+/* Ansel gallery specifically — full-bleed cards, full images */
+#ansel #anselGrid .thumb.has-img,
+#ansel .grid .thumb.has-img{
+  aspect-ratio:16/10;
+  min-height:180px;
+  background:#0c0c10 !important;
+}
+#ansel #anselGrid .thumb.has-img img,
+#ansel .grid .thumb.has-img img{
+  object-fit:contain !important;
+  object-position:center center !important;
+  width:100% !important;
+  height:100% !important;
+}
+/* Memories map gallery same treatment */
+#memories .grid .thumb.has-img img{
+  object-fit:contain !important;
+  object-position:center center !important;
+}
+/* Lightbox still shows full image */
+#lightbox img{
+  object-fit:contain !important;
+  max-width:min(1200px,96vw);
+  max-height:min(88vh, 100dvh - 80px);
+}
+/* ===== end POW visibility fix ===== */
+
+
+/* ===== CLICK-LOOP VIDEOS (no play-button chrome) ===== */
+.thumb.has-video{
+  cursor:pointer;
+  -webkit-tap-highlight-color:transparent;
+  touch-action:manipulation;
+}
+.thumb.has-video video.pf-video,
+.thumb.has-video video{
+  cursor:pointer;
+  pointer-events:auto;
+}
+/* Safari / Chrome / iOS — hide native controls & big center play */
+.thumb.has-video video::-webkit-media-controls,
+.thumb.has-video video::-webkit-media-controls-enclosure,
+.thumb.has-video video::-webkit-media-controls-panel,
+.thumb.has-video video::-webkit-media-controls-start-playback-button,
+.thumb.has-video video::-webkit-media-controls-play-button,
+.thumb.has-video video::-webkit-media-controls-timeline,
+.thumb.has-video video::-webkit-media-controls-current-time-display,
+.thumb.has-video video::-webkit-media-controls-time-remaining-display,
+.thumb.has-video video::-webkit-media-controls-mute-button,
+.thumb.has-video video::-webkit-media-controls-volume-slider,
+.thumb.has-video video::-webkit-media-controls-fullscreen-button,
+.thumb.has-video video::-webkit-media-controls-overlay-play-button,
+.thumb.has-video video::-webkit-media-controls-overlay-enclosure{
+  display:none !important;
+  -webkit-appearance:none !important;
+  opacity:0 !important;
+  pointer-events:none !important;
+}
+video::-webkit-media-controls-start-playback-button{
+  display:none !important;
+  -webkit-appearance:none !important;
+}
+/* No decorative ▶ badges */
+.thumb.has-video::after,
+.thumb.video::after,
+.thumb.has-video::before{
+  content:none !important;
+  display:none !important;
+}
+/* subtle playing outline (not a play icon) */
+.thumb.has-video.is-playing{
+  box-shadow:inset 0 0 0 1px color-mix(in srgb, var(--p1, #c4b5fd) 40%, transparent);
+}
+/* ===== end click-loop videos ===== */
+
+
+/* ===== VEX/MOBILE VIDEO STABILITY ===== */
+.thumb.has-video video,
+.thumb.has-video video.pf-video{
+  position:absolute !important;
+  top:0 !important;
+  left:0 !important;
+  right:0 !important;
+  bottom:0 !important;
+  inset:0 !important;
+  width:100% !important;
+  height:100% !important;
+  min-width:0 !important;
+  min-height:0 !important;
+  max-width:none !important;
+  max-height:none !important;
+  transform:none !important;
+  -webkit-transform:none !important;
+  object-position:center center !important;
+  background:#000 !important;
+  z-index:1;
+}
+/* Vex + Eli reels: contain so full motion visible; front hub still cover */
+#vex .thumb.has-video video,
+#eli .thumb.has-video video{
+  object-fit:contain !important;
+  -webkit-object-fit:contain !important;
+}
+#hub .thumb-front video{
+  object-fit:cover !important;
+  -webkit-object-fit:cover !important;
+}
+/* Ensure video pages never paint invisible */
+#vex.page.active,
+#eli.page.active,
+#hub.page.active,
+#ansel.page.active,
+#memories.page.active{
+  display:block !important;
+  visibility:visible !important;
+  opacity:1 !important;
+}
+#vex.page.active .reveal,
+#vex.page.active .reveal .card,
+#eli.page.active .reveal,
+#eli.page.active .reveal .card{
+  opacity:1 !important;
+  transform:none !important;
+  visibility:visible !important;
+}
+/* Mobile: don't preload-decode every offscreen clip at once via huge boxes */
+@media (max-width:720px){
+  #vex .thumb.has-video,
+  #eli .thumb.has-video{
+    aspect-ratio:16/9 !important;
+    background:#000 !important;
+  }
+  .deco-vex,
+  .deco-eli{display:none !important}
+}
+/* ===== end VEX/MOBILE VIDEO STABILITY ===== */
+
+/* ===== end mobile fixes ===== */
+
+
+/* ===== EXPANDED PORTFOLIO VIDEO VIEWER ===== */
+#videoLightbox{
+  position:fixed; inset:0; z-index:100000;
+  display:none; align-items:center; justify-content:center;
+  padding:clamp(14px,3vw,38px);
+  background:rgba(2,3,8,.92);
+  backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px);
+}
+#videoLightbox.open{display:flex}
+#videoLightbox .video-lightbox-shell{
+  position:relative; width:min(1180px,96vw);
+  max-height:94dvh; display:flex; flex-direction:column; gap:10px;
+}
+#videoLightbox video{
+  position:relative !important; inset:auto !important;
+  display:block; width:100% !important; height:auto !important;
+  max-width:100% !important; max-height:82dvh !important;
+  object-fit:contain !important; background:#000;
+  border:1px solid rgba(255,255,255,.16);
+  border-radius:14px; box-shadow:0 24px 90px rgba(0,0,0,.6);
+}
+#videoLightbox .video-lightbox-bar{
+  min-height:34px; display:flex; align-items:center; justify-content:space-between;
+  gap:14px; color:#fff; font-size:14px;
+}
+#videoLightbox .video-lightbox-title{
+  overflow:hidden; text-overflow:ellipsis; white-space:nowrap; opacity:.9;
+}
+#videoLightbox .video-lightbox-close{
+  flex:0 0 auto; width:38px; height:38px; border-radius:999px;
+  border:1px solid rgba(255,255,255,.22); background:rgba(15,15,22,.82);
+  color:#fff; font:600 22px/1 system-ui,sans-serif; cursor:pointer;
+}
+#videoLightbox .video-lightbox-close:hover{background:rgba(255,255,255,.14)}
+body.video-lightbox-open{overflow:hidden !important}
+@media (max-width:720px){
+  #videoLightbox{padding:10px}
+  #videoLightbox .video-lightbox-shell{width:100%; max-height:96dvh}
+  #videoLightbox video{max-height:78dvh !important; border-radius:10px}
+}
+/* ===== end expanded portfolio video viewer ===== */
+</style>
+</head>
+<body>
+
+<!-- ================= HUB ================= -->
+<main id="hub" class="page" aria-label="Team hub">
+  <div class="hub-landing">
+  <a class="vae-logo" href="#/" aria-label="VAE Development Team — home">
+    <span class="mark" aria-hidden="true">
+      <svg viewBox="0 0 46 46">
+        <defs>
+          <linearGradient id="gLogo" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#fdfcf8"/>
+            <stop offset="55%" stop-color="#e8d5a0"/>
+            <stop offset="100%" stop-color="#c9a44e"/>
+          </linearGradient>
+        </defs>
+        <g class="diamond">
+          <rect x="8" y="8" width="30" height="30" rx="3" fill="none" stroke="url(#gLogo)" stroke-width="1.6" transform="rotate(45 23 23)"/>
+          <rect x="13" y="13" width="20" height="20" rx="2" fill="none" stroke="url(#gLogo)" stroke-width=".8" opacity=".55" transform="rotate(45 23 23)"/>
+        </g>
+        <text x="23" y="28.5" text-anchor="middle" font-family="Sora,sans-serif" font-weight="800" font-size="13.5" fill="url(#gLogo)">V</text>
+      </svg>
+    </span>
+    <span class="wordmark"><b>VAE</b><span>Development Team</span></span>
+  </a>
+
+  <div class="stars" aria-hidden="true"></div>
+  <div class="drift" aria-hidden="true">
+    <i style="--sz:520px;--c:rgba(232,213,160,.10);--tx:160px;--ty:-110px;--dd:30s;top:8%;left:-8%"></i>
+    <i style="--sz:460px;--c:rgba(168,85,247,.08);--tx:-140px;--ty:90px;--dd:24s;--ddl:-8s;top:52%;right:-10%"></i>
+    <i style="--sz:380px;--c:rgba(255,255,255,.06);--tx:100px;--ty:120px;--dd:34s;--ddl:-16s;bottom:-6%;left:28%"></i>
+  </div>
+  <div class="halo" aria-hidden="true"></div>
+  <span class="comet" style="--cx:260px;--cy:140px;--cd:11s;--cdl:2s;top:18%;left:12%" aria-hidden="true"></span>
+  <span class="comet" style="--cx:-220px;--cy:160px;--cd:13s;--cdl:7s;top:26%;right:10%" aria-hidden="true"></span>
+  <span class="comet" style="--cx:180px;--cy:-130px;--cd:15s;--cdl:12s;bottom:20%;left:22%" aria-hidden="true"></span>
+
+  <div class="hub-head">
+    <div class="hub-title"><span>Roblox Dev Collective</span></div>
+    <div class="hub-sub">Model · Animate · Script · Build</div>
+  </div>
+
+  <div class="circle-wrap" id="circleWrap">
+    <svg viewBox="-266 -266 532 532" role="navigation" aria-label="Team members">
+      <defs>
+        <linearGradient id="gAnsel" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#F5F5F4" stop-opacity=".95"/>
+          <stop offset="100%" stop-color="#E8B84B" stop-opacity=".95"/>
+        </linearGradient>
+        <linearGradient id="gVex" x1="1" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#A855F7" stop-opacity=".95"/>
+          <stop offset="100%" stop-color="#4ADE80" stop-opacity=".85"/>
+        </linearGradient>
+        <linearGradient id="gEli" x1="1" y1="1" x2="0" y2="0">
+          <stop offset="0%" stop-color="#22C55E" stop-opacity=".95"/>
+          <stop offset="100%" stop-color="#04120a" stop-opacity=".97"/>
+        </linearGradient>
+        <linearGradient id="gMem" x1="0" y1="1" x2="1" y2="0">
+          <stop offset="0%" stop-color="#D8F5E6" stop-opacity=".95"/>
+          <stop offset="100%" stop-color="#A9DC76" stop-opacity=".85"/>
+        </linearGradient>
+        <linearGradient id="gRoyal" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#ffffff"/>
+          <stop offset="45%" stop-color="#f0e6c8"/>
+          <stop offset="100%" stop-color="#c9a44e"/>
+        </linearGradient>
+        <radialGradient id="gCore" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#fdfcf8" stop-opacity=".9"/>
+          <stop offset="60%" stop-color="#e8d5a0" stop-opacity=".25"/>
+          <stop offset="100%" stop-color="#e8d5a0" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+
+      <g class="orbit-slow" pointer-events="none">
+        <circle cx="0" cy="0" r="226" fill="none" stroke="url(#gRoyal)" stroke-width="1" opacity=".55"
+                stroke-dasharray="2 10" stroke-linecap="round"/>
+        <g class="gem">
+          <rect x="-4" y="-230" width="8" height="8" rx="1.5" fill="url(#gRoyal)" transform="rotate(45 0 -226)"/>
+          <rect x="-4" y="222" width="8" height="8" rx="1.5" fill="url(#gRoyal)" transform="rotate(45 0 226)"/>
+        </g>
+      </g>
+      <g class="orbit-fast" pointer-events="none">
+        <circle cx="0" cy="0" r="214" fill="none" stroke="#f4f0e1" stroke-width=".8" opacity=".4"
+                stroke-dasharray="60 26 8 26" stroke-linecap="round"/>
+        <circle cx="214" cy="0" r="3.2" fill="#fdfcf8" class="gem"/>
+        <circle cx="-214" cy="0" r="2.2" fill="#e8d5a0" class="gem"/>
+      </g>
+
+      <g class="orbit-laurel" fill="#d9c184" opacity=".5" pointer-events="none"><path d="M0,0 q3,-7 9,-8 q-2,7 -9,8 Z" transform="translate(238.0,0.0) rotate(90)" /><path d="M0,0 q-3,-7 -9,-8 q2,7 9,8 Z" transform="translate(236.7,24.88) rotate(96)" /><path d="M0,0 q3,-7 9,-8 q-2,7 -9,8 Z" transform="translate(232.8,49.48) rotate(102)" /><path d="M0,0 q-3,-7 -9,-8 q2,7 9,8 Z" transform="translate(226.35,73.55) rotate(108)" /><path d="M0,0 q3,-7 9,-8 q-2,7 -9,8 Z" transform="translate(217.42,96.8) rotate(114)" /><path d="M0,0 q-3,-7 -9,-8 q2,7 9,8 Z" transform="translate(206.11,119.0) rotate(120)" /><path d="M0,0 q3,-7 9,-8 q-2,7 -9,8 Z" transform="translate(192.55,139.89) rotate(126)" /><path d="M0,0 q-3,-7 -9,-8 q2,7 9,8 Z" transform="translate(176.87,159.25) rotate(132)" /><path d="M0,0 q3,-7 9,-8 q-2,7 -9,8 Z" transform="translate(159.25,176.87) rotate(138)" /><path d="M0,0 q-3,-7 -9,-8 q2,7 9,8 Z" transform="translate(139.89,192.55) rotate(144)" /><path d="M0,0 q3,-7 9,-8 q-2,7 -9,8 Z" transform="translate(119.0,206.11) rotate(150)" /><path d="M0,0 q-3,-7 -9,-8 q2,7 9,8 Z" transform="translate(96.8,217.42) rotate(156)" /><path d="M0,0 q3,-7 9,-8 q-2,7 -9,8 Z" transform="translate(73.55,226.35) rotate(162)" /><path d="M0,0 q-3,-7 -9,-8 q2,7 9,8 Z" transform="translate(49.48,232.8) rotate(168)" /><path d="M0,0 q3,-7 9,-8 q-2,7 -9,8 Z" transform="translate(24.88,236.7) rotate(174)" /><path d="M0,0 q-3,-7 -9,-8 q2,7 9,8 Z" transform="translate(0.0,238.0) rotate(180)" /><path d="M0,0 q3,-7 9,-8 q-2,7 -9,8 Z" transform="translate(-24.88,236.7) rotate(186)" /><path d="M0,0 q-3,-7 -9,-8 q2,7 9,8 Z" transform="translate(-49.48,232.8) rotate(192)" /><path d="M0,0 q3,-7 9,-8 q-2,7 -9,8 Z" transform="translate(-73.55,226.35) rotate(198)" /><path d="M0,0 q-3,-7 -9,-8 q2,7 9,8 Z" transform="translate(-96.8,217.42) rotate(204)" /><path d="M0,0 q3,-7 9,-8 q-2,7 -9,8 Z" transform="translate(-119.0,206.11) rotate(210)" /><path d="M0,0 q-3,-7 -9,-8 q2,7 9,8 Z" transform="translate(-139.89,192.55) rotate(216)" /><path d="M0,0 q3,-7 9,-8 q-2,7 -9,8 Z" transform="translate(-159.25,176.87) rotate(222)" /><path d="M0,0 q-3,-7 -9,-8 q2,7 9,8 Z" transform="translate(-176.87,159.25) rotate(228)" /><path d="M0,0 q3,-7 9,-8 q-2,7 -9,8 Z" transform="translate(-192.55,139.89) rotate(234)" /><path d="M0,0 q-3,-7 -9,-8 q2,7 9,8 Z" transform="translate(-206.11,119.0) rotate(240)" /><path d="M0,0 q3,-7 9,-8 q-2,7 -9,8 Z" transform="translate(-217.42,96.8) rotate(246)" /><path d="M0,0 q-3,-7 -9,-8 q2,7 9,8 Z" transform="translate(-226.35,73.55) rotate(252)" /><path d="M0,0 q3,-7 9,-8 q-2,7 -9,8 Z" transform="translate(-232.8,49.48) rotate(258)" /><path d="M0,0 q-3,-7 -9,-8 q2,7 9,8 Z" transform="translate(-236.7,24.88) rotate(264)" /><path d="M0,0 q3,-7 9,-8 q-2,7 -9,8 Z" transform="translate(-238.0,0.0) rotate(270)" /><path d="M0,0 q-3,-7 -9,-8 q2,7 9,8 Z" transform="translate(-236.7,-24.88) rotate(276)" /><path d="M0,0 q3,-7 9,-8 q-2,7 -9,8 Z" transform="translate(-232.8,-49.48) rotate(282)" /><path d="M0,0 q-3,-7 -9,-8 q2,7 9,8 Z" transform="translate(-226.35,-73.55) rotate(288)" /><path d="M0,0 q3,-7 9,-8 q-2,7 -9,8 Z" transform="translate(-217.42,-96.8) rotate(294)" /><path d="M0,0 q-3,-7 -9,-8 q2,7 9,8 Z" transform="translate(-206.11,-119.0) rotate(300)" /><path d="M0,0 q3,-7 9,-8 q-2,7 -9,8 Z" transform="translate(-192.55,-139.89) rotate(306)" /><path d="M0,0 q-3,-7 -9,-8 q2,7 9,8 Z" transform="translate(-176.87,-159.25) rotate(312)" /><path d="M0,0 q3,-7 9,-8 q-2,7 -9,8 Z" transform="translate(-159.25,-176.87) rotate(318)" /><path d="M0,0 q-3,-7 -9,-8 q2,7 9,8 Z" transform="translate(-139.89,-192.55) rotate(324)" /><path d="M0,0 q3,-7 9,-8 q-2,7 -9,8 Z" transform="translate(-119.0,-206.11) rotate(330)" /><path d="M0,0 q-3,-7 -9,-8 q2,7 9,8 Z" transform="translate(-96.8,-217.42) rotate(336)" /><path d="M0,0 q3,-7 9,-8 q-2,7 -9,8 Z" transform="translate(-73.55,-226.35) rotate(342)" /><path d="M0,0 q-3,-7 -9,-8 q2,7 9,8 Z" transform="translate(-49.48,-232.8) rotate(348)" /><path d="M0,0 q3,-7 9,-8 q-2,7 -9,8 Z" transform="translate(-24.88,-236.7) rotate(354)" /><path d="M0,0 q-3,-7 -9,-8 q2,7 9,8 Z" transform="translate(-0.0,-238.0) rotate(360)" /><path d="M0,0 q3,-7 9,-8 q-2,7 -9,8 Z" transform="translate(24.88,-236.7) rotate(366)" /><path d="M0,0 q-3,-7 -9,-8 q2,7 9,8 Z" transform="translate(49.48,-232.8) rotate(372)" /><path d="M0,0 q3,-7 9,-8 q-2,7 -9,8 Z" transform="translate(73.55,-226.35) rotate(378)" /><path d="M0,0 q-3,-7 -9,-8 q2,7 9,8 Z" transform="translate(96.8,-217.42) rotate(384)" /><path d="M0,0 q3,-7 9,-8 q-2,7 -9,8 Z" transform="translate(119.0,-206.11) rotate(390)" /><path d="M0,0 q-3,-7 -9,-8 q2,7 9,8 Z" transform="translate(139.89,-192.55) rotate(396)" /><path d="M0,0 q3,-7 9,-8 q-2,7 -9,8 Z" transform="translate(159.25,-176.87) rotate(402)" /><path d="M0,0 q-3,-7 -9,-8 q2,7 9,8 Z" transform="translate(176.87,-159.25) rotate(408)" /><path d="M0,0 q3,-7 9,-8 q-2,7 -9,8 Z" transform="translate(192.55,-139.89) rotate(414)" /><path d="M0,0 q-3,-7 -9,-8 q2,7 9,8 Z" transform="translate(206.11,-119.0) rotate(420)" /><path d="M0,0 q3,-7 9,-8 q-2,7 -9,8 Z" transform="translate(217.42,-96.8) rotate(426)" /><path d="M0,0 q-3,-7 -9,-8 q2,7 9,8 Z" transform="translate(226.35,-73.55) rotate(432)" /><path d="M0,0 q3,-7 9,-8 q-2,7 -9,8 Z" transform="translate(232.8,-49.48) rotate(438)" /><path d="M0,0 q-3,-7 -9,-8 q2,7 9,8 Z" transform="translate(236.7,-24.88) rotate(444)" /></g>
+      <g stroke="#e8d5a0" stroke-width="1" opacity=".38" pointer-events="none"><line x1="214.5" y1="0.0" x2="223.0" y2="0.0"/><line x1="213.68" y1="18.69" x2="218.66" y2="19.13"/><line x1="211.24" y1="37.25" x2="216.17" y2="38.12"/><line x1="207.19" y1="55.52" x2="212.02" y2="56.81"/><line x1="201.56" y1="73.36" x2="206.26" y2="75.07"/><line x1="194.4" y1="90.65" x2="198.93" y2="92.76"/><line x1="185.76" y1="107.25" x2="193.12" y2="111.5"/><line x1="175.71" y1="123.03" x2="179.8" y2="125.9"/><line x1="164.32" y1="137.88" x2="168.15" y2="141.09"/><line x1="151.67" y1="151.67" x2="155.21" y2="155.21"/><line x1="137.88" y1="164.32" x2="141.09" y2="168.15"/><line x1="123.03" y1="175.71" x2="125.9" y2="179.8"/><line x1="107.25" y1="185.76" x2="111.5" y2="193.12"/><line x1="90.65" y1="194.4" x2="92.76" y2="198.93"/><line x1="73.36" y1="201.56" x2="75.07" y2="206.26"/><line x1="55.52" y1="207.19" x2="56.81" y2="212.02"/><line x1="37.25" y1="211.24" x2="38.12" y2="216.17"/><line x1="18.69" y1="213.68" x2="19.13" y2="218.66"/><line x1="0.0" y1="214.5" x2="0.0" y2="223.0"/><line x1="-18.69" y1="213.68" x2="-19.13" y2="218.66"/><line x1="-37.25" y1="211.24" x2="-38.12" y2="216.17"/><line x1="-55.52" y1="207.19" x2="-56.81" y2="212.02"/><line x1="-73.36" y1="201.56" x2="-75.07" y2="206.26"/><line x1="-90.65" y1="194.4" x2="-92.76" y2="198.93"/><line x1="-107.25" y1="185.76" x2="-111.5" y2="193.12"/><line x1="-123.03" y1="175.71" x2="-125.9" y2="179.8"/><line x1="-137.88" y1="164.32" x2="-141.09" y2="168.15"/><line x1="-151.67" y1="151.67" x2="-155.21" y2="155.21"/><line x1="-164.32" y1="137.88" x2="-168.15" y2="141.09"/><line x1="-175.71" y1="123.03" x2="-179.8" y2="125.9"/><line x1="-185.76" y1="107.25" x2="-193.12" y2="111.5"/><line x1="-194.4" y1="90.65" x2="-198.93" y2="92.76"/><line x1="-201.56" y1="73.36" x2="-206.26" y2="75.07"/><line x1="-207.19" y1="55.52" x2="-212.02" y2="56.81"/><line x1="-211.24" y1="37.25" x2="-216.17" y2="38.12"/><line x1="-213.68" y1="18.69" x2="-218.66" y2="19.13"/><line x1="-214.5" y1="0.0" x2="-223.0" y2="0.0"/><line x1="-213.68" y1="-18.69" x2="-218.66" y2="-19.13"/><line x1="-211.24" y1="-37.25" x2="-216.17" y2="-38.12"/><line x1="-207.19" y1="-55.52" x2="-212.02" y2="-56.81"/><line x1="-201.56" y1="-73.36" x2="-206.26" y2="-75.07"/><line x1="-194.4" y1="-90.65" x2="-198.93" y2="-92.76"/><line x1="-185.76" y1="-107.25" x2="-193.12" y2="-111.5"/><line x1="-175.71" y1="-123.03" x2="-179.8" y2="-125.9"/><line x1="-164.32" y1="-137.88" x2="-168.15" y2="-141.09"/><line x1="-151.67" y1="-151.67" x2="-155.21" y2="-155.21"/><line x1="-137.88" y1="-164.32" x2="-141.09" y2="-168.15"/><line x1="-123.03" y1="-175.71" x2="-125.9" y2="-179.8"/><line x1="-107.25" y1="-185.76" x2="-111.5" y2="-193.12"/><line x1="-90.65" y1="-194.4" x2="-92.76" y2="-198.93"/><line x1="-73.36" y1="-201.56" x2="-75.07" y2="-206.26"/><line x1="-55.52" y1="-207.19" x2="-56.81" y2="-212.02"/><line x1="-37.25" y1="-211.24" x2="-38.12" y2="-216.17"/><line x1="-18.69" y1="-213.68" x2="-19.13" y2="-218.66"/><line x1="-0.0" y1="-214.5" x2="-0.0" y2="-223.0"/><line x1="18.69" y1="-213.68" x2="19.13" y2="-218.66"/><line x1="37.25" y1="-211.24" x2="38.12" y2="-216.17"/><line x1="55.52" y1="-207.19" x2="56.81" y2="-212.02"/><line x1="73.36" y1="-201.56" x2="75.07" y2="-206.26"/><line x1="90.65" y1="-194.4" x2="92.76" y2="-198.93"/><line x1="107.25" y1="-185.76" x2="111.5" y2="-193.12"/><line x1="123.03" y1="-175.71" x2="125.9" y2="-179.8"/><line x1="137.88" y1="-164.32" x2="141.09" y2="-168.15"/><line x1="151.67" y1="-151.67" x2="155.21" y2="-155.21"/><line x1="164.32" y1="-137.88" x2="168.15" y2="-141.09"/><line x1="175.71" y1="-123.03" x2="179.8" y2="-125.9"/><line x1="185.76" y1="-107.25" x2="193.12" y2="-111.5"/><line x1="194.4" y1="-90.65" x2="198.93" y2="-92.76"/><line x1="201.56" y1="-73.36" x2="206.26" y2="-75.07"/><line x1="207.19" y1="-55.52" x2="212.02" y2="-56.81"/><line x1="211.24" y1="-37.25" x2="216.17" y2="-38.12"/><line x1="213.68" y1="-18.69" x2="218.66" y2="-19.13"/></g>
+      <g pointer-events="none"><path class="cpoint cp1" d="M0,-202 L7,-216 L0,-252 L-7,-216 Z" transform="rotate(0)" fill="url(#gRoyal)" stroke="#0c0c10" stroke-width="1"/><circle cx="0" cy="-216" r="2.2" transform="rotate(0)" fill="#0c0c10" opacity=".55"/><path class="cpoint cp2" d="M0,-202 L7,-216 L0,-252 L-7,-216 Z" transform="rotate(90)" fill="url(#gRoyal)" stroke="#0c0c10" stroke-width="1"/><circle cx="0" cy="-216" r="2.2" transform="rotate(90)" fill="#0c0c10" opacity=".55"/><path class="cpoint cp3" d="M0,-202 L7,-216 L0,-252 L-7,-216 Z" transform="rotate(180)" fill="url(#gRoyal)" stroke="#0c0c10" stroke-width="1"/><circle cx="0" cy="-216" r="2.2" transform="rotate(180)" fill="#0c0c10" opacity=".55"/><path class="cpoint cp4" d="M0,-202 L7,-216 L0,-252 L-7,-216 Z" transform="rotate(270)" fill="url(#gRoyal)" stroke="#0c0c10" stroke-width="1"/><circle cx="0" cy="-216" r="2.2" transform="rotate(270)" fill="#0c0c10" opacity=".55"/></g>
+
+      <!-- NW: Ansel -->
+      <g class="wedge" id="w-ansel" tabindex="0" role="link"
+         aria-label="Ansel — Modeler. Open portfolio." data-target="ansel">
+        <path class="slice" d="M0,0 L0,-200 A200,200 0 0 0 -200,0 Z"/>
+        <path class="fillslice" fill="url(#gAnsel)" d="M0,0 L0,-200 A200,200 0 0 0 -200,0 Z"/>
+        <path class="rimarc" d="M-183.3,-16.04 A184,184 0 0 1 -16.04,-183.3" fill="none" stroke="url(#gAnsel)" stroke-width="5" stroke-linecap="round"/>
+        <g class="wlabel">
+          <text class="wname" x="-92" y="-84">Ansel</text>
+          <text class="wrole" x="-92" y="-58">Modeler</text>
+        </g>
+      </g>
+
+      <!-- NE: VexMex -->
+      <g class="wedge" id="w-vex" tabindex="0" role="link"
+         aria-label="VexMex — Animator. Open portfolio." data-target="vex">
+        <path class="slice" d="M0,0 L0,-200 A200,200 0 0 1 200,0 Z"/>
+        <path class="fillslice" fill="url(#gVex)" d="M0,0 L0,-200 A200,200 0 0 1 200,0 Z"/>
+        <path class="rimarc" d="M16.04,-183.3 A184,184 0 0 1 183.3,-16.04" fill="none" stroke="url(#gVex)" stroke-width="5" stroke-linecap="round"/>
+        <g class="wlabel">
+          <text class="wname" x="92" y="-84">VexMex</text>
+          <text class="wrole" x="92" y="-58">Animator</text>
+        </g>
+      </g>
+
+      <!-- SW: Memories -->
+      <g class="wedge" id="w-memories" tabindex="0" role="link"
+         aria-label="Memories — Map Builder. Open portfolio." data-target="memories">
+        <path class="slice" d="M0,0 L-200,0 A200,200 0 0 0 0,200 Z"/>
+        <path class="fillslice" fill="url(#gMem)" d="M0,0 L-200,0 A200,200 0 0 0 0,200 Z"/>
+        <path class="rimarc" d="M-16.04,183.3 A184,184 0 0 1 -183.3,16.04" fill="none" stroke="url(#gMem)" stroke-width="5" stroke-linecap="round"/>
+        <g class="wlabel">
+          <text class="wname" x="-92" y="86">Memories</text>
+          <text class="wrole" x="-92" y="112">Map Builder</text>
+        </g>
+      </g>
+
+      <!-- SE: Eli -->
+      <g class="wedge" id="w-eli" tabindex="0" role="link"
+         aria-label="Eli — Fullstack Scripter and VFX Designer. Open portfolio." data-target="eli">
+        <path class="slice" d="M0,0 L200,0 A200,200 0 0 1 0,200 Z"/>
+        <path class="fillslice" fill="url(#gEli)" d="M0,0 L200,0 A200,200 0 0 1 0,200 Z"/>
+        <path class="rimarc" d="M183.3,16.04 A184,184 0 0 1 16.04,183.3" fill="none" stroke="url(#gEli)" stroke-width="5" stroke-linecap="round"/>
+        <g class="wlabel">
+          <text class="wname" x="92" y="86">Eli</text>
+          <text class="wrole" x="92" y="112">Scripter · VFX</text>
+        </g>
+      </g>
+
+      <!-- lace stud ring -->
+      <g fill="#cbb46f" opacity=".55" pointer-events="none" class="lace-ring"><rect x="-3.75" y="-3.75" width="7.5" height="7.5" rx="1" transform="translate(205.0,0.0) rotate(45)"/><rect x="-2.5" y="-2.5" width="5" height="5" rx="1" transform="translate(201.89,35.6) rotate(55)"/><rect x="-2.5" y="-2.5" width="5" height="5" rx="1" transform="translate(192.64,70.11) rotate(65)"/><rect x="-3.75" y="-3.75" width="7.5" height="7.5" rx="1" transform="translate(177.54,102.5) rotate(75)"/><rect x="-2.5" y="-2.5" width="5" height="5" rx="1" transform="translate(157.04,131.77) rotate(85)"/><rect x="-2.5" y="-2.5" width="5" height="5" rx="1" transform="translate(131.77,157.04) rotate(95)"/><rect x="-3.75" y="-3.75" width="7.5" height="7.5" rx="1" transform="translate(102.5,177.54) rotate(105)"/><rect x="-2.5" y="-2.5" width="5" height="5" rx="1" transform="translate(70.11,192.64) rotate(115)"/><rect x="-2.5" y="-2.5" width="5" height="5" rx="1" transform="translate(35.6,201.89) rotate(125)"/><rect x="-3.75" y="-3.75" width="7.5" height="7.5" rx="1" transform="translate(0.0,205.0) rotate(135)"/><rect x="-2.5" y="-2.5" width="5" height="5" rx="1" transform="translate(-35.6,201.89) rotate(145)"/><rect x="-2.5" y="-2.5" width="5" height="5" rx="1" transform="translate(-70.11,192.64) rotate(155)"/><rect x="-3.75" y="-3.75" width="7.5" height="7.5" rx="1" transform="translate(-102.5,177.54) rotate(165)"/><rect x="-2.5" y="-2.5" width="5" height="5" rx="1" transform="translate(-131.77,157.04) rotate(175)"/><rect x="-2.5" y="-2.5" width="5" height="5" rx="1" transform="translate(-157.04,131.77) rotate(185)"/><rect x="-3.75" y="-3.75" width="7.5" height="7.5" rx="1" transform="translate(-177.54,102.5) rotate(195)"/><rect x="-2.5" y="-2.5" width="5" height="5" rx="1" transform="translate(-192.64,70.11) rotate(205)"/><rect x="-2.5" y="-2.5" width="5" height="5" rx="1" transform="translate(-201.89,35.6) rotate(215)"/><rect x="-3.75" y="-3.75" width="7.5" height="7.5" rx="1" transform="translate(-205.0,0.0) rotate(225)"/><rect x="-2.5" y="-2.5" width="5" height="5" rx="1" transform="translate(-201.89,-35.6) rotate(235)"/><rect x="-2.5" y="-2.5" width="5" height="5" rx="1" transform="translate(-192.64,-70.11) rotate(245)"/><rect x="-3.75" y="-3.75" width="7.5" height="7.5" rx="1" transform="translate(-177.54,-102.5) rotate(255)"/><rect x="-2.5" y="-2.5" width="5" height="5" rx="1" transform="translate(-157.04,-131.77) rotate(265)"/><rect x="-2.5" y="-2.5" width="5" height="5" rx="1" transform="translate(-131.77,-157.04) rotate(275)"/><rect x="-3.75" y="-3.75" width="7.5" height="7.5" rx="1" transform="translate(-102.5,-177.54) rotate(285)"/><rect x="-2.5" y="-2.5" width="5" height="5" rx="1" transform="translate(-70.11,-192.64) rotate(295)"/><rect x="-2.5" y="-2.5" width="5" height="5" rx="1" transform="translate(-35.6,-201.89) rotate(305)"/><rect x="-3.75" y="-3.75" width="7.5" height="7.5" rx="1" transform="translate(-0.0,-205.0) rotate(315)"/><rect x="-2.5" y="-2.5" width="5" height="5" rx="1" transform="translate(35.6,-201.89) rotate(325)"/><rect x="-2.5" y="-2.5" width="5" height="5" rx="1" transform="translate(70.11,-192.64) rotate(335)"/><rect x="-3.75" y="-3.75" width="7.5" height="7.5" rx="1" transform="translate(102.5,-177.54) rotate(345)"/><rect x="-2.5" y="-2.5" width="5" height="5" rx="1" transform="translate(131.77,-157.04) rotate(355)"/><rect x="-2.5" y="-2.5" width="5" height="5" rx="1" transform="translate(157.04,-131.77) rotate(365)"/><rect x="-3.75" y="-3.75" width="7.5" height="7.5" rx="1" transform="translate(177.54,-102.5) rotate(375)"/><rect x="-2.5" y="-2.5" width="5" height="5" rx="1" transform="translate(192.64,-70.11) rotate(385)"/><rect x="-2.5" y="-2.5" width="5" height="5" rx="1" transform="translate(201.89,-35.6) rotate(395)"/></g>
+
+      <!-- royal outline + dividers -->
+      <circle class="ring ring-glow ring-draw" cx="0" cy="0" r="200" fill="none" stroke="url(#gRoyal)" stroke-width="2.5"/>
+      <g class="arc-run" pointer-events="none">
+        <circle cx="0" cy="0" r="200" fill="none" stroke="#fffdf5" stroke-width="3"
+                stroke-linecap="round" stroke-dasharray="70 1187" opacity=".8"
+                style="filter:drop-shadow(0 0 8px rgba(255,250,230,.9))"/>
+      </g>
+      <circle cx="0" cy="0" r="193" fill="none" stroke="#f4f0e1" stroke-width=".7" opacity=".35" pointer-events="none"/>
+      <g stroke="#e8d5a0" stroke-width="1.6" opacity=".95" pointer-events="none"
+         style="filter:drop-shadow(0 0 4px rgba(232,213,160,.5))">
+        <line class="divider" x1="0" y1="0" x2="0" y2="-200"/>
+        <line class="divider" x1="0" y1="0" x2="0" y2="200"/>
+        <line class="divider" x1="0" y1="0" x2="-200" y2="0"/>
+        <line class="divider" x1="0" y1="0" x2="200" y2="0"/>
+      </g>
+      <g pointer-events="none" class="joint-gems">
+        <rect x="-5" y="-205" width="10" height="10" rx="2" fill="url(#gRoyal)" transform="rotate(45 0 -200)" class="gem jg1"/>
+        <rect x="195" y="-5" width="10" height="10" rx="2" fill="url(#gRoyal)" transform="rotate(45 200 0)" class="gem jg2"/>
+        <rect x="-5" y="195" width="10" height="10" rx="2" fill="url(#gRoyal)" transform="rotate(45 0 200)" class="gem jg3"/>
+        <rect x="-205" y="-5" width="10" height="10" rx="2" fill="url(#gRoyal)" transform="rotate(45 -200 0)" class="gem jg4"/>
+      </g>
+      <g pointer-events="none"><path class="sparkle sp1" transform="translate(-135.95,-63.39)" d="M0,-7 L1.6,-1.6 L7,0 L1.6,1.6 L0,7 L-1.6,1.6 L-7,0 L-1.6,-1.6 Z" fill="#fffdf5"/><path class="sparkle sp2" transform="translate(91.93,-77.13)" d="M0,-7 L1.6,-1.6 L7,0 L1.6,1.6 L0,7 L-1.6,1.6 L-7,0 L-1.6,-1.6 Z" fill="#fffdf5"/><path class="sparkle sp3" transform="translate(126.4,106.06)" d="M0,-7 L1.6,-1.6 L7,0 L1.6,1.6 L0,7 L-1.6,1.6 L-7,0 L-1.6,-1.6 Z" fill="#fffdf5"/><path class="sparkle sp4" transform="translate(-70.0,121.24)" d="M0,-7 L1.6,-1.6 L7,0 L1.6,1.6 L0,7 L-1.6,1.6 L-7,0 L-1.6,-1.6 Z" fill="#fffdf5"/><path class="sparkle sp5" transform="translate(-197.45,114.0)" d="M0,-7 L1.6,-1.6 L7,0 L1.6,1.6 L0,7 L-1.6,1.6 L-7,0 L-1.6,-1.6 Z" fill="#fffdf5"/><path class="sparkle sp6" transform="translate(206.64,-96.36)" d="M0,-7 L1.6,-1.6 L7,0 L1.6,1.6 L0,7 L-1.6,1.6 L-7,0 L-1.6,-1.6 Z" fill="#fffdf5"/></g>
+      <g pointer-events="none">
+        <circle cx="0" cy="0" r="40" fill="url(#gCore)" opacity=".95"/>
+        <g class="rose-a" fill="none" stroke="url(#gRoyal)" stroke-width=".9" opacity=".75">
+          <rect x="-19" y="-19" width="38" height="38" rx="3"/>
+          <rect x="-19" y="-19" width="38" height="38" rx="3" transform="rotate(30)"/>
+          <rect x="-19" y="-19" width="38" height="38" rx="3" transform="rotate(60)"/>
+        </g>
+        <g class="rose-b" fill="#e8d5a0" opacity=".8"><circle cx="34.0" cy="0.0" r="1.7"/><circle cx="31.41" cy="13.01" r="1.7"/><circle cx="24.04" cy="24.04" r="1.7"/><circle cx="13.01" cy="31.41" r="1.7"/><circle cx="0.0" cy="34.0" r="1.7"/><circle cx="-13.01" cy="31.41" r="1.7"/><circle cx="-24.04" cy="24.04" r="1.7"/><circle cx="-31.41" cy="13.01" r="1.7"/><circle cx="-34.0" cy="0.0" r="1.7"/><circle cx="-31.41" cy="-13.01" r="1.7"/><circle cx="-24.04" cy="-24.04" r="1.7"/><circle cx="-13.01" cy="-31.41" r="1.7"/><circle cx="-0.0" cy="-34.0" r="1.7"/><circle cx="13.01" cy="-31.41" r="1.7"/><circle cx="24.04" cy="-24.04" r="1.7"/><circle cx="31.41" cy="-13.01" r="1.7"/></g>
+        <circle cx="0" cy="0" r="26" fill="#0c0c10" stroke="url(#gRoyal)" stroke-width="1.8" class="ring-glow"/>
+        <rect x="-13" y="-13" width="26" height="26" rx="3" fill="none" stroke="url(#gRoyal)" stroke-width=".9" opacity=".7" transform="rotate(45)"/>
+        <path d="M-9,-16.5 L-5,-21 L0,-17.5 L5,-21 L9,-16.5" fill="none" stroke="url(#gRoyal)" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" class="gem"/>
+        <text class="hub-crest" x="1" y="4.5" style="letter-spacing:.18em">VAE</text>
+      </g>
+    </svg>
+  </div>
+
+  <div class="scroll-hint">Our joint work</div>
+  </div><!-- /hub-landing -->
+
+  <section class="hub-work block reveal" aria-labelledby="joint-work">
+    <div class="work-head">
+      <h2 id="joint-work">Joint Work</h2>
+      <p>What happens when a modeler, an animator, scripter and a builder create together — full features shipped as one team, from asset to animation to live code.</p>
+    </div>
+    <div class="grid">
+      <div class="card"><div class="thumb has-video thumb-front"><video class="pf-video" loop muted playsinline webkit-playsinline preload="metadata" disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate noremoteplayback" src="media/videos/01-joint-team-idle-animation-showcase-in-4k.mp4" aria-label="Joint team idle animation showcase in 4K" title="Tap to expand video"></video></div><div class="meta"><h3>Idle Animation Showcase</h3><p>4K render — Modeled by Ansel · Animated by VexMex · Scripted by Eli</p></div></div>
+      <div class="card"><div class="thumb" role="img" aria-label="More joint work coming soon">More Coming<span class="soon">Soon</span></div><div class="meta"><h3>Next Showcase</h3><p>More joint builds are on the way — check back soon.</p></div></div>
+    </div>
+  </section>
+
+  <div class="hub-footer">
+    <span>© Roblox Dev Collective</span>
+  </div>
+</main>
+
+<div id="flash" aria-hidden="true"></div>
+
+<!-- ================= ANSEL ================= -->
+<main id="ansel" class="page pp" aria-label="Ansel's portfolio">
+  <div class="deco deco-ansel" aria-hidden="true"></div>
+  <a class="back-btn" href="#/"><span>←</span> Hub</a>
+  <header class="hero">
+    <span class="role-chip">3D Modeler</span>
+    <h1>Ansel</h1>
+    <p class="tagline">Clean topology, premium finish — game-ready 3D assets that hold up close.</p>
+    <div class="stats">
+      <div class="stat"><b data-count="6" data-suffix="+">0</b><span>Years modeling</span></div>
+      <div class="stat"><b>Blender</b><span>Primary tool</span></div>
+      <div class="stat"><b>2.02B+</b><span>visits contributed</span></div>
+    </div>
+  </header>
+
+  <section class="block reveal" aria-labelledby="ansel-about">
+    <h2 id="ansel-about">About</h2>
+    <p class="bio">I'm Ansel, a 3D modeler in the Roblox ecosystem. I build <strong>hard-surface and stylized assets</strong> — weapons, vehicles, environment kits, UGC items — modeled in Blender, textured for Roblox's rendering pipeline, and optimized to hit poly and texture budgets without looking like it. Every asset ships with clean topology, sensible UVs, and LODs where they matter.</p>
+  </section>
+
+  <section class="block reveal" aria-labelledby="ansel-skills">
+    <h2 id="ansel-skills">Skills &amp; Tools</h2>
+    <div class="tags">
+      <span class="tag hi">Blender</span>
+      <span class="tag hi">Roblox Studio</span>
+      <span class="tag">Substance Painter</span>
+      <span class="tag">Hard-surface modeling</span>
+      <span class="tag">Stylized assets</span>
+      <span class="tag">UV / texturing</span>
+      <span class="tag">Low-poly optimization</span>
+      <span class="tag">UGC accessories</span>
+    </div>
+  </section>
+
+  <section class="block reveal" aria-labelledby="ansel-work">
+    <h2 id="ansel-work">Selected Work</h2>
+    <div class="filterbar" role="tablist" aria-label="Filter work by category">
+      <button class="on" data-filter="all">All</button>
+      <button data-filter="weapons">Weapons</button>
+      <button data-filter="creatures">Creatures</button>
+      <button data-filter="characters">Roblox Characters</button>
+      <button data-filter="assets">Assets</button>
+    </div>
+    <div class="grid" id="anselGrid">
+      <!-- Weapons -->
+      <div class="card" data-cat="weapons"><div class="thumb has-img"><span class="cat-pill">Weapon</span><img src="media/images/image01.png" alt="Gold gauntlet with six colored gemstones"></div><div class="meta"><h3>Gemstone Gauntlet</h3><p>Gold armored gauntlet with multicolored gems.</p></div></div>
+
+      <div class="card" data-cat="weapons"><div class="thumb has-img"><span class="cat-pill">Weapon</span><img src="media/images/exec-9b8944e3-7cd2-48d2-8e6b-be1043660afe.png" alt="Steampunk blade shown from two sides, with brass gears, copper pipes and a glowing green core"></div><div class="meta"><h3>Steampunk Blade</h3><p>Brass gearwork, copper piping and a green energy core.</p></div></div>
+      <div class="card" data-cat="weapons"><div class="thumb has-img"><span class="cat-pill">Weapon</span><img src="media/images/exec-205ae7eb-12b7-4108-9016-c7d7cf295aee.png" alt="Gold-trimmed katana shown from two sides with glowing green channels"></div><div class="meta"><h3>Green-Core Katana</h3><p>Curved blade with gold trim and glowing green channels.</p></div></div>
+      <div class="card" data-cat="weapons"><div class="thumb has-img"><span class="cat-pill">Weapon</span><img src="media/images/exec-09a0c514-5004-4537-b46f-99947d566e6e.png" alt="Purple and gold rapier shown from two sides with a looping guard and diamond-shaped gems"></div><div class="meta"><h3>Amethyst Rapier</h3><p>Slender blade with a looping gold guard and purple gems.</p></div></div>
+      <div class="card" data-cat="weapons"><div class="thumb has-img"><span class="cat-pill">Weapon</span><img src="media/images/exec-2fa654d8-bf21-4964-aff4-2f2523e16238.png" alt="Dark broad sword shown from two sides with purple gems and orange glowing blade edges"></div><div class="meta"><h3>Amethyst Greatsword</h3><p>Dark sculpted blade with purple gems and glowing edges.</p></div></div>
+      <div class="card" data-cat="weapons"><div class="thumb has-img"><span class="cat-pill">Weapon</span><img src="media/images/exec-ee871cf0-0429-4cb4-819f-92351d616ea6.png" alt="Steampunk sword shown from two sides with an orange energy core, brass gears and copper pipes"></div><div class="meta"><h3>Orange-Core Sword</h3><p>Mechanical sword with an orange energy channel and brass gearwork.</p></div></div>
+      <div class="card" data-cat="weapons"><div class="thumb has-img"><span class="cat-pill">Weapon</span><img src="media/images/exec-9c529036-b95e-42f7-b4e3-d0b365ed920d.png" alt="Broad steampunk sword shown from two sides with green energy chambers and copper piping"></div><div class="meta"><h3>Green-Core Greatsword</h3><p>Broad mechanical blade with green chambers and copper piping.</p></div></div>
+      <div class="card" data-cat="weapons"><div class="thumb has-img"><span class="cat-pill">Weapon</span><img src="media/images/7845ae5f-2f86-46a1-ba73-536944986a61.png" alt="Candy Cane"></div><div class="meta"><h3>Haze Seas</h3><p>Candy Cane</p></div></div>
+      <div class="card" data-cat="weapons"><div class="thumb has-img"><span class="cat-pill">Weapon</span><img src="media/images/01-twin-ornate-battle-axes-modeled-for-laplace.jpg" alt="Twin ornate battle axes modeled for Laplace"></div><div class="meta"><h3>Twin Battle Axes</h3><p>Ornate double-headed axes — commissioned for Laplace.</p></div></div>
+      <div class="card" data-cat="weapons"><div class="thumb has-img"><span class="cat-pill">Weapon</span><img src="media/images/02-curved-gold-guard-sabers-modeled-for-laplace.jpg" alt="Curved gold-guard sabers modeled for Laplace"></div><div class="meta"><h3>Gilded Sabers</h3><p>Curved twin sabers with sculpted swept guards — Laplace.</p></div></div>
+      <div class="card" data-cat="weapons"><div class="thumb has-img"><span class="cat-pill">Weapon</span><img src="media/images/03-white-and-gold-ceremonial-greatswords-modeled-fo.jpg" alt="White and gold ceremonial greatswords modeled for Laplace"></div><div class="meta"><h3>Royal Greatswords</h3><p>White &amp; gold ceremonial greatswords — Laplace.</p></div></div>
+      <div class="card" data-cat="weapons"><div class="thumb has-img"><span class="cat-pill">Weapon</span><img src="media/images/04-white-and-violet-ornate-fantasy-bow-with-pink-ge.jpg" alt="White and violet ornate fantasy bow with pink gems"></div><div class="meta"><h3>Fey Recurve Bow</h3><p>Ornate fantasy bow with gem sockets and blade limbs.</p></div></div>
+      <div class="card" data-cat="weapons"><div class="thumb has-img"><span class="cat-pill">Weapon</span><img src="media/images/05-pink-bladed-twin-katanas-with-silver-wrapped-han.jpg" alt="Pink-bladed twin katanas with silver wrapped handles"></div><div class="meta"><h3>Blossom Katanas</h3><p>Twin katanas with sculpted silver guards.</p></div></div>
+      <div class="card" data-cat="weapons"><div class="thumb has-img"><span class="cat-pill">Weapon</span><img src="media/images/06-black-and-white-glaives-with-shark-tooth-blade-m.jpg" alt="Black and white glaives with shark-tooth blade markings"></div><div class="meta"><h3>Shark Glaives</h3><p>Long-hafted glaives with grinning blade art.</p></div></div>
+      <div class="card" data-cat="weapons"><div class="thumb has-img"><span class="cat-pill">Weapon</span><img src="media/images/07-red-ceremonial-spears-with-flame-shaped-heads.jpg" alt="Red ceremonial spears with flame-shaped heads"></div><div class="meta"><h3>Flame Ceremonial Spears</h3><p>Twin spears with flame-wing heads and glowing cores.</p></div></div>
+      <!-- Creatures -->
+      <div class="card" data-cat="creatures"><div class="thumb has-img"><span class="cat-pill">Creature</span><img src="media/images/image.png" alt="Four red horned humanoid creatures with glowing yellow cracks"></div><div class="meta"><h3>Molten Creatures</h3><p>Red horned variants with glowing yellow fissures.</p></div></div>
+      <div class="card" data-cat="creatures"><div class="thumb has-img"><span class="cat-pill">Creature</span><img src="media/images/exec-a704f364-a69e-4255-a54a-58089ffa673f.png" alt="White and gold armored winged creature with a halo, claws and a long tail"></div><div class="meta"><h3>White &amp; Gold Winged Creature</h3><p>Armored creature with sweeping wings, a halo and a long tail.</p></div></div>
+      <div class="card" data-cat="creatures"><div class="thumb has-img"><span class="cat-pill">Creature</span><img src="media/images/exec-13b20002-927b-4e2a-a68c-2a652d0d90ba.png" alt="Red dragon head with yellow eyes, horns, whiskers and an open fanged mouth"></div><div class="meta"><h3>Crimson Dragon Head</h3><p>Horned dragon head with sculpted scales and long whiskers.</p></div></div>
+      <div class="card" data-cat="creatures"><div class="thumb has-img"><span class="cat-pill">Creature</span><img src="media/images/exec-51f52e93-4620-498f-8611-6abdc02f4ef5.png" alt="Green goblin shown from front and back, wearing a pink tunic and carrying a stone blade"></div><div class="meta"><h3>Goblin</h3><p>Front and back views with a tunic, wraps and a stone blade.</p></div></div>
+      <div class="card" data-cat="creatures"><div class="thumb has-img"><span class="cat-pill">Creature</span><img src="media/images/exec-a81508ad-65fa-4ca1-9fe5-7d1e489e1568.png" alt="White rabbit warrior with red eyes, a red scarf and a small red blade"></div><div class="meta"><h3>Rabbit Warrior</h3><p>White rabbit with a red scarf and a matching blade.</p></div></div>
+      <div class="card" data-cat="creatures"><div class="thumb has-img"><span class="cat-pill">Creature</span><img src="media/images/08-stylized-bat-creature-with-spread-wings.jpg" alt="Stylized bat creature with spread wings"></div><div class="meta"><h3>Night Bat</h3><p>Stylized winged creature, sculpted &amp; hand-textured.</p></div></div>
+      <div class="card" data-cat="creatures"><div class="thumb has-img"><span class="cat-pill">Creature</span><img src="media/images/09-nine-tailed-white-fox-with-red-markings.jpg" alt="Nine-tailed white fox with red markings"></div><div class="meta"><h3>Nine-Tailed Fox</h3><p>Multi-tailed spirit fox with painted markings.</p></div></div>
+      <div class="card" data-cat="creatures"><div class="thumb has-img"><span class="cat-pill">Creature</span><img src="media/images/10-coiled-white-sea-serpent-with-fins.jpg" alt="Coiled white sea serpent with fins"></div><div class="meta"><h3>Sea Serpent</h3><p>Coiled finned serpent, stylized scale sculpt.</p></div></div>
+      <div class="card" data-cat="creatures"><div class="thumb has-img"><span class="cat-pill">Creature</span><img src="media/images/11-segmented-wyrm-creature-with-crystal-spikes.jpg" alt="Segmented wyrm creature with crystal spikes"></div><div class="meta"><h3>Crystal Wyrm</h3><p>Segmented wyrm with crystalline spike growths.</p></div></div>
+      <div class="card" data-cat="creatures"><div class="thumb has-img"><span class="cat-pill">Creature</span><img src="media/images/12-armored-golem-with-tower-shield-and-rotary-gun.jpg" alt="Armored golem with tower shield and rotary gun"></div><div class="meta"><h3>Bulwark Golem</h3><p>Armored juggernaut with tower shield &amp; rotary cannon — Laplace.</p></div></div>
+      <div class="card" data-cat="creatures"><div class="thumb has-img"><span class="cat-pill">Creature</span><img src="media/images/bears_laplace_4k.webp" alt="Bear"></div><div class="meta"><h3>Wild Bear</h3><p>Huge, untamed — Laplace.</p></div></div>
+      <div class="card" data-cat="creatures"><div class="thumb has-img"><span class="cat-pill">Creature</span><img src="media/images/image (15).webp" alt="Owl"></div><div class="meta"><h3>Masked Owl</h3><p>Sorcerer Ascension</p></div></div>
+      <div class="card" data-cat="creatures"><div class="thumb has-img"><span class="cat-pill">Creature</span><img src="media/images/image (16).webp" alt="Max"></div><div class="meta"><h3>Max Elephant</h3><p>Sorcerer Ascension</p></div></div>
+      <div class="card" data-cat="creatures"><div class="thumb has-img"><span class="cat-pill">Creature</span><img src="media/images/image (17).webp" alt="Armored"></div><div class="meta"><h3>armored Susanoo</h3><p></p></div></div>
+      <div class="card" data-cat="creatures"><div class="thumb has-img"><span class="cat-pill">Creature</span><img src="media/images/image (18).webp" alt="Armored"></div><div class="meta"><h3>Great Serpant</h3><p></p></div></div>
+      <div class="card" data-cat="creatures"><div class="thumb has-img"><span class="cat-pill">Creature</span><img src="media/images/15-horned-masked-warrior-character-model.jpg" alt="Horned masked warrior character model"></div><div class="meta"><h3>Horned Warrior</h3><p>Masked warrior with antlered mantle, mid-leap pose.</p></div></div>
+      <div class="card" data-cat="creatures"><div class="thumb has-img"><span class="cat-pill">Creature</span><img src="media/images/16-red-samurai-style-mecha-character-model.jpg" alt="Red samurai-style mecha character model"></div><div class="meta"><h3>Crimson Mecha</h3><p>Samurai-style mech with sculpted face plating.</p></div></div>
+      <div class="card" data-cat="creatures"><div class="thumb has-img"><span class="cat-pill">Creature</span><img src="media/images/17-blue-storm-spirit-character-with-drum-ring.jpg" alt="Blue storm spirit character with drum ring"></div><div class="meta"><h3>Storm Spirit</h3><p>Cloud-bodied thunder spirit with drum halo.</p></div></div>
+<div class="card" data-cat="creatures"><div class="thumb has-img"><span class="cat-pill">Creature</span><img src="media/images/imgupscaler-enhanced.jpg" alt="Madara Uchiha’s Susanoo"></div><div class="meta"><h3>Madara Uchiha’s Susanoo</h3><p>Glowing blue spectral humanoid with ribcage.</p></div></div>
+      <!-- Roblox Characters -->
+
+      <div class="card" data-cat="characters"><div class="thumb has-img"><span class="cat-pill">Roblox</span><img src="media/images/13-roblox-character-render-for-anime-paradox-x.jpg" alt="Roblox character render for Anime Paradox X"></div><div class="meta"><h3>Anime Paradox X</h3><p>Stylized Roblox character render for Anime Paradox X.</p></div></div>
+      <div class="card" data-cat="characters"><div class="thumb has-img"><span class="cat-pill">Roblox</span><img src="media/images/14-two-roblox-character-renders-for-sorcerer-ascent.jpg" alt="Two Roblox character renders for Sorcerer Ascent"></div><div class="meta"><h3>Sorcerer Ascent Duo</h3><p>Character pair render for Sorcerer Ascent.</p></div></div>
+      <div class="card" data-cat="characters"><div class="thumb has-img"><span class="cat-pill">Roblox</span><img src="media/images/18-roblox-character-in-black-fur-trimmed-jacket-for.jpg" alt="Roblox character in black fur-trimmed jacket for Sorcerer Ascent"></div><div class="meta"><h3>Sorcerer Ascent — Brawler</h3><p>Fur-trimmed jacket character, front &amp; back — Sorcerer Ascent.</p></div></div>
+      <div class="card" data-cat="characters"><div class="thumb has-img"><span class="cat-pill">Roblox</span><img src="media/images/19-roblox-knight-character-in-white-and-gold-armor.jpg" alt="Roblox knight character in white and gold armor for Sorcerer Ascent"></div><div class="meta"><h3>Sorcerer Ascent — Paladin</h3><p>White &amp; gold plate armor set — Sorcerer Ascent.</p></div></div>
+      <div class="card" data-cat="characters"><div class="thumb has-img"><span class="cat-pill">Roblox</span><img src="media/images/20-black-and-white-roblox-clothing-set-shown-front.jpg" alt="Black and white Roblox clothing set shown front and back"></div><div class="meta"><h3>Shadow Uniform Set</h3><p>Layered black outfit, front &amp; back views.</p></div></div>
+      <div class="card" data-cat="characters"><div class="thumb has-img"><span class="cat-pill">Roblox</span><img src="media/images/21-red-long-coat-roblox-outfit-with-dark-vest-front.jpg" alt="Red long coat Roblox outfit with dark vest, front and back"></div><div class="meta"><h3>Crimson Coat Set</h3><p>Long red coat with vest &amp; cravat, front &amp; back.</p></div></div>
+      <div class="card" data-cat="characters"><div class="thumb has-img"><span class="cat-pill">Roblox</span><img src="media/images/22-muscular-roblox-character-with-mustache-and-cres.jpg" alt="Muscular Roblox character with mustache and crescent axe"></div><div class="meta"><h3>Pride Warrior</h3><p>Muscular character with crescent axe, front &amp; back.</p></div></div>
+      
+      
+      
+      <div class="card" data-cat="characters"><div class="thumb has-img"><span class="cat-pill">Roblox</span><img src="media/images/image2.png" alt="Kurapika"></div><div class="meta"><h3>Kurapika</h3><p>NPC Visual Asset, textured</p></div></div>
+      <div class="card" data-cat="characters"><div class="thumb has-img"><span class="cat-pill">Roblox</span><img src="media/images/POSE.png" alt="Poseidon"></div><div class="meta"><h3>Poseidon</h3><p>Roblox rigged model, finsihed design + Render</p></div></div>
+      
+      <!-- Assets -->
+      <div class="card" data-cat="assets"><div class="thumb has-img"><span class="cat-pill">Asset</span><img src="media/images/23-sci-fi-canister-crates-with-glowing-vials-for-ho.jpg" alt="Sci-fi canister crates with glowing vials for Host Bound"></div><div class="meta"><h3>Canister Crates</h3><p>Sci-fi crate set with glowing vials — Host Bound.</p></div></div>
+      <div class="card" data-cat="assets"><div class="thumb has-img"><span class="cat-pill">Asset</span><img src="media/images/24-sci-fi-generator-machines-with-glowing-green-can.jpg" alt="Sci-fi generator machines with glowing green canisters for Host Bound"></div><div class="meta"><h3>Reactor Props</h3><p>Canister reactor &amp; engine props — Host Bound.</p></div></div>
+      <div class="card" data-cat="assets"><div class="thumb has-img"><span class="cat-pill">Asset</span><img src="media/images/25-sci-fi-computer-console-with-green-screens-for-h.jpg" alt="Sci-fi computer console with green screens for Host Bound"></div><div class="meta"><h3>Command Console</h3><p>Weathered terminal console with biohazard screens — Host Bound.</p></div></div>
+    </div>
+  </section>
+
+
+  <section class="block reveal" aria-labelledby="ansel-pricing">
+    <h2 id="ansel-pricing">Pricing</h2>
+    <div class="price-cats">
+      <div class="pcat"><h3>Creatures</h3>
+        <div class="tier"><span class="q q-low">Low</span><span class="p"><b>$50 – $100 / per</b><span>20K – 35K Robux</span></span></div>
+        <div class="tier"><span class="q q-mid">Medium</span><span class="p"><b>$60 – $200 / per</b><span>30K – 100K Robux</span></span></div>
+        <div class="tier"><span class="q q-high">High</span><span class="p"><b>$140 – $650 / per</b><span>50K – 400K Robux</span></span></div>
+      </div>
+      <div class="pcat"><h3>Roblox Characters</h3>
+        <div class="tier"><span class="q q-low">Low</span><span class="p"><b>$30 – $60 / per</b><span>10K – 20K Robux</span></span></div>
+        <div class="tier"><span class="q q-mid">Medium</span><span class="p"><b>$65 – $100 / per</b><span>25K – 35K Robux</span></span></div>
+        <div class="tier"><span class="q q-high">High</span><span class="p"><b>$100 – $250 / per</b><span>35K – 80K Robux</span></span></div>
+      </div>
+      <div class="pcat"><h3>Weapons</h3>
+        <div class="tier"><span class="q q-low">Low</span><span class="p"><b>$30 – $45 / per</b><span>10K – 15K Robux</span></span></div>
+        <div class="tier"><span class="q q-mid">Medium</span><span class="p"><b>$50 – $110 / per</b><span>20K – 40K Robux</span></span></div>
+        <div class="tier"><span class="q q-high">High</span><span class="p"><b>$120 – $250 / per</b><span>42K – 120K Robux</span></span></div>
+      </div>
+      <div class="pcat"><h3>Assets</h3>
+        <div class="tier"><span class="q q-low">Low</span><span class="p"><b>$20 – $45 / per</b><span>8K – 15K Robux</span></span></div>
+        <div class="tier"><span class="q q-mid">Medium</span><span class="p"><b>$45 – $100 / per</b><span>18K – 35K Robux</span></span></div>
+        <div class="tier"><span class="q q-high">High</span><span class="p"><b>$100 – $180 / per</b><span>35K – 75K Robux</span></span></div>
+      </div>
+    </div>
+    <div class="bundle-banner">💎 Bundle orders — special prices up to 60% lower</div>
+  </section>
+  <section class="block reveal" aria-labelledby="ansel-servers">
+    <h2 id="ansel-servers">Server Contributions</h2>
+    <p class="bio" style="margin-bottom:22px">Games and communities I've contributed models and assets to:</p>
+    <div class="comm-grid">
+      <div class="comm-item"><b>GHOUL://RE</b><span data-count="290" data-suffix="K+ members">290K+ members</span></div>
+      <div class="comm-item"><b>Weak Games Corp.</b><span data-count="275" data-suffix="K+ members">275K+ members</span></div>
+      <div class="comm-item"><b>Anime Reborn</b><span data-count="250" data-suffix="K+ members">250K+ members</span></div>
+      <div class="comm-item"><b>Anime Apocalypse</b><span data-count="174" data-suffix="K+ members">174K+ members</span></div>
+      <div class="comm-item"><b>Anime Paradox X</b><span data-count="125" data-suffix="K+ members">125K+ members</span></div>
+      <div class="comm-item"><b>Hunty Zombies</b><span data-count="672" data-suffix="K+ members">672K+ members</span></div>
+      <div class="comm-item"><b>Sorcerer Ascension</b><span data-count="75" data-suffix="K+ members">75K+ members</span></div>
+      <div class="comm-item"><b>Anime Warriors Combat X</b><span data-count="10" data-suffix="K+ members">10K+ members</span></div>
+      <div class="comm-item"><b>Laplace</b><span data-count="2.5" data-decimals="1" data-suffix="K+ members">2.5K+ members</span></div>
+      <div class="comm-item"><b>Anime apocalypse</b><span data-count="122" data-suffix="M+ visits">112M+ visits</span></div>
+    </div>
+  </section>
+
+  <section class="block reveal" aria-labelledby="ansel-contact">
+    <h2 id="ansel-contact">Contact</h2>
+    <div class="contact-grid">
+      <button class="contact-card dc-copy" data-user="anseltols" aria-label="Copy Ansel's Discord username">
+        <span class="cc-icon">💬</span><span class="cc-info"><b>Discord</b><i>anseltols</i></span><span class="cp">click to copy</span>
+      </button>
+      <button class="contact-card dc-copy" data-user="angetols" aria-label="Copy Ansel's Roblox username">
+        <span class="cc-icon">🎮</span><span class="cc-info"><b>Roblox</b><i>angetols</i></span><span class="cp">click to copy</span>
+      </button>
+    </div>
+  </section>
+  <footer>Roblox Dev Collective · <a href="#/">back to hub</a></footer>
+</main>
+
+<!-- ================= VEXMEX ================= -->
+<main id="vex" class="page pp" aria-label="VexMex's portfolio">
+  <div class="deco deco-vex" aria-hidden="true"></div>
+  <a class="back-btn" href="#/"><span>←</span> Hub</a>
+  <header class="hero">
+    <span class="role-chip">Game Animator</span>
+    <h1>VexMex</h1>
+    <p class="tagline">Smooth motion, polished presentation — R6, custom rigs, and cinematic cutscenes that keep players engaged.</p>
+    <div class="stats">
+      <div class="stat"><b data-count="830" data-suffix="M+">0</b><span>Visits contributed</span></div>
+      <div class="stat"><b data-count="2" data-suffix="+">0</b><span>Years animating</span></div>
+    </div>
+  </header>
+
+  <section class="block reveal" aria-labelledby="vex-about">
+    <h2 id="vex-about">About</h2>
+    <p class="bio">Hi, I'm VexMex, a 17-year-old game animator with over two years of experience creating high-quality animations. I specialize in <strong>R6 animations</strong>, <strong>custom rig animation</strong>, and <strong>cinematic cutscenes</strong>, with a focus on smooth motion, polished presentation, and engaging visuals. My work has contributed to experiences totaling <strong>over 830 million visits</strong>.</p>
+  </section>
+
+  <section class="block reveal" aria-labelledby="vex-skills">
+    <h2 id="vex-skills">Specialties</h2>
+    <div class="tags">
+      <span class="tag hi">R6 animation</span>
+      <span class="tag hi">Custom rig animation</span>
+      <span class="tag hi">Cinematic cutscenes</span>
+      <span class="tag">Moon Animator</span>
+      <span class="tag">Roblox Studio</span>
+      <span class="tag">Combat &amp; movement</span>
+      <span class="tag">Smooth motion polish</span>
+    </div>
+  </section>
+
+  <section class="block reveal" aria-labelledby="vex-work">
+    <h2 id="vex-work">Reels &amp; Showcases</h2>
+    <div class="grid">
+      <div class="card"><div class="thumb has-video"><video class="pf-video" loop muted playsinline webkit-playsinline preload="metadata" disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate noremoteplayback" src="media/videos/02-vexmex-animation-clip-1.mp4" aria-label="VexMex animation clip 1" title="Tap to expand video"></video></div><div class="meta"><h3>Showcase 01</h3></div></div>
+      <div class="card"><div class="thumb has-video"><video class="pf-video" loop muted playsinline webkit-playsinline preload="metadata" disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate noremoteplayback" src="media/videos/03-vexmex-animation-clip-2.mp4" aria-label="VexMex animation clip 2" title="Tap to expand video"></video></div><div class="meta"><h3>Showcase 02</h3></div></div>
+      <div class="card"><div class="thumb has-video"><video class="pf-video" loop muted playsinline webkit-playsinline preload="metadata" disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate noremoteplayback" src="media/videos/04-vexmex-animation-clip-3.mp4" aria-label="VexMex animation clip 3" title="Tap to expand video"></video></div><div class="meta"><h3>Showcase 03</h3></div></div>
+      <div class="card"><div class="thumb has-video"><video class="pf-video" loop muted playsinline webkit-playsinline preload="metadata" disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate noremoteplayback" src="media/videos/05-yuji-and-todo-vs-hanami-cutscene.mp4" aria-label="Yuji and Todo vs Hanami cutscene" title="Tap to expand video"></video></div><div class="meta"><h3>Yuji &amp; Todo vs Hanami</h3></div></div>
+      <div class="card"><div class="thumb has-video"><video class="pf-video" loop muted playsinline webkit-playsinline preload="metadata" disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate noremoteplayback" src="media/videos/06-vexmex-animation-clip-5.mp4" aria-label="VexMex animation clip 5" title="Tap to expand video"></video></div><div class="meta"><h3>Showcase 05</h3></div></div>
+      <div class="card"><div class="thumb has-video"><video class="pf-video" loop muted playsinline webkit-playsinline preload="metadata" disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate noremoteplayback" src="media/videos/07-vexmex-animation-clip-6.mp4" aria-label="VexMex animation clip 6" title="Tap to expand video"></video></div><div class="meta"><h3>Showcase 06</h3></div></div>
+      <div class="card"><div class="thumb has-video"><video class="pf-video" loop muted playsinline webkit-playsinline preload="metadata" disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate noremoteplayback" src="media/videos/20-vexmex-r6-katana-third-move.mp4" aria-label="VexMex animation clip 7" title="Tap to expand video"></video></div><div class="meta"><h3>Showcase 07</h3></div></div>
+      <div class="card"><div class="thumb has-video"><video class="pf-video" loop muted playsinline webkit-playsinline preload="metadata" disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate noremoteplayback" src="media/videos/21-vexmex-r6-katana-second-move.mp4" aria-label="VexMex animation clip 8" title="Tap to expand video"></video></div><div class="meta"><h3>Showcase 08</h3></div></div>
+      <div class="card"><div class="thumb has-video"><video class="pf-video" loop muted playsinline webkit-playsinline preload="metadata" disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate noremoteplayback" src="media/videos/springtrap.mov" aria-label="VexMex animation clip 9" title="Tap to expand video"></video></div><div class="meta"><h3>Showcase 09</h3></div></div>
+      <div class="card"><div class="thumb has-video"><video class="pf-video" loop muted playsinline webkit-playsinline preload="metadata" disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate noremoteplayback" src="media/videos/zenless_zone_zero_girl_poke.mov" aria-label="Zenless Zone Zero girl poke animation by VexMex" title="Tap to expand video"></video></div><div class="meta"><h3>ZZZ Girl Poke</h3></div></div>
+      <div class="card"><div class="thumb has-video"><video class="pf-video" loop muted playsinline webkit-playsinline preload="metadata" disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate noremoteplayback" src="media/videos/vexmex-2026-08-20.mp4" aria-label="VexMex animation showcase 10" title="Tap to expand video"></video></div><div class="meta"><h3>Showcase 10</h3></div></div>
+      <div class="card"><div class="thumb has-video"><video class="pf-video" loop muted playsinline webkit-playsinline preload="metadata" disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate noremoteplayback" src="media/videos/vexmex-2026-09-07.mp4" aria-label="VexMex animation showcase 11" title="Tap to expand video"></video></div><div class="meta"><h3>Showcase 11</h3></div></div>
+      <div class="card"><div class="thumb has-video"><video class="pf-video" loop muted playsinline webkit-playsinline preload="metadata" disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate noremoteplayback" src="media/videos/vexmex-2026-09-11.mp4" aria-label="VexMex animation showcase 12" title="Tap to expand video"></video></div><div class="meta"><h3>Showcase 12</h3></div></div>
+    </div>
+    </div>
+  </section>
+
+
+  <section class="block reveal" aria-labelledby="vex-pricing">
+    <h2 id="vex-pricing">Pricing</h2>
+    <div class="dm-card">
+      <b>💬 More information for prices in DMs!</b>
+      <p>Every animation project is different — reach out on Discord below and let's talk about what you need.</p>
+    </div>
+  </section>
+  <section class="block reveal" aria-labelledby="vex-games">
+    <h2 id="vex-games">Games &amp; Communities I've Worked With</h2>
+    <div class="comm-grid">
+      <div class="comm-item"><b>Anime apocalypse</b><span data-count="675" data-suffix="K+ members">122M+ visits</span></div>
+      <div class="comm-item"><b>Hunty Zombies</b><span data-count="675" data-suffix="K+ members">675K+ members</span></div>
+      <div class="comm-item"><b>Sorcerer Ascension</b><span data-count="75" data-suffix="K+ members">75K+ members</span></div>
+    </div>
+  </section>
+
+  <section class="block reveal" aria-labelledby="vex-contact">
+    <h2 id="vex-contact">Contact</h2>
+    <div class="contact-grid">
+      <button class="contact-card dc-copy" data-user="vexmex" aria-label="Copy VexMex's Discord username">
+        <span class="cc-icon">💬</span><span class="cc-info"><b>Discord</b><i>vexmex.</i></span><span class="cp">click to copy</span>
+      </button>
+      <button class="contact-card dc-copy" data-user="darkzilla435" aria-label="Copy VexMex's Roblox username">
+        <span class="cc-icon">🎮</span><span class="cc-info"><b>Roblox</b><i>darkzilla435</i></span><span class="cp">click to copy</span>
+      </button>
+    </div>
+  </section>
+  <footer>Roblox Dev Collective · <a href="#/">back to hub</a></footer>
+</main>
+
+<!-- ================= ELI ================= -->
+<main id="eli" class="page pp" aria-label="Eli's portfolio">
+  <div class="deco deco-eli" aria-hidden="true"></div>
+  <a class="back-btn" href="#/"><span>←</span> Hub</a>
+  <header class="hero">
+    <span class="role-chip">Fullstack Scripter · VFX Designer</span>
+    <h1>Eli</h1>
+    <p class="tagline">Front-end and back-end systems, plus Aura, Skill and Cutscene VFX — code and visuals under one roof.</p>
+    <div class="stats">
+      <div class="stat"><b data-count="6.6" data-suffix="B+" data-decimals="1">0</b><span>Visits contributed</span></div>
+      <div class="stat"><b data-count="4" data-suffix="">0</b><span>Years developing</span></div>
+    </div>
+  </header>
+
+  <section class="block reveal" aria-labelledby="eli-about">
+    <h2 id="eli-about">About</h2>
+    <p class="bio">Hi! I'm Eli, a Roblox developer specializing in <strong>Fullstack Scripting</strong> and <strong>VFX Design</strong>. I've been developing for 4 years and have contributed to experiences totaling <strong>6.6B+ visits</strong>. I build both <strong>front-end and back-end systems</strong>, and specialize in <strong>Aura, Skill and Cutscene VFX scripting</strong> — effects that look great and stay performant.</p>
+    <p class="note">💬 My prices are based on the task — hit my DMs for more information and a quote.</p>
+  </section>
+
+  <section class="block reveal" aria-labelledby="eli-skills">
+    <h2 id="eli-skills">Skills &amp; Tools</h2>
+    <div class="tags">
+      <span class="tag hi">Luau — Fullstack</span>
+      <span class="tag hi">Aura / Skill VFX</span>
+      <span class="tag hi">Cutscene VFX</span>
+      <span class="tag">Front-end systems</span>
+      <span class="tag">Back-end systems</span>
+      <span class="tag">Roblox Studio</span>
+      <span class="tag">ParticleEmitters / Beams</span>
+      <span class="tag">Performance tuning</span>
+    </div>
+  </section>
+
+  <section class="block reveal" aria-labelledby="eli-games">
+    <h2 id="eli-games">Games &amp; Communities I've Worked With</h2>
+    <div class="comm-grid">
+      <div class="comm-item"><b>Basketball: Zero</b><span data-count="1.4" data-decimals="1" data-suffix="M+ members">1.4M+ members</span></div>
+      <div class="comm-item"><b>Azure Latch</b><span data-count="500" data-suffix="K+ members">500K+ members</span></div>
+      <div class="comm-item"><b>Current. (Studio)</b><span data-count="385" data-suffix="K+ members">385K+ members</span></div>
+      <div class="comm-item"><b>Soccer: Zero</b><span data-count="320" data-suffix="K+ members">320K+ members</span></div>
+      <div class="comm-item"><b>Project Egoist</b><span data-count="220" data-suffix="K+ members">220K+ members</span></div>
+      <div class="comm-item"><b>A Bizarre Run</b><span data-count="105" data-suffix="K+ members">105K+ members</span></div>
+      <div class="comm-item"><b>Sorcerer Ascension</b><span data-count="75" data-suffix="K+ members">75K+ members</span></div>
+      <div class="comm-item"><b>Jujutsu Beatdown</b><span data-count="55" data-suffix="K+ members">55K+ members</span></div>
+      <div class="comm-item"><b>Ninjitsu: Master of Elements</b><span data-count="33" data-suffix="K+ members">33K+ members</span></div>
+      <div class="comm-item"><b>Anime RNG</b><span data-count="27" data-suffix="K+ members">27K+ members</span></div>
+      <div class="comm-item"><b>QUICKDRAW!</b><span data-count="18" data-suffix="K+ members">18K+ members</span></div>
+      <div class="comm-item"><b>Dummy Counter Your Friends!</b><span data-count="17" data-suffix="K+ members">17K+ members</span></div>
+      <div class="comm-item"><b>FIVE LEAVES</b><span>Black Clover PVP</span></div>
+      <div class="comm-item"><b>Playverse</b><span data-count="1" data-suffix="M+ members">1M+ members</span></div>
+      <div class="comm-item"><b>Roblox Developers</b><span data-count="60" data-suffix="K+ members">60K+ members</span></div>
+      <div class="comm-item"><b>Blades Of Chance</b><span data-count="68" data-suffix="K+ members">68K+ members</span></div>
+      <div class="comm-item"><b>Foot Bolt</b><span data-count="26" data-suffix="K+ members">26K+ members</span></div>
+      <div class="comm-item"><b>Blades of Repair</b><span data-count="12" data-suffix="K+ members">12K+ members</span></div>
+    </div>
+  </section>
+
+  <section class="block reveal" aria-labelledby="eli-pricing">
+    <h2 id="eli-pricing">VFX Pricing</h2>
+    <div class="pricing">
+      <div class="price-card">
+        <div class="tier">Basic VFX</div>
+        <div class="robux">2,000 – 5,000 R$</div>
+        <div class="usd">≈ $15 – $40 USD</div>
+        <p>Single effects — auras, impacts, simple ability visuals.</p>
+      </div>
+      <div class="price-card featured">
+        <span class="badge">Popular</span>
+        <div class="tier">Complex VFX</div>
+        <div class="robux">4,000 – 8,000 R$</div>
+        <div class="usd">≈ $30 – $70 USD</div>
+        <p>Layered skill effects, multi-stage abilities, synced VFX scripting.</p>
+      </div>
+      <div class="price-card">
+        <div class="tier">Cutscene VFX</div>
+        <div class="robux">12,000 – 15,000 R$</div>
+        <div class="usd">≈ $110 – $140 USD</div>
+        <p>Full cutscene effects with camera-synced visual sequences.</p>
+      </div>
+    </div>
+    <div class="pay-grid">
+      <div class="pay-box">
+        <div class="bar"><i style="background:#ff5f56"></i><i style="background:#ffbd2e"></i><i style="background:#27c93f"></i>&nbsp;payment — scripting</div>
+        <ul>
+          <li>Robux</li>
+          <li>PayPal</li>
+          <li>% based on the game</li>
+          <li>Crypto (BTC / ETH / SOL)</li>
+        </ul>
+      </div>
+      <div class="pay-box">
+        <div class="bar"><i style="background:#ff5f56"></i><i style="background:#ffbd2e"></i><i style="background:#27c93f"></i>&nbsp;payment — vfx</div>
+        <ul>
+          <li>Robux</li>
+          <li>PayPal</li>
+          <li>Crypto (BTC / ETH / SOL)</li>
+        </ul>
+      </div>
+    </div>
+    <p class="note">📋 Scripting commissions are quoted per task — DM with your project scope for pricing.</p>
+  </section>
+
+  <section class="block reveal" aria-labelledby="eli-code">
+    <h2 id="eli-code">Code Sample</h2>
+    <div class="codebox">
+      <div class="bar"><i style="background:#ff5f56"></i><i style="background:#ffbd2e"></i><i style="background:#27c93f"></i>&nbsp;AbilityService.luau</div>
+      <pre><span class="c">-- Server-side ability cast with validation + rate limiting</span>
+<span class="k">local function</span> <span class="f">onCastAbility</span>(player: Player, abilityId: <span class="k">string</span>)
+    <span class="k">local</span> profile = Profiles[player]
+    <span class="k">if not</span> profile <span class="k">or not</span> profile.Abilities[abilityId] <span class="k">then</span>
+        <span class="k">return</span> <span class="c">-- never trust the client</span>
+    <span class="k">end</span>
+
+    <span class="k">if not</span> RateLimiter:allow(player, <span class="s">"cast"</span>, 0.35) <span class="k">then return end</span>
+    <span class="k">if</span> os.clock() - profile.LastCast[abilityId] &lt; COOLDOWNS[abilityId] <span class="k">then</span>
+        <span class="k">return</span>
+    <span class="k">end</span>
+
+    profile.LastCast[abilityId] = os.clock()
+    CombatService:resolveCast(player, abilityId)
+    VfxRelay:FireAllClients(player, abilityId) <span class="c">-- clients only render</span>
+<span class="k">end</span></pre>
+    </div>
+  </section>
+
+  <section class="block reveal" aria-labelledby="eli-systems">
+    <h2 id="eli-systems">Systems Built</h2>
+    <ul class="syslist">
+      <li><strong>Combat framework</strong> — hitbox validation, status effects, and a full ability pipeline.</li>
+      <li><strong>Inventory &amp; trading</strong> — session-locked DataStore profiles with dupe-proof atomic trades.</li>
+      <li><strong>Round system</strong> — lobby → match → results state machine with spectator support.</li>
+      <li><strong>VFX framework</strong> — pooled, client-rendered aura/skill effects driven by lightweight server events.</li>
+    </ul>
+  </section>
+
+  <section class="block reveal" aria-labelledby="eli-vfx">
+    <h2 id="eli-vfx">VFX &amp; Scripting Showcase</h2>
+    <div class="grid">
+      <div class="card" data-source-url="https://x.com/f4keeli/status/2099131882956804525">
+        <div class="thumb has-video"><video class="pf-video" loop muted playsinline webkit-playsinline preload="metadata" disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate noremoteplayback" src="https://cell4.art/VAE/media/videos/tUhH3dWiuViBdGXo.mp4" aria-label="Fire Magic Skill VFX by Eli" title="Tap to expand video"></video></div>
+        <div class="meta"><h3>Fire Magic Skill</h3><p>Grimveil commission</p></div>
+      </div>
+      <div class="card" data-source-url="https://x.com/f4keeli/status/2103565612459172148">
+        <div class="thumb has-video"><video class="pf-video" loop muted playsinline webkit-playsinline preload="metadata" disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate noremoteplayback" src="https://cell4.art/VAE/media/videos/eriQTfrxWXL17IZn.mp4" aria-label="Asta Demon Dweller VFX by Eli" title="Tap to expand video"></video></div>
+        <div class="meta"><h3>Asta Demon Dweller</h3><p>Black Clover · Grimveil</p></div>
+      </div>
+      <div class="card" data-source-url="https://x.com/f4keeli/status/2103797523605238190">
+        <div class="thumb has-video"><video class="pf-video" loop muted playsinline webkit-playsinline preload="metadata" disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate noremoteplayback" src="https://cell4.art/VAE/media/videos/9_idLjI-Njw2XOPx.mp4" aria-label="Tanjiro Water Slash VFX by Eli" title="Tap to expand video"></video></div>
+        <div class="meta"><h3>Tanjiro Water Slash</h3><p>Demon Slayer · Practice VFX</p></div>
+      </div>
+      <div class="card"><div class="thumb has-video"><video class="pf-video" loop muted playsinline webkit-playsinline preload="metadata" disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate noremoteplayback" src="media/videos/08-eli-showcase-clip-1.mp4" aria-label="Eli showcase clip 1" title="Tap to expand video"></video></div><div class="meta"><h3>Showcase 01</h3></div></div>
+      <div class="card"><div class="thumb has-video"><video class="pf-video" loop muted playsinline webkit-playsinline preload="metadata" disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate noremoteplayback" src="media/videos/09-eli-showcase-clip-2.mp4" aria-label="Eli showcase clip 2" title="Tap to expand video"></video></div><div class="meta"><h3>Showcase 02</h3></div></div>
+      <div class="card"><div class="thumb has-video"><video class="pf-video" loop muted playsinline webkit-playsinline preload="metadata" disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate noremoteplayback" src="media/videos/10-eli-showcase-clip-3.mp4" aria-label="Eli showcase clip 3" title="Tap to expand video"></video></div><div class="meta"><h3>Showcase 03</h3></div></div>
+      <div class="card"><div class="thumb has-video"><video class="pf-video" loop muted playsinline webkit-playsinline preload="metadata" disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate noremoteplayback" src="media/videos/11-eli-showcase-clip-4.mp4" aria-label="Eli showcase clip 4" title="Tap to expand video"></video></div><div class="meta"><h3>Showcase 04</h3></div></div>
+      <div class="card"><div class="thumb has-video"><video class="pf-video" loop muted playsinline webkit-playsinline preload="metadata" disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate noremoteplayback" src="media/videos/12-eli-showcase-clip-5.mp4" aria-label="Eli showcase clip 5" title="Tap to expand video"></video></div><div class="meta"><h3>Showcase 05</h3></div></div>
+      <div class="card"><div class="thumb has-video"><video class="pf-video" loop muted playsinline webkit-playsinline preload="metadata" disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate noremoteplayback" src="media/videos/13-eli-showcase-clip-6.mp4" aria-label="Eli showcase clip 6" title="Tap to expand video"></video></div><div class="meta"><h3>Showcase 06</h3></div></div>
+      <div class="card"><div class="thumb has-video"><video class="pf-video" loop muted playsinline webkit-playsinline preload="metadata" disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate noremoteplayback" src="media/videos/14-eli-showcase-clip-7.mp4" aria-label="Eli showcase clip 7" title="Tap to expand video"></video></div><div class="meta"><h3>Showcase 07</h3></div></div>
+      <div class="card"><div class="thumb has-video"><video class="pf-video" loop muted playsinline webkit-playsinline preload="metadata" disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate noremoteplayback" src="media/videos/15-eli-showcase-clip-8.mp4" aria-label="Eli showcase clip 8" title="Tap to expand video"></video></div><div class="meta"><h3>Showcase 08</h3></div></div>
+      <div class="card"><div class="thumb has-video"><video class="pf-video" loop muted playsinline webkit-playsinline preload="metadata" disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate noremoteplayback" src="media/videos/16-eli-showcase-clip-9.mp4" aria-label="Eli showcase clip 9" title="Tap to expand video"></video></div><div class="meta"><h3>Showcase 09</h3></div></div>
+      <div class="card"><div class="thumb has-video"><video class="pf-video" loop muted playsinline webkit-playsinline preload="metadata" disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate noremoteplayback" src="media/videos/22-eli-void-portal-vfx.mp4" aria-label="Eli showcase clip 10" title="Tap to expand video"></video></div><div class="meta"><h3>Showcase 10</h3></div></div>
+      <div class="card"><div class="thumb has-video"><video class="pf-video" loop muted playsinline webkit-playsinline preload="metadata" disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate noremoteplayback" src="media/videos/23-eli-crimson-skill-vfx.mp4" aria-label="Eli showcase clip 11" title="Tap to expand video"></video></div><div class="meta"><h3>Showcase 11</h3></div></div>
+      <div class="card"><div class="thumb has-video"><video class="pf-video" loop muted playsinline webkit-playsinline preload="metadata" disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate noremoteplayback" src="media/videos/2026-07-12 14-38-30.mp4" aria-label="Eli showcase clip 12" title="Tap to expand video"></video></div><div class="meta"><h3>Showcase 12</h3></div></div>
+      <div class="card"><div class="thumb has-video"><video class="pf-video" loop muted playsinline webkit-playsinline preload="metadata" disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate noremoteplayback" src="media/videos/2026-07-18 13-48-30 (1).mp4" aria-label="Eli showcase clip 13" title="Tap to expand video"></video></div><div class="meta"><h3>Showcase 13</h3></div></div>
+      <div class="card"><div class="thumb has-video"><video class="pf-video" loop muted playsinline webkit-playsinline preload="metadata" disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate noremoteplayback" src="media/videos/2026-07-26 14-58-10.mp4" aria-label="Eli showcase clip 14" title="Tap to expand video"></video></div><div class="meta"><h3>Showcase 14</h3></div></div>
+      <div class="card"><div class="thumb has-video"><video class="pf-video" loop muted playsinline webkit-playsinline preload="metadata" disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate noremoteplayback" src="media/videos/2026-07-28 16-57-01.mp4" aria-label="Eli showcase clip 15" title="Tap to expand video"></video></div><div class="meta"><h3>Showcase 15</h3></div></div>
+      <div class="card"><div class="thumb has-video"><video class="pf-video" loop muted playsinline webkit-playsinline preload="metadata" disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate noremoteplayback" src="media/videos/Video Project 4.mp4" aria-label="Eli showcase clip 16" title="Tap to expand video"></video></div><div class="meta"><h3>Showcase 16</h3></div></div>
+      <div class="card"><div class="thumb has-video"><video class="pf-video" loop muted playsinline webkit-playsinline preload="metadata" disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate noremoteplayback" src="media/videos/1c8a0a2469e2412ae0c72bdd1d430d66c80086d9 (1).mov" aria-label="Eli showcase clip 17" title="Tap to expand video"></video></div><div class="meta"><h3>Showcase 17</h3></div></div>
+      <div class="card"><div class="thumb has-video"><video class="pf-video" loop muted playsinline webkit-playsinline preload="metadata" disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate noremoteplayback" src="media/videos/2026-09-22 21-41-05.mp4" aria-label="Eli showcase clip 18" title="Tap to expand video"></video></div><div class="meta"><h3>Showcase 18</h3></div></div>
+    </div>
+  </section>
+
+  <section class="block reveal" aria-labelledby="eli-contact">
+    <h2 id="eli-contact">Contact</h2>
+    <div class="contact-grid">
+      <button class="contact-card dc-copy" data-user="f4keeli" aria-label="Copy Eli's Discord username">
+        <span class="cc-icon">💬</span><span class="cc-info"><b>Discord</b><i>f4keeli</i></span><span class="cp">click to copy</span>
+      </button>
+      <button class="contact-card dc-copy" data-user="F4keEli" aria-label="Copy Eli's Roblox username">
+        <span class="cc-icon">🎮</span><span class="cc-info"><b>Roblox</b><i>F4keEli</i></span><span class="cp">click to copy</span>
+      </button>
+    </div>
+  </section>
+  <footer>Roblox Dev Collective · <a href="#/">back to hub</a></footer>
+</main>
+
+<main id="memories" class="page pp" aria-label="Memories's portfolio">
+  <div class="deco deco-memories" aria-hidden="true"></div>
+  <a class="back-btn" href="#/"><span>←</span> Hub</a>
+  <header class="hero">
+    <span class="role-chip">Map Builder</span>
+    <h1>Memories</h1>
+    <p class="tagline">High-detail worlds, built to be explored — maps with mood, scale and story.</p>
+    <div class="stats">
+      <div class="stat"><b data-count="10" data-suffix="+">0</b><span>Years developing</span></div>
+      <div class="stat"><b data-count="4" data-suffix="+">0</b><span>Years professional</span></div>
+      <div class="stat"><b data-count="3" data-suffix="B+">0</b><span>Visits contributed to</span></div>
+    </div>
+  </header>
+
+  <section class="block reveal" aria-labelledby="memories-about">
+    <h2 id="memories-about">About</h2>
+    <p class="bio">Hi! I'm Memories, a Roblox developer specializing in <strong>building high-detail maps</strong>. I've been developing for 10 years — 4 of them professionally — and have contributed to experiences totaling <strong>3B+ visits</strong>. From fog-drowned ruins to sunlit shrine gardens, I build worlds with atmosphere, readable layouts and performance in mind.</p>
+  </section>
+
+  <section class="block reveal" aria-labelledby="memory-work">
+    <h2 id="memory-work">Selected Work</h2>
+    <div class="grid">
+      <div class="card"><div class="thumb has-img"><span class="cat-pill">Map</span><img src="media/images/26-grey-ruined-stone-city-street-in-fog.jpg" alt="Grey ruined stone city street in fog"></div><div class="meta"><h3></h3><p>Fog-drowned stone streets with shattered arches.</p></div></div>
+      <div class="card"><div class="thumb has-img"><span class="cat-pill">Map</span><img src="media/images/27-rope-bridge-over-a-foggy-grey-chasm-with-floatin.jpg" alt="Rope bridge over a foggy grey chasm with floating rocks"></div><div class="meta"><h3></h3><p>Rope bridge across a collapsing grey chasm.</p></div></div>
+      <div class="card"><div class="thumb has-img"><span class="cat-pill">Map</span><img src="media/images/28-wooden-plank-crossing-under-a-huge-suspended-roc.jpg" alt="Wooden plank crossing under a huge suspended rock"></div><div class="meta"><h3></h3><p>Plank crossing beneath a suspended boulder.</p></div></div>
+      <div class="card"><div class="thumb has-img"><span class="cat-pill">Map</span><img src="media/images/29-misty-green-cavern-with-twisted-stone-trees.jpg" alt="Misty green cavern with twisted stone trees"></div><div class="meta"><h3></h3><p>Twisted stone flora over a misty green abyss.</p></div></div>
+      <div class="card"><div class="thumb has-img"><span class="cat-pill">Map</span><img src="media/images/30-tall-dark-stone-spires-in-blue-fog.jpg" alt="Tall dark stone spires in blue fog"></div><div class="meta"><h3></h3><p>Towering silhouettes lost in blue haze.</p></div></div>
+      <div class="card"><div class="thumb has-img"><span class="cat-pill">Map</span><img src="media/images/31-stylized-japanese-garden-path-with-lanterns-and.jpg" alt="Stylized japanese garden path with lanterns and torii gate"></div><div class="meta"><h3></h3><p>Stylized shrine path with lanterns and blossoms.</p></div></div>
+      <div class="card"><div class="thumb has-img"><span class="cat-pill">Map</span><img src="media/images/32-stylized-garden-with-streams-bamboo-and-cherry-b.jpg" alt="Stylized garden with streams, bamboo and cherry blossoms"></div><div class="meta"><h3></h3><p>Sunlit streams, bamboo and blossom canopies.</p></div></div>
+      <div class="card"><div class="thumb has-img"><span class="cat-pill">Map</span><img src="media/images/33-dark-gothic-marble-hallway-with-glowing-arched-w.jpg" alt="Dark gothic marble hallway with glowing arched windows"></div><div class="meta"><h3></h3><p>Gothic marble hall with glowing tracery windows.</p></div></div>
+      <div class="card"><div class="thumb has-img"><span class="cat-pill">Map</span><img src="media/images/34-gothic-cathedral-atrium-with-teal-torches-and-st.jpg" alt="Gothic cathedral atrium with teal torches and staircase"></div><div class="meta"><h3></h3><p>Torch-lit cathedral atrium with grand stair.</p></div></div>
+      <div class="card"><div class="thumb has-img"><span class="cat-pill">Map</span><img src="media/images/35-pale-green-industrial-city-district-with-catwalk.jpg" alt="Pale green industrial city district with catwalks"></div><div class="meta"><h3></h3><p>Industrial block with catwalks, pipes and arches.</p></div></div>
+    </div>
+  </section>
+
+  <section class="block reveal" aria-labelledby="memories-servers">
+    <h2 id="memories-servers">Server Contributions</h2>
+    <p class="bio" style="margin-bottom:22px">Games and communities I've built maps for:</p>
+    <div class="comm-grid">
+      <div class="comm-item"><b>Hunty Zombies</b><span data-count="672" data-suffix="K+ members">672K+ members</span></div>
+      <div class="comm-item"><b>GHOUL://RE L</b><span data-count="290" data-suffix="K+ members">290K+ members</span></div>
+      <div class="comm-item"><b>Sorcery</b><span data-count="140" data-suffix="K+ members">140K+ members</span></div>
+      <div class="comm-item"><b>Devout</b><span data-count="6.5" data-decimals="1" data-suffix="K+ members">6.5K+ members</span></div>
+      <div class="comm-item"><b>Grand Shinobi</b><span data-count="5" data-suffix="K+ members">5K+ members</span></div>
+      <div class="comm-item"><b>Verdant Moon: Rewritten</b><span data-count="5" data-suffix="K+ members">5K+ members</span></div>
+    </div>
+  </section>
+
+  <section class="block reveal" aria-labelledby="memories-pricing">
+    <h2 id="memories-pricing">Pricing</h2>
+    <div class="price-cats">
+      <div class="pcat"><h3>Maps</h3>
+        <div class="tier"><span class="q q-low">Basic</span><span class="p"><b>$800 – $950 / map</b><span>220K – 270K Robux</span></span></div>
+        <div class="tier"><span class="q q-mid">Medium</span><span class="p"><b>$975 – $1,300 / map</b><span>280K – 370K Robux</span></span></div>
+        <div class="tier"><span class="q q-high">High</span><span class="p"><b>$1,400 – $2,000 / map</b><span>400K – 600K Robux</span></span></div>
+      </div>
+    </div>
+    <div class="bundle-banner">🗺️ It can go much lower than that — it's all about the map!</div>
+  </section>
+
+  <section class="block reveal" aria-labelledby="memories-contact">
+    <h2 id="memories-contact">Contact</h2>
+    <div class="contact-grid">
+      <button class="contact-card dc-copy" data-user="memoriesfromthesea" aria-label="Copy Memories's Discord username">
+        <span class="cc-icon">💬</span><span class="cc-info"><b>Discord</b><i>memoriesfromthesea</i></span><span class="cp">click to copy</span>
+      </button>
+      <button class="contact-card dc-copy" data-user="memoriesfromthesea" aria-label="Copy Memories's Roblox username">
+        <span class="cc-icon">🎮</span><span class="cc-info"><b>Roblox</b><i>memoriesfromthesea</i></span><span class="cp">click to copy</span>
+      </button>
+    </div>
+  </section>
+  <footer>Roblox Dev Collective · <a href="#/">back to hub</a></footer>
+</main>
+
+
+<figure id="lightbox" aria-hidden="true"><img src="" alt=""><figcaption></figcaption></figure>
+<div id="videoLightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Expanded portfolio video">
+  <div class="video-lightbox-shell">
+    <div class="video-lightbox-bar">
+      <div class="video-lightbox-title" id="videoLightboxTitle"></div>
+      <button class="video-lightbox-close" type="button" aria-label="Close expanded video">×</button>
+    </div>
+    <video id="videoLightboxPlayer" controls playsinline webkit-playsinline preload="metadata" controlslist="nodownload noremoteplayback"></video>
+  </div>
+</div>
+
+
+<script>
+(function(){
+  var pages = ["hub","ansel","vex","eli","memories"];
+  var colors = {
+    ansel:["#F5F5F4","#E8B84B"],
+    vex:["#A855F7","#14532d"],
+    eli:["#22C55E","#04160b"],
+    memories:["#D8F5E6","#0c1a12"]
+  };
+  var titles = {hub:"Roblox Dev Collective",ansel:"Ansel — 3D Modeler",vex:"VexMex — Animator",eli:"Eli — Scripter / VFX",memories:"Memories — Map Builder"};
+  var flash = document.getElementById("flash");
+  var wrap = document.getElementById("circleWrap");
+  var navigating = false;
+
+
+  /* per-page ambient decorations */
+  function rand(a,b){ return a + Math.random()*(b-a); }
+  var dA = document.querySelector(".deco-ansel");
+  if(dA){ for(var k=0;k<14;k++){
+    var e = document.createElement("i");
+    if(k%3===0) e.className="o"; else if(k%4===0) e.className="f";
+    e.style.left = rand(2,96)+"%";
+    e.style.top = rand(4,92)+"%";
+    e.style.setProperty("--s", rand(14,42).toFixed(0)+"px");
+    e.style.setProperty("--d", rand(10,22).toFixed(1)+"s");
+    e.style.setProperty("--dl", rand(0,6).toFixed(1)+"s");
+    dA.appendChild(e);
+  }}
+  var dV = document.querySelector(".deco-vex");
+  if(dV){
+    var vc = ["rgba(168,85,247,.55)","rgba(74,222,128,.5)","rgba(255,255,255,.35)"];
+    for(var k=0;k<6;k++){
+      var s = document.createElement("i");
+      s.style.top = rand(5,90)+"%";
+      s.style.left = rand(0,60)+"%";
+      s.style.setProperty("--c", vc[k%vc.length]);
+      s.style.setProperty("--r", rand(-24,-8).toFixed(0)+"deg");
+      s.style.setProperty("--d", rand(6,12).toFixed(1)+"s");
+      s.style.setProperty("--dl", rand(0,9).toFixed(1)+"s");
+      dV.appendChild(s);
+    }
+    var dc = ["#A855F7","#4ADE80","#e9d5ff"];
+    for(var k=0;k<10;k++){
+      var b = document.createElement("b");
+      b.style.left = rand(2,97)+"%";
+      b.style.top = rand(4,94)+"%";
+      b.style.setProperty("--c", dc[k%dc.length]);
+      b.style.setProperty("--d", rand(2.4,4.6).toFixed(1)+"s");
+      b.style.setProperty("--dl", rand(0,4).toFixed(1)+"s");
+      dV.appendChild(b);
+    }
+  }
+  var dE = document.querySelector(".deco-eli");
+  if(dE){
+    for(var k=0;k<18;k++){
+      var r = document.createElement("i");
+      r.style.left = rand(1,99)+"%";
+      r.style.setProperty("--d", rand(4,9).toFixed(1)+"s");
+      r.style.setProperty("--dl", rand(0,8).toFixed(1)+"s");
+      dE.appendChild(r);
+    }
+    for(var k=0;k<8;k++){
+      var p = document.createElement("b");
+      p.style.left = rand(3,96)+"%";
+      p.style.top = rand(5,92)+"%";
+      p.style.setProperty("--d", rand(3,6).toFixed(1)+"s");
+      p.style.setProperty("--dl", rand(0,5).toFixed(1)+"s");
+      p.style.setProperty("--o", rand(.3,.8).toFixed(2));
+      dE.appendChild(p);
+    }
+  }
+
+
+  /* ---- UI sounds (sci-fi) ---- */
+  var AC = window.AudioContext || window.webkitAudioContext, actx = null;
+  function ac(){ actx = actx || new AC(); return actx; }
+  function sweep(f1, f2, dur, type, vol, delay, q){
+    try{
+      var c = ac(), t0 = c.currentTime + (delay||0);
+      var o = c.createOscillator(), g = c.createGain(), flt = c.createBiquadFilter();
+      o.type = type || "sawtooth";
+      o.frequency.setValueAtTime(f1, t0);
+      o.frequency.exponentialRampToValueAtTime(Math.max(f2,1), t0 + dur);
+      flt.type = "bandpass"; flt.Q.value = q || 6;
+      flt.frequency.setValueAtTime(Math.max(f1,f2), t0);
+      flt.frequency.exponentialRampToValueAtTime(Math.min(f1,f2)*1.4, t0 + dur);
+      g.gain.setValueAtTime(0.0001, t0);
+      g.gain.exponentialRampToValueAtTime(vol||0.05, t0 + 0.015);
+      g.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
+      o.connect(flt); flt.connect(g); g.connect(c.destination);
+      o.start(t0); o.stop(t0 + dur + .05);
+    }catch(e){}
+  }
+  function shimmer(f, dur, vol, delay){
+    try{
+      var c = ac(), t0 = c.currentTime + (delay||0);
+      var o = c.createOscillator(), o2 = c.createOscillator(), g = c.createGain();
+      o.type = "sine"; o2.type = "sine";
+      o.frequency.value = f; o2.frequency.value = f * 1.5;
+      g.gain.setValueAtTime(0.0001, t0);
+      g.gain.exponentialRampToValueAtTime(vol||0.03, t0 + .02);
+      g.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
+      o.connect(g); o2.connect(g); g.connect(c.destination);
+      o.start(t0); o2.start(t0); o.stop(t0+dur+.05); o2.stop(t0+dur+.05);
+    }catch(e){}
+  }
+  document.addEventListener("click", function(e){
+    var el = e.target.closest("a,button,.wedge,.card,.comm-item,.tag,.thumb.has-img");
+    if(!el) return;
+    if(el.classList.contains("wedge")){
+      /* warp-gate: rising energy sweep + harmonic shimmer */
+      sweep(160, 1400, .34, "sawtooth", .05, 0, 4);
+      shimmer(1760, .3, .028, .12);
+    } else if(el.closest(".filterbar")){
+      /* holo-panel switch */
+      sweep(1900, 900, .09, "square", .028, 0, 9);
+      shimmer(2400, .08, .018, .04);
+    } else if(el.classList.contains("dc-copy") || el.closest(".contact-card")){
+      /* data-link confirm */
+      sweep(900, 1800, .1, "triangle", .04, 0, 8);
+      sweep(1400, 2600, .12, "triangle", .035, .09, 8);
+    } else {
+      /* soft holo tick */
+      sweep(2400, 1200, .06, "square", .022, 0, 10);
+    }
+  }, true);
+
+  /* ---- external video fallback notice ---- */
+  document.querySelectorAll(".thumb.has-video video").forEach(function(v){
+    v.addEventListener("error", function(){
+      // Ignore intentional unload / not-yet-attached lazy sources
+      var hasSrc = !!(v.getAttribute("src") || v.currentSrc);
+      if(!hasSrc) return;
+      if(v.dataset.lazy === "1") return;
+      if(v.parentElement.querySelector(".vid-note")) return;
+      var n = document.createElement("div");
+      n.className = "vid-note";
+      var external = /^https?:/i.test(v.getAttribute("src") || v.dataset.src || "");
+      n.textContent = external
+        ? "Video failed to load. Check your connection or try again later."
+        : "Video failed to load. Keep the media folder next to index.html (unzip the full package).";
+      v.parentElement.appendChild(n);
+    });
+  });
+
+  var dM = document.querySelector(".deco-memories");
+  if(dM){
+    for(var k=0;k<4;k++){
+      var m = document.createElement("i");
+      m.style.top = rand(8,88)+"%";
+      m.style.setProperty("--d", rand(20,36).toFixed(1)+"s");
+      m.style.setProperty("--dl", rand(-30,0).toFixed(1)+"s");
+      dM.appendChild(m);
+    }
+    for(var k=0;k<6;k++){
+      var isle = document.createElement("b");
+      isle.style.left = rand(3,92)+"%";
+      isle.style.top = rand(8,86)+"%";
+      isle.style.setProperty("--s", rand(34,84).toFixed(0)+"px");
+      isle.style.setProperty("--d", rand(7,13).toFixed(1)+"s");
+      isle.style.setProperty("--dl", rand(0,5).toFixed(1)+"s");
+      dM.appendChild(isle);
+    }
+    for(var k=0;k<12;k++){
+      var sp = document.createElement("u");
+      sp.style.left = rand(2,97)+"%";
+      sp.style.top = rand(30,98)+"%";
+      sp.style.setProperty("--d", rand(7,14).toFixed(1)+"s");
+      sp.style.setProperty("--dl", rand(0,10).toFixed(1)+"s");
+      dM.appendChild(sp);
+    }
+  }
+
+  /* ambient particles */
+  var stars = document.querySelector(".stars");
+  for(var i=0;i<26;i++){
+    var s = document.createElement("i");
+    s.style.left = (Math.random()*100)+"%";
+    s.style.top = (Math.random()*100)+"%";
+    s.style.setProperty("--s",(3.5+Math.random()*5).toFixed(1)+"px");
+    s.style.setProperty("--d",(3.5+Math.random()*5)+"s");
+    s.style.setProperty("--dl",(Math.random()*5)+"s");
+    s.style.setProperty("--o",(0.2+Math.random()*0.45));
+    stars.appendChild(s);
+  }
+
+  /* count-up stats */
+  function countUp(el){
+    var target = parseFloat(el.dataset.count);
+    var dec = parseInt(el.dataset.decimals||"0",10);
+    var suffix = el.dataset.suffix||"";
+    var t0 = null, dur = 1300;
+    function step(t){
+      if(!t0) t0 = t;
+      var p = Math.min((t-t0)/dur,1);
+      var eased = 1-Math.pow(1-p,3);
+      el.textContent = (target*eased).toFixed(dec).replace(/\B(?=(\d{3})+(?!\d))/g,",") + suffix;
+      if(p<1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+
+  var statObs = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){
+        countUp(en.target);
+        statObs.unobserve(en.target);
+      }
+    });
+  },{threshold:.4});
+
+  var observer = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){
+        en.target.classList.add("visible");
+        observer.unobserve(en.target);
+      }
+    });
+  },{threshold:.1});
+
+  function route(){
+    var h = location.hash.replace(/^#\/?/,"") || "hub";
+    if(pages.indexOf(h) === -1) h = "hub";
+    pages.forEach(function(p){
+      document.getElementById(p).classList.toggle("active", p === h);
+    });
+    window.scrollTo(0,0);
+    wrap.classList.remove("leaving");
+    requestAnimationFrame(function(){
+      document.querySelectorAll("#"+h+" .reveal").forEach(function(el){ observer.observe(el); });
+      document.querySelectorAll("#"+h+" [data-count]").forEach(function(el){ statObs.observe(el); });
+    });
+    try{ window.dispatchEvent(new CustomEvent("rdc:pagechange", { detail: { page: h } })); }catch(e){}
+    document.title = titles[h];
+    /* pause videos on route */
+    document.querySelectorAll("video").forEach(function(v){ try{ if(!v.paused) v.pause(); }catch(e){} });
+    /* PROOF-OF-WORK FIX: force reveals + image loads on the active page.
+       Inactive pages use display:none; lazy/IO often leave galleries blank. */
+    var activePage = document.getElementById(h);
+    if(activePage){
+      activePage.querySelectorAll(".reveal").forEach(function(el){
+        el.classList.add("visible");
+      });
+      activePage.querySelectorAll("img").forEach(function(img){
+        // kick the decoder if the image was deferred while hidden
+        if(img.dataset && img.dataset.src && !img.getAttribute("src")){
+          img.src = img.dataset.src;
+        }
+        try{
+          if(typeof img.loading !== "undefined") img.loading = "eager";
+        }catch(e){}
+        // re-trigger load for broken/blank paints after display:none
+        if(img.complete && img.naturalWidth === 0 && img.src){
+          var s = img.src;
+          img.removeAttribute("src");
+          img.src = s;
+        }
+      });
+    }
+  }
+
+  function teleport(target){
+    if(navigating) return;
+    navigating = true;
+    var c = colors[target];
+    flash.style.setProperty("--f1", c[0]);
+    flash.style.setProperty("--f2", c[1]);
+    if(window.matchMedia("(prefers-reduced-motion: reduce)").matches){
+      location.hash = "#/"+target;
+      navigating = false;
+      return;
+    }
+    wrap.classList.add("leaving");
+    flash.classList.remove("go");
+    void flash.offsetWidth;
+    flash.classList.add("go");
+    setTimeout(function(){
+      location.hash = "#/"+target;
+      flash.classList.remove("go");
+      navigating = false;
+    }, 500);
+  }
+
+  document.querySelectorAll(".wedge").forEach(function(w){
+    var go = function(){ teleport(w.dataset.target); };
+    w.addEventListener("click", go);
+    w.addEventListener("keydown", function(e){
+      if(e.key === "Enter" || e.key === " "){ e.preventDefault(); go(); }
+    });
+  });
+
+  /* copy discord username */
+  document.querySelectorAll(".dc-copy").forEach(function(b){
+    b.addEventListener("click", function(){
+      var cp = b.querySelector(".cp");
+      function done(){ cp.textContent = "copied ✓"; setTimeout(function(){ cp.textContent = "click to copy"; }, 1600); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(b.dataset.user).then(done, done);
+      } else { done(); }
+    });
+  });
+
+  /* work category filter */
+  document.querySelectorAll(".filterbar").forEach(function(bar){
+    var grid = bar.parentElement.querySelector(".grid");
+    bar.querySelectorAll("button").forEach(function(btn){
+      btn.addEventListener("click", function(){
+        bar.querySelectorAll("button").forEach(function(b){ b.classList.toggle("on", b === btn); });
+        var f = btn.dataset.filter;
+        grid.querySelectorAll(".card").forEach(function(card){
+          card.classList.toggle("hidden", f !== "all" && card.dataset.cat !== f);
+          // ensure imgs inside newly-shown cards paint
+          if(!card.classList.contains("hidden")){
+            card.querySelectorAll("img").forEach(function(img){
+              if(img.complete && img.naturalWidth === 0 && img.src){
+                var s = img.src; img.removeAttribute("src"); img.src = s;
+              }
+            });
+          }
+        });
+        // keep section visible
+        var sec = bar.closest(".reveal");
+        if(sec) sec.classList.add("visible");
+      });
+    });
+  });
+
+  /* lightbox */
+  var lb = document.getElementById("lightbox");
+  var lbImg = lb.querySelector("img");
+  var lbCap = lb.querySelector("figcaption");
+  document.querySelectorAll(".thumb.has-img").forEach(function(t){
+    t.addEventListener("click", function(){
+      var img = t.querySelector("img");
+      lbImg.src = img.src;
+      lbImg.alt = img.alt;
+      var h3 = t.parentElement.querySelector(".meta h3");
+      lbCap.textContent = h3 ? h3.textContent : "";
+      lb.classList.add("open");
+      document.body.style.overflow = "hidden";
+    });
+  });
+  function closeLb(){ lb.classList.remove("open"); document.body.style.overflow = ""; }
+  lb.addEventListener("click", closeLb);
+  window.addEventListener("keydown", function(e){ if(e.key === "Escape") closeLb(); });
+
+
+
+
+  /* ---- Click-to-play looping videos (mobile-safe, page-scoped) ---- */
+  (function(){
+    var vids = Array.prototype.slice.call(document.querySelectorAll(".thumb.has-video video"));
+    if(!vids.length) return;
+
+    function isMobile(){
+      try{
+        return window.matchMedia("(hover: none) and (pointer: coarse)").matches
+          || window.matchMedia("(max-width: 720px)").matches
+          || /iPhone|iPad|iPod|Android/i.test(navigator.userAgent||"");
+      }catch(e){ return true; }
+    }
+    var mobile = isMobile();
+
+    function pageOf(el){
+      var p = el.closest ? el.closest(".page") : null;
+      return p && p.id ? p.id : "";
+    }
+    function activePageId(){
+      var h = (location.hash || "").replace(/^#\/?/, "") || "hub";
+      if(["hub","ansel","vex","eli","memories"].indexOf(h) === -1) h = "hub";
+      return h;
+    }
+
+    function stripChrome(v){
+      try{
+        v.controls = false;
+        v.removeAttribute("controls");
+        v.loop = true;
+        v.setAttribute("loop", "");
+        v.setAttribute("playsinline", "");
+        v.setAttribute("webkit-playsinline", "");
+        try{ v.playsInline = true; }catch(e){}
+        v.preload = "none";
+        v.setAttribute("preload", "none");
+        if(v.dataset.userUnmuted !== "1"){
+          v.muted = true;
+          v.setAttribute("muted", "");
+        }
+        try{ v.disablePictureInPicture = true; }catch(e){}
+        v.setAttribute("controlslist", "nodownload nofullscreen noremoteplayback");
+      }catch(e){}
+    }
+
+    // Remember original sources once
+    vids.forEach(function(v){
+      try{
+        var src = v.getAttribute("src") || v.dataset.src || "";
+        if(src) v.dataset.src = src;
+        stripChrome(v);
+        // Start detached on mobile — attach only when page active + near view / tap
+        if(mobile && src){
+          v.dataset.lazy = "1";
+          v.removeAttribute("src");
+          try{ v.load(); }catch(e){}
+        }
+      }catch(e){}
+    });
+
+    function unload(v){
+      try{
+        v.pause();
+      }catch(e){}
+      try{
+        if(v.getAttribute("src")){
+          v.dataset.lazy = "1";
+          v.removeAttribute("src");
+          v.load();
+        }
+      }catch(e){}
+      var thumb = v.closest && v.closest(".thumb");
+      if(thumb) thumb.classList.remove("is-playing");
+    }
+
+    function attach(v){
+      try{
+        if(!v.dataset.src) return;
+        if(v.getAttribute("src") === v.dataset.src) {
+          stripChrome(v);
+          return;
+        }
+        v.dataset.lazy = "0";
+        v.setAttribute("src", v.dataset.src);
+        v.setAttribute("preload", "metadata");
+        stripChrome(v);
+        v.preload = "metadata";
+        try{ v.load(); }catch(e){}
+      }catch(e){}
+    }
+
+    function syncToActivePage(){
+      var ap = activePageId();
+      vids.forEach(function(v){
+        try{
+          var pid = pageOf(v);
+          if(pid && pid !== ap){
+            // free memory for hidden portfolios (critical for Vex/Eli on phones)
+            unload(v);
+          }
+        }catch(e){}
+      });
+    }
+
+    // Observe only within document; attach when visible AND on active page
+    var vo = null;
+    if("IntersectionObserver" in window){
+      vo = new IntersectionObserver(function(entries){
+        var ap = activePageId();
+        entries.forEach(function(en){
+          var v = en.target;
+          try{
+            if(pageOf(v) !== ap){ unload(v); return; }
+            if(en.isIntersecting){
+              attach(v);
+            } else if(mobile){
+              // keep memory low on phones while scrolling long reels
+              if(v.paused) unload(v);
+              else {
+                try{ v.pause(); }catch(e){}
+                var thumb = v.closest && v.closest(".thumb");
+                if(thumb) thumb.classList.remove("is-playing");
+              }
+            }
+          }catch(e){}
+        });
+      }, { root: null, rootMargin: "120px 0px", threshold: 0.01 });
+      vids.forEach(function(v){ try{ vo.observe(v); }catch(e){} });
+    }
+
+    function setPlayingUI(v, on){
+      try{
+        var thumb = v.closest && v.closest(".thumb");
+        if(thumb) thumb.classList.toggle("is-playing", !!on);
+      }catch(e){}
+    }
+
+    function pauseVideo(v){
+      try{ v.pause(); }catch(e){}
+      setPlayingUI(v, false);
+    }
+
+    function pauseOthers(except){
+      vids.forEach(function(v){
+        if(v !== except) pauseVideo(v);
+      });
+    }
+
+    function playVideo(v){
+      try{
+        attach(v);
+        stripChrome(v);
+        pauseOthers(v);
+        v.muted = false;
+        v.removeAttribute("muted");
+        v.dataset.userUnmuted = "1";
+        var p = v.play();
+        if(p && typeof p.then === "function"){
+          p.then(function(){ setPlayingUI(v, true); }).catch(function(){
+            // autoplay policies: fall back to muted loop
+            try{
+              v.muted = true;
+              v.setAttribute("muted", "");
+              v.play().then(function(){ setPlayingUI(v, true); }).catch(function(){});
+            }catch(e){}
+          });
+        } else {
+          setPlayingUI(v, true);
+        }
+      }catch(e){}
+    }
+
+    var videoLb = document.getElementById("videoLightbox");
+    var videoLbPlayer = document.getElementById("videoLightboxPlayer");
+    var videoLbTitle = document.getElementById("videoLightboxTitle");
+    var videoLbClose = videoLb ? videoLb.querySelector(".video-lightbox-close") : null;
+    var videoLbSource = null;
+
+    function closeVideoLightbox(){
+      if(!videoLb || !videoLbPlayer) return;
+      try{ videoLbPlayer.pause(); }catch(e){}
+      try{
+        videoLbPlayer.removeAttribute("src");
+        videoLbPlayer.load();
+      }catch(e){}
+      videoLb.classList.remove("open");
+      videoLb.setAttribute("aria-hidden", "true");
+      document.body.classList.remove("video-lightbox-open");
+      if(videoLbSource){ setPlayingUI(videoLbSource, false); }
+      videoLbSource = null;
+    }
+
+    function openVideoLightbox(v){
+      if(!videoLb || !videoLbPlayer){ playVideo(v); return; }
+      var src = (v.dataset && v.dataset.src) || v.getAttribute("src") || v.currentSrc || "";
+      if(!src) return;
+      pauseOthers(v);
+      pauseVideo(v);
+      videoLbSource = v;
+      var card = v.closest ? v.closest(".card") : null;
+      var h3 = card ? card.querySelector(".meta h3") : null;
+      videoLbTitle.textContent = h3 && h3.textContent ? h3.textContent : (v.getAttribute("aria-label") || "Portfolio video");
+      videoLbPlayer.src = src;
+      videoLbPlayer.muted = false;
+      videoLbPlayer.volume = 1;
+      videoLb.classList.add("open");
+      videoLb.setAttribute("aria-hidden", "false");
+      document.body.classList.add("video-lightbox-open");
+      try{ videoLbPlayer.load(); }catch(e){}
+      try{
+        var p = videoLbPlayer.play();
+        if(p && typeof p.catch === "function") p.catch(function(){});
+      }catch(e){}
+    }
+
+    function toggleFromEvent(e){
+      try{
+        if(!e.target || !e.target.closest) return;
+        var thumb = e.target.closest(".thumb.has-video");
+        if(!thumb) return;
+        var v = thumb.querySelector("video");
+        if(!v) return;
+        e.preventDefault();
+        e.stopPropagation();
+        openVideoLightbox(v);
+      }catch(err){}
+    }
+
+    var lastToggleAt = 0;
+    function gatedToggle(e){
+      var now = Date.now();
+      if(now - lastToggleAt < 320) return;
+      lastToggleAt = now;
+      toggleFromEvent(e);
+    }
+    document.addEventListener("click", gatedToggle, true);
+
+    if(videoLb){
+      videoLb.addEventListener("click", function(e){
+        if(e.target === videoLb) closeVideoLightbox();
+      });
+    }
+    if(videoLbClose){
+      videoLbClose.addEventListener("click", function(e){
+        e.preventDefault();
+        e.stopPropagation();
+        closeVideoLightbox();
+      });
+    }
+    window.addEventListener("keydown", function(e){
+      if(e.key === "Escape" && videoLb && videoLb.classList.contains("open")){
+        closeVideoLightbox();
+      }El
+    });
+
+    vids.forEach(function(v){
+      try{
+        v.addEventListener("play", function(){ setPlayingUI(v, true); pauseOthers(v); });
+        v.addEventListener("pause", function(){ setPlayingUI(v, false); });
+        v.addEventListener("loadeddata", function(){ stripChrome(v); });
+        v.addEventListener("error", function(){
+          // ignore unload/lazy empty-src errors
+          if(!v.getAttribute("src") || v.dataset.lazy === "1") return;
+        });
+      }catch(e){}
+    });
+
+    // Called from route() via custom event so page switches free memory
+    window.addEventListener("rdc:pagechange", function(){
+      try{
+        closeVideoLightbox();
+        vids.forEach(pauseVideo);
+        syncToActivePage();
+        // re-check intersections on the newly active page
+        var ap = activePageId();
+        vids.forEach(function(v){
+          try{
+            if(pageOf(v) === ap){
+              // force a gentle attach for first couple of in-page videos later via IO
+              // ensure observer re-evaluates:
+              if(vo){ vo.unobserve(v); vo.observe(v); }
+            }
+          }catch(e){}
+        });
+      }catch(e){}
+    });
+
+    // initial
+    try{ syncToActivePage(); }catch(e){}
+  })();
+
+
+
+
+  window.addEventListener("hashchange", route);
+  route();
+})();
+</script>
+<!-- Roblox Dev Collective -->
+</body>
+</html>
