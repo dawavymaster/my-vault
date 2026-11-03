@@ -27,7 +27,7 @@ From `D:\24243\SmashBrain.rar` (84,006 files, ~143 GB): **80,729 files (2.7 GB) 
 | `.png` | 2,741 | 485 MB | no (gitignored) |
 | `.webp` / `.gif` / `.svg` | 73 | 39 MB | no (gitignored) |
 
-Import changes: `Economy.md` → `SB-Economy.md` (name clashed with GDD Economy); 38 links pinned to LihFolk paths; lint and graphify skip this folder.
+Import changes: `Graph/Economy.md` → `Graph/SB-Economy.md` (name clashed with GDD Economy; verified present, same 512 B size, so no `.md` was lost); 38 links pinned to LihFolk paths; lint and graphify skip this folder.
 
 ## Left out (still only in the rar)
 | Type | Files | Size | Where |
