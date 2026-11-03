@@ -54,6 +54,8 @@ type HeatState = {
 	tokens: number, -- rate-limit bucket
 	tokensAt: number, -- os.clock() of the last refill
 	warned: boolean, -- rate-limit warning logged once per player
+	riseRate: number, -- heat/s while held (Heat Sinks research lowers it)
+	penalty: number, -- overheat seconds (Cryo Vents research lowers it)
 }
 
 type Fields = {
@@ -134,10 +136,21 @@ function HeatService.Register(self: HeatService, player: Player)
 		tokens = Config.OVERCLOCK_RATE,
 		tokensAt = os.clock(),
 		warned = false,
+		riseRate = Config.HEAT_RISE_PER_SEC,
+		penalty = Config.OVERHEAT_PENALTY,
 	}
 	player:SetAttribute("Heat", 0)
 	player:SetAttribute("Overclock", false)
 	player:SetAttribute("OverheatUntil", nil)
+end
+
+-- Research modifiers from DropperService (on join and after each purchase). A running penalty keeps its end time.
+function HeatService.SetModifiers(self: HeatService, player: Player, riseMult: number, penalty: number)
+	local s = self._states[player]
+	if s then
+		s.riseRate = Config.HEAT_RISE_PER_SEC * riseMult
+		s.penalty = penalty
+	end
 end
 
 -- (speed multiplier for the drop interval, droppers halted?) for this frame.
@@ -205,10 +218,10 @@ function HeatService._tick(self: HeatService, dt: number, now: number)
 			player:SetAttribute("OverheatUntil", nil)
 		end
 
-		local heat, overheated = Config.stepHeat(s.heat, s.holding and s.overheatUntil == 0, dt)
+		local heat, overheated = Config.stepHeat(s.heat, s.holding and s.overheatUntil == 0, dt, s.riseRate)
 		s.heat = heat
 		if overheated then
-			s.overheatUntil = now + Config.OVERHEAT_PENALTY
+			s.overheatUntil = now + s.penalty
 			s.holding = false
 			player:SetAttribute("Overclock", false)
 			player:SetAttribute("OverheatUntil", s.overheatUntil)

@@ -28,9 +28,9 @@ A short snapshot of **what the agent is doing right now**: current task, files i
 | **Active task** | — (idle) |
 | **Backlog item** | Last closed: `T-045` (Dropper built ad hoc, no backlog id) |
 | **Files in play** | `Projects/Dropper/**` (factory layer added, see [[Projects/Dropper/README#8. Space Mining Factory]]) |
-| **Last command** | Dropper factory: Forge/Heat/Splitter services + FactoryController; Studio playtest probe |
-| **Last result** | pass: luau-lsp clean, spec 15/15, probe 108 merges / 0 rejected, heat + overheat verified |
-| **Next step** | Give Research Data a sink (research tree); then `/graphify --update` |
+| **Last command** | Dropper research tree (4 RD upgrades) + Studio probe |
+| **Last result** | pass: luau-lsp clean, spec 18/18, probe: unlock, RD cost, stats, tier-2 drops, heat, x2 credits |
+| **Next step** | — (factory + research done); `/graphify --update` when ready |
 
 ### Decisions This Task
 - `Knowledge/` MOCs link to existing LihFolk notes; new notes are written only for real gaps (no duplicates)

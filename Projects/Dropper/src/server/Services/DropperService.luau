@@ -200,6 +200,7 @@ function DropperService._publish(_self: DropperService, player: Player, state: P
 	state.currencyValue.Value = state.profile.currency
 	state.researchValue.Value = state.profile.research
 	if state.plot then
+		HeatService:SetModifiers(player, state.stats.heatRiseMult, state.stats.overheatPenalty)
 		local model = state.plot.model
 		model:SetAttribute("ForgeEnabled", state.stats.forge) -- display only
 		local forgePart = model:FindFirstChild("Forge")
@@ -291,6 +292,9 @@ function DropperService._drop(
 	local value = stats.ballValue * stats.multiplier
 
 	for _ = 1, count do
+		-- Ore Grade research: some drops start at tier 2, worth exactly what a merge would make.
+		local tier = if stats.tier2Chance > 0 and self._rng:NextNumber() < stats.tier2Chance then 2 else 1
+		local oreValue = if tier == 2 then Config.mergeValue(1, value, value) :: number else value
 		local earliestEntry = now + Config.FALL_TIME
 		local entryAt = math.max(earliestEntry, state.lastEntryAt + gap)
 		if entryAt - earliestEntry > interval then
@@ -298,7 +302,7 @@ function DropperService._drop(
 		end
 		state.lastEntryAt = entryAt
 		local arriveAt = entryAt + travel
-		local ore = OrePool.acquire(1, value, "belt") -- every drop is tier 1; the forge makes the rest
+		local ore = OrePool.acquire(tier, oreValue, "belt")
 		ore.arriveAt = arriveAt
 		table.insert(state.balls, ore)
 		table.insert(self._outbox, {
@@ -306,7 +310,7 @@ function DropperService._drop(
 			spawnAt = entryAt - Config.FALL_TIME,
 			entryAt = entryAt,
 			arriveAt = arriveAt,
-			value = value,
+			value = oreValue,
 		})
 	end
 end
@@ -319,7 +323,7 @@ end
 function DropperService._route(self: DropperService, player: Player, ore: OrePool.Ore, now: number)
 	local state = self._states[player]
 	local plot = if state then state.plot else nil
-	if not (plot and SplitterService:Route(player, plot.model.Name, ore, now)) then
+	if not (state and plot and SplitterService:Route(player, plot.model.Name, ore, now, state.stats.creditMult)) then
 		OrePool.release(ore)
 	end
 end
@@ -377,11 +381,19 @@ function DropperService._onBuy(self: DropperService, player: Player, id: unknown
 	if cost == nil then
 		return fail("Max level")
 	end
-	if profile.currency < cost then
-		return fail("Not enough Currency")
+	-- Research upgrades are paid in Research Data, everything else in Currency.
+	local paysResearch = Config.costCurrency(upgradeId) == "Research"
+	if paysResearch then
+		if profile.research < cost then
+			return fail("Not enough Research Data")
+		end
+		profile.research -= cost
+	else
+		if profile.currency < cost then
+			return fail("Not enough Currency")
+		end
+		profile.currency -= cost
 	end
-
-	profile.currency -= cost
 	profile.upgrades[upgradeId] = level + 1
 	state.stats = Config.computeStats(profile.upgrades)
 	self:_publish(player, state)

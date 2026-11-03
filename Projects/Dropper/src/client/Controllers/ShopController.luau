@@ -151,6 +151,10 @@ function ShopController.Start(self: ShopController)
 
 	-- leaderstats is created by the server once data loads.
 	local leaderstats = self._player:WaitForChild("leaderstats")
+	local research = leaderstats:WaitForChild("Research Data") :: NumberValue
+	self._maid:Give(research.Changed:Connect(function()
+		self:_render() -- research rows turn green when affordable
+	end))
 	local currency = leaderstats:WaitForChild("Currency") :: NumberValue
 	local last = currency.Value
 	self._maid:Give(currency.Changed:Connect(function()
@@ -171,10 +175,12 @@ end
 -- State read (display copies only)
 --------------------------------------------------------------------------------
 
-function ShopController._readState(self: ShopController): (number, Config.Levels, number)
+function ShopController._readState(self: ShopController): (number, Config.Levels, number, number)
 	local leaderstats = self._player:FindFirstChild("leaderstats")
 	local currencyValue = leaderstats and leaderstats:FindFirstChild("Currency")
 	local currency = if currencyValue and currencyValue:IsA("NumberValue") then currencyValue.Value else 0
+	local researchValue = leaderstats and leaderstats:FindFirstChild("Research Data")
+	local research = if researchValue and researchValue:IsA("NumberValue") then researchValue.Value else 0
 
 	local levels = Config.newLevels()
 	for _, id in Config.order() do
@@ -182,7 +188,7 @@ function ShopController._readState(self: ShopController): (number, Config.Levels
 		levels[id] = if typeof(v) == "number" then v else 0
 	end
 	local total = self._player:GetAttribute("TotalEarned")
-	return currency, levels, if typeof(total) == "number" then total else 0
+	return currency, levels, if typeof(total) == "number" then total else 0, research
 end
 
 --------------------------------------------------------------------------------
@@ -190,7 +196,7 @@ end
 --------------------------------------------------------------------------------
 
 function ShopController._render(self: ShopController)
-	local currency, levels, totalEarned = self:_readState()
+	local currency, levels, totalEarned, research = self:_readState()
 	if self._currencyLabel then
 		self._currencyLabel.Text = `$ {Config.formatNumber(currency)}`
 	end
@@ -210,8 +216,10 @@ function ShopController._render(self: ShopController)
 			row.buy.Text = "MAX"
 			row.buy.BackgroundColor3 = COLORS.cannot
 		else
-			row.buy.Text = `$ {Config.formatNumber(cost)}`
-			row.buy.BackgroundColor3 = if currency >= cost then COLORS.buy else COLORS.cannot
+			local paysResearch = Config.costCurrency(id) == "Research"
+			local wallet = if paysResearch then research else currency
+			row.buy.Text = if paysResearch then `RD {Config.formatNumber(cost)}` else `$ {Config.formatNumber(cost)}`
+			row.buy.BackgroundColor3 = if wallet >= cost then COLORS.buy else COLORS.cannot
 		end
 	end
 end

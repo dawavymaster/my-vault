@@ -100,7 +100,15 @@ end
 
 -- Sends an ore down Path A or B. Accepts only loose ores ("belt" straight from the conveyor,
 -- "out" from the forge); anything else is a duplicate hand-off and is refused.
-function SplitterService.Route(self: SplitterService, player: Player, plotName: string, ore: Ore, now: number): boolean
+-- `creditMult` scales Path A Credits (Cargo Contracts research); Path B ignores it.
+function SplitterService.Route(
+	self: SplitterService,
+	player: Player,
+	plotName: string,
+	ore: Ore,
+	now: number,
+	creditMult: number
+): boolean
 	if (ore.state ~= "belt" and ore.state ~= "out") or not Config.isOreTier(ore.tier) then
 		log:Warn("Route", `Rejected ore in state '{ore.state}'`, "GEN_001", { oreId = ore.id })
 		return false
@@ -109,7 +117,7 @@ function SplitterService.Route(self: SplitterService, player: Player, plotName: 
 	local path: Config.Path = if Config.splitPath(ore.tier) == "B" then "B" else "A" -- keeps the singleton type
 	ore.state = "transit"
 	ore.path = path
-	ore.amount = if path == "A" then ore.value else Config.researchFor(ore.value)
+	ore.amount = if path == "A" then ore.value * creditMult else Config.researchFor(ore.value)
 	ore.arriveAt = now + Config.PATH_TRAVEL_TIME
 
 	local list = self._transit[player]

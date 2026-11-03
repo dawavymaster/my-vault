@@ -144,7 +144,16 @@ flowchart LR
 - **Splitter:** the reward lands when the ore reaches the pod or terminal. Route records are pooled and reused after `FireAllClients`, which serializes them immediately.
 - **Balance (2026-11-04 playtest):** with chain merges at threshold 3, fast plots sent every ore to Research and Credits stopped. Tuned to threshold 4 and wait 1.5 s: slow plot gives +123 Credits / 0 RD per 12 s, fast plot +156 Credits / +10 RD per 12 s.
 - **Tests:** `DropperConfig.spec` 15/15. Studio probe: 108 merges, 0 rejected. Heat matches 15/s and 5/s. Overheat halts drops and drains the belt. A hold during the penalty is ignored. Bad payloads log `NET_101`, spam logs `NET_102`. Ores render on the side paths.
-- **Next:** Research Data has no sink yet (e.g. a research tree unlocking tiers or a higher forge cap).
+- **Research tree** (Research Data sink): 4 shop rows priced in RD. They unlock once the Combiner Forge is owned, and the server deducts `profile.research` in `_onBuy`.
+
+| Research | Effect per level | Cap | Base cost | Growth |
+|---|---|---|---|---|
+| Ore Grade | +4% chance a drop is tier 2 (worth a merge) | 10 | 25 | 1.5 |
+| Heat Sinks | heat rise × 0.9 | 5 | 40 | 1.6 |
+| Cryo Vents | overheat penalty −4 s (30 → 10) | 5 | 40 | 1.6 |
+| Cargo Contracts | +10% Path A Credits | 10 | 60 | 1.45 |
+
+- **Research playtest (2026-11-04):** locked before the Forge; "Not enough Research Data" when broke; 30 levels cost exactly the expected RD with 0 Currency spent. At caps: belt 33% tier 2, heat 8.86/s, penalty 10 s, Path A pays ×2. Shop shows "RD 25" in green. Spec 18/18.
 
 ## Related
 - [[Tycoon Plots and Droppers End to End]] · [[Pricing Curves and Upgrade Costs]] · [[Object Pooling]] · [[Tycoon Plot Layout and Plot Assignment]]

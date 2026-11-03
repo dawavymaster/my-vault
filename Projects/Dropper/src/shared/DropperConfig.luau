@@ -18,7 +18,8 @@
 -- Types
 --------------------------------------------------------------------------------
 
--- One of: "BallValue" | "DropperSpeed" | "ConveyorSpeed" | "MultiDrop" | "BallMultiplier" | "CombinerForge".
+-- One of: "BallValue" | "DropperSpeed" | "ConveyorSpeed" | "MultiDrop" | "BallMultiplier" | "CombinerForge",
+-- or a Research upgrade: "OreGrade" | "HeatSinks" | "CryoVents" | "CargoContracts".
 -- Kept as `string` because strict mode widens string singletons in generic for-loops;
 -- getUpgrade() asserts and isUpgradeId() checks untrusted input at runtime.
 export type UpgradeId = string
@@ -37,7 +38,10 @@ export type UpgradeDef = {
 	baseCost: number, -- cost of level 0 -> 1
 	growth: number, -- cost = floor(baseCost * growth ^ level)
 	unlock: Unlock,
+	pays: CostCurrency?, -- what the cost is paid in; nil = "Currency"
 }
+
+export type CostCurrency = "Currency" | "Research"
 
 export type Levels = { [UpgradeId]: number }
 
@@ -49,6 +53,10 @@ export type Stats = {
 	extraBallChance: number, -- 0..1, chance of one extra ball per drop
 	multiplier: number, -- applied to every ball
 	forge: boolean, -- Combiner Forge owned: belt ores go through the merge queue
+	tier2Chance: number, -- 0..1, chance a drop is already tier 2 (Ore Grade)
+	heatRiseMult: number, -- multiplies HEAT_RISE_PER_SEC (Heat Sinks)
+	overheatPenalty: number, -- seconds droppers stay off after overheating (Cryo Vents)
+	creditMult: number, -- multiplies Path A Credits (Cargo Contracts)
 }
 
 -- Space Mining factory (README §8).
@@ -108,6 +116,12 @@ Config.HEAT_DECAY_PER_SEC = 5 -- while released
 Config.OVERHEAT_PENALTY = 30 -- seconds every dropper on the plot stays off after reaching HEAT_MAX
 Config.HEAT_TICK = 0.1 -- fixed simulation step (10 Hz)
 Config.OVERCLOCK_RATE = 8 -- max hold start/stop messages per second per player (token bucket)
+
+-- Research tree (bought with Research Data; unlocked by owning the Combiner Forge)
+Config.ORE_GRADE_PER_LEVEL = 0.04 -- +4% chance per level that a drop is tier 2 (max 40%)
+Config.HEAT_SINK_FACTOR = 0.9 -- heat rise *= 0.9 per level (5 levels: x0.59)
+Config.CRYO_VENT_SECONDS = 4 -- -4 s overheat penalty per level (5 levels: 30 s -> 10 s)
+Config.CARGO_CONTRACT_PER_LEVEL = 0.1 -- +10% Path A Credits per level (10 levels: x2)
 
 -- Splitter (SplitterService)
 Config.SPLITTER_RESEARCH_MIN_TIER = 4 -- tier >= this takes Path B (Research Terminal); lower takes Path A (Cargo Pod)
@@ -178,10 +192,63 @@ local UPGRADES: { [UpgradeId]: UpgradeDef } = {
 		growth = 1,
 		unlock = { kind = "TotalEarned", amount = 1_000 },
 	},
+
+	-- Research tree: paid in Research Data (Splitter Path B), so it only opens once the Forge exists.
+	OreGrade = {
+		id = "OreGrade",
+		name = "Ore Grade",
+		description = "Research: +4% chance a drop is already tier 2.",
+		maxLevel = 10,
+		baseCost = 25,
+		growth = 1.5,
+		unlock = { kind = "UpgradeLevel", id = "CombinerForge", level = 1 },
+		pays = "Research",
+	},
+	HeatSinks = {
+		id = "HeatSinks",
+		name = "Heat Sinks",
+		description = "Research: Overclock heats up 10% slower.",
+		maxLevel = 5,
+		baseCost = 40,
+		growth = 1.6,
+		unlock = { kind = "UpgradeLevel", id = "CombinerForge", level = 1 },
+		pays = "Research",
+	},
+	CryoVents = {
+		id = "CryoVents",
+		name = "Cryo Vents",
+		description = "Research: overheat shutdown 4 s shorter.",
+		maxLevel = 5,
+		baseCost = 40,
+		growth = 1.6,
+		unlock = { kind = "UpgradeLevel", id = "CombinerForge", level = 1 },
+		pays = "Research",
+	},
+	CargoContracts = {
+		id = "CargoContracts",
+		name = "Cargo Contracts",
+		description = "Research: +10% Credits from the Cargo Pod.",
+		maxLevel = 10,
+		baseCost = 60,
+		growth = 1.45,
+		unlock = { kind = "UpgradeLevel", id = "CombinerForge", level = 1 },
+		pays = "Research",
+	},
 }
 
 local ORDER: { UpgradeId } =
-	{ "BallValue", "DropperSpeed", "ConveyorSpeed", "MultiDrop", "CombinerForge", "BallMultiplier" }
+	{
+		"BallValue",
+		"DropperSpeed",
+		"ConveyorSpeed",
+		"MultiDrop",
+		"CombinerForge",
+		"BallMultiplier",
+		"OreGrade",
+		"HeatSinks",
+		"CryoVents",
+		"CargoContracts",
+	}
 -- Display order in the shop (a function so the element type stays `UpgradeId` across modules).
 function Config.order(): { UpgradeId }
 	return ORDER
@@ -200,6 +267,11 @@ end
 -- Safe check for untrusted strings (remote arguments, saved data keys).
 function Config.isUpgradeId(value: unknown): boolean
 	return typeof(value) == "string" and UPGRADES[value :: UpgradeId] ~= nil
+end
+
+-- What an upgrade's cost is paid in.
+function Config.costCurrency(id: UpgradeId): CostCurrency
+	return Config.getUpgrade(id).pays or "Currency"
 end
 
 -- Cost to go from `level` to `level + 1`. nil when already at max.
@@ -262,6 +334,10 @@ function Config.computeStats(levels: Levels): Stats
 		extraBallChance = math.clamp(Config.MULTI_DROP_PER_LEVEL * lvl(levels, "MultiDrop"), 0, 1),
 		multiplier = Config.MULTIPLIER_PER_LEVEL ^ lvl(levels, "BallMultiplier"),
 		forge = lvl(levels, "CombinerForge") >= 1,
+		tier2Chance = math.clamp(Config.ORE_GRADE_PER_LEVEL * lvl(levels, "OreGrade"), 0, 1),
+		heatRiseMult = Config.HEAT_SINK_FACTOR ^ lvl(levels, "HeatSinks"),
+		overheatPenalty = math.max(1, Config.OVERHEAT_PENALTY - Config.CRYO_VENT_SECONDS * lvl(levels, "CryoVents")),
+		creditMult = 1 + Config.CARGO_CONTRACT_PER_LEVEL * lvl(levels, "CargoContracts"),
 	}
 end
 
@@ -287,6 +363,17 @@ function Config.effectText(id: UpgradeId, levels: Levels): string
 		return pair(`{math.round(now.extraBallChance * 100)}%`, `{math.round(nxt.extraBallChance * 100)}%`)
 	elseif id == "CombinerForge" then
 		return pair(if now.forge then "On" else "Off", "On")
+	elseif id == "OreGrade" then
+		return pair(`{math.round(now.tier2Chance * 100)}% T2`, `{math.round(nxt.tier2Chance * 100)}% T2`)
+	elseif id == "HeatSinks" then
+		local function rate(s: Stats): string
+			return string.format("%.1f heat/s", Config.HEAT_RISE_PER_SEC * s.heatRiseMult)
+		end
+		return pair(rate(now), rate(nxt))
+	elseif id == "CryoVents" then
+		return pair(`{now.overheatPenalty}s`, `{nxt.overheatPenalty}s`)
+	elseif id == "CargoContracts" then
+		return pair(string.format("x%.1f", now.creditMult), string.format("x%.1f", nxt.creditMult))
 	else
 		return pair(`x{now.multiplier}`, `x{nxt.multiplier}`)
 	end
@@ -329,9 +416,10 @@ end
 
 -- One fixed step of the heat model. Returns the new heat and true when this step overheats.
 -- The caller forces `holding` false while the plot is in its overheat penalty.
-function Config.stepHeat(heat: number, holding: boolean, dt: number): (number, boolean)
+-- `riseRate` defaults to HEAT_RISE_PER_SEC (Heat Sinks lower it).
+function Config.stepHeat(heat: number, holding: boolean, dt: number, riseRate: number?): (number, boolean)
 	if holding then
-		local nextHeat = heat + Config.HEAT_RISE_PER_SEC * dt
+		local nextHeat = heat + (riseRate or Config.HEAT_RISE_PER_SEC) * dt
 		if nextHeat >= Config.HEAT_MAX then
 			return Config.HEAT_MAX, true
 		end
