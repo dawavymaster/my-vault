@@ -88,7 +88,7 @@ export type Path = "A" | "B" -- A: Cargo Pod (Credits), B: Research Terminal (Re
 local Config = {}
 
 Config.STORE_NAME = "DropperData_v1"
-Config.DATA_VERSION = 4 -- v2: + research; v3: + unlockedResearch; v4: + rebirths (missing -> 0)
+Config.DATA_VERSION = 5 -- v2: + research; v3: + unlockedResearch; v4: + rebirths; v5: + drones, equippedDrones
 Config.PLOT_TAG = "DropperPlot" -- CollectionService tag on every plot Model
 
 Config.BASE_DROP_INTERVAL = 2.0 -- seconds, level 0

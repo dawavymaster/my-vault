@@ -21,6 +21,7 @@ local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local RunService = game:GetService("RunService")
 
 local Config = require(ReplicatedStorage:WaitForChild("DropperConfig"))
+local DroneConfig = require(ReplicatedStorage:WaitForChild("DroneConfig"))
 local Logger = require(ReplicatedStorage:WaitForChild("Logger"))
 local Maid = require(ReplicatedStorage:WaitForChild("Maid"))
 
@@ -50,7 +51,12 @@ export type Profile = {
 	upgrades: Config.Levels,
 	unlockedResearch: Config.Unlocked, -- set of owned tech-tree nodes; added in DATA_VERSION 3
 	rebirths: number, -- completed rebirths; added in DATA_VERSION 4
+	-- Mining Drones (DATA_VERSION 5). Never reset by RebirthService.
+	drones: { [string]: StoredDrone }, -- unique id -> record
+	equippedDrones: { string }, -- ids, at most DroneConfig.MAX_EQUIPPED, each in `drones`
 }
+
+export type StoredDrone = { rarity: DroneConfig.Rarity, hatchedAt: number }
 
 type Stored = { lock: { jobId: string, time: number }?, data: { [string]: any } }
 
@@ -126,6 +132,40 @@ function DataService.sanitize(raw: unknown): Profile
 		end
 	end
 
+	-- Drones: keep valid records only (string id, known rarity), at most MAX_OWNED. Equipped ids must
+	-- exist, be unique and number at most MAX_EQUIPPED. v4 and older saves have neither key -> empty.
+	local drones: { [string]: StoredDrone } = {}
+	local owned = 0
+	local rawDrones = data.drones
+	if typeof(rawDrones) == "table" then
+		for id, rec in rawDrones :: { [any]: any } do
+			if owned >= DroneConfig.MAX_OWNED then
+				break
+			end
+			if
+				typeof(id) == "string"
+				and #id <= DroneConfig.MAX_ID_LENGTH
+				and typeof(rec) == "table"
+				and DroneConfig.isRarity(rec.rarity)
+			then
+				drones[id] = { rarity = rec.rarity, hatchedAt = nonNegativeNumber(rec.hatchedAt, 0) }
+				owned += 1
+			end
+		end
+	end
+	local equipped: { string } = {}
+	local rawEquipped = data.equippedDrones
+	if typeof(rawEquipped) == "table" then
+		for _, id in rawEquipped :: { any } do
+			if #equipped >= DroneConfig.MAX_EQUIPPED then
+				break
+			end
+			if typeof(id) == "string" and drones[id] and not table.find(equipped, id) then
+				table.insert(equipped, id)
+			end
+		end
+	end
+
 	local currency = nonNegativeNumber(data.currency, Config.STARTING_CURRENCY)
 	return {
 		version = Config.DATA_VERSION, -- v1 -> v2: `research` missing, defaults to 0 below
@@ -135,6 +175,8 @@ function DataService.sanitize(raw: unknown): Profile
 		upgrades = levels,
 		unlockedResearch = unlocked,
 		rebirths = math.clamp(math.floor(nonNegativeNumber(data.rebirths, 0)), 0, Config.MAX_REBIRTHS),
+		drones = drones,
+		equippedDrones = equipped,
 	}
 end
 
@@ -239,6 +281,8 @@ function DataService._save(self: DataService, player: Player, release: boolean):
 	local snapshot = table.clone(profile)
 	snapshot.upgrades = table.clone(profile.upgrades)
 	snapshot.unlockedResearch = table.clone(profile.unlockedResearch)
+	snapshot.drones = table.clone(profile.drones) -- records are never mutated after a hatch, so a shallow copy is safe
+	snapshot.equippedDrones = table.clone(profile.equippedDrones)
 
 	self._pendingSaves += 1
 	local ok = withRetry("Save", function()

@@ -12,6 +12,10 @@
 	PurchaseResearchNode RemoteFunction Client -> Server (nodeId: string) -> (success: boolean, message: string)
 	GetResearchTree      RemoteFunction Client -> Server () -> ResearchTreeState?   display copy of server state
 	Rebirth              RemoteFunction Client -> Server () -> (success: boolean, message: string)
+	EquipDrone           RemoteFunction Client -> Server (droneId: string, equip: boolean) -> (success, message)
+	GetDrones            RemoteFunction Client -> Server () -> DroneInventory?
+	DronesChanged        RemoteEvent    Server -> Client (DroneInventory)  after every hatch / equip (own player only)
+	(Hatching has no remote: the Drone Pod's ProximityPrompt.Triggered fires on the server.)
 ]]
 
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
@@ -44,6 +48,15 @@ export type OreRoute = {
 export type ResearchNodeState = "Owned" | "Purchasable" | "Unaffordable" | "Locked"
 export type ResearchTreeState = { research: number, nodes: { [string]: ResearchNodeState } }
 
+-- A player's drones as the server sees them. Sent only to that player.
+export type DroneRecord = { id: string, rarity: string, hatchedAt: number }
+export type DroneInventory = {
+	drones: { DroneRecord },
+	equipped: { string }, -- drone ids, at most DroneConfig.MAX_EQUIPPED
+	hatched: DroneRecord?, -- set on the push right after a hatch
+	message: string?, -- hatch refusal reason ("Need 50K Currency", ...)
+}
+
 export type RemoteName =
 	"BuyUpgrade"
 	| "BallsSpawned"
@@ -52,6 +65,9 @@ export type RemoteName =
 	| "PurchaseResearchNode"
 	| "GetResearchTree"
 	| "Rebirth"
+	| "EquipDrone"
+	| "GetDrones"
+	| "DronesChanged"
 
 local Remotes = {}
 
@@ -93,7 +109,7 @@ function Remotes.createBallsSpawned(): RemoteEvent
 end
 
 -- SERVER. Idempotent, does not yield. For OreRouted and Overclock.
-function Remotes.createEvent(name: "OreRouted" | "Overclock"): RemoteEvent
+function Remotes.createEvent(name: "OreRouted" | "Overclock" | "DronesChanged"): RemoteEvent
 	local f = folder()
 	local existing = f:FindFirstChild(name)
 	if existing and existing:IsA("RemoteEvent") then
@@ -106,7 +122,9 @@ function Remotes.createEvent(name: "OreRouted" | "Overclock"): RemoteEvent
 end
 
 -- SERVER. Idempotent, does not yield. For the Research Tech Tree.
-function Remotes.createFunction(name: "PurchaseResearchNode" | "GetResearchTree" | "Rebirth"): RemoteFunction
+function Remotes.createFunction(
+	name: "PurchaseResearchNode" | "GetResearchTree" | "Rebirth" | "EquipDrone" | "GetDrones"
+): RemoteFunction
 	local f = folder()
 	local existing = f:FindFirstChild(name)
 	if existing and existing:IsA("RemoteFunction") then

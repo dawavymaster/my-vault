@@ -24,9 +24,10 @@ tags:
 ReplicatedStorage
   DropperConfig (ModuleScript)    upgrade catalog + all balance math (shared)
   DropperRemotes (ModuleScript)   remote registry
+  DroneConfig (ModuleScript)      drone rarities, odds, boosts, boost math (shared)
   Maid, Logger, ErrorCodes        vault shared modules (src/shared)
-  DropperNet (Folder, runtime)    BuyUpgrade, PurchaseResearchNode, GetResearchTree, Rebirth (RemoteFunctions)
-                                  BallsSpawned, OreRouted, Overclock (RemoteEvents)
+  DropperNet (Folder, runtime)    BuyUpgrade, PurchaseResearchNode, GetResearchTree, Rebirth, EquipDrone, GetDrones (RemoteFunctions)
+                                  BallsSpawned, OreRouted, Overclock, DronesChanged (RemoteEvents)
 ServerScriptService
   Runtime (Script)                loads Services: Init() all, then Start()
   OrePool (ModuleScript)          pooled server ore records + state machine (not a Service)
@@ -39,6 +40,7 @@ ServerScriptService
     SplitterService               tier routing to Path A / B, delayed rewards, OreRouted batches
     ResearchService               Research Tech Tree: prerequisites, RD purchase, effects, HasResearch / CanRebirth
     RebirthService                Rebirth: Supernova gate + Currency cost, reset run, permanent ore value bonus
+    DroneService                  Mining Drones: Drone Pod hatch (gacha), equip (max 3), boosts -> DropperService
 StarterPlayer.StarterPlayerScripts
   Runtime (LocalScript)           loads Controllers
   Controllers (Folder)
@@ -47,6 +49,8 @@ StarterPlayer.StarterPlayerScripts
     FactoryController             Research Data counter, Heat bar, hold-to-Overclock button (V / R2)
     ResearchController            Research Terminal panel: node cards + connector lines (R / gamepad X)
     RebirthController             REBIRTH button (after Supernova Protocol) + confirm dialog
+    DroneController               equipped drones follow every player (pooled anchored parts, lerped)
+    DroneInventoryController      DRONES (G) hangar: cards, EQUIP/UNEQUIP, hatch toasts
 StarterGui                        empty: UI is built by ShopController
   (runtime) DropperUI > Currency, ShopButton, Shop > List > Row_<Id>, Toast
 Workspace
@@ -117,6 +121,7 @@ type Stored = { lock: { jobId: string, time: number }?, data: Profile }
 type Profile = { version: number, currency: number, totalEarned: number, research: number, upgrades: { [UpgradeId]: number } }
 ```
 - `DATA_VERSION` 2 added `research`; v1 saves load with `research = 0` (`DataService.sanitize`).
+- `DATA_VERSION` 5 added `drones: { [guid]: { rarity, hatchedAt } }` and `equippedDrones: { guid }`. Sanitize keeps only valid records (at most 200) and equipped ids that exist, are unique and number at most 3. Older saves load with both empty.
 - `DATA_VERSION` 4 added `rebirths` (integer, clamped 0..`MAX_REBIRTHS`).
 - `DATA_VERSION` 3 added `unlockedResearch: { [nodeId]: true }`. Sanitize keeps only known nodes stored as `true` and drops any node whose prerequisite is missing.
 
@@ -203,6 +208,42 @@ flowchart TD
   - After a rebirth: Currency 0; BallValue and Forge at 0; OreGrade 2, RD 777 and the tree kept; Rebirths leaderstat 1.
   - New ores are worth 1.5 at tier 1 and 3.75 at tier 2.
   - The test save was restored from a snapshot afterwards.
+
+## 11. Mining Drones
+| Drone | Odds | Boost |
+|---|---|---|
+| Scrapper | 60% | +10% ore value |
+| Welder | 30% | +15% dropper speed |
+| Plasma-Bot | 9% | +50% ore value |
+| Void-Walker | 1% | +100% ore value, +25% dropper speed |
+
+- **Hatch:**
+  - At the Drone Pod (tag `DronePod`, built by `BuildPlots` at 0, 4, 30), via a server-side ProximityPrompt with a 0.5 s hold. Each hatch costs 50K Currency and gives one drone.
+  - There's a 1 s cooldown, and the check, deduct and insert run in one non-yielding block. The result is pushed with `DronesChanged`.
+  - RNG: one engine-seeded `Random.new()` per server. `rollFromUnit` is the pure mapping, and weights are asserted to sum to 100.
+- **Equip:**
+  - `EquipDrone(id, bool)` validates in order: a 0.2 s cooldown (`NET_102`), then type and length (`NET_101`), ownership (`NET_101`), duplicates, and the cap of 3.
+  - The `EquippedDrones` attribute replicates each player's equipped drones so every client can draw the followers.
+- **Math** (`DroneConfig`, the only place it lives):
+  - `finalOreMultiplier = 1 + sumDroneOreBonus + REBIRTH_BONUS × rebirths`. Ore value = `ballValue × BallMultiplier × finalOreMultiplier`.
+  - `finalSpeedMultiplier = (1 + sumDroneSpeedBonus) × overclock`. Drop interval = `dropInterval / finalSpeedMultiplier`.
+  - The rebirth bonus is now additive with drones; with no drones it equals the old ×(1 + 0.5r).
+- **Rebirth:** `RebirthService` never touches `drones` or `equippedDrones`.
+- **Followers:** anchored client-only parts, moved with exponential lerp. They need no physics and no network ownership. At most 45 parts, hidden beyond 150 studs, and they snap if more than 40 studs behind (respawn or teleport).
+- **Playtest (2026-11-04):** specs 22/22 + 6/6. The seeded 100k-roll distribution is within 0.5 points of each weight.
+  - Hatching: with too little Currency, "Need 50.0K Currency"; a second hatch at once, "Slow down". 4 hatches cost exactly 200K.
+  - Equip validation:
+    - Malformed requests (number id, string bool, 100-char id) return "Invalid request".
+    - A spoofed GUID returns "You don't own that drone".
+    - A 4th equip returns "Max 3".
+    - A duplicate equip returns "Already equipped"; unequipping something not equipped returns "Not equipped".
+    - Spam returns "Slow down".
+  - Boosts: Void-Walker + Plasma-Bot + Scrapper give ore 1.6 and speed 0.25. With 2 rebirths, the belt ore value was 21.6, the expected ballValue × 3.6.
+  - Rebirth kept all 4 drones and the 3 equipped.
+  - Sanitize dropped bad and duplicate entries.
+  - After a real DataStore rejoin, all 4 drones and the 3 equipped came back.
+  - 3 followers floated about 5 studs from the character and hid on unequip.
+  - The test save was restored.
 
 ## Related
 - [[Tycoon Plots and Droppers End to End]] · [[Pricing Curves and Upgrade Costs]] · [[Object Pooling]] · [[Tycoon Plot Layout and Plot Assignment]]

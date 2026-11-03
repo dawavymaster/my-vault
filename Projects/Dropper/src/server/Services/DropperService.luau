@@ -28,6 +28,7 @@ local RunService = game:GetService("RunService")
 local Workspace = game:GetService("Workspace")
 
 local Config = require(ReplicatedStorage:WaitForChild("DropperConfig"))
+local DroneConfig = require(ReplicatedStorage:WaitForChild("DroneConfig"))
 local Logger = require(ReplicatedStorage:WaitForChild("Logger"))
 local Maid = require(ReplicatedStorage:WaitForChild("Maid"))
 local Remotes = require(ReplicatedStorage:WaitForChild("DropperRemotes"))
@@ -73,6 +74,7 @@ type Fields = {
 	_states: { [Player]: PlayerState },
 	_lastBuy: { [Player]: number },
 	_outbox: { Remotes.BallSpawn },
+	_droneBoosts: { [Player]: DroneConfig.Boosts }, -- set by DroneService (kept apart: callback order)
 	_lastBroadcast: number,
 	_buyRemote: RemoteFunction?,
 	_spawnRemote: RemoteEvent?,
@@ -90,6 +92,7 @@ function DropperService.new(): DropperService
 		_states = {},
 		_lastBuy = {},
 		_outbox = {},
+		_droneBoosts = {},
 		_lastBroadcast = 0,
 		_buyRemote = nil,
 		_spawnRemote = nil,
@@ -141,6 +144,7 @@ function DropperService.Start(self: DropperService)
 		end
 		self._states[player] = nil
 		self._lastBuy[player] = nil
+		self._droneBoosts[player] = nil
 	end))
 
 	-- One shared loop for every plot (Memory-Management: no per-ball threads or tweens).
@@ -228,12 +232,15 @@ function DropperService._step(self: DropperService, now: number)
 		if plot then
 			-- 1. Drop on schedule. If the server hitched, skip missed drops instead of bursting.
 			--    Overheat halts every dropper on the plot; Overclock divides the interval.
-			local speed, halted = HeatService:GetDropModifiers(player)
+			-- Drones: finalSpeedMultiplier = (1 + sumDroneSpeedBonus) * overclock (DroneConfig).
+			local overclock, halted = HeatService:GetDropModifiers(player)
+			local drones = self._droneBoosts[player]
+			local speed = DroneConfig.finalSpeedMultiplier(if drones then drones.speed else 0, overclock)
 			local interval = state.stats.dropInterval / speed
 			if halted then
 				state.nextDropAt = math.max(state.nextDropAt, now + interval) -- no burst on restart
 			elseif now >= state.nextDropAt then
-				self:_drop(state, plot, now, interval)
+				self:_drop(state, plot, now, interval, if drones then drones.ore else 0)
 				state.nextDropAt += interval
 				if state.nextDropAt < now then
 					state.nextDropAt = now + interval
@@ -291,13 +298,16 @@ function DropperService._drop(
 	state: PlayerState,
 	plot: PlotService.PlotInfo,
 	now: number,
-	interval: number
+	interval: number,
+	droneOre: number
 )
 	local stats = state.stats
 	local count = if self._rng:NextNumber() < stats.extraBallChance then 2 else 1
 	local gap = Config.BALL_SPACING / stats.beltSpeed
 	local travel = plot.beltLength / stats.beltSpeed
-	local value = stats.ballValue * stats.multiplier * stats.rebirthMult
+	-- finalOreMultiplier = 1 + sumDroneOreBonus + rebirthBonus (additive; DroneConfig).
+	local oreMult = DroneConfig.finalOreMultiplier(droneOre, Config.REBIRTH_BONUS * state.profile.rebirths)
+	local value = stats.ballValue * stats.multiplier * oreMult
 
 	for _ = 1, count do
 		-- Ore Grade research: some drops start at tier 2, worth exactly what a merge would make.
@@ -411,6 +421,11 @@ end
 --------------------------------------------------------------------------------
 -- Public API (for future services: rebirth, game passes, admin tools)
 --------------------------------------------------------------------------------
+
+-- Equipped drone boosts (absolute sums from DroneConfig.computeBoosts; calling again replaces them).
+function DropperService.SetDroneBoosts(self: DropperService, player: Player, boosts: DroneConfig.Boosts)
+	self._droneBoosts[player] = { ore = boosts.ore, speed = boosts.speed }
+end
 
 -- Recomputes stats from the profile and republishes everything (after a rebirth or other bulk change).
 function DropperService.RefreshStats(self: DropperService, player: Player)

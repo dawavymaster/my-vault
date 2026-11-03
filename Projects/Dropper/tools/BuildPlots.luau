@@ -158,4 +158,23 @@ for i = 1, PLOT_COUNT do
 	plot.Parent = folder
 end
 folder.Parent = Workspace
-print(`[BuildPlots] built {PLOT_COUNT} plots`)
+
+-- Drone Pod (Mining Drones gacha) near spawn, in front of the plot row. DroneService adds the
+-- ProximityPrompt to anything tagged "DronePod"; this is just the capsule.
+local oldPod = Workspace:FindFirstChild("DronePod")
+if oldPod then
+	oldPod:Destroy()
+end
+local pod = Instance.new("Model")
+pod.Name = "DronePod"
+local podBase = part(pod, "Base", Vector3.new(10, 1, 10), CFrame.new(0, 0.5, 30), Color3.fromRGB(40, 40, 55), Enum.Material.Metal)
+local capsule = part(pod, "Capsule", Vector3.new(6, 6, 6), CFrame.new(0, 4, 30), Color3.fromRGB(150, 90, 255), Enum.Material.Glass)
+capsule.Shape = Enum.PartType.Ball
+capsule.Transparency = 0.35
+local core = part(pod, "Core", Vector3.new(2.5, 2.5, 2.5), CFrame.new(0, 4, 30), Color3.fromRGB(200, 120, 255), Enum.Material.Neon)
+core.Shape = Enum.PartType.Ball
+core.CanCollide = false
+pod.PrimaryPart = podBase
+CollectionService:AddTag(capsule, "DronePod")
+pod.Parent = Workspace
+print(`[BuildPlots] built {PLOT_COUNT} plots + Drone Pod`)
