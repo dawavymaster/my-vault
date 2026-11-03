@@ -70,6 +70,7 @@ Read this first to find exact paths ([[Workflow-Rules#13. Index-First Lookup]]).
 | **Deployment** | |
 | `Deployment/CI-CD-Pipelines.md` | Build, test, release |
 | `Deployment/Pipeline-Template.yml` | CI config template |
+| `Deployment/Launch-Checklist.md` | Store page, first 60 s, analytics, live-ops metrics, changelog |
 | **Workflows** | |
 | `Workflows/Memory-Compaction.md` | Working-memory compaction rule |
 | `Workflows/Validation-Loop.md` | Luau compile checks |
@@ -116,6 +117,7 @@ Read this first to find exact paths ([[Workflow-Rules#13. Index-First Lookup]]).
 | **QA** | |
 | `QA/Bug-Tracker.md` | Luau bug log |
 | `QA/Playtest-Checklist.md` | Pre-playtest verification steps |
+| `QA/Playtest-Log.md` | Player feedback per playtest session |
 | **Macros / Templates** | |
 | `Macros/Prompt-Library.md` | Reusable agent prompts |
 | `Templates/Project Template.md` | Obsidian project template |
