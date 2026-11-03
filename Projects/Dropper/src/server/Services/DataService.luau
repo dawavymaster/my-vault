@@ -54,9 +54,10 @@ export type Profile = {
 	-- Mining Drones (DATA_VERSION 5). Never reset by RebirthService.
 	drones: { [string]: StoredDrone }, -- unique id -> record
 	equippedDrones: { string }, -- ids, at most DroneConfig.MAX_EQUIPPED, each in `drones`
+	scrap: number, -- Scrap from salvaging (DATA_VERSION 6). Never reset by RebirthService.
 }
 
-export type StoredDrone = { rarity: DroneConfig.Rarity, hatchedAt: number }
+export type StoredDrone = { rarity: DroneConfig.Rarity, hatchedAt: number, level: number } -- level added in v6
 
 type Stored = { lock: { jobId: string, time: number }?, data: { [string]: any } }
 
@@ -148,7 +149,12 @@ function DataService.sanitize(raw: unknown): Profile
 				and typeof(rec) == "table"
 				and DroneConfig.isRarity(rec.rarity)
 			then
-				drones[id] = { rarity = rec.rarity, hatchedAt = nonNegativeNumber(rec.hatchedAt, 0) }
+				drones[id] = {
+					rarity = rec.rarity,
+					hatchedAt = nonNegativeNumber(rec.hatchedAt, 0),
+					-- v5 records have no level -> 1; corrupt values are clamped into 1..MAX_LEVEL.
+					level = math.clamp(math.floor(nonNegativeNumber(rec.level, 1)), 1, DroneConfig.MAX_LEVEL),
+				}
 				owned += 1
 			end
 		end
@@ -177,6 +183,7 @@ function DataService.sanitize(raw: unknown): Profile
 		rebirths = math.clamp(math.floor(nonNegativeNumber(data.rebirths, 0)), 0, Config.MAX_REBIRTHS),
 		drones = drones,
 		equippedDrones = equipped,
+		scrap = math.floor(nonNegativeNumber(data.scrap, 0)),
 	}
 end
 
@@ -281,7 +288,12 @@ function DataService._save(self: DataService, player: Player, release: boolean):
 	local snapshot = table.clone(profile)
 	snapshot.upgrades = table.clone(profile.upgrades)
 	snapshot.unlockedResearch = table.clone(profile.unlockedResearch)
-	snapshot.drones = table.clone(profile.drones) -- records are never mutated after a hatch, so a shallow copy is safe
+	-- Drone records ARE mutated (level-up), so copy each one: the write must match the scrap it paid with.
+	local drones: { [string]: StoredDrone } = {}
+	for id, rec in profile.drones do
+		drones[id] = table.clone(rec)
+	end
+	snapshot.drones = drones
 	snapshot.equippedDrones = table.clone(profile.equippedDrones)
 
 	self._pendingSaves += 1

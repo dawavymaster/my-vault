@@ -4,14 +4,20 @@
 	Drone hangar UI, built in code:
 	  DroneUI (ScreenGui)
 	    DronesButton (TextButton)   bottom right, above the Overclock widget (also G / gamepad L1)
-	    Panel (Frame)               header (owned n/MAX, equipped k/3, total boost), close button
-	      Grid (ScrollingFrame)     one card per drone: name in rarity colour, boost, hatch date, EQUIP/UNEQUIP
+	    Panel (Frame)               header (owned, equipped, boost, Scrap), SALVAGE (n) button, close button
+	      Grid (ScrollingFrame)     one card per drone: name + level, boost at that level, hatch date,
+	                                EQUIP/UNEQUIP, LV UP (Scrap cost) and SCRAP (select for salvage)
 	    Toast (TextLabel)           hatch results and server messages
 
 	Read-only reflection of the server: the inventory comes from GetDrones (first open) and
-	DronesChanged (pushed after every hatch / equip). Clicking EQUIP only sends EquipDrone(id, bool);
-	the server checks ownership, the cap and duplicates, then pushes the new inventory, which is
-	what re-renders the cards. Nothing here changes state locally.
+	DronesChanged (pushed after every hatch / equip / salvage / level-up). Buttons only send ids:
+	EquipDrone(id, bool), LevelUpDrone(id), SalvageDrones({ ids }). The server derives every value
+	(rarity, cost, yield, level) itself, then pushes the new inventory, which is what re-renders the
+	cards and the Scrap balance. Button states (disabled at Lv 5, too little Scrap, equipped) are
+	display hints from that server copy; the server re-checks all of them.
+	Salvage is two-step on purpose (destructive): SCRAP on a card only SELECTS it (client-only state),
+	then SALVAGE (n) in the header sends the batch. Selections of drones that vanish or get equipped
+	are dropped on every render.
 
 	Standards: System/Security-Standards (intent only; payload shape-checked), System/Memory-Management
 	(Maid owns the ScreenGui; card connections die with the cards), System/Tech-Stack §4.
@@ -38,6 +44,9 @@ local COLORS = {
 	unequip = Color3.fromRGB(190, 80, 70),
 	cannot = Color3.fromRGB(80, 82, 95),
 	accent = Color3.fromRGB(150, 90, 255),
+	level = Color3.fromRGB(60, 150, 230),
+	scrap = Color3.fromRGB(205, 140, 60),
+	selected = Color3.fromRGB(230, 90, 60),
 }
 
 type Fields = {
@@ -45,6 +54,10 @@ type Fields = {
 	_player: Player,
 	_equipRemote: RemoteFunction?,
 	_stateRemote: RemoteFunction?,
+	_salvageRemote: RemoteFunction?,
+	_levelRemote: RemoteFunction?,
+	_salvageButton: TextButton?,
+	_selected: { [string]: boolean }, -- drones marked for salvage (client-only selection)
 	_panel: Frame?,
 	_grid: ScrollingFrame?,
 	_header: TextLabel?,
@@ -65,6 +78,10 @@ function DroneInventoryController.new(): DroneInventoryController
 		_player = Players.LocalPlayer,
 		_equipRemote = nil,
 		_stateRemote = nil,
+		_salvageRemote = nil,
+		_levelRemote = nil,
+		_salvageButton = nil,
+		_selected = {},
 		_panel = nil,
 		_grid = nil,
 		_header = nil,
@@ -104,6 +121,14 @@ function DroneInventoryController.Start(self: DroneInventoryController)
 	if state and state:IsA("RemoteFunction") then
 		self._stateRemote = state
 	end
+	local salvage = Remotes.waitFor("SalvageDrones")
+	local level = Remotes.waitFor("LevelUpDrone")
+	if salvage and salvage:IsA("RemoteFunction") then
+		self._salvageRemote = salvage
+	end
+	if level and level:IsA("RemoteFunction") then
+		self._levelRemote = level
+	end
 	if changed and changed:IsA("RemoteEvent") then
 		self._maid:Give(changed.OnClientEvent:Connect(function(payload: unknown)
 			self:_onPayload(payload)
@@ -127,7 +152,7 @@ local function parse(payload: unknown): Remotes.DroneInventory?
 		return nil
 	end
 	local p = payload :: { [string]: any }
-	if typeof(p.drones) ~= "table" or typeof(p.equipped) ~= "table" then
+	if typeof(p.drones) ~= "table" or typeof(p.equipped) ~= "table" or typeof(p.scrap) ~= "number" then
 		return nil
 	end
 	local function record(raw: any): Remotes.DroneRecord?
@@ -136,8 +161,9 @@ local function parse(payload: unknown): Remotes.DroneInventory?
 			and typeof(raw.id) == "string"
 			and DroneConfig.isRarity(raw.rarity)
 			and typeof(raw.hatchedAt) == "number"
+			and typeof(raw.level) == "number"
 		then
-			return { id = raw.id, rarity = raw.rarity, hatchedAt = raw.hatchedAt }
+			return { id = raw.id, rarity = raw.rarity, hatchedAt = raw.hatchedAt, level = raw.level }
 		end
 		return nil
 	end
@@ -157,6 +183,7 @@ local function parse(payload: unknown): Remotes.DroneInventory?
 	return {
 		drones = drones,
 		equipped = equipped,
+		scrap = p.scrap,
 		hatched = record(p.hatched),
 		message = if typeof(p.message) == "string" then p.message else nil,
 	}
@@ -204,6 +231,7 @@ function DroneInventoryController._render(self: DroneInventoryController)
 
 	local isEquipped: { [string]: boolean } = {}
 	local rarities: { string } = {}
+	local levels: { number } = {}
 	local byId: { [string]: Remotes.DroneRecord } = {}
 	for _, d in inv.drones do
 		byId[d.id] = d
@@ -213,12 +241,32 @@ function DroneInventoryController._render(self: DroneInventoryController)
 		local d = byId[id]
 		if d then
 			table.insert(rarities, d.rarity)
+			table.insert(levels, d.level)
 		end
 	end
-	local boosts = DroneConfig.computeBoosts(rarities) -- display only; the server computed its own
+	local boosts = DroneConfig.computeBoosts(rarities, levels) -- display only; the server computed its own
 	header.Text = `Drones {#inv.drones}/{DroneConfig.MAX_OWNED} · Equipped {#inv.equipped}/{DroneConfig.MAX_EQUIPPED} · Ore +{math.round(
 		boosts.ore * 100
-	)}% · Speed +{math.round(boosts.speed * 100)}%`
+	)}% · Speed +{math.round(boosts.speed * 100)}% · Scrap {inv.scrap}`
+
+	-- Drop selections the server state no longer allows (salvaged, equipped), then label SALVAGE.
+	local selectedCount, selectedYield = 0, 0
+	for id in self._selected do
+		local d = byId[id]
+		if not d or isEquipped[id] then
+			self._selected[id] = nil
+		else
+			selectedCount += 1
+			selectedYield += DroneConfig.scrapYield(d.rarity)
+		end
+	end
+	local salvageButton = self._salvageButton
+	if salvageButton then
+		salvageButton.Text = if selectedCount > 0
+			then `SALVAGE {selectedCount} (+{selectedYield} Scrap)`
+			else "SELECT DRONES TO SCRAP"
+		salvageButton.BackgroundColor3 = if selectedCount > 0 then COLORS.selected else COLORS.cannot
+	end
 
 	-- Equipped first, then rarest, then newest.
 	local rank: { [string]: number } = {}
@@ -245,7 +293,7 @@ function DroneInventoryController._render(self: DroneInventoryController)
 	end
 	local full = #inv.equipped >= DroneConfig.MAX_EQUIPPED
 	for order, d in sorted do
-		self:_card(grid, d, order, isEquipped[d.id] == true, full)
+		self:_card(grid, d, order, isEquipped[d.id] == true, full, inv.scrap)
 	end
 end
 
@@ -255,7 +303,8 @@ function DroneInventoryController._card(
 	d: Remotes.DroneRecord,
 	order: number,
 	equipped: boolean,
-	full: boolean
+	full: boolean,
+	scrap: number
 )
 	local def = DroneConfig.get(d.rarity)
 	local card = Instance.new("Frame")
@@ -282,21 +331,26 @@ function DroneInventoryController._card(
 		l.Text = text
 		l.Parent = card
 	end
-	line("Name", def.name, 6, 22, def.color, Enum.Font.FredokaOne)
-	line("Boost", DroneConfig.boostText(def.id), 30, 16, COLORS.text, Enum.Font.GothamMedium)
+	line("Name", `{def.name}  Lv {d.level}`, 6, 22, def.color, Enum.Font.FredokaOne)
+	line("Boost", DroneConfig.boostText(def.id, d.level), 30, 16, COLORS.text, Enum.Font.GothamMedium)
 	line("Hatched", os.date("Hatched %b %d", d.hatchedAt), 48, 14, COLORS.muted, Enum.Font.Gotham)
 
-	local button = Instance.new("TextButton")
-	button.Name = "Equip"
-	button.AnchorPoint = Vector2.new(0.5, 1)
-	button.Position = UDim2.new(0.5, 0, 1, -8)
-	button.Size = UDim2.new(1, -16, 0, 32)
-	button.Font = Enum.Font.FredokaOne
-	button.TextScaled = true
-	button.TextColor3 = COLORS.text
-	local bc = Instance.new("UICorner")
-	bc.CornerRadius = UDim.new(0, 8)
-	bc.Parent = button
+	local function makeButton(name: string, pos: UDim2, size: UDim2): TextButton
+		local b = Instance.new("TextButton")
+		b.Name = name
+		b.Position = pos
+		b.Size = size
+		b.Font = Enum.Font.FredokaOne
+		b.TextScaled = true
+		b.TextColor3 = COLORS.text
+		local corner = Instance.new("UICorner")
+		corner.CornerRadius = UDim.new(0, 8)
+		corner.Parent = b
+		b.Parent = card
+		return b
+	end
+
+	local button = makeButton("Equip", UDim2.fromOffset(8, 68), UDim2.new(1, -16, 0, 30))
 	if equipped then
 		button.Text = "UNEQUIP"
 		button.BackgroundColor3 = COLORS.unequip
@@ -307,10 +361,44 @@ function DroneInventoryController._card(
 		button.Text = "EQUIP"
 		button.BackgroundColor3 = COLORS.equip
 	end
-	button.Parent = card
 	button.Activated:Connect(function() -- dies with the card on the next render
 		self:_requestEquip(d.id, not equipped)
 	end)
+
+	-- LV UP: disabled at max level or when Scrap is short (server re-checks both).
+	local levelButton = makeButton("LevelUp", UDim2.fromOffset(8, 104), UDim2.new(0.5, -12, 0, 30))
+	local cost = DroneConfig.levelCost(d.rarity, d.level)
+	local canLevel = cost ~= nil and scrap >= cost
+	levelButton.Text = if cost == nil then "MAX LV" else `LV UP {cost}`
+	levelButton.BackgroundColor3 = if canLevel then COLORS.level else COLORS.cannot
+	levelButton.AutoButtonColor = canLevel
+	levelButton.Activated:Connect(function()
+		if canLevel then
+			self:_requestLevel(d.id)
+		end
+	end)
+
+	-- SCRAP: toggles selection for the batch salvage; disabled while equipped.
+	local scrapButton = makeButton("Scrap", UDim2.new(0.5, 4, 0, 104), UDim2.new(0.5, -12, 0, 30))
+	local yield = DroneConfig.scrapYield(d.rarity)
+	local selected = self._selected[d.id] == true
+	scrapButton.Text = if equipped then "EQUIPPED" elseif selected then `✓ +{yield}` else `SCRAP +{yield}`
+	scrapButton.BackgroundColor3 = if equipped then COLORS.cannot elseif selected then COLORS.selected else COLORS.scrap
+	scrapButton.AutoButtonColor = not equipped
+	scrapButton.Activated:Connect(function()
+		if not equipped then
+			if selected then
+				self._selected[d.id] = nil
+			else
+				self._selected[d.id] = true
+			end
+			self:_render()
+		end
+	end)
+	if selected then
+		stroke.Color = COLORS.selected
+		stroke.Thickness = 3
+	end
 	card.Parent = grid
 end
 
@@ -333,6 +421,46 @@ function DroneInventoryController._requestEquip(self: DroneInventoryController, 
 			self:_showToast(if typeof(message) == "string" then message else "Refused", COLORS.text)
 		end
 		-- On success the server already pushed DronesChanged, which re-renders.
+	end)
+end
+
+function DroneInventoryController._requestLevel(self: DroneInventoryController, id: string)
+	local remote = self._levelRemote
+	if not remote or self._pending then
+		return
+	end
+	self._pending = true
+	task.spawn(function()
+		local ok, success, message = pcall(remote.InvokeServer, remote, id)
+		self._pending = false
+		local text = if ok and typeof(message) == "string" then message else "Request failed, try again"
+		self:_showToast(text, if ok and success == true then COLORS.level else COLORS.text)
+	end)
+end
+
+-- Sends the selected ids as one batch; the server validates all of them or none.
+function DroneInventoryController._requestSalvage(self: DroneInventoryController)
+	local remote = self._salvageRemote
+	if not remote or self._pending then
+		return
+	end
+	local ids: { string } = {}
+	for id in self._selected do
+		table.insert(ids, id)
+	end
+	if #ids == 0 then
+		return
+	end
+	self._pending = true
+	task.spawn(function()
+		local ok, success, message = pcall(remote.InvokeServer, remote, ids)
+		self._pending = false
+		if ok and success == true then
+			table.clear(self._selected)
+		end
+		local text = if ok and typeof(message) == "string" then message else "Request failed, try again"
+		self:_showToast(text, if ok and success == true then COLORS.scrap else COLORS.text)
+		self:_render() -- the server push already arrived on success; this refreshes the selection labels
 	end)
 end
 
@@ -433,6 +561,23 @@ function DroneInventoryController._buildUi(self: DroneInventoryController)
 	header.Text = "Hatch drones at the Drone Pod"
 	header.Parent = panel
 
+	local salvageButton = Instance.new("TextButton")
+	salvageButton.Name = "Salvage"
+	salvageButton.Position = UDim2.fromOffset(16, 70)
+	salvageButton.Size = UDim2.new(1, -32, 0, 32)
+	salvageButton.BackgroundColor3 = COLORS.cannot
+	salvageButton.Font = Enum.Font.FredokaOne
+	salvageButton.TextScaled = true
+	salvageButton.TextColor3 = COLORS.text
+	salvageButton.Text = "SELECT DRONES TO SCRAP"
+	local sc = Instance.new("UICorner")
+	sc.CornerRadius = UDim.new(0, 8)
+	sc.Parent = salvageButton
+	salvageButton.Parent = panel
+	self._maid:Give(salvageButton.Activated:Connect(function()
+		self:_requestSalvage()
+	end))
+
 	local close = Instance.new("TextButton")
 	close.Name = "Close"
 	close.AnchorPoint = Vector2.new(1, 0)
@@ -453,8 +598,8 @@ function DroneInventoryController._buildUi(self: DroneInventoryController)
 
 	local grid = Instance.new("ScrollingFrame")
 	grid.Name = "Grid"
-	grid.Position = UDim2.fromOffset(12, 74)
-	grid.Size = UDim2.new(1, -24, 1, -86)
+	grid.Position = UDim2.fromOffset(12, 112)
+	grid.Size = UDim2.new(1, -24, 1, -124)
 	grid.BackgroundTransparency = 1
 	grid.BorderSizePixel = 0
 	grid.ScrollBarThickness = 6
@@ -462,7 +607,7 @@ function DroneInventoryController._buildUi(self: DroneInventoryController)
 	grid.CanvasSize = UDim2.new()
 	grid.Parent = panel
 	local layout = Instance.new("UIGridLayout")
-	layout.CellSize = UDim2.fromOffset(170, 110)
+	layout.CellSize = UDim2.fromOffset(170, 142)
 	layout.CellPadding = UDim2.fromOffset(10, 10)
 	layout.SortOrder = Enum.SortOrder.LayoutOrder
 	layout.Parent = grid
@@ -492,6 +637,7 @@ function DroneInventoryController._buildUi(self: DroneInventoryController)
 	self._grid = grid
 	self._header = header
 	self._toast = toast
+	self._salvageButton = salvageButton
 end
 
 return DroneInventoryController.new()

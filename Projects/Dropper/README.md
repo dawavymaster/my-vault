@@ -26,7 +26,8 @@ ReplicatedStorage
   DropperRemotes (ModuleScript)   remote registry
   DroneConfig (ModuleScript)      drone rarities, odds, boosts, boost math (shared)
   Maid, Logger, ErrorCodes        vault shared modules (src/shared)
-  DropperNet (Folder, runtime)    BuyUpgrade, PurchaseResearchNode, GetResearchTree, Rebirth, EquipDrone, GetDrones (RemoteFunctions)
+  DropperNet (Folder, runtime)    BuyUpgrade, PurchaseResearchNode, GetResearchTree, Rebirth, EquipDrone, GetDrones,
+                                  SalvageDrones, LevelUpDrone (RemoteFunctions)
                                   BallsSpawned, OreRouted, Overclock, DronesChanged (RemoteEvents)
 ServerScriptService
   Runtime (Script)                loads Services: Init() all, then Start()
@@ -40,7 +41,7 @@ ServerScriptService
     SplitterService               tier routing to Path A / B, delayed rewards, OreRouted batches
     ResearchService               Research Tech Tree: prerequisites, RD purchase, effects, HasResearch / CanRebirth
     RebirthService                Rebirth: Supernova gate + Currency cost, reset run, permanent ore value bonus
-    DroneService                  Mining Drones: Drone Pod hatch (gacha), equip (max 3), boosts -> DropperService
+    DroneService                  Mining Drones: Drone Pod hatch (gacha), equip (max 3), salvage -> Scrap, level up, boosts
 StarterPlayer.StarterPlayerScripts
   Runtime (LocalScript)           loads Controllers
   Controllers (Folder)
@@ -50,7 +51,7 @@ StarterPlayer.StarterPlayerScripts
     ResearchController            Research Terminal panel: node cards + connector lines (R / gamepad X)
     RebirthController             REBIRTH button (after Supernova Protocol) + confirm dialog
     DroneController               equipped drones follow every player (pooled anchored parts, lerped)
-    DroneInventoryController      DRONES (G) hangar: cards, EQUIP/UNEQUIP, hatch toasts
+    DroneInventoryController      DRONES (G) hangar: cards, EQUIP/UNEQUIP, LV UP, SCRAP select + batch SALVAGE
 StarterGui                        empty: UI is built by ShopController
   (runtime) DropperUI > Currency, ShopButton, Shop > List > Row_<Id>, Toast
 Workspace
@@ -121,6 +122,7 @@ type Stored = { lock: { jobId: string, time: number }?, data: Profile }
 type Profile = { version: number, currency: number, totalEarned: number, research: number, upgrades: { [UpgradeId]: number } }
 ```
 - `DATA_VERSION` 2 added `research`; v1 saves load with `research = 0` (`DataService.sanitize`).
+- `DATA_VERSION` 6 added `scrap` (missing becomes 0, floored, never negative) and a drone `level` (missing becomes 1, clamped to 1..5). Saves deep-copy drone records, because level-ups mutate them.
 - `DATA_VERSION` 5 added `drones: { [guid]: { rarity, hatchedAt } }` and `equippedDrones: { guid }`. Sanitize keeps only valid records (at most 200) and equipped ids that exist, are unique and number at most 3. Older saves load with both empty.
 - `DATA_VERSION` 4 added `rebirths` (integer, clamped 0..`MAX_REBIRTHS`).
 - `DATA_VERSION` 3 added `unlockedResearch: { [nodeId]: true }`. Sanitize keeps only known nodes stored as `true` and drops any node whose prerequisite is missing.
@@ -243,6 +245,40 @@ flowchart TD
   - Sanitize dropped bad and duplicate entries.
   - After a real DataStore rejoin, all 4 drones and the 3 equipped came back.
   - 3 followers floated about 5 studs from the character and hid on unequip.
+  - The test save was restored.
+
+## 12. Drone Salvage & Leveling
+| Drone | Scrap yield | Level base cost | Lv1 → Lv5 bonus |
+|---|---|---|---|
+| Scrapper | 10 | 15 | +10% → +18% ore |
+| Welder | 25 | 40 | +15% → +27% speed |
+| Plasma-Bot | 100 | 150 | +50% → +90% ore |
+| Void-Walker | 500 | 600 | +100%/+25% → +180%/+45% |
+
+- **Stat formula (additive per level):** `stat(level) = initial × (1 + 0.2 × (level − 1))`, from `DroneConfig.droneStats`. `computeBoosts(rarities, levels)` sums the equipped drones.
+- **Level cost:** `round(levelBaseCost × 1.5 ^ currentLevel)`. Drones start at Lv 1 and max at Lv 5 (`levelCost` returns nil at max).
+- **Salvage:** `SalvageDrones({ ids })` pays out all-or-nothing.
+  1. A 0.25 s cooldown applies first (shared with leveling).
+  2. The request must be a plain array of 1–200 id strings.
+  3. Each id must be unique, owned and not equipped. One bad id rejects the whole batch.
+  4. The drones are deleted and the server adds up the Scrap yields itself.
+- **Leveling:** `LevelUpDrone(id)` checks ownership, `level < 5` and enough Scrap, then deducts. Equipped drones can be leveled, and their boost re-applies immediately.
+- **Server-side values:** the client sends only ids. Rarity, yield, cost and level always come from the profile and `DroneConfig`.
+- **Concurrency:** a busy flag guards each operation, and the check and apply run in one non-yielding block.
+- **Rebirth:** `scrap`, drones and their levels are never reset.
+- **UI:**
+  - Each card shows its level and the boost at that level.
+  - LV UP shows the cost; it reads MAX LV at level 5 and is grey when Scrap is short.
+  - SCRAP selects the card for salvage and says EQUIPPED (disabled) on equipped drones.
+  - The header's SALVAGE (n) (+X Scrap) button sends the batch.
+  - Everything re-renders from the server's `DronesChanged` push, which includes `scrap`.
+- **Playtest (2026-11-04):** specs 22/22 + 9/9.
+  - Malformed salvage requests (string, empty, number, dict, holey array) return "Invalid request". A duplicate id returns "Duplicate drone in request", an equipped drone "Unequip drones before salvaging", a spoofed id "You don't own that drone".
+  - A batch with one bad id changed nothing. 2 Scrappers + 1 Welder paid exactly +45. Replaying the same salvage was rejected, and spam returned "Slow down".
+  - Leveling: 45 Scrap → a Lv 2 Scrapper with 22 left; the next level returned "Need 34 Scrap". Void-Walker reached Lv 5 (boost ore 1.8, speed 0.45 applied), then "Max level".
+  - Rebirth kept the Scrap and the levels. Sanitize clamps and defaults correctly.
+  - The client remote path re-rendered the header and cards.
+  - After a real DataStore rejoin, Scrap and the Lv 5 came back.
   - The test save was restored.
 
 ## Related

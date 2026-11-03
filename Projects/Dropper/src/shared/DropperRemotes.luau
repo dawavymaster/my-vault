@@ -14,6 +14,8 @@
 	Rebirth              RemoteFunction Client -> Server () -> (success: boolean, message: string)
 	EquipDrone           RemoteFunction Client -> Server (droneId: string, equip: boolean) -> (success, message)
 	GetDrones            RemoteFunction Client -> Server () -> DroneInventory?
+	SalvageDrones        RemoteFunction Client -> Server (droneIds: { string }) -> (success, message)
+	LevelUpDrone         RemoteFunction Client -> Server (droneId: string) -> (success, message)
 	DronesChanged        RemoteEvent    Server -> Client (DroneInventory)  after every hatch / equip (own player only)
 	(Hatching has no remote: the Drone Pod's ProximityPrompt.Triggered fires on the server.)
 ]]
@@ -49,9 +51,10 @@ export type ResearchNodeState = "Owned" | "Purchasable" | "Unaffordable" | "Lock
 export type ResearchTreeState = { research: number, nodes: { [string]: ResearchNodeState } }
 
 -- A player's drones as the server sees them. Sent only to that player.
-export type DroneRecord = { id: string, rarity: string, hatchedAt: number }
+export type DroneRecord = { id: string, rarity: string, hatchedAt: number, level: number }
 export type DroneInventory = {
 	drones: { DroneRecord },
+	scrap: number, -- Scrap balance (server value)
 	equipped: { string }, -- drone ids, at most DroneConfig.MAX_EQUIPPED
 	hatched: DroneRecord?, -- set on the push right after a hatch
 	message: string?, -- hatch refusal reason ("Need 50K Currency", ...)
@@ -67,6 +70,8 @@ export type RemoteName =
 	| "Rebirth"
 	| "EquipDrone"
 	| "GetDrones"
+	| "SalvageDrones"
+	| "LevelUpDrone"
 	| "DronesChanged"
 
 local Remotes = {}
@@ -123,7 +128,13 @@ end
 
 -- SERVER. Idempotent, does not yield. For the Research Tech Tree.
 function Remotes.createFunction(
-	name: "PurchaseResearchNode" | "GetResearchTree" | "Rebirth" | "EquipDrone" | "GetDrones"
+	name: "PurchaseResearchNode"
+		| "GetResearchTree"
+		| "Rebirth"
+		| "EquipDrone"
+		| "GetDrones"
+		| "SalvageDrones"
+		| "LevelUpDrone"
 ): RemoteFunction
 	local f = folder()
 	local existing = f:FindFirstChild(name)

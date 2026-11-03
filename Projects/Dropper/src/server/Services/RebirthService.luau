@@ -6,7 +6,8 @@
 	            and Config.rebirthCost(rebirths) Currency on hand
 	  Resets    Currency to 0, every Currency-paid upgrade to level 0 (Combiner Forge included)
 	  Keeps     Research Data, Research-paid upgrades, the tech tree, lifetime earnings (totalEarned),
-	            Mining Drones (profile.drones + equippedDrones): never touched below, on purpose
+	            Mining Drones (profile.drones + equippedDrones, levels included) and Scrap
+	            (profile.scrap): never touched below, on purpose
 	  Reward    rebirths += 1; every ore is worth x Config.rebirthMultiplier(rebirths)
 
 	Remote: Rebirth () -> (success, message). The client sends no values at all: the server reads
@@ -134,7 +135,8 @@ function RebirthService.Rebirth(self: RebirthService, player: Player): (boolean,
 		end
 	end
 	profile.rebirths += 1
-	-- profile.drones / profile.equippedDrones are deliberately NOT reset: drones persist through rebirth.
+	-- profile.drones / profile.equippedDrones / profile.scrap are deliberately NOT reset:
+	-- drones, their levels and Scrap persist through rebirth.
 	-- END atomic block.
 
 	DropperService:RefreshStats(player)

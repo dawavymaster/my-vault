@@ -12,7 +12,12 @@
 	                         drone speed bonuses add up with each other; the result multiplies
 	                         the Overclock x3 (a separate, temporary system). Drop interval =
 	                         dropInterval / finalSpeedMultiplier.
-	  Example: Void-Walker + Plasma-Bot + Scrapper, 2 rebirths, overclock held:
+	  Levels (1..MAX_LEVEL) scale each drone's bonus ADDITIVELY per level from its initial stat:
+	    statAt(level) = initial + LEVEL_BONUS_PER_LEVEL * initial * (level - 1)
+	                  = initial * (1 + 0.2 * (level - 1))
+	    Scrapper +10% ore: Lv1 10%, Lv2 12%, Lv3 14%, Lv4 16%, Lv5 18%.
+	  Level-up cost (Scrap) = round(levelBaseCost * LEVEL_COST_GROWTH ^ currentLevel).
+	  Example: Void-Walker + Plasma-Bot + Scrapper (all Lv1), 2 rebirths, overclock held:
 	           ore   = 1 + (1.00 + 0.50 + 0.10) + 0.5 * 2 = 3.6
 	           speed = (1 + 0.25) * 3 = 3.75
 
@@ -31,12 +36,14 @@ export type RarityDef = {
 	color: Color3,
 	size: number, -- follower ball size (studs)
 	glow: boolean, -- follower gets a PointLight
+	scrapYield: number, -- Scrap paid when salvaged
+	levelBaseCost: number, -- Scrap; cost to go from level L = round(levelBaseCost * 1.5 ^ L)
 }
 
 export type Boosts = { ore: number, speed: number }
 
 -- One owned drone as stored in the profile (key = unique id) and sent to the client.
-export type DroneRecord = { id: string, rarity: Rarity, hatchedAt: number }
+export type DroneRecord = { id: string, rarity: Rarity, hatchedAt: number, level: number }
 
 local DroneConfig = {}
 
@@ -47,6 +54,13 @@ DroneConfig.HATCH_COOLDOWN = 1 -- seconds between hatches per player
 DroneConfig.EQUIP_COOLDOWN = 0.2 -- seconds between equip requests per player
 DroneConfig.POD_TAG = "DronePod" -- CollectionService tag on every Drone Pod part
 DroneConfig.MAX_ID_LENGTH = 64 -- GUIDs are 36 chars
+
+-- Salvage & leveling
+DroneConfig.MAX_LEVEL = 5 -- new drones start at level 1
+DroneConfig.LEVEL_BONUS_PER_LEVEL = 0.2 -- +20% of the initial stat per level above 1 (additive)
+DroneConfig.LEVEL_COST_GROWTH = 1.5
+DroneConfig.ACTION_COOLDOWN = 0.25 -- seconds between salvage / level-up requests per player
+DroneConfig.MAX_SALVAGE_BATCH = DroneConfig.MAX_OWNED -- ids per salvage request
 
 -- Common -> rare. Display order and the roll's cumulative order.
 local RARITIES: { RarityDef } = {
@@ -59,6 +73,8 @@ local RARITIES: { RarityDef } = {
 		color = Color3.fromRGB(170, 170, 180),
 		size = 1.2,
 		glow = false,
+		scrapYield = 10,
+		levelBaseCost = 15,
 	},
 	{
 		id = "Welder",
@@ -69,6 +85,8 @@ local RARITIES: { RarityDef } = {
 		color = Color3.fromRGB(255, 150, 40),
 		size = 1.3,
 		glow = false,
+		scrapYield = 25,
+		levelBaseCost = 40,
 	},
 	{
 		id = "PlasmaBot",
@@ -79,6 +97,8 @@ local RARITIES: { RarityDef } = {
 		color = Color3.fromRGB(60, 200, 255),
 		size = 1.5,
 		glow = true,
+		scrapYield = 100,
+		levelBaseCost = 150,
 	},
 	{
 		id = "VoidWalker",
@@ -89,6 +109,8 @@ local RARITIES: { RarityDef } = {
 		color = Color3.fromRGB(190, 70, 255),
 		size = 1.8,
 		glow = true,
+		scrapYield = 500,
+		levelBaseCost = 600,
 	},
 }
 
@@ -144,14 +166,35 @@ function DroneConfig.roll(rng: Random): Rarity
 	return DroneConfig.rollFromUnit(rng:NextNumber())
 end
 
+-- One drone's bonus at `level` (clamped 1..MAX_LEVEL): initial * (1 + 0.2 * (level - 1)).
+function DroneConfig.droneStats(rarity: Rarity, level: number): Boosts
+	local def = DroneConfig.get(rarity)
+	local lvl = math.clamp(math.floor(level), 1, DroneConfig.MAX_LEVEL)
+	local scale = 1 + DroneConfig.LEVEL_BONUS_PER_LEVEL * (lvl - 1)
+	return { ore = def.oreBonus * scale, speed = def.speedBonus * scale }
+end
+
+-- Scrap to go from `level` to `level + 1`. nil at MAX_LEVEL.
+function DroneConfig.levelCost(rarity: Rarity, level: number): number?
+	if level >= DroneConfig.MAX_LEVEL then
+		return nil
+	end
+	return math.round(DroneConfig.get(rarity).levelBaseCost * DroneConfig.LEVEL_COST_GROWTH ^ level)
+end
+
+function DroneConfig.scrapYield(rarity: Rarity): number
+	return DroneConfig.get(rarity).scrapYield
+end
+
 -- Sum of the equipped drones' bonuses. Additive by design (3 Scrappers = +30% ore).
-function DroneConfig.computeBoosts(equipped: { Rarity }): Boosts
+-- `levels[i]` is the level of `equipped[i]` (default 1, so old callers keep working).
+function DroneConfig.computeBoosts(equipped: { Rarity }, levels: { number }?): Boosts
 	local ore, speed = 0, 0
-	for _, rarity in equipped do
-		local def = BY_ID[rarity]
-		if def then
-			ore += def.oreBonus
-			speed += def.speedBonus
+	for i, rarity in equipped do
+		if BY_ID[rarity] then
+			local stats = DroneConfig.droneStats(rarity, if levels then levels[i] or 1 else 1)
+			ore += stats.ore
+			speed += stats.speed
 		end
 	end
 	return { ore = ore, speed = speed }
@@ -167,15 +210,15 @@ function DroneConfig.finalSpeedMultiplier(droneSpeedBonus: number, overclockMult
 	return (1 + droneSpeedBonus) * overclockMultiplier
 end
 
--- "+10% ore", "+15% speed", "+100% ore, +25% speed".
-function DroneConfig.boostText(id: Rarity): string
-	local def = DroneConfig.get(id)
+-- "+10% ore", "+15% speed", "+100% ore, +25% speed" (at `level`, default 1).
+function DroneConfig.boostText(id: Rarity, level: number?): string
+	local stats = DroneConfig.droneStats(id, level or 1)
 	local parts = {}
-	if def.oreBonus > 0 then
-		table.insert(parts, `+{math.round(def.oreBonus * 100)}% ore`)
+	if stats.ore > 0 then
+		table.insert(parts, `+{math.round(stats.ore * 100)}% ore`)
 	end
-	if def.speedBonus > 0 then
-		table.insert(parts, `+{math.round(def.speedBonus * 100)}% speed`)
+	if stats.speed > 0 then
+		table.insert(parts, `+{math.round(stats.speed * 100)}% speed`)
 	end
 	return table.concat(parts, ", ")
 end

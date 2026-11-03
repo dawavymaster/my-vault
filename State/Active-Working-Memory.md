@@ -28,9 +28,9 @@ A short snapshot of **what the agent is doing right now**: current task, files i
 | **Active task** | — (idle) |
 | **Backlog item** | Last closed: `T-045` (Dropper built ad hoc, no backlog id) |
 | **Files in play** | `Projects/Dropper/**` (factory layer added, see [[Projects/Dropper/README#8. Space Mining Factory]]) |
-| **Last command** | Dropper Mining Drones (DroneService, DroneConfig, followers, hangar UI) + Studio probes |
-| **Last result** | pass: luau-lsp + selene clean, specs 22/22 + 6/6, hatch/equip/boost/rebirth/DataStore rejoin verified; test save restored |
-| **Next step** | — (drones done); `/graphify --update` when ready |
+| **Last command** | Dropper Drone Salvage & Leveling (DroneService, DroneConfig, hangar UI) + Studio probes |
+| **Last result** | pass: luau-lsp + selene clean, specs 22/22 + 9/9, salvage/level validation, rebirth, DataStore rejoin verified; test save restored |
+| **Next step** | — (salvage + leveling done); `/graphify --update` when ready |
 
 ### Decisions This Task
 - `Knowledge/` MOCs link to existing LihFolk notes; new notes are written only for real gaps (no duplicates)
