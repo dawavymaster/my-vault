@@ -28,9 +28,9 @@ A short snapshot of **what the agent is doing right now**: current task, files i
 | **Active task** | — (idle) |
 | **Backlog item** | Last closed: `T-045` (Dropper built ad hoc, no backlog id) |
 | **Files in play** | `Projects/Dropper/**` (factory layer added, see [[Projects/Dropper/README#8. Space Mining Factory]]) |
-| **Last command** | Dropper Multi-Drill expansion (DrillSlots, slot scheduler, PurchaseDrillSlot, DrillController) + Studio probes |
-| **Last result** | pass: luau-lsp + selene clean, specs 24/24 + 9/9, purchase validation, per-slot drops, rebirth reset, DataStore rejoin verified; test save restored |
-| **Next step** | — (multi-drill done); `/graphify --update` when ready |
+| **Last command** | Dropper Overcharge Mining Laser (LaserService, LaserController, HeatOre/OreOvercharged) + Studio probes |
+| **Last result** | pass: luau-lsp + selene clean, spec 25/25, validation order, stacks cap, value carry-through, real mouse hold 18/18 hits, unequip cleanup |
+| **Next step** | — (laser done); `/graphify --update` when ready |
 
 ### Decisions This Task
 - `Knowledge/` MOCs link to existing LihFolk notes; new notes are written only for real gaps (no duplicates)

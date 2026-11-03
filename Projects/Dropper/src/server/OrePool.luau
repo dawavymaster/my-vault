@@ -31,6 +31,9 @@ export type Ore = {
 	enteredAt: number, -- forge: when it entered the queue / started waiting
 	path: "A" | "B", -- "transit" only
 	amount: number, -- "transit" only: reward paid on arrival
+	baseValue: number, -- value before laser heat (value = Config.heatedValue(baseValue, heatStacks))
+	heatStacks: number, -- Overcharge Laser stacks, 0..MAX_HEAT_STACKS (server-counted only)
+	dropId: string, -- "belt" ores: the id clients see as the ball's DropID attribute ("" otherwise)
 }
 
 local MAX_FREE = 1024 -- keep at most this many idle records (a burst beyond it is left to the GC)
@@ -52,6 +55,9 @@ function OrePool.acquire(tier: number, value: number, state: OreState): Ore
 		ore.enteredAt = 0
 		ore.path = "A"
 		ore.amount = 0
+		ore.baseValue = value
+		ore.heatStacks = 0
+		ore.dropId = ""
 		return ore
 	end
 	return {
@@ -63,6 +69,9 @@ function OrePool.acquire(tier: number, value: number, state: OreState): Ore
 		enteredAt = 0,
 		path = "A",
 		amount = 0,
+		baseValue = value,
+		heatStacks = 0,
+		dropId = "",
 	}
 end
 

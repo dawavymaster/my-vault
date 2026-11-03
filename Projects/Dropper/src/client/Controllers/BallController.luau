@@ -5,6 +5,13 @@
 	(OreRouted) and the "+N" text when they are delivered.
 	Visual only: the server already decided each ore's tier, path and reward and pays it on its own clock.
 
+	Overcharge Laser support: belt balls carry the server's DropID as an ATTRIBUTE on the pooled part
+	(LaserController reads it from a raycast hit). Attribute, not a StringValue: no extra instance per
+	ball, readable in one call from the hit part, and cleared on return to the pool. Balls are
+	CanQuery = true so raycasts can hit them (still no collisions, touches or shadows).
+	OreOvercharged(dropId) makes that ball Neon + steam (idempotent: the "Overcharged" attribute guards
+	it; every pooled ball owns one disabled ParticleEmitter, so nothing is ever created twice).
+
 	How a ball moves (all times are server time from workspace:GetServerTimeNow()):
 	  spawnAt -> landAt    falls from its drill slot's DropPoint to where it lands (eased);
 	                       landAt = spawnAt + FALL_TIME. Slot 1 lands on BeltStart; slots 2-4 on their rail
@@ -44,6 +51,7 @@ local POPUP_TIME = 0.9 -- seconds the "+N" text lives
 local POPUP_RISE = 4 -- studs it floats up
 local HIDDEN_CFRAME = CFrame.new(0, -10_000, 0) -- pooled parts wait here
 local CREDIT_COLOR = Color3.fromRGB(255, 230, 80)
+local OVERCHARGED_COLOR = Color3.fromRGB(255, 170, 60)
 local RESEARCH_COLOR = Color3.fromRGB(90, 220, 255)
 
 -- Ball colour by value, so upgrades are visible at a glance.
@@ -85,6 +93,7 @@ type ActiveBall = {
 	research: boolean,
 	from: Vector3, -- "drop": slot DropPoint
 	land: Vector3, -- "drop": rail start (or BeltStart)
+	dropId: string?, -- "drop": server DropID (laser target), nil for routed ores
 }
 
 local BALL_SIZE = 1.1
@@ -100,6 +109,7 @@ type Fields = {
 	_freeBalls: { BasePart },
 	_active: { ActiveBall },
 	_freePopups: { Popup },
+	_byDropId: { [string]: BasePart }, -- live belt balls by DropID (overcharge lookups)
 	_popups: { Popup },
 }
 
@@ -116,6 +126,7 @@ function BallController.new(): BallController
 		_freeBalls = {},
 		_active = {},
 		_freePopups = {},
+		_byDropId = {},
 		_popups = {},
 	}
 	return setmetatable(self, BallController)
@@ -130,13 +141,25 @@ local function newBallPart(): BasePart
 	part.Name = "Ball"
 	part.Shape = Enum.PartType.Ball
 	part.Size = Vector3.one * 1.1
-	part.Material = Enum.Material.Neon
+	part.Material = Enum.Material.Metal -- belt ores look like ore; Neon is reserved for overcharged / routed
 	part.Anchored = true
 	part.CanCollide = false
-	part.CanQuery = false
+	part.CanQuery = true -- the laser raycast must hit belt balls
 	part.CanTouch = false
 	part.CastShadow = false
 	part.CFrame = HIDDEN_CFRAME
+	local steam = Instance.new("ParticleEmitter") -- one per pooled ball, toggled; never re-created
+	steam.Name = "Steam"
+	steam.Enabled = false
+	steam.Rate = 8
+	steam.Lifetime = NumberRange.new(0.4, 0.7)
+	steam.Speed = NumberRange.new(2, 4)
+	steam.SpreadAngle = Vector2.new(25, 25)
+	steam.Size = NumberSequence.new(0.35, 0)
+	steam.Transparency = NumberSequence.new(0.3, 1)
+	steam.Color = ColorSequence.new(Color3.fromRGB(255, 240, 220))
+	steam.LightEmission = 0.4
+	steam.Parent = part
 	return part
 end
 
@@ -153,10 +176,38 @@ function BallController._takeBall(self: BallController): BasePart?
 	return part
 end
 
-function BallController._returnBall(self: BallController, part: BasePart)
+function BallController._returnBall(self: BallController, part: BasePart, dropId: string?)
 	part.CFrame = HIDDEN_CFRAME -- reset on reuse: position, colour and size are set again on take
 	part.Size = Vector3.one * BALL_SIZE
+	if dropId then
+		self._byDropId[dropId] = nil
+	end
+	part:SetAttribute("DropID", nil)
+	part:SetAttribute("Overcharged", nil)
+	local steam = part:FindFirstChild("Steam")
+	if steam and steam:IsA("ParticleEmitter") then
+		steam.Enabled = false
+		steam:Clear()
+	end
 	table.insert(self._freeBalls, part)
+end
+
+-- Server says an ore reached max heat. Idempotent; unknown / already-gone ids are ignored.
+function BallController._onOvercharged(self: BallController, dropId: unknown)
+	if typeof(dropId) ~= "string" then
+		return
+	end
+	local part = self._byDropId[dropId]
+	if not part or part:GetAttribute("Overcharged") then
+		return
+	end
+	part:SetAttribute("Overcharged", true)
+	part.Material = Enum.Material.Neon
+	part.Color = OVERCHARGED_COLOR
+	local steam = part:FindFirstChild("Steam")
+	if steam and steam:IsA("ParticleEmitter") then
+		steam.Enabled = true
+	end
 end
 
 function BallController._takePopup(self: BallController): Popup?
@@ -279,6 +330,12 @@ function BallController.Start(self: BallController)
 		else
 			warn("[BallController] OreRouted remote not found")
 		end
+		local overcharged = Remotes.waitFor("OreOvercharged")
+		if overcharged and overcharged:IsA("RemoteEvent") then
+			self._maid:Give(overcharged.OnClientEvent:Connect(function(dropId: unknown)
+				self:_onOvercharged(dropId)
+			end))
+		end
 	end)
 	self._maid:Give(RunService.RenderStepped:Connect(function()
 		self:_render(Workspace:GetServerTimeNow())
@@ -319,6 +376,7 @@ function BallController._onBatch(self: BallController, batch: unknown)
 			or not isFiniteNumber(b.arriveAt)
 			or not isFiniteNumber(b.value)
 			or not Config.isDrillSlotIndex(b.slot)
+			or typeof(b.id) ~= "string"
 		then
 			continue
 		end
@@ -344,6 +402,10 @@ function BallController._onBatch(self: BallController, batch: unknown)
 		local part = self:_takeBall()
 		if part then
 			local value = b.value :: number
+			local dropId = b.id :: string
+			part.Material = Enum.Material.Metal
+			part:SetAttribute("DropID", dropId)
+			self._byDropId[dropId] = part
 			for _, tier in VALUE_COLORS do
 				if value >= tier.min then
 					part.Color = tier.color
@@ -362,6 +424,7 @@ function BallController._onBatch(self: BallController, batch: unknown)
 				research = false,
 				from = slotGeo.drop,
 				land = slotGeo.land,
+				dropId = dropId,
 			})
 		end
 	end
@@ -410,6 +473,7 @@ function BallController._onRouted(self: BallController, batch: unknown)
 			local tier = r.tier :: number
 			local research = r.path == "B"
 			part.Color = Config.getOreTier(tier).color
+			part.Material = Enum.Material.Neon
 			part.Size = Vector3.one * BALL_SIZE * (1 + TIER_SIZE_STEP * (tier - 1))
 			local startAt = r.startAt :: number
 			table.insert(self._active, {
@@ -447,7 +511,7 @@ function BallController._render(self: BallController, now: number)
 					self:_popup(ball.dock, `+{Config.formatNumber(ball.amount)}`, CREDIT_COLOR, now)
 				end
 			end
-			self:_returnBall(ball.part)
+			self:_returnBall(ball.part, ball.dropId)
 			active[i] = active[#active]
 			active[#active] = nil
 			continue

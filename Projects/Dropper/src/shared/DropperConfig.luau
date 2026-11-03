@@ -142,6 +142,17 @@ Config.HEAT_SINK_FACTOR = 0.9 -- heat rise *= 0.9 per level (5 levels: x0.59)
 Config.CRYO_VENT_SECONDS = 4 -- -4 s overheat penalty per level (5 levels: 30 s -> 10 s)
 Config.CARGO_CONTRACT_PER_LEVEL = 0.1 -- +10% Path A Credits per level (10 levels: x2)
 
+-- Overcharge Mining Laser (LaserService validates, DropperService:HeatOre applies, LaserController draws).
+-- Each validated hit adds one heat stack to an ore on the belt: value = base * (1 + 0.02 * stacks), max 25.
+Config.LASER_TOOL_NAME = "OverchargeLaser"
+Config.LASER_TICK = 0.2 -- client send interval (5 Hz)
+Config.LASER_MIN_INTERVAL = 0.18 -- server minimum between hits per player (a little under the tick for jitter)
+Config.LASER_RANGE = 90 -- studs: the player must stand within this of their own conveyor
+Config.LASER_MAX_STRIKES = 20 -- rate violations before one debug log line (then the counter resets)
+Config.HEAT_STACK_BONUS = 0.02 -- +2% ore value per stack
+Config.MAX_HEAT_STACKS = 25 -- +50% max; reaching it fires OreOvercharged
+Config.MAX_DROP_ID_LENGTH = 16 -- drop ids are decimal integers as strings
+
 -- Multi-Drill plot expansion. Each plot has 4 drill pads (DrillSlots > DrillSlot_1..4, built by
 -- tools/BuildPlots). Slot 1 is free and always owned; the rest are bought in order with Currency
 -- (PurchaseDrillSlot). Every owned slot drops on its own timer with the same global upgrade stats;
@@ -357,6 +368,12 @@ end
 
 function Config.rebirthMultiplier(rebirths: number): number
 	return 1 + Config.REBIRTH_BONUS * rebirths
+end
+
+-- Final value of a heated ore. Stacks are clamped, so a bad caller can never exceed +50%.
+function Config.heatedValue(baseValue: number, heatStacks: number): number
+	local stacks = math.clamp(math.floor(heatStacks), 0, Config.MAX_HEAT_STACKS)
+	return baseValue * (1 + Config.HEAT_STACK_BONUS * stacks)
 end
 
 -- Safe check for untrusted slot indices (remote args, saved data): an integer 1..MAX_DRILL_SLOTS.

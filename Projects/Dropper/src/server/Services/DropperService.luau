@@ -80,6 +80,7 @@ type PlayerState = {
 	plot: PlotService.PlotInfo?, -- nil = visitor (no free plot)
 	slots: { SlotRun }, -- owned slots that exist on this plot, in index order
 	lastEntryAt: number, -- when the last ball entered the main belt (shared by all slots: spacing)
+	heatable: { [string]: Ball }, -- belt ores by dropId: the only ores the laser may heat ("activeDrops")
 	balls: { Ball }, -- in flight on this plot
 	dirty: boolean, -- currency changed this frame
 }
@@ -218,6 +219,7 @@ function DropperService._setupPlayer(self: DropperService, player: Player, profi
 		plot = PlotService:Assign(player),
 		slots = {},
 		lastEntryAt = 0,
+		heatable = {},
 		balls = {},
 		dirty = false,
 	}
@@ -291,6 +293,7 @@ function DropperService._step(self: DropperService, now: number)
 				if now >= ball.arriveAt then
 					balls[i] = balls[#balls]
 					balls[#balls] = nil
+					state.heatable[ball.dropId] = nil -- off the belt: no longer targetable (no leak)
 					if not (state.stats.forge and ForgeService:Enqueue(player, ball, now)) then
 						self:_route(player, ball, now)
 					end
@@ -357,10 +360,13 @@ function DropperService._drop(
 		local arriveAt = entryAt + travel
 		local ore = OrePool.acquire(tier, oreValue, "belt")
 		ore.arriveAt = arriveAt
+		ore.dropId = tostring(ore.id)
 		table.insert(state.balls, ore)
+		state.heatable[ore.dropId] = ore
 		table.insert(self._outbox, {
 			plot = plot.model.Name,
 			slot = slot.index,
+			id = ore.dropId,
 			spawnAt = entryAt - Config.FALL_TIME - feed,
 			entryAt = entryAt,
 			arriveAt = arriveAt,
@@ -541,6 +547,25 @@ end
 --------------------------------------------------------------------------------
 -- Public API (for future services: rebirth, game passes, admin tools)
 --------------------------------------------------------------------------------
+
+-- Overcharge Laser: one heat stack on one of the player's OWN belt ores. Called by LaserService only after
+-- it validated type, rate, tool and range. Returns the new stack count (nil = no such ore: silently
+-- ignored) and whether this hit just reached MAX_HEAT_STACKS. The value is recomputed from the stored
+-- base every time (never incremented), and the forge / splitter pay ore.value, so the bonus reaches
+-- the economy with no other change. Stacks live on the ore record and reset when OrePool reuses it.
+function DropperService.HeatOre(self: DropperService, player: Player, dropId: string): (number?, boolean)
+	local state = self._states[player]
+	local ore = if state then state.heatable[dropId] else nil
+	if not ore or ore.state ~= "belt" then
+		return nil, false
+	end
+	if ore.heatStacks >= Config.MAX_HEAT_STACKS then
+		return ore.heatStacks, false -- capped: nothing changes
+	end
+	ore.heatStacks += 1
+	ore.value = Config.heatedValue(ore.baseValue, ore.heatStacks)
+	return ore.heatStacks, ore.heatStacks == Config.MAX_HEAT_STACKS
+end
 
 -- Equipped drone boosts (absolute sums from DroneConfig.computeBoosts; calling again replaces them).
 function DropperService.SetDroneBoosts(self: DropperService, player: Player, boosts: DroneConfig.Boosts)

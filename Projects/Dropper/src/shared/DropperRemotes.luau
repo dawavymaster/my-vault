@@ -8,6 +8,8 @@
 	BuyUpgrade   RemoteFunction  Client -> Server  (id: UpgradeId) -> BuyResult
 	BallsSpawned RemoteEvent     Server -> Client  (batch: { BallSpawn })   visuals only, never trusted back
 	PurchaseDrillSlot RemoteFunction Client -> Server (slotIndex: number) -> BuyResult
+	HeatOre      RemoteEvent     Client -> Server  (dropId: string)  Overcharge Laser hit, max 5/s; LaserService validates
+	OreOvercharged RemoteEvent   Server -> Client  (dropId: string)  an ore hit 25 stacks; broadcast to all clients (visual)
 	OreRouted    RemoteEvent     Server -> Client  (batch: { OreRoute })    splitter output, visuals only
 	Overclock    RemoteEvent     Client -> Server  (holding: boolean)       intent only; HeatService owns all heat math
 	PurchaseResearchNode RemoteFunction Client -> Server (nodeId: string) -> (success: boolean, message: string)
@@ -32,6 +34,7 @@ export type BuyResult = { ok: boolean, message: string }
 export type BallSpawn = {
 	plot: string, -- plot Model name
 	slot: number, -- drill slot it dropped from (1 = main drill over BeltStart)
+	id: string, -- DropID: the laser targets this; unique per server (OrePool id)
 	spawnAt: number, -- leaves the slot's DropPoint (lands FALL_TIME later on its rail / the belt)
 	entryAt: number, -- lands on BeltStart
 	arriveAt: number, -- reaches BeltEnd and is collected
@@ -75,6 +78,8 @@ export type RemoteName =
 	| "SalvageDrones"
 	| "LevelUpDrone"
 	| "PurchaseDrillSlot"
+	| "HeatOre"
+	| "OreOvercharged"
 	| "DronesChanged"
 
 local Remotes = {}
@@ -117,7 +122,9 @@ function Remotes.createBallsSpawned(): RemoteEvent
 end
 
 -- SERVER. Idempotent, does not yield. For OreRouted and Overclock.
-function Remotes.createEvent(name: "OreRouted" | "Overclock" | "DronesChanged"): RemoteEvent
+function Remotes.createEvent(
+	name: "OreRouted" | "Overclock" | "DronesChanged" | "HeatOre" | "OreOvercharged"
+): RemoteEvent
 	local f = folder()
 	local existing = f:FindFirstChild(name)
 	if existing and existing:IsA("RemoteEvent") then

@@ -28,7 +28,7 @@ ReplicatedStorage
   Maid, Logger, ErrorCodes        vault shared modules (src/shared)
   DropperNet (Folder, runtime)    BuyUpgrade, PurchaseResearchNode, GetResearchTree, Rebirth, EquipDrone, GetDrones,
                                   SalvageDrones, LevelUpDrone (RemoteFunctions)
-                                  BallsSpawned, OreRouted, Overclock, DronesChanged (RemoteEvents)
+                                  BallsSpawned, OreRouted, Overclock, DronesChanged, HeatOre, OreOvercharged (RemoteEvents)
 ServerScriptService
   Runtime (Script)                loads Services: Init() all, then Start()
   OrePool (ModuleScript)          pooled server ore records + state machine (not a Service)
@@ -41,6 +41,7 @@ ServerScriptService
     SplitterService               tier routing to Path A / B, delayed rewards, OreRouted batches
     ResearchService               Research Tech Tree: prerequisites, RD purchase, effects, HasResearch / CanRebirth
     RebirthService                Rebirth: Supernova gate + Currency cost, reset run, permanent ore value bonus
+    LaserService                  Overcharge Laser: grants the Tool each spawn, validates HeatOre, fires OreOvercharged
     DroneService                  Mining Drones: Drone Pod hatch (gacha), equip (max 3), salvage -> Scrap, level up, boosts
 StarterPlayer.StarterPlayerScripts
   Runtime (LocalScript)           loads Controllers
@@ -53,6 +54,7 @@ StarterPlayer.StarterPlayerScripts
     DroneController               equipped drones follow every player (pooled anchored parts, lerped)
     DroneInventoryController      DRONES (G) hangar: cards, EQUIP/UNEQUIP, LV UP, SCRAP select + batch SALVAGE
     DrillController               owner-only "Unlock Drill #n" prompts on locked drill pads
+    LaserController               laser tool: beam, camera raycast to DropID, 5 Hz HeatOre sends
 StarterGui                        empty: UI is built by ShopController
   (runtime) DropperUI > Currency, ShopButton, Shop > List > Row_<Id>, Toast
 Workspace
@@ -325,6 +327,37 @@ flowchart TD
   - Prompts appear only on the owner's plot with config text, and the owned slot's prompt is hidden.
   - After a real DataStore rejoin, [1,2] came back.
   - The test save was restored.
+
+## 14. Overcharge Mining Laser
+- **Tool:** `LaserService` builds `OverchargeLaser` (a Handle with a `Barrel` Attachment) into the Backpack on every CharacterAdded.
+- **Client (`LaserController`):** while `Tool.Activated` is held:
+  - Every frame, it raycasts from the camera through the mouse (screen centre on gamepad) and moves the Beam's end Attachment.
+  - A hit part with a `DropID` attribute is a target.
+  - On a Heartbeat accumulator (5 Hz, clamped so it never bursts) it sends `HeatOre(dropId)`, but only if the beam touched an ore during that 0.2 s window. Ores are small and moving; sending only what was under the cursor exactly at the tick missed about 80% of the time.
+  - A per-equip Maid cleans the beam, attachment and connections on unequip.
+- **DropID:** the OrePool `id` as a string, sent in `BallSpawn.id`. BallController stores it as an **attribute** on the pooled ball (no extra instance, one call to read from a raycast hit, cleared on return). Balls are now `CanQuery = true`.
+- **Server checks, in order** (each failure is silently ignored):
+  1. type: a string of 1–16 characters;
+  2. rate: at least 0.18 s since the last accepted hit (violations count as strikes, logged once at debug level after 20);
+  3. the tool is equipped;
+  4. the character is within 90 studs of their own conveyor;
+  5. `DropperService:HeatOre` finds the id only among that player's own ores on the belt (`state.heatable`, the "activeDrops").
+- **Economy:** `ore.value = Config.heatedValue(baseValue, heatStacks)` = base × (1 + 0.02 × stacks), at most 25 stacks (+50%). The value is recomputed from the base, never incremented. The forge and splitter already pay `ore.value`, so heat reaches Credits and Research with no other change.
+- **Cleanup:** the `heatable` entry is removed when the ore leaves the belt. Stacks live on the ore record and are reset by `OrePool.acquire` when the record is reused. Everything for a player goes when their state is dropped on leave.
+- **Overcharged:** at 25 stacks the server sends `OreOvercharged:FireAllClients(dropId)`.
+  - **Why everyone:** all players see the glow. It's at most one tiny event per ore, ever, and reveals nothing secret.
+  - **Client effect:** the ball turns Neon and orange, and its pooled Steam emitter is enabled. An `Overcharged` attribute guard makes this safe to receive twice.
+  - **Visual change:** belt balls are now Metal, so Neon stands out.
+- **Playtest (2026-11-04):** spec 25/25.
+  - The tool was granted with its Barrel.
+  - No stacks were added without the tool equipped.
+  - Bad payloads (number, empty, 40 characters, nil, table) and a foreign id were ignored without errors.
+  - 30 hits gave exactly 25 stacks (value ×1.5). 10 hits gave ×1.2, and that value was still on the ore when it left the belt.
+  - 3 back-to-back hits gave 1 stack plus 2 strikes. Out of range gave 0 stacks.
+  - The id was removed from `heatable` after the belt, and `heatable` size equalled the number of ores on the belt.
+  - The client got 1 OreOvercharged: Neon, steam on, a single emitter.
+  - A real mouse hold for 4 s sent 18 hits, all validated and applied, and nothing after release.
+  - Unequip removed the beam and its end attachment.
 
 ## Related
 - [[Tycoon Plots and Droppers End to End]] · [[Pricing Curves and Upgrade Costs]] · [[Object Pooling]] · [[Tycoon Plot Layout and Plot Assignment]]
