@@ -19,6 +19,7 @@ local Config = require(ReplicatedStorage:WaitForChild("CloneConfig"))
 local Pet = require(ReplicatedStorage:WaitForChild("PetConfig"))
 local Remotes = require(ReplicatedStorage:WaitForChild("CloneRemotes"))
 local Maid = require(ReplicatedStorage:WaitForChild("Maid"))
+local Sfx = require(script.Parent.Parent:WaitForChild("Lib"):WaitForChild("Sfx"))
 
 local READY_COLOR = Color3.fromRGB(70, 200, 120)
 local LOCKED_COLOR = Color3.fromRGB(110, 110, 120)
@@ -181,6 +182,7 @@ function RebirthController._confirm(self: RebirthController)
 			self:_showToast(message)
 		end
 		if success == true then
+			Sfx.play("rebirth")
 			self:_flashScreen()
 		end
 	end)

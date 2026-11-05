@@ -18,6 +18,7 @@ local TweenService = game:GetService("TweenService")
 local Pet = require(ReplicatedStorage:WaitForChild("PetConfig"))
 local Remotes = require(ReplicatedStorage:WaitForChild("CloneRemotes"))
 local Maid = require(ReplicatedStorage:WaitForChild("Maid"))
+local Sfx = require(script.Parent.Parent:WaitForChild("Lib"):WaitForChild("Sfx"))
 
 local TOGGLE_ACTION = "TogglePets"
 local REVEAL_TIME = 2.2
@@ -433,6 +434,7 @@ function PetController._showReveal(self: PetController, e: Entry)
 	if not reveal then
 		return
 	end
+	Sfx.play("hatch")
 	local info = Pet.get(e.rarity)
 	reveal.Text = `🥚 {e.name}! ({e.rarity} {Pet.bonusText(e.bonus)})`
 	reveal.TextColor3 = info.color

@@ -43,7 +43,7 @@ related:
 | ~~Armies and pets only visible to their owner~~ ✅ 2026-11-05 | — | Built from replicated attributes (`Clones`, `Rebirths`, `PetRarities`). Others: 6 units, nearest 8 armies within 250 studs |
 | Raids have no visuals | A raid is a button press plus a banner, so it doesn't feel like a fight | Short cinematic: your clones charge across at the target's position, with a dust or flash effect |
 | ~~No onboarding~~ ✅ 2026-11-05 | — | 5-step tutorial with a banner, button pulse and guide beam (README §11) |
-| No audio | Silence feels unfinished | Tap pop, merge chime, wall smash, hatch fanfare, raid horn |
+| ~~No audio~~ ✅ 2026-11-05 | — | 7 sound effects in `SoundConfig` (README §12). **Before launch:** listen to the 4 community-sourced ones (tap, merge, coin, raid) and swap any you don't like |
 | Mobile layout unchecked | Most simulator players are on mobile | Studio Device Emulator: iPhone SE plus a tablet; the left button column may overlap the vault strip |
 | No retention hooks | Top simulators all have them | Daily login reward, codes (Twitter/Discord), a clones leaderboard (OrderedDataStore) |
 

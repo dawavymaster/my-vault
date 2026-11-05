@@ -19,6 +19,7 @@ local Lane = require(ReplicatedStorage:WaitForChild("LaneConfig"))
 local Config = require(ReplicatedStorage:WaitForChild("CloneConfig"))
 local Remotes = require(ReplicatedStorage:WaitForChild("CloneRemotes"))
 local Maid = require(ReplicatedStorage:WaitForChild("Maid"))
+local Sfx = require(script.Parent.Parent:WaitForChild("Lib"):WaitForChild("Sfx"))
 
 local LANE_TIMEOUT = 10
 local DEBRIS_COUNT = 14
@@ -178,6 +179,8 @@ function LaneController._shatter(self: LaneController, zone: number, wall: numbe
 		return
 	end
 	local origin = part.Position
+	Sfx.play("smash")
+	Sfx.play("coin")
 	for _ = 1, DEBRIS_COUNT do
 		local chunk = Instance.new("Part")
 		chunk.Size = Vector3.new(math.random(2, 5), math.random(2, 5), math.random(1, 3))

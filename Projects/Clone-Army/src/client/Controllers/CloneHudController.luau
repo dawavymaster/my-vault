@@ -18,6 +18,7 @@ local TweenService = game:GetService("TweenService")
 local Config = require(ReplicatedStorage:WaitForChild("CloneConfig"))
 local Remotes = require(ReplicatedStorage:WaitForChild("CloneRemotes"))
 local Maid = require(ReplicatedStorage:WaitForChild("Maid"))
+local Sfx = require(script.Parent.Parent:WaitForChild("Lib"):WaitForChild("Sfx"))
 
 local TAP_ACTION = "CloneTap"
 local POP_TIME = 1.6
@@ -57,6 +58,7 @@ function CloneHudController.new(): CloneHudController
 end
 
 function CloneHudController.Init(self: CloneHudController)
+	Sfx.preload()
 	self:_buildUi()
 	ContextActionService:BindAction(TAP_ACTION, function(_: string, inputState: Enum.UserInputState)
 		if inputState == Enum.UserInputState.Begin then
@@ -124,6 +126,7 @@ function CloneHudController.Tap(self: CloneHudController)
 	local tap = self._tap
 	if tap then
 		tap:FireServer()
+		Sfx.play("tap")
 	end
 	local button = self._button
 	if button then
@@ -152,6 +155,7 @@ function CloneHudController._popMerge(self: CloneHudController, tierName: string
 	if not pop then
 		return
 	end
+	Sfx.play("merge")
 	pop.Text = `MERGED → {tierName}!`
 	pop.TextTransparency = 0
 	pop.TextStrokeTransparency = 0

@@ -22,6 +22,7 @@ local Lane = require(ReplicatedStorage:WaitForChild("LaneConfig"))
 local Config = require(ReplicatedStorage:WaitForChild("CloneConfig"))
 local Remotes = require(ReplicatedStorage:WaitForChild("CloneRemotes"))
 local Maid = require(ReplicatedStorage:WaitForChild("Maid"))
+local Sfx = require(script.Parent.Parent:WaitForChild("Lib"):WaitForChild("Sfx"))
 
 local BOARD_REFRESH = 3
 local PERCENTS = { 0.25, 0.5, 0.75, 0.9 }
@@ -215,6 +216,9 @@ function RaidController._attackNow(self: RaidController)
 	task.spawn(function()
 		local ok, success, message = pcall(fn.InvokeServer, fn, target.userId, self._percent, self._loot)
 		self._busy = false
+		if ok and success == true then
+			Sfx.play("raid")
+		end
 		if ok and typeof(message) == "string" then
 			self:_showBanner(message, if success == true then Color3.fromRGB(255, 215, 60) else Color3.fromRGB(255, 120, 120))
 		end
@@ -239,6 +243,7 @@ function RaidController._onNotice(self: RaidController, payload: unknown)
 	else
 		text = `🛡 You fought off {p.attacker}'s raid!`
 	end
+	Sfx.play("raid")
 	self:_showBanner(text, if p.won then Color3.fromRGB(255, 120, 120) else Color3.fromRGB(150, 255, 170))
 end
 

@@ -306,6 +306,23 @@ Code: `Projects/Clone-Army/src`. Rojo: `default.project.json` (prod build, no te
 - Auto-Tap: +30 clones in 3 s, which is exactly 3 × (7 + 3 × 1).
 - **Studio caveat:** `multi_edit` with `replace_all` silently skipped four replacements in the Studio copy of PetService. I fixed them with explicit edits. The repo file was correct throughout.
 
+## 12. Sound Effects (2026-11-05)
+- `SoundConfig` (shared) holds every sound effect: id, volume, pitch jitter, a per-second cap, an optional max length, and the source.
+- `Lib/Sfx` (client) preloads them under `SoundService.CloneArmySfx` and clones one per play, so overlapping sounds work.
+
+| Event | Sound | Source |
+|---|---|---|
+| Tap (CLONE!/E) | tap, ±12% pitch, max 8/s | community |
+| Merge pop-up | merge chime | community |
+| Wall smashed | smash and coin | licensed (Pro Sound Effects) + community |
+| Hatch reveal | hatch sting, cut at 2.2 s | licensed (APM) |
+| Rebirth | rebirth sting | licensed (APM) |
+| Raid sent or received | raid horn | community |
+
+- All 7 IDs load in Studio.
+- **Before launch:** listen to the 4 community sounds and replace any you don't like with licensed or your own uploads. It's one line each in `SoundConfig` (Launch-Checklist §2).
+- **Verified:** all 7 preload. 20 fast E presses were capped by the sliding 8-per-second window (9 playing across about 1.1 s). A wall smash played the smash and coin sounds. Specs: 51/51.
+
 ## 11. Onboarding Tutorial (2026-11-05)
 - `TutorialConfig` (shared): 5 steps and a pure `currentStep(state)`.
 - `TutorialController`: banner (step n/5 and a Skip button), a pulsing outline on the button to press, and a glowing beam to the target lane wall.
