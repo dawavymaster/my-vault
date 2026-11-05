@@ -29,8 +29,8 @@ A short snapshot of **what the agent is doing right now**: current task, files i
 | **Backlog item** | Last closed: `T-045` |
 | **Files in play** | `Projects/Clone-Army/**` ([[Projects/Clone-Army/README#8. Build Log]]) |
 | **Last command** | Clone-Army analytics (TelemetryService, DATA_VERSION 7); found published place = Studio TEST place |
-| **Last result** | lint/types/build clean; analytics not yet run in Studio; published place 130424504719605 has RunSpecs, Tests, trimmed Logger, shop IDs 0 |
-| **Next step** | User decides: republish clean Rojo build to place 130424504719605 (recommended), then play-test analytics |
+| **Last result** | clean build published as NEW game: place 134954365186989 (game 10774788545); analytics fires; API access NOT enabled yet. Old test-place game 10774786088 (place 130424504719605) should be made private/archived |
+| **Next step** | User: enable Studio API access on place 134954365186989, then save test (play, leave, rejoin) |
 
 ### Decisions This Task
 - Clone-Army: Driftwrights monetization guardrails don't apply; paid stat boosts are allowed (never paid raid outcomes; paid eggs show odds)
