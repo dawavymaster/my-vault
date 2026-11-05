@@ -139,6 +139,7 @@ Read this first to find exact paths ([[Workflow-Rules#13. Index-First Lookup]]).
 | `Projects/Clone-Army/tests/ShopConfig.spec.luau` | ShopConfig unit spec |
 | `Projects/Clone-Army/tools/balance-sim.js` | Progression sim (pacing per zone) |
 | `Projects/Clone-Army/tools/layout-check.js` | HUD fit/overlap check per device |
+| `Projects/Clone-Army/src/server/Services/TelemetryService.luau` | AnalyticsService funnel/economy/custom |
 | `Projects/Clone-Army/src/shared/UiConfig.luau` | Responsive UI scale rule |
 | `Projects/Clone-Army/src/client/Lib/Responsive.luau` | Attaches UIScale to ScreenGuis |
 | `Projects/Clone-Army/tests/UiConfig.spec.luau` | UiConfig unit spec |

@@ -306,6 +306,16 @@ Code: `Projects/Clone-Army/src`. Rojo: `default.project.json` (prod build, no te
 - Auto-Tap: +30 clones in 3 s, which is exactly 3 × (7 + 3 × 1).
 - **Studio caveat:** `multi_edit` with `replace_all` silently skipped four replacements in the Studio copy of PetService. I fixed them with explicit edits. The repo file was correct throughout.
 
+## 16. Analytics (2026-11-05)
+- `TelemetryService` wraps Roblox AnalyticsService (Creator Dashboard → Analytics). Every call is pcall-wrapped and spawned, so it never blocks or breaks gameplay.
+- **Onboarding funnel:** Joined → First Wall → First Pet → First Rebirth → First Raid. Each step is logged once per player; `profile.onboardSteps` (`DATA_VERSION` 7) is a bitmask of steps already logged.
+- **Economy (currency "Coins"):**
+  - Sources: Wall (Gameplay), RaidLoot (Gameplay), Daily (TimedReward), Code (Onboarding), CoinsSmall/CoinsLarge (IAP).
+  - Sink: Egg{zone} (Shop).
+  - Each event carries the ending balance.
+- **Custom events:** "Raid" (1 = won, 0 = lost) and "Rebirth" (the new count).
+- **Status:** lint, types and the build are clean. **Not yet run in Studio:** my Studio session closed before the sync. It needs a play test on the published place, where AnalyticsService actually records.
+
 ## 15. Mobile Layout (2026-11-05)
 - **Problem:** fixed-pixel panels (460–520 px tall) and the left button column (about 245 px below center) didn't fit a 375 px-tall landscape phone.
 - **Fix:** `UiConfig.scaleFor` = clamp(min(W/1000, H/560), 0.5, 1). `Lib/Responsive.attach` puts a `UIScale` on all 7 ScreenGuis and follows viewport and orientation changes, so the UI is always laid out on a canvas of at least 1000×560 and then shrunk. Desktop stays at 1. The shop panel was trimmed from 520 to 460 px (its list scrolls).

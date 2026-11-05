@@ -35,6 +35,7 @@ local services = ServerScriptService:WaitForChild("Services")
 local DataService = require(services:WaitForChild("DataService"))
 local LaneService = require(services:WaitForChild("LaneService"))
 local PetService = require(services:WaitForChild("PetService"))
+local TelemetryService = require(services:WaitForChild("TelemetryService"))
 
 local log = Logger.new("ShopService")
 
@@ -142,7 +143,9 @@ function ShopService._grantProduct(_self: ShopService, player: Player, key: Shop
 	end
 	local zone = math.clamp(profile.zone, 1, Lane.ZONE_COUNT)
 	if key == "CoinsSmall" or key == "CoinsLarge" then
-		profile.coins += Shop.coinPackAmount(key, Pet.eggCost(zone))
+		local amount = Shop.coinPackAmount(key, Pet.eggCost(zone))
+		profile.coins += amount
+		TelemetryService:CoinSource(player, amount, "IAP", key)
 		LaneService:Refresh(player)
 		return true
 	elseif key == "ExclusivePet" then

@@ -24,6 +24,7 @@ local Logger = require(ReplicatedStorage:WaitForChild("Logger"))
 local Maid = require(ReplicatedStorage:WaitForChild("Maid"))
 local DataService = require(ServerScriptService:WaitForChild("Services"):WaitForChild("DataService"))
 local PetService = require(ServerScriptService:WaitForChild("Services"):WaitForChild("PetService"))
+local TelemetryService = require(ServerScriptService:WaitForChild("Services"):WaitForChild("TelemetryService"))
 
 local log = Logger.new("LaneService")
 
@@ -206,6 +207,8 @@ function LaneService._check(self: LaneService, player: Player)
 	profile.zone, profile.wallsBroken = Lane.advance(profile.zone, profile.wallsBroken)
 	log:Info("break", "Wall broken", nil, { userId = player.UserId, zone = zone, wall = wall, coins = reward })
 	self:_push(player, { zone = zone, wall = wall, coins = reward })
+	TelemetryService:CoinSource(player, reward, "Gameplay", "Wall")
+	TelemetryService:Onboard(player, TelemetryService.STEP.FirstWall)
 	if Lane.isEggWall(wall) then
 		PetService:GrantFreeEgg(player, zone)
 	end

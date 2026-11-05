@@ -31,6 +31,7 @@ local DataService = require(services:WaitForChild("DataService"))
 local CloneService = require(services:WaitForChild("CloneService"))
 local LaneService = require(services:WaitForChild("LaneService"))
 local PetService = require(services:WaitForChild("PetService"))
+local TelemetryService = require(services:WaitForChild("TelemetryService"))
 
 local log = Logger.new("RaidService")
 
@@ -306,6 +307,10 @@ function RaidService._onRaid(self: RaidService, player: Player, targetId: unknow
 		coins = result.coins,
 		egg = result.eggZone or 0,
 	})
+
+	TelemetryService:Onboard(player, TelemetryService.STEP.FirstRaid)
+	TelemetryService:Custom(player, "Raid", if won then 1 else 0)
+	TelemetryService:CoinSource(player, result.coins, "Gameplay", "RaidLoot")
 
 	-- Cinematic for everyone nearby (outcome already applied above; this is display only).
 	local fx = self._fx

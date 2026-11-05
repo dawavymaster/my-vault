@@ -28,9 +28,9 @@ A short snapshot of **what the agent is doing right now**: current task, files i
 | **Active task** | +1 Clone Every Second GDD (draft, no backlog id) |
 | **Backlog item** | Last closed: `T-045` |
 | **Files in play** | `Projects/Clone-Army/**` ([[Projects/Clone-Army/README#8. Build Log]]) |
-| **Last command** | Clone-Army mobile layout (UiConfig scale rule, Responsive UIScale on 7 UIs, layout-check tool) |
-| **Last result** | pass: lint/types clean, build OK, specs 61/61; layout-check 7/7 devices (was 3/7); engine rects no overlap |
-| **Next step** | User: create dashboard passes/products, paste IDs in ShopConfig; 2-player raid test; publish + save test |
+| **Last command** | Clone-Army analytics (TelemetryService, DATA_VERSION 7); found published place = Studio TEST place |
+| **Last result** | lint/types/build clean; analytics not yet run in Studio; published place 130424504719605 has RunSpecs, Tests, trimmed Logger, shop IDs 0 |
+| **Next step** | User decides: republish clean Rojo build to place 130424504719605 (recommended), then play-test analytics |
 
 ### Decisions This Task
 - Clone-Army: Driftwrights monetization guardrails don't apply; paid stat boosts are allowed (never paid raid outcomes; paid eggs show odds)

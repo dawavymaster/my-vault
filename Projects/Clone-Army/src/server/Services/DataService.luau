@@ -55,6 +55,8 @@ export type Profile = {
 	dailyDay: number, -- RetentionConfig.dayNumber of the last daily claim (0 = never)
 	dailyStreak: number, -- streak day of that claim, 0..RetentionConfig.CYCLE
 	codes: { string }, -- redeemed codes (uppercase), at most RetentionConfig.MAX_REDEEMED
+	-- Analytics (DATA_VERSION 7): bitmask of onboarding funnel steps already logged (TelemetryService).
+	onboardSteps: number,
 }
 
 export type VaultEgg = { zone: number, readyAt: number } -- readyAt = os.time() it hatches
@@ -211,6 +213,7 @@ function DataService.sanitize(raw: unknown): Profile
 		dailyDay = math.floor(nonNegativeNumber(data.dailyDay, 0)),
 		dailyStreak = math.clamp(math.floor(nonNegativeNumber(data.dailyStreak, 0)), 0, RetentionConfig.CYCLE),
 		codes = sanitizeCodes(data.codes),
+		onboardSteps = math.clamp(math.floor(nonNegativeNumber(data.onboardSteps, 0)), 0, 255),
 		shieldUntil = math.floor(nonNegativeNumber(data.shieldUntil, 0)),
 		pets = pets,
 		equippedPets = sanitizeEquipped(data.equippedPets, pets),

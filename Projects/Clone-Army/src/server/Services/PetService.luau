@@ -24,6 +24,7 @@ local Remotes = require(ReplicatedStorage:WaitForChild("CloneRemotes"))
 local Logger = require(ReplicatedStorage:WaitForChild("Logger"))
 local Maid = require(ReplicatedStorage:WaitForChild("Maid"))
 local DataService = require(ServerScriptService:WaitForChild("Services"):WaitForChild("DataService"))
+local TelemetryService = require(ServerScriptService:WaitForChild("Services"):WaitForChild("TelemetryService"))
 local Entitlements = require(ServerScriptService:WaitForChild("Entitlements"))
 local Shop = require(ReplicatedStorage:WaitForChild("ShopConfig"))
 
@@ -273,6 +274,7 @@ function PetService._onHatchPrompt(self: PetService, player: Player, zone: numbe
 		return
 	end
 	profile.coins -= cost
+	TelemetryService:CoinSink(player, cost, `Egg{zone}`)
 	self:_hatch(player, profile, zone)
 	for _, listener in self._coinListeners do
 		task.spawn(listener, player)
@@ -298,6 +300,7 @@ function PetService._hatch(self: PetService, player: Player, profile: DataServic
 	end
 	log:Info("hatch", "Pet hatched", nil, { userId = player.UserId, zone = zone, rarity = rarity })
 	self:_push(player, id, nil)
+	TelemetryService:Onboard(player, TelemetryService.STEP.FirstPet)
 	DataService:SaveSoon(player)
 end
 

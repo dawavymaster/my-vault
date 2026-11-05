@@ -28,6 +28,7 @@ local services = ServerScriptService:WaitForChild("Services")
 local DataService = require(services:WaitForChild("DataService"))
 local LaneService = require(services:WaitForChild("LaneService"))
 local PetService = require(services:WaitForChild("PetService"))
+local TelemetryService = require(services:WaitForChild("TelemetryService"))
 
 local log = Logger.new("RewardService")
 
@@ -115,10 +116,11 @@ function RewardService._publish(_self: RewardService, player: Player)
 end
 
 -- Coins worth `eggs` eggs of the player's current zone, plus an optional vault egg.
-function RewardService._grant(_self: RewardService, player: Player, profile: DataService.Profile, eggs: number, egg: boolean): string
+function RewardService._grant(_self: RewardService, player: Player, profile: DataService.Profile, eggs: number, egg: boolean, kind: "TimedReward" | "Onboarding", sku: string): string
 	local zone = math.clamp(profile.zone, 1, Lane.ZONE_COUNT)
 	local coins = math.floor(eggs * Pet.eggCost(zone))
 	profile.coins += coins
+	TelemetryService:CoinSource(player, coins, kind, sku)
 	LaneService:Refresh(player)
 	if egg then
 		PetService:GrantFreeEgg(player, zone)
@@ -143,7 +145,7 @@ function RewardService._onClaim(self: RewardService, player: Player): (boolean, 
 	profile.dailyDay, profile.dailyStreak = today, day
 	local zone = math.clamp(profile.zone, 1, Lane.ZONE_COUNT)
 	local eggs = R.DAILY_EGGS[day]
-	local what = self:_grant(player, profile, eggs, R.dailyEgg(day))
+	local what = self:_grant(player, profile, eggs, R.dailyEgg(day), "TimedReward", "Daily")
 	log:Info("daily", "Daily claimed", nil, { userId = player.UserId, day = day, zone = zone })
 	self:_publish(player)
 	DataService:SaveSoon(player)
@@ -173,7 +175,7 @@ function RewardService._onRedeem(self: RewardService, player: Player, raw: unkno
 	while #profile.codes > R.MAX_REDEEMED do
 		table.remove(profile.codes, 1)
 	end
-	local what = self:_grant(player, profile, entry.eggs, entry.egg == true)
+	local what = self:_grant(player, profile, entry.eggs, entry.egg == true, "Onboarding", "Code")
 	log:Info("code", "Code redeemed", nil, { userId = player.UserId, code = code })
 	DataService:SaveSoon(player)
 	return true, `Code {code}: {what}`
