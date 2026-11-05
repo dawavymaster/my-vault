@@ -3,6 +3,9 @@
 	CloneHudController (StarterPlayerScripts.Controllers)
 	Clone counter, rate line, CLONE! tap button (also E / ButtonX) and a "MERGED -> <Tier>!" pop
 	when the highest tier goes up. Display only: renders the server's CloneState; sends Tap intent.
+	Taps: a client copy of the server bucket (CloneConfig.spendTap at TAP_CLIENT_REFILL) gates the
+	remote; only predicted-accepted taps fire and show a "+N" pop (N = server TapValue). Counters
+	roll up on critically damped springs; the button squashes on an underdamped one (Spring.luau).
 
 	Standards: System/Luau-Architecture (Init builds UI, Start waits for remotes),
 	System/Security-Standards (intent only; server payload shape-checked),
@@ -13,6 +16,7 @@
 local ContextActionService = game:GetService("ContextActionService")
 local Players = game:GetService("Players")
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local RunService = game:GetService("RunService")
 local TweenService = game:GetService("TweenService")
 
 local Config = require(ReplicatedStorage:WaitForChild("CloneConfig"))
@@ -20,11 +24,25 @@ local HudLayout = require(ReplicatedStorage:WaitForChild("HudLayout"))
 local LaneConfig = require(ReplicatedStorage:WaitForChild("LaneConfig"))
 local Remotes = require(ReplicatedStorage:WaitForChild("CloneRemotes"))
 local Maid = require(ReplicatedStorage:WaitForChild("Maid"))
+local Spring = require(ReplicatedStorage:WaitForChild("Spring"))
 local Responsive = require(script.Parent.Parent:WaitForChild("Lib"):WaitForChild("Responsive"))
 local Sfx = require(script.Parent.Parent:WaitForChild("Lib"):WaitForChild("Sfx"))
 
 local TAP_ACTION = "CloneTap"
 local POP_TIME = 1.6
+
+-- Motion tuning (speed = rad/s, damping 1 = no overshoot).
+local ROLL_SPEED, ROLL_DAMPING = 12, 1 -- counters: ~0.5 s to land
+local PRESS_SPEED, PRESS_DAMPING = 32, 0.35 -- CLONE! squash and bounce
+local PRESS_KICK, REJECT_KICK = -6, -2 -- scale velocity on accepted / rejected tap
+local MIN_PRESS_SCALE = 0.6
+
+local TAP_POP_COUNT = 8 -- pooled "+N" labels (4 taps/s x 0.75 s life = 3 live, with headroom)
+local TAP_POP_TIME = 0.75
+local TAP_POP_RISE = 70 -- px
+local TAP_POP_SPREAD = 40 -- px either side of the button centre
+
+type Counter = { spring: Spring.Spring, label: TextLabel?, icon: string, shown: string, synced: boolean }
 
 type Fields = {
 	_maid: Maid.Maid,
@@ -38,6 +56,14 @@ type Fields = {
 	_coins: TextLabel?,
 	_power: TextLabel?,
 	_topTier: number,
+	_tapValue: number, -- last server-derived clones per tap (shown in "+N")
+	_tokens: number, -- client copy of the server tap bucket
+	_lastTap: number,
+	_press: Spring.Spring,
+	_pressScale: UIScale?,
+	_counters: { [string]: Counter }, -- Clones, Power, Coins
+	_tapPops: { TextLabel },
+	_tapPopNext: number,
 }
 
 local CloneHudController = {}
@@ -58,7 +84,19 @@ function CloneHudController.new(): CloneHudController
 		_coins = nil,
 		_power = nil,
 		_topTier = -1, -- -1 = no state yet (don't pop on first push)
+		_tapValue = 1,
+		_tokens = Config.TAP_MAX_PER_SEC,
+		_lastTap = os.clock(),
+		_press = Spring.new(1, PRESS_SPEED, PRESS_DAMPING),
+		_pressScale = nil,
+		_counters = {},
+		_tapPops = {},
+		_tapPopNext = 1,
 	}
+	for _, key in HudLayout.TOP_BAR.pills do
+		local icon = HudLayout.PILLS[key].icon
+		self._counters[key] = { spring = Spring.new(0, ROLL_SPEED, ROLL_DAMPING), label = nil, icon = icon, shown = "", synced = false }
+	end
 	return setmetatable(self, CloneHudController)
 end
 
@@ -74,6 +112,50 @@ function CloneHudController.Init(self: CloneHudController)
 	self._maid:Give(function()
 		ContextActionService:UnbindAction(TAP_ACTION)
 	end)
+	self._maid:Give(RunService.RenderStepped:Connect(function(dt: number)
+		self:_step(dt)
+	end))
+end
+
+-- Per frame: advance the press spring and every counter; only touch text when it changes.
+function CloneHudController._step(self: CloneHudController, dt: number)
+	local press, scale = self._press, self._pressScale
+	if scale and not Spring.settled(press) then
+		Spring.step(press, dt)
+		scale.Scale = math.max(MIN_PRESS_SCALE, press.position)
+	end
+	for _, counter in self._counters do
+		local s, label = counter.spring, counter.label
+		if label and not Spring.settled(s) then
+			Spring.step(s, dt)
+			if Spring.settled(s) then
+				Spring.snap(s, s.target) -- land exactly on the server value
+			end
+			local text = `{counter.icon} {Config.format(s.position)}`
+			if text ~= counter.shown then
+				counter.shown = text
+				label.Text = text
+			end
+		end
+	end
+end
+
+-- Server value for a counter: first one snaps (no roll-up from 0 on join), later ones roll.
+function CloneHudController._setCounter(self: CloneHudController, key: string, value: number)
+	local counter = self._counters[key]
+	if not counter then
+		return
+	end
+	if counter.synced then
+		counter.spring.target = value
+	else
+		counter.synced = true
+		Spring.snap(counter.spring, value)
+		counter.shown = `{counter.icon} {Config.format(value)}`
+		if counter.label then
+			counter.label.Text = counter.shown
+		end
+	end
 end
 
 function CloneHudController.Start(self: CloneHudController)
@@ -116,10 +198,7 @@ function CloneHudController.Start(self: CloneHudController)
 end
 
 function CloneHudController._renderCoins(self: CloneHudController, coins: number)
-	local coinsLabel = self._coins
-	if coinsLabel then
-		coinsLabel.Text = `💰 {Config.format(coins)}`
-	end
+	self:_setCounter("Coins", coins)
 end
 
 function CloneHudController.Destroy(self: CloneHudController)
@@ -127,28 +206,55 @@ function CloneHudController.Destroy(self: CloneHudController)
 	self._maid:Clean()
 end
 
+-- Predict the server bucket: only taps it will accept are sent and celebrated. The server stays
+-- authoritative (it re-checks and derives the gain); this just keeps feedback honest.
 function CloneHudController.Tap(self: CloneHudController)
 	local tap = self._tap
-	if tap then
-		tap:FireServer()
-		Sfx.play("tap")
+	if not tap then
+		return
 	end
-	local button = self._button
-	if button then
-		local px = HudLayout.CLONE_BUTTON.sizePx
-		button.Size = UDim2.fromOffset(px * 0.92, px * 0.92)
-		TweenService:Create(button, TweenInfo.new(0.12, Enum.EasingStyle.Back), { Size = UDim2.fromOffset(px, px) }):Play()
+	local now = os.clock()
+	local accepted, tokens = Config.spendTap(self._tokens, now - self._lastTap, Config.TAP_CLIENT_REFILL)
+	self._tokens, self._lastTap = tokens, now
+	if not accepted then
+		Spring.impulse(self._press, REJECT_KICK) -- small wobble: "too fast"
+		return
 	end
+	tap:FireServer()
+	Sfx.play("tap")
+	Spring.impulse(self._press, PRESS_KICK)
+	self:_popTap()
+end
+
+-- "+N" rising from the top of CLONE!, from a fixed pool (no Instance churn at 4 taps/s).
+function CloneHudController._popTap(self: CloneHudController)
+	local pops = self._tapPops
+	if #pops == 0 then
+		return
+	end
+	local label = pops[self._tapPopNext]
+	self._tapPopNext = self._tapPopNext % #pops + 1
+	local cb = HudLayout.CLONE_BUTTON
+	local x = math.random(-TAP_POP_SPREAD, TAP_POP_SPREAD)
+	local start = UDim2.new(cb.pos.X.Scale, cb.pos.X.Offset + x, cb.pos.Y.Scale, cb.pos.Y.Offset - cb.sizePx)
+	label.Text = `+{Config.format(self._tapValue)}`
+	label.Position = start
+	label.Rotation = x / 8
+	label.TextTransparency = 0
+	label.TextStrokeTransparency = 0
+	label.Visible = true
+	TweenService:Create(label, TweenInfo.new(TAP_POP_TIME, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+		Position = start - UDim2.fromOffset(0, TAP_POP_RISE),
+		TextTransparency = 1,
+		TextStrokeTransparency = 1,
+	}):Play()
 end
 
 function CloneHudController._render(self: CloneHudController, clones: number, rate: number, tapValue: number)
-	local count, rateLabel, power = self._count, self._rate, self._power
-	if count then
-		count.Text = `👥 {Config.format(clones)}`
-	end
-	if power then
-		power.Text = `⚔ {Config.format(LaneConfig.power(clones))}`
-	end
+	self._tapValue = tapValue
+	self:_setCounter("Clones", clones)
+	self:_setCounter("Power", LaneConfig.power(clones))
+	local rateLabel = self._rate
 	if rateLabel then
 		rateLabel.Text = `+{Config.formatRate(rate)}/s  ·  tap +{Config.format(tapValue)}`
 	end
@@ -291,6 +397,8 @@ function CloneHudController._buildUi(self: CloneHudController)
 	button.AutoButtonColor = true
 	addCorner(button, UDim.new(0.5, 0))
 	addStroke(button, C.buttonStroke, cb.strokePx)
+	local pressScale = Instance.new("UIScale") -- driven by the press spring in _step
+	pressScale.Parent = button
 	local pad = Instance.new("UIPadding")
 	pad.PaddingLeft = UDim.new(0.15, 0)
 	pad.PaddingRight = UDim.new(0.15, 0)
@@ -300,10 +408,31 @@ function CloneHudController._buildUi(self: CloneHudController)
 		self:Tap()
 	end))
 
+	-- "+N" tap pops: fixed pool, recycled round-robin by _popTap.
+	local popLayer = Instance.new("Folder")
+	popLayer.Name = "PopLayer"
+	popLayer.Parent = gui
+	local tapPops = {}
+	for i = 1, TAP_POP_COUNT do
+		local p = makeLabel(`TapPop{i}`, popLayer, 40)
+		p.AnchorPoint = Vector2.new(0.5, 1)
+		p.Size = UDim2.fromOffset(160, 44)
+		p.TextColor3 = C.pop
+		p.Visible = false
+		table.insert(tapPops, p)
+	end
+
 	gui.Parent = playerGui
 	self._uiMaid:Give(gui)
 	self._count, self._rate, self._pop, self._button = labels.Clones, labels.Rate, pop, button
 	self._coins, self._power = labels.Coins, labels.Power
+	self._pressScale, self._tapPops, self._tapPopNext = pressScale, tapPops, 1
+	for key, counter in self._counters do
+		local label = labels[key]
+		counter.label = label
+		counter.shown = `{counter.icon} {Config.format(counter.spring.position)}`
+		label.Text = counter.shown
+	end
 end
 
 return CloneHudController.new()

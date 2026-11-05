@@ -39,11 +39,13 @@ HudLayout.TOP_BAR = table.freeze({
 	pills = table.freeze({ "Power", "Clones", "Coins" }),
 })
 
-HudLayout.PILLS = table.freeze({
+export type PillStyle = { icon: string, color: Color3 }
+local PILLS: { [string]: PillStyle } = {
 	Power = table.freeze({ icon = "⚔", color = HudLayout.COLORS.power }),
 	Clones = table.freeze({ icon = "👥", color = HudLayout.COLORS.clones }),
 	Coins = table.freeze({ icon = "💰", color = HudLayout.COLORS.coins }),
-})
+}
+HudLayout.PILLS = table.freeze(PILLS)
 
 -- Left-edge vertical rail of square toggles, centred on Y. Rebirth keeps its left-side home here.
 HudLayout.SIDE_RAIL = table.freeze({
