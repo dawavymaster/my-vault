@@ -18,6 +18,7 @@ local Lane = require(ReplicatedStorage:WaitForChild("LaneConfig"))
 local Config = require(ReplicatedStorage:WaitForChild("CloneConfig"))
 local Pet = require(ReplicatedStorage:WaitForChild("PetConfig"))
 local Remotes = require(ReplicatedStorage:WaitForChild("CloneRemotes"))
+local HudLayout = require(ReplicatedStorage:WaitForChild("HudLayout"))
 local Maid = require(ReplicatedStorage:WaitForChild("Maid"))
 local Responsive = require(script.Parent.Parent:WaitForChild("Lib"):WaitForChild("Responsive"))
 local Sfx = require(script.Parent.Parent:WaitForChild("Lib"):WaitForChild("Sfx"))
@@ -122,7 +123,8 @@ function RebirthController._render(self: RebirthController)
 		return
 	end
 	button.BackgroundColor3 = if Lane.canRebirth(self._zone, self._rebirths, self._clones) then READY_COLOR else LOCKED_COLOR
-	button.Text = self:_status()
+	-- Rail button is a 72 px square: short label only. Locked taps toast the full _status().
+	button.Text = if Lane.canRebirth(self._zone, self._rebirths, self._clones) then "♻\nREADY!" else "♻\nREBIRTH"
 end
 
 -- Button label: ready, the boss still to beat, or the endgame ascension clone cost.
@@ -221,10 +223,9 @@ function RebirthController._buildUi(self: RebirthController)
 	Responsive.attach(gui, self._uiMaid) -- scales the whole screen down on phones (UiConfig)
 	gui.DisplayOrder = 5
 
-	local button = textButton("RebirthButton", gui, "♻ REBIRTH", LOCKED_COLOR)
-	button.AnchorPoint = Vector2.new(0, 0.5)
-	button.Position = UDim2.new(0, 16, 0.5, 106)
-	button.Size = UDim2.fromOffset(200, 48)
+	local button = textButton("RebirthButton", gui, "♻\nREBIRTH", LOCKED_COLOR)
+	local slot = HudLayout.railSlot("Rebirth")
+	button.AnchorPoint, button.Position, button.Size = slot.anchor, slot.pos, slot.size
 	self._uiMaid:Give(button.Activated:Connect(function()
 		self:_openDialog()
 	end))

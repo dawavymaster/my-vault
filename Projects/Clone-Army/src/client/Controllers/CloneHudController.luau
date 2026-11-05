@@ -16,6 +16,8 @@ local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local TweenService = game:GetService("TweenService")
 
 local Config = require(ReplicatedStorage:WaitForChild("CloneConfig"))
+local HudLayout = require(ReplicatedStorage:WaitForChild("HudLayout"))
+local LaneConfig = require(ReplicatedStorage:WaitForChild("LaneConfig"))
 local Remotes = require(ReplicatedStorage:WaitForChild("CloneRemotes"))
 local Maid = require(ReplicatedStorage:WaitForChild("Maid"))
 local Responsive = require(script.Parent.Parent:WaitForChild("Lib"):WaitForChild("Responsive"))
@@ -34,6 +36,7 @@ type Fields = {
 	_pop: TextLabel?,
 	_button: TextButton?,
 	_coins: TextLabel?,
+	_power: TextLabel?,
 	_topTier: number,
 }
 
@@ -53,6 +56,7 @@ function CloneHudController.new(): CloneHudController
 		_pop = nil,
 		_button = nil,
 		_coins = nil,
+		_power = nil,
 		_topTier = -1, -- -1 = no state yet (don't pop on first push)
 	}
 	return setmetatable(self, CloneHudController)
@@ -131,15 +135,19 @@ function CloneHudController.Tap(self: CloneHudController)
 	end
 	local button = self._button
 	if button then
-		button.Size = UDim2.fromScale(0.15, 0.15)
-		TweenService:Create(button, TweenInfo.new(0.12, Enum.EasingStyle.Back), { Size = UDim2.fromScale(0.16, 0.16) }):Play()
+		local px = HudLayout.CLONE_BUTTON.sizePx
+		button.Size = UDim2.fromOffset(px * 0.92, px * 0.92)
+		TweenService:Create(button, TweenInfo.new(0.12, Enum.EasingStyle.Back), { Size = UDim2.fromOffset(px, px) }):Play()
 	end
 end
 
 function CloneHudController._render(self: CloneHudController, clones: number, rate: number, tapValue: number)
-	local count, rateLabel = self._count, self._rate
+	local count, rateLabel, power = self._count, self._rate, self._power
 	if count then
-		count.Text = `{Config.format(clones)} Clones`
+		count.Text = `👥 {Config.format(clones)}`
+	end
+	if power then
+		power.Text = `⚔ {Config.format(LaneConfig.power(clones))}`
 	end
 	if rateLabel then
 		rateLabel.Text = `+{Config.formatRate(rate)}/s  ·  tap +{Config.format(tapValue)}`
@@ -172,8 +180,9 @@ local function makeLabel(name: string, parent: Instance, textSize: number): Text
 	local l = Instance.new("TextLabel")
 	l.Name = name
 	l.BackgroundTransparency = 1
-	l.Font = Enum.Font.FredokaOne
-	l.TextColor3 = Color3.new(1, 1, 1)
+	l.Font = HudLayout.FONT
+	l.TextColor3 = HudLayout.COLORS.text
+	l.TextStrokeColor3 = HudLayout.COLORS.textStroke
 	l.TextStrokeTransparency = 0
 	l.TextScaled = true
 	l.AnchorPoint = Vector2.new(0.5, 0)
@@ -197,55 +206,91 @@ function CloneHudController._buildUi(self: CloneHudController)
 	Responsive.attach(gui, self._uiMaid) -- scales the whole screen down on phones (UiConfig)
 	gui.IgnoreGuiInset = false
 
-	local count = makeLabel("Count", gui, 56)
-	count.Position = UDim2.new(0.5, 0, 0, 8)
-	count.Size = UDim2.new(0.5, 0, 0, 56)
-	count.Text = "0 Clones"
+	local C = HudLayout.COLORS
+	local function addCorner(parent: Instance, radius: UDim)
+		local corner = Instance.new("UICorner")
+		corner.CornerRadius = radius
+		corner.Parent = parent
+	end
+	local function addStroke(parent: Instance, color: Color3, thickness: number)
+		local stroke = Instance.new("UIStroke")
+		stroke.Thickness = thickness
+		stroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+		stroke.Color = color
+		stroke.Parent = parent
+	end
 
-	local rate = makeLabel("Rate", gui, 24)
-	rate.Position = UDim2.new(0.5, 0, 0, 64)
-	rate.Size = UDim2.new(0.5, 0, 0, 26)
-	rate.TextColor3 = Color3.fromRGB(150, 255, 170)
-	rate.Text = ""
+	-- Top bar: Power | Clones (+ rate) | Coins pills, centred.
+	local tb = HudLayout.TOP_BAR
+	local topBar = Instance.new("Frame")
+	topBar.Name = "TopBar"
+	topBar.BackgroundTransparency = 1
+	topBar.AnchorPoint = tb.anchor
+	topBar.Position = tb.pos
+	topBar.Size = tb.size
+	local row = Instance.new("UIListLayout")
+	row.FillDirection = Enum.FillDirection.Horizontal
+	row.HorizontalAlignment = Enum.HorizontalAlignment.Center
+	row.Padding = UDim.new(0, tb.gap)
+	row.SortOrder = Enum.SortOrder.LayoutOrder
+	row.Parent = topBar
+	topBar.Parent = gui
 
-	local coins = makeLabel("Coins", gui, 30)
-	coins.AnchorPoint = Vector2.new(0, 0.5)
-	coins.Position = UDim2.new(0, 16, 0.5, 0)
-	coins.Size = UDim2.new(0.25, 0, 0, 34)
-	coins.TextXAlignment = Enum.TextXAlignment.Left
-	coins.TextColor3 = Color3.fromRGB(255, 215, 60)
-	coins.Text = "💰 0"
+	local pillW = (tb.size.X.Offset - (#tb.pills - 1) * tb.gap) / #tb.pills
+	local labels: { [string]: TextLabel } = {}
+	for i, key in tb.pills do
+		local spec = HudLayout.PILLS[key]
+		local pill = Instance.new("Frame")
+		pill.Name = `{key}Pill`
+		pill.LayoutOrder = i
+		pill.Size = UDim2.new(0, pillW, 1, 0)
+		pill.BackgroundColor3 = C.panel
+		pill.BackgroundTransparency = 0.15
+		addCorner(pill, UDim.new(0.5, 0))
+		addStroke(pill, spec.color, HudLayout.STROKE_PX)
+		pill.Parent = topBar
+
+		local hasSub = key == "Clones"
+		local value = makeLabel(if key == "Clones" then "Count" else key, pill, 34)
+		value.Position = UDim2.fromScale(0.5, 0.04)
+		value.Size = UDim2.fromScale(0.86, if hasSub then 0.6 else 0.9)
+		value.TextColor3 = spec.color
+		value.Text = `{spec.icon} 0`
+		labels[key] = value
+		if hasSub then
+			local rate = makeLabel("Rate", pill, 16)
+			rate.Position = UDim2.fromScale(0.5, 0.62)
+			rate.Size = UDim2.fromScale(0.86, 0.34)
+			rate.TextColor3 = C.rate
+			rate.Text = ""
+			labels.Rate = rate
+		end
+	end
 
 	local pop = makeLabel("MergePop", gui, 64)
 	pop.AnchorPoint = Vector2.new(0.5, 0.5)
 	pop.Size = UDim2.fromScale(0.6, 0.1)
-	pop.TextColor3 = Color3.fromRGB(255, 220, 80)
+	pop.TextColor3 = C.pop
 	pop.TextTransparency = 1
 	pop.TextStrokeTransparency = 1
 
+	-- CLONE! button: bottom-centre, below the army's safe zone.
+	local cb = HudLayout.CLONE_BUTTON
 	local button = Instance.new("TextButton")
 	button.Name = "CloneButton"
-	button.AnchorPoint = Vector2.new(1, 1)
-	button.Position = UDim2.new(1, -24, 1, -24)
-	button.Size = UDim2.fromScale(0.16, 0.16)
-	button.BackgroundColor3 = Color3.fromRGB(80, 170, 255)
-	button.Font = Enum.Font.FredokaOne
-	button.TextColor3 = Color3.new(1, 1, 1)
+	button.AnchorPoint = cb.anchor
+	button.Position = cb.pos
+	button.Size = UDim2.fromOffset(cb.sizePx, cb.sizePx)
+	button.BackgroundColor3 = C.button
+	button.Font = HudLayout.FONT
+	button.TextColor3 = C.text
+	button.TextStrokeColor3 = C.textStroke
 	button.TextStrokeTransparency = 0
 	button.TextScaled = true
 	button.Text = "CLONE!"
 	button.AutoButtonColor = true
-	local aspect = Instance.new("UIAspectRatioConstraint")
-	aspect.AspectRatio = 1
-	aspect.Parent = button
-	local corner = Instance.new("UICorner")
-	corner.CornerRadius = UDim.new(0.5, 0)
-	corner.Parent = button
-	local stroke = Instance.new("UIStroke")
-	stroke.Thickness = 4
-	stroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-	stroke.Color = Color3.fromRGB(20, 60, 120)
-	stroke.Parent = button
+	addCorner(button, UDim.new(0.5, 0))
+	addStroke(button, C.buttonStroke, cb.strokePx)
 	local pad = Instance.new("UIPadding")
 	pad.PaddingLeft = UDim.new(0.15, 0)
 	pad.PaddingRight = UDim.new(0.15, 0)
@@ -257,7 +302,8 @@ function CloneHudController._buildUi(self: CloneHudController)
 
 	gui.Parent = playerGui
 	self._uiMaid:Give(gui)
-	self._count, self._rate, self._pop, self._button, self._coins = count, rate, pop, button, coins
+	self._count, self._rate, self._pop, self._button = labels.Clones, labels.Rate, pop, button
+	self._coins, self._power = labels.Coins, labels.Power
 end
 
 return CloneHudController.new()

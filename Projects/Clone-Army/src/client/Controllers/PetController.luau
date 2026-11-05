@@ -17,6 +17,7 @@ local TweenService = game:GetService("TweenService")
 
 local Pet = require(ReplicatedStorage:WaitForChild("PetConfig"))
 local Remotes = require(ReplicatedStorage:WaitForChild("CloneRemotes"))
+local HudLayout = require(ReplicatedStorage:WaitForChild("HudLayout"))
 local Maid = require(ReplicatedStorage:WaitForChild("Maid"))
 local Responsive = require(script.Parent.Parent:WaitForChild("Lib"):WaitForChild("Responsive"))
 local Sfx = require(script.Parent.Parent:WaitForChild("Lib"):WaitForChild("Sfx"))
@@ -45,7 +46,8 @@ type Fields = {
 	_header: TextLabel?,
 	_reveal: TextLabel?,
 	_toast: TextLabel?,
-	_vaultLabel: TextLabel?,
+	_vaultLabel: TextLabel?, -- popover beside the Vault rail button (egg list + timers)
+	_vaultButton: TextButton?,
 	_vault: { { name: string, readyAt: number } }, -- readyAt in local os.clock() time
 	_vaultSlots: number,
 }
@@ -75,6 +77,7 @@ function PetController.new(): PetController
 		_reveal = nil,
 		_toast = nil,
 		_vaultLabel = nil,
+		_vaultButton = nil,
 		_vault = {},
 		_vaultSlots = Pet.VAULT_SLOTS,
 	}
@@ -124,6 +127,10 @@ function PetController.Start(self: PetController)
 end
 
 function PetController._renderVault(self: PetController)
+	local vaultButton = self._vaultButton
+	if vaultButton then
+		vaultButton.Text = `🥚\n{#self._vault}/{self._vaultSlots}`
+	end
 	local label = self._vaultLabel
 	if not label then
 		return
@@ -284,10 +291,9 @@ function PetController._buildUi(self: PetController)
 	gui.ResetOnSpawn = false
 	Responsive.attach(gui, self._uiMaid) -- scales the whole screen down on phones (UiConfig)
 
-	local open = button("PetsButton", gui, "🐾 PETS", Color3.fromRGB(255, 150, 60))
-	open.AnchorPoint = Vector2.new(0, 0.5)
-	open.Position = UDim2.new(0, 16, 0.5, 48)
-	open.Size = UDim2.fromOffset(130, 48)
+	local open = button("PetsButton", gui, "🐾\nPETS", Color3.fromRGB(255, 150, 60))
+	local petsSlot = HudLayout.railSlot("Pets")
+	open.AnchorPoint, open.Position, open.Size = petsSlot.anchor, petsSlot.pos, petsSlot.size
 	self._uiMaid:Give(open.Activated:Connect(function()
 		self:Toggle()
 	end))
@@ -348,12 +354,31 @@ function PetController._buildUi(self: PetController)
 	toast.TextTransparency = 1
 	toast.TextStrokeTransparency = 1
 
-	local vaultLabel = label("Vault", gui, UDim2.new(0.45, 0, 0, 28), UDim2.new(0, 16, 0.5, 200), "🥚 Vault", Color3.fromRGB(255, 235, 170))
+	-- Vault: rail button shows the egg count; tapping it opens the egg list beside it.
+	local vaultButton = button("VaultButton", gui, "🥚\n0/0", Color3.fromRGB(200, 150, 60))
+	local vaultSlot = HudLayout.railSlot("Vault")
+	vaultButton.AnchorPoint, vaultButton.Position, vaultButton.Size = vaultSlot.anchor, vaultSlot.pos, vaultSlot.size
+	local pop = HudLayout.railPopover("Vault", 380, 44)
+	local vaultLabel = label("Vault", gui, pop.size, pop.pos, "🥚 Vault", Color3.fromRGB(255, 235, 170))
+	vaultLabel.AnchorPoint = pop.anchor
 	vaultLabel.TextXAlignment = Enum.TextXAlignment.Left
+	vaultLabel.BackgroundColor3 = HudLayout.COLORS.panel
+	vaultLabel.BackgroundTransparency = 0.15
+	vaultLabel.Visible = false
+	corner(vaultLabel, 10)
+	local vaultPad = Instance.new("UIPadding")
+	vaultPad.PaddingLeft, vaultPad.PaddingRight = UDim.new(0, 10), UDim.new(0, 10)
+	vaultPad.PaddingTop, vaultPad.PaddingBottom = UDim.new(0, 6), UDim.new(0, 6)
+	vaultPad.Parent = vaultLabel
+	self._uiMaid:Give(vaultButton.Activated:Connect(function()
+		vaultLabel.Visible = not vaultLabel.Visible
+	end))
 
 	gui.Parent = playerGui
 	self._uiMaid:Give(gui)
-	self._panel, self._grid, self._reveal, self._toast, self._vaultLabel = panel, grid, reveal, toast, vaultLabel
+	self._panel, self._grid, self._reveal, self._toast = panel, grid, reveal, toast
+	self._vaultLabel, self._vaultButton = vaultLabel, vaultButton
+	self:_renderVault()
 end
 
 function PetController._renderGrid(self: PetController)
