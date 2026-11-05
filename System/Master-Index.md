@@ -112,6 +112,9 @@ Read this first to find exact paths ([[Workflow-Rules#13. Index-First Lookup]]).
 | `Projects/Clone-Army/src/client/Controllers/PetController.luau` | Pets panel, hatch reveal |
 | `Projects/Clone-Army/src/client/Controllers/PetFollowerController.luau` | PetView per player, culling |
 | `Projects/Clone-Army/src/client/Views/ArmyView.luau` | One player's army render (attributes) |
+| `Projects/Clone-Army/src/shared/TutorialConfig.luau` | Tutorial steps, currentStep rule |
+| `Projects/Clone-Army/src/client/Controllers/TutorialController.luau` | Tutorial banner, pulse, beam |
+| `Projects/Clone-Army/tests/TutorialConfig.spec.luau` | TutorialConfig unit spec |
 | `Projects/Clone-Army/src/client/Views/PetView.luau` | One player's pets render (attributes) |
 | `Projects/Clone-Army/tests/PetConfig.spec.luau` | PetConfig unit spec |
 | `Projects/Clone-Army/src/server/Services/RebirthService.luau` | Rebirth gate, reset, teleport |

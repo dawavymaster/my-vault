@@ -306,6 +306,28 @@ Code: `Projects/Clone-Army/src`. Rojo: `default.project.json` (prod build, no te
 - Auto-Tap: +30 clones in 3 s, which is exactly 3 × (7 + 3 × 1).
 - **Studio caveat:** `multi_edit` with `replace_all` silently skipped four replacements in the Studio copy of PetService. I fixed them with explicit edits. The repo file was correct throughout.
 
+## 11. Onboarding Tutorial (2026-11-05)
+- `TutorialConfig` (shared): 5 steps and a pure `currentStep(state)`.
+- `TutorialController`: banner (step n/5 and a Skip button), a pulsing outline on the button to press, and a glowing beam to the target lane wall.
+
+| Step | Prompt | Done when |
+|---|---|---|
+| 1 | Tap CLONE! (E) | Clones ≥ 10 |
+| 2 | Smash the wall (beam to wall 1) | Any wall broken |
+| 3 | Wall 5 drops a free egg (beam to wall 5) | ≥ 1 equipped pet |
+| 4 | Open 🐾 PETS (P) | Pets panel opened |
+| 5 | Beat the boss, then ♻ REBIRTH (beam to wall 10, pulse on the button) | Any rebirth, then "🎉 Tutorial complete!" |
+
+- **Nothing new is saved.** The state comes from replicated attributes (`Clones`, `Zone`, `WallsBroken`, `Rebirths`, `PetRarities`) plus "pets panel opened" this session. Returning players skip the steps they've done, and nothing renders until the profile has loaded.
+- **Pointer targets retry every second** until found, which covers walls that are streamed out and UI that is still building.
+- **Verified in Studio (real input):**
+  - Step 1 pulsed CLONE!.
+  - After the wall broke, step 3 beamed to Wall 5.
+  - After a hatch, step 4 pulsed PETS.
+  - Pressing P gave step 5: the REBIRTH pulse and a beam to Wall 10, with the old pulse cleaned up.
+  - Skip hid the banner and removed the beam.
+  - Specs: 51/51.
+
 ## 10. Shared Armies (2026-11-05)
 **Everyone sees everyone's army and pets.**
 - `ArmyView` and `PetView` (`src/client/Views/`) are per-player client views driven only by replicated player attributes: `Clones` and `Rebirths` (CloneService) and `PetRarities` (PetService, e.g. "Rare,Common"). No new remotes.
