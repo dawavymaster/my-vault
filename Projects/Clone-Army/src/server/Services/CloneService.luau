@@ -159,16 +159,15 @@ function CloneService._onTap(self: CloneService, player: Player)
 	end
 	-- Refill + spend in one non-yielding block (Security-Standards §3.4).
 	local now = os.clock()
-	bucket.tokens = math.min(Config.TAP_MAX_PER_SEC, bucket.tokens + (now - bucket.last) * Config.TAP_MAX_PER_SEC)
-	bucket.last = now
-	if bucket.tokens < 1 then
+	local accepted, tokens = Config.spendTap(bucket.tokens, now - bucket.last)
+	bucket.tokens, bucket.last = tokens, now
+	if not accepted then
 		bucket.rejected += 1
 		if bucket.rejected % REJECT_LOG_EVERY == 0 then
 			log:Warn("tap", "Tap rate limit exceeded", "NET_102", { userId = player.UserId, rejected = bucket.rejected })
 		end
 		return
 	end
-	bucket.tokens -= 1
 	profile.clones = Config.clampClones(profile.clones + Config.tapValue(self:GetRate(player)))
 	self:_push(player)
 end

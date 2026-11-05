@@ -13,7 +13,8 @@ CloneConfig.DATA_VERSION = 7 -- v2: lane; v3: pets; v4: vault, shieldUntil; v5: 
 CloneConfig.STORE_NAME = "CloneArmyData_v1"
 
 CloneConfig.BASE_SPAWN_PER_SEC = 1 -- the "+1"
-CloneConfig.TAP_MAX_PER_SEC = 4 -- server token bucket
+CloneConfig.TAP_MAX_PER_SEC = 4 -- server token bucket (capacity and refill per second)
+CloneConfig.TAP_CLIENT_REFILL = 3.8 -- client predicts a hair slower, so jitter never shows a pop the server rejects
 CloneConfig.TAP_RATE_SHARE = 0.25 -- a tap grants 25% of a second's spawn (min 1)
 CloneConfig.OFFLINE_RATE = 0.25 -- offline gain = 25% of spawn rate
 CloneConfig.OFFLINE_CAP_SECONDS = 8 * 3600
@@ -131,13 +132,41 @@ function CloneConfig.renderPlan(total: number, maxUnits: number): { number }
 	return plan
 end
 
-local SUFFIXES = { "", "K", "M", "B", "T", "Qa", "Qi" }
+-- Token bucket shared by server (authoritative) and client (prediction). Refills `refill` per
+-- second up to TAP_MAX_PER_SEC, then spends one. Returns (accepted, tokensAfter).
+function CloneConfig.spendTap(tokens: number, elapsed: number, refill: number?): (boolean, number)
+	local perSec = refill or CloneConfig.TAP_MAX_PER_SEC
+	local t = math.min(CloneConfig.TAP_MAX_PER_SEC, finiteNonNeg(tokens) + finiteNonNeg(elapsed) * perSec)
+	if t < 1 then
+		return false, t
+	end
+	return true, t - 1
+end
 
--- 999 -> "999", 1234 -> "1.2K", 15_300_000 -> "15.3M". Floors so it never overstates.
+local SUFFIXES = { "", "K", "M", "B", "T" }
+CloneConfig.MANTISSA_FROM = 1e15 -- at and past this, "1.23e15" instead of a suffix
+
+-- Two floored decimals with trailing zeros dropped: 1.5 -> "1.5", 2 -> "2", 9.999 -> "9.99".
+local function twoDecimals(m: number): string
+	local text = string.format("%.2f", math.floor(m * 100 + 1e-9) / 100) -- 2.3 * 100 = 229.999…
+	return (string.gsub(string.gsub(text, "0+$", ""), "%.$", ""))
+end
+
+-- 999 -> "999", 1234 -> "1.2K", 15_300_000 -> "15.3M", 1.5e16 -> "1.5e16". Floors so it never overstates.
 function CloneConfig.format(n: number): string
 	local v = math.floor(finiteNonNeg(n))
 	if v < 1000 then
 		return tostring(v)
+	end
+	if v >= CloneConfig.MANTISSA_FROM then
+		-- Fix log10 rounding against real powers so 1 <= v / 10^exp < 10 (division is monotonic).
+		local exp = math.floor(math.log10(v))
+		if 10 ^ exp > v then
+			exp -= 1
+		elseif 10 ^ (exp + 1) <= v then
+			exp += 1
+		end
+		return `{twoDecimals(v / 10 ^ exp)}e{exp}`
 	end
 	local idx = 1
 	while v >= 1000 and idx < #SUFFIXES do
