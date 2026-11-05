@@ -17,6 +17,13 @@ PetConfig.REBIRTHS_PER_SLOT = 5
 PetConfig.EGG_BASE_COST = 100 -- zone 1 egg, in coins
 PetConfig.EGG_COST_GROWTH = 8 -- per zone (matches wall HP growth)
 PetConfig.BONUS_ZONE_GROWTH = 3 -- pet bonus x per zone
+PetConfig.VAULT_SLOTS = 3 -- unhatched eggs incubating (stealable in raids)
+PetConfig.HATCH_SECONDS_PER_ZONE = 60
+
+-- Incubation time of a vault egg from zone `zone` (60 s in zone 1 ... 8 min in zone 8).
+function PetConfig.hatchSeconds(zone: number): number
+	return PetConfig.HATCH_SECONDS_PER_ZONE * math.max(1, math.floor(zone))
+end
 
 -- One of ORDER below. A plain string alias: the type solver widens singleton unions through
 -- loops and tables, so validity is enforced at runtime by isRarity (sanitize + client checks).

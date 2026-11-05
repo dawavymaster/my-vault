@@ -15,6 +15,10 @@
 	(Hatching has no remote: each egg stand's ProximityPrompt.Triggered fires on the server.)
 	Rebirth     RemoteFunction Client -> Server  () -> (ok: boolean, message: string)
 	GetPets     RemoteFunction Client -> Server  () -> PetInventory?   initial pull (read-only)
+	GetRaidTargets RemoteFunction Client -> Server () -> RaidBoard?   read-only
+	Raid        RemoteFunction Client -> Server  (targetUserId: number, percent: number, loot: "coins"|"egg")
+	                                             -> (ok: boolean, message: string, result: RaidResult?)
+	RaidNotice  RemoteEvent    Server -> Client  (RaidNotice)   to the defender after a raid on them
 	Player attributes (server-set display copies, always current; read once in Start):
 	  Clones, Rate, TapValue, Rebirths (CloneService) · Coins, Zone, WallsBroken (LaneService)
 ]]
@@ -39,17 +43,45 @@ export type LaneState = {
 }
 
 export type PetEntry = { id: string, zone: number, rarity: string, name: string, bonus: number }
+export type VaultEntry = { zone: number, name: string, readyIn: number } -- seconds until it hatches
 export type PetInventory = {
 	pets: { PetEntry },
 	equipped: { string },
 	slots: number,
 	maxOwned: number,
+	vault: { VaultEntry },
+	vaultSlots: number,
 	hatched: PetEntry?, -- set on the push right after a hatch
 	message: string?, -- hatch refusal reason ("Need 💰 100", ...)
 }
 
-export type EventName = "Tap" | "CloneState" | "LaneState" | "PetsChanged"
-export type FunctionName = "EquipPet" | "EquipBest" | "Rebirth" | "GetPets"
+export type RaidTarget = {
+	userId: number,
+	name: string,
+	clones: number,
+	coins: number,
+	vaultEggs: number,
+	shieldLeft: number, -- seconds
+	cooldownLeft: number, -- seconds until you may raid this target again
+	bracket: string, -- "ok" | "weak" | "strong"
+}
+export type RaidBoard = {
+	targets: { RaidTarget },
+	clones: number, -- your clones
+	shieldLeft: number, -- your shield (attacking drops it)
+	cooldownLeft: number, -- your raid cooldown
+}
+export type RaidResult = {
+	won: boolean,
+	chance: number,
+	lost: number, -- clones lost
+	coins: number, -- coins stolen
+	eggZone: number?, -- zone of the stolen egg
+}
+export type RaidNotice = { attacker: string, won: boolean, coins: number, eggZone: number? }
+
+export type EventName = "Tap" | "CloneState" | "LaneState" | "PetsChanged" | "RaidNotice"
+export type FunctionName = "EquipPet" | "EquipBest" | "Rebirth" | "GetPets" | "GetRaidTargets" | "Raid"
 
 local Remotes = {}
 

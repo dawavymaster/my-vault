@@ -45,7 +45,12 @@ export type Profile = {
 	-- Pets (DATA_VERSION 3). v2 saves load with none. Never reset by rebirth.
 	pets: { [string]: PetConfig.PetRecord }, -- guid -> record, at most PetConfig.MAX_OWNED
 	equippedPets: { string }, -- guids, unique, each in `pets`, at most PetConfig.MAX_SLOTS
+	-- Raids (DATA_VERSION 4). v3 saves load with an empty vault and no shield.
+	vault: { VaultEgg }, -- incubating eggs, at most PetConfig.VAULT_SLOTS; stealable
+	shieldUntil: number, -- os.time(); raids against this player are refused before it
 }
+
+export type VaultEgg = { zone: number, readyAt: number } -- readyAt = os.time() it hatches
 
 type Stored = { lock: { jobId: string, time: number }?, data: { [string]: any } }
 type LoadedCallback = (player: Player, profile: Profile, isNew: boolean) -> ()
@@ -132,10 +137,34 @@ local function sanitizeEquipped(raw: unknown, pets: { [string]: PetConfig.PetRec
 	return equipped
 end
 
+local function sanitizeVault(raw: unknown): { VaultEgg }
+	local vault: { VaultEgg } = {}
+	if typeof(raw) ~= "table" then
+		return vault
+	end
+	for _, egg in raw :: { any } do
+		if #vault >= PetConfig.VAULT_SLOTS then
+			break
+		end
+		if
+			typeof(egg) == "table"
+			and typeof(egg.zone) == "number"
+			and egg.zone == math.floor(egg.zone)
+			and egg.zone >= 1
+			and egg.zone <= LaneConfig.ZONE_COUNT
+		then
+			table.insert(vault, { zone = egg.zone, readyAt = math.floor(nonNegativeNumber(egg.readyAt, 0)) })
+		end
+	end
+	return vault
+end
+
 function DataService.sanitize(raw: unknown): Profile
 	local data: { [string]: any } = if typeof(raw) == "table" then raw :: any else {}
 	local pets = sanitizePets(data.pets)
 	return {
+		vault = sanitizeVault(data.vault),
+		shieldUntil = math.floor(nonNegativeNumber(data.shieldUntil, 0)),
 		pets = pets,
 		equippedPets = sanitizeEquipped(data.equippedPets, pets),
 		version = Config.DATA_VERSION,
@@ -244,6 +273,11 @@ function DataService._save(self: DataService, player: Player, release: boolean):
 	end
 	snapshot.pets = pets
 	snapshot.equippedPets = table.clone(profile.equippedPets)
+	local vault: { VaultEgg } = {}
+	for i, egg in profile.vault do
+		vault[i] = table.clone(egg)
+	end
+	snapshot.vault = vault
 
 	self._pendingSaves += 1
 	local ok = withRetry("Save", function()

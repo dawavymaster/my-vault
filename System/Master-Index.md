@@ -112,6 +112,10 @@ Read this first to find exact paths ([[Workflow-Rules#13. Index-First Lookup]]).
 | `Projects/Clone-Army/tests/PetConfig.spec.luau` | PetConfig unit spec |
 | `Projects/Clone-Army/src/server/Services/RebirthService.luau` | Rebirth gate, reset, teleport |
 | `Projects/Clone-Army/src/client/Controllers/RebirthController.luau` | Rebirth button, confirm dialog |
+| `Projects/Clone-Army/src/shared/RaidConfig.luau` | Raid odds, brackets, loot, shields |
+| `Projects/Clone-Army/src/server/Services/RaidService.luau` | Raid board, resolve, notices |
+| `Projects/Clone-Army/src/client/Controllers/RaidController.luau` | Raid board UI, banners |
+| `Projects/Clone-Army/tests/RaidConfig.spec.luau` | RaidConfig unit spec |
 | `luau-strict.yml` | Selene std; bans wait/spawn/delay |
 | **src** | |
 | `src/shared/EconomyManager.luau` | Currency transaction rules |

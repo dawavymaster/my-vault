@@ -41,6 +41,9 @@ type Fields = {
 	_header: TextLabel?,
 	_reveal: TextLabel?,
 	_toast: TextLabel?,
+	_vaultLabel: TextLabel?,
+	_vault: { { name: string, readyAt: number } }, -- readyAt in local os.clock() time
+	_vaultSlots: number,
 }
 
 local PetController = {}
@@ -65,6 +68,9 @@ function PetController.new(): PetController
 		_header = nil,
 		_reveal = nil,
 		_toast = nil,
+		_vaultLabel = nil,
+		_vault = {},
+		_vaultSlots = Pet.VAULT_SLOTS,
 	}
 	return setmetatable(self, PetController)
 end
@@ -101,6 +107,31 @@ function PetController.Start(self: PetController)
 			self:_onInventory(inventory)
 		end
 	end
+	-- Vault countdowns tick locally between server pushes.
+	self._maid:Give(task.spawn(function()
+		while true do
+			self:_renderVault()
+			task.wait(0.5)
+		end
+	end))
+end
+
+function PetController._renderVault(self: PetController)
+	local label = self._vaultLabel
+	if not label then
+		return
+	end
+	if #self._vault == 0 then
+		label.Text = `🥚 Vault 0/{self._vaultSlots}`
+		return
+	end
+	local parts = {}
+	local now = os.clock()
+	for _, egg in self._vault do
+		local left = math.max(0, math.ceil(egg.readyAt - now))
+		table.insert(parts, if left > 0 then `{egg.name} {left // 60}:{string.format("%02d", left % 60)}` else `{egg.name} hatching…`)
+	end
+	label.Text = `🥚 Vault {#self._vault}/{self._vaultSlots}: {table.concat(parts, " · ")}`
 end
 
 function PetController.Destroy(self: PetController)
@@ -146,6 +177,20 @@ function PetController._onInventory(self: PetController, payload: unknown)
 	if typeof(p.maxOwned) == "number" then
 		self._maxOwned = p.maxOwned
 	end
+	if typeof(p.vault) == "table" then
+		local vault = {}
+		local now = os.clock()
+		for _, egg in p.vault do
+			if typeof(egg) == "table" and typeof(egg.name) == "string" and typeof(egg.readyIn) == "number" then
+				table.insert(vault, { name = egg.name, readyAt = now + egg.readyIn })
+			end
+		end
+		self._vault = vault
+	end
+	if typeof(p.vaultSlots) == "number" then
+		self._vaultSlots = p.vaultSlots
+	end
+	self:_renderVault()
 	if validEntry(p.hatched) then
 		self:_showReveal(p.hatched)
 	end
@@ -295,9 +340,12 @@ function PetController._buildUi(self: PetController)
 	toast.TextTransparency = 1
 	toast.TextStrokeTransparency = 1
 
+	local vaultLabel = label("Vault", gui, UDim2.new(0.45, 0, 0, 28), UDim2.new(0, 16, 0.5, 200), "🥚 Vault", Color3.fromRGB(255, 235, 170))
+	vaultLabel.TextXAlignment = Enum.TextXAlignment.Left
+
 	gui.Parent = playerGui
 	self._uiMaid:Give(gui)
-	self._panel, self._grid, self._reveal, self._toast = panel, grid, reveal, toast
+	self._panel, self._grid, self._reveal, self._toast, self._vaultLabel = panel, grid, reveal, toast, vaultLabel
 end
 
 function PetController._renderGrid(self: PetController)

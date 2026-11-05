@@ -133,8 +133,8 @@ Code: `Projects/Clone-Army/src`, Rojo file `Projects/Clone-Army/default.project.
 | 2 | Barricade lane (walls, coins, boss gate) | ✅ 2026-11-05 |
 | 3 | Eggs + pets (spawn multiplier) | ✅ 2026-11-05 |
 | 4 | Rebirth | ✅ 2026-11-05 |
-| 5 | Raids (steal layer) | next |
-| 6 | Monetization (gamepasses, paid eggs with odds) | — |
+| 5 | Raids (steal layer) | ✅ 2026-11-05 (solo + dummy; 2-player test pending) |
+| 6 | Monetization (gamepasses, paid eggs with odds) | next |
 
 **Bit 1 files:**
 - `CloneConfig` (shared, pure rules)
@@ -234,6 +234,33 @@ Code: `Projects/Clone-Army/src`, Rojo file `Projects/Clone-Army/default.project.
 - The button read "♻ REBIRTH (4)". The dialog showed ×5 → ×7.5, +1 pet slot (4 total) and the Shadow unlock.
 - After confirming (real mouse clicks): clones, coins and lane reset; position moved to (0, −18); Wall 1 was solid again; rate +7.5/s; Shadow highlight applied; the panel showed 4 slots.
 - A second click showed "Beat the Suburb boss first".
+
+**Bit 5 files:**
+- `RaidConfig` (shared: send %, odds, brackets, loot, casualties, shields, cooldowns)
+- `RaidService` (`GetRaidTargets`, `Raid`, `RaidNotice`, Studio Training Dummy)
+- `RaidController` (board, controls, preview, banners)
+- Vault in `PetService` (`GrantFreeEgg` → vault, incubation loop, `TakeVaultEgg`, `GiveStolenEgg`)
+- Vault countdown strip in `PetController`
+- `tests/RaidConfig.spec.luau`
+- `DATA_VERSION` 4 adds `vault` (3 slots max) and `shieldUntil`.
+
+**Bit 5 decisions (changes from §3.5):**
+- **Raids are instant and run from a board.** There are no physical bases: you pick a target in the same server, a send share (25/50/75/90%) and the loot (coins or egg). Offline and cross-server raids are out of scope.
+- **The outcome is a roll.** Win chance is `attack / (attack + defense)`, clamped to 5–95%. Attack is your clones × the share you send. Defense is the target's clones × 1.2. With a deterministic winner, only much stronger players could ever win, so "raiding up" would never pay.
+- **Casualties:** you lose 25% of the clones you sent on a win and all of them on a loss. Defenders lose only loot.
+- **Loot:** 10% of the target's coins (15% when raiding up), or the most valuable egg in their vault. A stolen egg goes into the attacker's vault with a fresh timer.
+- **Vault:** egg walls now drop eggs into a 3-slot vault, where each incubates for 60 s × zone (oldest hatches first). If the vault is full, the egg hatches immediately. Eggs bought at stands still hatch instantly and can't be stolen.
+- **Shields:** 10 minutes for brand-new profiles and 3 minutes after being raided successfully. Attacking drops your own shield.
+- **Cooldowns:** 60 s per raider and 5 minutes per raider → target pair. Both are kept in memory and reset when the server restarts.
+- **Studio only:** a "Training Dummy" target (userId −1) with 100 clones, 💰1K and 1 vault egg, reset after each raid.
+
+**Bit 5 playtest (2026-11-05, seed 200 clones, against the Dummy):**
+- Specs: 40/40. Lint: clean.
+- The board showed the 9:45 new-player shield and the Dummy as Ready.
+- At 90%, the preview read "Send 192 vs 120 · 61% win".
+- The Egg raid (real clicks) was won: a Backyard Egg went into the vault at 0:59, 51 clones were lost (25% of 205), the shield dropped and the cooldown showed.
+- Retrying got "Raid cooldown 0:49" from the server. After 62 s the egg hatched into a Pup, which auto-equipped.
+- **Still to test:** a real 2-player raid (Test → Clients and Servers, 2 players): the defender's message, their coins or vault changing, and the 3-minute shield.
 
 ## Related
 - [[Projects/Dropper/README]] (reusable systems)

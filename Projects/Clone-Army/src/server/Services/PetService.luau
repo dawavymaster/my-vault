@@ -31,6 +31,7 @@ local HATCH_COOLDOWN = 0.4
 local EQUIP_COOLDOWN = 0.15
 local STAND_INSET = 6 -- studs from the lane's side rail
 local STAND_FORWARD = 14 -- studs past the zone start
+local VAULT_TICK = 1 -- seconds between incubation checks
 
 type Fields = {
 	_maid: Maid.Maid,
@@ -200,6 +201,16 @@ function PetService.Start(self: PetService)
 			(getPets :: any).OnServerInvoke = nil
 		end)
 	end
+
+	-- Vault incubation: hatch eggs whose time has come (also covers eggs that finished offline).
+	self._maid:Give(task.spawn(function()
+		while true do
+			task.wait(VAULT_TICK)
+			for _, player in Players:GetPlayers() do
+				self:_hatchReady(player)
+			end
+		end
+	end))
 end
 
 function PetService.Destroy(self: PetService)
@@ -338,11 +349,18 @@ function PetService._inventory(_self: PetService, profile: DataService.Profile, 
 		table.insert(list, entry(id, rec))
 	end
 	local hatchedRec = if hatchedId then profile.pets[hatchedId] else nil
+	local now = os.time()
+	local vault: { Remotes.VaultEntry } = {}
+	for _, egg in profile.vault do
+		table.insert(vault, { zone = egg.zone, name = `{Lane.ZONES[egg.zone].name} Egg`, readyIn = math.max(0, egg.readyAt - now) })
+	end
 	return {
 		pets = list,
 		equipped = table.clone(profile.equippedPets),
 		slots = Pet.equipSlots(profile.rebirths),
 		maxOwned = Pet.MAX_OWNED,
+		vault = vault,
+		vaultSlots = Pet.VAULT_SLOTS,
 		hatched = if hatchedId and hatchedRec then entry(hatchedId, hatchedRec) else nil,
 		message = message,
 	}
@@ -380,17 +398,65 @@ function PetService.OnCoinsChanged(self: PetService, callback: (Player) -> ())
 	table.insert(self._coinListeners, callback)
 end
 
--- Free egg (egg wall). Silently skipped when storage is full.
+-- Free egg (egg wall): goes into the vault to incubate (stealable in raids). If the vault is
+-- full it hatches immediately instead; if pet storage is also full it is lost.
 function PetService.GrantFreeEgg(self: PetService, player: Player, zone: number)
 	local profile = DataService:GetProfile(player)
 	if not profile or zone < 1 or zone > Lane.ZONE_COUNT then
 		return
 	end
+	if #profile.vault < Pet.VAULT_SLOTS then
+		table.insert(profile.vault, { zone = zone, readyAt = os.time() + Pet.hatchSeconds(zone) })
+		self:_push(player, nil, `🥚 {Lane.ZONES[zone].name} Egg added to your vault`)
+		DataService:SaveSoon(player)
+		return
+	end
 	if self:_count(profile) >= Pet.MAX_OWNED then
-		self:_push(player, nil, "Pet storage full: free egg lost")
+		self:_push(player, nil, "Vault and pet storage full: egg lost")
 		return
 	end
 	self:_hatch(player, profile, zone)
+end
+
+-- Hatches every vault egg whose incubation is over (oldest first). Stops if storage is full.
+function PetService._hatchReady(self: PetService, player: Player)
+	local profile = DataService:GetProfile(player)
+	if not profile or #profile.vault == 0 then
+		return
+	end
+	local now = os.time()
+	local i = 1
+	while i <= #profile.vault do
+		local egg = profile.vault[i]
+		if egg.readyAt <= now and self:_count(profile) < Pet.MAX_OWNED then
+			table.remove(profile.vault, i)
+			self:_hatch(player, profile, egg.zone)
+		else
+			i += 1
+		end
+	end
+end
+
+-- RAIDS: removes and returns the zone of the defender's most valuable vault egg (nil if empty).
+-- Works on any profile-shaped table (RaidService's Studio training dummy included).
+function PetService.TakeVaultEgg(_self: PetService, profile: { vault: { DataService.VaultEgg } }): number?
+	local best: number? = nil
+	for i, egg in profile.vault do
+		if not best or egg.zone > profile.vault[best].zone then
+			best = i
+		end
+	end
+	if not best then
+		return nil
+	end
+	local egg = table.remove(profile.vault, best)
+	return if egg then egg.zone else nil
+end
+
+-- RAIDS: a stolen egg lands in the attacker's vault with a fresh incubation timer (or hatches
+-- now if the vault is full).
+function PetService.GiveStolenEgg(self: PetService, player: Player, zone: number)
+	self:GrantFreeEgg(player, zone)
 end
 
 return PetService.new()
