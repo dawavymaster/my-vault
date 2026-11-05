@@ -214,6 +214,12 @@ end
 function LaneService._push(self: LaneService, player: Player, broke: { zone: number, wall: number, coins: number }?)
 	local profile = DataService:GetProfile(player)
 	local remote = self._state
+	if profile then
+		-- Always-current display copy for controllers that connect after the first push.
+		player:SetAttribute("Coins", profile.coins)
+		player:SetAttribute("Zone", profile.zone)
+		player:SetAttribute("WallsBroken", profile.wallsBroken)
+	end
 	if profile and remote then
 		remote:FireClient(player, {
 			coins = profile.coins,

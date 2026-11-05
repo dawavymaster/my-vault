@@ -110,6 +110,8 @@ Read this first to find exact paths ([[Workflow-Rules#13. Index-First Lookup]]).
 | `Projects/Clone-Army/src/client/Controllers/PetController.luau` | Pets panel, hatch reveal |
 | `Projects/Clone-Army/src/client/Controllers/PetFollowerController.luau` | Equipped pet followers |
 | `Projects/Clone-Army/tests/PetConfig.spec.luau` | PetConfig unit spec |
+| `Projects/Clone-Army/src/server/Services/RebirthService.luau` | Rebirth gate, reset, teleport |
+| `Projects/Clone-Army/src/client/Controllers/RebirthController.luau` | Rebirth button, confirm dialog |
 | `luau-strict.yml` | Selene std; bans wait/spawn/delay |
 | **src** | |
 | `src/shared/EconomyManager.luau` | Currency transaction rules |

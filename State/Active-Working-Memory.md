@@ -28,9 +28,9 @@ A short snapshot of **what the agent is doing right now**: current task, files i
 | **Active task** | +1 Clone Every Second GDD (draft, no backlog id) |
 | **Backlog item** | Last closed: `T-045` |
 | **Files in play** | `Projects/Clone-Army/**` ([[Projects/Clone-Army/README#8. Build Log]]) |
-| **Last command** | Clone-Army bit 3 (eggs + pets: PetConfig/Service/Controller/Follower) + Studio playtest |
-| **Last result** | pass: lint clean, specs 27/27, paid + free hatches, auto-equip, Equip Best, slots-full toast; coin/rate display fixes |
-| **Next step** | Bit 4: rebirth (reset clones/coins/lane, +50% spawn, slots) |
+| **Last command** | Clone-Army bit 4 (rebirth: gate, reset, skins) + startup-sync fix (attributes, GetPets) |
+| **Last result** | pass: lint clean, specs 31/31, rebirth via real clicks, reset/teleport/skin/slot verified, refusal toast |
+| **Next step** | Bit 5: raids (base vault, steal eggs/coins, shields, brackets) |
 
 ### Decisions This Task
 - Clone-Army: Driftwrights monetization guardrails don't apply; paid stat boosts are allowed (never paid raid outcomes; paid eggs show odds)

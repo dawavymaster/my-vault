@@ -13,6 +13,10 @@
 	EquipPet    RemoteFunction Client -> Server  (petId: string, equip: boolean) -> (ok: boolean, message: string)
 	EquipBest   RemoteFunction Client -> Server  () -> (ok: boolean, message: string)
 	(Hatching has no remote: each egg stand's ProximityPrompt.Triggered fires on the server.)
+	Rebirth     RemoteFunction Client -> Server  () -> (ok: boolean, message: string)
+	GetPets     RemoteFunction Client -> Server  () -> PetInventory?   initial pull (read-only)
+	Player attributes (server-set display copies, always current; read once in Start):
+	  Clones, Rate, TapValue, Rebirths (CloneService) · Coins, Zone, WallsBroken (LaneService)
 ]]
 
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
@@ -24,6 +28,7 @@ export type CloneState = {
 	clones: number, -- server total (may be fractional; display floors it)
 	rate: number, -- clones per second
 	tapValue: number,
+	rebirths: number,
 }
 
 export type LaneState = {
@@ -44,7 +49,7 @@ export type PetInventory = {
 }
 
 export type EventName = "Tap" | "CloneState" | "LaneState" | "PetsChanged"
-export type FunctionName = "EquipPet" | "EquipBest"
+export type FunctionName = "EquipPet" | "EquipBest" | "Rebirth" | "GetPets"
 
 local Remotes = {}
 

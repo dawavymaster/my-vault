@@ -41,6 +41,7 @@ type Fields = {
 	_changed: RemoteEvent?,
 	_equip: RemoteFunction?,
 	_equipBest: RemoteFunction?,
+	_getPets: RemoteFunction?,
 	_coinListeners: { (Player) -> () },
 }
 
@@ -59,6 +60,7 @@ function PetService.new(): PetService
 		_changed = nil,
 		_equip = nil,
 		_equipBest = nil,
+		_getPets = nil,
 		_coinListeners = {},
 	}
 	return setmetatable(self, PetService)
@@ -144,6 +146,7 @@ function PetService.Init(self: PetService)
 	self._changed = Remotes.createEvent("PetsChanged")
 	self._equip = Remotes.createFunction("EquipPet")
 	self._equipBest = Remotes.createFunction("EquipBest")
+	self._getPets = Remotes.createFunction("GetPets")
 
 	local folder = Instance.new("Folder")
 	folder.Name = "EggStands"
@@ -184,6 +187,17 @@ function PetService.Start(self: PetService)
 		end
 		self._maid:Give(function()
 			(equipBest :: any).OnServerInvoke = nil
+		end)
+	end
+	-- Initial pull for controllers that connect after the first PetsChanged push. Read-only.
+	local getPets = self._getPets
+	if getPets then
+		getPets.OnServerInvoke = function(player: Player): Remotes.PetInventory?
+			local profile = DataService:GetProfile(player)
+			return if profile then self:_inventory(profile, nil, nil) else nil
+		end
+		self._maid:Give(function()
+			(getPets :: any).OnServerInvoke = nil
 		end)
 	end
 end
@@ -318,25 +332,28 @@ local function entry(id: string, rec: Pet.PetRecord): Remotes.PetEntry
 	}
 end
 
-function PetService._push(self: PetService, player: Player, hatchedId: string?, message: string?)
-	local profile = DataService:GetProfile(player)
-	local remote = self._changed
-	if not (profile and remote) then
-		return
-	end
+function PetService._inventory(_self: PetService, profile: DataService.Profile, hatchedId: string?, message: string?): Remotes.PetInventory
 	local list: { Remotes.PetEntry } = {}
 	for id, rec in profile.pets do
 		table.insert(list, entry(id, rec))
 	end
 	local hatchedRec = if hatchedId then profile.pets[hatchedId] else nil
-	remote:FireClient(player, {
+	return {
 		pets = list,
 		equipped = table.clone(profile.equippedPets),
 		slots = Pet.equipSlots(profile.rebirths),
 		maxOwned = Pet.MAX_OWNED,
 		hatched = if hatchedId and hatchedRec then entry(hatchedId, hatchedRec) else nil,
 		message = message,
-	})
+	}
+end
+
+function PetService._push(self: PetService, player: Player, hatchedId: string?, message: string?)
+	local profile = DataService:GetProfile(player)
+	local remote = self._changed
+	if profile and remote then
+		remote:FireClient(player, self:_inventory(profile, hatchedId, message))
+	end
 end
 
 --------------------------------------------------------------------------------
@@ -350,6 +367,11 @@ function PetService.GetBonus(_self: PetService, player: Player): number
 		return 0
 	end
 	return Pet.totalBonus(profile.pets, profile.equippedPets)
+end
+
+-- Re-sends the inventory (slot count can change after a rebirth).
+function PetService.Refresh(self: PetService, player: Player)
+	self:_push(player, nil, nil)
 end
 
 -- Called after PetService spends a player's coins (LaneService owns the coin display push).

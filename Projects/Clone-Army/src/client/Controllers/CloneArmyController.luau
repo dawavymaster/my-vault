@@ -41,6 +41,7 @@ type Fields = {
 	_folder: Folder?,
 	_units: { Unit },
 	_planDirty: boolean,
+	_rebirths: number,
 }
 
 local CloneArmyController = {}
@@ -59,6 +60,7 @@ function CloneArmyController.new(): CloneArmyController
 		_folder = nil,
 		_units = {},
 		_planDirty = true,
+		_rebirths = 0,
 	}
 	return setmetatable(self, CloneArmyController)
 end
@@ -75,8 +77,23 @@ function CloneArmyController.Start(self: CloneArmyController)
 					self._planDirty = true
 				end
 				self._clones = whole
+				local rebirths = (payload :: any).rebirths
+				if typeof(rebirths) == "number" and rebirths ~= self._rebirths then
+					self._rebirths = rebirths
+					self:_applySkin()
+				end
 			end
 		end))
+	end
+
+	-- Initial sync from the server's attributes (first pushes may predate this connection).
+	local clones, rebirths = self._player:GetAttribute("Clones"), self._player:GetAttribute("Rebirths")
+	if typeof(clones) == "number" then
+		self._clones = math.floor(clones)
+		self._planDirty = true
+	end
+	if typeof(rebirths) == "number" then
+		self._rebirths = rebirths
 	end
 
 	self._maid:Give(self._player.CharacterAdded:Connect(function(character: Model)
@@ -169,6 +186,7 @@ function CloneArmyController._onCharacter(self: CloneArmyController, character: 
 	folder.Name = `CloneArmy_{self._player.UserId}`
 	folder.Parent = workspace
 	self._folder = self._charMaid:Give(folder)
+	self:_applySkin()
 
 	self._charMaid:Give(function()
 		self._template = nil
@@ -181,6 +199,31 @@ function CloneArmyController._onCharacter(self: CloneArmyController, character: 
 		t += dt
 		self:_step(character, dt, t)
 	end))
+end
+
+-- Rebirth skin: one Highlight adorning the whole army folder (one instance, not one per clone).
+function CloneArmyController._applySkin(self: CloneArmyController)
+	local folder = self._folder
+	if not folder then
+		return
+	end
+	local skin = Config.skinFor(self._rebirths)
+	local existing = folder:FindFirstChild("Skin")
+	if not skin then
+		if existing then
+			existing:Destroy()
+		end
+		return
+	end
+	local highlight: Highlight = if existing and existing:IsA("Highlight") then existing else Instance.new("Highlight")
+	highlight.Name = "Skin"
+	highlight.FillColor = skin.color
+	highlight.FillTransparency = 0.35
+	highlight.OutlineColor = skin.color
+	highlight.OutlineTransparency = 0.4
+	highlight.DepthMode = Enum.HighlightDepthMode.Occluded
+	highlight.Adornee = folder
+	highlight.Parent = folder
 end
 
 -- Reconciles pooled models with the render plan (only when the clone total changed).

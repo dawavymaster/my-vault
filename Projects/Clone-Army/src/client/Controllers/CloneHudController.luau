@@ -90,11 +90,28 @@ function CloneHudController.Start(self: CloneHudController)
 	local lane = Remotes.waitFor("LaneState")
 	if lane then
 		self._maid:Give(lane.OnClientEvent:Connect(function(payload: unknown)
-			local coinsLabel = self._coins
-			if coinsLabel and typeof(payload) == "table" and typeof((payload :: any).coins) == "number" then
-				coinsLabel.Text = `💰 {Config.format((payload :: any).coins)}`
+			if typeof(payload) == "table" and typeof((payload :: any).coins) == "number" then
+				self:_renderCoins((payload :: any).coins)
 			end
 		end))
+	end
+
+	-- Initial sync: the first pushes may have fired before these connections existed.
+	local player = self._player
+	local clones, rate, tapValue = player:GetAttribute("Clones"), player:GetAttribute("Rate"), player:GetAttribute("TapValue")
+	if typeof(clones) == "number" and typeof(rate) == "number" and typeof(tapValue) == "number" then
+		self:_render(clones, rate, tapValue)
+	end
+	local coins = player:GetAttribute("Coins")
+	if typeof(coins) == "number" then
+		self:_renderCoins(coins)
+	end
+end
+
+function CloneHudController._renderCoins(self: CloneHudController, coins: number)
+	local coinsLabel = self._coins
+	if coinsLabel then
+		coinsLabel.Text = `💰 {Config.format(coins)}`
 	end
 end
 

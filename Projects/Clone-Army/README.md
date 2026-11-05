@@ -132,8 +132,8 @@ Code: `Projects/Clone-Army/src`, Rojo file `Projects/Clone-Army/default.project.
 | 1 | Clone spawning, taps, offline gain, merge tiers, HUD, army render | ✅ 2026-11-05 |
 | 2 | Barricade lane (walls, coins, boss gate) | ✅ 2026-11-05 |
 | 3 | Eggs + pets (spawn multiplier) | ✅ 2026-11-05 |
-| 4 | Rebirth | next |
-| 5 | Raids (steal layer) | — |
+| 4 | Rebirth | ✅ 2026-11-05 |
+| 5 | Raids (steal layer) | next |
 | 6 | Monetization (gamepasses, paid eggs with odds) | — |
 
 **Bit 1 files:**
@@ -213,6 +213,27 @@ Code: `Projects/Clone-Army/src`, Rojo file `Projects/Clone-Army/default.project.
 - Clicking an unequipped card with all slots full showed the "All slots full" message.
 - Wall 5 granted a free egg (a Rare Fox). Followers rendered as 3 parts per pet.
 - Fixed during the test: coins not refreshing after a purchase, and the rate showing "+1/s" instead of decimals.
+
+**Bit 4 files:**
+- `RebirthService` (Rebirth RemoteFunction, reset, teleport)
+- `RebirthController` (button, confirm dialog, flash, messages)
+- `LaneConfig.rebirthZone` / `canRebirth`
+- `CloneConfig.SKINS` / `skinFor` / `rebirthMultiplier`
+- Rebirth skin Highlight in `CloneArmyController`
+- `Refresh` on Clone, Lane and Pet services
+- `GetPets` RemoteFunction
+
+**Bit 4 decisions:**
+- **Gate:** you must be past a boss. Rebirths 0–2 need the Backyard boss, 3–5 the Suburb boss, and so on, one zone deeper every 3 rebirths, capped at Space. This changes the design's "current zone's boss" (§3.6).
+- **Reset and reward:** clones, coins, zone and walls reset. Pets are kept. Rebirths raise spawn ×1.5 each (compounding) and add a pet slot every 5 (via `PetConfig.equipSlots`). The player is teleported to the lane start.
+- **Skins:** Shadow at 5 rebirths, Gold at 10, Glitch at 25. Each is one `Highlight` on the army folder, not one per clone.
+- **Startup race fixed:** the server's first push could fire before a late controller connected, leaving the rebirth button locked and, on a real server, blank walls and pets for returning players. The server now mirrors simple state into player attributes (`Clones`, `Rate`, `TapValue`, `Rebirths`, `Coins`, `Zone`, `WallsBroken`), and controllers read them in Start. Pets are pulled once with `GetPets`.
+
+**Bit 4 playtest (2026-11-05, seed: 4 rebirths, zone 3, 2K clones, 💰500):**
+- Specs: 31/31. Lint: clean.
+- The button read "♻ REBIRTH (4)". The dialog showed ×5 → ×7.5, +1 pet slot (4 total) and the Shadow unlock.
+- After confirming (real mouse clicks): clones, coins and lane reset; position moved to (0, −18); Wall 1 was solid again; rate +7.5/s; Shadow highlight applied; the panel showed 4 slots.
+- A second click showed "Beat the Suburb boss first".
 
 ## Related
 - [[Projects/Dropper/README]] (reusable systems)

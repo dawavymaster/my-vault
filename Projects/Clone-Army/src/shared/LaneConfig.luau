@@ -109,4 +109,18 @@ function LaneConfig.isBroken(zone: number, wall: number, curZone: number, wallsB
 	return zone < curZone or (zone == curZone and wall <= wallsBroken)
 end
 
+-- Rebirth gate: the boss you must have beaten. Every REBIRTHS_PER_ZONE rebirths it moves one
+-- zone deeper (rebirths 0-2 need zone 1's boss, 3-5 zone 2's, ...), capped at the last zone.
+LaneConfig.REBIRTHS_PER_ZONE = 3
+
+function LaneConfig.rebirthZone(rebirths: number): number
+	local r = if rebirths ~= rebirths or rebirths < 0 then 0 else math.floor(rebirths)
+	return math.min(1 + math.floor(r / LaneConfig.REBIRTHS_PER_ZONE), LaneConfig.ZONE_COUNT)
+end
+
+-- True when the player's progress is past the required boss (their current zone is beyond it).
+function LaneConfig.canRebirth(zone: number, rebirths: number): boolean
+	return zone > LaneConfig.rebirthZone(rebirths)
+end
+
 return table.freeze(LaneConfig)

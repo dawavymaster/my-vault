@@ -179,13 +179,20 @@ function CloneService._push(self: CloneService, player: Player)
 	if label then
 		label.Value = Config.format(profile.clones)
 	end
+	local rate = self:GetRate(player)
+	-- Attributes are the always-current display copy (a controller that connects after the first
+	-- CloneState push reads these in Start); the event drives live updates.
+	player:SetAttribute("Clones", profile.clones)
+	player:SetAttribute("Rate", rate)
+	player:SetAttribute("TapValue", Config.tapValue(rate))
+	player:SetAttribute("Rebirths", profile.rebirths)
 	local remote = self._state
 	if remote then
-		local rate = self:GetRate(player)
 		remote:FireClient(player, {
 			clones = profile.clones,
 			rate = rate,
 			tapValue = Config.tapValue(rate),
+			rebirths = profile.rebirths,
 		})
 	end
 end
@@ -193,6 +200,11 @@ end
 --------------------------------------------------------------------------------
 -- Public API
 --------------------------------------------------------------------------------
+
+-- Re-sends the display copy (after RebirthService resets the profile).
+function CloneService.Refresh(self: CloneService, player: Player)
+	self:_push(player)
+end
 
 -- Clones per second: base x (1 + equipped pet bonus) x rebirth multiplier.
 function CloneService.GetRate(_self: CloneService, player: Player): number

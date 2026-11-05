@@ -37,6 +37,31 @@ CloneConfig.TIERS = table.freeze({
 
 local TIER_COUNT = #CloneConfig.TIERS
 
+export type Skin = { minRebirths: number, name: string, color: Color3 }
+
+-- Clone army tint unlocked by rebirths (highest qualifying wins). Cosmetic only.
+CloneConfig.SKINS = table.freeze({
+	table.freeze({ minRebirths = 5, name = "Shadow", color = Color3.fromRGB(40, 40, 60) }),
+	table.freeze({ minRebirths = 10, name = "Gold", color = Color3.fromRGB(255, 200, 40) }),
+	table.freeze({ minRebirths = 25, name = "Glitch", color = Color3.fromRGB(180, 60, 255) }),
+} :: { Skin })
+
+function CloneConfig.skinFor(rebirths: number): Skin?
+	local best: Skin? = nil
+	for _, skin in CloneConfig.SKINS do
+		if rebirths >= skin.minRebirths then
+			best = skin
+		end
+	end
+	return best
+end
+
+-- Spawn multiplier from rebirths alone (x1.5 each, compounding).
+function CloneConfig.rebirthMultiplier(rebirths: number): number
+	local r = if rebirths ~= rebirths or rebirths < 0 then 0 else math.floor(rebirths)
+	return (1 + CloneConfig.REBIRTH_BONUS) ^ r
+end
+
 local function finiteNonNeg(n: number): number
 	if n ~= n or n == math.huge or n < 0 then
 		return 0

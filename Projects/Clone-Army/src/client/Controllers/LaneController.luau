@@ -11,6 +11,7 @@
 	Copied from Templates/Luau-Controller-Boilerplate.luau.
 ]]
 
+local Players = game:GetService("Players")
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local TweenService = game:GetService("TweenService")
 
@@ -111,6 +112,16 @@ function LaneController.Start(self: LaneController)
 				end
 			end
 		end))
+	end
+
+	-- Initial sync from the server's attributes (first pushes may predate these connections).
+	local player = Players.LocalPlayer
+	local zone, broken, clones = player:GetAttribute("Zone"), player:GetAttribute("WallsBroken"), player:GetAttribute("Clones")
+	if typeof(zone) == "number" and typeof(broken) == "number" then
+		self._zone, self._broken = zone, broken
+	end
+	if typeof(clones) == "number" then
+		self._power = Lane.power(clones)
 	end
 	self:_render()
 end

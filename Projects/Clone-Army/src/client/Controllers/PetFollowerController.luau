@@ -46,29 +46,16 @@ function PetFollowerController.Start(self: PetFollowerController)
 	local changed = Remotes.waitFor("PetsChanged")
 	if changed then
 		self._maid:Give(changed.OnClientEvent:Connect(function(payload: unknown)
-			if typeof(payload) ~= "table" then
-				return
-			end
-			local p = payload :: any
-			if typeof(p.pets) ~= "table" or typeof(p.equipped) ~= "table" then
-				return
-			end
-			local byId: { [string]: Pet.Rarity } = {}
-			for _, e in p.pets do
-				if typeof(e) == "table" and typeof(e.id) == "string" and Pet.isRarity(e.rarity) then
-					byId[e.id] = e.rarity
-				end
-			end
-			local rarities: { Pet.Rarity } = {}
-			for _, id in p.equipped do
-				local r = if typeof(id) == "string" then byId[id] else nil
-				if r and #rarities < Pet.MAX_SLOTS then
-					table.insert(rarities, r)
-				end
-			end
-			self._rarities = rarities
-			self:_rebuild()
+			self:_onInventory(payload)
 		end))
+	end
+	-- Initial pull: the first PetsChanged push may predate this connection.
+	local getPets = Remotes.waitForFunction("GetPets")
+	if getPets then
+		local ok, inventory = pcall(getPets.InvokeServer, getPets)
+		if ok then
+			self:_onInventory(inventory)
+		end
 	end
 	self._maid:Give(self._player.CharacterAdded:Connect(function()
 		self:_rebuild()
@@ -83,6 +70,31 @@ end
 
 function PetFollowerController.Destroy(self: PetFollowerController)
 	self._maid:Clean()
+end
+
+function PetFollowerController._onInventory(self: PetFollowerController, payload: unknown)
+	if typeof(payload) ~= "table" then
+		return
+	end
+	local p = payload :: any
+	if typeof(p.pets) ~= "table" or typeof(p.equipped) ~= "table" then
+		return
+	end
+	local byId: { [string]: Pet.Rarity } = {}
+	for _, e in p.pets do
+		if typeof(e) == "table" and typeof(e.id) == "string" and Pet.isRarity(e.rarity) then
+			byId[e.id] = e.rarity
+		end
+	end
+	local rarities: { Pet.Rarity } = {}
+	for _, id in p.equipped do
+		local r = if typeof(id) == "string" then byId[id] else nil
+		if r and #rarities < Pet.MAX_SLOTS then
+			table.insert(rarities, r)
+		end
+	end
+	self._rarities = rarities
+	self:_rebuild()
 end
 
 local function makePart(size: Vector3, color: Color3, shape: Enum.PartType): Part

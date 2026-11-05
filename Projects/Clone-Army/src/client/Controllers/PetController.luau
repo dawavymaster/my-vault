@@ -93,6 +93,14 @@ function PetController.Start(self: PetController)
 	self._maid:Give(changed.OnClientEvent:Connect(function(payload: unknown)
 		self:_onInventory(payload)
 	end))
+	-- Initial pull: the first PetsChanged push may predate this connection.
+	local getPets = Remotes.waitForFunction("GetPets")
+	if getPets then
+		local ok, inventory = pcall(getPets.InvokeServer, getPets)
+		if ok then
+			self:_onInventory(inventory)
+		end
+	end
 end
 
 function PetController.Destroy(self: PetController)
