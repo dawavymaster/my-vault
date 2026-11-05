@@ -28,9 +28,9 @@ A short snapshot of **what the agent is doing right now**: current task, files i
 | **Active task** | +1 Clone Every Second GDD (draft, no backlog id) |
 | **Backlog item** | Last closed: `T-045` |
 | **Files in play** | `Projects/Clone-Army/**` ([[Projects/Clone-Army/README#8. Build Log]]) |
-| **Last command** | Clone-Army analytics (TelemetryService, DATA_VERSION 7); found published place = Studio TEST place |
-| **Last result** | clean build published as NEW game: place 134954365186989 (game 10774788545); analytics fires; API access NOT enabled yet. Old test-place game 10774786088 (place 130424504719605) should be made private/archived |
-| **Next step** | User: enable Studio API access on place 134954365186989, then save test (play, leave, rejoin) |
+| **Last command** | Save test on live place 134954365186989 + RewardController auto-open race fix |
+| **Last result** | pass: profile restored after restart (clones, coins, walls, pet, daily); leaderboard online; analytics firing |
+| **Next step** | User: publish (auto-open fix), Dashboard pass/product IDs, 2-player test, questionnaire |
 
 ### Decisions This Task
 - Clone-Army: Driftwrights monetization guardrails don't apply; paid stat boosts are allowed (never paid raid outcomes; paid eggs show odds)

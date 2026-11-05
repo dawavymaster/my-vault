@@ -112,7 +112,9 @@ function RewardController._render(self: RewardController)
 		end
 	end
 	-- Open once per session when a reward is waiting.
-	if ready and panel and not self._autoOpened and self._player:GetAttribute("Zone") ~= nil then
+	-- DailyReady is only set after the profile loads, so it alone gates the auto-open (waiting on Zone
+	-- too raced: if Zone arrived second the panel never opened).
+	if ready and panel and not self._autoOpened then
 		self._autoOpened = true
 		panel.Visible = true
 	end
