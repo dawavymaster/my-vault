@@ -53,6 +53,7 @@ type Fields = {
 	_board: RemoteFunction?,
 	_raid: RemoteFunction?,
 	_notice: RemoteEvent?,
+	_fx: RemoteEvent?,
 	_lastBoard: { [Player]: number },
 	_lastRequest: { [Player]: number },
 	_raidedAt: { [Player]: number }, -- os.time() of this player's last raid (raider cooldown)
@@ -72,6 +73,7 @@ function RaidService.new(): RaidService
 		_board = nil,
 		_raid = nil,
 		_notice = nil,
+		_fx = nil,
 		_lastBoard = {},
 		_lastRequest = {},
 		_raidedAt = {},
@@ -93,6 +95,7 @@ function RaidService.Init(self: RaidService)
 	self._board = Remotes.createFunction("GetRaidTargets")
 	self._raid = Remotes.createFunction("Raid")
 	self._notice = Remotes.createEvent("RaidNotice")
+	self._fx = Remotes.createEvent("RaidFx")
 	if RunService:IsStudio() then
 		self._dummy = newDummy()
 	end
@@ -303,6 +306,12 @@ function RaidService._onRaid(self: RaidService, player: Player, targetId: unknow
 		coins = result.coins,
 		egg = result.eggZone or 0,
 	})
+
+	-- Cinematic for everyone nearby (outcome already applied above; this is display only).
+	local fx = self._fx
+	if fx then
+		fx:FireAllClients({ attacker = player.UserId, target = targetId, won = won, sent = sent })
+	end
 
 	-- Refresh both sides' display copies.
 	CloneService:Refresh(player)

@@ -306,6 +306,16 @@ Code: `Projects/Clone-Army/src`. Rojo: `default.project.json` (prod build, no te
 - Auto-Tap: +30 clones in 3 s, which is exactly 3 × (7 + 3 × 1).
 - **Studio caveat:** `multi_edit` with `replace_all` silently skipped four replacements in the Studio copy of PetService. I fixed them with explicit edits. The repo file was correct throughout.
 
+## 14. Raid Visuals (2026-11-05)
+- After a raid is resolved and applied, `RaidService` sends `RaidFx { attacker, target, won, sent }` to all clients. It is display only.
+- `RaidFxController`:
+  - Glowing clone silhouettes (2 neon parts each) charge in hopping arcs from the attacker to the defender. For the Studio dummy they run 40 studs ahead.
+  - The count is 6 + 2·log10(sent), capped at 16, staggered 0.05 s apart, with a 1.2 s run.
+  - On impact: a gold burst with "⚔ VICTORY!" on a win, or a red burst with "🛡 DEFENDED!" on a loss. Everything is in one folder destroyed about 2 s later.
+  - Skipped when more than 300 studs from the camera.
+- **Verified:** a real-click raid on the Dummy with 199 sent spawned 10 ghosts (20 parts), already 21 studs out mid-charge. It showed "🛡 DEFENDED!" (the raid lost, matching the server banner) and cleaned up. Specs: 57/57.
+- **Not yet verified:** what the defender and bystanders see. It needs the 2-player session.
+
 ## 13. Retention: Daily, Codes, Leaderboard (2026-11-05)
 - **Daily streak:** `RewardService.ClaimDaily`. A 7-day cycle pays coins worth 1 / 2 / 3 / 4 / 5 / 7 / 12 eggs of your current zone, plus a free vault egg on days 3 and 7. A missed day restarts the streak. Days are UTC (`RetentionConfig.claimState`).
 - **Codes:** `RewardService.RedeemCode`. The list lives in `src/server/CodeList.luau`, which is server-only so unannounced codes can't be read. Input is trimmed and uppercased, letters and digits only, up to 32 characters. Each code can be redeemed once per profile, and codes can carry `expires`. Starter codes are **LAUNCH** (10 eggs' worth + a vault egg) and **CLONES** (5 eggs' worth). **BETA** has already expired and is kept as a template.

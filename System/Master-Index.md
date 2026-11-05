@@ -129,6 +129,7 @@ Read this first to find exact paths ([[Workflow-Rules#13. Index-First Lookup]]).
 | `Projects/Clone-Army/src/client/Controllers/RebirthController.luau` | Rebirth button, confirm dialog |
 | `Projects/Clone-Army/src/shared/RaidConfig.luau` | Raid odds, brackets, loot, shields |
 | `Projects/Clone-Army/src/server/Services/RaidService.luau` | Raid board, resolve, notices |
+| `Projects/Clone-Army/src/client/Controllers/RaidFxController.luau` | Raid charge cinematic |
 | `Projects/Clone-Army/src/client/Controllers/RaidController.luau` | Raid board UI, banners |
 | `Projects/Clone-Army/tests/RaidConfig.spec.luau` | RaidConfig unit spec |
 | `Projects/Clone-Army/src/shared/ShopConfig.luau` | Gamepass/product catalog, IDs |

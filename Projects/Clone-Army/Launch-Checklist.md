@@ -41,7 +41,7 @@ related:
 | Gap | Why it matters | Suggested fix |
 |---|---|---|
 | ~~Armies and pets only visible to their owner~~ ✅ 2026-11-05 | — | Built from replicated attributes (`Clones`, `Rebirths`, `PetRarities`). Others: 6 units, nearest 8 armies within 250 studs |
-| Raids have no visuals | A raid is a button press plus a banner, so it doesn't feel like a fight | Short cinematic: your clones charge across at the target's position, with a dust or flash effect |
+| ~~Raids have no visuals~~ ✅ 2026-11-05 | — | Charge cinematic plus a VICTORY/DEFENDED burst, shown to everyone nearby (README §14) |
 | ~~No onboarding~~ ✅ 2026-11-05 | — | 5-step tutorial with a banner, button pulse and guide beam (README §11) |
 | ~~No audio~~ ✅ 2026-11-05 | — | 7 sound effects in `SoundConfig` (README §12). **Before launch:** listen to the 4 community-sourced ones (tap, merge, coin, raid) and swap any you don't like |
 | Mobile layout unchecked | Most simulator players are on mobile | Studio Device Emulator: iPhone SE plus a tablet; the left button column may overlap the vault strip |
@@ -51,7 +51,7 @@ related:
 - **Analytics:** add AnalyticsService funnel events (first wall, first egg, first rebirth, first raid, purchase) to check the balance curve ([[Projects/Clone-Army/README#9. Balance Pass (2026-11-05)]]) against real players.
 - **Versioning:** tag `clone-army-v0.1.0` at the first public publish and start a `CHANGELOG` entry ([[Deployment/CI-CD-Pipelines#4. Release]]).
 - **Rollback:** Creator Hub → Place → Version History. The DataStore schema is `DATA_VERSION` 5. Never roll back past a schema change without a down-migration.
-- **Moderation:** names in the raid board come from `DisplayName` (already filtered by Roblox). There is no user-typed text anywhere, so no TextService filtering is needed.
+- **Moderation:** names on the raid board and leaderboard come from Roblox (DisplayName, GetNameFromUserIdAsync), which are already filtered. The only typed text is the code box, which goes to the server and is never shown to other players, so no TextService filtering is needed.
 
 ## 4. Done (verified 2026-11-05)
 - [x] Prod and test Rojo builds succeed (prod: 25 modules, 1 Script, 1 LocalScript, 204 KB, no specs)
