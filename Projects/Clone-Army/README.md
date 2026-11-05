@@ -306,6 +306,16 @@ Code: `Projects/Clone-Army/src`. Rojo: `default.project.json` (prod build, no te
 - Auto-Tap: +30 clones in 3 s, which is exactly 3 × (7 + 3 × 1).
 - **Studio caveat:** `multi_edit` with `replace_all` silently skipped four replacements in the Studio copy of PetService. I fixed them with explicit edits. The repo file was correct throughout.
 
+## 10. Shared Armies (2026-11-05)
+**Everyone sees everyone's army and pets.**
+- `ArmyView` and `PetView` (`src/client/Views/`) are per-player client views driven only by replicated player attributes: `Clones` and `Rebirths` (CloneService) and `PetRarities` (PetService, e.g. "Rare,Common"). No new remotes.
+- `CloneArmyController` and `PetFollowerController` keep one view per player.
+- Your own army draws up to 30 units with camera fade. Each other player's draws 6 units (`CloneConfig.OTHER_RENDERED`).
+- Other armies are culled once a second: hidden beyond 250 studs from the camera, and only the 8 nearest are drawn.
+- Views export a small `Handle` interface, because Luau class types don't unify across modules.
+- **Verified solo:** 1,239 clones rendered as 15 units, and 3 hatched pets gave `PetRarities` = "Uncommon,Common,Common" with 9 parts.
+- **Not yet verified:** the other-player path (6 units, culling). It needs the 2-player session.
+
 ## 9. Balance Pass (2026-11-05)
 Tool: `node Projects/Clone-Army/tools/balance-sim.js [hours] [taps/s] [json overrides]`. It mirrors the shared config math, and its defaults equal the live tuning. The modelled player:
 - buys the best affordable egg,

@@ -22,7 +22,7 @@ related:
   - A 2-player raid test
   - A save and rejoin test
   - The experience questionnaire
-- **Biggest product gap (§2):** other players can't see your army or pets (both render only locally). That matters for a raid and bragging game.
+- **Armies and pets are visible to everyone** (built 2026-11-05, §2). Test it in the 2-player session (§1 #6).
 - **Verified 2026-11-05:** both builds succeed, selene and luau-lsp are clean, specs pass 47/47, no secrets in the code, and every Studio-only path is gated by `RunService:IsStudio()`.
 
 ## 1. Blockers (before anyone outside can play)
@@ -33,14 +33,14 @@ related:
 | 3 | Save test: earn clones and coins, hatch a pet, leave, rejoin | You | Clones (plus offline gain), coins, pets, vault, rebirths and zone all restored |
 | 4 | Create 5 gamepasses and 3 developer products (Creator Dashboard → Monetization), paste the IDs into `src/shared/ShopConfig.luau`, rebuild | You | Shop buttons open the real Roblox purchase prompt instead of "Coming soon" |
 | 5 | Test purchase of a product, then rejoin | You | Coins or the pet arrive once; rejoining doesn't grant again (receipt id stored) |
-| 6 | 2-player raid test (Test → Clients and Servers, 2 players). Temporarily raise the starting clones in the Studio copy so both can raid | You | Defender sees the banner, loses coins or a vault egg, gets 🛡 3:00; attacker's cooldown shows |
+| 6 | 2-player test (Test → Clients and Servers, 2 players). Temporarily raise the starting clones in the Studio copy so both can raid | You | Each player sees the other's army (6 units) and pets. Defender sees the banner, loses coins or a vault egg, gets 🛡 3:00; attacker's cooldown shows |
 | 7 | Experience Questionnaire (content maturity) and **Paid random items** declaration | You | Lucky Eggs changes egg odds; both odds tables are shown on every egg sign |
 | 8 | Set a server size (suggest 8–12: raids need targets, the lane is per player) | You | Settings → Places |
 
 ## 2. Product gaps found during the build (should fix before marketing)
 | Gap | Why it matters | Suggested fix |
 |---|---|---|
-| **Armies and pets are only visible to their owner** | Showing off a huge army is the main social hook and the reason to raid | Server replicates a compact "army snapshot" (top tiers plus count) per player; each client renders other players' armies at lower detail (≤ 10 units) |
+| ~~Armies and pets only visible to their owner~~ ✅ 2026-11-05 | — | Built from replicated attributes (`Clones`, `Rebirths`, `PetRarities`). Others: 6 units, nearest 8 armies within 250 studs |
 | Raids have no visuals | A raid is a button press plus a banner, so it doesn't feel like a fight | Short cinematic: your clones charge across at the target's position, with a dust or flash effect |
 | No onboarding | New players won't find F to hatch, P for pets, or what walls are for | 4-step arrow tutorial: tap → first wall → egg stand → pets |
 | No audio | Silence feels unfinished | Tap pop, merge chime, wall smash, hatch fanfare, raid horn |

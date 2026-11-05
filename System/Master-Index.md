@@ -101,7 +101,7 @@ Read this first to find exact paths ([[Workflow-Rules#13. Index-First Lookup]]).
 | `Projects/Clone-Army/src/server/Services/DataService.luau` | Session-locked DataStore owner |
 | `Projects/Clone-Army/src/server/Services/CloneService.luau` | Clone tick, taps, offline gain |
 | `Projects/Clone-Army/src/client/Controllers/CloneHudController.luau` | Counter, CLONE! button, merge pop |
-| `Projects/Clone-Army/src/client/Controllers/CloneArmyController.luau` | Pooled follower army render |
+| `Projects/Clone-Army/src/client/Controllers/CloneArmyController.luau` | ArmyView per player, culling |
 | `Projects/Clone-Army/tests/CloneConfig.spec.luau` | CloneConfig unit spec |
 | `Projects/Clone-Army/src/shared/LaneConfig.luau` | Wall HP, rewards, lane geometry |
 | `Projects/Clone-Army/src/server/Services/LaneService.luau` | Lane build, server wall breaks |
@@ -110,7 +110,9 @@ Read this first to find exact paths ([[Workflow-Rules#13. Index-First Lookup]]).
 | `Projects/Clone-Army/src/shared/PetConfig.luau` | Rarities, odds, egg cost, pet bonus |
 | `Projects/Clone-Army/src/server/Services/PetService.luau` | Egg stands, hatch, equip, bonus |
 | `Projects/Clone-Army/src/client/Controllers/PetController.luau` | Pets panel, hatch reveal |
-| `Projects/Clone-Army/src/client/Controllers/PetFollowerController.luau` | Equipped pet followers |
+| `Projects/Clone-Army/src/client/Controllers/PetFollowerController.luau` | PetView per player, culling |
+| `Projects/Clone-Army/src/client/Views/ArmyView.luau` | One player's army render (attributes) |
+| `Projects/Clone-Army/src/client/Views/PetView.luau` | One player's pets render (attributes) |
 | `Projects/Clone-Army/tests/PetConfig.spec.luau` | PetConfig unit spec |
 | `Projects/Clone-Army/src/server/Services/RebirthService.luau` | Rebirth gate, reset, teleport |
 | `Projects/Clone-Army/src/client/Controllers/RebirthController.luau` | Rebirth button, confirm dialog |

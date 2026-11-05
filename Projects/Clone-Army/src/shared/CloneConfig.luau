@@ -19,7 +19,8 @@ CloneConfig.OFFLINE_RATE = 0.25 -- offline gain = 25% of spawn rate
 CloneConfig.OFFLINE_CAP_SECONDS = 8 * 3600
 CloneConfig.REBIRTH_BONUS = 0.5 -- +50% spawn per rebirth, ADDITIVE (compounding ran away in the balance sim)
 CloneConfig.MERGE_SIZE = 10 -- 10 of tier n -> 1 of tier n+1
-CloneConfig.MAX_RENDERED = 30 -- follower models drawn per player (client)
+CloneConfig.MAX_RENDERED = 30 -- follower models drawn for your own army (client)
+CloneConfig.OTHER_RENDERED = 6 -- follower models drawn for each other player's army
 CloneConfig.MAX_CLONES = 1e15 -- hard clamp; past this the doc's prestige layer takes over
 
 export type Tier = { name: string, scale: number }

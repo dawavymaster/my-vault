@@ -412,6 +412,17 @@ end
 function PetService._push(self: PetService, player: Player, hatchedId: string?, message: string?)
 	local profile = DataService:GetProfile(player)
 	local remote = self._changed
+	if profile then
+		-- Replicated to every client (PetView): equipped rarities in slot order, e.g. "Rare,Common".
+		local rarities = {}
+		for _, id in profile.equippedPets do
+			local rec = profile.pets[id]
+			if rec then
+				table.insert(rarities, rec.rarity)
+			end
+		end
+		player:SetAttribute("PetRarities", table.concat(rarities, ","))
+	end
 	if profile and remote then
 		remote:FireClient(player, self:_inventory(player, profile, hatchedId, message))
 	end
