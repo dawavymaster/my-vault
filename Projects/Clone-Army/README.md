@@ -125,7 +125,7 @@ flowchart LR
 - **Number inflation** past zone 8 needs a soft cap or a prestige layer above rebirth.
 
 ## 8. Build Log
-Code: `Projects/Clone-Army/src`, Rojo file `Projects/Clone-Army/default.project.json`. Reuses vault `Maid`, `Logger`, `ErrorCodes` and both `Runtime` scripts.
+Code: `Projects/Clone-Army/src`. Rojo: `default.project.json` (prod build, no tests) and `test.project.json` (adds specs and DevPackages). Launch steps: [[Projects/Clone-Army/Launch-Checklist]]. Reuses vault `Maid`, `Logger`, `ErrorCodes` and both `Runtime` scripts.
 
 | Bit | Scope | Status |
 |---|---|---|

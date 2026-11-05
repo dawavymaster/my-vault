@@ -2,31 +2,150 @@
   "name": "CloneArmy",
   "tree": {
     "$className": "DataModel",
+    "Workspace": {
+      "$properties": {
+        "StreamingEnabled": true
+      },
+      "Baseplate": {
+        "$className": "Part",
+        "$properties": {
+          "Anchored": true,
+          "Locked": true,
+          "Size": [
+            2048,
+            16,
+            2048
+          ],
+          "CFrame": {
+            "CFrame": {
+              "position": [
+                0,
+                -8,
+                0
+              ],
+              "orientation": [
+                [
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1
+                ]
+              ]
+            }
+          },
+          "Color": [
+            0.39,
+            0.37,
+            0.38
+          ],
+          "Material": {
+            "Enum": 800
+          },
+          "TopSurface": {
+            "Enum": 0
+          }
+        }
+      },
+      "SpawnLocation": {
+        "$className": "SpawnLocation",
+        "$properties": {
+          "Anchored": true,
+          "Size": [
+            12,
+            1,
+            12
+          ],
+          "CFrame": {
+            "CFrame": {
+              "position": [
+                0,
+                0.5,
+                6
+              ],
+              "orientation": [
+                [
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1
+                ]
+              ]
+            }
+          },
+          "Duration": 0,
+          "TopSurface": {
+            "Enum": 0
+          }
+        }
+      }
+    },
     "ReplicatedStorage": {
-      "CloneConfig": { "$path": "src/shared/CloneConfig.luau" },
-      "CloneRemotes": { "$path": "src/shared/CloneRemotes.luau" },
-      "LaneConfig": { "$path": "src/shared/LaneConfig.luau" },
-      "PetConfig": { "$path": "src/shared/PetConfig.luau" },
-      "RaidConfig": { "$path": "src/shared/RaidConfig.luau" },
-      "ShopConfig": { "$path": "src/shared/ShopConfig.luau" },
-      "Maid": { "$path": "../../src/shared/Maid.luau" },
-      "Logger": { "$path": "../../src/shared/Logger.luau" },
-      "ErrorCodes": { "$path": "../../src/shared/ErrorCodes.luau" }
+      "CloneConfig": {
+        "$path": "src/shared/CloneConfig.luau"
+      },
+      "CloneRemotes": {
+        "$path": "src/shared/CloneRemotes.luau"
+      },
+      "LaneConfig": {
+        "$path": "src/shared/LaneConfig.luau"
+      },
+      "PetConfig": {
+        "$path": "src/shared/PetConfig.luau"
+      },
+      "RaidConfig": {
+        "$path": "src/shared/RaidConfig.luau"
+      },
+      "ShopConfig": {
+        "$path": "src/shared/ShopConfig.luau"
+      },
+      "Maid": {
+        "$path": "../../src/shared/Maid.luau"
+      },
+      "Logger": {
+        "$path": "../../src/shared/Logger.luau"
+      },
+      "ErrorCodes": {
+        "$path": "../../src/shared/ErrorCodes.luau"
+      }
     },
     "ServerScriptService": {
-      "Runtime": { "$path": "../../src/server/Runtime.server.luau" },
-      "Entitlements": { "$path": "src/server/Entitlements.luau" },
-      "Services": { "$path": "src/server/Services" }
+      "Runtime": {
+        "$path": "../../src/server/Runtime.server.luau"
+      },
+      "Entitlements": {
+        "$path": "src/server/Entitlements.luau"
+      },
+      "Services": {
+        "$path": "src/server/Services"
+      }
     },
     "StarterPlayer": {
       "StarterPlayerScripts": {
-        "Runtime": { "$path": "../../src/client/Runtime.client.luau" },
-        "Controllers": { "$path": "src/client/Controllers" }
+        "Runtime": {
+          "$path": "../../src/client/Runtime.client.luau"
+        },
+        "Controllers": {
+          "$path": "src/client/Controllers"
+        }
       }
-    },
-    "ServerStorage": {
-      "Tests": { "$path": "tests" },
-      "DevPackages": { "$path": "../../DevPackages" }
     }
   }
 }

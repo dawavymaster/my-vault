@@ -28,8 +28,8 @@ A short snapshot of **what the agent is doing right now**: current task, files i
 | **Active task** | +1 Clone Every Second GDD (draft, no backlog id) |
 | **Backlog item** | Last closed: `T-045` |
 | **Files in play** | `Projects/Clone-Army/**` ([[Projects/Clone-Army/README#8. Build Log]]) |
-| **Last command** | Clone-Army balance pass (sim tool, curve retune, additive rebirths, ascension, delete pet) |
-| **Last result** | pass: specs 47/47, lint clean; first rebirth 15–22 min, lane complete ~27 h; delete verified via clicks |
+| **Last command** | Clone-Army launch prep: prod/test Rojo split, Workspace in tree, builds, audit, Launch-Checklist |
+| **Last result** | pass: both builds OK, lint clean, no secrets, Studio-only paths gated; blockers listed in [[Projects/Clone-Army/Launch-Checklist]] |
 | **Next step** | User: create dashboard passes/products, paste IDs in ShopConfig; 2-player raid test; publish + save test |
 
 ### Decisions This Task

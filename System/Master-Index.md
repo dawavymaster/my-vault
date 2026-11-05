@@ -93,7 +93,9 @@ Read this first to find exact paths ([[Workflow-Rules#13. Index-First Lookup]]).
 | `Projects/Dropper/tools/BuildPlots.luau` | Command-bar plot builder |
 | `Projects/Dropper/tests/DropperConfig.spec.luau` | DropperConfig unit spec |
 | `Projects/Clone-Army/README.md` | +1 Clone Every Second GDD + build log |
-| `Projects/Clone-Army/default.project.json` | Clone Army Rojo tree |
+| `Projects/Clone-Army/default.project.json` | Clone Army prod Rojo tree (no tests) |
+| `Projects/Clone-Army/test.project.json` | Clone Army test tree (+ specs, DevPackages) |
+| `Projects/Clone-Army/Launch-Checklist.md` | Launch blockers, gaps, ops |
 | `Projects/Clone-Army/src/shared/CloneConfig.luau` | Spawn/tap/offline/merge rules |
 | `Projects/Clone-Army/src/shared/CloneRemotes.luau` | Clone Army remote registry |
 | `Projects/Clone-Army/src/server/Services/DataService.luau` | Session-locked DataStore owner |
