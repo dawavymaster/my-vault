@@ -306,6 +306,23 @@ Code: `Projects/Clone-Army/src`. Rojo: `default.project.json` (prod build, no te
 - Auto-Tap: +30 clones in 3 s, which is exactly 3 × (7 + 3 × 1).
 - **Studio caveat:** `multi_edit` with `replace_all` silently skipped four replacements in the Studio copy of PetService. I fixed them with explicit edits. The repo file was correct throughout.
 
+## 15. Mobile Layout (2026-11-05)
+- **Problem:** fixed-pixel panels (460–520 px tall) and the left button column (about 245 px below center) didn't fit a 375 px-tall landscape phone.
+- **Fix:** `UiConfig.scaleFor` = clamp(min(W/1000, H/560), 0.5, 1). `Lib/Responsive.attach` puts a `UIScale` on all 7 ScreenGuis and follows viewport and orientation changes, so the UI is always laid out on a canvas of at least 1000×560 and then shrunk. Desktop stays at 1. The shop panel was trimmed from 520 to 460 px (its list scrolls).
+- **Checker:** `node Projects/Clone-Army/tools/layout-check.js` models every HUD element and panel and checks 7 devices for off-screen or overlapping elements (exit 1 on any).
+
+| Device | Scale | Text | PETS button |
+|---|---|---|---|
+| Desktop / laptop / iPad | 1.00 | 16 px | 130×48 |
+| iPhone 14 landscape | 0.70 | 11 px | 91×33 |
+| iPhone SE landscape | 0.67 | 10.7 px | 87×32 |
+| Small Android landscape | 0.64 | 10.2 px | 83×31 |
+| Portrait phone | 0.50 (clamped) | 8 px | 65×24 |
+
+- **Before / after:** without scaling, 4 of 7 devices fail. With it, 7 of 7 pass. Specs: 61/61.
+- **In Studio:** at the 1000×796 viewport, all 7 UIs carry scale 1.00, and the engine-measured button rects don't overlap.
+- **Still to check:** the real look on Studio's Device Emulator (Test → Device), especially iPhone SE. Phone games default to landscape, so the small portrait scale is a fallback only.
+
 ## 14. Raid Visuals (2026-11-05)
 - After a raid is resolved and applied, `RaidService` sends `RaidFx { attacker, target, won, sent }` to all clients. It is display only.
 - `RaidFxController`:

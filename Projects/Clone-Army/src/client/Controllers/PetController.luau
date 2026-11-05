@@ -18,6 +18,7 @@ local TweenService = game:GetService("TweenService")
 local Pet = require(ReplicatedStorage:WaitForChild("PetConfig"))
 local Remotes = require(ReplicatedStorage:WaitForChild("CloneRemotes"))
 local Maid = require(ReplicatedStorage:WaitForChild("Maid"))
+local Responsive = require(script.Parent.Parent:WaitForChild("Lib"):WaitForChild("Responsive"))
 local Sfx = require(script.Parent.Parent:WaitForChild("Lib"):WaitForChild("Sfx"))
 
 local TOGGLE_ACTION = "TogglePets"
@@ -281,6 +282,7 @@ function PetController._buildUi(self: PetController)
 	local gui = Instance.new("ScreenGui")
 	gui.Name = "PetsUI"
 	gui.ResetOnSpawn = false
+	Responsive.attach(gui, self._uiMaid) -- scales the whole screen down on phones (UiConfig)
 
 	local open = button("PetsButton", gui, "🐾 PETS", Color3.fromRGB(255, 150, 60))
 	open.AnchorPoint = Vector2.new(0, 0.5)

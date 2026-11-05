@@ -44,7 +44,7 @@ related:
 | ~~Raids have no visuals~~ ✅ 2026-11-05 | — | Charge cinematic plus a VICTORY/DEFENDED burst, shown to everyone nearby (README §14) |
 | ~~No onboarding~~ ✅ 2026-11-05 | — | 5-step tutorial with a banner, button pulse and guide beam (README §11) |
 | ~~No audio~~ ✅ 2026-11-05 | — | 7 sound effects in `SoundConfig` (README §12). **Before launch:** listen to the 4 community-sourced ones (tap, merge, coin, raid) and swap any you don't like |
-| Mobile layout unchecked | Most simulator players are on mobile | Studio Device Emulator: iPhone SE plus a tablet; the left button column may overlap the vault strip |
+| ~~Mobile layout unchecked~~ ✅ 2026-11-05 | — | Responsive UIScale plus `tools/layout-check.js` (README §15). **You:** take a quick look in Studio's Device Emulator (iPhone SE landscape) |
 | ~~No retention hooks~~ ✅ 2026-11-05 | — | Daily streak, codes (`src/server/CodeList.luau`), Top Rebirths board (README §13). **Before launch:** pick launch codes, and check the board fills in on the published place |
 
 ## 3. Operations

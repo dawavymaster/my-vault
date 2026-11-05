@@ -18,6 +18,7 @@ local TweenService = game:GetService("TweenService")
 
 local Shop = require(ReplicatedStorage:WaitForChild("ShopConfig"))
 local Maid = require(ReplicatedStorage:WaitForChild("Maid"))
+local Responsive = require(script.Parent.Parent:WaitForChild("Lib"):WaitForChild("Responsive"))
 
 local BUY_COLOR = Color3.fromRGB(70, 180, 90)
 local OWNED_COLOR = Color3.fromRGB(80, 80, 95)
@@ -180,6 +181,7 @@ function ShopController._buildUi(self: ShopController)
 	local gui = Instance.new("ScreenGui")
 	gui.Name = "ShopUI"
 	gui.ResetOnSpawn = false
+	Responsive.attach(gui, self._uiMaid) -- scales the whole screen down on phones (UiConfig)
 	gui.DisplayOrder = 6
 
 	local open = textButton("ShopButton", gui, "🛒 SHOP", Color3.fromRGB(250, 190, 40))
@@ -191,7 +193,7 @@ function ShopController._buildUi(self: ShopController)
 	panel.Name = "Panel"
 	panel.AnchorPoint = Vector2.new(0.5, 0.5)
 	panel.Position = UDim2.fromScale(0.5, 0.5)
-	panel.Size = UDim2.fromOffset(560, 520)
+	panel.Size = UDim2.fromOffset(560, 460) -- fits the 560-tall responsive canvas (UiConfig); list scrolls
 	panel.BackgroundColor3 = Color3.fromRGB(30, 30, 45)
 	panel.Visible = false
 	local pc = Instance.new("UICorner")

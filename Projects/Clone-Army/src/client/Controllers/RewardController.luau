@@ -18,6 +18,7 @@ local TweenService = game:GetService("TweenService")
 local R = require(ReplicatedStorage:WaitForChild("RetentionConfig"))
 local Remotes = require(ReplicatedStorage:WaitForChild("CloneRemotes"))
 local Maid = require(ReplicatedStorage:WaitForChild("Maid"))
+local Responsive = require(script.Parent.Parent:WaitForChild("Lib"):WaitForChild("Responsive"))
 local Sfx = require(script.Parent.Parent:WaitForChild("Lib"):WaitForChild("Sfx"))
 
 local GOLD = Color3.fromRGB(255, 215, 60)
@@ -190,6 +191,7 @@ function RewardController._buildUi(self: RewardController)
 	local gui = Instance.new("ScreenGui")
 	gui.Name = "RewardUI"
 	gui.ResetOnSpawn = false
+	Responsive.attach(gui, self._uiMaid) -- scales the whole screen down on phones (UiConfig)
 	gui.DisplayOrder = 6
 
 	local open: TextButton = text("TextButton", "RewardsButton", gui, "🎁 REWARDS", Color3.fromRGB(170, 90, 230))

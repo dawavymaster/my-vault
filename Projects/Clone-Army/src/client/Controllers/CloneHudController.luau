@@ -18,6 +18,7 @@ local TweenService = game:GetService("TweenService")
 local Config = require(ReplicatedStorage:WaitForChild("CloneConfig"))
 local Remotes = require(ReplicatedStorage:WaitForChild("CloneRemotes"))
 local Maid = require(ReplicatedStorage:WaitForChild("Maid"))
+local Responsive = require(script.Parent.Parent:WaitForChild("Lib"):WaitForChild("Responsive"))
 local Sfx = require(script.Parent.Parent:WaitForChild("Lib"):WaitForChild("Sfx"))
 
 local TAP_ACTION = "CloneTap"
@@ -193,6 +194,7 @@ function CloneHudController._buildUi(self: CloneHudController)
 	local gui = Instance.new("ScreenGui")
 	gui.Name = "CloneHud"
 	gui.ResetOnSpawn = false
+	Responsive.attach(gui, self._uiMaid) -- scales the whole screen down on phones (UiConfig)
 	gui.IgnoreGuiInset = false
 
 	local count = makeLabel("Count", gui, 56)

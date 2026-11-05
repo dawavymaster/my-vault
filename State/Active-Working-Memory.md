@@ -28,8 +28,8 @@ A short snapshot of **what the agent is doing right now**: current task, files i
 | **Active task** | +1 Clone Every Second GDD (draft, no backlog id) |
 | **Backlog item** | Last closed: `T-045` |
 | **Files in play** | `Projects/Clone-Army/**` ([[Projects/Clone-Army/README#8. Build Log]]) |
-| **Last command** | Clone-Army raid visuals (RaidFx broadcast + RaidFxController charge cinematic) |
-| **Last result** | pass: lint/types clean, build OK, specs 57/57; dummy raid cinematic verified (10 ghosts, DEFENDED, cleanup) |
+| **Last command** | Clone-Army mobile layout (UiConfig scale rule, Responsive UIScale on 7 UIs, layout-check tool) |
+| **Last result** | pass: lint/types clean, build OK, specs 61/61; layout-check 7/7 devices (was 3/7); engine rects no overlap |
 | **Next step** | User: create dashboard passes/products, paste IDs in ShopConfig; 2-player raid test; publish + save test |
 
 ### Decisions This Task

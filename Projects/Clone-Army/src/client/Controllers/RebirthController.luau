@@ -19,6 +19,7 @@ local Config = require(ReplicatedStorage:WaitForChild("CloneConfig"))
 local Pet = require(ReplicatedStorage:WaitForChild("PetConfig"))
 local Remotes = require(ReplicatedStorage:WaitForChild("CloneRemotes"))
 local Maid = require(ReplicatedStorage:WaitForChild("Maid"))
+local Responsive = require(script.Parent.Parent:WaitForChild("Lib"):WaitForChild("Responsive"))
 local Sfx = require(script.Parent.Parent:WaitForChild("Lib"):WaitForChild("Sfx"))
 
 local READY_COLOR = Color3.fromRGB(70, 200, 120)
@@ -217,6 +218,7 @@ function RebirthController._buildUi(self: RebirthController)
 	local gui = Instance.new("ScreenGui")
 	gui.Name = "RebirthUI"
 	gui.ResetOnSpawn = false
+	Responsive.attach(gui, self._uiMaid) -- scales the whole screen down on phones (UiConfig)
 	gui.DisplayOrder = 5
 
 	local button = textButton("RebirthButton", gui, "♻ REBIRTH", LOCKED_COLOR)

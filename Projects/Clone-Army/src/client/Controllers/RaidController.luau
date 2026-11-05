@@ -22,6 +22,7 @@ local Lane = require(ReplicatedStorage:WaitForChild("LaneConfig"))
 local Config = require(ReplicatedStorage:WaitForChild("CloneConfig"))
 local Remotes = require(ReplicatedStorage:WaitForChild("CloneRemotes"))
 local Maid = require(ReplicatedStorage:WaitForChild("Maid"))
+local Responsive = require(script.Parent.Parent:WaitForChild("Lib"):WaitForChild("Responsive"))
 local Sfx = require(script.Parent.Parent:WaitForChild("Lib"):WaitForChild("Sfx"))
 
 local BOARD_REFRESH = 3
@@ -289,6 +290,7 @@ function RaidController._buildUi(self: RaidController)
 	local gui = Instance.new("ScreenGui")
 	gui.Name = "RaidUI"
 	gui.ResetOnSpawn = false
+	Responsive.attach(gui, self._uiMaid) -- scales the whole screen down on phones (UiConfig)
 	gui.DisplayOrder = 4
 
 	local open = textButton("RaidButton", gui, "⚔ RAID", ACCENT)

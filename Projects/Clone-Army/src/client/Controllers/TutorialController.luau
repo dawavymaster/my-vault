@@ -19,6 +19,7 @@ local TweenService = game:GetService("TweenService")
 
 local Tutorial = require(ReplicatedStorage:WaitForChild("TutorialConfig"))
 local Maid = require(ReplicatedStorage:WaitForChild("Maid"))
+local Responsive = require(script.Parent.Parent:WaitForChild("Lib"):WaitForChild("Responsive"))
 
 local WATCHED = { "Clones", "Zone", "WallsBroken", "Rebirths", "PetRarities" }
 local PULSE_COLOR = Color3.fromRGB(255, 230, 80)
@@ -247,6 +248,7 @@ function TutorialController._buildUi(self: TutorialController)
 	local gui = Instance.new("ScreenGui")
 	gui.Name = "TutorialUI"
 	gui.ResetOnSpawn = false
+	Responsive.attach(gui, self._uiMaid) -- scales the whole screen down on phones (UiConfig)
 	gui.DisplayOrder = 3
 
 	local banner = Instance.new("Frame")
