@@ -20,6 +20,7 @@ local Remotes = require(ReplicatedStorage:WaitForChild("CloneRemotes"))
 local Logger = require(ReplicatedStorage:WaitForChild("Logger"))
 local Maid = require(ReplicatedStorage:WaitForChild("Maid"))
 local DataService = require(ServerScriptService:WaitForChild("Services"):WaitForChild("DataService"))
+local PetService = require(ServerScriptService:WaitForChild("Services"):WaitForChild("PetService"))
 
 local log = Logger.new("CloneService")
 
@@ -193,13 +194,13 @@ end
 -- Public API
 --------------------------------------------------------------------------------
 
--- Clones per second. Pet bonus arrives with PetService (bit 3); 0 for now.
+-- Clones per second: base x (1 + equipped pet bonus) x rebirth multiplier.
 function CloneService.GetRate(_self: CloneService, player: Player): number
 	local profile = DataService:GetProfile(player)
 	if not profile then
 		return 0
 	end
-	return Config.spawnRate(0, profile.rebirths)
+	return Config.spawnRate(PetService:GetBonus(player), profile.rebirths)
 end
 
 return CloneService.new()

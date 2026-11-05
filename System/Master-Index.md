@@ -105,6 +105,11 @@ Read this first to find exact paths ([[Workflow-Rules#13. Index-First Lookup]]).
 | `Projects/Clone-Army/src/server/Services/LaneService.luau` | Lane build, server wall breaks |
 | `Projects/Clone-Army/src/client/Controllers/LaneController.luau` | Local wall hiding, shatter FX |
 | `Projects/Clone-Army/tests/LaneConfig.spec.luau` | LaneConfig unit spec |
+| `Projects/Clone-Army/src/shared/PetConfig.luau` | Rarities, odds, egg cost, pet bonus |
+| `Projects/Clone-Army/src/server/Services/PetService.luau` | Egg stands, hatch, equip, bonus |
+| `Projects/Clone-Army/src/client/Controllers/PetController.luau` | Pets panel, hatch reveal |
+| `Projects/Clone-Army/src/client/Controllers/PetFollowerController.luau` | Equipped pet followers |
+| `Projects/Clone-Army/tests/PetConfig.spec.luau` | PetConfig unit spec |
 | `luau-strict.yml` | Selene std; bans wait/spawn/delay |
 | **src** | |
 | `src/shared/EconomyManager.luau` | Currency transaction rules |

@@ -19,6 +19,7 @@ local RunService = game:GetService("RunService")
 
 local Config = require(ReplicatedStorage:WaitForChild("CloneConfig"))
 local LaneConfig = require(ReplicatedStorage:WaitForChild("LaneConfig"))
+local PetConfig = require(ReplicatedStorage:WaitForChild("PetConfig"))
 local Logger = require(ReplicatedStorage:WaitForChild("Logger"))
 local Maid = require(ReplicatedStorage:WaitForChild("Maid"))
 
@@ -30,6 +31,7 @@ local LOCK_ATTEMPTS = 3
 local LOCK_WAIT = 4
 local AUTOSAVE_INTERVAL = 90
 local SHUTDOWN_BUDGET = 25
+local SAVE_SOON_GAP = 7 -- DataStore allows 1 write / 6 s / key
 
 export type Profile = {
 	version: number,
@@ -40,6 +42,9 @@ export type Profile = {
 	coins: number,
 	zone: number, -- current zone, 1..ZONE_COUNT, or ZONE_COUNT + 1 when the lane is complete
 	wallsBroken: number, -- walls broken in the current zone, 0..WALLS_PER_ZONE - 1
+	-- Pets (DATA_VERSION 3). v2 saves load with none. Never reset by rebirth.
+	pets: { [string]: PetConfig.PetRecord }, -- guid -> record, at most PetConfig.MAX_OWNED
+	equippedPets: { string }, -- guids, unique, each in `pets`, at most PetConfig.MAX_SLOTS
 }
 
 type Stored = { lock: { jobId: string, time: number }?, data: { [string]: any } }
@@ -52,6 +57,8 @@ type Fields = {
 	_canSave: { [Player]: boolean },
 	_loadedCallbacks: { LoadedCallback },
 	_pendingSaves: number,
+	_lastSoonSave: { [Player]: number },
+	_soonQueued: { [Player]: boolean },
 }
 
 local DataService = {}
@@ -67,6 +74,8 @@ function DataService.new(): DataService
 		_canSave = {},
 		_loadedCallbacks = {},
 		_pendingSaves = 0,
+		_lastSoonSave = {},
+		_soonQueued = {},
 	}
 	return setmetatable(self, DataService)
 end
@@ -79,9 +88,56 @@ local function nonNegativeNumber(value: unknown, fallback: number): number
 end
 
 -- Protocol rule 7: never trust stored data.
+-- Keeps valid pet records only (string id, known rarity, zone in range), at most MAX_OWNED.
+local function sanitizePets(raw: unknown): { [string]: PetConfig.PetRecord }
+	local pets: { [string]: PetConfig.PetRecord } = {}
+	if typeof(raw) ~= "table" then
+		return pets
+	end
+	local owned = 0
+	for id, rec in raw :: { [any]: any } do
+		if owned >= PetConfig.MAX_OWNED then
+			break
+		end
+		if
+			typeof(id) == "string"
+			and #id <= PetConfig.MAX_ID_LENGTH
+			and typeof(rec) == "table"
+			and PetConfig.isRarity(rec.rarity)
+			and typeof(rec.zone) == "number"
+			and rec.zone == math.floor(rec.zone)
+			and rec.zone >= 1
+			and rec.zone <= LaneConfig.ZONE_COUNT
+		then
+			pets[id] = { zone = rec.zone, rarity = rec.rarity }
+			owned += 1
+		end
+	end
+	return pets
+end
+
+local function sanitizeEquipped(raw: unknown, pets: { [string]: PetConfig.PetRecord }): { string }
+	local equipped: { string } = {}
+	if typeof(raw) ~= "table" then
+		return equipped
+	end
+	for _, id in raw :: { any } do
+		if #equipped >= PetConfig.MAX_SLOTS then
+			break
+		end
+		if typeof(id) == "string" and pets[id] and not table.find(equipped, id) then
+			table.insert(equipped, id)
+		end
+	end
+	return equipped
+end
+
 function DataService.sanitize(raw: unknown): Profile
 	local data: { [string]: any } = if typeof(raw) == "table" then raw :: any else {}
+	local pets = sanitizePets(data.pets)
 	return {
+		pets = pets,
+		equippedPets = sanitizeEquipped(data.equippedPets, pets),
 		version = Config.DATA_VERSION,
 		clones = Config.clampClones(nonNegativeNumber(data.clones, 0)),
 		lastSeen = math.floor(nonNegativeNumber(data.lastSeen, 0)),
@@ -180,7 +236,14 @@ function DataService._save(self: DataService, player: Player, release: boolean):
 	if not (store and profile and self._canSave[player]) then
 		return false
 	end
-	local snapshot = table.clone(profile) -- flat table: a shallow copy is a full snapshot
+	-- Snapshot now so changes during the (yielding) write cannot tear it.
+	local snapshot = table.clone(profile)
+	local pets: { [string]: PetConfig.PetRecord } = {}
+	for id, rec in profile.pets do
+		pets[id] = table.clone(rec)
+	end
+	snapshot.pets = pets
+	snapshot.equippedPets = table.clone(profile.equippedPets)
 
 	self._pendingSaves += 1
 	local ok = withRetry("Save", function()
@@ -252,6 +315,8 @@ function DataService._onPlayerRemoving(self: DataService, player: Player)
 	self:_save(player, true)
 	self._profiles[player] = nil
 	self._canSave[player] = nil
+	self._lastSoonSave[player] = nil
+	self._soonQueued[player] = nil
 end
 
 function DataService._saveAllOnClose(self: DataService)
@@ -268,6 +333,24 @@ end
 -- Live profile (mutate in place). nil until loaded.
 function DataService.GetProfile(self: DataService, player: Player): Profile?
 	return self._profiles[player]
+end
+
+-- Saves soon in the background (keeps the session lock), for rare, valuable changes such as a
+-- hatched pet. Coalesced: at most one write per SAVE_SOON_GAP per player; the write snapshots the
+-- profile when it runs, so it includes every change made before it. (From Dropper's DataService.)
+function DataService.SaveSoon(self: DataService, player: Player)
+	if not self._profiles[player] or self._soonQueued[player] then
+		return
+	end
+	self._soonQueued[player] = true
+	local waitFor = SAVE_SOON_GAP - (os.clock() - (self._lastSoonSave[player] or -math.huge))
+	task.delay(math.max(0, waitFor), function()
+		self._soonQueued[player] = nil
+		if self._profiles[player] then
+			self._lastSoonSave[player] = os.clock()
+			self:_save(player, false)
+		end
+	end)
 end
 
 -- Register in Init, before Start (same contract as Dropper's DataService).

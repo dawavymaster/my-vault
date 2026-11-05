@@ -121,7 +121,7 @@ function CloneHudController._render(self: CloneHudController, clones: number, ra
 		count.Text = `{Config.format(clones)} Clones`
 	end
 	if rateLabel then
-		rateLabel.Text = `+{Config.format(rate)}/s  ·  tap +{Config.format(tapValue)}`
+		rateLabel.Text = `+{Config.formatRate(rate)}/s  ·  tap +{Config.format(tapValue)}`
 	end
 	local top = Config.topTier(clones)
 	if self._topTier >= 0 and top > self._topTier and top >= 2 then

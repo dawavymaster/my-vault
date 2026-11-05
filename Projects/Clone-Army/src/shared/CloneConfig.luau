@@ -9,7 +9,7 @@
 
 local CloneConfig = {}
 
-CloneConfig.DATA_VERSION = 2 -- v2: coins, zone, wallsBroken (barricade lane)
+CloneConfig.DATA_VERSION = 3 -- v2: coins, zone, wallsBroken (lane); v3: pets, equippedPets
 CloneConfig.STORE_NAME = "CloneArmyData_v1"
 
 CloneConfig.BASE_SPAWN_PER_SEC = 1 -- the "+1"
@@ -121,6 +121,16 @@ function CloneConfig.format(n: number): string
 	local tenths = math.floor(v * 10) / 10
 	local text = if tenths == math.floor(tenths) then string.format("%d", tenths) else string.format("%.1f", tenths)
 	return text .. SUFFIXES[idx]
+end
+
+-- Spawn rate label: one decimal below 100 (1.45 -> "1.4"; 2.0 -> "2"), else format().
+function CloneConfig.formatRate(n: number): string
+	local v = finiteNonNeg(n)
+	if v >= 100 then
+		return CloneConfig.format(v)
+	end
+	local tenths = math.floor(v * 10) / 10
+	return if tenths == math.floor(tenths) then string.format("%d", tenths) else string.format("%.1f", tenths)
 end
 
 return table.freeze(CloneConfig)

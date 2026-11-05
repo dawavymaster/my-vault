@@ -1,0 +1,374 @@
+--!strict
+--[[
+	PetService (ServerScriptService.Services)
+	Eggs and pets. Builds one egg stand per zone (ProximityPrompt; hatching has no remote),
+	rolls pets with a server Random, auto-equips into free slots, handles EquipPet / EquipBest,
+	and exposes GetBonus (CloneService adds it to the spawn rate). LaneService calls GrantFreeEgg
+	when an egg wall breaks.
+
+	Standards: System/Luau-Architecture, System/Security-Standards §1–§3 (prompt + remote args
+	type-checked, zone reached + coins checked, rate-limited, check + apply without yielding),
+	System/Memory-Management (stands + connections in the service maid, per-player tables cleared).
+	Copied from Templates/Luau-Service-Boilerplate.luau.
+]]
+
+local HttpService = game:GetService("HttpService")
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local ServerScriptService = game:GetService("ServerScriptService")
+
+local Pet = require(ReplicatedStorage:WaitForChild("PetConfig"))
+local Lane = require(ReplicatedStorage:WaitForChild("LaneConfig"))
+local Config = require(ReplicatedStorage:WaitForChild("CloneConfig"))
+local Remotes = require(ReplicatedStorage:WaitForChild("CloneRemotes"))
+local Logger = require(ReplicatedStorage:WaitForChild("Logger"))
+local Maid = require(ReplicatedStorage:WaitForChild("Maid"))
+local DataService = require(ServerScriptService:WaitForChild("Services"):WaitForChild("DataService"))
+
+local log = Logger.new("PetService")
+
+local HATCH_COOLDOWN = 0.4
+local EQUIP_COOLDOWN = 0.15
+local STAND_INSET = 6 -- studs from the lane's side rail
+local STAND_FORWARD = 14 -- studs past the zone start
+
+type Fields = {
+	_maid: Maid.Maid,
+	_rng: Random,
+	_prompts: { [ProximityPrompt]: number }, -- prompt -> zone
+	_lastHatch: { [Player]: number },
+	_lastEquip: { [Player]: number },
+	_changed: RemoteEvent?,
+	_equip: RemoteFunction?,
+	_equipBest: RemoteFunction?,
+	_coinListeners: { (Player) -> () },
+}
+
+local PetService = {}
+PetService.__index = PetService
+
+export type PetService = typeof(setmetatable({} :: Fields, PetService))
+
+function PetService.new(): PetService
+	local self: Fields = {
+		_maid = Maid.new(),
+		_rng = Random.new(),
+		_prompts = {},
+		_lastHatch = {},
+		_lastEquip = {},
+		_changed = nil,
+		_equip = nil,
+		_equipBest = nil,
+		_coinListeners = {},
+	}
+	return setmetatable(self, PetService)
+end
+
+--------------------------------------------------------------------------------
+-- Egg stands
+--------------------------------------------------------------------------------
+
+local function buildStand(zone: number, parent: Instance): ProximityPrompt
+	local info = Lane.ZONES[zone]
+	local perZone = Lane.WALLS_PER_ZONE * Lane.SPACING + Lane.ZONE_GAP
+	local startZ = Lane.ORIGIN.Z - (zone - 1) * perZone
+	local base = Vector3.new(Lane.ORIGIN.X + Lane.WIDTH / 2 - STAND_INSET, Lane.ORIGIN.Y, startZ - STAND_FORWARD)
+
+	local model = Instance.new("Model")
+	model.Name = `EggStand{zone}`
+
+	local pedestal = Instance.new("Part")
+	pedestal.Name = "Pedestal"
+	pedestal.Shape = Enum.PartType.Cylinder
+	pedestal.Size = Vector3.new(2, 7, 7)
+	pedestal.CFrame = CFrame.new(base + Vector3.new(0, 1, 0)) * CFrame.Angles(0, 0, math.pi / 2)
+	pedestal.Anchored = true
+	pedestal.Material = Enum.Material.Marble
+	pedestal.Color = info.color:Lerp(Color3.new(1, 1, 1), 0.5)
+	pedestal.Parent = model
+
+	local egg = Instance.new("Part")
+	egg.Name = "Egg"
+	egg.Size = Vector3.new(4, 5, 4)
+	egg.CFrame = CFrame.new(base + Vector3.new(0, 4.6, 0))
+	egg.Anchored = true
+	egg.CanCollide = false
+	egg.Material = Enum.Material.SmoothPlastic
+	egg.Color = info.color
+	local mesh = Instance.new("SpecialMesh")
+	mesh.MeshType = Enum.MeshType.Sphere
+	mesh.Parent = egg
+	egg.Parent = model
+
+	local sign = Instance.new("BillboardGui")
+	sign.Name = "Sign"
+	sign.Size = UDim2.fromOffset(300, 110)
+	sign.StudsOffset = Vector3.new(0, 5, 0)
+	sign.MaxDistance = 80
+	local title = Instance.new("TextLabel")
+	title.BackgroundTransparency = 1
+	title.Size = UDim2.fromScale(1, 0.4)
+	title.Font = Enum.Font.FredokaOne
+	title.TextScaled = true
+	title.TextColor3 = Color3.new(1, 1, 1)
+	title.TextStrokeTransparency = 0
+	title.Text = `{info.name} Egg · 💰 {Config.format(Pet.eggCost(zone))}`
+	title.Parent = sign
+	local odds = title:Clone()
+	odds.Position = UDim2.fromScale(0, 0.45)
+	odds.Size = UDim2.fromScale(1, 0.25)
+	odds.TextColor3 = Color3.fromRGB(230, 230, 230)
+	odds.Text = Pet.oddsText()
+	odds.Parent = sign
+	sign.Parent = egg
+
+	local prompt = Instance.new("ProximityPrompt")
+	prompt.ActionText = "Hatch"
+	prompt.ObjectText = `{info.name} Egg (💰 {Config.format(Pet.eggCost(zone))})`
+	prompt.HoldDuration = 0
+	prompt.MaxActivationDistance = 10
+	prompt.RequiresLineOfSight = false
+	prompt.KeyboardKeyCode = Enum.KeyCode.F -- E is the CLONE! tap
+	prompt.Parent = egg
+
+	model.PrimaryPart = pedestal
+	model.Parent = parent
+	return prompt
+end
+
+--------------------------------------------------------------------------------
+-- Lifecycle
+--------------------------------------------------------------------------------
+
+function PetService.Init(self: PetService)
+	self._changed = Remotes.createEvent("PetsChanged")
+	self._equip = Remotes.createFunction("EquipPet")
+	self._equipBest = Remotes.createFunction("EquipBest")
+
+	local folder = Instance.new("Folder")
+	folder.Name = "EggStands"
+	for zone = 1, Lane.ZONE_COUNT do
+		self._prompts[buildStand(zone, folder)] = zone
+	end
+	folder.Parent = workspace
+	self._maid:Give(folder)
+
+	DataService:OnProfileLoaded(function(player: Player)
+		self:_push(player, nil, nil)
+	end)
+end
+
+function PetService.Start(self: PetService)
+	for prompt, zone in self._prompts do
+		self._maid:Give(prompt.Triggered:Connect(function(player: Player)
+			self:_onHatchPrompt(player, zone)
+		end))
+	end
+	self._maid:Give(Players.PlayerRemoving:Connect(function(player: Player)
+		self._lastHatch[player] = nil
+		self._lastEquip[player] = nil
+	end))
+
+	local equip, equipBest = self._equip, self._equipBest
+	if equip then
+		equip.OnServerInvoke = function(player: Player, petId: unknown, want: unknown): (boolean, string)
+			return self:_onEquip(player, petId, want)
+		end
+		self._maid:Give(function()
+			(equip :: any).OnServerInvoke = nil
+		end)
+	end
+	if equipBest then
+		equipBest.OnServerInvoke = function(player: Player): (boolean, string)
+			return self:_onEquipBest(player)
+		end
+		self._maid:Give(function()
+			(equipBest :: any).OnServerInvoke = nil
+		end)
+	end
+end
+
+function PetService.Destroy(self: PetService)
+	self._maid:Clean()
+end
+
+--------------------------------------------------------------------------------
+-- Hatching
+--------------------------------------------------------------------------------
+
+local function cooledDown(map: { [Player]: number }, player: Player, gap: number): boolean
+	local now = os.clock()
+	if now - (map[player] or -math.huge) < gap then
+		return false
+	end
+	map[player] = now
+	return true
+end
+
+function PetService._onHatchPrompt(self: PetService, player: Player, zone: number)
+	if not cooledDown(self._lastHatch, player, HATCH_COOLDOWN) then
+		return
+	end
+	local profile = DataService:GetProfile(player)
+	if not profile then
+		return
+	end
+	-- Check + apply in one non-yielding block (Security-Standards §3.4).
+	if profile.zone < zone then
+		self:_push(player, nil, `Reach {Lane.ZONES[zone].name} first`)
+		return
+	end
+	local cost = Pet.eggCost(zone)
+	if profile.coins < cost then
+		self:_push(player, nil, `Need 💰 {Config.format(cost)}`)
+		return
+	end
+	if self:_count(profile) >= Pet.MAX_OWNED then
+		self:_push(player, nil, `Pet storage full ({Pet.MAX_OWNED})`)
+		return
+	end
+	profile.coins -= cost
+	self:_hatch(player, profile, zone)
+	for _, listener in self._coinListeners do
+		task.spawn(listener, player)
+	end
+end
+
+function PetService._count(_self: PetService, profile: DataService.Profile): number
+	local n = 0
+	for _ in profile.pets do
+		n += 1
+	end
+	return n
+end
+
+-- Adds one rolled pet; auto-equips it if a slot is free. Caller has already checked space / paid.
+function PetService._hatch(self: PetService, player: Player, profile: DataService.Profile, zone: number)
+	local rarity = Pet.roll(self._rng)
+	local id = HttpService:GenerateGUID(false)
+	local record: Pet.PetRecord = { zone = zone, rarity = rarity }
+	profile.pets[id] = record
+	if #profile.equippedPets < Pet.equipSlots(profile.rebirths) then
+		table.insert(profile.equippedPets, id)
+	end
+	log:Info("hatch", "Pet hatched", nil, { userId = player.UserId, zone = zone, rarity = rarity })
+	self:_push(player, id, nil)
+	DataService:SaveSoon(player)
+end
+
+--------------------------------------------------------------------------------
+-- Equipping (RemoteFunctions: never trust the client)
+--------------------------------------------------------------------------------
+
+function PetService._onEquip(self: PetService, player: Player, petId: unknown, want: unknown): (boolean, string)
+	if not cooledDown(self._lastEquip, player, EQUIP_COOLDOWN) then
+		return false, "Slow down"
+	end
+	if typeof(petId) ~= "string" or #petId > Pet.MAX_ID_LENGTH or typeof(want) ~= "boolean" then
+		log:Warn("equip", "Bad EquipPet args", "NET_101", { userId = player.UserId })
+		return false, "Invalid request"
+	end
+	local profile = DataService:GetProfile(player)
+	if not profile or not profile.pets[petId] then
+		return false, "Unknown pet"
+	end
+	local index = table.find(profile.equippedPets, petId)
+	if want then
+		if index then
+			return true, "Already equipped"
+		end
+		if #profile.equippedPets >= Pet.equipSlots(profile.rebirths) then
+			return false, "All slots full"
+		end
+		table.insert(profile.equippedPets, petId)
+	else
+		if not index then
+			return true, "Not equipped"
+		end
+		table.remove(profile.equippedPets, index)
+	end
+	self:_push(player, nil, nil)
+	return true, "OK"
+end
+
+function PetService._onEquipBest(self: PetService, player: Player): (boolean, string)
+	if not cooledDown(self._lastEquip, player, EQUIP_COOLDOWN) then
+		return false, "Slow down"
+	end
+	local profile = DataService:GetProfile(player)
+	if not profile then
+		return false, "Not loaded"
+	end
+	profile.equippedPets = Pet.bestIds(profile.pets, Pet.equipSlots(profile.rebirths))
+	self:_push(player, nil, nil)
+	return true, "OK"
+end
+
+--------------------------------------------------------------------------------
+-- Display copy
+--------------------------------------------------------------------------------
+
+local function entry(id: string, rec: Pet.PetRecord): Remotes.PetEntry
+	return {
+		id = id,
+		zone = rec.zone,
+		rarity = rec.rarity,
+		name = Pet.petName(Lane.ZONES[rec.zone].name, rec.rarity),
+		bonus = Pet.petBonus(rec.zone, rec.rarity),
+	}
+end
+
+function PetService._push(self: PetService, player: Player, hatchedId: string?, message: string?)
+	local profile = DataService:GetProfile(player)
+	local remote = self._changed
+	if not (profile and remote) then
+		return
+	end
+	local list: { Remotes.PetEntry } = {}
+	for id, rec in profile.pets do
+		table.insert(list, entry(id, rec))
+	end
+	local hatchedRec = if hatchedId then profile.pets[hatchedId] else nil
+	remote:FireClient(player, {
+		pets = list,
+		equipped = table.clone(profile.equippedPets),
+		slots = Pet.equipSlots(profile.rebirths),
+		maxOwned = Pet.MAX_OWNED,
+		hatched = if hatchedId and hatchedRec then entry(hatchedId, hatchedRec) else nil,
+		message = message,
+	})
+end
+
+--------------------------------------------------------------------------------
+-- Public API
+--------------------------------------------------------------------------------
+
+-- Additive spawn bonus from equipped pets (0.25 = +25%).
+function PetService.GetBonus(_self: PetService, player: Player): number
+	local profile = DataService:GetProfile(player)
+	if not profile then
+		return 0
+	end
+	return Pet.totalBonus(profile.pets, profile.equippedPets)
+end
+
+-- Called after PetService spends a player's coins (LaneService owns the coin display push).
+-- Register in Init. Avoids a LaneService <-> PetService require cycle.
+function PetService.OnCoinsChanged(self: PetService, callback: (Player) -> ())
+	table.insert(self._coinListeners, callback)
+end
+
+-- Free egg (egg wall). Silently skipped when storage is full.
+function PetService.GrantFreeEgg(self: PetService, player: Player, zone: number)
+	local profile = DataService:GetProfile(player)
+	if not profile or zone < 1 or zone > Lane.ZONE_COUNT then
+		return
+	end
+	if self:_count(profile) >= Pet.MAX_OWNED then
+		self:_push(player, nil, "Pet storage full: free egg lost")
+		return
+	end
+	self:_hatch(player, profile, zone)
+end
+
+return PetService.new()

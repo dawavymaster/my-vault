@@ -131,8 +131,8 @@ Code: `Projects/Clone-Army/src`, Rojo file `Projects/Clone-Army/default.project.
 |---|---|---|
 | 1 | Clone spawning, taps, offline gain, merge tiers, HUD, army render | ✅ 2026-11-05 |
 | 2 | Barricade lane (walls, coins, boss gate) | ✅ 2026-11-05 |
-| 3 | Eggs + pets (spawn multiplier) | next |
-| 4 | Rebirth | — |
+| 3 | Eggs + pets (spawn multiplier) | ✅ 2026-11-05 |
+| 4 | Rebirth | next |
 | 5 | Raids (steal layer) | — |
 | 6 | Monetization (gamepasses, paid eggs with odds) | — |
 
@@ -177,6 +177,42 @@ Code: `Projects/Clone-Army/src`, Rojo file `Projects/Clone-Army/default.project.
 - Before the streaming fix, the server broke wall 1 but the client never hid it.
 - After the fix, with a 200-clone seed, walking down the lane broke walls 1–7 (HP 10 to 167). Wall 8 (268 HP against 237 clones) held, and its label showed red.
 - Coins came to 215, which is exactly 5 + 8 + 13 + 20 + 33 + 52 + 84.
+
+**Bit 3 files:**
+- `PetConfig` (shared: rarities, odds, costs, bonuses, slots, `bestIds`)
+- `PetService` (egg stands, hatch, equip, `GetBonus`, `GrantFreeEgg`)
+- `PetController` (panel, reveal, toasts)
+- `PetFollowerController`
+- `tests/PetConfig.spec.luau`
+- `DataService.SaveSoon` (ported from Dropper)
+- `CloneConfig.formatRate`
+- `DATA_VERSION` 3 adds `pets` and `equippedPets`. Sanitize keeps valid records only (100 max, 8 equipped max).
+
+**Bit 3 decisions:**
+
+| Rarity | Odds | Zone-1 bonus |
+|---|---|---|
+| Common | 60% | +5% |
+| Uncommon | 25% | +15% |
+| Rare | 10% | +40% |
+| Epic | 4.5% | +120% |
+| Legendary | 0.5% | +400% |
+
+- Pet bonuses grow ×3 per zone. Egg cost is 💰100 × 8^(zone − 1). Odds are shown on every egg sign.
+- **Hatching uses a ProximityPrompt on F**, with no remote. E is already the tap key. The server checks the zone has been reached, the player has the coins, there's storage space, and a 0.4 s cooldown.
+- **Walls 5 and 10 give a free egg that hatches instantly.** Storing unhatched eggs in the base vault (design §3.4) moves to bit 5 (raids).
+- **New pets auto-equip into a free slot.** Equip Best re-picks the strongest by bonus.
+- **No require cycle for coins:** `PetService.OnCoinsChanged` lets LaneService re-push coins after an egg purchase.
+- **`Rarity` is a plain `string` type.** Luau widened the singleton union, so validity is checked at runtime with `isRarity`.
+
+**Bit 3 playtest (2026-11-05, seed 200 clones / 💰1,000):**
+- Specs: 27/27. Lint: clean.
+- Four paid hatches took coins 💰1K → 900 → 800 → 700 → 600, with a reveal pop-up each time.
+- The first three pets auto-equipped (rate 1.15/s). The 4th, a Kitty, went to storage.
+- Equip Best (real mouse click) swapped the Kitty in, taking the rate to 1.25/s.
+- Clicking an unequipped card with all slots full showed the "All slots full" message.
+- Wall 5 granted a free egg (a Rare Fox). Followers rendered as 3 parts per pet.
+- Fixed during the test: coins not refreshing after a purchase, and the rate showing "+1/s" instead of decimals.
 
 ## Related
 - [[Projects/Dropper/README]] (reusable systems)
