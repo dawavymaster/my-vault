@@ -1,0 +1,27 @@
+{
+  "name": "CloneArmy",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "CloneConfig": { "$path": "src/shared/CloneConfig.luau" },
+      "CloneRemotes": { "$path": "src/shared/CloneRemotes.luau" },
+      "Maid": { "$path": "../../src/shared/Maid.luau" },
+      "Logger": { "$path": "../../src/shared/Logger.luau" },
+      "ErrorCodes": { "$path": "../../src/shared/ErrorCodes.luau" }
+    },
+    "ServerScriptService": {
+      "Runtime": { "$path": "../../src/server/Runtime.server.luau" },
+      "Services": { "$path": "src/server/Services" }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "Runtime": { "$path": "../../src/client/Runtime.client.luau" },
+        "Controllers": { "$path": "src/client/Controllers" }
+      }
+    },
+    "ServerStorage": {
+      "Tests": { "$path": "tests" },
+      "DevPackages": { "$path": "../../DevPackages" }
+    }
+  }
+}

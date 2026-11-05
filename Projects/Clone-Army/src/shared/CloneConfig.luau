@@ -1,0 +1,126 @@
+--!strict
+--[[
+	CloneConfig (ReplicatedStorage)
+	Pure rules for +1 Clone Every Second: spawn rate, tap value, offline gain, merge tiers,
+	render plan, number formatting. No state, no yields; safe on server and client.
+	Standards: System/Luau-Architecture §1.4 (shared = pure rules), Engineering-Rules §21 (render cap).
+	Spec: Projects/Clone-Army/tests/CloneConfig.spec.luau
+]]
+
+local CloneConfig = {}
+
+CloneConfig.DATA_VERSION = 1
+CloneConfig.STORE_NAME = "CloneArmyData_v1"
+
+CloneConfig.BASE_SPAWN_PER_SEC = 1 -- the "+1"
+CloneConfig.TAP_MAX_PER_SEC = 4 -- server token bucket
+CloneConfig.TAP_RATE_SHARE = 0.25 -- a tap grants 25% of a second's spawn (min 1)
+CloneConfig.OFFLINE_RATE = 0.25 -- offline gain = 25% of spawn rate
+CloneConfig.OFFLINE_CAP_SECONDS = 8 * 3600
+CloneConfig.REBIRTH_BONUS = 0.5 -- +50% spawn per rebirth, compounding
+CloneConfig.MERGE_SIZE = 10 -- 10 of tier n -> 1 of tier n+1
+CloneConfig.MAX_RENDERED = 30 -- follower models drawn per player (client)
+CloneConfig.MAX_CLONES = 1e15 -- hard clamp; past this the doc's prestige layer takes over
+
+export type Tier = { name: string, scale: number }
+
+-- Index 1 = tier 0 (a single clone). Worth MERGE_SIZE^(index-1) clones each.
+CloneConfig.TIERS = table.freeze({
+	table.freeze({ name = "Clone", scale = 1 }),
+	table.freeze({ name = "Twin", scale = 1.4 }),
+	table.freeze({ name = "Squad", scale = 2 }),
+	table.freeze({ name = "Titan", scale = 3 }),
+	table.freeze({ name = "Colossus", scale = 4.5 }),
+	table.freeze({ name = "Mega", scale = 6 }),
+	table.freeze({ name = "Omega", scale = 8 }),
+} :: { Tier })
+
+local TIER_COUNT = #CloneConfig.TIERS
+
+local function finiteNonNeg(n: number): number
+	if n ~= n or n == math.huge or n < 0 then
+		return 0
+	end
+	return n
+end
+
+-- Clones per second. petBonus is additive (0.25 = +25%).
+function CloneConfig.spawnRate(petBonus: number, rebirths: number): number
+	local rb = math.max(0, math.floor(finiteNonNeg(rebirths)))
+	return CloneConfig.BASE_SPAWN_PER_SEC * (1 + finiteNonNeg(petBonus)) * (1 + CloneConfig.REBIRTH_BONUS) ^ rb
+end
+
+-- Clones granted by one accepted tap.
+function CloneConfig.tapValue(rate: number): number
+	return math.max(1, math.floor(finiteNonNeg(rate) * CloneConfig.TAP_RATE_SHARE))
+end
+
+-- Clones earned while away. secondsAway is clamped to [0, OFFLINE_CAP_SECONDS].
+function CloneConfig.offlineGain(rate: number, secondsAway: number): number
+	local secs = math.clamp(finiteNonNeg(secondsAway), 0, CloneConfig.OFFLINE_CAP_SECONDS)
+	return math.floor(finiteNonNeg(rate) * CloneConfig.OFFLINE_RATE * secs)
+end
+
+function CloneConfig.clampClones(n: number): number
+	return math.clamp(finiteNonNeg(n), 0, CloneConfig.MAX_CLONES)
+end
+
+-- Splits a clone total into merged units per tier: { [tierIndex]: count }.
+-- Lower tiers hold the base-10 digits; the top tier absorbs everything above it.
+function CloneConfig.decompose(total: number): { number }
+	local whole = math.floor(CloneConfig.clampClones(total))
+	local counts = table.create(TIER_COUNT, 0)
+	for i = 1, TIER_COUNT - 1 do
+		local unit = CloneConfig.MERGE_SIZE ^ (i - 1)
+		counts[i] = math.floor(whole / unit) % CloneConfig.MERGE_SIZE
+	end
+	counts[TIER_COUNT] = math.floor(whole / CloneConfig.MERGE_SIZE ^ (TIER_COUNT - 1))
+	return counts
+end
+
+-- Highest tier index with at least one unit (0 when total < 1).
+function CloneConfig.topTier(total: number): number
+	local counts = CloneConfig.decompose(total)
+	for i = TIER_COUNT, 1, -1 do
+		if counts[i] > 0 then
+			return i
+		end
+	end
+	return 0
+end
+
+-- Tier index per follower to draw, biggest first, at most maxUnits.
+function CloneConfig.renderPlan(total: number, maxUnits: number): { number }
+	local counts = CloneConfig.decompose(total)
+	local plan: { number } = {}
+	local cap = math.max(0, math.floor(maxUnits))
+	for i = TIER_COUNT, 1, -1 do
+		for _ = 1, counts[i] do
+			if #plan >= cap then
+				return plan
+			end
+			table.insert(plan, i)
+		end
+	end
+	return plan
+end
+
+local SUFFIXES = { "", "K", "M", "B", "T", "Qa", "Qi" }
+
+-- 999 -> "999", 1234 -> "1.2K", 15_300_000 -> "15.3M". Floors so it never overstates.
+function CloneConfig.format(n: number): string
+	local v = math.floor(finiteNonNeg(n))
+	if v < 1000 then
+		return tostring(v)
+	end
+	local idx = 1
+	while v >= 1000 and idx < #SUFFIXES do
+		v /= 1000
+		idx += 1
+	end
+	local tenths = math.floor(v * 10) / 10
+	local text = if tenths == math.floor(tenths) then string.format("%d", tenths) else string.format("%.1f", tenths)
+	return text .. SUFFIXES[idx]
+end
+
+return table.freeze(CloneConfig)

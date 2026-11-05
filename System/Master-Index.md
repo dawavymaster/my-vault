@@ -92,6 +92,15 @@ Read this first to find exact paths ([[Workflow-Rules#13. Index-First Lookup]]).
 | `Projects/Dropper/src/client/Controllers/ShopController.luau` | Shop UI, currency counter |
 | `Projects/Dropper/tools/BuildPlots.luau` | Command-bar plot builder |
 | `Projects/Dropper/tests/DropperConfig.spec.luau` | DropperConfig unit spec |
+| `Projects/Clone-Army/README.md` | +1 Clone Every Second GDD + build log |
+| `Projects/Clone-Army/default.project.json` | Clone Army Rojo tree |
+| `Projects/Clone-Army/src/shared/CloneConfig.luau` | Spawn/tap/offline/merge rules |
+| `Projects/Clone-Army/src/shared/CloneRemotes.luau` | Clone Army remote registry |
+| `Projects/Clone-Army/src/server/Services/DataService.luau` | Session-locked DataStore owner |
+| `Projects/Clone-Army/src/server/Services/CloneService.luau` | Clone tick, taps, offline gain |
+| `Projects/Clone-Army/src/client/Controllers/CloneHudController.luau` | Counter, CLONE! button, merge pop |
+| `Projects/Clone-Army/src/client/Controllers/CloneArmyController.luau` | Pooled follower army render |
+| `Projects/Clone-Army/tests/CloneConfig.spec.luau` | CloneConfig unit spec |
 | `luau-strict.yml` | Selene std; bans wait/spawn/delay |
 | **src** | |
 | `src/shared/EconomyManager.luau` | Currency transaction rules |
@@ -106,7 +115,7 @@ Read this first to find exact paths ([[Workflow-Rules#13. Index-First Lookup]]).
 | `References/Media/Video-Breakdown-Template.md` | Video mechanic breakdown |
 | `References/UI/UI-Hierarchy-Template.md` | UI screen layout |
 | `References/Libraries/` | Third-party library docs (empty) |
-| `References/LihFolk/` | LihFolk Roblox guides (1,333 notes); start at `00 Start Here.md` |
+| `References/ShahClan/` | LihFolk Roblox guides (1,333 notes); start at `00 Start Here.md` |
 | `References/SmashBrain/` | SmashBrain vault import (full: 45k notes + all media; text in git, binaries gitignored, only junk left in `D:\24243\SmashBrain.rar`); start at `00 START HERE.md`; import diff in `Import-Manifest.md` |
 | `Knowledge/` | PARA hub layer over LihFolk: 10 domain folders, hub at `00_MOC/Roblox-Dev-Hub.md`, 9 gap notes |
 | `References/Discord/VFX/Claude-VFX-Prompt-Workflow.md` | Claude VFX prompting |

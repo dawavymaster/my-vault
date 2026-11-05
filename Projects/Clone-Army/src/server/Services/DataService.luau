@@ -1,0 +1,270 @@
+--!strict
+--[[
+	DataService (ServerScriptService.Services)
+	The ONLY code that calls DataStore APIs. Other services mutate the live profile it hands out;
+	it saves on autosave, on leave and on shutdown.
+
+	Standards: System/DataStore-Protocol §1–§4 (one owner, session lock, UpdateAsync only, withRetry
+	+ backoff, never save unloaded data, sanitize on load, BindToClose), System/Memory-Management
+	(profiles dropped on PlayerRemoving), System/Luau-Architecture (Init does not yield).
+	Adapted from Projects/Dropper/src/server/Services/DataService.luau (Service boilerplate).
+
+	Studio: if DataStores are unreachable, a fresh profile is used and NEVER saved. Live servers kick.
+]]
+
+local DataStoreService = game:GetService("DataStoreService")
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local RunService = game:GetService("RunService")
+
+local Config = require(ReplicatedStorage:WaitForChild("CloneConfig"))
+local Logger = require(ReplicatedStorage:WaitForChild("Logger"))
+local Maid = require(ReplicatedStorage:WaitForChild("Maid"))
+
+local log = Logger.new("DataService")
+
+local LOCK_TTL = 1800
+local MAX_RETRIES = 4
+local LOCK_ATTEMPTS = 3
+local LOCK_WAIT = 4
+local AUTOSAVE_INTERVAL = 90
+local SHUTDOWN_BUDGET = 25
+
+export type Profile = {
+	version: number,
+	clones: number, -- total clones (fractional allowed; display floors)
+	lastSeen: number, -- os.time() of the last server tick; drives offline gain
+	rebirths: number,
+}
+
+type Stored = { lock: { jobId: string, time: number }?, data: { [string]: any } }
+type LoadedCallback = (player: Player, profile: Profile, isNew: boolean) -> ()
+
+type Fields = {
+	_maid: Maid.Maid,
+	_store: DataStore?,
+	_profiles: { [Player]: Profile },
+	_canSave: { [Player]: boolean },
+	_loadedCallbacks: { LoadedCallback },
+	_pendingSaves: number,
+}
+
+local DataService = {}
+DataService.__index = DataService
+
+export type DataService = typeof(setmetatable({} :: Fields, DataService))
+
+function DataService.new(): DataService
+	local self: Fields = {
+		_maid = Maid.new(),
+		_store = nil,
+		_profiles = {},
+		_canSave = {},
+		_loadedCallbacks = {},
+		_pendingSaves = 0,
+	}
+	return setmetatable(self, DataService)
+end
+
+local function nonNegativeNumber(value: unknown, fallback: number): number
+	if typeof(value) ~= "number" or value ~= value or value == math.huge or value < 0 then
+		return fallback
+	end
+	return value
+end
+
+-- Protocol rule 7: never trust stored data.
+function DataService.sanitize(raw: unknown): Profile
+	local data: { [string]: any } = if typeof(raw) == "table" then raw :: any else {}
+	return {
+		version = Config.DATA_VERSION,
+		clones = Config.clampClones(nonNegativeNumber(data.clones, 0)),
+		lastSeen = math.floor(nonNegativeNumber(data.lastSeen, 0)),
+		rebirths = math.clamp(math.floor(nonNegativeNumber(data.rebirths, 0)), 0, 10_000),
+	}
+end
+
+local function keyFor(player: Player): string
+	return `player_{player.UserId}`
+end
+
+local function withRetry<T>(label: string, fn: () -> T): (boolean, T?)
+	local lastErr: unknown = nil
+	for attempt = 1, MAX_RETRIES do
+		local ok, result = pcall(fn)
+		if ok then
+			return true, result
+		end
+		lastErr = result
+		if attempt < MAX_RETRIES then
+			task.wait(2 ^ (attempt - 1) + math.random())
+		end
+	end
+	log:Error(label, `DataStore call failed after {MAX_RETRIES} tries: {tostring(lastErr)}`, "DATA_201")
+	return false, nil
+end
+
+function DataService.Init(self: DataService)
+	local ok, store = pcall(DataStoreService.GetDataStore, DataStoreService, Config.STORE_NAME)
+	if ok then
+		self._store = store
+	else
+		log:Warn("Init", `No DataStore access: {tostring(store)}`, "DATA_201")
+	end
+end
+
+function DataService.Start(self: DataService)
+	self._maid:Give(Players.PlayerAdded:Connect(function(player: Player)
+		self:_onPlayerAdded(player)
+	end))
+	self._maid:Give(Players.PlayerRemoving:Connect(function(player: Player)
+		self:_onPlayerRemoving(player)
+	end))
+	for _, player in Players:GetPlayers() do
+		task.spawn(self._onPlayerAdded, self, player)
+	end
+
+	self._maid:Give(task.spawn(function()
+		while true do
+			task.wait(AUTOSAVE_INTERVAL)
+			for player in self._profiles do
+				task.spawn(self._save, self, player, false)
+			end
+		end
+	end))
+
+	game:BindToClose(function()
+		self:_saveAllOnClose()
+	end)
+end
+
+-- Returns (profile, lockHeld, isNew).
+function DataService._loadOnce(self: DataService, player: Player): (Profile?, boolean, boolean)
+	local store = self._store
+	if not store then
+		return nil, false, false
+	end
+	local lockHeld = false
+	local isNew = false
+	local ok, stored = withRetry("Load", function()
+		return store:UpdateAsync(keyFor(player), function(old: Stored?): Stored?
+			local current: Stored = old or { data = {} }
+			isNew = old == nil
+			local lock = current.lock
+			if lock and lock.jobId ~= game.JobId and os.time() - lock.time < LOCK_TTL then
+				lockHeld = true
+				return nil
+			end
+			lockHeld = false
+			current.lock = { jobId = game.JobId, time = os.time() }
+			return current
+		end)
+	end)
+	if not ok or lockHeld or stored == nil then
+		return nil, lockHeld, false
+	end
+	return DataService.sanitize((stored :: Stored).data), false, isNew
+end
+
+function DataService._save(self: DataService, player: Player, release: boolean): boolean
+	local store = self._store
+	local profile = self._profiles[player]
+	if not (store and profile and self._canSave[player]) then
+		return false
+	end
+	local snapshot = table.clone(profile) -- flat table: a shallow copy is a full snapshot
+
+	self._pendingSaves += 1
+	local ok = withRetry("Save", function()
+		return store:UpdateAsync(keyFor(player), function(old: Stored?): Stored?
+			if old and old.lock and old.lock.jobId ~= game.JobId then
+				return nil
+			end
+			return {
+				data = snapshot :: any,
+				lock = if release then nil else { jobId = game.JobId, time = os.time() },
+			}
+		end)
+	end)
+	self._pendingSaves -= 1
+	return ok
+end
+
+function DataService._onPlayerAdded(self: DataService, player: Player)
+	if self._profiles[player] then
+		return
+	end
+
+	local profile: Profile? = nil
+	local isNew = false
+	for attempt = 1, LOCK_ATTEMPTS do
+		local loaded, lockHeld, fresh = self:_loadOnce(player)
+		profile, isNew = loaded, fresh
+		if profile or not lockHeld then
+			break
+		end
+		if attempt < LOCK_ATTEMPTS then
+			task.wait(LOCK_WAIT)
+		end
+	end
+
+	local canSave = profile ~= nil
+	if not profile then
+		if RunService:IsStudio() then
+			log:Warn("Load", "Studio: DataStore unavailable, using an unsaved profile", "DATA_201", { userId = player.UserId })
+			profile = DataService.sanitize(nil)
+			isNew = true
+		else
+			log:Error("Load", "Profile failed to load; kicking", "DATA_202", { userId = player.UserId })
+			player:Kick("Your data could not be loaded. Please rejoin in a moment.")
+			return
+		end
+	end
+
+	if player.Parent ~= Players then
+		if canSave then
+			self._profiles[player], self._canSave[player] = profile :: Profile, true
+			self:_save(player, true)
+			self._profiles[player], self._canSave[player] = nil, nil
+		end
+		return
+	end
+
+	self._profiles[player] = profile :: Profile
+	self._canSave[player] = canSave
+	for _, callback in self._loadedCallbacks do
+		task.spawn(callback, player, profile :: Profile, isNew)
+	end
+end
+
+function DataService._onPlayerRemoving(self: DataService, player: Player)
+	if not self._profiles[player] then
+		return
+	end
+	self:_save(player, true)
+	self._profiles[player] = nil
+	self._canSave[player] = nil
+end
+
+function DataService._saveAllOnClose(self: DataService)
+	for player in self._profiles do
+		task.spawn(self._onPlayerRemoving, self, player)
+	end
+	local deadline = os.clock() + SHUTDOWN_BUDGET
+	task.wait()
+	while self._pendingSaves > 0 and os.clock() < deadline do
+		task.wait(0.1)
+	end
+end
+
+-- Live profile (mutate in place). nil until loaded.
+function DataService.GetProfile(self: DataService, player: Player): Profile?
+	return self._profiles[player]
+end
+
+-- Register in Init, before Start (same contract as Dropper's DataService).
+function DataService.OnProfileLoaded(self: DataService, callback: LoadedCallback)
+	table.insert(self._loadedCallbacks, callback)
+end
+
+return DataService.new()

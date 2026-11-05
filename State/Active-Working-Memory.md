@@ -24,15 +24,16 @@ A short snapshot of **what the agent is doing right now**: current task, files i
 
 | Field | Value |
 |---|---|
-| **Updated** | 2026-11-04 |
-| **Active task** | — (idle) |
-| **Backlog item** | Last closed: `T-045` (Dropper built ad hoc, no backlog id) |
-| **Files in play** | `Projects/Dropper/**` (factory layer added, see [[Projects/Dropper/README#8. Space Mining Factory]]) |
-| **Last command** | Dropper Overcharge Mining Laser (LaserService, LaserController, HeatOre/OreOvercharged) + Studio probes |
-| **Last result** | pass: luau-lsp + selene clean, spec 25/25, validation order, stacks cap, value carry-through, real mouse hold 18/18 hits, unequip cleanup |
-| **Next step** | — (laser done); `/graphify --update` when ready |
+| **Updated** | 2026-11-05 |
+| **Active task** | +1 Clone Every Second GDD (draft, no backlog id) |
+| **Backlog item** | Last closed: `T-045` |
+| **Files in play** | `Projects/Clone-Army/**` ([[Projects/Clone-Army/README#8. Build Log]]) |
+| **Last command** | Clone-Army bit 1 (spawn, taps, merge tiers, HUD, army render) + Studio playtest |
+| **Last result** | pass: selene/luau-lsp clean, spec 9/9, +1/s verified, tiers render, accessory + fade fixes |
+| **Next step** | Bit 2: barricade lane (walls, coins, boss gate) |
 
 ### Decisions This Task
+- Clone-Army: Driftwrights monetization guardrails don't apply; paid stat boosts are allowed (never paid raid outcomes; paid eggs show odds)
 - `Knowledge/` MOCs link to existing LihFolk notes; new notes are written only for real gaps (no duplicates)
 - `type` values: config · system · state · mechanic · design · reference · template
 - Material base values/tiers not in GDD; `EconomyManager.registerMaterial` instead of hardcoding
