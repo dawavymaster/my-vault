@@ -21,6 +21,7 @@ local Remotes = require(ReplicatedStorage:WaitForChild("CloneRemotes"))
 local HudLayout = require(ReplicatedStorage:WaitForChild("HudLayout"))
 local Maid = require(ReplicatedStorage:WaitForChild("Maid"))
 local Responsive = require(script.Parent.Parent:WaitForChild("Lib"):WaitForChild("Responsive"))
+local RailButton = require(script.Parent.Parent:WaitForChild("Lib"):WaitForChild("RailButton"))
 local Sfx = require(script.Parent.Parent:WaitForChild("Lib"):WaitForChild("Sfx"))
 
 local READY_COLOR = Color3.fromRGB(70, 200, 120)
@@ -36,6 +37,7 @@ type Fields = {
 	_clones: number,
 	_busy: boolean,
 	_button: TextButton?,
+	_caption: TextLabel?, -- rail caption: REBIRTH / READY!
 	_dialog: Frame?,
 	_body: TextLabel?,
 	_flash: Frame?,
@@ -58,6 +60,7 @@ function RebirthController.new(): RebirthController
 		_clones = 0,
 		_busy = false,
 		_button = nil,
+		_caption = nil,
 		_dialog = nil,
 		_body = nil,
 		_flash = nil,
@@ -124,7 +127,10 @@ function RebirthController._render(self: RebirthController)
 	end
 	button.BackgroundColor3 = if Lane.canRebirth(self._zone, self._rebirths, self._clones) then READY_COLOR else LOCKED_COLOR
 	-- Rail button is a 72 px square: short label only. Locked taps toast the full _status().
-	button.Text = if Lane.canRebirth(self._zone, self._rebirths, self._clones) then "♻\nREADY!" else "♻\nREBIRTH"
+	local caption = self._caption
+	if caption then
+		caption.Text = if Lane.canRebirth(self._zone, self._rebirths, self._clones) then "READY!" else "REBIRTH"
+	end
 end
 
 -- Button label: ready, the boss still to beat, or the endgame ascension clone cost.
@@ -226,6 +232,7 @@ function RebirthController._buildUi(self: RebirthController)
 	local button = textButton("RebirthButton", gui, "♻\nREBIRTH", LOCKED_COLOR)
 	local slot = HudLayout.railSlot("Rebirth")
 	button.AnchorPoint, button.Position, button.Size = slot.anchor, slot.pos, slot.size
+	self._caption = RailButton.decorate(button, HudLayout.ICONS.Rebirth, "REBIRTH")
 	self._uiMaid:Give(button.Activated:Connect(function()
 		self:_openDialog()
 	end))

@@ -24,6 +24,7 @@ local Remotes = require(ReplicatedStorage:WaitForChild("CloneRemotes"))
 local HudLayout = require(ReplicatedStorage:WaitForChild("HudLayout"))
 local Maid = require(ReplicatedStorage:WaitForChild("Maid"))
 local Responsive = require(script.Parent.Parent:WaitForChild("Lib"):WaitForChild("Responsive"))
+local RailButton = require(script.Parent.Parent:WaitForChild("Lib"):WaitForChild("RailButton"))
 local Sfx = require(script.Parent.Parent:WaitForChild("Lib"):WaitForChild("Sfx"))
 
 local BOARD_REFRESH = 3
@@ -297,6 +298,7 @@ function RaidController._buildUi(self: RaidController)
 	local open = textButton("RaidButton", gui, "⚔\nRAID", ACCENT)
 	local slot = HudLayout.railSlot("Raid")
 	open.AnchorPoint, open.Position, open.Size = slot.anchor, slot.pos, slot.size
+	RailButton.decorate(open, HudLayout.ICONS.Raid, "RAID")
 	self._uiMaid:Give(open.Activated:Connect(function()
 		self:Toggle()
 	end))

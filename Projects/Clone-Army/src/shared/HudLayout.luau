@@ -39,13 +39,27 @@ HudLayout.TOP_BAR = table.freeze({
 	pills = table.freeze({ "Power", "Clones", "Coins" }),
 })
 
-export type PillStyle = { icon: string, color: Color3 }
+-- Glossy HUD icons rendered in Blender (Projects/Clone-Army/assets/icons, HudIcons.blend) to the
+-- References/ShahClan/21 LihFolk UI Design System/Glossy Icon Style spec; uploaded 2026-11-06.
+local ICONS: { [string]: string } = {
+	Power = "rbxassetid://129958713202845",
+	Clones = "rbxassetid://86662449343301",
+	Coins = "rbxassetid://134536862583977",
+	Pets = "rbxassetid://72353289157608",
+	Raid = "rbxassetid://91342106112082",
+	Vault = "rbxassetid://130905937211062",
+	Rebirth = "rbxassetid://128902003950938",
+}
+HudLayout.ICONS = table.freeze(ICONS)
+
+export type PillStyle = { image: string, color: Color3 }
 local PILLS: { [string]: PillStyle } = {
-	Power = table.freeze({ icon = "⚔", color = HudLayout.COLORS.power }),
-	Clones = table.freeze({ icon = "👥", color = HudLayout.COLORS.clones }),
-	Coins = table.freeze({ icon = "💰", color = HudLayout.COLORS.coins }),
+	Power = table.freeze({ image = ICONS.Power, color = HudLayout.COLORS.power }),
+	Clones = table.freeze({ image = ICONS.Clones, color = HudLayout.COLORS.clones }),
+	Coins = table.freeze({ image = ICONS.Coins, color = HudLayout.COLORS.coins }),
 }
 HudLayout.PILLS = table.freeze(PILLS)
+HudLayout.PILL_ICON_PX = 58 -- a touch taller than the pill so it pops over the edge
 
 -- Left-edge vertical rail of square toggles, centred on Y. Rebirth keeps its left-side home here.
 HudLayout.SIDE_RAIL = table.freeze({

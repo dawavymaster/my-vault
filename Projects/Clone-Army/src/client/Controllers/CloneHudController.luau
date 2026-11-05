@@ -42,7 +42,7 @@ local TAP_POP_TIME = 0.75
 local TAP_POP_RISE = 70 -- px
 local TAP_POP_SPREAD = 40 -- px either side of the button centre
 
-type Counter = { spring: Spring.Spring, label: TextLabel?, icon: string, shown: string, synced: boolean }
+type Counter = { spring: Spring.Spring, label: TextLabel?, shown: string, synced: boolean }
 
 type Fields = {
 	_maid: Maid.Maid,
@@ -94,8 +94,7 @@ function CloneHudController.new(): CloneHudController
 		_tapPopNext = 1,
 	}
 	for _, key in HudLayout.TOP_BAR.pills do
-		local icon = HudLayout.PILLS[key].icon
-		self._counters[key] = { spring = Spring.new(0, ROLL_SPEED, ROLL_DAMPING), label = nil, icon = icon, shown = "", synced = false }
+		self._counters[key] = { spring = Spring.new(0, ROLL_SPEED, ROLL_DAMPING), label = nil, shown = "", synced = false }
 	end
 	return setmetatable(self, CloneHudController)
 end
@@ -131,7 +130,7 @@ function CloneHudController._step(self: CloneHudController, dt: number)
 			if Spring.settled(s) then
 				Spring.snap(s, s.target) -- land exactly on the server value
 			end
-			local text = `{counter.icon} {Config.format(s.position)}`
+			local text = Config.format(s.position)
 			if text ~= counter.shown then
 				counter.shown = text
 				label.Text = text
@@ -151,7 +150,7 @@ function CloneHudController._setCounter(self: CloneHudController, key: string, v
 	else
 		counter.synced = true
 		Spring.snap(counter.spring, value)
-		counter.shown = `{counter.icon} {Config.format(value)}`
+		counter.shown = Config.format(value)
 		if counter.label then
 			counter.label.Text = counter.shown
 		end
@@ -356,17 +355,33 @@ function CloneHudController._buildUi(self: CloneHudController)
 		addStroke(pill, spec.color, HudLayout.STROKE_PX)
 		pill.Parent = topBar
 
+		-- Glossy icon on the left, overhanging the pill edge (simulator style); number to its right.
+		local iconPx = HudLayout.PILL_ICON_PX
+		local icon = Instance.new("ImageLabel")
+		icon.Name = "Icon"
+		icon.BackgroundTransparency = 1
+		icon.Image = spec.image
+		icon.ScaleType = Enum.ScaleType.Fit
+		icon.AnchorPoint = Vector2.new(0, 0.5)
+		icon.Position = UDim2.new(0, -10, 0.5, 0)
+		icon.Size = UDim2.fromOffset(iconPx, iconPx)
+		icon.ZIndex = 2
+		icon.Parent = pill
+
 		local hasSub = key == "Clones"
+		local textLeft = iconPx - 6
 		local value = makeLabel(if key == "Clones" then "Count" else key, pill, 34)
-		value.Position = UDim2.fromScale(0.5, 0.04)
-		value.Size = UDim2.fromScale(0.86, if hasSub then 0.6 else 0.9)
+		value.AnchorPoint = Vector2.new(0, 0)
+		value.Position = UDim2.new(0, textLeft, 0.04, 0)
+		value.Size = UDim2.new(1, -textLeft - 14, if hasSub then 0.6 else 0.9, 0)
 		value.TextColor3 = spec.color
-		value.Text = `{spec.icon} 0`
+		value.Text = "0"
 		labels[key] = value
 		if hasSub then
 			local rate = makeLabel("Rate", pill, 16)
-			rate.Position = UDim2.fromScale(0.5, 0.62)
-			rate.Size = UDim2.fromScale(0.86, 0.34)
+			rate.AnchorPoint = Vector2.new(0, 0)
+			rate.Position = UDim2.new(0, textLeft, 0.62, 0)
+			rate.Size = UDim2.new(1, -textLeft - 14, 0.34, 0)
 			rate.TextColor3 = C.rate
 			rate.Text = ""
 			labels.Rate = rate
@@ -430,7 +445,7 @@ function CloneHudController._buildUi(self: CloneHudController)
 	for key, counter in self._counters do
 		local label = labels[key]
 		counter.label = label
-		counter.shown = `{counter.icon} {Config.format(counter.spring.position)}`
+		counter.shown = Config.format(counter.spring.position)
 		label.Text = counter.shown
 	end
 end

@@ -20,6 +20,7 @@ local Remotes = require(ReplicatedStorage:WaitForChild("CloneRemotes"))
 local HudLayout = require(ReplicatedStorage:WaitForChild("HudLayout"))
 local Maid = require(ReplicatedStorage:WaitForChild("Maid"))
 local Responsive = require(script.Parent.Parent:WaitForChild("Lib"):WaitForChild("Responsive"))
+local RailButton = require(script.Parent.Parent:WaitForChild("Lib"):WaitForChild("RailButton"))
 local Sfx = require(script.Parent.Parent:WaitForChild("Lib"):WaitForChild("Sfx"))
 
 local TOGGLE_ACTION = "TogglePets"
@@ -48,6 +49,7 @@ type Fields = {
 	_toast: TextLabel?,
 	_vaultLabel: TextLabel?, -- popover beside the Vault rail button (egg list + timers)
 	_vaultButton: TextButton?,
+	_vaultCaption: TextLabel?, -- rail caption: eggs / slots
 	_vault: { { name: string, readyAt: number } }, -- readyAt in local os.clock() time
 	_vaultSlots: number,
 }
@@ -78,6 +80,7 @@ function PetController.new(): PetController
 		_toast = nil,
 		_vaultLabel = nil,
 		_vaultButton = nil,
+		_vaultCaption = nil,
 		_vault = {},
 		_vaultSlots = Pet.VAULT_SLOTS,
 	}
@@ -127,9 +130,9 @@ function PetController.Start(self: PetController)
 end
 
 function PetController._renderVault(self: PetController)
-	local vaultButton = self._vaultButton
-	if vaultButton then
-		vaultButton.Text = `🥚\n{#self._vault}/{self._vaultSlots}`
+	local vaultCaption = self._vaultCaption
+	if vaultCaption then
+		vaultCaption.Text = `{#self._vault}/{self._vaultSlots}`
 	end
 	local label = self._vaultLabel
 	if not label then
@@ -294,6 +297,7 @@ function PetController._buildUi(self: PetController)
 	local open = button("PetsButton", gui, "🐾\nPETS", Color3.fromRGB(255, 150, 60))
 	local petsSlot = HudLayout.railSlot("Pets")
 	open.AnchorPoint, open.Position, open.Size = petsSlot.anchor, petsSlot.pos, petsSlot.size
+	RailButton.decorate(open, HudLayout.ICONS.Pets, "PETS")
 	self._uiMaid:Give(open.Activated:Connect(function()
 		self:Toggle()
 	end))
@@ -358,6 +362,7 @@ function PetController._buildUi(self: PetController)
 	local vaultButton = button("VaultButton", gui, "🥚\n0/0", Color3.fromRGB(200, 150, 60))
 	local vaultSlot = HudLayout.railSlot("Vault")
 	vaultButton.AnchorPoint, vaultButton.Position, vaultButton.Size = vaultSlot.anchor, vaultSlot.pos, vaultSlot.size
+	self._vaultCaption = RailButton.decorate(vaultButton, HudLayout.ICONS.Vault, "0/0")
 	local pop = HudLayout.railPopover("Vault", 380, 44)
 	local vaultLabel = label("Vault", gui, pop.size, pop.pos, "🥚 Vault", Color3.fromRGB(255, 235, 170))
 	vaultLabel.AnchorPoint = pop.anchor
