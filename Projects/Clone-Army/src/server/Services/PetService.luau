@@ -45,6 +45,7 @@ type Fields = {
 	_equip: RemoteFunction?,
 	_equipBest: RemoteFunction?,
 	_getPets: RemoteFunction?,
+	_delete: RemoteFunction?,
 	_coinListeners: { (Player) -> () },
 }
 
@@ -64,6 +65,7 @@ function PetService.new(): PetService
 		_equip = nil,
 		_equipBest = nil,
 		_getPets = nil,
+		_delete = nil,
 		_coinListeners = {},
 	}
 	return setmetatable(self, PetService)
@@ -155,6 +157,7 @@ function PetService.Init(self: PetService)
 	self._equip = Remotes.createFunction("EquipPet")
 	self._equipBest = Remotes.createFunction("EquipBest")
 	self._getPets = Remotes.createFunction("GetPets")
+	self._delete = Remotes.createFunction("DeletePet")
 
 	local folder = Instance.new("Folder")
 	folder.Name = "EggStands"
@@ -206,6 +209,16 @@ function PetService.Start(self: PetService)
 		end
 		self._maid:Give(function()
 			(getPets :: any).OnServerInvoke = nil
+		end)
+	end
+
+	local delete = self._delete
+	if delete then
+		delete.OnServerInvoke = function(player: Player, petId: unknown): (boolean, string)
+			return self:_onDelete(player, petId)
+		end
+		self._maid:Give(function()
+			(delete :: any).OnServerInvoke = nil
 		end)
 	end
 
@@ -321,6 +334,29 @@ function PetService._onEquip(self: PetService, player: Player, petId: unknown, w
 	end
 	self:_push(player, nil, nil)
 	return true, "OK"
+end
+
+-- Releases one unequipped pet (frees storage so stronger pets can be kept). Shares the equip
+-- cooldown. Equipped pets must be unequipped first, so a misclick never drops your spawn rate.
+function PetService._onDelete(self: PetService, player: Player, petId: unknown): (boolean, string)
+	if not cooledDown(self._lastEquip, player, EQUIP_COOLDOWN) then
+		return false, "Slow down"
+	end
+	if typeof(petId) ~= "string" or #petId > Pet.MAX_ID_LENGTH then
+		log:Warn("delete", "Bad DeletePet args", "NET_101", { userId = player.UserId })
+		return false, "Invalid request"
+	end
+	local profile = DataService:GetProfile(player)
+	if not profile or not profile.pets[petId] then
+		return false, "Unknown pet"
+	end
+	if table.find(profile.equippedPets, petId) then
+		return false, "Unequip it first"
+	end
+	profile.pets[petId] = nil
+	self:_push(player, nil, nil)
+	DataService:SaveSoon(player)
+	return true, "Pet released"
 end
 
 function PetService._onEquipBest(self: PetService, player: Player): (boolean, string)

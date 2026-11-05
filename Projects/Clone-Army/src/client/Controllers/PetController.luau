@@ -36,6 +36,8 @@ type Fields = {
 	_maxOwned: number,
 	_equip: RemoteFunction?,
 	_equipBest: RemoteFunction?,
+	_delete: RemoteFunction?,
+	_armedDelete: string?, -- pet id whose 🗑 was clicked once (second click confirms)
 	_panel: Frame?,
 	_grid: ScrollingFrame?,
 	_header: TextLabel?,
@@ -63,6 +65,8 @@ function PetController.new(): PetController
 		_maxOwned = Pet.MAX_OWNED,
 		_equip = nil,
 		_equipBest = nil,
+		_delete = nil,
+		_armedDelete = nil,
 		_panel = nil,
 		_grid = nil,
 		_header = nil,
@@ -91,6 +95,7 @@ end
 function PetController.Start(self: PetController)
 	self._equip = Remotes.waitForFunction("EquipPet")
 	self._equipBest = Remotes.waitForFunction("EquipBest")
+	self._delete = Remotes.waitForFunction("DeletePet")
 	local changed = Remotes.waitFor("PetsChanged")
 	if not changed then
 		warn("[PetController] PetsChanged remote not found")
@@ -391,6 +396,29 @@ function PetController._renderGrid(self: PetController)
 		label("Bonus", card, UDim2.new(1, -8, 0.22, 0), UDim2.new(0, 4, 0.58, 0), Pet.bonusText(e.bonus), Color3.fromRGB(150, 255, 170))
 		if equipped then
 			label("Equipped", card, UDim2.new(1, -8, 0.16, 0), UDim2.new(0, 4, 0.82, 0), "EQUIPPED", Color3.fromRGB(120, 255, 120))
+		end
+		if not equipped then
+			local armed = self._armedDelete == e.id
+			local del = button("Delete", card, if armed then "Sure?" else "🗑", Color3.fromRGB(170, 50, 50))
+			del.AnchorPoint = Vector2.new(1, 0)
+			del.Position = UDim2.new(1, -4, 0, 4)
+			del.Size = if armed then UDim2.fromOffset(54, 26) else UDim2.fromOffset(26, 26)
+			del.ZIndex = 2
+			self._gridMaid:Give(del.Activated:Connect(function()
+				if self._armedDelete == e.id then
+					self._armedDelete = nil
+					self:_invoke(self._delete, e.id)
+				else
+					self._armedDelete = e.id
+					self:_renderGrid()
+					task.delay(3, function()
+						if self._armedDelete == e.id then
+							self._armedDelete = nil
+							self:_renderGrid()
+						end
+					end)
+				end
+			end))
 		end
 		card.Parent = grid
 		self._gridMaid:Give(card)

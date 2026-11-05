@@ -121,6 +121,7 @@ Read this first to find exact paths ([[Workflow-Rules#13. Index-First Lookup]]).
 | `Projects/Clone-Army/src/server/Services/ShopService.luau` | ProcessReceipt, passes, DevGrant |
 | `Projects/Clone-Army/src/client/Controllers/ShopController.luau` | Shop panel UI |
 | `Projects/Clone-Army/tests/ShopConfig.spec.luau` | ShopConfig unit spec |
+| `Projects/Clone-Army/tools/balance-sim.js` | Progression sim (pacing per zone) |
 | `luau-strict.yml` | Selene std; bans wait/spawn/delay |
 | **src** | |
 | `src/shared/EconomyManager.luau` | Currency transaction rules |

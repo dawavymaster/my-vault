@@ -83,9 +83,15 @@ function RebirthService.Rebirth(self: RebirthService, player: Player): (boolean,
 		return false, "Not loaded"
 	end
 	-- Check + reset in one non-yielding block (Security-Standards §3.4).
-	if not Lane.canRebirth(profile.zone, profile.rebirths) or profile.rebirths >= MAX_REBIRTHS then
+	if profile.rebirths >= MAX_REBIRTHS then
+		return false, "Max rebirths reached"
+	end
+	if profile.zone <= Lane.rebirthZone(profile.rebirths) then
 		local need = Lane.ZONES[Lane.rebirthZone(profile.rebirths)].name
 		return false, `Beat the {need} boss first`
+	end
+	if not Lane.canRebirth(profile.zone, profile.rebirths, profile.clones) then
+		return false, `Ascend: need {Config.format(Lane.rebirthCloneCost(profile.rebirths))} clones`
 	end
 	profile.rebirths += 1
 	profile.clones = 0

@@ -17,7 +17,7 @@ CloneConfig.TAP_MAX_PER_SEC = 4 -- server token bucket
 CloneConfig.TAP_RATE_SHARE = 0.25 -- a tap grants 25% of a second's spawn (min 1)
 CloneConfig.OFFLINE_RATE = 0.25 -- offline gain = 25% of spawn rate
 CloneConfig.OFFLINE_CAP_SECONDS = 8 * 3600
-CloneConfig.REBIRTH_BONUS = 0.5 -- +50% spawn per rebirth, compounding
+CloneConfig.REBIRTH_BONUS = 0.5 -- +50% spawn per rebirth, ADDITIVE (compounding ran away in the balance sim)
 CloneConfig.MERGE_SIZE = 10 -- 10 of tier n -> 1 of tier n+1
 CloneConfig.MAX_RENDERED = 30 -- follower models drawn per player (client)
 CloneConfig.MAX_CLONES = 1e15 -- hard clamp; past this the doc's prestige layer takes over
@@ -56,10 +56,10 @@ function CloneConfig.skinFor(rebirths: number): Skin?
 	return best
 end
 
--- Spawn multiplier from rebirths alone (x1.5 each, compounding).
+-- Spawn multiplier from rebirths alone (+50% each, additive: 1, 1.5, 2, 2.5, ...).
 function CloneConfig.rebirthMultiplier(rebirths: number): number
 	local r = if rebirths ~= rebirths or rebirths < 0 then 0 else math.floor(rebirths)
-	return (1 + CloneConfig.REBIRTH_BONUS) ^ r
+	return 1 + CloneConfig.REBIRTH_BONUS * r
 end
 
 local function finiteNonNeg(n: number): number
@@ -72,7 +72,7 @@ end
 -- Clones per second. petBonus is additive (0.25 = +25%).
 function CloneConfig.spawnRate(petBonus: number, rebirths: number): number
 	local rb = math.max(0, math.floor(finiteNonNeg(rebirths)))
-	return CloneConfig.BASE_SPAWN_PER_SEC * (1 + finiteNonNeg(petBonus)) * (1 + CloneConfig.REBIRTH_BONUS) ^ rb
+	return CloneConfig.BASE_SPAWN_PER_SEC * (1 + finiteNonNeg(petBonus)) * (1 + CloneConfig.REBIRTH_BONUS * rb)
 end
 
 -- Clones granted by one accepted tap.

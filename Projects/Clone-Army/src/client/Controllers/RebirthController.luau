@@ -30,6 +30,7 @@ type Fields = {
 	_remote: RemoteFunction?,
 	_zone: number,
 	_rebirths: number,
+	_clones: number,
 	_busy: boolean,
 	_button: TextButton?,
 	_dialog: Frame?,
@@ -51,6 +52,7 @@ function RebirthController.new(): RebirthController
 		_remote = nil,
 		_zone = 1,
 		_rebirths = 0,
+		_clones = 0,
 		_busy = false,
 		_button = nil,
 		_dialog = nil,
@@ -80,16 +82,20 @@ function RebirthController.Start(self: RebirthController)
 	if clone then
 		self._maid:Give(clone.OnClientEvent:Connect(function(payload: unknown)
 			if typeof(payload) == "table" and typeof((payload :: any).rebirths) == "number" then
-				if (payload :: any).rebirths ~= self._rebirths then
-					self._rebirths = (payload :: any).rebirths
-					self:_render()
+				self._rebirths = (payload :: any).rebirths
+				if typeof((payload :: any).clones) == "number" then
+					self._clones = (payload :: any).clones
 				end
+				self:_render()
 			end
 		end))
 	end
 
 	-- Initial sync from the server's attributes (first pushes may predate these connections).
-	local zone, rebirths = self._player:GetAttribute("Zone"), self._player:GetAttribute("Rebirths")
+	local zone, rebirths, clones = self._player:GetAttribute("Zone"), self._player:GetAttribute("Rebirths"), self._player:GetAttribute("Clones")
+	if typeof(clones) == "number" then
+		self._clones = clones
+	end
 	if typeof(zone) == "number" then
 		self._zone = zone
 	end
@@ -113,10 +119,19 @@ function RebirthController._render(self: RebirthController)
 	if not button then
 		return
 	end
-	local ready = Lane.canRebirth(self._zone, self._rebirths)
-	button.BackgroundColor3 = if ready then READY_COLOR else LOCKED_COLOR
-	local need = Lane.ZONES[Lane.rebirthZone(self._rebirths)].name
-	button.Text = if ready then `♻ REBIRTH ({self._rebirths})` else `♻ Beat {need} boss`
+	button.BackgroundColor3 = if Lane.canRebirth(self._zone, self._rebirths, self._clones) then READY_COLOR else LOCKED_COLOR
+	button.Text = self:_status()
+end
+
+-- Button label: ready, the boss still to beat, or the endgame ascension clone cost.
+function RebirthController._status(self: RebirthController): string
+	if self._zone <= Lane.rebirthZone(self._rebirths) then
+		return `♻ Beat {Lane.ZONES[Lane.rebirthZone(self._rebirths)].name} boss`
+	end
+	if not Lane.canRebirth(self._zone, self._rebirths, self._clones) then
+		return `♻ Ascend: {Config.format(Lane.rebirthCloneCost(self._rebirths))} clones`
+	end
+	return `♻ REBIRTH ({self._rebirths})`
 end
 
 function RebirthController._openDialog(self: RebirthController)
@@ -124,8 +139,8 @@ function RebirthController._openDialog(self: RebirthController)
 	if not (dialog and body) then
 		return
 	end
-	if not Lane.canRebirth(self._zone, self._rebirths) then
-		self:_showToast(`Beat the {Lane.ZONES[Lane.rebirthZone(self._rebirths)].name} boss first`)
+	if not Lane.canRebirth(self._zone, self._rebirths, self._clones) then
+		self:_showToast((string.gsub(self:_status(), "^♻ ", "")))
 		return
 	end
 	local nextCount = self._rebirths + 1

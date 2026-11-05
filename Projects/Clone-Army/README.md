@@ -52,7 +52,7 @@ flowchart LR
 |---|---|
 | Base spawn | 1 clone / sec (server tick) |
 | Tap "Clone!" button | +1 instant, 4 taps/sec cap (server rate limit) |
-| Spawn rate | `base × (1 + Σ pet%) × rebirthMult × zoneBonus` |
+| Spawn rate | `base × (1 + Σ pet%) × (1 + 0.5 × rebirths) × 2× Spawn pass` |
 | Offline gain | 25% of spawn rate, capped at 8 h |
 
 ### 3.2 Merge tiers (visual compression)
@@ -71,7 +71,7 @@ flowchart LR
 
 ### 3.3 Barricade lane
 - Each zone is a straight lane of walls. A wall breaks when Army Power ≥ wall HP, and the army walks over it in a cinematic push.
-- Wall HP scales ×1.6 per wall and ×8 per zone. Every 5th wall drops an **egg**; the last wall is a **boss gate** that unlocks the next zone.
+- Wall HP scales ×1.83 per wall and ×6 per zone (balance pass, §9). Every 5th wall drops an **egg**; the last wall is a **boss gate** that unlocks the next zone.
 - Zones (8 at launch): Backyard → Suburb → City → Factory → Desert → Ice → Volcano → Space.
 
 ### 3.4 Eggs & pets
@@ -92,7 +92,7 @@ flowchart LR
 
 ### 3.6 Rebirth
 - Cost: clear the current zone's boss gate.
-- Resets clones, coins and walls. Keeps pets, eggs and cosmetics. Grants a permanent **+50% spawn rate**, compounding.
+- Resets clones, coins and walls. Keeps pets, eggs and cosmetics. Grants a permanent **+50% spawn rate**, additive (§9).
 - Rebirth tiers unlock clone skins (Shadow, Gold, Glitch).
 
 ## 4. Session Targets
@@ -102,7 +102,7 @@ flowchart LR
 | First wall broken | 30 s |
 | First egg | 2 min |
 | First raid unlocked | 5 min |
-| First rebirth | 25–40 min |
+| First rebirth | 15–25 min (§9) |
 
 ## 5. Monetization
 **Decision (2026-11-05):** Driftwrights' [[Monetization-Guardrails]] do **not** apply here. Paid stat boosts are allowed, following genre norms.
@@ -305,6 +305,45 @@ Code: `Projects/Clone-Army/src`, Rojo file `Projects/Clone-Army/default.project.
 - Exclusive Clone Cat: granted and auto-equipped, rate +7/s.
 - Auto-Tap: +30 clones in 3 s, which is exactly 3 × (7 + 3 × 1).
 - **Studio caveat:** `multi_edit` with `replace_all` silently skipped four replacements in the Studio copy of PetService. I fixed them with explicit edits. The repo file was correct throughout.
+
+## 9. Balance Pass (2026-11-05)
+Tool: `node Projects/Clone-Army/tools/balance-sim.js [hours] [taps/s] [json overrides]`. It mirrors the shared config math, and its defaults equal the live tuning. The modelled player:
+- buys the best affordable egg,
+- deletes weaker pets when storage is full,
+- rebirths as soon as allowed.
+
+**Problems found with the original tuning:**
+- The zone 1 boss fell at 5 min and rebirths came every ~2 min (zone 4 by minute 28).
+- After the Space gate capped, rebirths chained endlessly and the spawn rate overflowed to infinity.
+- With no way to delete pets, storage filled at 100 and the mid-to-late game stalled for 40–120+ h.
+
+**Changes:**
+- `WALL_GROWTH` 1.6 → **1.83**
+- `ZONE_GROWTH` 8 → **6**
+- `COIN_SHARE` 0.5 → **0.25**
+- Rebirth bonus: ×1.5 compounding → **+50% additive**
+- **Ascension:** past the last gate (21+ rebirths), each rebirth also needs Space boss HP × 2^extra clones.
+- **Delete pet:** a 🗑 button on unequipped cards with a "Sure?" second click. The server refuses to delete equipped pets.
+
+**Resulting curve** (active = 1 tap/s):
+
+| Milestone | Active | Idle |
+|---|---|---|
+| First wall | 5 s | 10 s |
+| First egg bought | 1m40 | 3m13 |
+| First rebirth | 15.5 min | 22 min |
+| Zone 2 boss | 47 min | 60 min |
+| Zone 4 boss | 3.4 h | 4.3 h |
+| Space boss | 22 h | 25 h |
+| Lane complete | 27 h | 28 h |
+| Endgame rebirths | ~1 per 30 h+, slowing (ascension doubles) | same |
+
+**Verification:**
+- Specs: 47/47. Lint: clean.
+- In Studio, wall labels read 10 / 18 / 33 with the boss at 4.6K.
+- Delete with two real clicks took pets 4 → 3, and equipped cards show no 🗑.
+
+**Not modelled by the sim:** raids, gamepasses and offline gain. These speed up paying or very active players.
 
 ## Related
 - [[Projects/Dropper/README]] (reusable systems)

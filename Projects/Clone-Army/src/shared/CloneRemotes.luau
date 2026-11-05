@@ -12,6 +12,7 @@
 	PetsChanged RemoteEvent    Server -> Client  (PetInventory) after every hatch / equip, own player only
 	EquipPet    RemoteFunction Client -> Server  (petId: string, equip: boolean) -> (ok: boolean, message: string)
 	EquipBest   RemoteFunction Client -> Server  () -> (ok: boolean, message: string)
+	DeletePet   RemoteFunction Client -> Server  (petId: string) -> (ok: boolean, message: string)   unequipped pets only
 	(Hatching has no remote: each egg stand's ProximityPrompt.Triggered fires on the server.)
 	Rebirth     RemoteFunction Client -> Server  () -> (ok: boolean, message: string)
 	GetPets     RemoteFunction Client -> Server  () -> PetInventory?   initial pull (read-only)
@@ -84,7 +85,7 @@ export type RaidResult = {
 export type RaidNotice = { attacker: string, won: boolean, coins: number, eggZone: number? }
 
 export type EventName = "Tap" | "CloneState" | "LaneState" | "PetsChanged" | "RaidNotice"
-export type FunctionName = "EquipPet" | "EquipBest" | "Rebirth" | "GetPets" | "GetRaidTargets" | "Raid" | "DevGrant"
+export type FunctionName = "EquipPet" | "EquipBest" | "Rebirth" | "GetPets" | "GetRaidTargets" | "Raid" | "DevGrant" | "DeletePet"
 
 local Remotes = {}
 

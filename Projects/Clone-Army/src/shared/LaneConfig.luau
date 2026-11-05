@@ -10,10 +10,10 @@ local LaneConfig = {}
 
 LaneConfig.WALLS_PER_ZONE = 10 -- the last one is the boss gate
 LaneConfig.BASE_HP = 10
-LaneConfig.WALL_GROWTH = 1.6 -- HP x per wall
-LaneConfig.ZONE_GROWTH = 8 -- HP x per zone
+LaneConfig.WALL_GROWTH = 1.83 -- HP x per wall (balance pass 2026-11-05: first rebirth ~15-22 min)
+LaneConfig.ZONE_GROWTH = 6 -- HP x per zone (lane complete ~27 h active)
 LaneConfig.BOSS_MULT = 2 -- boss gate HP on top of its wall-curve HP
-LaneConfig.COIN_SHARE = 0.5 -- coins = ceil(HP * share)
+LaneConfig.COIN_SHARE = 0.25 -- coins = ceil(HP * share)
 LaneConfig.EGG_EVERY = 5 -- walls 5, 10 drop an egg (bit 3)
 
 -- Geometry (studs). The lane runs from ORIGIN toward -Z.
@@ -118,9 +118,23 @@ function LaneConfig.rebirthZone(rebirths: number): number
 	return math.min(1 + math.floor(r / LaneConfig.REBIRTHS_PER_ZONE), LaneConfig.ZONE_COUNT)
 end
 
--- True when the player's progress is past the required boss (their current zone is beyond it).
-function LaneConfig.canRebirth(zone: number, rebirths: number): boolean
-	return zone > LaneConfig.rebirthZone(rebirths)
+-- Ascension: once the gate has reached the last zone, every further rebirth also needs a clone
+-- total of (Space boss HP x 2^extra), doubling each time, so endgame rebirths can't chain.
+LaneConfig.ASCENSION_GROWTH = 2
+
+function LaneConfig.rebirthCloneCost(rebirths: number): number
+	local r = if rebirths ~= rebirths or rebirths < 0 then 0 else math.floor(rebirths)
+	local capRebirths = LaneConfig.REBIRTHS_PER_ZONE * (LaneConfig.ZONE_COUNT - 1)
+	if r < capRebirths then
+		return 0
+	end
+	return LaneConfig.wallHp(LaneConfig.ZONE_COUNT, LaneConfig.WALLS_PER_ZONE) * LaneConfig.ASCENSION_GROWTH ^ (r - capRebirths)
+end
+
+-- True when the player is past the required boss (their current zone is beyond it) and, in the
+-- endgame, holds the ascension clone cost.
+function LaneConfig.canRebirth(zone: number, rebirths: number, clones: number?): boolean
+	return zone > LaneConfig.rebirthZone(rebirths) and (clones or 0) >= LaneConfig.rebirthCloneCost(rebirths)
 end
 
 return table.freeze(LaneConfig)
