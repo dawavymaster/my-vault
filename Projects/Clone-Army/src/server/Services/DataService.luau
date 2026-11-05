@@ -18,6 +18,7 @@ local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local RunService = game:GetService("RunService")
 
 local Config = require(ReplicatedStorage:WaitForChild("CloneConfig"))
+local LaneConfig = require(ReplicatedStorage:WaitForChild("LaneConfig"))
 local Logger = require(ReplicatedStorage:WaitForChild("Logger"))
 local Maid = require(ReplicatedStorage:WaitForChild("Maid"))
 
@@ -35,6 +36,10 @@ export type Profile = {
 	clones: number, -- total clones (fractional allowed; display floors)
 	lastSeen: number, -- os.time() of the last server tick; drives offline gain
 	rebirths: number,
+	-- Barricade lane (DATA_VERSION 2). v1 saves load as coins 0, zone 1, wallsBroken 0.
+	coins: number,
+	zone: number, -- current zone, 1..ZONE_COUNT, or ZONE_COUNT + 1 when the lane is complete
+	wallsBroken: number, -- walls broken in the current zone, 0..WALLS_PER_ZONE - 1
 }
 
 type Stored = { lock: { jobId: string, time: number }?, data: { [string]: any } }
@@ -81,6 +86,9 @@ function DataService.sanitize(raw: unknown): Profile
 		clones = Config.clampClones(nonNegativeNumber(data.clones, 0)),
 		lastSeen = math.floor(nonNegativeNumber(data.lastSeen, 0)),
 		rebirths = math.clamp(math.floor(nonNegativeNumber(data.rebirths, 0)), 0, 10_000),
+		coins = math.floor(nonNegativeNumber(data.coins, 0)),
+		zone = math.clamp(math.floor(nonNegativeNumber(data.zone, 1)), 1, LaneConfig.ZONE_COUNT + 1),
+		wallsBroken = math.clamp(math.floor(nonNegativeNumber(data.wallsBroken, 0)), 0, LaneConfig.WALLS_PER_ZONE - 1),
 	}
 end
 

@@ -101,6 +101,10 @@ Read this first to find exact paths ([[Workflow-Rules#13. Index-First Lookup]]).
 | `Projects/Clone-Army/src/client/Controllers/CloneHudController.luau` | Counter, CLONE! button, merge pop |
 | `Projects/Clone-Army/src/client/Controllers/CloneArmyController.luau` | Pooled follower army render |
 | `Projects/Clone-Army/tests/CloneConfig.spec.luau` | CloneConfig unit spec |
+| `Projects/Clone-Army/src/shared/LaneConfig.luau` | Wall HP, rewards, lane geometry |
+| `Projects/Clone-Army/src/server/Services/LaneService.luau` | Lane build, server wall breaks |
+| `Projects/Clone-Army/src/client/Controllers/LaneController.luau` | Local wall hiding, shatter FX |
+| `Projects/Clone-Army/tests/LaneConfig.spec.luau` | LaneConfig unit spec |
 | `luau-strict.yml` | Selene std; bans wait/spawn/delay |
 | **src** | |
 | `src/shared/EconomyManager.luau` | Currency transaction rules |

@@ -7,6 +7,8 @@
 
 	Tap         RemoteEvent  Client -> Server  ()             intent only; server rate-limits (token bucket)
 	CloneState  RemoteEvent  Server -> Client  (CloneState)   display copy, own player only, never trusted back
+	LaneState   RemoteEvent  Server -> Client  (LaneState)    lane progress + coins, own player only
+	(Breaking a wall has no remote: LaneService checks each player's distance to their next wall.)
 ]]
 
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
@@ -20,7 +22,14 @@ export type CloneState = {
 	tapValue: number,
 }
 
-export type EventName = "Tap" | "CloneState"
+export type LaneState = {
+	coins: number,
+	zone: number,
+	wallsBroken: number,
+	broke: { zone: number, wall: number, coins: number }?, -- set on the push right after a break
+}
+
+export type EventName = "Tap" | "CloneState" | "LaneState"
 
 local Remotes = {}
 

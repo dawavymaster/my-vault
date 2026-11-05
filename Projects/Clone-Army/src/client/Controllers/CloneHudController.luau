@@ -31,6 +31,7 @@ type Fields = {
 	_rate: TextLabel?,
 	_pop: TextLabel?,
 	_button: TextButton?,
+	_coins: TextLabel?,
 	_topTier: number,
 }
 
@@ -49,6 +50,7 @@ function CloneHudController.new(): CloneHudController
 		_rate = nil,
 		_pop = nil,
 		_button = nil,
+		_coins = nil,
 		_topTier = -1, -- -1 = no state yet (don't pop on first push)
 	}
 	return setmetatable(self, CloneHudController)
@@ -84,6 +86,16 @@ function CloneHudController.Start(self: CloneHudController)
 		end
 		self:_render(p.clones, p.rate, p.tapValue)
 	end))
+
+	local lane = Remotes.waitFor("LaneState")
+	if lane then
+		self._maid:Give(lane.OnClientEvent:Connect(function(payload: unknown)
+			local coinsLabel = self._coins
+			if coinsLabel and typeof(payload) == "table" and typeof((payload :: any).coins) == "number" then
+				coinsLabel.Text = `💰 {Config.format((payload :: any).coins)}`
+			end
+		end))
+	end
 end
 
 function CloneHudController.Destroy(self: CloneHudController)
@@ -173,6 +185,14 @@ function CloneHudController._buildUi(self: CloneHudController)
 	rate.TextColor3 = Color3.fromRGB(150, 255, 170)
 	rate.Text = ""
 
+	local coins = makeLabel("Coins", gui, 30)
+	coins.AnchorPoint = Vector2.new(0, 0.5)
+	coins.Position = UDim2.new(0, 16, 0.5, 0)
+	coins.Size = UDim2.new(0.25, 0, 0, 34)
+	coins.TextXAlignment = Enum.TextXAlignment.Left
+	coins.TextColor3 = Color3.fromRGB(255, 215, 60)
+	coins.Text = "💰 0"
+
 	local pop = makeLabel("MergePop", gui, 64)
 	pop.AnchorPoint = Vector2.new(0.5, 0.5)
 	pop.Size = UDim2.fromScale(0.6, 0.1)
@@ -214,7 +234,7 @@ function CloneHudController._buildUi(self: CloneHudController)
 
 	gui.Parent = playerGui
 	self._uiMaid:Give(gui)
-	self._count, self._rate, self._pop, self._button = count, rate, pop, button
+	self._count, self._rate, self._pop, self._button, self._coins = count, rate, pop, button, coins
 end
 
 return CloneHudController.new()

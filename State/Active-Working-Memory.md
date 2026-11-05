@@ -28,9 +28,9 @@ A short snapshot of **what the agent is doing right now**: current task, files i
 | **Active task** | +1 Clone Every Second GDD (draft, no backlog id) |
 | **Backlog item** | Last closed: `T-045` |
 | **Files in play** | `Projects/Clone-Army/**` ([[Projects/Clone-Army/README#8. Build Log]]) |
-| **Last command** | Clone-Army bit 1 (spawn, taps, merge tiers, HUD, army render) + Studio playtest |
-| **Last result** | pass: selene/luau-lsp clean, spec 9/9, +1/s verified, tiers render, accessory + fade fixes |
-| **Next step** | Bit 2: barricade lane (walls, coins, boss gate) |
+| **Last command** | Clone-Army bit 2 (barricade lane: LaneConfig/Service/Controller, coins) + Studio playtest |
+| **Last result** | pass: lint clean, specs 18/18, walls 1–7 broke at 200 seed, wall 8 held, coins 215 exact; streaming fix |
+| **Next step** | Bit 3: eggs + pets (spawn multiplier) |
 
 ### Decisions This Task
 - Clone-Army: Driftwrights monetization guardrails don't apply; paid stat boosts are allowed (never paid raid outcomes; paid eggs show odds)

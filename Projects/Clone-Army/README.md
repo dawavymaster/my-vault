@@ -130,8 +130,8 @@ Code: `Projects/Clone-Army/src`, Rojo file `Projects/Clone-Army/default.project.
 | Bit | Scope | Status |
 |---|---|---|
 | 1 | Clone spawning, taps, offline gain, merge tiers, HUD, army render | ✅ 2026-11-05 |
-| 2 | Barricade lane (walls, coins, boss gate) | next |
-| 3 | Eggs + pets (spawn multiplier) | — |
+| 2 | Barricade lane (walls, coins, boss gate) | ✅ 2026-11-05 |
+| 3 | Eggs + pets (spawn multiplier) | next |
 | 4 | Rebirth | — |
 | 5 | Raids (steal layer) | — |
 | 6 | Monetization (gamepasses, paid eggs with odds) | — |
@@ -155,6 +155,28 @@ Code: `Projects/Clone-Army/src`, Rojo file `Projects/Clone-Army/default.project.
 - Spawn rate measured at +1/s (18 → 21 in 3 s).
 - With a 12,345-clone seed, the army showed Colossus, Titan, Squad, Twin and Clone units at the correct scales. Accessories stayed attached and the fade worked.
 - Not yet tested: the tap rate limit, because Studio MCP can't fire remotes. Saving, because the place is unpublished.
+
+**Bit 2 files:**
+- `LaneConfig` (shared: HP curve, rewards, geometry)
+- `LaneService` (builds the lane, checks breaks)
+- `LaneController` (local wall hiding, shatter, coin pop)
+- HUD coin counter
+- `tests/LaneConfig.spec.luau`
+- `DATA_VERSION` 2 adds `coins`, `zone` and `wallsBroken`. v1 saves load as 0 / 1 / 0.
+
+**Bit 2 decisions:**
+- **No client remote for breaking.** Every 0.2 s, LaneService checks each player's *next* wall only. The wall breaks if the player is within `REACH` (6 studs) of its front face and their Army Power is at least the wall's HP.
+- **Walls are shared parts with per-player progress.** The client hides walls it has broken and turns off their collision locally, which works because character physics is client-owned.
+- **StreamingEnabled:** walls are registered on `DescendantAdded`, and state is re-applied when a wall streams back in.
+- **Glass side rails** stop players walking around the walls.
+- **Coin symbol is 💰,** because 🪙 doesn't render in Roblox's font.
+- **Pacing at +1/s with no taps:** wall 1 (10 HP) at about 10 s, the zone 1 boss (1,374 HP) at about 23 min. That fits the 25–40 min first-rebirth target. Walls 5 and 10 are flagged as egg walls for bit 3.
+
+**Bit 2 playtest (2026-11-05):**
+- selene and luau-lsp: 0 errors. Specs: 18/18.
+- Before the streaming fix, the server broke wall 1 but the client never hid it.
+- After the fix, with a 200-clone seed, walking down the lane broke walls 1–7 (HP 10 to 167). Wall 8 (268 HP against 237 clones) held, and its label showed red.
+- Coins came to 215, which is exactly 5 + 8 + 13 + 20 + 33 + 52 + 84.
 
 ## Related
 - [[Projects/Dropper/README]] (reusable systems)
