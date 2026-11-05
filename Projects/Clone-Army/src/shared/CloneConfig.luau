@@ -9,7 +9,7 @@
 
 local CloneConfig = {}
 
-CloneConfig.DATA_VERSION = 5 -- v2: lane; v3: pets; v4: vault, shieldUntil; v5: receipts
+CloneConfig.DATA_VERSION = 6 -- v2: lane; v3: pets; v4: vault, shieldUntil; v5: receipts; v6: daily, codes
 CloneConfig.STORE_NAME = "CloneArmyData_v1"
 
 CloneConfig.BASE_SPAWN_PER_SEC = 1 -- the "+1"

@@ -45,7 +45,7 @@ related:
 | ~~No onboarding~~ ✅ 2026-11-05 | — | 5-step tutorial with a banner, button pulse and guide beam (README §11) |
 | ~~No audio~~ ✅ 2026-11-05 | — | 7 sound effects in `SoundConfig` (README §12). **Before launch:** listen to the 4 community-sourced ones (tap, merge, coin, raid) and swap any you don't like |
 | Mobile layout unchecked | Most simulator players are on mobile | Studio Device Emulator: iPhone SE plus a tablet; the left button column may overlap the vault strip |
-| No retention hooks | Top simulators all have them | Daily login reward, codes (Twitter/Discord), a clones leaderboard (OrderedDataStore) |
+| ~~No retention hooks~~ ✅ 2026-11-05 | — | Daily streak, codes (`src/server/CodeList.luau`), Top Rebirths board (README §13). **Before launch:** pick launch codes, and check the board fills in on the published place |
 
 ## 3. Operations
 - **Analytics:** add AnalyticsService funnel events (first wall, first egg, first rebirth, first raid, purchase) to check the balance curve ([[Projects/Clone-Army/README#9. Balance Pass (2026-11-05)]]) against real players.

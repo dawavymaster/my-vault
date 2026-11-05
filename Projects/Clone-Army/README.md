@@ -306,6 +306,19 @@ Code: `Projects/Clone-Army/src`. Rojo: `default.project.json` (prod build, no te
 - Auto-Tap: +30 clones in 3 s, which is exactly 3 × (7 + 3 × 1).
 - **Studio caveat:** `multi_edit` with `replace_all` silently skipped four replacements in the Studio copy of PetService. I fixed them with explicit edits. The repo file was correct throughout.
 
+## 13. Retention: Daily, Codes, Leaderboard (2026-11-05)
+- **Daily streak:** `RewardService.ClaimDaily`. A 7-day cycle pays coins worth 1 / 2 / 3 / 4 / 5 / 7 / 12 eggs of your current zone, plus a free vault egg on days 3 and 7. A missed day restarts the streak. Days are UTC (`RetentionConfig.claimState`).
+- **Codes:** `RewardService.RedeemCode`. The list lives in `src/server/CodeList.luau`, which is server-only so unannounced codes can't be read. Input is trimmed and uppercased, letters and digits only, up to 32 characters. Each code can be redeemed once per profile, and codes can carry `expires`. Starter codes are **LAUNCH** (10 eggs' worth + a vault egg) and **CLONES** (5 eggs' worth). **BETA** has already expired and is kept as a template.
+- **Leaderboard:** `LeaderboardService`. A "🏆 Top Rebirths" board left of spawn shows the top 10 from the OrderedDataStore `CloneArmyRebirths_v1`. Scores are written on rebirth, every 5 min and on leave, only when changed (retried on failure). The board refreshes every 60 s and shows "offline" when DataStores are unavailable.
+- **UI:** `RewardController`. The 🎁 REWARDS button (right side, above SHOP) shows a "!" badge when the reward is ready, and the panel opens itself once per session when a reward is waiting. It holds the 7-day row, CLAIM, a code box, REDEEM (or Enter), and result messages.
+- `DATA_VERSION` 6 adds `dailyDay`, `dailyStreak` and `codes` (100 max).
+- **Verified (real clicks and typing):**
+  - The panel opened itself with the badge showing.
+  - CLAIM DAY 1 paid 💰100, then the button changed to "Come back tomorrow".
+  - Typing "launch" paid 💰1K plus a Backyard vault egg. Repeating it gave "Already redeemed", and "nope" gave "Invalid or expired code".
+  - The leaderboard showed its offline message (unpublished place).
+  - Specs: 57/57.
+
 ## 12. Sound Effects (2026-11-05)
 - `SoundConfig` (shared) holds every sound effect: id, volume, pitch jitter, a per-second cap, an optional max length, and the source.
 - `Lib/Sfx` (client) preloads them under `SoundService.CloneArmySfx` and clones one per play, so overlapping sounds work.

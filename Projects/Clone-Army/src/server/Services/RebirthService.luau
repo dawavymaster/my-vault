@@ -25,6 +25,7 @@ local DataService = require(services:WaitForChild("DataService"))
 local CloneService = require(services:WaitForChild("CloneService"))
 local LaneService = require(services:WaitForChild("LaneService"))
 local PetService = require(services:WaitForChild("PetService"))
+local LeaderboardService = require(services:WaitForChild("LeaderboardService"))
 
 local log = Logger.new("RebirthService")
 
@@ -109,6 +110,7 @@ function RebirthService.Rebirth(self: RebirthService, player: Player): (boolean,
 	CloneService:Refresh(player)
 	LaneService:Refresh(player)
 	PetService:Refresh(player)
+	LeaderboardService:Submit(player)
 	DataService:SaveSoon(player)
 	return true, `Rebirth {profile.rebirths}! Spawn x{Config.formatRate(Config.rebirthMultiplier(profile.rebirths))}`
 end

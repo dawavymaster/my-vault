@@ -112,6 +112,12 @@ Read this first to find exact paths ([[Workflow-Rules#13. Index-First Lookup]]).
 | `Projects/Clone-Army/src/client/Controllers/PetController.luau` | Pets panel, hatch reveal |
 | `Projects/Clone-Army/src/client/Controllers/PetFollowerController.luau` | PetView per player, culling |
 | `Projects/Clone-Army/src/client/Views/ArmyView.luau` | One player's army render (attributes) |
+| `Projects/Clone-Army/src/shared/RetentionConfig.luau` | Daily streak and code rules |
+| `Projects/Clone-Army/src/server/CodeList.luau` | Redeemable codes (server-only) |
+| `Projects/Clone-Army/src/server/Services/RewardService.luau` | Daily claim, code redeem |
+| `Projects/Clone-Army/src/server/Services/LeaderboardService.luau` | Top Rebirths board (OrderedDataStore) |
+| `Projects/Clone-Army/src/client/Controllers/RewardController.luau` | Rewards panel UI |
+| `Projects/Clone-Army/tests/RetentionConfig.spec.luau` | RetentionConfig unit spec |
 | `Projects/Clone-Army/src/shared/SoundConfig.luau` | Sound IDs, volumes, sources |
 | `Projects/Clone-Army/src/client/Lib/Sfx.luau` | Client sound player (pooled, rate-capped) |
 | `Projects/Clone-Army/src/shared/TutorialConfig.luau` | Tutorial steps, currentStep rule |

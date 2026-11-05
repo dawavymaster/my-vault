@@ -20,6 +20,7 @@ local RunService = game:GetService("RunService")
 local Config = require(ReplicatedStorage:WaitForChild("CloneConfig"))
 local LaneConfig = require(ReplicatedStorage:WaitForChild("LaneConfig"))
 local PetConfig = require(ReplicatedStorage:WaitForChild("PetConfig"))
+local RetentionConfig = require(ReplicatedStorage:WaitForChild("RetentionConfig"))
 local Logger = require(ReplicatedStorage:WaitForChild("Logger"))
 local Maid = require(ReplicatedStorage:WaitForChild("Maid"))
 
@@ -50,6 +51,10 @@ export type Profile = {
 	shieldUntil: number, -- os.time(); raids against this player are refused before it
 	-- Shop (DATA_VERSION 5): last ShopConfig.MAX_RECEIPTS processed receipt ids (idempotency).
 	receipts: { string },
+	-- Retention (DATA_VERSION 6). v5 saves load as never-claimed with no codes.
+	dailyDay: number, -- RetentionConfig.dayNumber of the last daily claim (0 = never)
+	dailyStreak: number, -- streak day of that claim, 0..RetentionConfig.CYCLE
+	codes: { string }, -- redeemed codes (uppercase), at most RetentionConfig.MAX_REDEEMED
 }
 
 export type VaultEgg = { zone: number, readyAt: number } -- readyAt = os.time() it hatches
@@ -180,12 +185,32 @@ local function sanitizeReceipts(raw: unknown): { string }
 	return out
 end
 
+local function sanitizeCodes(raw: unknown): { string }
+	local out: { string } = {}
+	if typeof(raw) ~= "table" then
+		return out
+	end
+	for _, code in raw :: { any } do
+		if #out >= RetentionConfig.MAX_REDEEMED then
+			break
+		end
+		local normalized = RetentionConfig.normalizeCode(code)
+		if normalized and not table.find(out, normalized) then
+			table.insert(out, normalized)
+		end
+	end
+	return out
+end
+
 function DataService.sanitize(raw: unknown): Profile
 	local data: { [string]: any } = if typeof(raw) == "table" then raw :: any else {}
 	local pets = sanitizePets(data.pets)
 	return {
 		vault = sanitizeVault(data.vault),
 		receipts = sanitizeReceipts(data.receipts),
+		dailyDay = math.floor(nonNegativeNumber(data.dailyDay, 0)),
+		dailyStreak = math.clamp(math.floor(nonNegativeNumber(data.dailyStreak, 0)), 0, RetentionConfig.CYCLE),
+		codes = sanitizeCodes(data.codes),
 		shieldUntil = math.floor(nonNegativeNumber(data.shieldUntil, 0)),
 		pets = pets,
 		equippedPets = sanitizeEquipped(data.equippedPets, pets),
@@ -301,6 +326,7 @@ function DataService._save(self: DataService, player: Player, release: boolean):
 	end
 	snapshot.vault = vault
 	snapshot.receipts = table.clone(profile.receipts)
+	snapshot.codes = table.clone(profile.codes)
 
 	self._pendingSaves += 1
 	local ok = withRetry("Save", function()
