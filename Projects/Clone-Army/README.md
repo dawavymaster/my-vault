@@ -134,7 +134,7 @@ Code: `Projects/Clone-Army/src`, Rojo file `Projects/Clone-Army/default.project.
 | 3 | Eggs + pets (spawn multiplier) | ✅ 2026-11-05 |
 | 4 | Rebirth | ✅ 2026-11-05 |
 | 5 | Raids (steal layer) | ✅ 2026-11-05 (solo + dummy; 2-player test pending) |
-| 6 | Monetization (gamepasses, paid eggs with odds) | next |
+| 6 | Monetization (gamepasses, products, odds) | ✅ 2026-11-05 (dev-grant tested; dashboard IDs pending) |
 
 **Bit 1 files:**
 - `CloneConfig` (shared, pure rules)
@@ -261,6 +261,50 @@ Code: `Projects/Clone-Army/src`, Rojo file `Projects/Clone-Army/default.project.
 - The Egg raid (real clicks) was won: a Backyard Egg went into the vault at 0:59, 51 clones were lost (25% of 205), the shield dropped and the cooldown showed.
 - Retrying got "Raid cooldown 0:49" from the server. After 62 s the egg hatched into a Pup, which auto-equipped.
 - **Still to test:** a real 2-player raid (Test → Clients and Servers, 2 players): the defender's message, their coins or vault changing, and the 3-minute shield.
+
+**Bit 6 files:**
+- `ShopConfig` (shared catalog and effect math)
+- `Entitlements` (ServerScriptService; in-memory pass ownership, avoids require cycles)
+- `ShopService` (`ProcessReceipt`, pass checks, Studio `DevGrant`)
+- `ShopController` (🛒 SHOP panel)
+- Lucky weights and the shop-only `Exclusive` rarity in `PetConfig`
+- `DataService.SaveNow` / `CanSave`
+- `tests/ShopConfig.spec.luau`
+- `DATA_VERSION` 5 adds `receipts` (last 50 ids). `ABS_MAX_SLOTS` (9) and `ABS_MAX_VAULT` (6) cap stored data, including pass extras.
+
+**Catalog:**
+
+| Gamepass (forever) | Effect | Display price |
+|---|---|---|
+| 2× Spawn | Spawn rate ×2 | R$199 |
+| Lucky Eggs | Rare, Epic and Legendary ×3; odds are 30 / 25 / 30 / 13.5 / 1.5 and shown on every egg sign | R$149 |
+| Auto-Tap | +3 taps' worth of clones per second | R$99 |
+| +1 Pet Slot | +1 equip slot | R$249 |
+| Big Vault | +3 vault slots | R$79 |
+
+| Product (repeatable) | Effect | Display price |
+|---|---|---|
+| Coin Pouch | Coins worth 3 eggs in your zone | R$25 |
+| Coin Chest | Coins worth 20 eggs in your zone | R$149 |
+| Exclusive Clone Cat | +600% spawn (zone-scaled). Never rolls from eggs | R$399 |
+
+**Rules:**
+- No item touches raids (the spec checks this).
+- Products are idempotent: each receipt id is stored, the grant is saved with `SaveNow` before `PurchaseGranted` is returned, and a failed save returns `NotProcessedYet`.
+- The Exclusive pet waits for free pet storage before granting.
+
+**Setup still needed:**
+- Create the 5 passes and 3 products on the Creator Dashboard (Monetization) and paste each ID into `ShopConfig.luau`.
+- While an ID is 0: live servers show "Coming soon", and Studio grants the item through `DevGrant`.
+
+**Bit 6 playtest (2026-11-05, Studio DevGrant, real clicks):**
+- Specs: 46/46. Lint: clean.
+- 2× Spawn: rate +1 → +2/s, and the button showed "Owned ✓".
+- Coin Pouch: 💰0 → 300.
+- +1 Pet Slot: slots 3 → 4. Big Vault: vault 0/6.
+- Exclusive Clone Cat: granted and auto-equipped, rate +7/s.
+- Auto-Tap: +30 clones in 3 s, which is exactly 3 × (7 + 3 × 1).
+- **Studio caveat:** `multi_edit` with `replace_all` silently skipped four replacements in the Studio copy of PetService. I fixed them with explicit edits. The repo file was correct throughout.
 
 ## Related
 - [[Projects/Dropper/README]] (reusable systems)

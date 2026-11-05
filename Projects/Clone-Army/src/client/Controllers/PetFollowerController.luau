@@ -89,7 +89,7 @@ function PetFollowerController._onInventory(self: PetFollowerController, payload
 	local rarities: { Pet.Rarity } = {}
 	for _, id in p.equipped do
 		local r = if typeof(id) == "string" then byId[id] else nil
-		if r and #rarities < Pet.MAX_SLOTS then
+		if r and #rarities < Pet.ABS_MAX_SLOTS then
 			table.insert(rarities, r)
 		end
 	end

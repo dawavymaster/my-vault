@@ -116,6 +116,11 @@ Read this first to find exact paths ([[Workflow-Rules#13. Index-First Lookup]]).
 | `Projects/Clone-Army/src/server/Services/RaidService.luau` | Raid board, resolve, notices |
 | `Projects/Clone-Army/src/client/Controllers/RaidController.luau` | Raid board UI, banners |
 | `Projects/Clone-Army/tests/RaidConfig.spec.luau` | RaidConfig unit spec |
+| `Projects/Clone-Army/src/shared/ShopConfig.luau` | Gamepass/product catalog, IDs |
+| `Projects/Clone-Army/src/server/Entitlements.luau` | Per-session pass ownership |
+| `Projects/Clone-Army/src/server/Services/ShopService.luau` | ProcessReceipt, passes, DevGrant |
+| `Projects/Clone-Army/src/client/Controllers/ShopController.luau` | Shop panel UI |
+| `Projects/Clone-Army/tests/ShopConfig.spec.luau` | ShopConfig unit spec |
 | `luau-strict.yml` | Selene std; bans wait/spawn/delay |
 | **src** | |
 | `src/shared/EconomyManager.luau` | Currency transaction rules |

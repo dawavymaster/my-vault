@@ -24,6 +24,8 @@ local Remotes = require(ReplicatedStorage:WaitForChild("CloneRemotes"))
 local Logger = require(ReplicatedStorage:WaitForChild("Logger"))
 local Maid = require(ReplicatedStorage:WaitForChild("Maid"))
 local DataService = require(ServerScriptService:WaitForChild("Services"):WaitForChild("DataService"))
+local Entitlements = require(ServerScriptService:WaitForChild("Entitlements"))
+local Shop = require(ReplicatedStorage:WaitForChild("ShopConfig"))
 
 local log = Logger.new("PetService")
 
@@ -122,6 +124,11 @@ local function buildStand(zone: number, parent: Instance): ProximityPrompt
 	odds.Size = UDim2.fromScale(1, 0.25)
 	odds.TextColor3 = Color3.fromRGB(230, 230, 230)
 	odds.Text = Pet.oddsText()
+	local lucky = odds:Clone()
+	lucky.Position = UDim2.fromScale(0, 0.72)
+	lucky.TextColor3 = Color3.fromRGB(150, 255, 150)
+	lucky.Text = `🍀 Lucky Eggs pass: {Pet.oddsText(true)}`
+	lucky.Parent = sign
 	odds.Parent = sign
 	sign.Parent = egg
 
@@ -195,7 +202,7 @@ function PetService.Start(self: PetService)
 	if getPets then
 		getPets.OnServerInvoke = function(player: Player): Remotes.PetInventory?
 			local profile = DataService:GetProfile(player)
-			return if profile then self:_inventory(profile, nil, nil) else nil
+			return if profile then self:_inventory(player, profile, nil, nil) else nil
 		end
 		self._maid:Give(function()
 			(getPets :: any).OnServerInvoke = nil
@@ -269,11 +276,11 @@ end
 
 -- Adds one rolled pet; auto-equips it if a slot is free. Caller has already checked space / paid.
 function PetService._hatch(self: PetService, player: Player, profile: DataService.Profile, zone: number)
-	local rarity = Pet.roll(self._rng)
+	local rarity = Pet.roll(self._rng, Entitlements.has(player, "Lucky"))
 	local id = HttpService:GenerateGUID(false)
 	local record: Pet.PetRecord = { zone = zone, rarity = rarity }
 	profile.pets[id] = record
-	if #profile.equippedPets < Pet.equipSlots(profile.rebirths) then
+	if #profile.equippedPets < self:_slots(player, profile) then
 		table.insert(profile.equippedPets, id)
 	end
 	log:Info("hatch", "Pet hatched", nil, { userId = player.UserId, zone = zone, rarity = rarity })
@@ -302,7 +309,7 @@ function PetService._onEquip(self: PetService, player: Player, petId: unknown, w
 		if index then
 			return true, "Already equipped"
 		end
-		if #profile.equippedPets >= Pet.equipSlots(profile.rebirths) then
+		if #profile.equippedPets >= self:_slots(player, profile) then
 			return false, "All slots full"
 		end
 		table.insert(profile.equippedPets, petId)
@@ -324,7 +331,7 @@ function PetService._onEquipBest(self: PetService, player: Player): (boolean, st
 	if not profile then
 		return false, "Not loaded"
 	end
-	profile.equippedPets = Pet.bestIds(profile.pets, Pet.equipSlots(profile.rebirths))
+	profile.equippedPets = Pet.bestIds(profile.pets, self:_slots(player, profile))
 	self:_push(player, nil, nil)
 	return true, "OK"
 end
@@ -343,7 +350,7 @@ local function entry(id: string, rec: Pet.PetRecord): Remotes.PetEntry
 	}
 end
 
-function PetService._inventory(_self: PetService, profile: DataService.Profile, hatchedId: string?, message: string?): Remotes.PetInventory
+function PetService._inventory(self: PetService, player: Player, profile: DataService.Profile, hatchedId: string?, message: string?): Remotes.PetInventory
 	local list: { Remotes.PetEntry } = {}
 	for id, rec in profile.pets do
 		table.insert(list, entry(id, rec))
@@ -357,10 +364,10 @@ function PetService._inventory(_self: PetService, profile: DataService.Profile, 
 	return {
 		pets = list,
 		equipped = table.clone(profile.equippedPets),
-		slots = Pet.equipSlots(profile.rebirths),
+		slots = self:_slots(player, profile),
 		maxOwned = Pet.MAX_OWNED,
 		vault = vault,
-		vaultSlots = Pet.VAULT_SLOTS,
+		vaultSlots = self:_vaultSlots(player),
 		hatched = if hatchedId and hatchedRec then entry(hatchedId, hatchedRec) else nil,
 		message = message,
 	}
@@ -370,7 +377,7 @@ function PetService._push(self: PetService, player: Player, hatchedId: string?, 
 	local profile = DataService:GetProfile(player)
 	local remote = self._changed
 	if profile and remote then
-		remote:FireClient(player, self:_inventory(profile, hatchedId, message))
+		remote:FireClient(player, self:_inventory(player, profile, hatchedId, message))
 	end
 end
 
@@ -385,6 +392,41 @@ function PetService.GetBonus(_self: PetService, player: Player): number
 		return 0
 	end
 	return Pet.totalBonus(profile.pets, profile.equippedPets)
+end
+
+-- Equip slots: rebirth slots + the +1 Pet Slot gamepass.
+function PetService._slots(_self: PetService, player: Player, profile: DataService.Profile): number
+	local extra = if Entitlements.has(player, "PetSlot") then Shop.EXTRA_PET_SLOTS else 0
+	return Pet.equipSlots(profile.rebirths) + extra
+end
+
+-- Vault slots: base + the Big Vault gamepass.
+function PetService._vaultSlots(_self: PetService, player: Player): number
+	return Pet.VAULT_SLOTS + (if Entitlements.has(player, "BigVault") then Shop.EXTRA_VAULT_SLOTS else 0)
+end
+
+-- SHOP: adds one pet of a fixed rarity (the Exclusive product). Returns false if storage is full,
+-- so ShopService can decline the receipt instead of charging for nothing.
+function PetService.GrantPet(self: PetService, player: Player, zone: number, rarity: Pet.Rarity): boolean
+	local profile = DataService:GetProfile(player)
+	if not profile or not Pet.isRarity(rarity) or self:_count(profile) >= Pet.MAX_OWNED then
+		return false
+	end
+	local id = HttpService:GenerateGUID(false)
+	local record: Pet.PetRecord = { zone = math.clamp(zone, 1, Lane.ZONE_COUNT), rarity = rarity }
+	profile.pets[id] = record
+	if #profile.equippedPets < self:_slots(player, profile) then
+		table.insert(profile.equippedPets, id)
+	end
+	log:Info("grant", "Pet granted", nil, { userId = player.UserId, zone = record.zone, rarity = rarity })
+	self:_push(player, id, nil)
+	return true
+end
+
+-- Has room for one more pet (ShopService checks before charging).
+function PetService.HasRoom(self: PetService, player: Player): boolean
+	local profile = DataService:GetProfile(player)
+	return profile ~= nil and self:_count(profile) < Pet.MAX_OWNED
 end
 
 -- Re-sends the inventory (slot count can change after a rebirth).
@@ -405,7 +447,7 @@ function PetService.GrantFreeEgg(self: PetService, player: Player, zone: number)
 	if not profile or zone < 1 or zone > Lane.ZONE_COUNT then
 		return
 	end
-	if #profile.vault < Pet.VAULT_SLOTS then
+	if #profile.vault < self:_vaultSlots(player) then
 		table.insert(profile.vault, { zone = zone, readyAt = os.time() + Pet.hatchSeconds(zone) })
 		self:_push(player, nil, `🥚 {Lane.ZONES[zone].name} Egg added to your vault`)
 		DataService:SaveSoon(player)

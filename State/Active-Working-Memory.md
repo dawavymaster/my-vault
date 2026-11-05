@@ -28,9 +28,9 @@ A short snapshot of **what the agent is doing right now**: current task, files i
 | **Active task** | +1 Clone Every Second GDD (draft, no backlog id) |
 | **Backlog item** | Last closed: `T-045` |
 | **Files in play** | `Projects/Clone-Army/**` ([[Projects/Clone-Army/README#8. Build Log]]) |
-| **Last command** | Clone-Army bit 5 (raids: RaidConfig/Service/Controller, vault incubation, shields) |
-| **Last result** | pass: lint clean, specs 40/40, dummy egg raid won via clicks, cooldown refusal, vault hatch at 60 s |
-| **Next step** | User: 2-player raid test (Clients and Servers); then bit 6 monetization |
+| **Last command** | Clone-Army bit 6 (shop: ShopConfig/Service/Controller, Entitlements, luck, Exclusive, receipts) |
+| **Last result** | pass: lint clean, specs 46/46, all passes + products verified via Studio DevGrant clicks |
+| **Next step** | User: create dashboard passes/products, paste IDs in ShopConfig; 2-player raid test; publish + save test |
 
 ### Decisions This Task
 - Clone-Army: Driftwrights monetization guardrails don't apply; paid stat boosts are allowed (never paid raid outcomes; paid eggs show odds)

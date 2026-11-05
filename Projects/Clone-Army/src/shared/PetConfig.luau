@@ -19,6 +19,9 @@ PetConfig.EGG_COST_GROWTH = 8 -- per zone (matches wall HP growth)
 PetConfig.BONUS_ZONE_GROWTH = 3 -- pet bonus x per zone
 PetConfig.VAULT_SLOTS = 3 -- unhatched eggs incubating (stealable in raids)
 PetConfig.HATCH_SECONDS_PER_ZONE = 60
+-- Hard caps for stored data, including gamepass extras (ShopConfig PetSlot +1, BigVault +3).
+PetConfig.ABS_MAX_SLOTS = 9
+PetConfig.ABS_MAX_VAULT = 6
 
 -- Incubation time of a vault egg from zone `zone` (60 s in zone 1 ... 8 min in zone 8).
 function PetConfig.hatchSeconds(zone: number): number
@@ -44,9 +47,38 @@ local RARITIES: { [string]: RarityInfo } = {
 	Rare = { weight = 10, bonus = 0.4, color = Color3.fromRGB(80, 160, 255), animal = "Fox" },
 	Epic = { weight = 4.5, bonus = 1.2, color = Color3.fromRGB(190, 90, 255), animal = "Owl" },
 	Legendary = { weight = 0.5, bonus = 4, color = Color3.fromRGB(255, 200, 40), animal = "Dragon" },
+	-- Shop-only (ShopConfig ExclusivePet): weight 0 and not in ORDER, so eggs can never roll it.
+	Exclusive = { weight = 0, bonus = 6, color = Color3.fromRGB(255, 90, 170), animal = "Clone Cat" },
 }
 
 PetConfig.TOTAL_WEIGHT = 100
+
+-- Lucky Eggs gamepass: Rare, Epic and Legendary weights x LUCK_MULT; Common absorbs the
+-- difference so the total stays 100. Both tables are shown on every egg sign (odds disclosure).
+PetConfig.LUCK_MULT = 3
+local LUCKY_BOOSTED: { [string]: boolean } = { Rare = true, Epic = true, Legendary = true }
+
+local function weightOf(rarity: string, lucky: boolean): number
+	local base = RARITIES[rarity].weight
+	if not lucky then
+		return base
+	end
+	if LUCKY_BOOSTED[rarity] then
+		return base * PetConfig.LUCK_MULT
+	end
+	if rarity == "Common" then
+		local extra = 0
+		for r in LUCKY_BOOSTED do
+			extra += RARITIES[r].weight * (PetConfig.LUCK_MULT - 1)
+		end
+		return base - extra
+	end
+	return base
+end
+
+function PetConfig.weight(rarity: string, lucky: boolean?): number
+	return if RARITIES[rarity] then weightOf(rarity, lucky == true) else 0
+end
 
 function PetConfig.order(): { Rarity }
 	return table.clone(ORDER)
@@ -61,11 +93,11 @@ function PetConfig.get(rarity: string): RarityInfo
 end
 
 -- u in [0, 1] -> rarity, walking the weights in ORDER (boundaries tested in the spec).
-function PetConfig.rollFromUnit(u: number): Rarity
+function PetConfig.rollFromUnit(u: number, lucky: boolean?): Rarity
 	local x = math.clamp(u, 0, 1) * PetConfig.TOTAL_WEIGHT
 	local acc = 0
 	for _, r in ORDER do
-		acc += RARITIES[r].weight
+		acc += weightOf(r, lucky == true)
 		if x < acc then
 			return r
 		end
@@ -73,8 +105,8 @@ function PetConfig.rollFromUnit(u: number): Rarity
 	return ORDER[#ORDER]
 end
 
-function PetConfig.roll(rng: Random): Rarity
-	return PetConfig.rollFromUnit(rng:NextNumber())
+function PetConfig.roll(rng: Random, lucky: boolean?): Rarity
+	return PetConfig.rollFromUnit(rng:NextNumber(), lucky)
 end
 
 function PetConfig.eggCost(zone: number): number
@@ -132,10 +164,10 @@ function PetConfig.totalBonus(pets: { [string]: PetRecord }, equipped: { string 
 end
 
 -- "Common 60% · Uncommon 25% · ..." for egg signs (odds disclosure).
-function PetConfig.oddsText(): string
+function PetConfig.oddsText(lucky: boolean?): string
 	local parts = {}
 	for _, r in ORDER do
-		table.insert(parts, `{r} {RARITIES[r].weight}%`)
+		table.insert(parts, `{r} {weightOf(r, lucky == true)}%`)
 	end
 	return table.concat(parts, " · ")
 end

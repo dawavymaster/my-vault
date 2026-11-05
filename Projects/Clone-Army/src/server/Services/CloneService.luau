@@ -21,6 +21,8 @@ local Logger = require(ReplicatedStorage:WaitForChild("Logger"))
 local Maid = require(ReplicatedStorage:WaitForChild("Maid"))
 local DataService = require(ServerScriptService:WaitForChild("Services"):WaitForChild("DataService"))
 local PetService = require(ServerScriptService:WaitForChild("Services"):WaitForChild("PetService"))
+local Entitlements = require(ServerScriptService:WaitForChild("Entitlements"))
+local Shop = require(ReplicatedStorage:WaitForChild("ShopConfig"))
 
 local log = Logger.new("CloneService")
 
@@ -123,7 +125,12 @@ function CloneService._onProfileLoaded(self: CloneService, player: Player, profi
 			if not p then
 				break
 			end
-			p.clones = Config.clampClones(p.clones + self:GetRate(player) * TICK)
+			local rate = self:GetRate(player)
+			local gain = rate * TICK
+			if Entitlements.has(player, "AutoTap") then
+				gain += Config.tapValue(rate) * Shop.AUTO_TAPS_PER_SEC * TICK -- Auto-Tap gamepass
+			end
+			p.clones = Config.clampClones(p.clones + gain)
 			p.lastSeen = os.time()
 			self:_push(player)
 		end
@@ -206,13 +213,14 @@ function CloneService.Refresh(self: CloneService, player: Player)
 	self:_push(player)
 end
 
--- Clones per second: base x (1 + equipped pet bonus) x rebirth multiplier.
+-- Clones per second: base x (1 + equipped pet bonus) x rebirth multiplier x 2x Spawn pass.
 function CloneService.GetRate(_self: CloneService, player: Player): number
 	local profile = DataService:GetProfile(player)
 	if not profile then
 		return 0
 	end
-	return Config.spawnRate(PetService:GetBonus(player), profile.rebirths)
+	local mult = if Entitlements.has(player, "Spawn2x") then Shop.SPAWN_PASS_MULT else 1 -- 2x Spawn gamepass
+	return Config.spawnRate(PetService:GetBonus(player), profile.rebirths) * mult
 end
 
 return CloneService.new()

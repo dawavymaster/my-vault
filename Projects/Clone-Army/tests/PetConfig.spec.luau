@@ -54,6 +54,32 @@ describe("PetConfig", function()
 		end)
 	end)
 
+	describe("lucky eggs and exclusive", function()
+		it("triples Rare+ and keeps the total at 100", function()
+			local sum = 0
+			for _, r in Pet.order() do
+				sum += Pet.weight(r, true)
+			end
+			expect(sum).toBeCloseTo(100, 5)
+			expect(Pet.weight("Rare", true)).toBe(30)
+			expect(Pet.weight("Common", true)).toBe(30)
+			expect(Pet.weight("Uncommon", true)).toBe(25)
+			expect(Pet.weight("Legendary", false)).toBe(0.5)
+			expect(Pet.rollFromUnit(0.31, true)).toBe("Uncommon")
+			expect(Pet.rollFromUnit(0.29, true)).toBe("Common")
+			expect(Pet.oddsText(true)).toBe("Common 30% · Uncommon 25% · Rare 30% · Epic 13.5% · Legendary 1.5%")
+		end)
+		it("never rolls the shop-only Exclusive", function()
+			expect(Pet.isRarity("Exclusive")).toBe(true)
+			expect(Pet.weight("Exclusive", true)).toBe(0)
+			local rng = Random.new(5)
+			for _ = 1, 20_000 do
+				expect(Pet.roll(rng, true) ~= "Exclusive").toBe(true)
+			end
+			expect(Pet.petBonus(1, "Exclusive")).toBe(6)
+		end)
+	end)
+
 	describe("vault", function()
 		it("incubates 60 s per zone", function()
 			expect(Pet.hatchSeconds(1)).toBe(60)

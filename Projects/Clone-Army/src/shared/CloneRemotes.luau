@@ -19,6 +19,9 @@
 	Raid        RemoteFunction Client -> Server  (targetUserId: number, percent: number, loot: "coins"|"egg")
 	                                             -> (ok: boolean, message: string, result: RaidResult?)
 	RaidNotice  RemoteEvent    Server -> Client  (RaidNotice)   to the defender after a raid on them
+	DevGrant    RemoteFunction Client -> Server  (key: string) -> (ok, message)   STUDIO ONLY (never created live)
+	(Purchases use MarketplaceService prompts; grants come only from ProcessReceipt /
+	 PromptGamePassPurchaseFinished. Owned passes are mirrored as "Pass_<key>" player attributes.)
 	Player attributes (server-set display copies, always current; read once in Start):
 	  Clones, Rate, TapValue, Rebirths (CloneService) · Coins, Zone, WallsBroken (LaneService)
 ]]
@@ -81,7 +84,7 @@ export type RaidResult = {
 export type RaidNotice = { attacker: string, won: boolean, coins: number, eggZone: number? }
 
 export type EventName = "Tap" | "CloneState" | "LaneState" | "PetsChanged" | "RaidNotice"
-export type FunctionName = "EquipPet" | "EquipBest" | "Rebirth" | "GetPets" | "GetRaidTargets" | "Raid"
+export type FunctionName = "EquipPet" | "EquipBest" | "Rebirth" | "GetPets" | "GetRaidTargets" | "Raid" | "DevGrant"
 
 local Remotes = {}
 

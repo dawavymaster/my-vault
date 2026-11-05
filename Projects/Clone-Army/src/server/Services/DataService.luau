@@ -44,10 +44,12 @@ export type Profile = {
 	wallsBroken: number, -- walls broken in the current zone, 0..WALLS_PER_ZONE - 1
 	-- Pets (DATA_VERSION 3). v2 saves load with none. Never reset by rebirth.
 	pets: { [string]: PetConfig.PetRecord }, -- guid -> record, at most PetConfig.MAX_OWNED
-	equippedPets: { string }, -- guids, unique, each in `pets`, at most PetConfig.MAX_SLOTS
+	equippedPets: { string }, -- guids, unique, each in `pets`, at most PetConfig.ABS_MAX_SLOTS
 	-- Raids (DATA_VERSION 4). v3 saves load with an empty vault and no shield.
-	vault: { VaultEgg }, -- incubating eggs, at most PetConfig.VAULT_SLOTS; stealable
+	vault: { VaultEgg }, -- incubating eggs, at most PetConfig.ABS_MAX_VAULT; stealable
 	shieldUntil: number, -- os.time(); raids against this player are refused before it
+	-- Shop (DATA_VERSION 5): last ShopConfig.MAX_RECEIPTS processed receipt ids (idempotency).
+	receipts: { string },
 }
 
 export type VaultEgg = { zone: number, readyAt: number } -- readyAt = os.time() it hatches
@@ -127,7 +129,7 @@ local function sanitizeEquipped(raw: unknown, pets: { [string]: PetConfig.PetRec
 		return equipped
 	end
 	for _, id in raw :: { any } do
-		if #equipped >= PetConfig.MAX_SLOTS then
+		if #equipped >= PetConfig.ABS_MAX_SLOTS then
 			break
 		end
 		if typeof(id) == "string" and pets[id] and not table.find(equipped, id) then
@@ -143,7 +145,7 @@ local function sanitizeVault(raw: unknown): { VaultEgg }
 		return vault
 	end
 	for _, egg in raw :: { any } do
-		if #vault >= PetConfig.VAULT_SLOTS then
+		if #vault >= PetConfig.ABS_MAX_VAULT then
 			break
 		end
 		if
@@ -159,11 +161,31 @@ local function sanitizeVault(raw: unknown): { VaultEgg }
 	return vault
 end
 
+local MAX_RECEIPTS = 50 -- = ShopConfig.MAX_RECEIPTS (kept local: DataService has no shop dependency)
+local MAX_RECEIPT_LENGTH = 64
+
+local function sanitizeReceipts(raw: unknown): { string }
+	local out: { string } = {}
+	if typeof(raw) ~= "table" then
+		return out
+	end
+	for _, id in raw :: { any } do
+		if #out >= MAX_RECEIPTS then
+			break
+		end
+		if typeof(id) == "string" and #id <= MAX_RECEIPT_LENGTH then
+			table.insert(out, id)
+		end
+	end
+	return out
+end
+
 function DataService.sanitize(raw: unknown): Profile
 	local data: { [string]: any } = if typeof(raw) == "table" then raw :: any else {}
 	local pets = sanitizePets(data.pets)
 	return {
 		vault = sanitizeVault(data.vault),
+		receipts = sanitizeReceipts(data.receipts),
 		shieldUntil = math.floor(nonNegativeNumber(data.shieldUntil, 0)),
 		pets = pets,
 		equippedPets = sanitizeEquipped(data.equippedPets, pets),
@@ -278,6 +300,7 @@ function DataService._save(self: DataService, player: Player, release: boolean):
 		vault[i] = table.clone(egg)
 	end
 	snapshot.vault = vault
+	snapshot.receipts = table.clone(profile.receipts)
 
 	self._pendingSaves += 1
 	local ok = withRetry("Save", function()
@@ -367,6 +390,17 @@ end
 -- Live profile (mutate in place). nil until loaded.
 function DataService.GetProfile(self: DataService, player: Player): Profile?
 	return self._profiles[player]
+end
+
+-- Saves now and yields until the write finishes (ProcessReceipt must persist a grant before
+-- returning PurchaseGranted). True if written. The Studio fallback profile never saves -> false.
+function DataService.SaveNow(self: DataService, player: Player): boolean
+	return self:_save(player, false)
+end
+
+-- Whether this profile is persisted (false for the Studio fallback profile).
+function DataService.CanSave(self: DataService, player: Player): boolean
+	return self._canSave[player] == true
 end
 
 -- Saves soon in the background (keeps the session lock), for rare, valuable changes such as a
