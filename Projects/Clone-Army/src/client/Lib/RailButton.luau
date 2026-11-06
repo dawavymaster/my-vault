@@ -30,14 +30,18 @@ function RailButton.decorate(button: TextButton, image: string, caption: string)
 	label.BackgroundTransparency = 1
 	label.AnchorPoint = Vector2.new(0.5, 1)
 	label.Position = UDim2.fromScale(0.5, 1)
-	label.Size = UDim2.fromScale(0.96, 0.34)
+	label.Size = UDim2.fromScale(1.12, 0.36) -- overhangs the 72 px button so 7-letter captions stay legible
 	label.ZIndex = icon.ZIndex + 1
 	label.Font = HudLayout.FONT
 	label.TextScaled = true
 	label.TextColor3 = HudLayout.COLORS.text
-	label.TextStrokeColor3 = HudLayout.COLORS.textStroke
-	label.TextStrokeTransparency = 0
+	label.TextStrokeTransparency = 1
 	label.Text = caption
+	local stroke = Instance.new("UIStroke")
+	stroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Contextual
+	stroke.Color = HudLayout.COLORS.textStroke
+	stroke.Thickness = 2
+	stroke.Parent = label
 	label.Parent = button
 	return label
 end

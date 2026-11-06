@@ -298,6 +298,16 @@ local function makeLabel(name: string, parent: Instance, textSize: number): Text
 	return l
 end
 
+-- Thick text outline (replaces the 1 px TextStroke).
+local function outline(l: TextLabel, px: number)
+	l.TextStrokeTransparency = 1
+	local s = Instance.new("UIStroke")
+	s.ApplyStrokeMode = Enum.ApplyStrokeMode.Contextual
+	s.Color = HudLayout.COLORS.textStroke
+	s.Thickness = px
+	s.Parent = l
+end
+
 function CloneHudController._buildUi(self: CloneHudController)
 	self._uiMaid:Clean()
 	local playerGui = self._player:FindFirstChildOfClass("PlayerGui")
@@ -403,21 +413,20 @@ function CloneHudController._buildUi(self: CloneHudController)
 	button.Position = cb.pos
 	button.Size = UDim2.fromOffset(cb.sizePx, cb.sizePx)
 	button.BackgroundColor3 = C.button
-	button.Font = HudLayout.FONT
-	button.TextColor3 = C.text
-	button.TextStrokeColor3 = C.textStroke
-	button.TextStrokeTransparency = 0
-	button.TextScaled = true
-	button.Text = "CLONE!"
+	button.Text = ""
 	button.AutoButtonColor = true
 	addCorner(button, UDim.new(0.5, 0))
 	addStroke(button, C.buttonStroke, cb.strokePx)
 	local pressScale = Instance.new("UIScale") -- driven by the press spring in _step
 	pressScale.Parent = button
-	local pad = Instance.new("UIPadding")
-	pad.PaddingLeft = UDim.new(0.15, 0)
-	pad.PaddingRight = UDim.new(0.15, 0)
-	pad.Parent = button
+	-- Caption as a child label: the circle's widest row fits ~90% of its width, and a
+	-- Contextual UIStroke gives the chunky outline TextStroke (1 px) can't.
+	local caption = makeLabel("Caption", button, 40)
+	caption.AnchorPoint = Vector2.new(0.5, 0.5)
+	caption.Position = UDim2.fromScale(0.5, 0.5)
+	caption.Size = UDim2.fromScale(0.9, 0.4)
+	caption.Text = "CLONE!"
+	outline(caption, 3)
 	button.Parent = gui
 	self._uiMaid:Give(button.Activated:Connect(function()
 		self:Tap()
@@ -429,10 +438,11 @@ function CloneHudController._buildUi(self: CloneHudController)
 	popLayer.Parent = gui
 	local tapPops = {}
 	for i = 1, TAP_POP_COUNT do
-		local p = makeLabel(`TapPop{i}`, popLayer, 40)
+		local p = makeLabel(`TapPop{i}`, popLayer, 56)
 		p.AnchorPoint = Vector2.new(0.5, 1)
-		p.Size = UDim2.fromOffset(160, 44)
+		p.Size = UDim2.fromOffset(180, 60)
 		p.TextColor3 = C.pop
+		outline(p, 3)
 		p.Visible = false
 		table.insert(tapPops, p)
 	end
