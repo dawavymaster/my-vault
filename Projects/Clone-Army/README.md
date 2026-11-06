@@ -314,7 +314,8 @@ Built from the vault's [[Map - Simulator Zone Worlds - Zone Chains, Gate Placeme
 - **8 themed zones**, each a ground slab (material per zone) plus 24 props: Backyard (trees, fences, doghouses) · Suburb (houses, mailboxes) · City (skyscrapers, lamps, `+1 CLONE!` billboards) · Factory (smoking stacks, crates, pipes) · Desert (cacti, mesas, dunes) · Ice (spikes, snowmen, pines) · Volcano (glowing rocks, lava pools, spires) · Space (asteroids, neon crystals, ringed planets).
 - **Rules:** props stay ≥40 studs from the lane centre line, all anchored, non-colliding scenery. One `Model` per zone so streaming can drop far zones.
 - **Files:** `MapConfig` (shared, pure, specced: `MapConfig.spec`), `MapService` (server, builds `Workspace.Map`). Baseplate lowered to y=-1 so zone ground shows.
-- **Not done:** per-zone Lighting/sky tint; client-side visual check in Studio (builds clean, selene 0/0, specs not run here).
+- **Lighting:** `ZoneAtmosphereController` (client) eases ambient, fog and time of day to the zone the character is in (`MapConfig.MOODS`, `zoneAtZ`).
+- **Not done:** client-side visual check in Studio (builds clean, selene 0/0, specs not run here).
 
 ## 16. Analytics (2026-11-05)
 - `TelemetryService` wraps Roblox AnalyticsService (Creator Dashboard → Analytics). Every call is pcall-wrapped and spawned, so it never blocks or breaks gameplay.

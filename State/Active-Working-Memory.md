@@ -28,9 +28,9 @@ A short snapshot of **what the agent is doing right now**: current task, files i
 | **Active task** | +1 Clone Every Second GDD (draft, no backlog id) |
 | **Backlog item** | Last closed: `T-045` |
 | **Files in play** | `Projects/Clone-Army/**` ([[Projects/Clone-Army/README#8. Build Log]]) |
-| **Last command** | Added world map: `MapConfig` + `MapService` + spec, README §17 |
+| **Last command** | Added per-zone lighting: `ZoneAtmosphereController`, `MapConfig.MOODS`, spec |
 | **Last result** | pass: selene 0/0, rojo build ok; specs and Studio visual check not run |
-| **Next step** | User: open build in Studio, eyeball map; then per-zone Lighting tint; earlier: publish, Dashboard IDs, 2-player test |
+| **Next step** | User: open build in Studio, eyeball map + lighting; earlier: publish, Dashboard IDs, 2-player test |
 
 ### Decisions This Task
 - Clone-Army: Driftwrights monetization guardrails don't apply; paid stat boosts are allowed (never paid raid outcomes; paid eggs show odds)

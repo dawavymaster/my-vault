@@ -92,4 +92,30 @@ function MapConfig.propsFor(zone: number): { Prop }
 	return props
 end
 
+
+export type Mood = { ambient: Color3, fog: Color3, fogEnd: number, clock: number }
+
+-- Lighting mood per zone (index = zone). Hub uses zone 1.
+MapConfig.MOODS = table.freeze({
+	table.freeze({ ambient = Color3.fromRGB(150, 170, 140), fog = Color3.fromRGB(200, 230, 255), fogEnd = 1400, clock = 14 }),
+	table.freeze({ ambient = Color3.fromRGB(170, 150, 130), fog = Color3.fromRGB(255, 225, 190), fogEnd = 1300, clock = 16.5 }),
+	table.freeze({ ambient = Color3.fromRGB(120, 130, 155), fog = Color3.fromRGB(170, 180, 200), fogEnd = 1000, clock = 12 }),
+	table.freeze({ ambient = Color3.fromRGB(150, 110, 80), fog = Color3.fromRGB(190, 140, 100), fogEnd = 800, clock = 17.5 }),
+	table.freeze({ ambient = Color3.fromRGB(190, 160, 110), fog = Color3.fromRGB(250, 225, 170), fogEnd = 1500, clock = 13 }),
+	table.freeze({ ambient = Color3.fromRGB(130, 160, 200), fog = Color3.fromRGB(215, 235, 255), fogEnd = 900, clock = 10 }),
+	table.freeze({ ambient = Color3.fromRGB(160, 70, 50), fog = Color3.fromRGB(120, 40, 30), fogEnd = 700, clock = 19 }),
+	table.freeze({ ambient = Color3.fromRGB(90, 70, 150), fog = Color3.fromRGB(30, 20, 70), fogEnd = 1200, clock = 0 }),
+} :: { Mood })
+
+assert(#MapConfig.MOODS == Lane.ZONE_COUNT, "MapConfig.MOODS must have one mood per LaneConfig zone")
+
+-- Zone whose stretch of the world contains this Z (hub and anything in front of the lane = 1, past the end = last).
+function MapConfig.zoneAtZ(z: number): number
+	if z ~= z then
+		return 1
+	end
+	local zone = math.floor((Lane.ORIGIN.Z - z) / MapConfig.zoneLength()) + 1
+	return math.clamp(zone, 1, Lane.ZONE_COUNT)
+end
+
 return MapConfig
