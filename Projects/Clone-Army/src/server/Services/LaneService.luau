@@ -19,6 +19,7 @@ local ServerScriptService = game:GetService("ServerScriptService")
 
 local Lane = require(ReplicatedStorage:WaitForChild("LaneConfig"))
 local Config = require(ReplicatedStorage:WaitForChild("CloneConfig"))
+local Map = require(ReplicatedStorage:WaitForChild("MapConfig"))
 local Remotes = require(ReplicatedStorage:WaitForChild("CloneRemotes"))
 local Logger = require(ReplicatedStorage:WaitForChild("Logger"))
 local Maid = require(ReplicatedStorage:WaitForChild("Maid"))
@@ -109,8 +110,10 @@ local function buildLane(): Folder
 		local startZ = o.Z - (zone - 1) * perZone
 		local length = perZone
 		local floorCf = CFrame.new(o.X, o.Y - FLOOR_THICKNESS / 2 + 0.05, startZ - length / 2)
-		local floor = makePart("Floor", Vector3.new(Lane.WIDTH, FLOOR_THICKNESS, length), floorCf, info.color:Lerp(Color3.new(1, 1, 1), 0.35), zoneFolder)
-		floor.Material = Enum.Material.Concrete
+		-- Studded path colour from the zone's map theme (reference: +1 Anime Eyes purple stage path).
+		local floor = makePart("Floor", Vector3.new(Lane.WIDTH, FLOOR_THICKNESS, length), floorCf, Map.THEMES[zone].path, zoneFolder)
+		floor.Material = Enum.Material.Plastic
+		floor.TopSurface = Enum.SurfaceType.Studs
 
 		-- Side barriers so walls can't be walked around.
 		for side = -1, 1, 2 do
@@ -122,8 +125,8 @@ local function buildLane(): Folder
 				info.color,
 				zoneFolder
 			)
-			rail.Material = Enum.Material.Glass
-			rail.Transparency = 0.6
+			-- Invisible: MapService draws a low trim + lanterns instead; the rail still stops walking round walls.
+			rail.Transparency = 1
 		end
 
 		for wall = 1, Lane.WALLS_PER_ZONE do

@@ -17,6 +17,7 @@ local TweenService = game:GetService("TweenService")
 
 local Lane = require(ReplicatedStorage:WaitForChild("LaneConfig"))
 local Config = require(ReplicatedStorage:WaitForChild("CloneConfig"))
+local Map = require(ReplicatedStorage:WaitForChild("MapConfig"))
 local Remotes = require(ReplicatedStorage:WaitForChild("CloneRemotes"))
 local Maid = require(ReplicatedStorage:WaitForChild("Maid"))
 local Sfx = require(script.Parent.Parent:WaitForChild("Lib"):WaitForChild("Sfx"))
@@ -188,6 +189,8 @@ function LaneController._shatter(self: LaneController, zone: number, wall: numbe
 		chunk.Material = part.Material
 		chunk.CanQuery = false
 		chunk.CanTouch = false
+		-- Lands on the lane floor but never blocks characters (MapService registers the groups).
+		chunk.CollisionGroup = Map.DEBRIS_GROUP
 		chunk.CFrame = CFrame.new(origin + Vector3.new(math.random(-15, 15), math.random(-6, 8), 0))
 		chunk.AssemblyLinearVelocity = Vector3.new(math.random(-30, 30), math.random(20, 50), math.random(-40, -10))
 		chunk.AssemblyAngularVelocity = Vector3.new(math.random(-8, 8), math.random(-8, 8), math.random(-8, 8))
