@@ -307,15 +307,16 @@ Code: `Projects/Clone-Army/src`. Rojo: `default.project.json` (prod build, no te
 - **Studio caveat:** `multi_edit` with `replace_all` silently skipped four replacements in the Studio copy of PetService. I fixed them with explicit edits. The repo file was correct throughout.
 
 
-## 17. World Map (2026-11-06)
-Built from the vault's [[Map - Simulator Zone Worlds - Zone Chains, Gate Placement and World Hubs]] (linear chain, unique gate art, cheap repeating props) and the +1 genre loop. The lane stays the spine; the map dresses it.
-- **Hub:** grass field in front of the lane, round marble plaza with a neon clone-pad ring under the spawn, cobble path into the lane, fountain landmark, trees and lamps.
-- **Arches:** `+1 CLONE ARMY` arch at the lane entrance; one `ZONE n: NAME` arch at every zone entrance (each boss gate crossing is a visible milestone).
-- **8 themed zones**, each a ground slab (material per zone) plus 24 props: Backyard (trees, fences, doghouses) · Suburb (houses, mailboxes) · City (skyscrapers, lamps, `+1 CLONE!` billboards) · Factory (smoking stacks, crates, pipes) · Desert (cacti, mesas, dunes) · Ice (spikes, snowmen, pines) · Volcano (glowing rocks, lava pools, spires) · Space (asteroids, neon crystals, ringed planets).
-- **Rules:** props stay ≥40 studs from the lane centre line, all anchored, non-colliding scenery. One `Model` per zone so streaming can drop far zones.
-- **Files:** `MapConfig` (shared, pure, specced: `MapConfig.spec`), `MapService` (server, builds `Workspace.Map`). Baseplate lowered to y=-1 so zone ground shows.
-- **Lighting:** `ZoneAtmosphereController` (client) eases ambient, fog and time of day to the zone the character is in (`MapConfig.MOODS`, `zoneAtZ`).
-- **Not done:** client-side visual check in Studio (builds clean, selene 0/0, specs not run here).
+## 17. World Map (2026-11-06, v2: floating islands)
+Styled after **+1 Anime Eyes** (`References/Games/Plus1-Anime-Eyes`, screenshots: studded floating stage worlds, purple path + dark trim, stone lanterns, red torii, voxel hills, "STAGE 1 / RECOMMENDED CHAKRA" banner) and [[Map - Simulator Zone Worlds - Zone Chains, Gate Placement and World Hubs]]. Re-themed for Clone Army.
+- **No baseplate.** Every zone is a floating island in open sky: studded top (collides), dirt layer, rocky root. Off the island is air.
+- **Lane:** studded path in the zone's colour, low trim on both edges, stone lantern pair between every two walls. Side rails are invisible but still stop walking round walls.
+- **Gates:** red torii `+1 CLONE ARMY` at the lane start; one torii `ZONE n: NAME` at every zone entrance.
+- **Hub island:** studded purple spawn plaza with a glowing clone ring, lantern path into the lane, voxel trees and hills, three small floating islets. Invisible fence round its edge.
+- **8 themed zones**, 24 voxel props each (90° snapped): Backyard (block trees, stepped hills, fences, doghouses, flowers) · Suburb (stepped-roof houses, mailboxes) · City (neon-striped towers, lamps, `+1 CLONE!` billboards) · Factory (smokestacks, crates, pipes) · Desert (stepped pyramids, cacti, mesas) · Ice (ice spikes, snowmen, snowy pines) · Volcano (lava rocks, lava pools, spires) · Space (crystals, asteroids, ringed planets).
+- **Zone entry:** `ZoneAtmosphereController` eases lighting to the zone mood and pops a pink banner `ZONE n: NAME / RECOMMENDED POWER x` (first wall's HP).
+- **Wall debris:** `Debris` collision group never collides with `Characters` (or itself), so broken-wall pieces land on the floor and players walk straight through them.
+- **Files:** `MapConfig` (shared, pure, specced), `MapService` (server: islands, props, gates, collision groups), `ZoneAtmosphereController` (client), `LaneService` (path colour + invisible rails), `LaneController` (debris group).
 
 ## 16. Analytics (2026-11-05)
 - `TelemetryService` wraps Roblox AnalyticsService (Creator Dashboard → Analytics). Every call is pcall-wrapped and spawned, so it never blocks or breaks gameplay.

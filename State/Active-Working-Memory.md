@@ -28,9 +28,9 @@ A short snapshot of **what the agent is doing right now**: current task, files i
 | **Active task** | +1 Clone Every Second GDD (draft, no backlog id) |
 | **Backlog item** | Last closed: `T-045` |
 | **Files in play** | `Projects/Clone-Army/**` ([[Projects/Clone-Army/README#8. Build Log]]) |
-| **Last command** | Added per-zone lighting: `ZoneAtmosphereController`, `MapConfig.MOODS`, spec |
-| **Last result** | pass: selene 0/0, rojo build ok; specs and Studio visual check not run |
-| **Next step** | User: open build in Studio, eyeball map + lighting; earlier: publish, Dashboard IDs, 2-player test |
+| **Last command** | Map v2: floating studded islands (+1 Anime Eyes ref), torii gates, lanterns, zone banner, debris collision group |
+| **Last result** | pass: Studio playtest, no errors; debris in `Debris` group, not collidable with `Characters`; screenshots of hub + Volcano OK; specs not run |
+| **Next step** | User: walk the lane in Studio; merge branch into main |
 
 ### Decisions This Task
 - Clone-Army: Driftwrights monetization guardrails don't apply; paid stat boosts are allowed (never paid raid outcomes; paid eggs show odds)
