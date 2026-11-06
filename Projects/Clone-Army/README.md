@@ -307,6 +307,11 @@ Code: `Projects/Clone-Army/src`. Rojo: `default.project.json` (prod build, no te
 - **Studio caveat:** `multi_edit` with `replace_all` silently skipped four replacements in the Studio copy of PetService. I fixed them with explicit edits. The repo file was correct throughout.
 
 
+## 18. Echo Ronin Skin (2026-11-06)
+- First clone skin, exported as a GLB with animated mesh VFX: [[Projects/Clone-Army/assets/skins/EchoRonin/Echo-Ronin]]. 9,722 tris, R15 bone names, 5 clips (`Idle`, `Run`, `Spawn`, `PlusOne`, `Merge`).
+- Built headless by `tools/build_echo_ronin.py` and checked by `tools/preview_glb.py` (GLB round-trip renders in `assets/skins/EchoRonin/previews/`).
+- **Not yet in game:** not imported into Studio. VFX visibility per clip needs a client toggle, because Roblox ignores bone scale.
+
 ## 17. World Map (2026-11-06, v2: floating islands)
 Styled after **+1 Anime Eyes** (`References/Games/Plus1-Anime-Eyes`, screenshots: studded floating stage worlds, purple path + dark trim, stone lanterns, red torii, voxel hills, "STAGE 1 / RECOMMENDED CHAKRA" banner) and [[Map - Simulator Zone Worlds - Zone Chains, Gate Placement and World Hubs]]. Re-themed for Clone Army.
 - **No baseplate.** Every zone is a floating island in open sky: studded top (collides), dirt layer, rocky root. Off the island is air.

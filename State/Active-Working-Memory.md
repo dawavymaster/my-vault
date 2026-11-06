@@ -25,12 +25,12 @@ A short snapshot of **what the agent is doing right now**: current task, files i
 | Field | Value |
 |---|---|
 | **Updated** | 2026-11-06 |
-| **Active task** | +1 Clone Every Second GDD (draft, no backlog id) |
+| **Active task** | +1 Clone Army: Echo Ronin skin GLB (no backlog id) |
 | **Backlog item** | Last closed: `T-045` |
-| **Files in play** | `Projects/Clone-Army/**` ([[Projects/Clone-Army/README#8. Build Log]]) |
-| **Last command** | Map v2: floating studded islands (+1 Anime Eyes ref), torii gates, lanterns, zone banner, debris collision group |
-| **Last result** | pass: Studio playtest, no errors; debris in `Debris` group, not collidable with `Characters`; screenshots of hub + Volcano OK; specs not run |
-| **Next step** | User: walk the lane in Studio; merge branch into main |
+| **Files in play** | `Projects/Clone-Army/assets/skins/EchoRonin/**`, `Projects/Clone-Army/tools/{build_echo_ronin,preview_glb}.py` ([[Projects/Clone-Army/README#18. Echo Ronin Skin (2026-11-06)]]) |
+| **Last command** | Headless Blender 5.2 build → `EchoRonin.glb` (5 clips, mesh VFX on `VFX_*` bones) + GLB round-trip previews |
+| **Last result** | pass: 1 skin / 33 joints / 9 skinned meshes, 9,722 tris, 5 anims replay on the re-imported GLB; lint clean; not imported into Studio |
+| **Next step** | User: review `previews/`; import the GLB into Studio and add a VFX toggle (Roblox ignores bone scale) |
 
 ### Decisions This Task
 - Clone-Army: Driftwrights monetization guardrails don't apply; paid stat boosts are allowed (never paid raid outcomes; paid eggs show odds)
