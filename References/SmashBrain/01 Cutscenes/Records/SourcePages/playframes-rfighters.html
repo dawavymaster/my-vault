@@ -1,0 +1,1016 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>R-Fighters — Game Animations | PlayFrames</title>
+<meta name="description" content="Ability and super move animations created by PlayFrames for all 20 fighters in R-Fighters on Roblox.">
+<meta name="theme-color" content="#080710">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:title" content="R-Fighters — Game Animations | PlayFrames">
+<meta property="og:description" content="Ability and super move animations for all 20 fighters in R-Fighters.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,300&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --black:#080710;
+  --navy:#121325;
+  --slate:#232A43;
+  --blue:#383B6B;
+  --amber:#E88F1A;
+  --amber-l:#F4A535;
+  --amber-dim:rgba(232,143,26,.13);
+  --amber-border:rgba(232,143,26,.28);
+  --white:#f0eedd;
+  --muted:rgba(240,238,221,.75);
+  --muted2:rgba(240,238,221,.48);
+  --border:rgba(255,255,255,.07);
+  --border2:rgba(255,255,255,.14);
+  --dark:var(--navy);
+  --card:var(--slate);
+}
+html{scroll-behavior:smooth}
+body{background:var(--black);color:var(--white);font-family:'DM Sans',sans-serif;font-size:16px;line-height:1.6;overflow-x:hidden;-webkit-tap-highlight-color:transparent}
+body.drawer-open{overflow:hidden}
+
+/* ── NAV (identical to main site) ── */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:200;
+  height:64px;display:flex;align-items:center;justify-content:space-between;
+  padding:0 48px;
+  background:rgba(8,7,16,.94);
+  backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);
+  border-bottom:1px solid rgba(56,59,107,.22);
+  transition:background .3s;
+}
+.nav-logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--white)}
+.logo-mark{width:34px;height:34px;border-radius:50%;overflow:hidden;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.logo-mark img{width:100%;height:100%;object-fit:cover}
+.logo-mark svg{width:15px;height:15px}
+.logo-name{font-family:'DM Sans',sans-serif;font-weight:700;font-size:15px;letter-spacing:.05em;text-transform:uppercase}
+.nav-links{display:flex;align-items:center;gap:4px;list-style:none}
+.nav-links a{color:var(--muted);text-decoration:none;font-size:11px;font-weight:500;padding:6px 13px;letter-spacing:.06em;text-transform:uppercase;transition:color .2s}
+.nav-links a:hover{color:var(--white)}
+.nav-cta{background:var(--amber)!important;color:#080710!important;font-weight:700!important;padding:7px 16px!important;border-radius:3px!important;letter-spacing:.08em!important}
+.nav-cta:hover{opacity:.88!important}
+.nav-burger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:8px;border:none;background:none;z-index:210}
+.nav-burger span{display:block;width:22px;height:2px;background:var(--white);border-radius:2px;transition:transform .3s,opacity .3s}
+.nav-burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-burger.open span:nth-child(2){opacity:0}
+.nav-burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.nav-drawer{display:none;position:fixed;top:64px;left:0;right:0;background:rgba(8,7,16,.98);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);padding:16px 24px 24px;z-index:190;transform:translateY(-110%);transition:transform .3s ease;max-height:calc(100dvh - 64px);overflow-y:auto}
+.nav-drawer.open{transform:translateY(0)}
+.nav-drawer ul{list-style:none;display:flex;flex-direction:column;gap:4px}
+.nav-drawer ul a{display:block;color:var(--muted);text-decoration:none;font-size:15px;padding:12px 16px;transition:color .2s}
+.nav-drawer ul a:hover{color:var(--white)}
+.drawer-cta{display:block;margin-top:14px;background:var(--amber);color:#080710;font-size:14px;font-weight:700;padding:12px 20px;border-radius:3px;text-decoration:none;text-align:center;letter-spacing:.08em;text-transform:uppercase}
+
+/* ── PROJECT HERO ── */
+.proj-hero{
+  padding:140px 48px 60px;
+  background:var(--black);
+  border-bottom:1px solid var(--border);
+  position:relative;
+  overflow:hidden;
+}
+.proj-hero::before{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(56,59,107,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(56,59,107,.05) 1px,transparent 1px);background-size:60px 60px;pointer-events:none}
+.proj-hero-inner{position:relative;max-width:1160px;margin:0 auto;display:flex;align-items:flex-end;justify-content:space-between;gap:40px}
+.proj-hero-text{flex:1}
+.proj-breadcrumb{display:flex;align-items:center;gap:8px;margin-bottom:20px}
+.proj-breadcrumb a{font-size:10px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-decoration:none;transition:color .2s}
+.proj-breadcrumb a:hover{color:var(--white)}
+.proj-breadcrumb .sep{font-size:10px;color:var(--muted2)}
+.proj-breadcrumb .current{font-size:10px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--amber)}
+.proj-title{font-family:'Bebas Neue',sans-serif;font-size:clamp(48px,7vw,96px);line-height:.92;letter-spacing:.02em;color:var(--white);margin-bottom:16px}
+.proj-subtitle{font-size:15px;color:var(--muted);line-height:1.7;max-width:500px}
+.proj-meta{display:flex;gap:24px;margin-top:20px;flex-wrap:wrap}
+.proj-meta-item{display:flex;flex-direction:column;gap:2px}
+.proj-meta-label{font-size:9px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--amber)}
+.proj-meta-value{font-size:13px;color:var(--muted)}
+
+/* ── ANIMATION SHOWCASE GRID ── */
+.showcase{padding:64px 48px;background:var(--navy)}
+.showcase-inner{max-width:1160px;margin:0 auto}
+.showcase-title{font-family:'Bebas Neue',sans-serif;font-size:clamp(28px,3.5vw,44px);color:var(--white);letter-spacing:.02em;line-height:1;margin-bottom:8px;text-transform:uppercase}
+.showcase-sub{font-size:13px;color:var(--muted);margin-bottom:32px}
+.showcase-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.showcase-card{background:var(--slate);border:1px solid var(--border);border-radius:4px;overflow:hidden;transition:border-color .25s}
+.showcase-card:hover{border-color:rgba(232,143,26,.35)}
+.showcase-thumb{width:100%;aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;position:relative;font-size:48px}
+.showcase-thumb video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.showcase-card .showcase-thumb.boxed{background:radial-gradient(90% 130% at 50% 40%,#2e3356 0%,#121325 62%,#0a0b16 100%);overflow:hidden}
+.showcase-thumb .bg-blur{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.18);filter:blur(24px) brightness(.55) saturate(1.15);pointer-events:none}
+.showcase-card .showcase-thumb.boxed::after{content:"";position:absolute;inset:0;background:radial-gradient(60% 90% at 50% 50%,rgba(232,143,26,.10),transparent 70%);pointer-events:none}
+.vid-spin{position:absolute;top:50%;left:50%;margin:-18px 0 0 -18px;width:36px;height:36px;border:3px solid rgba(240,238,221,.15);border-top-color:var(--amber);border-radius:50%;animation:vidspin .8s linear infinite;pointer-events:none}
+@keyframes vidspin{to{transform:rotate(360deg)}}
+/* Placeholder gradient backgrounds — replace with <video> tags when media is uploaded */
+.showcase-thumb.t-a{background:linear-gradient(135deg,#0f1220,#121325)}
+.showcase-thumb.t-b{background:linear-gradient(135deg,#0d1020,#182040)}
+.showcase-thumb.t-c{background:linear-gradient(135deg,#101830,#232A43)}
+.showcase-thumb.t-d{background:linear-gradient(135deg,#131a30,#1e2848)}
+.showcase-play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0);transition:background .25s}
+.showcase-card:hover .showcase-play{background:rgba(0,0,0,.3)}
+.showcase-play-btn{width:44px;height:44px;background:var(--amber);border-radius:50%;display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .25s,transform .25s;transform:scale(.85)}
+.showcase-card:hover .showcase-play-btn{opacity:1;transform:scale(1)}
+.showcase-play-btn svg{margin-left:2px;width:16px;height:16px}
+.showcase-info{padding:14px 16px}
+.showcase-tag{display:inline-block;font-size:8px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#080710;background:var(--amber);padding:2px 10px;margin-bottom:6px;border-radius:2px}
+.showcase-name{font-size:14px;font-weight:700;color:var(--white);margin-bottom:4px;letter-spacing:.02em}
+.showcase-desc{font-size:12px;color:var(--muted);line-height:1.6}
+
+/* ── PROJECT DETAILS ── */
+.proj-details{padding:64px 48px;background:var(--black)}
+.proj-details-inner{max-width:1160px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:56px;align-items:start}
+.proj-about h3{font-family:'Bebas Neue',sans-serif;font-size:clamp(28px,3.5vw,44px);color:var(--white);letter-spacing:.02em;line-height:1;margin-bottom:16px;text-transform:uppercase}
+.proj-about p{font-size:14px;color:var(--muted);line-height:1.8;margin-bottom:16px}
+.proj-sidebar{display:flex;flex-direction:column;gap:20px}
+.proj-stat-card{background:var(--slate);border:1px solid var(--border);border-radius:3px;padding:20px;border-top:2px solid var(--blue);transition:border-top-color .25s}
+.proj-stat-card:hover{border-top-color:var(--amber)}
+.proj-stat-label{font-size:9px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--amber);margin-bottom:6px}
+.proj-stat-value{font-size:14px;color:var(--white);font-weight:500}
+
+/* ── MORE PROJECTS (horizontal scroll) ── */
+.more-projects{padding:64px 48px;background:var(--navy);border-top:1px solid var(--border)}
+.more-projects-inner{max-width:1160px;margin:0 auto}
+.more-projects-title{font-family:'Bebas Neue',sans-serif;font-size:clamp(28px,3.5vw,44px);color:var(--white);letter-spacing:.02em;line-height:1;margin-bottom:24px;text-transform:uppercase}
+.more-projects-row{display:flex;gap:14px;overflow-x:auto;scrollbar-width:none;padding-bottom:8px;-webkit-overflow-scrolling:touch}
+.more-projects-row::-webkit-scrollbar{display:none}
+.mp-card{flex-shrink:0;width:260px;background:var(--slate);border:1px solid var(--border);border-radius:4px;overflow:hidden;text-decoration:none;color:inherit;transition:border-color .25s}
+.mp-card:hover{border-color:rgba(232,143,26,.35)}
+.mp-thumb{width:100%;aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;font-size:36px;position:relative}
+.mp-tag{position:absolute;bottom:0;left:0;background:var(--blue);color:var(--white);font-size:7px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:3px 8px;border-left:2px solid var(--amber)}
+.mp-body{padding:10px 14px 14px}
+.mp-name{font-size:12px;font-weight:700;color:var(--white);text-transform:uppercase;letter-spacing:.04em;margin-bottom:3px}
+.mp-desc{font-size:11px;color:var(--muted);line-height:1.5}
+.mp-link{font-size:10px;font-weight:700;color:var(--amber);display:inline-flex;align-items:center;gap:4px;letter-spacing:.08em;text-transform:uppercase;margin-top:6px}
+
+/* ── CTA BAND ── */
+.proj-cta{padding:64px 48px;text-align:center;background:var(--black);position:relative;overflow:hidden}
+.proj-cta-glow{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:500px;height:200px;background:radial-gradient(ellipse,rgba(232,143,26,.08),transparent 70%);pointer-events:none}
+.proj-cta h2{font-family:'Bebas Neue',sans-serif;font-size:clamp(32px,5vw,64px);color:var(--white);letter-spacing:.02em;line-height:.92;margin-bottom:12px;text-transform:uppercase}
+.proj-cta h2 em{font-style:normal;color:var(--amber-l)}
+.proj-cta p{font-size:15px;color:var(--muted);max-width:400px;margin:0 auto 24px;line-height:1.65}
+.btn-primary{display:inline-flex;align-items:center;gap:8px;background:var(--amber);color:#080710;font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;padding:12px 24px;border-radius:3px;text-decoration:none;border:none;cursor:pointer;letter-spacing:.08em;text-transform:uppercase;transition:opacity .2s,transform .15s}
+.btn-primary:hover{opacity:.88}
+.btn-primary:active{transform:scale(.97)}
+
+/* ── FOOTER ── */
+footer{padding:20px 48px;background:var(--slate)}
+.foot-inner{display:flex;align-items:center;justify-content:space-between}
+.foot-logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--white);font-size:13px;font-weight:700;letter-spacing:.05em;text-transform:uppercase}
+.foot-links{display:flex;gap:20px;list-style:none}
+.foot-links a{font-size:10px;color:rgba(240,238,221,.32);text-decoration:none;letter-spacing:.08em;text-transform:uppercase}
+.foot-copy{font-size:10px;color:rgba(240,238,221,.28)}
+
+/* ── REVEAL ── */
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .55s ease,transform .55s ease}
+.reveal.in{opacity:1;transform:none}
+.reveal.r1{transition-delay:.1s}
+.reveal.r2{transition-delay:.2s}
+.reveal.r3{transition-delay:.3s}
+
+/* ── RESPONSIVE ── */
+@media(max-width:900px){
+  nav{padding:0 20px}
+  .nav-links{display:none}
+  .nav-burger{display:flex}
+  .nav-drawer{display:block}
+  .proj-hero{padding:100px 20px 40px}
+  .proj-hero-inner{flex-direction:column;align-items:flex-start}
+  .showcase{padding:48px 20px}
+  .showcase-grid{grid-template-columns:1fr}
+  .proj-details{padding:48px 20px}
+  .proj-details-inner{grid-template-columns:1fr;gap:36px}
+  .more-projects{padding:48px 20px}
+  .proj-cta{padding:48px 20px}
+  .proj-cta .btn-primary{width:100%;justify-content:center}
+  footer{padding:20px}
+  .foot-inner{flex-direction:column;text-align:center;gap:14px}
+  .foot-links{flex-wrap:wrap;justify-content:center;gap:12px}
+}
+@media(max-width:480px){
+  nav{padding:0 16px;height:56px}
+  .nav-drawer{top:56px;max-height:calc(100dvh - 56px)}
+  .proj-hero{padding:80px 16px 32px}
+  .proj-title{font-size:clamp(40px,10vw,64px)}
+  .proj-meta{gap:16px}
+  .showcase{padding:36px 16px}
+  .proj-details{padding:36px 16px}
+  .more-projects{padding:36px 16px}
+  .proj-cta{padding:36px 16px}
+  footer{padding:16px}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="main-nav">
+  <a href="/" class="nav-logo">
+    <div class="logo-mark"><img src="/logo.png" alt="PlayFrames logo"></div>
+    <span class="logo-name">PlayFrames</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="/#about">About</a></li>
+    <li><a href="/#game-animations">Services</a></li>
+    <li><a href="https://calendly.com/playframes/free-assessment" class="nav-cta">Book a call</a></li>
+  </ul>
+  <button class="nav-burger" id="burger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<nav class="nav-drawer" id="drawer">
+  <ul>
+    <li><a href="/#about" onclick="closeDrawer()">About</a></li>
+    <li><a href="/#game-animations" onclick="closeDrawer()">Services</a></li>
+  </ul>
+  <a href="https://calendly.com/playframes/free-assessment" class="drawer-cta">Book a call</a>
+</nav>
+
+<!-- ═══════════════════════════════════════════════════════ -->
+<!-- PROJECT HERO                                            -->
+<!-- Change: title, subtitle, meta values, emoji             -->
+<!-- ═══════════════════════════════════════════════════════ -->
+<section class="proj-hero">
+  <div class="proj-hero-inner">
+    <div class="proj-hero-text reveal">
+      <div class="proj-breadcrumb">
+        <a href="/">Home</a>
+        <span class="sep">→</span>
+        <a href="/#game-animations">Game Animations</a>
+        <span class="sep">→</span>
+        <span class="current">R-Fighters</span>
+      </div>
+      <h1 class="proj-title reveal">R-Fighters</h1>
+      <p class="proj-subtitle">A full combat animation set for the R-Fighters roster: two signature abilities and a super move for every one of the 20 playable fighters.</p>
+      <div class="proj-meta">
+        <div class="proj-meta-item">
+          <span class="proj-meta-label">Service</span>
+          <span class="proj-meta-value">Game Animations</span>
+        </div>
+        <div class="proj-meta-item">
+          <span class="proj-meta-label">Client</span>
+          <span class="proj-meta-value">Liminal</span>
+        </div>
+        <div class="proj-meta-item">
+          <span class="proj-meta-label">Animations</span>
+          <span class="proj-meta-value">59 Animations</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════ -->
+<!-- ANIMATION SHOWCASE                                      -->
+<!-- Replace emoji + .t-X bg with <video> tags from R2       -->
+<!-- e.g. <video autoplay loop muted playsinline>             -->
+<!--        <source src="https://media.playframes.net/       -->
+<!--          shoot-out-emote-1.mp4" type="video/mp4">       -->
+<!--      </video>                                            -->
+<!-- ═══════════════════════════════════════════════════════ -->
+<section class="showcase">
+  <div class="showcase-inner">
+    <div class="showcase-title reveal">Animations</div>
+    <div class="showcase-sub reveal r1">Ability kits for the full roster, super moves included. Grouped by fighter.</div>
+    <div class="showcase-grid">
+
+      <div class="showcase-card reveal r1">
+        <div class="showcase-thumb t-a">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-thoosa-ability-1.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Ability 1</span>
+          <div class="showcase-name">Thoosa</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r2">
+        <div class="showcase-thumb t-a">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-thoosa-ability-2.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Ability 2</span>
+          <div class="showcase-name">Thoosa</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r1">
+        <div class="showcase-thumb t-a">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-thoosa-super.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Super</span>
+          <div class="showcase-name">Thoosa</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r2">
+        <div class="showcase-thumb t-b">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-tomtheshark-ability-1.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Ability 1</span>
+          <div class="showcase-name">Tom the Shark</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r1">
+        <div class="showcase-thumb t-b">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-tomtheshark-ability-2.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Ability 2</span>
+          <div class="showcase-name">Tom the Shark</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r2">
+        <div class="showcase-thumb t-b">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-tomtheshark-super.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Super</span>
+          <div class="showcase-name">Tom the Shark</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r1">
+        <div class="showcase-thumb t-b">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-junothebear-ability-1.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Ability 1</span>
+          <div class="showcase-name">Juno the Bear</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r2">
+        <div class="showcase-thumb t-b">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-junothebear-ability-2.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Ability 2</span>
+          <div class="showcase-name">Juno the Bear</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r1">
+        <div class="showcase-thumb t-b">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-junothebear-super.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Super</span>
+          <div class="showcase-name">Juno the Bear</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r2">
+        <div class="showcase-thumb t-b">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-aecides-ability-1.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Ability 1</span>
+          <div class="showcase-name">Aecides</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r1">
+        <div class="showcase-thumb t-b">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-aecides-ability-2.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Ability 2</span>
+          <div class="showcase-name">Aecides</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r2">
+        <div class="showcase-thumb t-b">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-aecides-super.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Super</span>
+          <div class="showcase-name">Aecides</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r1">
+        <div class="showcase-thumb t-d">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-bloom-ability-1.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Ability 1</span>
+          <div class="showcase-name">Bloom</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r2">
+        <div class="showcase-thumb t-d">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-bloom-ability-2.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Ability 2</span>
+          <div class="showcase-name">Bloom</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r1">
+        <div class="showcase-thumb t-d">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-bloom-super.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Super</span>
+          <div class="showcase-name">Bloom</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r2">
+        <div class="showcase-thumb t-c">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-bolg-ability-1.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Ability 1</span>
+          <div class="showcase-name">Bolg</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r1">
+        <div class="showcase-thumb t-c">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-bolg-ability-2.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Ability 2</span>
+          <div class="showcase-name">Bolg</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r2">
+        <div class="showcase-thumb t-c">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-bolg-super.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Super</span>
+          <div class="showcase-name">Bolg</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r1">
+        <div class="showcase-thumb t-c">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-bolt-ability-1.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Ability 1</span>
+          <div class="showcase-name">Bolt</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r2">
+        <div class="showcase-thumb t-c">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-bolt-ability-2.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Ability 2</span>
+          <div class="showcase-name">Bolt</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r1">
+        <div class="showcase-thumb t-c">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-bolt-super.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Super</span>
+          <div class="showcase-name">Bolt</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r2">
+        <div class="showcase-thumb t-d">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-draug-ability-1.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Ability 1</span>
+          <div class="showcase-name">Draug</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r1">
+        <div class="showcase-thumb t-d">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-draug-ability-2.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Ability 2</span>
+          <div class="showcase-name">Draug</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r2">
+        <div class="showcase-thumb t-d">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-draug-super.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Super</span>
+          <div class="showcase-name">Draug</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r1">
+        <div class="showcase-thumb t-b">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-gladhor-ability-1.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Ability 1</span>
+          <div class="showcase-name">Gladhor</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r2">
+        <div class="showcase-thumb t-b">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-gladhor-ability-2.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Ability 2</span>
+          <div class="showcase-name">Gladhor</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r1">
+        <div class="showcase-thumb t-b">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-gladhor-super.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Super</span>
+          <div class="showcase-name">Gladhor</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r2">
+        <div class="showcase-thumb t-d">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-grimm-ability-1.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Ability 1</span>
+          <div class="showcase-name">Grimm</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r1">
+        <div class="showcase-thumb t-d">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-grimm-ability-2.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Ability 2</span>
+          <div class="showcase-name">Grimm</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r2">
+        <div class="showcase-thumb t-d">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-grimm-super.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Super</span>
+          <div class="showcase-name">Grimm</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r1">
+        <div class="showcase-thumb t-d">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-harpy-ability-1.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Ability 1</span>
+          <div class="showcase-name">Harpy</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r2">
+        <div class="showcase-thumb t-d">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-harpy-ability-2.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Ability 2</span>
+          <div class="showcase-name">Harpy</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r1">
+        <div class="showcase-thumb t-d">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-harpy-super.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Super</span>
+          <div class="showcase-name">Harpy</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r2">
+        <div class="showcase-thumb t-c">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-hops-ability-1.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Ability 1</span>
+          <div class="showcase-name">Hops</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r1">
+        <div class="showcase-thumb t-c">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-hops-ability-2.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Ability 2</span>
+          <div class="showcase-name">Hops</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r2">
+        <div class="showcase-thumb t-c">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-hops-super.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Super</span>
+          <div class="showcase-name">Hops</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r1">
+        <div class="showcase-thumb t-a">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-istemicapy-ability-1.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Ability 1</span>
+          <div class="showcase-name">Istemi Capy</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r2">
+        <div class="showcase-thumb t-a">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-istemicapy-ability-2.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Ability 2</span>
+          <div class="showcase-name">Istemi Capy</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r1">
+        <div class="showcase-thumb t-a">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-istemicapy-super.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Super</span>
+          <div class="showcase-name">Istemi Capy</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r2">
+        <div class="showcase-thumb t-a">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-lenamaocto-ability-1.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Ability 1</span>
+          <div class="showcase-name">Lenama Octo</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r1">
+        <div class="showcase-thumb t-a">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-lenamaocto-ability-2.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Ability 2</span>
+          <div class="showcase-name">Lenama Octo</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r2">
+        <div class="showcase-thumb t-a">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-lenamaocto-super.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Super</span>
+          <div class="showcase-name">Lenama Octo</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r1">
+        <div class="showcase-thumb t-b">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-luciancreed-ability-1.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Ability 1</span>
+          <div class="showcase-name">Lucian Creed</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r2">
+        <div class="showcase-thumb t-b">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-luciancreed-ability-2.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Ability 2</span>
+          <div class="showcase-name">Lucian Creed</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r1">
+        <div class="showcase-thumb t-b">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-luciancreed-super.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Super</span>
+          <div class="showcase-name">Lucian Creed</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r2">
+        <div class="showcase-thumb t-a">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-severa-ability-1.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Ability 1</span>
+          <div class="showcase-name">Severa</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r1">
+        <div class="showcase-thumb t-a">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-severa-ability-2.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Ability 2</span>
+          <div class="showcase-name">Severa</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r2">
+        <div class="showcase-thumb t-a">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-severa-super.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Super</span>
+          <div class="showcase-name">Severa</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r1">
+        <div class="showcase-thumb t-d">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-shiro-ability-1.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Ability 1</span>
+          <div class="showcase-name">Shiro</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r2">
+        <div class="showcase-thumb t-d">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-shiro-ability-2.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Ability 2</span>
+          <div class="showcase-name">Shiro</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r1">
+        <div class="showcase-thumb t-d">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-shiro-super.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Super</span>
+          <div class="showcase-name">Shiro</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r2">
+        <div class="showcase-thumb t-d">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-sirustheclown-ability-1.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Ability 1</span>
+          <div class="showcase-name">Sirus the Clown</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r1">
+        <div class="showcase-thumb t-d">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-sirustheclown-ability-2.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Ability 2</span>
+          <div class="showcase-name">Sirus the Clown</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r2">
+        <div class="showcase-thumb t-d">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-sirustheclown-super.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Super</span>
+          <div class="showcase-name">Sirus the Clown</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r1">
+        <div class="showcase-thumb t-b">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-snapper-ability-1.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Ability 1</span>
+          <div class="showcase-name">Snapper</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r2">
+        <div class="showcase-thumb t-b">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-snapper-ability-2.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Ability 2</span>
+          <div class="showcase-name">Snapper</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r1">
+        <div class="showcase-thumb t-b">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-sparrow-ability-1.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Ability 1</span>
+          <div class="showcase-name">Sparrow</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r2">
+        <div class="showcase-thumb t-b">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-sparrow-ability-2.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Ability 2</span>
+          <div class="showcase-name">Sparrow</div>
+        </div>
+      </div>
+      <div class="showcase-card reveal r1">
+        <div class="showcase-thumb t-b">
+          <video autoplay loop muted playsinline preload="none" data-lazy="https://media.playframes.net/game-animations/r-fighters-sparrow-super.mp4"></video>
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-tag">Super</span>
+          <div class="showcase-name">Sparrow</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="proj-details">
+  <div class="proj-details-inner">
+    <div class="proj-about reveal">
+      <h3>About this project</h3>
+      <p>R-Fighters is a roster driven Roblox fighting game, and every fighter needed a kit that reads instantly in combat: two signature abilities and a super. We animated the complete set for all 20 characters, from quick jabs and dashes to full screen super moves.</p>
+      <p>Each fighter has a distinct silhouette, weight, and fighting style, so every kit was animated to match its character: fast and twitchy, slow and heavy, or theatrical and overwhelming. All animations were built to loop or recover cleanly into gameplay.</p>
+    </div>
+    <div class="proj-sidebar reveal r1">
+      <div class="proj-stat-card">
+        <div class="proj-stat-label">Deliverables</div>
+        <div class="proj-stat-value">59 combat animations across 20 playable fighters</div>
+      </div>
+      <div class="proj-stat-card">
+        <div class="proj-stat-label">Rig Compatibility</div>
+        <div class="proj-stat-value">Custom character rigs, one per fighter</div>
+      </div>
+      <div class="proj-stat-card">
+        <div class="proj-stat-label">In-Game Coverage</div>
+        <div class="proj-stat-value">Every playable fighter: two abilities and a super move per kit</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════ -->
+<!-- MORE PROJECTS                                           -->
+<!-- Change: links, names, emojis, descriptions              -->
+<!-- ═══════════════════════════════════════════════════════ -->
+<section class="more-projects">
+  <div class="more-projects-inner">
+    <div class="more-projects-title reveal">More game animations</div>
+    <div class="more-projects-row">
+      <a href="/work/game-animations/ghost-simulator" class="mp-card">
+        <div class="mp-thumb t-b">👻<span class="mp-tag">Custom Rig</span></div>
+        <div class="mp-body"><div class="mp-name">Ghost Simulator</div><div class="mp-desc">Custom rig animations</div><div class="mp-link">View project →</div></div>
+      </a>
+      <a href="/work/game-animations/retro-bots" class="mp-card">
+        <div class="mp-thumb t-c">🤖<span class="mp-tag">Character Kits</span></div>
+        <div class="mp-body"><div class="mp-name">Retro Bots</div><div class="mp-desc">Character animation kits</div><div class="mp-link">View project →</div></div>
+      </a>
+      <a href="/work/game-animations/attack-on-titan" class="mp-card">
+        <div class="mp-thumb t-d">⚔️<span class="mp-tag">Movement Set</span></div>
+        <div class="mp-body"><div class="mp-name">Attack on Titan</div><div class="mp-desc">Movement animations</div><div class="mp-link">View project →</div></div>
+      </a>
+      <a href="/work/game-animations/brainrot" class="mp-card">
+        <div class="mp-thumb t-a">🐊<span class="mp-tag">Characters</span></div>
+        <div class="mp-body"><div class="mp-name">Brainrot</div><div class="mp-desc">Character animations</div><div class="mp-link">View project →</div></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="proj-cta">
+  <div class="proj-cta-glow"></div>
+  <h2 class="reveal">Need animations<br>like <em>these?</em></h2>
+  <p class="reveal r1">We'll scope a plan around your game, your rig, and your timeline.</p>
+  <div class="reveal r2"><a href="https://calendly.com/playframes/free-assessment" class="btn-primary">Book a free call <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="foot-inner">
+    <a href="/" class="foot-logo">
+      <div class="logo-mark" style="width:26px;height:26px"><img src="/logo.png" alt="PlayFrames logo"></div>
+      PlayFrames
+    </a>
+    <ul class="foot-links">
+      <li><a href="/#about">About</a></li>
+      <li><a href="/#game-animations">Services</a></li>
+      <li><a href="https://calendly.com/playframes/free-assessment">Contact</a></li>
+    </ul>
+    <span class="foot-copy">© 2026 PlayFrames. All rights reserved.</span>
+  </div>
+</footer>
+
+<script>
+(function() {
+'use strict';
+// Nav scroll
+const navEl = document.getElementById('main-nav');
+let lastScrolled = false;
+window.addEventListener('scroll', () => {
+  const scrolled = window.scrollY > 60;
+  if(scrolled !== lastScrolled) {
+    navEl.style.background = scrolled ? 'rgba(5,5,7,.97)' : 'rgba(5,5,7,.88)';
+    lastScrolled = scrolled;
+  }
+}, { passive: true });
+
+// Hamburger
+const burger = document.getElementById('burger');
+const drawer = document.getElementById('drawer');
+window.closeDrawer = function() {
+  burger.classList.remove('open');
+  drawer.classList.remove('open');
+  document.body.classList.remove('drawer-open');
+};
+burger.addEventListener('click', () => {
+  burger.classList.toggle('open');
+  drawer.classList.toggle('open');
+  document.body.classList.toggle('drawer-open');
+});
+
+// Lazy video loading: with 60 clips on this page, sources only attach
+// when a card nears the viewport, and playback pauses offscreen.
+const lazyObs = new IntersectionObserver(entries => entries.forEach(e => {
+  const v = e.target;
+  if(e.isIntersecting) {
+    if(v.dataset.lazy) {
+      const s = document.createElement('source');
+      s.src = v.dataset.lazy; s.type = 'video/mp4';
+      v.appendChild(s); v.load();
+      delete v.dataset.lazy;
+    }
+    v.play().catch(() => {});
+  } else if(!v.paused) v.pause();
+}), { rootMargin: '250px' });
+document.querySelectorAll('.showcase-thumb video[data-lazy]').forEach(v => lazyObs.observe(v));
+// Revive clips the browser paused (tab switch) that are still on screen
+setInterval(() => {
+  if(document.hidden) return;
+  document.querySelectorAll('.showcase-thumb video').forEach(v => {
+    if(v.dataset.lazy || !v.paused) return;
+    const r = v.getBoundingClientRect();
+    if(r.bottom > -80 && r.top < window.innerHeight + 80) v.play().catch(() => {});
+  });
+}, 3000);
+
+// Video loading spinners + frame fit. Clips shaped close to the 16/9 box
+// zoom slightly to fill it edge to edge; clips with a very different shape
+// (square/portrait) keep their full frame over a themed glow instead of
+// dark bars.
+document.querySelectorAll('.showcase-thumb').forEach(t => {
+  const v = t.querySelector('video');
+  if(!v) return;
+  const sp = document.createElement('div');
+  sp.className = 'vid-spin';
+  t.appendChild(sp);
+  const hide = () => { sp.style.display = 'none'; };
+  const show = () => { sp.style.display = ''; };
+  v.addEventListener('playing', hide);
+  v.addEventListener('waiting', show);
+  v.addEventListener('error', hide);
+  if(v.readyState >= 3 && !v.paused) hide();
+  const fit = () => {
+    if(!v.videoWidth || !v.videoHeight) return;
+    const r = (v.videoWidth / v.videoHeight) / (16 / 9);
+    if(r > 0.85 && r < 1.25) { v.style.objectFit = 'cover'; t.classList.remove('boxed'); return; }
+    t.classList.add('boxed');
+    // Fill the side bars with a blurred echo of the clip itself, so the
+    // frame background matches the video's own colors instead of dark bars.
+    if(!t.querySelector('.bg-blur')) {
+      const b = v.cloneNode(true);
+      b.classList.add('bg-blur');
+      b.muted = true; b.setAttribute('muted', '');
+      b.removeAttribute('id');
+      t.insertBefore(b, v);
+      b.play && b.play().catch(() => {});
+    }
+  };
+  v.addEventListener('loadedmetadata', fit);
+  if(v.readyState >= 1) fit();
+});
+
+
+// More-projects cards: swap the emoji tile for the project's real poster
+// from R2; cards with no poster uploaded yet are hidden entirely.
+document.querySelectorAll('.mp-card').forEach(function(a) {
+  var parts = (a.getAttribute('href') || '').split('/').filter(Boolean);
+  if(parts.length < 3) return;
+  var base = 'https://media.playframes.net/' + parts[1] + '/thumbnails/' + parts[2];
+  var exts = ['jpg', 'png', 'jpeg'], i = 0;
+  var tryNext = function() {
+    if(i >= exts.length) { a.style.display = 'none'; return; }
+    var probe = new Image();
+    probe.onload = function() {
+      var t = a.querySelector('.mp-thumb');
+      if(!t) return;
+      Array.from(t.childNodes).forEach(function(n) { if(n.nodeType === 3) n.remove(); });
+      t.style.backgroundImage = 'url(' + probe.src + ')';
+      t.style.backgroundSize = 'cover';
+      t.style.backgroundPosition = 'center';
+    };
+    probe.onerror = function() { i++; tryNext(); };
+    probe.src = base + '.' + exts[i];
+  };
+  tryNext();
+});
+
+// Reveal
+const revObs = new IntersectionObserver(entries => {
+  entries.forEach(e => { if(e.isIntersecting) { e.target.classList.add('in'); revObs.unobserve(e.target); }});
+}, { threshold: .1, rootMargin: '0px 0px -40px 0px' });
+document.querySelectorAll('.reveal').forEach(el => revObs.observe(el));
+})();
+</script>
+</body>
+</html>

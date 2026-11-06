@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Loading screen target</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&amp;family=Barlow+Condensed:wght@500;600;700&amp;family=Bangers&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#F5C542}a:hover{color:#FFE08A}
+.ink{background-color:#07080B;background-image:radial-gradient(rgba(255,255,255,0.045) 1px,transparent 1.4px);background-size:7px 7px}
+.halftone{background-image:radial-gradient(rgba(0,0,0,0.55) 1.8px,transparent 2.2px);background-size:9px 9px}
+.stroke{-webkit-text-stroke:3px #050608;paint-order:stroke fill}
+.slant{clip-path:polygon(16px 0,100% 0,calc(100% - 16px) 100%,0 100%)}
+.ph{background-image:repeating-linear-gradient(135deg,rgba(255,255,255,0.10) 0 2px,transparent 2px 16px)}
+.goldtext{background:linear-gradient(180deg,#FFF1C2 0%,#F5C542 45%,#B8860B 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+</style>
+</helmet>
+<div class="ink" style="width:1600px;height:900px;position:relative;overflow:hidden;font-family:'Barlow Condensed','Arial Narrow',sans-serif;color:#EDEAE2">
+
+  <div style="position:absolute;left:24px;top:24px;width:1010px;height:640px;background:#050608;clip-path:polygon(0 0,100% 0,88% 100%,0 100%)">
+    <div class="ph" style="position:absolute;inset:6px;clip-path:polygon(0 0,100% 0,88% 100%,0 100%);background-color:#1D2A44;background-image:radial-gradient(circle at 40% 30%,rgba(245,197,66,0.35),transparent 55%),repeating-linear-gradient(135deg,rgba(255,255,255,0.08) 0 2px,transparent 2px 16px)">
+      <img src="/_blob/e20b2a6bf51611276b284a6735a2b9ca" alt="Key art: two heroes clashing" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%">
+      <div style="position:absolute;left:0;right:0;bottom:0;height:45%;background:linear-gradient(180deg,transparent,rgba(5,6,8,0.75))"></div>
+      <div class="halftone" style="position:absolute;left:0;right:0;bottom:0;height:35%;opacity:0.35"></div>
+    </div>
+  </div>
+
+  <div style="position:absolute;left:930px;top:24px;width:646px;height:310px;background:#050608;clip-path:polygon(9% 0,100% 0,100% 100%,4% 100%)">
+    <div style="position:absolute;inset:6px;clip-path:polygon(9% 0,100% 0,100% 100%,4% 100%);background:linear-gradient(160deg,#E0362B 0%,#7A140D 100%)">
+      <div class="halftone" style="position:absolute;inset:0;opacity:0.45"></div>
+      <div class="ph" style="position:absolute;right:30px;top:24px;width:230px;height:250px;border:2px dashed rgba(255,255,255,0.5);display:flex;align-items:center;justify-content:center;font-family:Oswald,sans-serif;font-size:15px;color:rgba(255,255,255,0.85);text-align:center">[FEATURED HERO]</div>
+      <div style="position:absolute;left:84px;top:40px;display:flex;flex-direction:column;gap:4px">
+        <span style="font-family:Oswald,sans-serif;font-weight:700;font-size:16px;letter-spacing:2px;color:#FFD9D4">FEATURED</span>
+        <span class="stroke" style="font-family:Bangers,cursive;font-size:58px;line-height:0.95;letter-spacing:1px;color:#FFFFFF">[HERO<br>NAME]</span>
+      </div>
+    </div>
+  </div>
+
+  <div style="position:absolute;left:910px;top:354px;width:666px;height:310px;background:#050608;clip-path:polygon(4% 0,100% 0,100% 100%,0 100%)">
+    <div style="position:absolute;inset:6px;clip-path:polygon(4% 0,100% 0,100% 100%,0 100%);background:linear-gradient(180deg,#2C313B,#12141A);display:flex;align-items:center;padding:0 40px 0 64px">
+      <div style="background:#F2EBDD;color:#14110C;border:3px solid #050608;box-shadow:7px 7px 0 #000;padding:20px 24px;display:flex;flex-direction:column;gap:8px;transform:rotate(-1.5deg)">
+        <span style="font-family:Oswald,sans-serif;font-weight:700;font-size:18px;letter-spacing:2px;color:#B8261B">TIP</span>
+        <span style="font-family:Oswald,sans-serif;font-weight:700;font-size:30px;line-height:1.1;text-transform:uppercase">Tap F just before a hit lands to parry it.</span>
+      </div>
+    </div>
+  </div>
+
+  <div style="position:absolute;left:56px;top:520px;transform:rotate(-3deg);transform-origin:left">
+    <h1 class="stroke" style="margin:0;font-family:Oswald,sans-serif;font-weight:700;font-size:128px;line-height:0.9;letter-spacing:2px;color:#F5C542;-webkit-text-stroke:5px #050608;text-shadow:8px 8px 0 #000">SMASH<br>UNIVERSE</h1>
+  </div>
+
+  <div style="position:absolute;left:56px;right:56px;bottom:44px;display:flex;align-items:flex-end;gap:32px">
+    <div style="flex:1;display:flex;flex-direction:column;gap:8px">
+      <div style="display:flex;justify-content:space-between;font-family:Oswald,sans-serif;font-weight:700;font-size:20px;letter-spacing:1px">
+        <span>BUILDING GOTHAM CITY</span><span style="color:#F5C542">64%</span>
+      </div>
+      <div class="slant" style="height:28px;background:linear-gradient(180deg,#F5C542,#8E6A12);padding:3px;box-sizing:border-box">
+        <div class="slant" style="position:relative;height:100%;background:#0B0C10">
+          <div class="slant" style="position:absolute;left:0;top:0;bottom:0;width:64%;background:linear-gradient(180deg,#FFF1C2,#F5C542 45%,#C48A12)"></div>
+          <div class="halftone" style="position:absolute;left:0;top:50%;bottom:0;width:64%;opacity:0.3"></div>
+        </div>
+      </div>
+    </div>
+    <button class="slant" style="height:56px;padding:0 34px;border:3px solid #050608;cursor:pointer;font-family:Oswald,sans-serif;font-weight:700;font-size:22px;letter-spacing:1px;color:#EDEAE2;background:linear-gradient(180deg,#4A5160,#1A1D24);box-shadow:inset 0 2px 0 rgba(255,255,255,0.3)">SKIP LOADING</button>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1600,"height":900}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

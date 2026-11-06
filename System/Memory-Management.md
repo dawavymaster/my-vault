@@ -28,6 +28,7 @@ Rules for connections, loops and destroying objects in every Service and Control
 
 ## 2. Maid
 Location: `src/shared/Maid.luau` (→ `ReplicatedStorage.Maid`).
+Community alternatives Trove and Janitor ([[Community-Modules]]) are not used; the in-house Maid stays the standard.
 
 ```lua
 --!strict

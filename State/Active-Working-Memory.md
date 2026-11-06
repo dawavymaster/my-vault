@@ -24,15 +24,16 @@ A short snapshot of **what the agent is doing right now**: current task, files i
 
 | Field | Value |
 |---|---|
-| **Updated** | 2026-11-03 |
-| **Active task** | — (idle) |
+| **Updated** | 2026-11-06 |
+| **Active task** | +1 Clone Army: Echo Ronin skin GLB (no backlog id) |
 | **Backlog item** | Last closed: `T-045` |
-| **Files in play** | — |
-| **Last command** | TL;DR backfill: `## TL;DR` added to 69 GDD/System/Workflow/etc. notes; 10 `[!summary] TL;DR` callouts converted to headings |
-| **Last result** | pass: `lint.js` 46,928 notes, 0 errors / 0 warnings |
-| **Next step** | — (idle; optional: graphify one SmashBrain subfolder) |
+| **Files in play** | `Projects/Clone-Army/assets/skins/EchoRonin/**`, `Projects/Clone-Army/tools/{build_echo_ronin,preview_glb}.py` ([[Projects/Clone-Army/README#18. Echo Ronin Skin (2026-11-06)]]) |
+| **Last command** | Headless Blender 5.2 build → `EchoRonin.glb` (5 clips, mesh VFX on `VFX_*` bones) + GLB round-trip previews |
+| **Last result** | pass: 1 skin / 33 joints / 9 skinned meshes, 9,722 tris, 5 anims replay on the re-imported GLB; lint clean; not imported into Studio |
+| **Next step** | User: review `previews/`; import the GLB into Studio and add a VFX toggle (Roblox ignores bone scale) |
 
 ### Decisions This Task
+- Clone-Army: Driftwrights monetization guardrails don't apply; paid stat boosts are allowed (never paid raid outcomes; paid eggs show odds)
 - `Knowledge/` MOCs link to existing LihFolk notes; new notes are written only for real gaps (no duplicates)
 - `type` values: config · system · state · mechanic · design · reference · template
 - Material base values/tiers not in GDD; `EconomyManager.registerMaterial` instead of hardcoding

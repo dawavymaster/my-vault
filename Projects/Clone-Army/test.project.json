@@ -1,0 +1,140 @@
+{
+  "name": "CloneArmyTest",
+  "tree": {
+    "$className": "DataModel",
+    "Workspace": {
+      "$properties": {
+        "StreamingEnabled": true
+      },
+      "SpawnLocation": {
+        "$className": "SpawnLocation",
+        "$properties": {
+          "Anchored": true,
+          "Size": [
+            12,
+            1,
+            12
+          ],
+          "CFrame": {
+            "CFrame": {
+              "position": [
+                0,
+                0.5,
+                6
+              ],
+              "orientation": [
+                [
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1
+                ]
+              ]
+            }
+          },
+          "Duration": 0,
+          "TopSurface": {
+            "Enum": 0
+          }
+        }
+      }
+    },
+    "ReplicatedStorage": {
+      "CloneConfig": {
+        "$path": "src/shared/CloneConfig.luau"
+      },
+      "CloneRemotes": {
+        "$path": "src/shared/CloneRemotes.luau"
+      },
+      "MapConfig": {
+        "$path": "src/shared/MapConfig.luau"
+      },
+      "LaneConfig": {
+        "$path": "src/shared/LaneConfig.luau"
+      },
+      "PetConfig": {
+        "$path": "src/shared/PetConfig.luau"
+      },
+      "RaidConfig": {
+        "$path": "src/shared/RaidConfig.luau"
+      },
+      "ShopConfig": {
+        "$path": "src/shared/ShopConfig.luau"
+      },
+      "TutorialConfig": {
+        "$path": "src/shared/TutorialConfig.luau"
+      },
+      "SoundConfig": {
+        "$path": "src/shared/SoundConfig.luau"
+      },
+      "RetentionConfig": {
+        "$path": "src/shared/RetentionConfig.luau"
+      },
+      "HudLayout": {
+        "$path": "src/shared/HudLayout.luau"
+      },
+      "Spring": {
+        "$path": "src/shared/Spring.luau"
+      },
+      "UiConfig": {
+        "$path": "src/shared/UiConfig.luau"
+      },
+      "Maid": {
+        "$path": "../../src/shared/Maid.luau"
+      },
+      "Logger": {
+        "$path": "../../src/shared/Logger.luau"
+      },
+      "ErrorCodes": {
+        "$path": "../../src/shared/ErrorCodes.luau"
+      }
+    },
+    "ServerScriptService": {
+      "Runtime": {
+        "$path": "../../src/server/Runtime.server.luau"
+      },
+      "Entitlements": {
+        "$path": "src/server/Entitlements.luau"
+      },
+      "CodeList": {
+        "$path": "src/server/CodeList.luau"
+      },
+      "Services": {
+        "$path": "src/server/Services"
+      }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "Runtime": {
+          "$path": "../../src/client/Runtime.client.luau"
+        },
+        "Controllers": {
+          "$path": "src/client/Controllers"
+        },
+        "Views": {
+          "$path": "src/client/Views"
+        },
+        "Lib": {
+          "$path": "src/client/Lib"
+        }
+      }
+    },
+    "ServerStorage": {
+      "Tests": {
+        "$path": "tests"
+      },
+      "DevPackages": {
+        "$path": "../../DevPackages"
+      }
+    }
+  }
+}

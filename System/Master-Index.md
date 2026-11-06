@@ -36,6 +36,7 @@ Read this first to find exact paths ([[Workflow-Rules#13. Index-First Lookup]]).
 | `System/Memory-Management.md` | Maid cleanup rules |
 | `System/DataStore-Protocol.md` | Persistence session locking |
 | `System/Tech-Stack.md` | Languages, platforms, schemas |
+| `Workflows/Studio-MCP-Runbook.md` | Studio MCP config, tools, restart steps |
 | `System/Error-Handling-Protocols.md` | Errors, codes, logging |
 | `System/Performance-Budgets.md` | Performance target limits |
 | `System/Security-Policy.md` | Secrets, input, OWASP |
@@ -69,6 +70,7 @@ Read this first to find exact paths ([[Workflow-Rules#13. Index-First Lookup]]).
 | **Deployment** | |
 | `Deployment/CI-CD-Pipelines.md` | Build, test, release |
 | `Deployment/Pipeline-Template.yml` | CI config template |
+| `Deployment/Launch-Checklist.md` | Store page, first 60 s, analytics, live-ops metrics, changelog |
 | **Workflows** | |
 | `Workflows/Memory-Compaction.md` | Working-memory compaction rule |
 | `Workflows/Validation-Loop.md` | Luau compile checks |
@@ -78,6 +80,69 @@ Read this first to find exact paths ([[Workflow-Rules#13. Index-First Lookup]]).
 | `wally.toml` | Jest-Lua dev dependencies |
 | `rokit.toml` | Pinned CLI toolchain |
 | `selene.toml` | Lint config |
+| **Projects** | |
+| `Projects/Dropper/README.md` | Dropper game hub: hierarchy, setup, balancing |
+| `Projects/Dropper/default.project.json` | Dropper Rojo tree |
+| `Projects/Dropper/src/shared/DropperConfig.luau` | Upgrade catalog, balance math |
+| `Projects/Dropper/src/shared/DropperRemotes.luau` | Dropper remote registry |
+| `Projects/Dropper/src/server/Services/DataService.luau` | Session-locked DataStore owner |
+| `Projects/Dropper/src/server/Services/PlotService.luau` | Plot claim / release |
+| `Projects/Dropper/src/server/Services/DropperService.luau` | Ball loop, currency, purchases |
+| `Projects/Dropper/src/client/Controllers/BallController.luau` | Pooled ball visuals, popups |
+| `Projects/Dropper/src/client/Controllers/ShopController.luau` | Shop UI, currency counter |
+| `Projects/Dropper/tools/BuildPlots.luau` | Command-bar plot builder |
+| `Projects/Dropper/tests/DropperConfig.spec.luau` | DropperConfig unit spec |
+| `Projects/Clone-Army/README.md` | +1 Clone Every Second GDD + build log |
+| `Projects/Clone-Army/default.project.json` | Clone Army prod Rojo tree (no tests) |
+| `Projects/Clone-Army/test.project.json` | Clone Army test tree (+ specs, DevPackages) |
+| `Projects/Clone-Army/Launch-Checklist.md` | Launch blockers, gaps, ops |
+| `Projects/Clone-Army/src/shared/CloneConfig.luau` | Spawn/tap/offline/merge rules |
+| `Projects/Clone-Army/src/shared/CloneRemotes.luau` | Clone Army remote registry |
+| `Projects/Clone-Army/src/server/Services/DataService.luau` | Session-locked DataStore owner |
+| `Projects/Clone-Army/src/server/Services/CloneService.luau` | Clone tick, taps, offline gain |
+| `Projects/Clone-Army/src/client/Controllers/CloneHudController.luau` | Counter, CLONE! button, merge pop |
+| `Projects/Clone-Army/src/client/Controllers/CloneArmyController.luau` | ArmyView per player, culling |
+| `Projects/Clone-Army/tests/CloneConfig.spec.luau` | CloneConfig unit spec |
+| `Projects/Clone-Army/src/shared/LaneConfig.luau` | Wall HP, rewards, lane geometry |
+| `Projects/Clone-Army/src/server/Services/LaneService.luau` | Lane build, server wall breaks |
+| `Projects/Clone-Army/src/client/Controllers/LaneController.luau` | Local wall hiding, shatter FX |
+| `Projects/Clone-Army/tests/LaneConfig.spec.luau` | LaneConfig unit spec |
+| `Projects/Clone-Army/src/shared/PetConfig.luau` | Rarities, odds, egg cost, pet bonus |
+| `Projects/Clone-Army/src/server/Services/PetService.luau` | Egg stands, hatch, equip, bonus |
+| `Projects/Clone-Army/src/client/Controllers/PetController.luau` | Pets panel, hatch reveal |
+| `Projects/Clone-Army/src/client/Controllers/PetFollowerController.luau` | PetView per player, culling |
+| `Projects/Clone-Army/src/client/Views/ArmyView.luau` | One player's army render (attributes) |
+| `Projects/Clone-Army/src/shared/RetentionConfig.luau` | Daily streak and code rules |
+| `Projects/Clone-Army/src/server/CodeList.luau` | Redeemable codes (server-only) |
+| `Projects/Clone-Army/src/server/Services/RewardService.luau` | Daily claim, code redeem |
+| `Projects/Clone-Army/src/server/Services/LeaderboardService.luau` | Top Rebirths board (OrderedDataStore) |
+| `Projects/Clone-Army/src/client/Controllers/RewardController.luau` | Rewards panel UI |
+| `Projects/Clone-Army/tests/RetentionConfig.spec.luau` | RetentionConfig unit spec |
+| `Projects/Clone-Army/src/shared/SoundConfig.luau` | Sound IDs, volumes, sources |
+| `Projects/Clone-Army/src/client/Lib/Sfx.luau` | Client sound player (pooled, rate-capped) |
+| `Projects/Clone-Army/src/shared/TutorialConfig.luau` | Tutorial steps, currentStep rule |
+| `Projects/Clone-Army/src/client/Controllers/TutorialController.luau` | Tutorial banner, pulse, beam |
+| `Projects/Clone-Army/tests/TutorialConfig.spec.luau` | TutorialConfig unit spec |
+| `Projects/Clone-Army/src/client/Views/PetView.luau` | One player's pets render (attributes) |
+| `Projects/Clone-Army/tests/PetConfig.spec.luau` | PetConfig unit spec |
+| `Projects/Clone-Army/src/server/Services/RebirthService.luau` | Rebirth gate, reset, teleport |
+| `Projects/Clone-Army/src/client/Controllers/RebirthController.luau` | Rebirth button, confirm dialog |
+| `Projects/Clone-Army/src/shared/RaidConfig.luau` | Raid odds, brackets, loot, shields |
+| `Projects/Clone-Army/src/server/Services/RaidService.luau` | Raid board, resolve, notices |
+| `Projects/Clone-Army/src/client/Controllers/RaidFxController.luau` | Raid charge cinematic |
+| `Projects/Clone-Army/src/client/Controllers/RaidController.luau` | Raid board UI, banners |
+| `Projects/Clone-Army/tests/RaidConfig.spec.luau` | RaidConfig unit spec |
+| `Projects/Clone-Army/src/shared/ShopConfig.luau` | Gamepass/product catalog, IDs |
+| `Projects/Clone-Army/src/server/Entitlements.luau` | Per-session pass ownership |
+| `Projects/Clone-Army/src/server/Services/ShopService.luau` | ProcessReceipt, passes, DevGrant |
+| `Projects/Clone-Army/src/client/Controllers/ShopController.luau` | Shop panel UI |
+| `Projects/Clone-Army/tests/ShopConfig.spec.luau` | ShopConfig unit spec |
+| `Projects/Clone-Army/tools/balance-sim.js` | Progression sim (pacing per zone) |
+| `Projects/Clone-Army/tools/layout-check.js` | HUD fit/overlap check per device |
+| `Projects/Clone-Army/src/server/Services/TelemetryService.luau` | AnalyticsService funnel/economy/custom |
+| `Projects/Clone-Army/src/shared/UiConfig.luau` | Responsive UI scale rule |
+| `Projects/Clone-Army/src/client/Lib/Responsive.luau` | Attaches UIScale to ScreenGuis |
+| `Projects/Clone-Army/tests/UiConfig.spec.luau` | UiConfig unit spec |
 | `luau-strict.yml` | Selene std; bans wait/spawn/delay |
 | **src** | |
 | `src/shared/EconomyManager.luau` | Currency transaction rules |
@@ -92,8 +157,8 @@ Read this first to find exact paths ([[Workflow-Rules#13. Index-First Lookup]]).
 | `References/Media/Video-Breakdown-Template.md` | Video mechanic breakdown |
 | `References/UI/UI-Hierarchy-Template.md` | UI screen layout |
 | `References/Libraries/` | Third-party library docs (empty) |
-| `References/LihFolk/` | LihFolk Roblox guides (1,333 notes); start at `00 Start Here.md` |
-| `References/SmashBrain/` | SmashBrain vault import (45k notes, text in git; images gitignored, media still in `D:\24243\SmashBrain.rar`); start at `00 START HERE.md` |
+| `References/ShahClan/` | LihFolk Roblox guides (1,333 notes); start at `00 Start Here.md` |
+| `References/SmashBrain/` | SmashBrain vault import (full: 45k notes + all media; text in git, binaries gitignored, only junk left in `D:\24243\SmashBrain.rar`); start at `00 START HERE.md`; import diff in `Import-Manifest.md` |
 | `Knowledge/` | PARA hub layer over LihFolk: 10 domain folders, hub at `00_MOC/Roblox-Dev-Hub.md`, 9 gap notes |
 | `References/Discord/VFX/Claude-VFX-Prompt-Workflow.md` | Claude VFX prompting |
 | `References/Discord/VFX/Free-VFX-Packs.md` | Free crate/ability/weather packs |
@@ -115,6 +180,7 @@ Read this first to find exact paths ([[Workflow-Rules#13. Index-First Lookup]]).
 | **QA** | |
 | `QA/Bug-Tracker.md` | Luau bug log |
 | `QA/Playtest-Checklist.md` | Pre-playtest verification steps |
+| `QA/Playtest-Log.md` | Player feedback per playtest session |
 | **Macros / Templates** | |
 | `Macros/Prompt-Library.md` | Reusable agent prompts |
 | `Templates/Project Template.md` | Obsidian project template |
@@ -141,6 +207,7 @@ Read this first to find exact paths ([[Workflow-Rules#13. Index-First Lookup]]).
 | `Workflows/Git-Automation.md` | Auto-commit after validation |
 | **GDD** | |
 | `GDD/Core-Loop.md` | GDD hub note |
+| `GDD/Ideas-Inbox.md` | Unsorted ideas, pass/product ideas, games studied |
 | `GDD/Core-Loop/Game-Overview.md` | Premise, genre, audience |
 | `GDD/Core-Loop/Design-Pillars.md` | Core design pillars |
 | `GDD/Core-Loop/Core-Gameplay-Loops.md` | Nested loops overview |
