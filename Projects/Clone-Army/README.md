@@ -306,6 +306,17 @@ Code: `Projects/Clone-Army/src`. Rojo: `default.project.json` (prod build, no te
 - Auto-Tap: +30 clones in 3 s, which is exactly 3 × (7 + 3 × 1).
 - **Studio caveat:** `multi_edit` with `replace_all` silently skipped four replacements in the Studio copy of PetService. I fixed them with explicit edits. The repo file was correct throughout.
 
+
+## 17. World Map (2026-11-06)
+Built from the vault's [[Map - Simulator Zone Worlds - Zone Chains, Gate Placement and World Hubs]] (linear chain, unique gate art, cheap repeating props) and the +1 genre loop. The lane stays the spine; the map dresses it.
+- **Hub:** grass field in front of the lane, round marble plaza with a neon clone-pad ring under the spawn, cobble path into the lane, fountain landmark, trees and lamps.
+- **Arches:** `+1 CLONE ARMY` arch at the lane entrance; one `ZONE n: NAME` arch at every zone entrance (each boss gate crossing is a visible milestone).
+- **8 themed zones**, each a ground slab (material per zone) plus 24 props: Backyard (trees, fences, doghouses) · Suburb (houses, mailboxes) · City (skyscrapers, lamps, `+1 CLONE!` billboards) · Factory (smoking stacks, crates, pipes) · Desert (cacti, mesas, dunes) · Ice (spikes, snowmen, pines) · Volcano (glowing rocks, lava pools, spires) · Space (asteroids, neon crystals, ringed planets).
+- **Rules:** props stay ≥40 studs from the lane centre line, all anchored, non-colliding scenery. One `Model` per zone so streaming can drop far zones.
+- **Files:** `MapConfig` (shared, pure, specced: `MapConfig.spec`), `MapService` (server, builds `Workspace.Map`). Baseplate lowered to y=-1 so zone ground shows.
+- **Lighting:** `ZoneAtmosphereController` (client) eases ambient, fog and time of day to the zone the character is in (`MapConfig.MOODS`, `zoneAtZ`).
+- **Not done:** client-side visual check in Studio (builds clean, selene 0/0, specs not run here).
+
 ## 16. Analytics (2026-11-05)
 - `TelemetryService` wraps Roblox AnalyticsService (Creator Dashboard → Analytics). Every call is pcall-wrapped and spawned, so it never blocks or breaks gameplay.
 - **Onboarding funnel:** Joined → First Wall → First Pet → First Rebirth → First Raid. Each step is logged once per player; `profile.onboardSteps` (`DATA_VERSION` 7) is a bitmask of steps already logged.

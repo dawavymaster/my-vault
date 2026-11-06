@@ -24,13 +24,13 @@ A short snapshot of **what the agent is doing right now**: current task, files i
 
 | Field | Value |
 |---|---|
-| **Updated** | 2026-11-05 |
+| **Updated** | 2026-11-06 |
 | **Active task** | +1 Clone Every Second GDD (draft, no backlog id) |
 | **Backlog item** | Last closed: `T-045` |
 | **Files in play** | `Projects/Clone-Army/**` ([[Projects/Clone-Army/README#8. Build Log]]) |
-| **Last command** | Save test on live place 134954365186989 + RewardController auto-open race fix |
-| **Last result** | pass: profile restored after restart (clones, coins, walls, pet, daily); leaderboard online; analytics firing |
-| **Next step** | User: publish (auto-open fix), Dashboard pass/product IDs, 2-player test, questionnaire |
+| **Last command** | Added per-zone lighting: `ZoneAtmosphereController`, `MapConfig.MOODS`, spec |
+| **Last result** | pass: selene 0/0, rojo build ok; specs and Studio visual check not run |
+| **Next step** | User: open build in Studio, eyeball map + lighting; earlier: publish, Dashboard IDs, 2-player test |
 
 ### Decisions This Task
 - Clone-Army: Driftwrights monetization guardrails don't apply; paid stat boosts are allowed (never paid raid outcomes; paid eggs show odds)
